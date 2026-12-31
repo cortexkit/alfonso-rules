@@ -47,11 +47,12 @@ cache.hours.tz
     Zona horaria | Time zone
 
 cache.keep_warm
-    Mantener los chats listos entre mensajes | Keep conversations ready between messages
+    Mantener los chats listos entre mensajes | Keep chats ready between messages
     - Automático | Automatic
     - Siempre | Always
     - En el horario fijado | Scheduled hours
     - Desactivado | Off
+    older: Mantener los chats listos entre mensajes | Keep conversations ready between messages
 
 knowhow
     Búsqueda de habilidades | Skill search
@@ -75,7 +76,8 @@ knowhow.provider
     - Desactivado | Off
 
 knowhow.semantic_ranking
-    Usar la búsqueda por significado | Use meaning-based search
+    Búsqueda por significado en este proyecto | Search by meaning in this project
+    older: Usar la búsqueda por significado | Use meaning-based search
 
 notices
     Recordatorios | Reminders
@@ -105,13 +107,16 @@ release_branches
     Ramas de publicación | Release branches
 
 remote_exec
-    Compilaciones remotas de los auxiliares | Remote builds for workers
+    Ejecuciones remotas para agentes auxiliares | Remote runs for workers
+    older: Compilaciones remotas de los auxiliares | Remote builds for workers
 
 remote_exec.default_demand
-    Requisitos predeterminados del servidor | Default server requirements
+    Servidor de compilación predeterminado | Default build server
+    older: Requisitos predeterminados del servidor | Default server requirements
 
 remote_exec.enabled
-    Permitir compilaciones y pruebas remotas | Allow remote builds and tests
+    Permitir ejecuciones remotas | Allow remote runs
+    older: Permitir compilaciones y pruebas remotas | Allow remote builds and tests
 
 remote_tools
     Equipos vinculados | Paired computers
@@ -120,13 +125,14 @@ remote_tools.enabled
     Usar herramientas de equipos vinculados | Use tools on paired computers
 
 session_retention
-    Historial de chats de los auxiliares | Worker chat history
+    Historial de chats de los agentes auxiliares | Worker chat history
 
 session_retention.athena
     Revisiones y campañas de especificación (días) | Reviews and spec campaigns (days)
 
 session_retention.masons
-    Auxiliares de programación (días) | Coding workers (days)
+    Agentes auxiliares (días) | Workers (days)
+    older: Auxiliares de programación (días) | Coding workers (days)
 
 session_retention.sidekicks
     Sidekicks (días) | Sidekicks (days)
@@ -138,13 +144,14 @@ workers.build_jobs
     Compilaciones locales de Rust a la vez | Local Rust compiler slots
 
 workers.compaction
-    Magic Context en auxiliares de programación | Use Magic Context for coding workers
+    Usar Magic Context en agentes auxiliares | Use Magic Context for workers
+    older: Magic Context en auxiliares de programación | Use Magic Context for coding workers
 
 workers.max_depth
     Niveles de delegación | Delegation levels
 
 workers.max_running
-    Auxiliares simultáneos por proyecto | Concurrent workers per project
+    Agentes auxiliares simultáneos por proyecto | Concurrent workers per project
 
 workers.stall
     Avisos de progreso | Progress notices
@@ -159,10 +166,10 @@ workers.stall.tool_call_minutes
     Llamada larga a una herramienta (minutos) | Long tool call (minutes)
 
 workers.test_threads
-    Hilos locales de pruebas de Rust por auxiliar | Local Rust test threads per worker
+    Hilos locales de pruebas de Rust por agente auxiliar | Local Rust test threads per worker
 
 worktrees
-    Copias de trabajo de los auxiliares | Worker checkouts
+    Copias de trabajo de los agentes auxiliares | Worker checkouts
 
 worktrees.cleanup
     Espacio en disco | Disk space
@@ -171,7 +178,7 @@ worktrees.cleanup.build_output
     Archivos generados | Generated files
 
 worktrees.cleanup.build_output.enabled
-    Eliminar lo compilado por auxiliares terminados | Delete finished workers’ build output
+    Borrar archivos generados al terminar un agente auxiliar | Delete finished workers’ build output
 
 worktrees.cleanup.inactive_minutes
     Quitar copias inactivas tras (minutos) | Remove inactive checkouts after (minutes)

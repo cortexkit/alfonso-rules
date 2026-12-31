@@ -4,6 +4,12 @@ Key Guard was turned off on Studio.
 Key Guard was removed from Studio.
 Mara’s persona isn’t installed on Studio any more.
 Mara, Sable, Wren and 4 more can’t take messages on Studio right now.
+Mara goes on in its newest chat.
+Mara can’t go on in its newest chat yet.
+Mara’s newest chat can’t be found.
+Mara can’t go on yet.
+Mara stays in its current chat.
+Mara, Sable, Wren and 4 more can’t take messages on Studio right now.
 Mara’s chat didn’t start.
 Mara’s chat refuses its messages.
 Mara’s own files are still on Studio.
@@ -36,6 +42,7 @@ Your spending limit of $5.00 a day may not be enough for the next step.
 Your spending limit of $5.00 a month is used up.
 A worker of Mara is stuck.
 Work waits for room on a model.
+Work waits for your decision about a pay-per-use key.
 Work waits for room on Example Model.
 Mara’s change to Claude Code stopped halfway.
 Claude Code isn’t ready for Mara yet.
@@ -151,6 +158,31 @@ Mara, Sable, Wren and 4 more can’t take messages on Studio right now.
 --- on a phone, from a computer without a name
 Mara, Sable, Wren and 4 more can’t take messages on one of your computers right now.
     The computer’s data was copied or restored, and CortexKit still has to confirm which Fonsos work on it. Messages wait until then. Make sure that the computer is online. If it stays like this, check for updates.
+
+=== fonso-newest-chat-goes-on
+--- on that computer
+Mara goes on in its newest chat.
+    After CortexKit went back to an older state, it knew only an older chat of Mara. It has found the newest one, and Mara works there now.
+
+=== fonso-newest-chat-not-yet
+--- on that computer
+Mara can’t go on in its newest chat yet.
+    After CortexKit went back to an older state, Mara has to change over to its newest chat, and the program that runs that chat doesn’t accept the change yet. Its messages wait, and CortexKit keeps trying.
+
+=== fonso-newest-chat-not-found
+--- on that computer
+Mara’s newest chat can’t be found.
+    After CortexKit went back to an older state, it knows only an older chat of Mara, which has ended. Its messages wait, and CortexKit looks again every hour. If Mara worked on another of your computers, start that computer.
+
+=== fonso-newest-chat-not-known
+--- on that computer
+Mara can’t go on yet.
+    CortexKit went back to an older state, so it first has to find out which chat of Mara is the newest. The program that knows it doesn’t answer yet. The messages for Mara wait, and CortexKit keeps asking.
+
+=== fonso-newest-chat-newer-gone
+--- on that computer
+Mara stays in its current chat.
+    You chose the newer chat, but it isn’t there any more. Mara goes on in its current chat.
 
 === fonso-chat-missing
 --- on that computer
@@ -409,6 +441,11 @@ A worker of Mara is stuck.
 --- on that computer
 Work waits for room on a model.
     One task has waited since 27 Dec, 09:50, because every model that this work may use is used up or busy. The next try is at 27 Dec, 10:10, and the work goes on by itself.
+
+=== work-waits-for-paid-choice
+--- on that computer
+Work waits for your decision about a pay-per-use key.
+    The only model that could do it uses a key where you pay for each use. Decide on the page “Sign-ins & keys” whether Fonsos may use it. Without your yes, the work goes on waiting.
 
 === work-waits-for-room
 --- on that computer

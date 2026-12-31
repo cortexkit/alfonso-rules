@@ -25,11 +25,17 @@ devices = Devices
 # Whether a device can be given access from this computer, too, or only from the Alfonso app.
 devices--access_changes_from = Allow device access changes from
 
-# How long one call may take. A “call” is a request from one device to another, not somebody on the phone. Not in the pages of settings; only a card shows it.
-devices--call_time_limit_minutes = Call time limit
+# How long a request from one device to another may take if it brings no shorter limit of its own. Not in the pages of settings; only a card shows it.
+devices--call_time_limit_minutes = Request time limit (minutes)
 
-# How many calls may run at the same time. A “call” is a request from one device to another, not somebody on the phone. Not in the pages of settings; only a card shows it.
-devices--calls_at_once = Concurrent calls
+# The name until Connected Devices 0.1.17. Remove it when nobody has that version any more.
+devices--call_time_limit_minutes---older = Call time limit
+
+# How many requests one connected device may have running at the same time. Not in the pages of settings; only a card shows it.
+devices--calls_at_once = Requests at once
+
+# The name until Connected Devices 0.1.17. Remove it when nobody has that version any more.
+devices--calls_at_once---older = Concurrent calls
 
 # How many hours per device to keep settled change records before pruning. Not in the pages of settings; only a card shows it.
 devices--change_records_keep_hours = Hours to keep change records
@@ -37,8 +43,11 @@ devices--change_records_keep_hours = Hours to keep change records
 # Maximum number of change records retained per device. Not in the pages of settings; only a card shows it.
 devices--change_records_max = Maximum change records
 
-# Maximum change-record storage per device in megabytes (1,048,576 bytes each). Not in the pages of settings; only a card shows it.
-devices--change_records_max_mb = Maximum change-record storage
+# How much room the records of changes may take for each device. Not in the pages of settings; only a card shows it.
+devices--change_records_max_mb = Maximum change-record storage (MB)
+
+# The name until Connected Devices 0.1.17. Remove it when nobody has that version any more.
+devices--change_records_max_mb---older = Maximum change-record storage
 
 # A protection: on this computer the person has to verify that it’s them before another computer becomes the message hub. The hub keeps the rooms together.
 devices--confirm_hub_change = Verify it’s you to change the message hub
@@ -49,14 +58,20 @@ devices--confirm_sharing_on = Verify it’s you to turn on sharing
 # How many things a device may follow at the same time to hear of changes at once. Not in the pages of settings; only a card shows it.
 devices--live_watches = Live watches
 
-# Maximum message size in megabytes (1,048,576 bytes each) per device connection. Not in the pages of settings; only a card shows it.
-devices--max_message_mb = Maximum message size
+# How large a single message between two devices may be. It isn’t a message in a chat. Not in the pages of settings; only a card shows it.
+devices--max_message_mb = Maximum message size (MB)
+
+# The name until Connected Devices 0.1.17. Remove it when nobody has that version any more.
+devices--max_message_mb---older = Maximum message size
 
 # Protect connections between your devices against recordings that a future quantum computer could open. Turn this off only if a device can’t connect after an update.
 devices--quantum_safe_link = Quantum-safe connections
 
-# Seconds a device has to resume its connection. Not in the pages of settings; only a card shows it.
-devices--reconnect_grace_seconds = Reconnect grace period
+# How long a device that lost its connection has to come back and go on where it was. Not in the pages of settings; only a card shows it.
+devices--reconnect_grace_seconds = Time to reconnect (seconds)
+
+# The name until Connected Devices 0.1.17. Remove it when nobody has that version any more.
+devices--reconnect_grace_seconds---older = Reconnect grace period
 
 # Heading for how other devices reach this computer.
 network = Network

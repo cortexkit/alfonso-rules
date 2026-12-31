@@ -19,7 +19,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-played-draft-7` | Chat Views | `chat-list-played-draft-7`. The same chats, whose entry also names the last call of an open turn while none runs (`lastCall`). Without `claude-code`, which has none |
 | `chat-list-queued-refusals-v1-pretag` | Chat Views | `chat-list-queued-refusals-v1` (before tagging) |
 | `chat-list-stop-all-v1-pretag` | Chat Views | `chat-list-stop-all-v1` (before tagging) |
-| `chat-list-retry-unsent-v2` | Chat Views | The chat offers a retry on opening and withdraws it on the next update. An older sender omits `retryUnsent`. |
+| `chat-list-retry-unsent-v3` | Chat Views | The chat offers a retry on opening and withdraws it on the next update. An older sender omits `retryUnsent`. |
 | `chat-list-rollback-v1` | Chat Views | `chat-list-rollback-v1` (recording version) |
 | `chat-list-stopped-call-v2` | Chat Views | `chat-list-stopped-call-v2` (recording version) |
 | `chat-list-stopped-call-v3` | Chat Views | `chat-list-stopped-call-v3`. The same chats with `lastCall` |

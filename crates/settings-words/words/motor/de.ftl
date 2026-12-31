@@ -1,11 +1,13 @@
 admit_direct_exec = Direkte Jobs lokaler Programme
 allow_named_ignored_files = Benannte Dateien, die Git ignoriert
 cancel_other_checkout_requires_force = Arbeitskopie vor dem Abbrechen prüfen
-direct_exec_max_timeout_secs = Zeitlimit direkter Jobs (Sekunden)
+direct_exec_max_timeout_secs = Längstes Zeitlimit für einen direkten Job (Sekunden)
+direct_exec_max_timeout_secs---older = Zeitlimit direkter Jobs (Sekunden)
 linux_jobs_online_by_default = Linux-Jobs standardmäßig online
 linux_jobs_online_by_default---safety-balanced = Build-Jobs unter Linux haben Zugang zum Internet
 linux_jobs_online_by_default---safety-careful = Build-Jobs unter Linux haben nur auf Anfrage Zugang zum Internet
-memory_sizes = RAM-Größen für Jobs
+memory_sizes = RAM-Bedarf je Job angeben lassen
+memory_sizes---older = RAM-Größen für Jobs
 network_routing = Internetzugang für Linux-Jobs
 network_routing---safety-balanced = Build-Jobs unter Linux dürfen Internetzugang anfordern
 worktree_roots = Ordner für Arbeitskopien von Aufgaben

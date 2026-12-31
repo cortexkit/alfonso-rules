@@ -636,7 +636,7 @@ approval/text_opening
   Açılıyor…
 
 approval/text_scroll
-  İzin vermek için sona kadar kaydırın
+  İzin vermek için sona kadar kaydır
 
 approval/text_shown_here
   $label=Details → Details · Yalnızca burada gösteriliyor

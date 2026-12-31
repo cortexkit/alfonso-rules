@@ -1,6 +1,72 @@
 harness
     Eigene Einstellungen je App | App overlays
 
+harness.*
+    App
+
+harness.*.prompts
+    Prompts
+
+harness.*.prompts.default_enabled
+    Prompts standardmäßig anzeigen | Show prompts by default
+
+harness.*.prompts.overrides
+    Eigene Einstellungen je Prompt | Prompt overrides
+
+harness.*.prompts.overrides.*
+    Prompt
+
+harness.*.prompts.overrides.*.enabled
+    Anzeigen | Show
+
+harness.*.providers
+    Anbieter | Providers
+
+harness.*.providers.*
+    Anbieter | Provider
+
+harness.*.providers.*.enabled
+    Eingeschaltet | Enabled
+
+harness.*.providers.*.namespace
+    Präfix der Werkzeugnamen | Tool name prefix
+
+harness.*.providers.*.tools
+    Werkzeuge | Tools
+
+harness.*.providers.*.tools.default_enabled
+    Werkzeuge standardmäßig anbieten | Expose tools by default
+
+harness.*.providers.*.tools.overrides
+    Eigene Einstellungen je Werkzeug | Tool overrides
+
+harness.*.providers.*.tools.overrides.*
+    Werkzeug | Tool
+
+harness.*.providers.*.tools.overrides.*.description
+    Beschreibung | Description
+
+harness.*.providers.*.tools.overrides.*.enabled
+    Apps anbieten | Offer to apps
+    older: Anbieten | Expose
+
+harness.*.providers.*.tools.overrides.*.mode
+    Was bei der Verwendung passiert | What happens when it is used
+    older: Umgang mit Werkzeugaufrufen | Call handling
+
+harness.*.providers.*.tools.overrides.*.upfront
+    Ohne Suche anzeigen | Show before search
+
+harness.*.refresh
+    Wann Änderungen gelten | When changes apply
+
+harness.*.replace_groups
+    App-Werkzeuge, die CortexKit ersetzt | App tools that CortexKit replaces
+    older: Zu ersetzende Werkzeuggruppen | Groups to replace
+
+harness.*.surface_mode
+    Wie Werkzeuge angeboten werden | Tool exposure
+
 prompts
     Prompts
 
@@ -10,8 +76,49 @@ prompts.default_enabled
 prompts.overrides
     Eigene Einstellungen je Prompt | Prompt overrides
 
+prompts.overrides.*
+    Prompt
+
+prompts.overrides.*.enabled
+    Anzeigen | Show
+
 providers
     Anbieter | Providers
+
+providers.*
+    Anbieter | Provider
+
+providers.*.enabled
+    Eingeschaltet | Enabled
+
+providers.*.namespace
+    Präfix der Werkzeugnamen | Tool name prefix
+
+providers.*.tools
+    Werkzeuge | Tools
+
+providers.*.tools.default_enabled
+    Werkzeuge standardmäßig anbieten | Expose tools by default
+
+providers.*.tools.overrides
+    Eigene Einstellungen je Werkzeug | Tool overrides
+
+providers.*.tools.overrides.*
+    Werkzeug | Tool
+
+providers.*.tools.overrides.*.description
+    Beschreibung | Description
+
+providers.*.tools.overrides.*.enabled
+    Apps anbieten | Offer to apps
+    older: Anbieten | Expose
+
+providers.*.tools.overrides.*.mode
+    Was bei der Verwendung passiert | What happens when it is used
+    older: Umgang mit Werkzeugaufrufen | Call handling
+
+providers.*.tools.overrides.*.upfront
+    Ohne Suche anzeigen | Show before search
 
 refresh
     Wann Änderungen gelten | When changes apply

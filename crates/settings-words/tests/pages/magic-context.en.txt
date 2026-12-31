@@ -1,23 +1,30 @@
 caveman_text_compression
-    Text compression
+    Old long texts
+    older: Text compression
 
 caveman_text_compression.enabled
-    Enable text compression
+    Shorten old long texts
+    older: Enable text compression
 
 caveman_text_compression.min_chars
-    Minimum text length
+    Shortest text that is shortened (characters)
+    older: Minimum text length
 
 clock_note
-    Clock note interval
+    Tell Fonsos and workers the time every
+    older: Clock note interval
 
 commit_cluster_trigger
-    Summaries after commit clusters
+    Summaries after finished work
+    older: Summaries after commit clusters
 
 commit_cluster_trigger.enabled
-    Enable commit cluster summaries
+    Summarize after finished work
+    older: Enable commit cluster summaries
 
 commit_cluster_trigger.min_clusters
-    Minimum commit clusters
+    Finished pieces of work before a summary
+    older: Minimum commit clusters
 
 dreamer
     Background maintenance
@@ -31,37 +38,58 @@ dreamer.maintenance_default
     - Only projects switched on
 
 dreamer.max_tokens
-    Maintenance token budget
+    Limit for one nightly task (tokens)
+    older: Maintenance token budget
 
 dreamer.project_settings
     Project settings
+
+dreamer.project_settings.*
+    Project settings
+
+dreamer.project_settings.*.branches
+    Other live branches
+
+dreamer.project_settings.*.maintenance
+    Nightly maintenance
+    - Follow the stack setting
+    - On
+    - Off
 
 dreamer.tasks
     Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    Memory classification
+    Rate memories
+    older: Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    Memory classification schedule
+    Rate memories: schedule
+    older: Memory classification schedule
 
 dreamer.tasks.compress-cues
-    Memory cue compression
+    Write short notes for the picture of memories
+    older: Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    Memory cue compression schedule
+    Write short notes for the picture of memories: schedule
+    older: Memory cue compression schedule
 
 dreamer.tasks.curate
-    Memory curation
+    Tidy up memories
+    older: Memory curation
 
 dreamer.tasks.curate.schedule
-    Memory curation schedule
+    Tidy up memories: schedule
+    older: Memory curation schedule
 
 dreamer.tasks.curate-workspace
-    Workspace memory curation
+    Tidy up workspace memories
+    older: Workspace memory curation
 
 dreamer.tasks.curate-workspace.schedule
-    Workspace memory curation schedule
+    Tidy up workspace memories: schedule
+    older: Workspace memory curation schedule
 
 dreamer.tasks.keeper
     Memory keeper
@@ -74,50 +102,98 @@ dreamer.tasks.keeper.apply
 dreamer.tasks.keeper.projects
     Memory keeper projects
 
+dreamer.tasks.keeper.projects.kind
+    Project selection mode
+
+dreamer.tasks.keeper.projects.projects
+    Project IDs
+
 dreamer.tasks.keeper.schedule
-    Memory keeper schedule
+    Memory keeper: schedule
+    older: Memory keeper schedule
 
 dreamer.tasks.lift-workspace
-    Workspace memory promotion
+    Share memories with the workspace
+    older: Workspace memory promotion
 
 dreamer.tasks.lift-workspace.schedule
-    Workspace memory promotion schedule
+    Share memories with the workspace: schedule
+    older: Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    Documentation maintenance
+    Suggest changes to documents
+    older: Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    Documentation maintenance schedule
+    Suggest changes to documents: schedule
+    older: Documentation maintenance schedule
+
+dreamer.tasks.map-memories
+    Link memories to files
+
+dreamer.tasks.map-memories.schedule
+    Link memories to files: schedule
 
 dreamer.tasks.reflect-events
-    Recurring mistake review
+    Learn from corrections
+    older: Recurring mistake review
 
 dreamer.tasks.reflect-events.schedule
-    Recurring mistake review schedule
+    Learn from corrections: schedule
+    older: Recurring mistake review schedule
 
 dreamer.tasks.refresh-primers
-    Primer refresh
+    Update answers to repeated questions
+    older: Primer refresh
 
 dreamer.tasks.refresh-primers.schedule
-    Primer refresh schedule
+    Update answers to repeated questions: schedule
+    older: Primer refresh schedule
 
 dreamer.tasks.review-user-memories
-    User memory review
+    Review what is known about you
+    older: User memory review
 
 dreamer.tasks.review-user-memories.schedule
-    User memory review schedule
+    Review what is known about you: schedule
+    older: User memory review schedule
+
+dreamer.tasks.verify
+    Check memories against the project
+
+dreamer.tasks.verify.schedule
+    Check memories against the project: schedule
+
+dreamer.tasks.verify-broad
+    Check all memories against the project
+
+dreamer.tasks.verify-broad.schedule
+    Check all memories against the project: schedule
 
 embedding
-    Embeddings
+    Search by meaning
+    older: Embeddings
 
 embedding.api_key
     Embedding API key
+
+embedding.api_key.kind
+    API key mode
+
+embedding.api_key.key
+    Vault credential
 
 embedding.dimensions
     Embedding dimensions
 
 embedding.document_prefix
     Document prefix
+
+embedding.document_prefix.kind
+    Document prefix mode
+
+embedding.document_prefix.text
+    Document prefix text
 
 embedding.endpoint
     Embedding endpoint
@@ -126,7 +202,8 @@ embedding.input_type
     Document input type
 
 embedding.max_input_tokens
-    Maximum input tokens
+    Limit for one text (tokens)
+    older: Maximum input tokens
 
 embedding.model
     Embedding model
@@ -135,10 +212,11 @@ embedding.module
     Embedding module
 
 embedding.provider
-    Embedding provider
+    Search by meaning uses
     - Local AI Engine
     - OpenAI-compatible service
     - Off
+    older: Embedding provider
 
 embedding.query_input_type
     Query input type
@@ -146,23 +224,46 @@ embedding.query_input_type
 embedding.query_instruction
     Query instruction
 
+embedding.query_instruction.kind
+    Query instruction mode
+
+embedding.query_instruction.text
+    Query instruction text
+
 embedding.truncate
     Truncation mode
 
 execute_threshold_percentage
-    Execute threshold
+    Reduce context at (percent)
+    older: Execute threshold
+
+execute_threshold_percentage.*
+    Reduce context for these models at (percent)
+    older: Model execute threshold
 
 execute_threshold_tokens
-    Execute threshold in tokens
+    Reduce context at (tokens)
+    older: Execute threshold in tokens
+
+execute_threshold_tokens.*
+    Reduce context for these models at (tokens)
+    older: Model execute threshold in tokens
 
 history_budget_percentage
-    History budget
+    Share for summaries of older history
+    older: History budget
 
 keep_reasoning_tokens
-    Kept reasoning tokens
+    Reasoning that stays (tokens)
+    older: Kept reasoning tokens
+
+keep_reasoning_tokens.*
+    Reasoning that stays for these models (tokens)
+    older: Reasoning tokens kept per model
 
 keep_subagents
-    Keep summary sessions
+    Keep the chats that write summaries
+    older: Keep summary sessions
 
 language
     Summary language
@@ -365,40 +466,51 @@ memory.auto_promote
     Save memories from summaries
 
 memory.auto_search
-    Automatic memory search
+    Memory hints
+    older: Automatic memory search
 
 memory.auto_search.enabled
-    Enable automatic search
+    Add memory hints to messages
+    older: Enable automatic search
 
 memory.auto_search.min_prompt_chars
-    Minimum prompt length
+    Shortest message with a hint (characters)
+    older: Minimum prompt length
 
 memory.auto_search.score_threshold
-    Search score threshold
+    How well a hint must fit
+    older: Search score threshold
 
 memory.enabled
     Enable memory
 
 memory.git_commit_indexing
-    Commit indexing
+    Search in commits
+    older: Commit indexing
 
 memory.git_commit_indexing.enabled
-    Enable commit indexing
+    Make commits searchable
+    older: Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    Maximum indexed commits
+    Searchable commits per project
+    older: Maximum indexed commits
 
 memory.git_commit_indexing.since_days
-    Commit indexing lookback
+    How far back commits are searchable (days)
+    older: Commit indexing lookback
 
 memory.injection_budget_tokens
-    Memory injection budget
+    Memories in a chat (tokens)
+    older: Memory injection budget
 
 mural
-    Memory mural
+    Picture of memories
+    older: Memory mural
 
 mural.enabled
-    Enable memory mural
+    Show more memories as a picture
+    older: Enable memory mural
 
 project_docs
     Project documents
@@ -407,22 +519,32 @@ project_docs.enabled
     Include project documents
 
 prompt_surface
-    Prompt presets
+    What models are told about Magic Context
+    older: Prompt presets
 
 prompt_surface.default
-    Default prompt preset
+    Wording for every model
+    older: Default prompt preset
 
 prompt_surface.guidance_override_path
-    Guidance override file
+    Own guidance from a file
+    older: Guidance override file
 
 prompt_surface.guidance_override_text
-    Guidance override text
+    Own guidance as text
+    older: Guidance override text
 
 prompt_surface.models
-    Model prompt presets
+    Wording for single models
+    older: Model prompt presets
+
+prompt_surface.models.*
+    Wording for these models
+    older: Model prompt preset
 
 prompt_surface.tool_descriptions
-    Tool description overrides
+    Own tool descriptions
+    older: Tool description overrides
 
 prompt_surface.tool_descriptions.ctx_expand
     ctx_expand description
@@ -443,31 +565,55 @@ prompt_surface.tool_descriptions.ctx_search
     ctx_search description
 
 protected_tokens
-    Protected tokens
+    Newest tool results that stay (tokens)
+    older: Protected tokens
+
+protected_tokens.kind
+    How the amount is set
+    older: Protection mode
+
+protected_tokens.tokens
+    Amount that stays (tokens)
+    older: Protected token count
 
 protected_tools
-    Protected tools
+    Tools whose newest results stay
+    older: Protected tools
+
+protected_tools.*
+    Kept results per tool
 
 rerank
-    Search reranking
+    Order of search results
+    older: Search reranking
 
 rerank.enabled
-    Enable search reranking
+    Sort results by how well they fit
+    older: Enable search reranking
 
 rerank.provider
-    Reranking (older setting)
+    Sort results (older setting)
+    older: Reranking (older setting)
 
 rerank.timeout_ms
-    Reranking timeout
+    Time limit for sorting (milliseconds)
+    older: Reranking timeout
 
 rerank.top_n
-    Reranking candidate count
+    Results that are sorted
+    older: Reranking candidate count
 
 rerank_backend
     Reranker backend
 
 rerank_backend.api_key
     Reranker API key
+
+rerank_backend.api_key.kind
+    API key mode
+
+rerank_backend.api_key.key
+    Vault credential
 
 rerank_backend.endpoint
     Reranker endpoint

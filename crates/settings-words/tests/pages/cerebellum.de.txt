@@ -18,10 +18,11 @@ browser.browser_exit_observation_deadline_ms
     Zeitlimit: Prüfung beim Beenden des Browsers | Browser exit check time limit
 
 browser.browser_idle_timeout_minutes
-    Unbenutzten Browser schließen nach | Close an unused browser after
+    Unbenutzten Browser schließen nach (Minuten) | Close an unused browser after (minutes)
+    older: Unbenutzten Browser schließen nach | Close an unused browser after
 
 browser.browser_idle_timeout_ms
-    Unbenutzten Browser schließen nach (ms) | Close an unused browser after (milliseconds)
+    Unbenutzten Browser schließen nach (Millisekunden) | Close an unused browser after (milliseconds)
 
 browser.executable_path
     Browserprogramm | Browser program
@@ -33,9 +34,10 @@ browser.launch_handshake_deadline_ms
     Zeitlimit für den Browserstart | Browser start time limit
 
 browser.mode
-    Fonso-Browser | Fonso browser
+    Eigener Browser für jeden Fonso | Own browser for each Fonso
     - Automatisch | Automatic
     - Aus | Off
+    older: Fonso-Browser | Fonso browser
 
 browser.navigation_settle_deadline_ms
     Zeitlimit für das Laden einer Seite | Page load time limit
@@ -66,9 +68,10 @@ computer_use.permission_notices
     Melden, wenn der Mac eine Berechtigung will | Tell you when your Mac asks for a permission
 
 computer_use.takeover_approval
-    Genehmigung zur Nutzung der Maus | Takeover approval
+    Genehmigung zur Nutzung deiner Maus | Approval for using your mouse
     balanced, careful, open: Eine Genehmigung erlaubt 30 Minuten lang die Nutzung deiner Maus in einer App | One approval allows use of your mouse in an app for 30 minutes
     locked: Bei jeder Nutzung deiner Maus wirst du gefragt | Each use of your mouse asks you
+    older: Genehmigung zur Nutzung der Maus | Takeover approval
 
 health
     Zustandsprüfungen | Health checks

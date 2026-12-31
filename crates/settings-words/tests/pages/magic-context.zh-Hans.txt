@@ -1,23 +1,30 @@
 caveman_text_compression
-    文本压缩 | Text compression
+    较早的长文本 | Old long texts
+    older: 文本压缩 | Text compression
 
 caveman_text_compression.enabled
-    启用文本压缩 | Enable text compression
+    缩短较早的长文本 | Shorten old long texts
+    older: 启用文本压缩 | Enable text compression
 
 caveman_text_compression.min_chars
-    文本最短长度 | Minimum text length
+    文本达到多长时缩短（字符） | Shortest text that is shortened (characters)
+    older: 文本最短长度 | Minimum text length
 
 clock_note
-    时间提示的间隔 | Clock note interval
+    多久向 Fonso 和辅助智能体报一次时间 | Tell Fonsos and workers the time every
+    older: 时间提示的间隔 | Clock note interval
 
 commit_cluster_trigger
-    一组提交后的摘要 | Summaries after commit clusters
+    工作完成后的摘要 | Summaries after finished work
+    older: 一组提交后的摘要 | Summaries after commit clusters
 
 commit_cluster_trigger.enabled
-    启用提交后的摘要 | Enable commit cluster summaries
+    工作完成后生成摘要 | Summarize after finished work
+    older: 启用提交后的摘要 | Enable commit cluster summaries
 
 commit_cluster_trigger.min_clusters
-    最少提交组数 | Minimum commit clusters
+    完成多少项工作后生成摘要 | Finished pieces of work before a summary
+    older: 最少提交组数 | Minimum commit clusters
 
 dreamer
     后台维护 | Background maintenance
@@ -31,37 +38,58 @@ dreamer.maintenance_default
     - 仅已开启的项目 | Only projects switched on
 
 dreamer.max_tokens
-    维护的 token 预算 | Maintenance token budget
+    单个夜间任务的上限（token） | Limit for one nightly task (tokens)
+    older: 维护的 token 预算 | Maintenance token budget
 
 dreamer.project_settings
     项目设置 | Project settings
+
+dreamer.project_settings.*
+    项目设置 | Project settings
+
+dreamer.project_settings.*.branches
+    其他活跃分支 | Other live branches
+
+dreamer.project_settings.*.maintenance
+    夜间维护 | Nightly maintenance
+    - 遵循全局设置 | Follow the stack setting
+    - 开启 | On
+    - 关闭 | Off
 
 dreamer.tasks
     维护任务的定时计划 | Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    记忆分类 | Memory classification
+    评估每条记忆的重要程度 | Rate memories
+    older: 记忆分类 | Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    记忆分类的定时计划 | Memory classification schedule
+    评估每条记忆的重要程度：定时计划 | Rate memories: schedule
+    older: 记忆分类的定时计划 | Memory classification schedule
 
 dreamer.tasks.compress-cues
-    记忆线索压缩 | Memory cue compression
+    为记忆图片撰写简短笔记 | Write short notes for the picture of memories
+    older: 记忆线索压缩 | Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    记忆线索压缩的定时计划 | Memory cue compression schedule
+    为记忆图片撰写简短笔记：定时计划 | Write short notes for the picture of memories: schedule
+    older: 记忆线索压缩的定时计划 | Memory cue compression schedule
 
 dreamer.tasks.curate
-    记忆整理 | Memory curation
+    整理记忆 | Tidy up memories
+    older: 记忆整理 | Memory curation
 
 dreamer.tasks.curate.schedule
-    记忆整理的定时计划 | Memory curation schedule
+    整理记忆：定时计划 | Tidy up memories: schedule
+    older: 记忆整理的定时计划 | Memory curation schedule
 
 dreamer.tasks.curate-workspace
-    工作区记忆整理 | Workspace memory curation
+    整理工作区的记忆 | Tidy up workspace memories
+    older: 工作区记忆整理 | Workspace memory curation
 
 dreamer.tasks.curate-workspace.schedule
-    工作区记忆整理的定时计划 | Workspace memory curation schedule
+    整理工作区的记忆：定时计划 | Tidy up workspace memories: schedule
+    older: 工作区记忆整理的定时计划 | Workspace memory curation schedule
 
 dreamer.tasks.keeper
     记忆管家 | Memory keeper
@@ -74,50 +102,98 @@ dreamer.tasks.keeper.apply
 dreamer.tasks.keeper.projects
     记忆管家的项目 | Memory keeper projects
 
+dreamer.tasks.keeper.projects.kind
+    项目选择方式 | Project selection mode
+
+dreamer.tasks.keeper.projects.projects
+    项目 ID | Project IDs
+
 dreamer.tasks.keeper.schedule
-    记忆管家的定时计划 | Memory keeper schedule
+    记忆管家：定时计划 | Memory keeper: schedule
+    older: 记忆管家的定时计划 | Memory keeper schedule
 
 dreamer.tasks.lift-workspace
-    提升为工作区记忆 | Workspace memory promotion
+    与工作区共享记忆 | Share memories with the workspace
+    older: 提升为工作区记忆 | Workspace memory promotion
 
 dreamer.tasks.lift-workspace.schedule
-    提升为工作区记忆的定时计划 | Workspace memory promotion schedule
+    与工作区共享记忆：定时计划（不起作用） | Share memories with the workspace: schedule
+    older: 提升为工作区记忆的定时计划 | Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    文档维护 | Documentation maintenance
+    为项目文档提出修改建议 | Suggest changes to documents
+    older: 文档维护 | Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    文档维护的定时计划 | Documentation maintenance schedule
+    为项目文档提出修改建议：定时计划 | Suggest changes to documents: schedule
+    older: 文档维护的定时计划 | Documentation maintenance schedule
+
+dreamer.tasks.map-memories
+    将记忆与文件关联 | Link memories to files
+
+dreamer.tasks.map-memories.schedule
+    将记忆与文件关联：定时计划 | Link memories to files: schedule
 
 dreamer.tasks.reflect-events
-    重复错误回顾 | Recurring mistake review
+    从纠正中学习 | Learn from corrections
+    older: 重复错误回顾 | Recurring mistake review
 
 dreamer.tasks.reflect-events.schedule
-    重复错误回顾的定时计划 | Recurring mistake review schedule
+    从纠正中学习：定时计划 | Learn from corrections: schedule
+    older: 重复错误回顾的定时计划 | Recurring mistake review schedule
 
 dreamer.tasks.refresh-primers
-    更新常见问题的答案 | Primer refresh
+    更新反复被问到的问题的答案 | Update answers to repeated questions
+    older: 更新常见问题的答案 | Primer refresh
 
 dreamer.tasks.refresh-primers.schedule
-    定时更新常见问题的答案 | Primer refresh schedule
+    更新反复被问到的问题的答案：定时计划 | Update answers to repeated questions: schedule
+    older: 定时更新常见问题的答案 | Primer refresh schedule
 
 dreamer.tasks.review-user-memories
-    用户记忆回顾 | User memory review
+    检查关于你工作方式的笔记 | Review what is known about you
+    older: 用户记忆回顾 | User memory review
 
 dreamer.tasks.review-user-memories.schedule
-    用户记忆回顾的定时计划 | User memory review schedule
+    检查关于你工作方式的笔记：定时计划 | Review what is known about you: schedule
+    older: 用户记忆回顾的定时计划 | User memory review schedule
+
+dreamer.tasks.verify
+    对照项目核对记忆 | Check memories against the project
+
+dreamer.tasks.verify.schedule
+    对照项目核对记忆：定时计划 | Check memories against the project: schedule
+
+dreamer.tasks.verify-broad
+    对照项目核对所有记忆 | Check all memories against the project
+
+dreamer.tasks.verify-broad.schedule
+    对照项目核对所有记忆：定时计划 | Check all memories against the project: schedule
 
 embedding
-    嵌入 | Embeddings
+    语义搜索 | Search by meaning
+    older: 嵌入 | Embeddings
 
 embedding.api_key
     嵌入服务的 API 密钥 | Embedding API key
+
+embedding.api_key.kind
+    API 密钥的类型 | API key mode
+
+embedding.api_key.key
+    保险库中的凭据 | Vault credential
 
 embedding.dimensions
     嵌入维度 | Embedding dimensions
 
 embedding.document_prefix
     文档前缀 | Document prefix
+
+embedding.document_prefix.kind
+    文档前缀的类型 | Document prefix mode
+
+embedding.document_prefix.text
+    文档前缀的文本 | Document prefix text
 
 embedding.endpoint
     嵌入端点 | Embedding endpoint
@@ -126,7 +202,8 @@ embedding.input_type
     文档的输入类型 | Document input type
 
 embedding.max_input_tokens
-    输入 token 上限 | Maximum input tokens
+    单个文本的最大长度（token） | Limit for one text (tokens)
+    older: 输入 token 上限 | Maximum input tokens
 
 embedding.model
     嵌入模型 | Embedding model
@@ -135,10 +212,11 @@ embedding.module
     嵌入模块 | Embedding module
 
 embedding.provider
-    嵌入提供商 | Embedding provider
+    语义搜索使用的服务 | Search by meaning uses
     - 本地 AI 引擎 | Local AI Engine
     - 兼容 OpenAI 的服务 | OpenAI-compatible service
     - 关闭 | Off
+    older: 嵌入提供商 | Embedding provider
 
 embedding.query_input_type
     查询的输入类型 | Query input type
@@ -146,23 +224,46 @@ embedding.query_input_type
 embedding.query_instruction
     查询指令 | Query instruction
 
+embedding.query_instruction.kind
+    查询指令的类型 | Query instruction mode
+
+embedding.query_instruction.text
+    查询指令的文本 | Query instruction text
+
 embedding.truncate
     截断方式 | Truncation mode
 
 execute_threshold_percentage
-    缩减上下文的阈值 | Execute threshold
+    上下文用到多少就缩减（%） | Reduce context at (percent)
+    older: 缩减上下文的阈值 | Execute threshold
+
+execute_threshold_percentage.*
+    这些模型的上下文用到多少就缩减（%） | Reduce context for these models at (percent)
+    older: 模型缩减上下文的阈值 | Model execute threshold
 
 execute_threshold_tokens
-    缩减上下文的阈值（token） | Execute threshold in tokens
+    上下文达到多大时缩减（token） | Reduce context at (tokens)
+    older: 缩减上下文的阈值（token） | Execute threshold in tokens
+
+execute_threshold_tokens.*
+    这些模型的上下文达到多大时缩减（token） | Reduce context for these models at (tokens)
+    older: 模型缩减上下文的阈值（token） | Model execute threshold in tokens
 
 history_budget_percentage
-    历史记录预算 | History budget
+    上下文中留给较早聊天摘要的比例 | Share for summaries of older history
+    older: 历史记录预算 | History budget
 
 keep_reasoning_tokens
-    保留的推理 token | Kept reasoning tokens
+    保留的思考内容（token） | Reasoning that stays (tokens)
+    older: 保留的推理 token | Kept reasoning tokens
+
+keep_reasoning_tokens.*
+    这些模型保留的思考内容（token） | Reasoning that stays for these models (tokens)
+    older: 每个模型保留的推理 token | Reasoning tokens kept per model
 
 keep_subagents
-    保留生成摘要的会话 | Keep summary sessions
+    保留撰写摘要的聊天 | Keep the chats that write summaries
+    older: 保留生成摘要的会话 | Keep summary sessions
 
 language
     摘要语言 | Summary language
@@ -365,40 +466,51 @@ memory.auto_promote
     从摘要中保存记忆 | Save memories from summaries
 
 memory.auto_search
-    自动记忆搜索 | Automatic memory search
+    记忆提示 | Memory hints
+    older: 自动记忆搜索 | Automatic memory search
 
 memory.auto_search.enabled
-    启用自动搜索 | Enable automatic search
+    为消息附上记忆提示 | Add memory hints to messages
+    older: 启用自动搜索 | Enable automatic search
 
 memory.auto_search.min_prompt_chars
-    消息最短长度 | Minimum prompt length
+    加入提示的最短消息（字符） | Shortest message with a hint (characters)
+    older: 消息最短长度 | Minimum prompt length
 
 memory.auto_search.score_threshold
-    搜索分数阈值 | Search score threshold
+    提示的最低相关程度 | How well a hint must fit
+    older: 搜索分数阈值 | Search score threshold
 
 memory.enabled
     启用记忆 | Enable memory
 
 memory.git_commit_indexing
-    提交索引 | Commit indexing
+    在提交中搜索 | Search in commits
+    older: 提交索引 | Commit indexing
 
 memory.git_commit_indexing.enabled
-    启用提交索引 | Enable commit indexing
+    让提交可以被搜索到 | Make commits searchable
+    older: 启用提交索引 | Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    索引的提交数上限 | Maximum indexed commits
+    每个项目可搜索的提交数上限 | Searchable commits per project
+    older: 索引的提交数上限 | Maximum indexed commits
 
 memory.git_commit_indexing.since_days
-    提交索引的回溯时长 | Commit indexing lookback
+    可搜索多久以内的提交（天） | How far back commits are searchable (days)
+    older: 提交索引的回溯时长 | Commit indexing lookback
 
 memory.injection_budget_tokens
-    加入上下文的记忆预算 | Memory injection budget
+    聊天中留给记忆的空间（token） | Memories in a chat (tokens)
+    older: 加入上下文的记忆预算 | Memory injection budget
 
 mural
-    记忆图像 | Memory mural
+    记忆图片 | Picture of memories
+    older: 记忆图像 | Memory mural
 
 mural.enabled
-    启用记忆图像 | Enable memory mural
+    用图片向模型展示更多记忆 | Show more memories as a picture
+    older: 启用记忆图像 | Enable memory mural
 
 project_docs
     项目文档 | Project documents
@@ -407,22 +519,32 @@ project_docs.enabled
     加入项目文档 | Include project documents
 
 prompt_surface
-    提示词预设 | Prompt presets
+    告诉模型的 Magic Context 说明 | What models are told about Magic Context
+    older: 提示词预设 | Prompt presets
 
 prompt_surface.default
-    默认提示词预设 | Default prompt preset
+    提供给模型的默认文本版本 | Wording for every model
+    older: 默认提示词预设 | Default prompt preset
 
 prompt_surface.guidance_override_path
-    替换指引的文件 | Guidance override file
+    来自文件的自定义指引 | Own guidance from a file
+    older: 替换指引的文件 | Guidance override file
 
 prompt_surface.guidance_override_text
-    替换指引的文本 | Guidance override text
+    以文本填写的自定义指引 | Own guidance as text
+    older: 替换指引的文本 | Guidance override text
 
 prompt_surface.models
-    各模型的提示词预设 | Model prompt presets
+    提供给个别模型的文本版本 | Wording for single models
+    older: 各模型的提示词预设 | Model prompt presets
+
+prompt_surface.models.*
+    提供给这些模型的文本版本 | Wording for these models
+    older: 模型的提示词预设 | Model prompt preset
 
 prompt_surface.tool_descriptions
-    自定义工具说明 | Tool description overrides
+    自定义工具说明 | Own tool descriptions
+    older: 自定义工具说明 | Tool description overrides
 
 prompt_surface.tool_descriptions.ctx_expand
     ctx_expand 的说明 | ctx_expand description
@@ -443,31 +565,55 @@ prompt_surface.tool_descriptions.ctx_search
     ctx_search 的说明 | ctx_search description
 
 protected_tokens
-    受保护的 token | Protected tokens
+    保留的最新工具结果（token） | Newest tool results that stay (tokens)
+    older: 受保护的 token | Protected tokens
+
+protected_tokens.kind
+    数量的设定方式 | How the amount is set
+    older: 保护方式 | Protection mode
+
+protected_tokens.tokens
+    保留的数量（token） | Amount that stays (tokens)
+    older: 受保护的 token 数量 | Protected token count
 
 protected_tools
-    受保护的工具 | Protected tools
+    保留最新结果的工具 | Tools whose newest results stay
+    older: 受保护的工具 | Protected tools
+
+protected_tools.*
+    每个工具保留的结果 | Kept results per tool
 
 rerank
-    搜索结果重新排序 | Search reranking
+    搜索结果的顺序 | Order of search results
+    older: 搜索结果重新排序 | Search reranking
 
 rerank.enabled
-    启用搜索结果重新排序 | Enable search reranking
+    按相关程度排列结果 | Sort results by how well they fit
+    older: 启用搜索结果重新排序 | Enable search reranking
 
 rerank.provider
-    重新排序（旧设置） | Reranking (older setting)
+    排列结果（旧设置） | Sort results (older setting)
+    older: 重新排序（旧设置） | Reranking (older setting)
 
 rerank.timeout_ms
-    重新排序时限 | Reranking timeout
+    排列结果的时限（毫秒） | Time limit for sorting (milliseconds)
+    older: 重新排序时限 | Reranking timeout
 
 rerank.top_n
-    重新排序的候选数量 | Reranking candidate count
+    参与排列的结果数 | Results that are sorted
+    older: 重新排序的候选数量 | Reranking candidate count
 
 rerank_backend
     重新排序服务 | Reranker backend
 
 rerank_backend.api_key
     重新排序的 API 密钥 | Reranker API key
+
+rerank_backend.api_key.kind
+    API 密钥的类型 | API key mode
+
+rerank_backend.api_key.key
+    保险库中的凭据 | Vault credential
 
 rerank_backend.endpoint
     重新排序的端点 | Reranker endpoint

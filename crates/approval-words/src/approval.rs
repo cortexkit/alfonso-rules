@@ -314,7 +314,7 @@ pub fn page(reading: &PageReading<'_>, app: &App<'_>) -> Shown {
         .options
         .iter()
         .map(|one| {
-            let mut words = option(lang, one, page, app.device);
+            let mut words = option(lang, one, page, app);
             words.in_folder_choice = folder_choice.as_ref().is_some_and(|group| {
                 group
                     .parts
@@ -1253,7 +1253,8 @@ fn programs(lang: Language, programs: &Programs, device: Device) -> ProgramWords
     }
 }
 
-fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionWords {
+fn option(lang: Language, offer: &Offer, page: &Page, app: &App<'_>) -> OptionWords {
+    let device = app.device;
     let lasting = offer
         .signs
         .as_ref()
@@ -1318,7 +1319,8 @@ fn option(lang: Language, offer: &Offer, page: &Page, device: Device) -> OptionW
         } else {
             w::approval::offer_armed
         })
-    } else if offer.allows && offer.needs_check {
+    // With a sign for the check on the button, words for it below would say it twice.
+    } else if offer.allows && offer.needs_check && app.check != crate::CheckBy::Icon {
         Some(w::approval::offer_checks)
     } else {
         None

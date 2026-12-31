@@ -337,8 +337,14 @@ call_voice_gpt_live---choice-yaz = Yaz (Turkish)
 # A choice of “Call voice”.
 call_voice_gpt_live---choice-orkun = Orkun (Turkish)
 
-# Recordings up to this length always find a free place, so that long ones don’t hold them up.
-interactive_max_s = Short recording limit
+# Up to this length a recording counts as short and always finds a free place, so that long ones don’t hold it up.
+interactive_max_s = Recordings count as short up to (seconds)
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+interactive_max_s---older = Short recording limit
+
+# The name before Voice and Media 0.2.18. Remove it when nobody has an older version any more.
+interactive_max_s---older-2 = Longest short recording (seconds)
 
 # Choose the model that turns speech into text on this computer. Qwen3-ASR gets names right more often and notices languages it doesn’t know. With Parakeet, Voice and Media compares the finished text with your names. Not in the pages of settings; only a card shows it.
 local_speech_model = Speech model on this computer
@@ -350,16 +356,25 @@ local_speech_model---choice-qwen3-asr-1_7b = Qwen3-ASR
 local_speech_model---choice-parakeet-tdt-0_6b-v3 = Parakeet
 
 # How much room the names of Fonsos and projects may take that go with a recording, so that they’re spelled right.
-pack_max_bytes = Spelling hints size limit
+pack_max_bytes = Spelling hints size limit (bytes)
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+pack_max_bytes---older = Spelling hints size limit
 
 # Heading for what may leave the person’s devices.
 privacy = Privacy
 
-# Controls privacy for the images that your Fonsos make.
-privacy--image = Images
+# Heading for where the pictures may be made that a Fonso makes: in the cloud, or only on the person’s own devices.
+privacy--image = Images by Fonsos
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+privacy--image---older = Images
 
 # Whether pictures may be made by an engine in the cloud, or only on the person’s own devices.
-privacy--image--media = Images
+privacy--image--media = Where it may go
+
+# The name before Voice and Media 0.2.19. Remove it when nobody has an older version any more.
+privacy--image--media---older = Images
 
 # A choice of “Images”.
 privacy--image--media---choice-remote_allowed = Cloud engines allowed
@@ -374,7 +389,10 @@ privacy--stream_transcribe = Live dictation
 privacy--stream_transcribe--bias_remote = Send spelling hints
 
 # Choose whether live dictation audio can go to a cloud engine or stays on your devices.
-privacy--stream_transcribe--media = Audio
+privacy--stream_transcribe--media = Where it may go
+
+# The name before Voice and Media 0.2.19. Remove it when nobody has an older version any more.
+privacy--stream_transcribe--media---older = Audio
 
 # A choice of “Audio”.
 privacy--stream_transcribe--media---choice-remote_allowed = Cloud engines allowed
@@ -401,7 +419,10 @@ privacy--transcribe--bias_remote---safety-balanced = Fonso names go with voice m
 privacy--transcribe--bias_remote---safety-locked = Fonso names never go with voice messages or Fonso transcripts
 
 # Choose whether voice message audio or audio a Fonso transcribes can go to a cloud engine or stays on your devices.
-privacy--transcribe--media = Audio
+privacy--transcribe--media = Where it may go
+
+# The name before Voice and Media 0.2.19. Remove it when nobody has an older version any more.
+privacy--transcribe--media---older = Audio
 
 # A choice of “Audio”.
 privacy--transcribe--media---choice-remote_allowed = Cloud engines allowed
@@ -415,26 +436,65 @@ privacy--transcribe--media---safety-balanced = Voice messages and Fonso transcri
 # Beside the safety level locked: what the level means for “Audio”.
 privacy--transcribe--media---safety-locked = Audio for voice messages and Fonso transcripts stays on your devices
 
-# Set a cap on requests per minute for each provider. Providers without a cap are not rate limited.
-provider_rate_per_min = Provider request caps
+# Heading for a kind of media that has no heading of its own.
+privacy--any = Other media
 
-# How many recordings and pictures may wait for their turn.
-queue_depth = Queue size
+# Whether media of this kind may go to an engine in the cloud. The English says “Audio” for every kind.
+privacy--any--media = Where it may go
 
-# Set how long callers are told to wait when the queue is full, in milliseconds.
-queue_full_retry_ms = Retry wait when queue is full
+# The name before Voice and Media 0.2.19. Remove it when nobody has an older version any more.
+privacy--any--media---older = Audio
+
+# A choice for a kind of media. It may go to an engine in the cloud.
+privacy--any--media---choice-remote_allowed = Cloud engines allowed
+
+# A choice for a kind of media. It stays on the person’s own computers and phones.
+privacy--any--media---choice-local_only = Keep on my devices
+
+# How many requests this part may send to each provider in a minute. A provider that isn’t listed has no limit.
+provider_rate_per_min = Provider limits (requests per minute)
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+provider_rate_per_min---older = Provider request caps
+
+# The most requests that go to one provider in a minute.
+provider_rate_per_min--any = Requests per minute
+
+# How many recordings and pictures may wait for their turn. It’s a number, not a list of jobs that aren’t urgent.
+queue_depth = Most jobs in the queue
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+queue_depth---older = Queue size
+
+# The name before Voice and Media 0.2.18. Remove it when nobody has an older version any more.
+queue_depth---older-2 = Jobs that can wait
+
+# When so many jobs wait that no more fit in, whoever asks is told to try again after this time.
+queue_full_retry_ms = Wait before another try when the queue is full (milliseconds)
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+queue_full_retry_ms---older = Retry wait when queue is full
 
 # Set how many calls and live dictation sessions can run at once, together.
 realtime_concurrency = Calls and dictation at once
 
-# How long this part waits before it asks again for a permission that it needs to go on with a call.
-renewal_retry_ms = Renewal retry wait
+# A call needs a permission of another part that has to be renewed again and again. After a no, this part waits so long before it asks for it again.
+renewal_retry_ms = Wait before asking for a permission again (milliseconds)
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+renewal_retry_ms---older = Renewal retry wait
+
+# The name before Voice and Media 0.2.18. Remove it when nobody has an older version any more.
+renewal_retry_ms---older-2 = Wait before a permission is renewed again (milliseconds)
 
 # Set how many transcription jobs can run at once.
 transcribe_concurrency = Transcriptions at once
 
-# Set how long a provider request may take, in seconds. Videos, most images and long recordings have their own, longer limits.
-vendor_timeout_s = Provider timeout
+# How long a request to a provider may take before this part gives up. Videos and long recordings get more time.
+vendor_timeout_s = Provider time limit (seconds)
+
+# The name before Voice and Media 0.2.17. Remove it when nobody has an older version any more.
+vendor_timeout_s---older = Provider timeout
 
 # Turns your voice messages into text. If it can’t take a recording, another model does.
 voice_message_model = Voice message model

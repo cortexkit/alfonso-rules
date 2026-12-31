@@ -103,7 +103,7 @@
       "simple": true
     }
   ],
-  "log": "inc-a:7",
+  "log": "inc-a:r2:7",
   "stretches": [
     {}
   ],

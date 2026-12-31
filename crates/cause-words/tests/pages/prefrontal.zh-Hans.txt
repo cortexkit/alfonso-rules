@@ -1604,6 +1604,22 @@ fonso_needs_spending_check_more (sentence)
     all: 之前批准的费用范围已无法涵盖这项工作，因此没有送出任何内容。如需继续，请给 f1 发消息。届时会重新检查费用。
     fonso without a name: 之前批准的费用范围已无法涵盖这项工作，因此没有送出任何内容。如需继续，请给 f2 发消息。届时会重新检查费用。
 
+fonso_newest_chat (title)
+    all: f1 已在最新的聊天中继续工作。
+    fonso without a name: f2 已在最新的聊天中继续工作。
+    state not_yet: f1 还不能在最新的聊天中继续工作。
+    state not_found: 尚未找到 f1 最新的聊天。
+    state not_known: f1 还不能继续工作。
+    state newer_gone: f1 留在当前的聊天中。
+
+fonso_newest_chat_more (sentence)
+    all: CortexKit 回到较早的状态后，只能看到 f1 之前的一个聊天。现在已找到最新的聊天，f1 已在那里继续工作。
+    fonso without a name: CortexKit 回到较早的状态后，只能看到 f2 之前的一个聊天。现在已找到最新的聊天，f2 已在那里继续工作。
+    state not_yet: CortexKit 回到了较早的状态。f1 需要回到最新的聊天，但管理该聊天的程序暂时还不能恢复它。发给 f1 的消息仍在等待送达，CortexKit 会继续尝试。
+    state not_found: CortexKit 回到了较早的状态，目前只能看到 f1 之前一个已经结束的聊天。发给 f1 的消息仍在等待送达，CortexKit 每小时会再找一次。如果 f1 曾在你的另一台电脑上工作，请打开那台电脑。
+    state not_known: CortexKit 回到较早的状态后，需要先确认 f1 的哪个聊天是最新的。能提供这个信息的程序还没回应。发给 f1 的消息仍在等待送达，CortexKit 会继续查询。
+    state newer_gone: 你选择了较新的聊天，但这个聊天已经不存在了。f1 会在当前的聊天中继续工作。
+
 fonso_persona_missing (title)
     all: f1 的角色设定已不在这台电脑上。
     on studio: f1 的角色设定已不在 studio 上。

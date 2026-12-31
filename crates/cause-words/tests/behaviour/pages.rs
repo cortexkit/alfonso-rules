@@ -1076,6 +1076,7 @@ fn shown(sentence: &Sentence) -> String {
             Piece::Time { form, .. } => out.push_str(match form {
                 TimeForm::Moment => "09:00",
                 TimeForm::Day => "15/01/2027",
+                TimeForm::Clock => "09:00",
                 TimeForm::Left => "2:30",
             }),
             Piece::Duration(_) => out.push_str("1:30"),

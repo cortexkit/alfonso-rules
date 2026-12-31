@@ -114,6 +114,7 @@ fn moment(at: Millis, form: TimeForm, zone: EnglishZone) -> String {
     };
     match form {
         TimeForm::Moment => format!("{date}, {}", at_local.format("%H:%M")),
+        TimeForm::Clock => at_local.format("%H:%M").to_string(),
         _ => date.to_string(),
     }
 }

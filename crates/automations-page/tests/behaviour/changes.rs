@@ -199,7 +199,7 @@ fn a_late_one_says_its_time_on_the_same_day_and_its_date_afterwards() {
         ));
         (today[0].when.day, text)
     };
-    assert_eq!(late(due + HOUR), (Day::Today, "18:00".to_owned()));
+    assert_eq!(late(due + HOUR), (Day::Today, format!("<clock at {due}>")));
     assert_eq!(late(due + 24 * HOUR), (Day::Earlier, "10 Jan".to_owned()));
 }
 

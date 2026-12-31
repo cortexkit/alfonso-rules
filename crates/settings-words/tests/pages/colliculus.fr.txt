@@ -121,7 +121,9 @@ call_voice_gpt_live
     - Orkun (turc) | Orkun (Turkish)
 
 interactive_max_s
-    Durée maximale des courts enregistrements | Short recording limit
+    Seuil de durée des enregistrements courts (secondes) | Recordings count as short up to (seconds)
+    older: Durée maximale des courts enregistrements | Short recording limit
+    older: Durée maximale d’un court enregistrement (secondes) | Longest short recording (seconds)
 
 local_speech_model
     Modèle local de reconnaissance vocale | Speech model on this computer
@@ -129,18 +131,21 @@ local_speech_model
     - Parakeet
 
 pack_max_bytes
-    Taille maximale des aides à l’orthographe | Spelling hints size limit
+    Limite de taille des aides à l’orthographe (octets) | Spelling hints size limit (bytes)
+    older: Taille maximale des aides à l’orthographe | Spelling hints size limit
 
 privacy
     Confidentialité | Privacy
 
 privacy.image
-    Images
+    Images créées par les Fonsos | Images by Fonsos
+    older: Images
 
 privacy.image.media
-    Images
+    Où cela peut aller | Where it may go
     - Moteurs dans le cloud autorisés | Cloud engines allowed
     - Garder sur mes appareils | Keep on my devices
+    older: Images
 
 privacy.stream_transcribe
     Dictée en direct | Live dictation
@@ -149,11 +154,12 @@ privacy.stream_transcribe.bias_remote
     Envoyer des aides à l’orthographe | Send spelling hints
 
 privacy.stream_transcribe.media
-    Audio
+    Où cela peut aller | Where it may go
     - Moteurs dans le cloud autorisés | Cloud engines allowed
     - Garder sur mes appareils | Keep on my devices
     balanced, careful, open: La dictée en direct utilise des moteurs vocaux dans le cloud | Live dictation uses cloud speech engines
     locked: La dictée en direct reste sur vos appareils | Live dictation stays on your devices
+    older: Audio
 
 privacy.transcribe
     Messages vocaux et transcriptions des Fonsos | Voice messages and Fonso transcripts
@@ -164,32 +170,52 @@ privacy.transcribe.bias_remote
     locked: Les noms des Fonsos n’accompagnent jamais les messages vocaux ni les transcriptions des Fonsos | Fonso names never go with voice messages or Fonso transcripts
 
 privacy.transcribe.media
-    Audio
+    Où cela peut aller | Where it may go
     - Moteurs dans le cloud autorisés | Cloud engines allowed
     - Garder sur mes appareils | Keep on my devices
     balanced, careful, open: Les messages vocaux et les transcriptions des Fonsos peuvent utiliser des moteurs vocaux dans le cloud | Voice messages and Fonso transcripts can use cloud speech engines
     locked: L’audio des messages vocaux et des transcriptions des Fonsos reste sur vos appareils | Audio for voice messages and Fonso transcripts stays on your devices
+    older: Audio
+
+privacy.*
+    Autres médias | Other media
+
+privacy.*.media
+    Où cela peut aller | Where it may go
+    - Moteurs dans le cloud autorisés | Cloud engines allowed
+    - Garder sur mes appareils | Keep on my devices
+    older: Audio
 
 provider_rate_per_min
-    Plafonds de requêtes par fournisseur | Provider request caps
+    Limites par fournisseur (requêtes par minute) | Provider limits (requests per minute)
+    older: Plafonds de requêtes par fournisseur | Provider request caps
+
+provider_rate_per_min.*
+    Requêtes par minute | Requests per minute
 
 queue_depth
-    Taille de la file d’attente | Queue size
+    Nombre maximal de tâches dans la file d’attente | Most jobs in the queue
+    older: Taille de la file d’attente | Queue size
+    older: Nombre maximal de tâches en attente | Jobs that can wait
 
 queue_full_retry_ms
-    Attente quand la file est pleine | Retry wait when queue is full
+    Attente avant un nouvel essai si la file est pleine (millisecondes) | Wait before another try when the queue is full (milliseconds)
+    older: Attente quand la file est pleine | Retry wait when queue is full
 
 realtime_concurrency
     Appels et dictées simultanés | Calls and dictation at once
 
 renewal_retry_ms
-    Attente avant de retenter le renouvellement | Renewal retry wait
+    Attente avant de redemander une autorisation (millisecondes) | Wait before asking for a permission again (milliseconds)
+    older: Attente avant de retenter le renouvellement | Renewal retry wait
+    older: Attente avant une nouvelle demande de renouvellement (millisecondes) | Wait before a permission is renewed again (milliseconds)
 
 transcribe_concurrency
     Transcriptions simultanées | Transcriptions at once
 
 vendor_timeout_s
-    Délai maximal du fournisseur | Provider timeout
+    Délai maximal par requête au fournisseur (secondes) | Provider time limit (seconds)
+    older: Délai maximal du fournisseur | Provider timeout
 
 voice_message_model
     Modèle pour les messages vocaux | Voice message model

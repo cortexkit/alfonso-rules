@@ -1,2 +1,50 @@
 servers
     Serveurs | Servers
+
+servers.*
+    Serveur | Server
+
+servers.*.access
+    Accès | Access
+
+servers.*.args
+    Arguments
+
+servers.*.cache_tools_list
+    Mettre en cache la liste des outils | Cache tool list
+
+servers.*.command
+    Programme | Program
+
+servers.*.cwd
+    Dossier de travail | Working folder
+
+servers.*.deadline_ms
+    Délai maximal d’une requête (millisecondes) | Time limit for a request (milliseconds)
+    older: Délai maximal d’une requête (millisecondes) | Request deadline (ms)
+
+servers.*.disabled
+    Désactivé | Disabled
+
+servers.*.env
+    Variables d’environnement | Environment
+
+servers.*.env.*
+    Variable
+
+servers.*.env.*.credential_ref
+    Secret enregistré dans le coffre | Vault credential
+
+servers.*.env.*.value
+    Valeur | Value
+
+servers.*.folders
+    Dossiers accessibles en écriture | Folders it may write to
+    older: Dossiers accessibles en écriture | Folders
+
+servers.*.frame_ceiling_bytes
+    Taille maximale d’une réponse (octets) | Largest reply (bytes)
+
+servers.*.idle_ttl_ms
+    Arrêt après inactivité (millisecondes) | Stop when idle for (milliseconds)
+    older: Arrêt après inactivité (millisecondes) | Idle stop (ms)

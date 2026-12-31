@@ -2,10 +2,12 @@ ane_direct
     Apple Neural Engine
 
 ane_direct.tight_packing
-    Tight packing
+    Several short texts at once
+    older: Tight packing
 
 cache_max_bytes
-    Model cache size
+    Space for downloaded models (bytes)
+    older: Model cache size
 
 certify_observation
     Certification observations
@@ -17,22 +19,27 @@ inline
     Direct requests
 
 inline.byte_budget
-    In-flight byte budget
+    RAM for requests in progress (bytes)
+    older: In-flight byte budget
 
 inline.deadline_ms
-    Request deadline (ms)
+    Time limit for a request (milliseconds)
+    older: Request deadline (ms)
 
 inline.estimated_execution_ms
-    Estimated run time (ms)
+    Expected run time (milliseconds)
+    older: Estimated run time (ms)
 
 inline.max_concurrent_workers
-    Concurrent workers
+    Models running at the same time
+    older: Concurrent workers
 
 inline.max_items
     Items per request
 
 inline.max_queue_ms
-    Queue wait limit (ms)
+    Longest expected wait (milliseconds)
+    older: Queue wait limit (ms)
 
 inline.max_tokens
     Tokens per request
@@ -41,28 +48,35 @@ jobs
     Background jobs
 
 jobs.bulk_quantum_tokens
-    Bulk scheduling quantum
+    Tokens per step of a job
+    older: Bulk scheduling quantum
 
 jobs.execution_ttl_ms
-    Run time limit (ms)
+    Time limit for a job (milliseconds)
+    older: Run time limit (ms)
 
 jobs.result_page_bytes
-    Result page size
+    Size of a page of results (bytes)
+    older: Result page size
 
 jobs.result_retention_ttl_ms
-    Result retention (ms)
+    Keep results for (milliseconds)
+    older: Result retention (ms)
 
 log
     Logging
 
 log.perf_interval_secs
-    Performance summary interval (s)
+    Time between performance summaries (seconds)
+    older: Performance summary interval (s)
 
 log.worker_forward_lines_per_sec
-    Worker log lines per second
+    Log lines per second from a process
+    older: Worker log lines per second
 
 microllm_max_tokens
-    Generation token limit
+    Longest generated text (tokens)
+    older: Generation token limit
 
 preload_models
     Startup models
@@ -95,7 +109,8 @@ preload_models.[].kernel_revision
     Kernel revision
 
 preload_models.[].max_tokens
-    Context limit
+    Longest text (tokens)
+    older: Context limit
 
 preload_models.[].minimum_cuda_driver_api
     Minimum CUDA driver
@@ -134,7 +149,15 @@ preload_models.[].tokenizer_path
     Tokenizer path
 
 preload_models.[].worker_bin
-    Worker executable
+    Program that runs the model
+    older: Worker executable
 
 preload_models.[].worker_runtime_dir
-    Worker runtime folder
+    Folder for the program's temporary files
+    older: Worker runtime folder
+
+speech
+    Speech to text
+
+speech.keep_loaded
+    Keep the speech model loaded

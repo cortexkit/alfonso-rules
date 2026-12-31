@@ -47,11 +47,12 @@ cache.hours.tz
     Time zone
 
 cache.keep_warm
-    Keep conversations ready between messages
+    Keep chats ready between messages
     - Automatic
     - Always
     - Scheduled hours
     - Off
+    older: Keep conversations ready between messages
 
 knowhow
     Skill search
@@ -75,7 +76,8 @@ knowhow.provider
     - Off
 
 knowhow.semantic_ranking
-    Use meaning-based search
+    Search by meaning in this project
+    older: Use meaning-based search
 
 notices
     Reminders
@@ -105,13 +107,16 @@ release_branches
     Release branches
 
 remote_exec
-    Remote builds for workers
+    Remote runs for workers
+    older: Remote builds for workers
 
 remote_exec.default_demand
-    Default server requirements
+    Default build server
+    older: Default server requirements
 
 remote_exec.enabled
-    Allow remote builds and tests
+    Allow remote runs
+    older: Allow remote builds and tests
 
 remote_tools
     Paired computers
@@ -126,7 +131,8 @@ session_retention.athena
     Reviews and spec campaigns (days)
 
 session_retention.masons
-    Coding workers (days)
+    Workers (days)
+    older: Coding workers (days)
 
 session_retention.sidekicks
     Sidekicks (days)
@@ -138,7 +144,8 @@ workers.build_jobs
     Local Rust compiler slots
 
 workers.compaction
-    Use Magic Context for coding workers
+    Use Magic Context for workers
+    older: Use Magic Context for coding workers
 
 workers.max_depth
     Delegation levels

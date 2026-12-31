@@ -25,8 +25,11 @@ approvals--card_check---choice-tap_and_check = Verify it’s you to approve
 # In OpenCode, update the AFT plugin automatically when a newer version is published. Not in the pages of settings; only a card shows it.
 auto_update = Automatic updates
 
-# Set how AFT keeps undo backups of the files that agents change.
-backup = Undo backups
+# Heading for the earlier versions of files that this part keeps on the computer, so that changes by a Fonso can be undone.
+backup = Undo and local history
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+backup---older = Undo backups
 
 # Save earlier versions of files so a Fonso can undo changes or restore a checkpoint. Turning this off stops new copies. It does not delete earlier ones. Changes made while it is off cannot be undone with AFT.
 backup--enabled = Local history
@@ -94,8 +97,11 @@ bash--long_running_reminder_interval_ms = Reminder interval (milliseconds)
 # In OpenCode 2, check a shell command that AFT cannot read against your permission rules by its text instead of always asking you. Not in the pages of settings; only a card shows it.
 bash--match_unreadable_text = Check unreadable commands by text
 
-# Limit the memory, in MiB, that each local shell command can use.
-bash--memory_limit_mib = Command memory limit (MiB)
+# How much of the computer’s RAM one shell command may use. It has nothing to do with what a Fonso remembers.
+bash--memory_limit_mib = RAM limit per command (MiB)
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+bash--memory_limit_mib---older = Command memory limit (MiB)
 
 # In Pi, add the PowerShell tool when Pi does not report which of its tools are on. Not in the pages of settings; only a card shows it.
 bash--powershell_tool = Pi PowerShell tool
@@ -130,14 +136,23 @@ bash--rewrite = Rewrite common commands
 # Choose which variables set in bash.env also go to commands on the remote build server.
 bash--runon_env = Variables sent to remote runs
 
-# Let subagents run shell commands in the background. Not in the pages of settings; only a card shows it.
-bash--subagent_background = Subagent background commands
+# Whether workers may let a shell command run on in the background while they do something else. Not in the pages of settings; only a card shows it.
+bash--subagent_background = Background commands for workers
 
-# Set the longest time, in milliseconds, that one wait on a background command can block the agent. Not in the pages of settings; only a card shows it.
-bash--watch_sync_max_ms = Maximum watch wait (milliseconds)
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+bash--subagent_background---older = Subagent background commands
 
-# Set the longest time, in milliseconds, that a subagent waits on one command before it gets control back.
-bash--worker_wait_max_ms = Maximum subagent wait (milliseconds)
+# An agent can wait for something that a background command writes. This is the longest time for one such wait; until then the agent can do nothing else. Not in the pages of settings; only a card shows it.
+bash--watch_sync_max_ms = Longest wait on a background command (milliseconds)
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+bash--watch_sync_max_ms---older = Maximum watch wait (milliseconds)
+
+# The longest time that a worker waits for one command. Then it can go on, and the command keeps running.
+bash--worker_wait_max_ms = Longest wait of a worker (milliseconds)
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+bash--worker_wait_max_ms---older = Maximum subagent wait (milliseconds)
 
 # Tune the connection between the agent plugin and AFT. Not in the pages of settings; only a card shows it.
 bridge = Plugin connection
@@ -253,19 +268,22 @@ github--shim = GitHub bots
 # Let agents post and edit comments on issues and pull requests, which also lets them read these.
 github--write = Post and edit comments
 
-# Settings that count only for one program in which agents run, such as OpenCode or Pi. Not in the pages of settings; only a card shows it.
-harnesses = Per-agent overrides
+# Heading for settings that count only in one app in which agents run, such as OpenCode or Pi. Not in the pages of settings; only a card shows it.
+harnesses = Overrides per app
 
-# Set how long AFT keeps index data for folders and checkouts that no session is using.
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+harnesses---older = Per-agent overrides
+
+# Set how long AFT keeps index data for folders and checkouts that no chat is using.
 idle = Idle cleanup
 
 # Delete a checkout’s index after it goes unused for this many hours; the next use builds it again. The default is one week.
 idle--checkout_hours = Idle checkout cleanup (hours)
 
-# Free a folder’s search indexes from memory after this many minutes without tool use.
+# Free a folder’s search indexes from RAM after this many minutes without tool use.
 idle--root_ttl_minutes = Idle folder cleanup (minutes)
 
-# Keep search indexes for folders that you choose, even when no session is open in them.
+# Keep search indexes for folders that you choose, even when no chat is open in them.
 index = Always-indexed folders
 
 # List the folders to keep indexed and the indexes to build for each folder.
@@ -283,8 +301,11 @@ indexes = Background indexes
 # Build an index of which functions call which, for the call graph tool and search.
 indexes--callgraph = Call graph index
 
-# Build an index that lets search find code by meaning; it can download a model and use CPU.
-indexes--semantic = Meaning search index
+# Whether this part prepares an index with which a search finds code by what it means, not only by its letters.
+indexes--semantic = Index for search by meaning
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+indexes--semantic---older = Meaning search index
 
 # Build a text index that makes grep, glob and search faster; when off, they scan the folder.
 indexes--trigram = Text index
@@ -355,7 +376,7 @@ lsp--grace_days = Minimum release age (days)
 # Stop a language server after its repository goes this many minutes without AFT tool use.
 lsp--idle_minutes = Idle shutdown (minutes)
 
-# Stop language servers that sit idle, to free memory.
+# Stop language servers that sit idle, to free RAM.
 lsp--idle_shutdown = Shut down idle servers
 
 # Set the most language servers that can run at once; AFT stops the least recently used one first.
@@ -376,19 +397,49 @@ lsp--python---choice-auto = Automatic
 # Add language servers of your own, each under a name you choose.
 lsp--servers = Custom language servers
 
+# What the program of a language server gets behind its name when it starts, as in a command.
+lsp--servers--any--args = Arguments
+
+# The program that a language server is, by its name or its path.
+lsp--servers--any--binary = Command
+
+# Switches one language server off without deleting its settings.
+lsp--servers--any--disabled = Disabled
+
+# Environment variables that a language server gets when it starts.
+lsp--servers--any--env = Environment variables
+
+# A language server is for the files with these endings, such as .tf.
+lsp--servers--any--extensions = File extensions
+
+# What a language server is told at its start, as JSON.
+lsp--servers--any--initialization_options = Startup options
+
+# The names of files that lie in the topmost folder of a project. By them a language server knows where the project begins.
+lsp--servers--any--root_markers = Files that mark the project folder
+
+# The name before Agent Foundational Toolkit 0.87.0. Remove it when nobody has an older version any more.
+lsp--servers--any--root_markers---older = Project root markers
+
 # Pin language servers to exact versions.
 lsp--versions = Pinned versions
 
-# Set the most rust-analyzer processes that subagent sessions can run at once.
-lsp--worker_rust_analyzers = Maximum worker rust-analyzers
+# How many copies of rust-analyzer all workers together may have running. It’s the name of a program that checks code and needs much RAM.
+lsp--worker_rust_analyzers = Most rust-analyzers for workers
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+lsp--worker_rust_analyzers---older = Maximum worker rust-analyzers
 
 # How much of the computer’s RAM this part uses: less with slower builds, or a balance. It isn’t what a Fonso remembers.
-memory = Memory profile
+memory = RAM use
 
-# A choice of “Memory profile”.
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+memory---older = Memory profile
+
+# A choice of “RAM use”.
 memory---choice-lean = Lean
 
-# A choice of “Memory profile”.
+# A choice of “RAM use”.
 memory---choice-balanced = Balanced
 
 # Settings that apply only to the Pi and OMP agent apps. Not in the pages of settings; only a card shows it.
@@ -403,8 +454,11 @@ pi--tool_presentation = OMP tool placement
 # Run commands on a remote build server when an agent asks for it.
 remote_exec = Remote runs
 
-# Which machine a remote run uses if the agent names none, for example one with Linux. The machine is what the English calls “runner”.
-remote_exec--default_demand = Default runner
+# The build server that a remote run goes to when the agent names none, for example one with Linux.
+remote_exec--default_demand = Default build server
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+remote_exec--default_demand---older = Default runner
 
 # Let agents run commands on a Linux, Windows or macOS build server.
 remote_exec--enabled = Allow remote runs
@@ -422,73 +476,97 @@ sandbox = Command sandbox
 sandbox--close_cortexkit_data = Keep file tools out of the CortexKit data folder
 
 # Whether a Fonso needs the person’s yes to run a command outside of the sandbox. The sandbox is what keeps commands away from the rest of the computer.
-sandbox--escape = Sandbox escape
+sandbox--escape = Commands outside the sandbox
 
-# A choice of “Sandbox escape”.
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+sandbox--escape---older = Sandbox escape
+
+# A choice of “Commands outside the sandbox”.
 sandbox--escape---choice-allow = Allow
 
-# A choice of “Sandbox escape”.
+# A choice of “Commands outside the sandbox”.
 sandbox--escape---choice-ask = Ask me
 
-# Beside the safety levels balanced, careful and locked: what the level means for “Sandbox escape”.
+# Beside the safety levels balanced, careful and locked: what the level means for “Commands outside the sandbox”.
 sandbox--escape---safety-balanced = A command that leaves the sandbox asks you
 
-# Beside the safety level open: what the level means for “Sandbox escape”.
+# Beside the safety level open: what the level means for “Commands outside the sandbox”.
 sandbox--escape---safety-open = Commands leave the sandbox without asking
 
-# Choose the sandbox level for each kind of session.
+# Choose one sandbox level for Fonsos and one for workers.
 sandbox--profile = Sandbox levels
 
-# Choose how strictly AFT limits a main agent’s shell commands.
-sandbox--profile--head = Main agent sandbox level
+# How strictly the shell commands of Fonsos themselves are held back. Their workers have a level of their own.
+sandbox--profile--head = Sandbox level for Fonsos
 
-# A choice of “Main agent sandbox level”.
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+sandbox--profile--head---older = Main agent sandbox level
+
+# A choice of “Sandbox level for Fonsos”.
 sandbox--profile--head---choice-off = Off
 
-# A choice of “Main agent sandbox level”.
+# A choice of “Sandbox level for Fonsos”.
 sandbox--profile--head---choice-credentials = Credentials only
 
-# A choice of “Main agent sandbox level”.
+# A choice of “Sandbox level for Fonsos”.
 sandbox--profile--head---choice-standard = Standard
 
-# A choice of “Main agent sandbox level”.
+# A choice of “Sandbox level for Fonsos”.
 sandbox--profile--head---choice-strict = Strict
 
-# Beside the safety levels balanced and careful: what the level means for “Main agent sandbox level”.
-sandbox--profile--head---safety-balanced = Main agents’ commands can’t read passwords or keys
+# Beside the safety levels balanced and careful: what the level means for “Sandbox level for Fonsos”.
+sandbox--profile--head---safety-balanced = Fonsos’ commands can’t read passwords or keys
 
-# Beside the safety level locked: what the level means for “Main agent sandbox level”.
-sandbox--profile--head---safety-locked = Main agents’ commands write only in the project and other allowed locations
+# These words stood here until AFT 0.86. Remove them when nobody has that version any more.
+sandbox--profile--head---safety-balanced---older = Main agents’ commands can’t read passwords or keys
 
-# Beside the safety level open: what the level means for “Main agent sandbox level”.
-sandbox--profile--head---safety-open = Main agents’ commands run without a sandbox
+# Beside the safety level locked: what the level means for “Sandbox level for Fonsos”.
+sandbox--profile--head---safety-locked = Fonsos’ commands write only in the project and other allowed locations
 
-# Choose how strictly AFT limits shell commands in worker sessions.
-sandbox--profile--worker = Worker sandbox level
+# These words stood here until AFT 0.86. Remove them when nobody has that version any more.
+sandbox--profile--head---safety-locked---older = Main agents’ commands write only in the project and other allowed locations
 
-# A choice of “Worker sandbox level”.
+# Beside the safety level open: what the level means for “Sandbox level for Fonsos”.
+sandbox--profile--head---safety-open = Fonsos’ commands run without a sandbox
+
+# These words stood here until AFT 0.86. Remove them when nobody has that version any more.
+sandbox--profile--head---safety-open---older = Main agents’ commands run without a sandbox
+
+# How strictly the shell commands of workers are held back. Fonsos have a level of their own.
+sandbox--profile--worker = Sandbox level for workers
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+sandbox--profile--worker---older = Worker sandbox level
+
+# A choice of “Sandbox level for workers”.
 sandbox--profile--worker---choice-off = Off
 
-# A choice of “Worker sandbox level”.
+# A choice of “Sandbox level for workers”.
 sandbox--profile--worker---choice-credentials = Credentials only
 
-# A choice of “Worker sandbox level”.
+# A choice of “Sandbox level for workers”.
 sandbox--profile--worker---choice-standard = Standard
 
-# A choice of “Worker sandbox level”.
+# A choice of “Sandbox level for workers”.
 sandbox--profile--worker---choice-strict = Strict
 
-# Beside the safety levels balanced and careful: what the level means for “Worker sandbox level”.
+# Beside the safety levels balanced and careful: what the level means for “Sandbox level for workers”.
 sandbox--profile--worker---safety-balanced = Workers’ commands also can’t touch CortexKit’s data or start-up files
 
-# Beside the safety level locked: what the level means for “Worker sandbox level”.
+# Beside the safety level locked: what the level means for “Sandbox level for workers”.
 sandbox--profile--worker---safety-locked = Workers’ commands write only in the project and other allowed locations
 
-# Beside the safety level open: what the level means for “Worker sandbox level”.
+# Beside the safety level open: what the level means for “Sandbox level for workers”.
 sandbox--profile--worker---safety-open = Workers’ commands can’t read passwords or keys
 
 # These programs use your logins or work outside the sandbox. When a Fonso’s command starts one, you’re asked. Add your own programs, or let one run inside the sandbox without a question.
 sandbox--programs = Programs that ask before they start
+
+# A choice for one program in “Programs that ask before they start”. The person is asked each time when a Fonso’s command starts it.
+sandbox--programs--any---choice-ask = Ask me
+
+# A choice for one program in “Programs that ask before they start”. It starts without a question and stays inside the sandbox.
+sandbox--programs--any---choice-inside = Run inside the sandbox
 
 # A protection: more paths that agents may not read.
 sandbox--read_deny = Extra blocked paths
@@ -535,8 +613,11 @@ search--rerank--backend---choice-synapse = { -local-ai-engine }
 # Set the base address of the remote reranking server.
 search--rerank--endpoint = Server address
 
-# Choose the reranking model; a remote server needs one, and Local AI Engine uses its default when none is set.
-search--rerank--model = Model
+# The AI model that puts the best results of a search into a better order.
+search--rerank--model = Ranking model
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+search--rerank--model---older = Model
 
 # Keep the original result order when reranking takes longer than this many milliseconds.
 search--rerank--timeout_ms = Reranking time limit (milliseconds)
@@ -553,13 +634,16 @@ secrets--local = Sign-in cards
 # A protection. When a command needs the password for sudo, the SSH key or the Git login, a card asks the person. The Fonso never sees the password. “Your sign-ins” are those of the person.
 secrets--local--enabled = Ask before a Fonso’s command uses your sign-ins
 
-# Choose the service that powers meaning search, and how AFT connects to it.
-semantic = Meaning search
+# Heading for the search that finds something by what it means, and for the service that it needs.
+semantic = Search by meaning
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+semantic---older = Meaning search
 
 # Name the CortexKit vault credential for the embedding provider using a {vault:<credential id>} reference.
 semantic--api_key = API key credential
 
-# Choose the embedding provider for meaning search.
+# Choose the embedding provider for search by meaning.
 semantic--backend = Provider
 
 # A choice of “Provider”.
@@ -586,8 +670,11 @@ semantic--max_files = Maximum files
 # Set the most tokens a remote embedding provider gets per item; a change rebuilds the index.
 semantic--max_input_tokens = Maximum input size (tokens)
 
-# Choose the embedding model; Local AI Engine uses its default model when none is set.
-semantic--model = Model
+# The AI model that turns texts into numbers, so that they can be compared by what they mean. Experts call these numbers “embeddings”.
+semantic--model = Embedding model
+
+# The name until AFT 0.86. Remove it when nobody has that version any more.
+semantic--model---older = Model
 
 # Choose the instruction that AFT sends to the embedding model with each search query.
 semantic--query_instruction = Search instruction
@@ -630,6 +717,9 @@ storage = Storage
 
 # Choose where AFT keeps its disk caches.
 storage--cache_dir = Cache folder
+
+# Where AFT keeps its caches when the person has chosen a folder of their own.
+storage--cache_dir--path = Folder
 
 # Choose how the agent plugin connects to AFT. Not in the pages of settings; only a card shows it.
 subc = Daemon connection

@@ -1,2 +1,50 @@
 servers
     Sunucular | Servers
+
+servers.*
+    Sunucu | Server
+
+servers.*.access
+    Erişim | Access
+
+servers.*.args
+    Argümanlar | Arguments
+
+servers.*.cache_tools_list
+    Araç listesinin önbelleğe alınması | Cache tool list
+
+servers.*.command
+    Program
+
+servers.*.cwd
+    Çalışma klasörü | Working folder
+
+servers.*.deadline_ms
+    İstekler için süre sınırı (milisaniye) | Time limit for a request (milliseconds)
+    older: İstekler için süre sınırı (milisaniye) | Request deadline (ms)
+
+servers.*.disabled
+    Devre dışı | Disabled
+
+servers.*.env
+    Ortam değişkenleri | Environment
+
+servers.*.env.*
+    Değişken | Variable
+
+servers.*.env.*.credential_ref
+    Kasadaki kimlik bilgisi | Vault credential
+
+servers.*.env.*.value
+    Değer | Value
+
+servers.*.folders
+    Yazma izni olan klasörler | Folders it may write to
+    older: Yazma izni olan klasörler | Folders
+
+servers.*.frame_ceiling_bytes
+    Bir yanıtın en büyük boyutu (bayt) | Largest reply (bytes)
+
+servers.*.idle_ttl_ms
+    Boştayken durdurulma süresi (milisaniye) | Stop when idle for (milliseconds)
+    older: Boştayken durdurulma süresi (milisaniye) | Idle stop (ms)

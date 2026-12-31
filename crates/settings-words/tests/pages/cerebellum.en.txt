@@ -18,7 +18,8 @@ browser.browser_exit_observation_deadline_ms
     Browser exit check time limit
 
 browser.browser_idle_timeout_minutes
-    Close an unused browser after
+    Close an unused browser after (minutes)
+    older: Close an unused browser after
 
 browser.browser_idle_timeout_ms
     Close an unused browser after (milliseconds)
@@ -33,9 +34,10 @@ browser.launch_handshake_deadline_ms
     Browser start time limit
 
 browser.mode
-    Fonso browser
+    Own browser for each Fonso
     - Automatic
     - Off
+    older: Fonso browser
 
 browser.navigation_settle_deadline_ms
     Page load time limit
@@ -66,9 +68,10 @@ computer_use.permission_notices
     Tell you when your Mac asks for a permission
 
 computer_use.takeover_approval
-    Takeover approval
+    Approval for using your mouse
     balanced, careful, open: One approval allows use of your mouse in an app for 30 minutes
     locked: Each use of your mouse asks you
+    older: Takeover approval
 
 health
     Health checks

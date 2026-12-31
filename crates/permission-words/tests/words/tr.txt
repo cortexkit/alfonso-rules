@@ -1007,7 +1007,7 @@ Confirm several permissions on a phone
   [As written] Sending email to the press list
   Alfonso uygulamasının bu sürümü bunu onaylayamıyor. Bir bilgisayarda onaylayın.
   Parmak iziyle onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Allow again on some computers
   Cedar yeniden izin isteyebilsin mi?
@@ -1021,7 +1021,7 @@ Allow again on some computers
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Allow again while another computer does not answer
   Buna yeniden izin verilsin mi?
@@ -1036,7 +1036,7 @@ Allow again while another computer does not answer
   studio · b34 bilgisayarı yanıt vermiyor
   Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Allow again for an unnamed Fonso while another computer does not answer
   Buna yeniden izin verilsin mi?
@@ -1051,7 +1051,7 @@ Allow again for an unnamed Fonso while another computer does not answer
   studio · b34 bilgisayarı yanıt vermiyor
   Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Allow again while another computer is still starting
   Buna yeniden izin verilsin mi?
@@ -1066,7 +1066,7 @@ Allow again while another computer is still starting
   studio · b34 hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
   Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Allow again while another computer is still starting, for long
   Buna yeniden izin verilsin mi?
@@ -1081,7 +1081,7 @@ Allow again while another computer is still starting, for long
   studio · b34 henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
   Orada bunun için daha eski bir izin varsa Cedar onu sormadan kullanabilir.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · Icon
   Bu izin onaylansın mı?
@@ -1092,7 +1092,7 @@ Signed change · Confirm · Icon
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · Icon
   Cedar yeniden izin isteyebilsin mi?
@@ -1106,7 +1106,7 @@ Signed change · AllowAgain · Icon
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · FaceId
   Bu izin onaylansın mı?
@@ -1117,7 +1117,7 @@ Signed change · Confirm · FaceId
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Face ID ile onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · FaceId
   Cedar yeniden izin isteyebilsin mi?
@@ -1131,7 +1131,7 @@ Signed change · AllowAgain · FaceId
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Face ID ile yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · TouchId
   Bu izin onaylansın mı?
@@ -1142,7 +1142,7 @@ Signed change · Confirm · TouchId
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Touch ID ile onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · TouchId
   Cedar yeniden izin isteyebilsin mi?
@@ -1156,7 +1156,7 @@ Signed change · AllowAgain · TouchId
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Touch ID ile yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · WindowsHello
   Bu izin onaylansın mı?
@@ -1167,7 +1167,7 @@ Signed change · Confirm · WindowsHello
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Windows Hello ile onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · WindowsHello
   Cedar yeniden izin isteyebilsin mi?
@@ -1181,7 +1181,7 @@ Signed change · AllowAgain · WindowsHello
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Windows Hello ile yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · Password
   Bu izin onaylansın mı?
@@ -1192,7 +1192,7 @@ Signed change · Confirm · Password
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Parolayla onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · Password
   Cedar yeniden izin isteyebilsin mi?
@@ -1206,7 +1206,7 @@ Signed change · AllowAgain · Password
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Parolayla yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · ScreenLock
   Bu izin onaylansın mı?
@@ -1217,7 +1217,7 @@ Signed change · Confirm · ScreenLock
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Ekran kilidiyle onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · ScreenLock
   Cedar yeniden izin isteyebilsin mi?
@@ -1231,7 +1231,7 @@ Signed change · AllowAgain · ScreenLock
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Ekran kilidiyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · Face
   Bu izin onaylansın mı?
@@ -1242,7 +1242,7 @@ Signed change · Confirm · Face
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Yüz tanımayla onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · Face
   Cedar yeniden izin isteyebilsin mi?
@@ -1256,7 +1256,7 @@ Signed change · AllowAgain · Face
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Yüz tanımayla yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · Fingerprint
   Bu izin onaylansın mı?
@@ -1267,7 +1267,7 @@ Signed change · Confirm · Fingerprint
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Parmak iziyle onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · Fingerprint
   Cedar yeniden izin isteyebilsin mi?
@@ -1281,7 +1281,7 @@ Signed change · AllowAgain · Fingerprint
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Signed change · Confirm · ThenVerify
   Bu izin onaylansın mı?
@@ -1292,7 +1292,7 @@ Signed change · Confirm · ThenVerify
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
   Kimlik doğrulamasıyla onayla
-  Onaylamak için aşağı kaydırın
+  Onaylamak için aşağı kaydır
 
 Signed change · AllowAgain · ThenVerify
   Cedar yeniden izin isteyebilsin mi?
@@ -1306,7 +1306,7 @@ Signed change · AllowAgain · ThenVerify
   Cedar bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Kimlik doğrulamasıyla yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Checking the person
   Cedar yeniden izin isteyebilsin mi?
@@ -1334,7 +1334,7 @@ Identity not verified
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Hiçbir şey değiştirilmedi. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Could not sign
   Cedar yeniden izin isteyebilsin mi?
@@ -1349,7 +1349,7 @@ Could not sign
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu telefon imzalayamadığı için hiçbir şey değişmedi. Tekrar deneyin.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Clock needs attention
   Cedar yeniden izin isteyebilsin mi?
@@ -1364,7 +1364,7 @@ Clock needs attention
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu telefonun tarih ve saatini kontrol edin.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Time to answer has passed
   Cedar yeniden izin isteyebilsin mi?
@@ -1379,7 +1379,7 @@ Time to answer has passed
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Permission expired
   Cedar yeniden izin isteyebilsin mi?
@@ -1394,7 +1394,7 @@ Permission expired
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu iznin süresi doldu.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Time to deliver passed
   Cedar yeniden izin isteyebilsin mi?
@@ -1409,7 +1409,7 @@ Time to deliver passed
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Onayın bilgisayara ulaşması için tanınan süre geçti.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 Nothing was answered
   Cedar yeniden izin isteyebilsin mi?
@@ -1424,7 +1424,7 @@ Nothing was answered
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   İstek cevaplanmadı. Yeniden deneyin.
   Parmak iziyle yeniden izin ver
-  Yeniden izin vermek için sona kadar kaydırın
+  Yeniden izin vermek için sona kadar kaydır
 
 This device isn't accepted
   Cedar yeniden izin isteyebilsin mi?

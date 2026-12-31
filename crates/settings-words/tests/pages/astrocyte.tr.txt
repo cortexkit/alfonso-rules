@@ -13,6 +13,15 @@ spend_limits
 spend_limits.alfonso
     Fonsoya özel sınırlar | Fonso overrides
 
+spend_limits.alfonso.*
+    Dönem başına sınırlar | Limits by period
+
+spend_limits.alfonso.*.day_usd
+    Günlük sınır (ABD doları) | Daily limit
+
+spend_limits.alfonso.*.month_usd
+    Aylık sınır (ABD doları) | Monthly limit
+
 spend_limits.alfonso_default
     Fonsolar için varsayılan sınırlar | Default Fonso limits
 
@@ -42,8 +51,26 @@ spend_limits.overall.month_usd
 spend_limits.project
     Proje sınırları | Project limits
 
+spend_limits.project.*
+    Dönem başına sınırlar | Limits by period
+
+spend_limits.project.*.day_usd
+    Günlük sınır (ABD doları) | Daily limit
+
+spend_limits.project.*.month_usd
+    Aylık sınır (ABD doları) | Monthly limit
+
 spend_limits.sign_in
     Oturum sınırları | Sign-in limits
+
+spend_limits.sign_in.*
+    Dönem başına sınırlar | Limits by period
+
+spend_limits.sign_in.*.day_usd
+    Günlük sınır (ABD doları) | Daily limit
+
+spend_limits.sign_in.*.month_usd
+    Aylık sınır (ABD doları) | Monthly limit
 
 spend_limits.time_zone
     Harcama sınırlarının saat dilimi | Spend limit time zone

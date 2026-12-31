@@ -1,0 +1,34 @@
+[package]
+name = "add-computer-page"
+description = "The page on which a person adds a new computer by its code: which page stands there, its words, and what the app does next"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Only how the system checks the person.
+approval-words = { path = "../approval-words" }
+# For the look of a time.
+chat-words.workspace = true
+# Only the calendar. The moment and the time zone come from the app.
+chrono.workspace = true
+# For a sign that nobody can see in a name that somebody else wrote.
+phone-approval.workspace = true
+sentences.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+# So that no code stays behind in memory. The crates for signatures in this workspace bring it along already.
+zeroize = "1"
+
+[build-dependencies]
+sentences-build.workspace = true
+
+# One test program, so that a change in the library links once and not once for each topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

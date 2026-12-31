@@ -10,8 +10,11 @@ allow_named_ignored_files = Named Git-ignored files
 # A protection: a job can’t simply be cancelled from another copy of the project than the one that it was started from.
 cancel_other_checkout_requires_force = Check the checkout before cancelling a job
 
-# The longest timeout, in seconds, a direct run can request. Runs with a longer timeout are refused before uploading files.
-direct_exec_max_timeout_secs = Longest direct-run timeout (seconds)
+# A program can start a job directly and say how long it may take at most. It can’t ask for more than this.
+direct_exec_max_timeout_secs = Longest time limit for a direct run (seconds)
+
+# The name until Remote Builds 0.1.2. Remove it when nobody has that version any more.
+direct_exec_max_timeout_secs---older = Longest direct-run timeout (seconds)
 
 # When internet access is allowed, give it to Linux jobs even when they do not request it. Turn this off to require an explicit request.
 linux_jobs_online_by_default = Linux jobs online by default
@@ -22,8 +25,11 @@ linux_jobs_online_by_default---safety-balanced = Linux build jobs can reach the 
 # Beside the safety levels careful and locked: what the level means for “Linux jobs online by default”.
 linux_jobs_online_by_default---safety-careful = Linux build jobs reach the internet only when they ask
 
-# Let jobs ask for a memory size. Linux sizes use whole GiB. macOS and Windows jobs reserve the smallest VM that fits the request.
-memory_sizes = Job memory sizes
+# Whether a job may say how much RAM it needs. Otherwise each job gets the usual amount.
+memory_sizes = Let jobs choose their RAM size
+
+# The name until Remote Builds 0.1.2. Remove it when nobody has that version any more.
+memory_sizes---older = Job memory sizes
 
 # Allow Linux jobs to connect to the internet. Turn this off to block access even when a job requests it. A job with access can send anything it can read to the internet.
 network_routing = Internet access for Linux jobs

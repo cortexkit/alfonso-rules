@@ -151,21 +151,28 @@ fn a_known_setting_is_said_in_turkish() {
         ),
         all(["Depolama: Kaydedilen sohbetleri şifrele", "Kapalı", "Açık"])
     );
-    // An earlier id of the same part.
-    assert_eq!(
-        turkish(
-            "prefrontal-core",
-            "/cache/keep_warm",
+    // An earlier id of the same part, and the name of the setting before and after an update of the part.
+    for (english, own) in [
+        (
             "Keep conversations ready between messages",
-            "Automatic",
-            "Scheduled hours"
-        ),
-        all([
             "Sohbetleri mesajlar arasında hazır tut",
-            "Otomatik",
-            "Belirlenen saatlerde"
-        ])
-    );
+        ),
+        (
+            "Keep chats ready between messages",
+            "Sohbetlerin mesajlar arasında hazır tutulması",
+        ),
+    ] {
+        assert_eq!(
+            turkish(
+                "prefrontal-core",
+                "/cache/keep_warm",
+                english,
+                "Automatic",
+                "Scheduled hours"
+            ),
+            all([own, "Otomatik", "Belirlenen saatlerde"])
+        );
+    }
 }
 
 /// Half a translated title says less than an English one.
@@ -182,6 +189,7 @@ fn a_title_that_is_only_half_known_stays_english() {
         ": Provider",
         // Both are known, but this one stands above other settings.
         "Meaning search: Provider",
+        "Search by meaning: Provider",
         // Another English than the published one means something else.
         "The provider",
     ] {

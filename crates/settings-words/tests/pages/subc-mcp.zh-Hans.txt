@@ -1,6 +1,72 @@
 harness
     各应用的单独设置 | App overlays
 
+harness.*
+    应用 | App
+
+harness.*.prompts
+    提示词 | Prompts
+
+harness.*.prompts.default_enabled
+    默认显示提示词 | Show prompts by default
+
+harness.*.prompts.overrides
+    各提示词的单独设置 | Prompt overrides
+
+harness.*.prompts.overrides.*
+    提示词 | Prompt
+
+harness.*.prompts.overrides.*.enabled
+    显示 | Show
+
+harness.*.providers
+    提供商 | Providers
+
+harness.*.providers.*
+    提供商 | Provider
+
+harness.*.providers.*.enabled
+    已启用 | Enabled
+
+harness.*.providers.*.namespace
+    工具名称前缀 | Tool name prefix
+
+harness.*.providers.*.tools
+    工具 | Tools
+
+harness.*.providers.*.tools.default_enabled
+    默认提供工具 | Expose tools by default
+
+harness.*.providers.*.tools.overrides
+    各工具的单独设置 | Tool overrides
+
+harness.*.providers.*.tools.overrides.*
+    工具 | Tool
+
+harness.*.providers.*.tools.overrides.*.description
+    说明 | Description
+
+harness.*.providers.*.tools.overrides.*.enabled
+    提供给应用 | Offer to apps
+    older: 提供 | Expose
+
+harness.*.providers.*.tools.overrides.*.mode
+    使用时的处理方式 | What happens when it is used
+    older: 工具调用的处理方式 | Call handling
+
+harness.*.providers.*.tools.overrides.*.upfront
+    无需搜索即可显示 | Show before search
+
+harness.*.refresh
+    更改何时生效 | When changes apply
+
+harness.*.replace_groups
+    由 CortexKit 替换的应用工具 | App tools that CortexKit replaces
+    older: 要替换的工具组 | Groups to replace
+
+harness.*.surface_mode
+    工具的提供方式 | Tool exposure
+
 prompts
     提示词 | Prompts
 
@@ -10,8 +76,49 @@ prompts.default_enabled
 prompts.overrides
     各提示词的单独设置 | Prompt overrides
 
+prompts.overrides.*
+    提示词 | Prompt
+
+prompts.overrides.*.enabled
+    显示 | Show
+
 providers
     提供商 | Providers
+
+providers.*
+    提供商 | Provider
+
+providers.*.enabled
+    已启用 | Enabled
+
+providers.*.namespace
+    工具名称前缀 | Tool name prefix
+
+providers.*.tools
+    工具 | Tools
+
+providers.*.tools.default_enabled
+    默认提供工具 | Expose tools by default
+
+providers.*.tools.overrides
+    各工具的单独设置 | Tool overrides
+
+providers.*.tools.overrides.*
+    工具 | Tool
+
+providers.*.tools.overrides.*.description
+    说明 | Description
+
+providers.*.tools.overrides.*.enabled
+    提供给应用 | Offer to apps
+    older: 提供 | Expose
+
+providers.*.tools.overrides.*.mode
+    使用时的处理方式 | What happens when it is used
+    older: 工具调用的处理方式 | Call handling
+
+providers.*.tools.overrides.*.upfront
+    无需搜索即可显示 | Show before search
 
 refresh
     更改何时生效 | When changes apply

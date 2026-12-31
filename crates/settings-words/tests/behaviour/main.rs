@@ -3,13 +3,18 @@
 mod complete;
 mod guard;
 mod newer;
+mod older;
 mod pages;
+mod refused;
+mod shared;
 mod turkish;
 
 use sentences::{Language, Sentence, text};
 use serde_json::Value;
 
 const PUBLISHED: &str = include_str!("../../fixtures/settings-texts.json");
+/// What older versions of the parts still send, where the newest one says something else.
+const OLDER: &str = include_str!("../../fixtures/older-texts.json");
 
 /// What an app asks for.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
@@ -30,6 +35,7 @@ struct Text {
     /// The value of a choice, or the safety level.
     of: String,
     english: String,
+    is_older: bool,
 }
 
 impl Text {
@@ -64,6 +70,7 @@ fn published(json: &str) -> Vec<Text> {
                     path: path.as_str().unwrap_or_default().to_owned(),
                     of: of.as_str().unwrap_or_default().to_owned(),
                     english: english.to_owned(),
+                    is_older: false,
                 });
             }
         };
@@ -90,9 +97,31 @@ fn entries(list: &Value) -> &[Value] {
     list.as_array().map_or(&[], Vec::as_slice)
 }
 
-/// Everything that needs a sentence in every language. Descriptions may follow later.
+/// Everything that needs a sentence in every language, first the newest texts and then the older ones. Descriptions may follow later.
 fn needed() -> Vec<Text> {
     let mut all = published(PUBLISHED);
+    let older = published(OLDER).into_iter();
+    all.extend(older.map(|one| Text {
+        is_older: true,
+        ..one
+    }));
     all.retain(|one| one.kind != Kind::Description);
     all
+}
+
+/// The path of the setting that this text only repeats for a name that a person chose, if there is one. Then both have one sentence. This is
+/// found here without the code that the crate's build has for it.
+fn repeats(one: &Text, all: &[Text]) -> Option<String> {
+    let mut rest = one.path.as_str();
+    while let Some((_, behind)) = rest.split_once("*.") {
+        rest = behind;
+        let is_there = all.iter().any(|other| {
+            (&other.part, other.kind, &*other.path, &other.english)
+                == (&one.part, one.kind, rest, &one.english)
+        });
+        if is_there {
+            return Some(rest.to_owned());
+        }
+    }
+    None
 }

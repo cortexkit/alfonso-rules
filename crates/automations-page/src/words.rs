@@ -4,8 +4,8 @@
 //! knows when it failed and what the computer said.
 
 use chat_words::{Month, digits, times};
-use chrono::{Datelike as _, NaiveDate, TimeZone, Timelike as _};
-use sentences::{Filling, Language, Millis, Sentence};
+use chrono::{Datelike as _, NaiveDate, TimeZone};
+use sentences::{Filling, Language, Piece, Sentence, TimeForm};
 
 use crate::{Day, Need, When, days};
 
@@ -46,7 +46,7 @@ pub fn several(language: Language, need: Need, count: u64, of: Option<u64>) -> S
 
 /// The line of [`KindSays::Next`](crate::KindSays::Next): “Next: today at 18:00”, “Next: tomorrow at 18:00”, “Next: 4 Jan at 18:00”.
 pub fn next<Zone: TimeZone>(language: Language, when: When, zone: &Zone) -> Sentence {
-    let time = Filling::words(clock(language, when.at, zone));
+    let time = Filling::clock(when.at);
     match when.day {
         Day::Today => w::next_today(language, time),
         Day::Tomorrow => w::next_tomorrow(language, time),
@@ -60,15 +60,15 @@ pub fn next<Zone: TimeZone>(language: Language, when: When, zone: &Zone) -> Sent
 /// later one.
 pub fn moment<Zone: TimeZone>(language: Language, when: When, zone: &Zone) -> Sentence {
     match when.day {
-        Day::Today | Day::Tomorrow => clock(language, when.at, zone),
+        Day::Today | Day::Tomorrow => Sentence {
+            language,
+            pieces: vec![Piece::Time {
+                at: when.at,
+                form: TimeForm::Clock,
+            }],
+        },
         Day::Earlier | Day::Later | Day::OtherYear => date(language, when, zone),
     }
-}
-
-fn clock<Zone: TimeZone>(language: Language, at: Millis, zone: &Zone) -> Sentence {
-    let time = days::time_of(at, zone);
-    let two = |number: u32| digits(format_args!("{number:02}"));
-    times::clock_minute(language, two(time.hour()), two(time.minute()))
 }
 
 fn date<Zone: TimeZone>(language: Language, when: When, zone: &Zone) -> Sentence {

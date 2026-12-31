@@ -28,6 +28,23 @@ cache
 cache.provider_ttl
     Cache-Dauer je Anbieter | Cache lifetime by provider
 
+cache.provider_ttl.*
+    Anbieter | Provider
+
+cache.provider_ttl.*.ephemeral
+    Dauer des Kurzzeit-Caches | Short cache lifetime
+
+cache.provider_ttl.*.kind
+    Was verwendet wird | What to use
+    older: Auswahl | Choice
+
+cache.provider_ttl.*.primary
+    Dauer des Haupt-Caches | Main cache lifetime
+
+cache.provider_ttl.*.retention
+    Gewünschte Aufbewahrungsdauer | How long the provider should keep it
+    older: Gewünschte Aufbewahrungsdauer | Provider retention preference
+
 chatgpt_force_https
     ChatGPT-Anfragen über HTTPS senden (Fehlersuche) | Send ChatGPT requests over HTTPS (troubleshooting)
 
@@ -37,8 +54,25 @@ context_management
 context_management.default
     Standard für alle Projekte | Default for every project
 
+context_management.default.kind
+    Was verwendet wird | What to use
+    older: Auswahl | Choice
+
+context_management.default.provider
+    Modul | Module
+
 context_management.projects
     Abweichungen einzelner Projekte | Project overrides
+
+context_management.projects.*
+    Projekt | Project
+
+context_management.projects.*.kind
+    Was verwendet wird | What to use
+    older: Auswahl | Choice
+
+context_management.projects.*.provider
+    Modul | Module
 
 harness_switch
     Kompatibilität der Chat-Übertragung | Chat transfer compatibility
@@ -57,6 +91,12 @@ private_content_providers
 
 providers
     Eigene Adressen für Anbieter | Provider address overrides
+
+providers.*
+    Anbieter | Provider
+
+providers.*.base_url
+    Adresse des Anbieters | Provider address
 
 session_storage
     Speicherung von Chats | Chat storage

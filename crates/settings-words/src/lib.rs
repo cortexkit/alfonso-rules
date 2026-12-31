@@ -3,8 +3,14 @@
 //!
 //! Every part of CortexKit publishes these texts in English, and an app gets them from the computer. A computer can be older or newer than the app,
 //! and a part may say something else after an update. So each function here takes the English that came, and answers only if it's letter for letter
-//! the published one. For anything else it's `None`, and **then the app shows the English**: a translation of what the setting meant before would be
+//! a published one. For anything else it's `None`, and **then the app shows the English**: a translation of what the setting meant before would be
 //! worse. In English the answer is the text itself.
+//!
+//! When a part gives a setting another name, both are published for a while: computers get their updates on different days. Then each of the two has
+//! its own translation, and it doesn't matter which one comes.
+//!
+//! Many settings can be set again below a name that the person chooses, such as an app, a provider or a project. These have a `*` in the path
+//! where that name stands. An app gets the path from [`path_at`] and then asks as for any other setting.
 //!
 //! ```
 //! use sentences::{Language, text};
@@ -13,6 +19,12 @@
 //! let said = settings_words::title(Language::German, "daemon", path, "Ask before restarting or stopping modules");
 //! assert_eq!(text(&said.unwrap()), "Vor Neustart oder Stopp von Modulen fragen");
 //! assert_eq!(settings_words::title(Language::German, "daemon", path, "Ask before stopping modules"), None);
+//!
+//! // The same setting, as an older and as a newer version of the part call it.
+//! for (english, german) in [("Memory profile", "Speicherprofil"), ("RAM use", "RAM-Nutzung")] {
+//!     let said = settings_words::title(Language::German, "aft", "memory", english);
+//!     assert_eq!(text(&said.unwrap()), german);
+//! }
 //! ```
 
 // A panic in this crate would end the whole app on a phone. What doesn't fit gives `None` instead.
@@ -76,7 +88,10 @@ pub fn description(language: Language, part: &str, path: &str, english: &str) ->
 /// The published path of the setting that a plan means by a JSON pointer: `search.enabled` for `/search/enabled`.
 ///
 /// A published path can have a `*` for a name that the person chose, and `[]` for an entry of a list. If several fit, it's the one that says the most
-/// names itself. `None` if no published setting with a title stands there.
+/// names itself. `None` if no published setting with a title or a choice stands there.
+///
+/// An entry that the person named, such as one program in the list `sandbox.programs`, often has no title: its name says what it is. If it has
+/// choices, its path comes from here all the same, so that [`choice`] can say them.
 pub fn path_at(part: &str, pointer: &str) -> Option<&'static str> {
     let names: Vec<String> = pointer
         .strip_prefix('/')?
@@ -85,6 +100,7 @@ pub fn path_at(part: &str, pointer: &str) -> Option<&'static str> {
         .map(|name| name.replace("~1", "/").replace("~0", "~"))
         .collect();
     of_part(words::TITLES, part)
+        .chain(of_part(words::CHOICES, part))
         .filter_map(|one| Some((chosen_names(one.path, &names)?, one.path)))
         .min()
         .map(|(_, path)| path)

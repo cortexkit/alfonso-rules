@@ -1,6 +1,72 @@
 harness
     Uygulamaya özel ayarlar | App overlays
 
+harness.*
+    Uygulama | App
+
+harness.*.prompts
+    İstemler | Prompts
+
+harness.*.prompts.default_enabled
+    İstemleri varsayılan olarak göster | Show prompts by default
+
+harness.*.prompts.overrides
+    İsteme özel ayarlar | Prompt overrides
+
+harness.*.prompts.overrides.*
+    İstem | Prompt
+
+harness.*.prompts.overrides.*.enabled
+    Görünürlük | Show
+
+harness.*.providers
+    Sağlayıcılar | Providers
+
+harness.*.providers.*
+    Sağlayıcı | Provider
+
+harness.*.providers.*.enabled
+    Etkin | Enabled
+
+harness.*.providers.*.namespace
+    Araç adlarının ön eki | Tool name prefix
+
+harness.*.providers.*.tools
+    Araçlar | Tools
+
+harness.*.providers.*.tools.default_enabled
+    Araçların varsayılan olarak sunulması | Expose tools by default
+
+harness.*.providers.*.tools.overrides
+    Araca özel ayarlar | Tool overrides
+
+harness.*.providers.*.tools.overrides.*
+    Araç | Tool
+
+harness.*.providers.*.tools.overrides.*.description
+    Araç açıklaması | Description
+
+harness.*.providers.*.tools.overrides.*.enabled
+    Uygulamalara sunulması | Offer to apps
+    older: Uygulamalara sunulması | Expose
+
+harness.*.providers.*.tools.overrides.*.mode
+    Kullanıldığında ne yapılacağı | What happens when it is used
+    older: Araç çağrılarının işlenmesi | Call handling
+
+harness.*.providers.*.tools.overrides.*.upfront
+    Arama yapılmadan görünmesi | Show before search
+
+harness.*.refresh
+    Değişikliklerin geçerli olacağı an | When changes apply
+
+harness.*.replace_groups
+    CortexKit’in yerine geçtiği uygulama araçları | App tools that CortexKit replaces
+    older: CortexKit araçlarıyla değiştirilecek araç grupları | Groups to replace
+
+harness.*.surface_mode
+    Araçların sunulma şekli | Tool exposure
+
 prompts
     İstemler | Prompts
 
@@ -10,8 +76,49 @@ prompts.default_enabled
 prompts.overrides
     İsteme özel ayarlar | Prompt overrides
 
+prompts.overrides.*
+    İstem | Prompt
+
+prompts.overrides.*.enabled
+    Görünürlük | Show
+
 providers
     Sağlayıcılar | Providers
+
+providers.*
+    Sağlayıcı | Provider
+
+providers.*.enabled
+    Etkin | Enabled
+
+providers.*.namespace
+    Araç adlarının ön eki | Tool name prefix
+
+providers.*.tools
+    Araçlar | Tools
+
+providers.*.tools.default_enabled
+    Araçların varsayılan olarak sunulması | Expose tools by default
+
+providers.*.tools.overrides
+    Araca özel ayarlar | Tool overrides
+
+providers.*.tools.overrides.*
+    Araç | Tool
+
+providers.*.tools.overrides.*.description
+    Araç açıklaması | Description
+
+providers.*.tools.overrides.*.enabled
+    Uygulamalara sunulması | Offer to apps
+    older: Uygulamalara sunulması | Expose
+
+providers.*.tools.overrides.*.mode
+    Kullanıldığında ne yapılacağı | What happens when it is used
+    older: Araç çağrılarının işlenmesi | Call handling
+
+providers.*.tools.overrides.*.upfront
+    Arama yapılmadan görünmesi | Show before search
 
 refresh
     Değişikliklerin geçerli olacağı an | When changes apply

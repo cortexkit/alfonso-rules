@@ -2,22 +2,28 @@ accounts
     默认账户设置 | Default account settings
 
 accounts.floors
-    各配额池的最低余量 | Minimum quotas by pool
+    各限额的预留额度 | Reserve per limit
+    older: 各配额池的最低余量 | Minimum quotas by pool
 
 accounts.floors.[].model
-    适用此最低值的模型 | Model covered by this minimum
+    此预留额度适用的模型 | Model that this reserve is for
+    older: 适用此最低值的模型 | Model covered by this minimum
 
 accounts.floors.[].pool
-    配额池 | Quota pool
+    限额名称 | Name of the limit
+    older: 配额池 | Quota pool
 
 accounts.floors.[].remaining_percent
-    最低剩余配额（%） | Minimum remaining quota (%)
+    预留额度（%） | Reserve to keep (%)
+    older: 最低剩余配额（%） | Minimum remaining quota (%)
 
 accounts.floors.[].window_minutes
-    配额周期（分钟） | Quota window (minutes)
+    限额重置周期（分钟） | Limit resets after (minutes)
+    older: 配额周期（分钟） | Quota window (minutes)
 
 accounts.hold_when_reset_within
-    等待配额重置的最长时间 | Longest time to wait for a quota reset
+    等待限额重置的最长时间 | Longest time to wait for a limit's reset
+    older: 等待配额重置的最长时间 | Longest time to wait for a quota reset
 
 accounts.max_hold
     等待账户的最长时间 | Maximum wait for an account
@@ -34,20 +40,24 @@ accounts.paid_credits
     允许使用付费余额 | Allow paid credits
 
 accounts.soft_quota_remaining_percent
-    首选剩余配额（%） | Preferred remaining quota (%)
+    优先账户的最低剩余限额比例（%） | Prefer accounts with at least this left (%)
+    older: 首选剩余配额（%） | Preferred remaining quota (%)
 
 accounts.strategy
     账户选择 | Account selection
-    - 让聊天留在原账户 | Keep conversations on their account
-    - 保留现有聊天，分散新聊天 | Keep conversations, spread new ones
+    - 让聊天留在原账户 | Keep chats on their account
+    - 保留现有聊天，分散新聊天 | Keep chats, spread new ones
     - 分散每次运行 | Spread every run
     - 固定顺序 | Fixed order
+    - older: 让聊天留在原账户 | Keep conversations on their account
+    - older: 保留现有聊天，分散新聊天 | Keep conversations, spread new ones
 
 accounts.unknown_reset_retry
     重置时间未知时的重试等待（已不再使用） | Retry delay when reset time is unknown (no longer used)
 
 accounts.weekly_reserve_percent
-    新聊天不可使用的每周配额（%） | Weekly quota kept from new conversations (%)
+    每周预留额度，不用于新聊天（%） | Weekly reserve, not for new chats (%)
+    older: 新聊天不可使用的每周配额（%） | Weekly quota kept from new conversations (%)
 
 catalog
     模型目录刷新 | Model catalog refresh
@@ -61,26 +71,128 @@ concurrency
 concurrency.accounts
     按账户的限制 | Limits by account
 
+concurrency.accounts.*.limit
+    并发请求数上限 | Maximum simultaneous requests
+
+concurrency.accounts.*.scope
+    请求限额的分组方式 | How to group requests for the limit
+
 concurrency.enforcement_enabled
     强制执行请求限制 | Enforce request limits
 
 concurrency.models
     按模型的限制 | Limits by model
 
+concurrency.models.*.limit
+    并发请求数上限 | Maximum simultaneous requests
+
 concurrency.plans
     按套餐的限制 | Limits by plan
 
+concurrency.plans.*.limit
+    并发请求数上限 | Maximum simultaneous requests
+
+concurrency.plans.*.scope
+    请求限额的分组方式 | How to group requests for the limit
+
 concurrency.providers
     按提供商的限制 | Limits by provider
+
+concurrency.providers.*.limit
+    并发请求数上限 | Maximum simultaneous requests
+
+concurrency.providers.*.scope
+    请求限额的分组方式 | How to group requests for the limit
 
 consecutive_terminal_failure_threshold
     避开一条线路前的失败次数 | Failures before a route is avoided
 
 consumer_priorities
-    使用方的优先级 | Consumer priorities
+    哪些任务优先 | Which tasks go first
+    older: 使用方的优先级 | Consumer priorities
 
 consumers
-    使用方 | Consumers
+    任务 | Tasks
+    older: 使用方 | Consumers
+
+consumers.*.below_bar
+    没有模型达到质量目标时 | When no model meets the quality target
+
+consumers.*.context_tokens
+    最小上下文（token） | Minimum context (tokens)
+
+consumers.*.eq
+    判断力最低分 | Minimum judgment level
+
+consumers.*.iq
+    最低推理水平 | Minimum reasoning level
+
+consumers.*.ladder
+    首选模型顺序 | Model preference order
+
+consumers.*.max_output_tokens
+    最低输出能力（token） | Minimum output capacity (tokens)
+
+consumers.*.mode
+    模型选择方式 | Model selection method
+
+consumers.*.owner
+    负责的模块 | Responsible module
+
+consumers.*.pay_per_token
+    仅使用按 token 付费的账户 | Only use pay-per-token routes
+
+consumers.*.pin
+    固定模型 | Fixed model
+
+consumers.*.pin.model
+    要使用的模型 | Model to use
+    older: 指定的固定模型 | Pinned model
+
+consumers.*.pin.variant
+    模型变体 | Model variant
+
+consumers.*.projects
+    各项目的模型偏好 | Model preferences by project
+
+consumers.*.projects.*.pin
+    固定模型 | Fixed model
+
+consumers.*.runner
+    首选运行器 | Preferred runner
+
+consumers.*.runners
+    用于此任务的运行器 | Runners for this task
+    older: 自定义运行器列表 | Runner list override
+
+consumers.*.runners.[].harness
+    应用 | App
+    older: 智能体程序 | Harness
+
+consumers.*.runners.[].module
+    运行器模块 | Runner module
+
+consumers.*.runners.[].routes
+    允许的线路 | Allowed routes
+
+consumers.*.runners.[].tool_capabilities
+    可用的工具能力 | Available tool capabilities
+
+consumers.*.runners.[].via_vault
+    要求有账户凭据 | Require an account credential
+
+consumers.*.service_tier
+    服务速度 | Service speed
+
+consumers.*.service_tiers
+    各提供商或模型的服务速度 | Service speeds by provider or model
+
+consumers.*.tool_capabilities
+    所需的工具能力 | Required tool capabilities
+
+consumers.*.workload
+    任务组名称 | Name of the task group
+    older: 任务组名称 | Workload name
 
 delegated_providers
     委派工作可用的提供商 | Providers for delegated work
@@ -89,7 +201,8 @@ demand_exponent
     推理目标的上升速度 | How quickly the reasoning target rises
 
 head_agents
-    可使用预留配额的智能体 | Agents allowed to use reserved quota
+    可使用每周预留额度的智能体 | Agents that may use the weekly reserve
+    older: 可使用预留配额的智能体 | Agents allowed to use reserved quota
 
 min_best_effort_adequacy
     备用模型的最低适合度 | Minimum fit for a fallback model
@@ -98,25 +211,135 @@ model_limits
     模型的 token 限制 | Model token limits
 
 model_limits.alfonsos
-    单个 Alfonso 的限制 | Alfonso overrides
+    单个 Fonso 的限制 | Fonso overrides
+    older: 单个 Alfonso 的限制 | Alfonso overrides
+
+model_limits.alfonsos.*
+    该 Fonso 的限制 | Fonso limits
+    older: 该 Alfonso 的限制 | Alfonso limits
+
+model_limits.alfonsos.*.*
+    提供商或模型的限制 | Provider or model limit
+
+model_limits.alfonsos.*.*.context_tokens
+    上下文上限（token） | Most context (tokens)
+    older: 上下文 token 数 | Context tokens
+
+model_limits.alfonsos.*.*.output_tokens
+    最长回答（token） | Longest answer (tokens)
+    older: 输出 token 数 | Output tokens
+
+model_limits.alfonsos.*.*.workloads
+    各任务的限制 | Limits per task
+    older: 各任务的单独限制 | Workload overrides
+
+model_limits.alfonsos.*.*.workloads.*
+    此任务的限制 | Limit for this task
+    older: 任务的限制 | Workload limit
+
+model_limits.alfonsos.*.*.workloads.*.context_tokens
+    上下文上限（token） | Most context (tokens)
+    older: 上下文 token 数 | Context tokens
+
+model_limits.alfonsos.*.*.workloads.*.output_tokens
+    最长回答（token） | Longest answer (tokens)
+    older: 输出 token 数 | Output tokens
+
+model_limits.*
+    提供商或模型的限制 | Provider or model limit
+
+model_limits.*.context_tokens
+    上下文上限（token） | Most context (tokens)
+    older: 上下文 token 数 | Context tokens
+
+model_limits.*.output_tokens
+    最长回答（token） | Longest answer (tokens)
+    older: 输出 token 数 | Output tokens
+
+model_limits.*.workloads
+    各任务的限制 | Limits per task
+    older: 各任务的单独限制 | Workload overrides
+
+model_limits.*.workloads.*
+    此任务的限制 | Limit for this task
+    older: 任务的限制 | Workload limit
+
+model_limits.*.workloads.*.context_tokens
+    上下文上限（token） | Most context (tokens)
+    older: 上下文 token 数 | Context tokens
+
+model_limits.*.workloads.*.output_tokens
+    最长回答（token） | Longest answer (tokens)
+    older: 输出 token 数 | Output tokens
 
 models
     单个模型的设置 | Model overrides
 
+models.*.automatic_for
+    可自动选用它的任务 | Tasks that may choose it automatically
+    older: 可自动选用它的使用方 | Consumers that may choose automatically
+
+models.*.cost_per_mtok_out
+    每百万输出 token 的价格（美元） | Price per million output tokens (USD)
+
+models.*.elo
+    自定义推理分 | Reasoning score override
+
+models.*.eq
+    自定义判断力评分 | Judgment score override
+
+models.*.not_for
+    禁止使用的任务 | Blocked tasks
+    older: 禁止使用的使用方 | Blocked consumers
+
+models.*.only_for
+    允许使用的任务 | Allowed tasks
+    older: 允许使用的使用方 | Allowed consumers
+
+models.*.output_tokens_per_second
+    生成速度（每秒 token 数） | Generation speed (tokens per second)
+
+models.*.pin_only
+    仅在明确指定模型时使用 | Require an explicitly named model
+
+models.*.pin_only_for
+    必须指定模型的任务 | Tasks that must name a model
+    older: 必须指定模型的使用方 | Consumers that must name a model
+
+models.*.service_tier
+    服务速度 | Service speed
+
+models.*.speed_multiplier
+    速度比较的倍数 | Speed comparison multiplier
+
+models.*.subscription
+    视为固定费用订阅 | Treat as a flat-rate subscription
+
+models.*.subscription_multiplier
+    订阅成本的除数（已忽略） | Subscription cost divisor (ignored)
+
+models.*.vision
+    图片支持 | Image support
+
 overqualification
-    更强模型的估算成本加成 | Penalty for using stronger models
+    针对更强模型的额外权重 | Extra weight against stronger models
+    older: 更强模型的估算成本加成 | Penalty for using stronger models
 
 overqualification.base
-    初始成本加成 | Starting penalty
+    初始权重 | Starting weight
+    older: 初始成本加成 | Starting penalty
 
 overqualification.doubling
-    使成本加成翻倍的额外推理分 | Extra reasoning score to double the penalty
+    使权重翻倍的额外推理分 | Extra reasoning score that doubles the weight
+    older: 使成本加成翻倍的额外推理分 | Extra reasoning score to double the penalty
 
 overqualification.mode
-    成本加成方式 | Penalty method
+    权重的计算方式 | How the weight counts
+    older: 成本加成方式 | Penalty method
 
 overqualification.threshold
-    不增加估算成本的额外推理分 | Extra reasoning score allowed without penalty
+    不增加权重的额外推理分 | Extra reasoning score without extra weight
+    older: 不增加估算成本的额外推理分 | Extra reasoning score allowed without penalty
 
 paid_keys
     何时使用按用量付费的密钥 | When to use pay-per-use keys
@@ -137,7 +360,8 @@ panels.audit.extra_by
     额外模型的选择方式 | Selection of additional models
 
 panels.audit.floor
-    顾问组的最低质量分 | Minimum panel quality score
+    顾问组中模型的最低质量分 | Lowest quality score of a panel's models
+    older: 顾问组的最低质量分 | Minimum panel quality score
 
 panels.audit.top_k
     主要模型的数量 | Number of leading models
@@ -155,7 +379,8 @@ panels.design_review.extra_by
     额外模型的选择方式 | Selection of additional models
 
 panels.design_review.floor
-    顾问组的最低质量分 | Minimum panel quality score
+    顾问组中模型的最低质量分 | Lowest quality score of a panel's models
+    older: 顾问组的最低质量分 | Minimum panel quality score
 
 panels.design_review.top_k
     主要模型的数量 | Number of leading models
@@ -173,7 +398,8 @@ panels.diagnose.extra_by
     额外模型的选择方式 | Selection of additional models
 
 panels.diagnose.floor
-    顾问组的最低质量分 | Minimum panel quality score
+    顾问组中模型的最低质量分 | Lowest quality score of a panel's models
+    older: 顾问组的最低质量分 | Minimum panel quality score
 
 panels.diagnose.top_k
     主要模型的数量 | Number of leading models
@@ -191,7 +417,8 @@ panels.evaluate.extra_by
     额外模型的选择方式 | Selection of additional models
 
 panels.evaluate.floor
-    顾问组的最低质量分 | Minimum panel quality score
+    顾问组中模型的最低质量分 | Lowest quality score of a panel's models
+    older: 顾问组的最低质量分 | Minimum panel quality score
 
 panels.evaluate.top_k
     主要模型的数量 | Number of leading models
@@ -209,7 +436,8 @@ panels.explain.extra_by
     额外模型的选择方式 | Selection of additional models
 
 panels.explain.floor
-    顾问组的最低质量分 | Minimum panel quality score
+    顾问组中模型的最低质量分 | Lowest quality score of a panel's models
+    older: 顾问组的最低质量分 | Minimum panel quality score
 
 panels.explain.top_k
     主要模型的数量 | Number of leading models
@@ -227,7 +455,8 @@ panels.lab.extra_by
     额外模型的选择方式 | Selection of additional models
 
 panels.lab.floor
-    顾问组的最低质量分 | Minimum panel quality score
+    顾问组中模型的最低质量分 | Lowest quality score of a panel's models
+    older: 顾问组的最低质量分 | Minimum panel quality score
 
 panels.lab.top_k
     主要模型的数量 | Number of leading models
@@ -245,7 +474,8 @@ panels.spec.extra_by
     额外模型的选择方式 | Selection of additional models
 
 panels.spec.floor
-    顾问组的最低质量分 | Minimum panel quality score
+    顾问组中模型的最低质量分 | Lowest quality score of a panel's models
+    older: 顾问组的最低质量分 | Minimum panel quality score
 
 panels.spec.top_k
     主要模型的数量 | Number of leading models
@@ -254,10 +484,117 @@ personal_models
     个人的模型顺序 | Personal model orders
 
 pin_origin_callers
-    可标记“用户所选”的调用方 | Callers allowed to mark user choices
+    可上报明确指定模型的程序 | Programs that may say a model was chosen by name
+    older: 可标记“用户所选”的调用方 | Callers allowed to mark user choices
 
 providers
     提供商 | Providers
+
+providers.*.accounts
+    单独的账户设置 | Account settings override
+
+providers.*.accounts.floors
+    各限额的预留额度 | Reserve per limit
+    older: 各配额池的最低余量 | Minimum quotas by pool
+
+providers.*.accounts.floors.[].model
+    此预留额度适用的模型 | Model that this reserve is for
+    older: 适用此最低值的模型 | Model covered by this minimum
+
+providers.*.accounts.floors.[].pool
+    限额名称 | Name of the limit
+    older: 配额池 | Quota pool
+
+providers.*.accounts.floors.[].remaining_percent
+    预留额度（%） | Reserve to keep (%)
+    older: 最低剩余配额（%） | Minimum remaining quota (%)
+
+providers.*.accounts.floors.[].window_minutes
+    限额重置周期（分钟） | Limit resets after (minutes)
+    older: 配额周期（分钟） | Quota window (minutes)
+
+providers.*.accounts.hold_when_reset_within
+    等待限额重置的最长时间 | Longest time to wait for a limit's reset
+    older: 等待配额重置的最长时间 | Longest time to wait for a quota reset
+
+providers.*.accounts.max_hold
+    等待账户的最长时间 | Maximum wait for an account
+
+providers.*.accounts.metered_fallback
+    允许改用按 token 付费的账户 | Allow pay-per-token fallback
+
+providers.*.accounts.order
+    首选账户顺序 | Preferred account order
+
+providers.*.accounts.ordered
+    先用主账户还是备用账户 | Main or fallback accounts first
+    - 先用主账户 | Main accounts first
+    - 先用备用账户 | Fallback accounts first
+
+providers.*.accounts.paid_credits
+    允许使用付费余额 | Allow paid credits
+
+providers.*.accounts.soft_quota_remaining_percent
+    优先账户的最低剩余限额比例（%） | Prefer accounts with at least this left (%)
+    older: 首选剩余配额（%） | Preferred remaining quota (%)
+
+providers.*.accounts.strategy
+    账户选择 | Account selection
+    - 让聊天留在原账户 | Keep chats on their account
+    - 保留现有聊天，分散新聊天 | Keep chats, spread new ones
+    - 分散每次运行 | Spread every run
+    - 固定顺序 | Fixed order
+    - older: 让聊天留在原账户 | Keep conversations on their account
+    - older: 保留现有聊天，分散新聊天 | Keep conversations, spread new ones
+
+providers.*.accounts.unknown_reset_retry
+    重置时间未知时的重试等待（已不再使用） | Retry delay when reset time is unknown (no longer used)
+
+providers.*.accounts.weekly_reserve_percent
+    每周预留额度，不用于新聊天（%） | Weekly reserve, not for new chats (%)
+    older: 新聊天不可使用的每周配额（%） | Weekly quota kept from new conversations (%)
+
+providers.*.automatic_for
+    可自动选用它的任务 | Tasks that may choose it automatically
+    older: 可自动选用它的使用方 | Consumers that may choose automatically
+
+providers.*.banked_resets
+    何时计入已存的重置机会 | When to count saved resets
+    older: 何时计入已存的配额重置机会 | When to count saved quota resets
+
+providers.*.keep_free_percent
+    为你的聊天预留的每周额度（%） | Weekly reserve for your chats (%)
+    older: 为智能体预留的每周配额（%） | Weekly quota kept free for agents (%)
+
+providers.*.models
+    允许的模型 | Allowed models
+
+providers.*.not_for
+    禁止使用的任务 | Blocked tasks
+    older: 禁止使用的使用方 | Blocked consumers
+
+providers.*.only_for
+    允许使用的任务 | Allowed tasks
+    older: 允许使用的使用方 | Allowed consumers
+
+providers.*.pin_only
+    仅在明确指定模型时使用 | Require an explicitly named model
+
+providers.*.pin_only_for
+    必须指定模型的任务 | Tasks that must name a model
+    older: 必须指定模型的使用方 | Consumers that must name a model
+
+providers.*.prompt_cache
+    允许使用提示词缓存 | Allow prompt caching
+
+providers.*.service_tier
+    服务速度 | Service speed
+
+providers.*.subscription
+    视为固定费用订阅 | Treat as a flat-rate subscription
+
+providers.*.subscription_multiplier
+    订阅成本的除数 | Subscription cost divisor
 
 purchased_credit_for
     可以花费已购 API 余额的任务 | Tasks allowed to spend bought API credit
@@ -266,13 +603,16 @@ quality_at_100
     难度 100 对应的质量分 | Quality score for difficulty 100
 
 quota_model_pools
-    模型的额外配额池 | Additional model quota pools
+    特定模型的限额 | Limits for certain models
+    older: 模型的额外配额池 | Additional model quota pools
 
 quota_model_pools.[].model_prefix
-    模型名称前缀 | Model name prefix
+    模型名称的开头 | Beginning of the model name
+    older: 模型名称前缀 | Model name prefix
 
 quota_model_pools.[].pool
-    额外配额池 | Additional quota pool
+    额外限额的名称 | Name of the extra limit
+    older: 额外配额池 | Additional quota pool
 
 retention
     路由历史记录的保留 | Routing history retention
@@ -299,7 +639,8 @@ runners
     路由可以使用的运行器 | Runners routing may use
 
 runners.[].harness
-    智能体程序 | Harness
+    应用 | App
+    older: 智能体程序 | Harness
 
 runners.[].module
     运行器模块 | Runner module

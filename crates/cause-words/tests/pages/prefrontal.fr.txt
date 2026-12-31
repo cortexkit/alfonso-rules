@@ -1604,6 +1604,22 @@ fonso_needs_spending_check_more (sentence)
     all: L’approbation précédente ne correspond plus à ce travail, donc rien n’a été envoyé. Écrivez à f1 pour continuer. Le coût sera alors vérifié à nouveau.
     fonso without a name: L’approbation précédente ne correspond plus à ce travail, donc rien n’a été envoyé. Écrivez à f2 pour continuer. Le coût sera alors vérifié à nouveau.
 
+fonso_newest_chat (title)
+    all: f1 continue dans sa discussion la plus récente.
+    fonso without a name: f2 continue dans sa discussion la plus récente.
+    state not_yet: f1 ne peut pas encore continuer dans sa discussion la plus récente.
+    state not_found: La discussion la plus récente de f1 n’a pas encore été retrouvée.
+    state not_known: f1 ne peut pas encore continuer.
+    state newer_gone: f1 reste dans sa discussion actuelle.
+
+fonso_newest_chat_more (sentence)
+    all: En revenant à un état antérieur, CortexKit ne connaissait plus qu’une ancienne discussion de f1. CortexKit a retrouvé la plus récente et f1 y travaille de nouveau.
+    fonso without a name: En revenant à un état antérieur, CortexKit ne connaissait plus qu’une ancienne discussion de f2. CortexKit a retrouvé la plus récente et f2 y travaille de nouveau.
+    state not_yet: CortexKit est revenu à un état antérieur. f1 doit reprendre sa discussion la plus récente, mais le programme qui la gère ne le permet pas encore. Les messages destinés à f1 restent en attente et CortexKit continue d’essayer.
+    state not_found: Depuis son retour à un état antérieur, CortexKit ne connaît plus qu’une ancienne discussion de f1, déjà terminée. Les messages destinés à f1 restent en attente et CortexKit relance la recherche toutes les heures. Si f1 a travaillé sur un autre de vos ordinateurs, allumez-le.
+    state not_known: Après son retour à un état antérieur, CortexKit doit d’abord déterminer quelle discussion de f1 est la plus récente. Le programme qui détient cette information n’a pas encore répondu. Les messages destinés à f1 restent en attente et CortexKit continue de l’interroger.
+    state newer_gone: Vous avez choisi la discussion plus récente, mais elle n’est plus là. f1 continue dans sa discussion actuelle.
+
 fonso_persona_missing (title)
     all: Le persona de f1 n’est plus installé sur cet ordinateur.
     on studio: Le persona de f1 n’est plus installé sur studio.

@@ -1,11 +1,13 @@
 admit_direct_exec = Exécutions directes de programmes locaux
 allow_named_ignored_files = Fichiers nommés que Git ignore
 cancel_other_checkout_requires_force = Vérifier la copie de travail avant d’annuler
-direct_exec_max_timeout_secs = Délai des exécutions directes (secondes)
+direct_exec_max_timeout_secs = Délai maximal autorisé pour une exécution directe (secondes)
+direct_exec_max_timeout_secs---older = Délai des exécutions directes (secondes)
 linux_jobs_online_by_default = Tâches Linux en ligne par défaut
 linux_jobs_online_by_default---safety-balanced = Les tâches de compilation Linux peuvent accéder à Internet
 linux_jobs_online_by_default---safety-careful = Les tâches de compilation Linux n’accèdent à Internet que si elles le demandent
-memory_sizes = Tailles de mémoire des tâches
+memory_sizes = Autoriser les tâches à préciser la RAM nécessaire
+memory_sizes---older = Tailles de mémoire des tâches
 network_routing = Accès à Internet des tâches Linux
 network_routing---safety-balanced = Les tâches de compilation Linux peuvent demander un accès à Internet
 worktree_roots = Dossiers des copies de travail

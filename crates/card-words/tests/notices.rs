@@ -92,7 +92,7 @@ fn the_english_of_every_recorded_notice_is_what_its_words_say() {
         // The crate's own comparison agrees.
         assert_eq!(words.first_difference(zone()), None, "{name}");
     }
-    assert_eq!(texts, 126);
+    assert_eq!(texts, 138);
 }
 
 /// A text as it's drawn, with an empty line between two paragraphs.
@@ -247,6 +247,93 @@ fn an_unrecognized_wait_never_claims_the_chat_is_missing() {
             Why::Phrase(PhraseProblem::Value("reason".into()))
         );
         assert_eq!(read_notice(&notice, OWNER, &place, &reader), None);
+    }
+}
+
+/// After an update was undone, a Fonso's chat is in one of five states. The person reads which one, and what happens to the messages. A name can
+/// be any text, so no word of ours may depend on how it ends.
+#[test]
+fn each_state_of_a_fonso_s_newest_chat_has_its_own_words_for_every_name() {
+    let cases: Vec<_> = recorded()
+        .into_iter()
+        .filter(|(name, _)| name.starts_with("fonso-newest-chat-"))
+        .collect();
+    let states: Vec<_> = cases
+        .iter()
+        .map(|(_, notice)| notice["words"]["title"]["values"]["state"].as_str())
+        .map(Option::unwrap)
+        .collect();
+    assert_eq!(
+        states,
+        ["goes_on", "not_yet", "not_found", "not_known", "newer_gone"]
+    );
+    for language in Language::ALL {
+        let mut titles = BTreeSet::new();
+        let mut bodies = BTreeSet::new();
+        for (case, notice) in &cases {
+            let of = |name: &str| {
+                let mut notice = notice.clone();
+                for member in ["title", "body"] {
+                    notice["words"][member]["values"]["fonso"]["name"] = json!(name);
+                }
+                let words = explain_notice(&notice, OWNER, &Where::Here, &reader(language))
+                    .unwrap_or_else(|why| panic!("{case}, {language:?}, {name}: {why}"));
+                assert_eq!(words.language, language);
+                [said(words.title(), ""), said(words.body().unwrap(), "")]
+            };
+            let [title, body] = of("Mara");
+            for text in [&title, &body] {
+                assert!(text.contains("Mara"), "{case}, {language:?}: {text}");
+                // Turkish puts an apostrophe between a name and its ending, but never behind the word "Fonso".
+                assert!(!text.contains("Fonso’"), "{text}");
+            }
+            for name in ["Bakery 2", "İstanbul", "Ada", "Mehmet"] {
+                let expected = [&title, &body].map(|text| text.replace("Mara", name));
+                assert_eq!(of(name), expected, "{case}, {language:?}");
+            }
+            assert!(titles.insert(title), "{case}, {language:?}");
+            assert!(bodies.insert(body), "{case}, {language:?}");
+        }
+    }
+}
+
+#[test]
+fn a_newest_chat_without_a_name_or_in_an_unknown_state_stays_in_english() {
+    let (_, notice) = recorded()
+        .into_iter()
+        .find(|(name, _)| name == "fonso-newest-chat-newer-gone")
+        .unwrap();
+    assert!(german(&notice).is_some());
+    for member in ["title", "body"] {
+        let changed = |change: fn(&mut Value)| {
+            let mut notice = notice.clone();
+            change(&mut notice["words"][member]["values"]);
+            notice
+        };
+        let value = |name: &str| Why::Phrase(PhraseProblem::Value(name.into()));
+        // The last state is also the one that the word files fall back to. Its words would be a wrong claim about any other state.
+        refused(
+            &changed(|values| values["state"] = json!("from_next_year")),
+            member,
+            value("state"),
+        );
+        refused(
+            &changed(|values| drop(values.as_object_mut().unwrap().remove("state"))),
+            member,
+            value("state"),
+        );
+        refused(
+            &changed(|values| drop(values["fonso"].as_object_mut().unwrap().remove("name"))),
+            member,
+            Why::BadText,
+        );
+        refused(
+            &changed(|values| drop(values.as_object_mut().unwrap().remove("fonso"))),
+            member,
+            value("fonso"),
+        );
+        let empty = changed(|values| values["fonso"]["name"] = json!(""));
+        assert_eq!(german(&empty), None, "{member}");
     }
 }
 

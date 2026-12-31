@@ -10,6 +10,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `chat-list-declined-v1` | Chat Views | Invented answers after a “Don’t allow” on a spending card: a reply that ended before or after its first request, a message that waited, and a refused send ([recording commit `e7986995`](https://github.com/cortexkit/occipital/commit/e7986995)) |
 | `chat-list-holds-v1-pretag` | Chat Views | `chat-list-holds-v1` (before tagging, [recording commit `723cb597`](https://github.com/cortexkit/occipital/commit/723cb597)) |
 | `chat-list-key-refused-v1` | Chat Views | `chat-list-key-refused-v1` |
+| `chat-list-pool-reset-v2` | Chat Views | An invented chat whose accounts are used up, while its message waits and after it was refused: the first account that is free again is known, it isn't, there is only one account, and an older runner that doesn't say |
 | `chat-list-restoring-v1-pretag` | Chat Views | `chat-list-restoring-v1` (before tagging, [recording commit `147eb3d8`](https://github.com/cortexkit/occipital/commit/147eb3d8)) |
 | `chat-list-spending-placement-v1` | Chat Views | `chat-list-spending-placement-v1` |
 | `ck-setup-stream-v1` | CortexKit Setup | `subconscious` commit `1873219f3e96731a524d5b4258d8f1ee584891e0`, `vectors/ck-setup-stream-v1`: `full-install.jsonl` and `dry-run.jsonl` only |

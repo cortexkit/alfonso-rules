@@ -20,13 +20,30 @@ anthropic_fallbacks.mode
     Si Claude se niega a responder (reintenta «Ejecutor de modelos» / reintenta Anthropic / desactivado) | When Claude refuses a reply (Model Runner retries / Anthropic retries / off)
 
 backup_classes
-    Chats en las copias de seguridad (Fonsos, auxiliares, Sidekicks…) | Chats kept in backups (Fonso chats, workers, sidekicks...)
+    Chats en las copias de seguridad (Fonsos, agentes auxiliares, Sidekicks…) | Chats kept in backups (Fonso chats, workers, sidekicks...)
 
 cache
     Caché del prompt | Prompt cache
 
 cache.provider_ttl
     Duración de la caché por proveedor | Cache lifetime by provider
+
+cache.provider_ttl.*
+    Proveedor | Provider
+
+cache.provider_ttl.*.ephemeral
+    Duración de la caché a corto plazo | Short cache lifetime
+
+cache.provider_ttl.*.kind
+    Qué se usa | What to use
+    older: Opción | Choice
+
+cache.provider_ttl.*.primary
+    Duración de la caché principal | Main cache lifetime
+
+cache.provider_ttl.*.retention
+    Tiempo de conservación deseado | How long the provider should keep it
+    older: Tiempo de conservación deseado | Provider retention preference
 
 chatgpt_force_https
     Enviar solicitudes a ChatGPT por HTTPS (para resolver problemas) | Send ChatGPT requests over HTTPS (troubleshooting)
@@ -37,8 +54,25 @@ context_management
 context_management.default
     Valor predeterminado de los proyectos | Default for every project
 
+context_management.default.kind
+    Qué se usa | What to use
+    older: Opción | Choice
+
+context_management.default.provider
+    Módulo | Module
+
 context_management.projects
     Excepciones por proyecto | Project overrides
+
+context_management.projects.*
+    Proyecto | Project
+
+context_management.projects.*.kind
+    Qué se usa | What to use
+    older: Opción | Choice
+
+context_management.projects.*.provider
+    Módulo | Module
 
 harness_switch
     Compatibilidad al trasladar chats | Chat transfer compatibility
@@ -57,6 +91,12 @@ private_content_providers
 
 providers
     Direcciones propias de proveedores | Provider address overrides
+
+providers.*
+    Proveedor | Provider
+
+providers.*.base_url
+    Dirección del proveedor | Provider address
 
 session_storage
     Almacenamiento de chats | Chat storage

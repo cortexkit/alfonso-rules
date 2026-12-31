@@ -16,6 +16,8 @@ sentences-build.workspace = true
 serde_json.workspace = true
 
 [dev-dependencies]
+sentences-build.workspace = true
+serde.workspace = true
 serde_json.workspace = true
 
 [lints]

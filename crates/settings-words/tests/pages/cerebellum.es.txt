@@ -15,13 +15,14 @@ browser
     Navegador del Fonso | Fonso browser
 
 browser.browser_exit_observation_deadline_ms
-    Límite para comprobar el cierre del navegador | Browser exit check time limit
+    Límite de tiempo para comprobar el cierre del navegador | Browser exit check time limit
 
 browser.browser_idle_timeout_minutes
-    Cerrar el navegador sin uso tras | Close an unused browser after
+    Cerrar el navegador sin uso tras (minutos) | Close an unused browser after (minutes)
+    older: Cerrar el navegador sin uso tras | Close an unused browser after
 
 browser.browser_idle_timeout_ms
-    Cerrar el navegador sin uso tras (ms) | Close an unused browser after (milliseconds)
+    Cerrar el navegador sin uso tras (milisegundos) | Close an unused browser after (milliseconds)
 
 browser.executable_path
     Programa del navegador | Browser program
@@ -30,18 +31,19 @@ browser.expected_identity
     Identidad esperada del navegador | Expected browser identity
 
 browser.launch_handshake_deadline_ms
-    Límite para abrir el navegador | Browser start time limit
+    Límite de tiempo para abrir el navegador | Browser start time limit
 
 browser.mode
-    Navegador del Fonso | Fonso browser
+    Navegador propio para cada Fonso | Own browser for each Fonso
     - Automático | Automatic
     - Desactivado | Off
+    older: Navegador del Fonso | Fonso browser
 
 browser.navigation_settle_deadline_ms
-    Límite para cargar una página | Page load time limit
+    Límite de tiempo para cargar una página | Page load time limit
 
 browser.termination_grace_period_ms
-    Límite para cerrar el navegador | Browser close time limit
+    Límite de tiempo para cerrar el navegador | Browser close time limit
 
 browser.website_approval
     Aprobación de sitios web | Website approval
@@ -66,9 +68,10 @@ computer_use.permission_notices
     Avisarme cuando el Mac pida un permiso | Tell you when your Mac asks for a permission
 
 computer_use.takeover_approval
-    Aprobación para usar el ratón | Takeover approval
+    Aprobación para usar tu ratón | Approval for using your mouse
     balanced, careful, open: Una aprobación permite usar tu ratón en una aplicación durante 30 minutos | One approval allows use of your mouse in an app for 30 minutes
     locked: Se te pregunta cada vez que se vaya a usar tu ratón | Each use of your mouse asks you
+    older: Aprobación para usar el ratón | Takeover approval
 
 health
     Comprobaciones de estado | Health checks

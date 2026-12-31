@@ -18,10 +18,11 @@ browser.browser_exit_observation_deadline_ms
     Tarayıcı kapanış kontrolünün süre sınırı | Browser exit check time limit
 
 browser.browser_idle_timeout_minutes
-    Kullanılmayan tarayıcının kapanma süresi | Close an unused browser after
+    Tarayıcı kapanmadan önceki boşta kalma süresi (dakika) | Close an unused browser after (minutes)
+    older: Kullanılmayan tarayıcının kapanma süresi | Close an unused browser after
 
 browser.browser_idle_timeout_ms
-    Kullanılmayan tarayıcının kapanma süresi (ms) | Close an unused browser after (milliseconds)
+    Tarayıcı kapanmadan önceki boşta kalma süresi (milisaniye) | Close an unused browser after (milliseconds)
 
 browser.executable_path
     Tarayıcı programı | Browser program
@@ -33,9 +34,10 @@ browser.launch_handshake_deadline_ms
     Tarayıcı açılışının süre sınırı | Browser start time limit
 
 browser.mode
-    Fonso tarayıcısı | Fonso browser
+    Fonso başına ayrı tarayıcı | Own browser for each Fonso
     - Otomatik | Automatic
     - Kapalı | Off
+    older: Fonso tarayıcısı | Fonso browser
 
 browser.navigation_settle_deadline_ms
     Sayfa yüklenmesinin süre sınırı | Page load time limit
@@ -66,9 +68,10 @@ computer_use.permission_notices
     Mac’im izin isteyince bana haber ver | Tell you when your Mac asks for a permission
 
 computer_use.takeover_approval
-    Fareyi kullanma onayı | Takeover approval
+    Fare kullanımı için onay sıklığı | Approval for using your mouse
     balanced, careful, open: Tek bir onay, bir uygulamada farenizin 30 dakika kullanılmasına izin verir | One approval allows use of your mouse in an app for 30 minutes
     locked: Farenizin her kullanımı size sorulur | Each use of your mouse asks you
+    older: Fareyi kullanma onayı | Takeover approval
 
 health
     Durum kontrolleri | Health checks

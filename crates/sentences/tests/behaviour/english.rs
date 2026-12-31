@@ -95,6 +95,13 @@ fn english_times_take_their_day_and_year_from_the_supplied_zone() {
         }),
         "28 Dec, 14:05"
     );
+    assert_eq!(
+        say(Piece::Time {
+            at,
+            form: TimeForm::Clock
+        }),
+        "14:05"
+    );
     let at = epoch("2026-12-31T23:05:00Z");
     assert_eq!(
         say(Piece::Time {

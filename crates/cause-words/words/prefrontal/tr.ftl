@@ -1410,3 +1410,17 @@ fonso_persona_missing = { $computer ->
        *[other] { $fonso } için seçilen persona artık { $computer } bilgisayarında yüklü değil.
     }
 fonso_persona_missing_more = { $fonso } mevcut talimat ve araçlarla çalışmaya devam ediyor. Değişiklik yapmak için personayı Katalogdan yeniden yükleyin veya { $fonso } sayfasında başka bir persona seçin.
+fonso_newest_chat = { $state ->
+        [goes_on] { $fonso } en yeni sohbetinde çalışmaya devam ediyor.
+        [not_yet] { $fonso } en yeni sohbetine henüz dönemiyor.
+        [not_found] { $fonso } adlı Fonsonun en yeni sohbeti henüz bulunamadı.
+        [not_known] { $fonso } henüz devam edemiyor.
+       *[newer_gone] { $fonso } şimdiki sohbetinde kalıyor.
+    }
+fonso_newest_chat_more = { $state ->
+        [goes_on] { -cortexkit } önceki bir duruma döndüğünde { $fonso } adlı Fonsonun yalnızca eski bir sohbetini biliyordu. Şimdi en yeni sohbeti buldu ve { $fonso } orada çalışmaya devam ediyor.
+        [not_yet] { -cortexkit } önceki bir duruma döndü. { $fonso } en yeni sohbetine dönmeli, ama sohbeti yürüten program henüz buna izin vermiyor. { $fonso } için gönderilen mesajlar iletilmek üzere bekliyor. { -cortexkit } denemeyi sürdürüyor.
+        [not_found] { -cortexkit } önceki bir duruma döndü. Şu an { $fonso } adlı Fonsonun yalnızca sona ermiş eski bir sohbetini biliyor. { $fonso } için gönderilen mesajlar iletilmek üzere bekliyor. { -cortexkit } en yeni sohbeti her saat yeniden arıyor. { $fonso } başka bir bilgisayarınızda çalıştıysa o bilgisayarı açın.
+        [not_known] { -cortexkit } önceki bir duruma döndüğü için { $fonso } adlı Fonsonun en yeni sohbetini belirlemesi gerekiyor. Bu bilgiyi veren program henüz yanıt vermedi. { $fonso } için gönderilen mesajlar iletilmek üzere bekliyor. { -cortexkit } programdan yanıt istemeyi sürdürüyor.
+       *[newer_gone] Daha yeni sohbeti seçtiniz, ancak o sohbet artık yok. { $fonso } şimdiki sohbetinde çalışmaya devam ediyor.
+    }

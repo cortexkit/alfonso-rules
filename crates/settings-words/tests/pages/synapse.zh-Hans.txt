@@ -2,10 +2,12 @@ ane_direct
     Apple Neural Engine
 
 ane_direct.tight_packing
-    紧凑打包 | Tight packing
+    一次处理多段短文本 | Several short texts at once
+    older: 紧凑打包 | Tight packing
 
 cache_max_bytes
-    模型缓存大小 | Model cache size
+    已下载模型的存储空间（字节） | Space for downloaded models (bytes)
+    older: 模型缓存大小 | Model cache size
 
 certify_observation
     认证观测数据 | Certification observations
@@ -17,22 +19,27 @@ inline
     直接请求 | Direct requests
 
 inline.byte_budget
-    处理中请求的字节预算 | In-flight byte budget
+    处理中请求的内存（字节） | RAM for requests in progress (bytes)
+    older: 处理中请求的字节预算 | In-flight byte budget
 
 inline.deadline_ms
-    请求时限（毫秒） | Request deadline (ms)
+    请求时限（毫秒） | Time limit for a request (milliseconds)
+    older: 请求时限（毫秒） | Request deadline (ms)
 
 inline.estimated_execution_ms
-    预计运行时间（毫秒） | Estimated run time (ms)
+    预计运行时间（毫秒） | Expected run time (milliseconds)
+    older: 预计运行时间（毫秒） | Estimated run time (ms)
 
 inline.max_concurrent_workers
-    并发工作进程 | Concurrent workers
+    同时运行的模型数上限 | Models running at the same time
+    older: 并发工作进程 | Concurrent workers
 
 inline.max_items
     每次请求的条目数 | Items per request
 
 inline.max_queue_ms
-    排队等待上限（毫秒） | Queue wait limit (ms)
+    预计等待时间上限（毫秒） | Longest expected wait (milliseconds)
+    older: 排队等待上限（毫秒） | Queue wait limit (ms)
 
 inline.max_tokens
     每次请求的 token 数 | Tokens per request
@@ -41,28 +48,35 @@ jobs
     后台作业 | Background jobs
 
 jobs.bulk_quantum_tokens
-    批量作业的调度单位 | Bulk scheduling quantum
+    作业每一步的 token 数 | Tokens per step of a job
+    older: 批量作业的调度单位 | Bulk scheduling quantum
 
 jobs.execution_ttl_ms
-    运行时限（毫秒） | Run time limit (ms)
+    作业时限（毫秒） | Time limit for a job (milliseconds)
+    older: 运行时限（毫秒） | Run time limit (ms)
 
 jobs.result_page_bytes
-    结果页大小 | Result page size
+    每页结果的大小（字节） | Size of a page of results (bytes)
+    older: 结果页大小 | Result page size
 
 jobs.result_retention_ttl_ms
-    结果保留时间（毫秒） | Result retention (ms)
+    结果保留时间（毫秒） | Keep results for (milliseconds)
+    older: 结果保留时间（毫秒） | Result retention (ms)
 
 log
     日志 | Logging
 
 log.perf_interval_secs
-    性能摘要间隔（秒） | Performance summary interval (s)
+    性能摘要的间隔（秒） | Time between performance summaries (seconds)
+    older: 性能摘要间隔（秒） | Performance summary interval (s)
 
 log.worker_forward_lines_per_sec
-    工作进程每秒日志行数 | Worker log lines per second
+    每个进程的日志行数上限（行/秒） | Log lines per second from a process
+    older: 工作进程每秒日志行数 | Worker log lines per second
 
 microllm_max_tokens
-    生成的 token 上限 | Generation token limit
+    生成文本的最大长度（token） | Longest generated text (tokens)
+    older: 生成的 token 上限 | Generation token limit
 
 preload_models
     启动时的模型 | Startup models
@@ -95,7 +109,8 @@ preload_models.[].kernel_revision
     内核修订版 | Kernel revision
 
 preload_models.[].max_tokens
-    上下文上限 | Context limit
+    输入文本的最大长度（token） | Longest text (tokens)
+    older: 上下文上限 | Context limit
 
 preload_models.[].minimum_cuda_driver_api
     最低 CUDA 驱动版本 | Minimum CUDA driver
@@ -134,7 +149,15 @@ preload_models.[].tokenizer_path
     分词器路径 | Tokenizer path
 
 preload_models.[].worker_bin
-    工作进程的程序 | Worker executable
+    运行模型的程序 | Program that runs the model
+    older: 工作进程的程序 | Worker executable
 
 preload_models.[].worker_runtime_dir
-    工作进程的运行时文件夹 | Worker runtime folder
+    程序临时文件的文件夹 | Folder for the program's temporary files
+    older: 工作进程的运行时文件夹 | Worker runtime folder
+
+speech
+    语音转文字 | Speech to text
+
+speech.keep_loaded
+    让语音识别模型保持加载 | Keep the speech model loaded

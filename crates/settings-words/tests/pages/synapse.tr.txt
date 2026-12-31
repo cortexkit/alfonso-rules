@@ -2,10 +2,12 @@ ane_direct
     Apple Neural Engine
 
 ane_direct.tight_packing
-    Sıkı yerleşim | Tight packing
+    Aynı anda birkaç kısa metin | Several short texts at once
+    older: Sıkı yerleşim | Tight packing
 
 cache_max_bytes
-    Model önbelleğinin boyutu | Model cache size
+    İndirilen modeller için alan (bayt) | Space for downloaded models (bytes)
+    older: Model önbelleğinin boyutu | Model cache size
 
 certify_observation
     Sertifika testi gözlemleri | Certification observations
@@ -17,22 +19,27 @@ inline
     Doğrudan istekler | Direct requests
 
 inline.byte_budget
-    İşlenen istekler için bayt bütçesi | In-flight byte budget
+    İşlenen istekler için RAM (bayt) | RAM for requests in progress (bytes)
+    older: İşlenen istekler için bayt bütçesi | In-flight byte budget
 
 inline.deadline_ms
-    İstek süre sınırı (ms) | Request deadline (ms)
+    İstekler için süre sınırı (milisaniye) | Time limit for a request (milliseconds)
+    older: İstek süre sınırı (ms) | Request deadline (ms)
 
 inline.estimated_execution_ms
-    Tahmini çalışma süresi (ms) | Estimated run time (ms)
+    Tahmini çalışma süresi (milisaniye) | Expected run time (milliseconds)
+    older: Tahmini çalışma süresi (ms) | Estimated run time (ms)
 
 inline.max_concurrent_workers
-    Eşzamanlı alt işlemler | Concurrent workers
+    En fazla eşzamanlı model sayısı | Models running at the same time
+    older: Eşzamanlı alt işlemler | Concurrent workers
 
 inline.max_items
     İstek başına öğe | Items per request
 
 inline.max_queue_ms
-    Kuyrukta bekleme sınırı (ms) | Queue wait limit (ms)
+    Öngörülen en uzun bekleme süresi (milisaniye) | Longest expected wait (milliseconds)
+    older: Kuyrukta bekleme sınırı (ms) | Queue wait limit (ms)
 
 inline.max_tokens
     İstek başına token | Tokens per request
@@ -41,28 +48,35 @@ jobs
     Arka plan işleri | Background jobs
 
 jobs.bulk_quantum_tokens
-    Toplu işlerin zamanlama birimi | Bulk scheduling quantum
+    İşin her adımındaki token sayısı | Tokens per step of a job
+    older: Toplu işlerin zamanlama birimi | Bulk scheduling quantum
 
 jobs.execution_ttl_ms
-    Çalışma süresi sınırı (ms) | Run time limit (ms)
+    Bir işin süre sınırı (milisaniye) | Time limit for a job (milliseconds)
+    older: Çalışma süresi sınırı (ms) | Run time limit (ms)
 
 jobs.result_page_bytes
-    Sonuç sayfasının boyutu | Result page size
+    Sonuç sayfasının boyutu (bayt) | Size of a page of results (bytes)
+    older: Sonuç sayfasının boyutu | Result page size
 
 jobs.result_retention_ttl_ms
-    Sonuçların saklanma süresi (ms) | Result retention (ms)
+    Sonuçların saklanma süresi (milisaniye) | Keep results for (milliseconds)
+    older: Sonuçların saklanma süresi (ms) | Result retention (ms)
 
 log
     Günlük kayıtları | Logging
 
 log.perf_interval_secs
-    Performans özeti aralığı (saniye) | Performance summary interval (s)
+    Performans özetleri arasındaki süre (saniye) | Time between performance summaries (seconds)
+    older: Performans özeti aralığı (saniye) | Performance summary interval (s)
 
 log.worker_forward_lines_per_sec
-    Alt işlemin saniyedeki günlük satırı | Worker log lines per second
+    İşlem başına günlük satırı sınırı (satır/saniye) | Log lines per second from a process
+    older: Alt işlemin saniyedeki günlük satırı | Worker log lines per second
 
 microllm_max_tokens
-    Üretilecek token sınırı | Generation token limit
+    Üretilen metnin uzunluk sınırı (token) | Longest generated text (tokens)
+    older: Üretilecek token sınırı | Generation token limit
 
 preload_models
     Başlangıç modelleri | Startup models
@@ -95,7 +109,8 @@ preload_models.[].kernel_revision
     Kernel sürümü | Kernel revision
 
 preload_models.[].max_tokens
-    Bağlam sınırı | Context limit
+    Girdi metninin uzunluk sınırı (token) | Longest text (tokens)
+    older: Bağlam sınırı | Context limit
 
 preload_models.[].minimum_cuda_driver_api
     Gereken en eski CUDA sürücüsü | Minimum CUDA driver
@@ -134,7 +149,15 @@ preload_models.[].tokenizer_path
     Tokenizer yolu | Tokenizer path
 
 preload_models.[].worker_bin
-    Alt işlemin programı | Worker executable
+    Modeli çalıştıran program | Program that runs the model
+    older: Alt işlemin programı | Worker executable
 
 preload_models.[].worker_runtime_dir
-    Alt işlemin çalışma klasörü | Worker runtime folder
+    Programın geçici dosyaları için klasör | Folder for the program's temporary files
+    older: Alt işlemin çalışma klasörü | Worker runtime folder
+
+speech
+    Konuşmanın yazıya dökülmesi | Speech to text
+
+speech.keep_loaded
+    Konuşmayı yazıya döken modelin bellekte kalması | Keep the speech model loaded

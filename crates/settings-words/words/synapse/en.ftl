@@ -1,71 +1,113 @@
 # The settings of the Local AI Engine: models that run on the person’s own computer. Most of it is for experts, so keep the words that they use.
 # Names of settings, their choices and what a safety level means for them. Each stands in a narrow row, so keep it short.
 
-# Direct Apple Neural Engine serving settings.
+# How models run on the Neural Engine.
 ane_direct = Apple Neural Engine
 
-# Enable tight packing on the direct ANE lane.
-ane_direct--tight_packing = Tight packing
+# Whether the Neural Engine of a Mac computes several short texts in one go. It’s faster on some Macs, and the results are the same.
+ane_direct--tight_packing = Several short texts at once
 
-# How much room downloaded models may take on the drive.
-cache_max_bytes = Model cache size
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+ane_direct--tight_packing---older = Tight packing
+
+# How much room downloaded models may take on the drive before files that no model needs are removed.
+cache_max_bytes = Space for downloaded models (bytes)
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+cache_max_bytes---older = Model cache size
 
 # Disclose engine-bound observations for the release certification runner only. Not in the pages of settings; only a card shows it.
 certify_observation = Certification observations
 
-# Base URL for Hugging Face model downloads.
+# Where models are downloaded from. Change it only to use a mirror of Hugging Face.
 hf_endpoint = Model download address
 
-# Limits for synchronous model requests.
+# Limits for requests that are answered at once. Larger ones become background jobs.
 inline = Direct requests
 
-# Byte budget for in-flight inline requests.
-inline--byte_budget = In-flight byte budget
+# How much RAM the texts of all requests may take that are being answered. A new request that doesn’t fit in is refused.
+inline--byte_budget = RAM for requests in progress (bytes)
 
-# Inline request deadline in milliseconds.
-inline--deadline_ms = Request deadline (ms)
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+inline--byte_budget---older = In-flight byte budget
 
-# Estimated inline execution time for admission, in milliseconds.
-inline--estimated_execution_ms = Estimated run time (ms)
+# How long a request may take if the program that asks says nothing about it.
+inline--deadline_ms = Time limit for a request (milliseconds)
 
-# How many programs compute direct requests at the same time. A “worker” is such a program here, not an agent.
-inline--max_concurrent_workers = Concurrent workers
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+inline--deadline_ms---older = Request deadline (ms)
+
+# How long a request usually takes. With this number the engine sees whether a new one can still be done in time.
+inline--estimated_execution_ms = Expected run time (milliseconds)
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+inline--estimated_execution_ms---older = Estimated run time (ms)
+
+# How many models may compute direct requests at the same time. Fewer need less memory of the graphics card.
+inline--max_concurrent_workers = Models running at the same time
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+inline--max_concurrent_workers---older = Concurrent workers
 
 # Maximum items in one inline request.
 inline--max_items = Items per request
 
-# Maximum time to queue an inline request, in milliseconds.
-inline--max_queue_ms = Queue wait limit (ms)
+# A request that would probably have to wait longer than this for its turn is refused at once.
+inline--max_queue_ms = Longest expected wait (milliseconds)
 
-# Maximum input tokens in one inline request.
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+inline--max_queue_ms---older = Queue wait limit (ms)
+
+# The most tokens in all texts of one request that is answered at once.
 inline--max_tokens = Tokens per request
 
-# Limits and retention for background jobs.
+# Limits for large requests, and how long their results are kept.
 jobs = Background jobs
 
-# How many tokens of a large job are computed before another job gets its turn.
-jobs--bulk_quantum_tokens = Bulk scheduling quantum
+# A large job is done in steps, and a search that waits goes first after each one. This is how many tokens a step has.
+jobs--bulk_quantum_tokens = Tokens per step of a job
 
-# Time allowed for job execution, in milliseconds.
-jobs--execution_ttl_ms = Run time limit (ms)
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+jobs--bulk_quantum_tokens---older = Bulk scheduling quantum
 
-# Target size of a job result page, in bytes.
-jobs--result_page_bytes = Result page size
+# A job that runs longer ends, and the rest of its results is missing.
+jobs--execution_ttl_ms = Time limit for a job (milliseconds)
 
-# Time to retain completed job results, in milliseconds.
-jobs--result_retention_ttl_ms = Result retention (ms)
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+jobs--execution_ttl_ms---older = Run time limit (ms)
 
-# Performance and worker logging settings.
+# A job hands over its results in pieces of about this size. Such a piece is called a page.
+jobs--result_page_bytes = Size of a page of results (bytes)
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+jobs--result_page_bytes---older = Result page size
+
+# How long the results of a finished job can still be read.
+jobs--result_retention_ttl_ms = Keep results for (milliseconds)
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+jobs--result_retention_ttl_ms---older = Result retention (ms)
+
+# What the engine writes into its log.
 log = Logging
 
-# Interval for performance summaries in seconds; zero disables them.
-log--perf_interval_secs = Performance summary interval (s)
+# How often a line in the log says how fast the engine was. 0 turns it off.
+log--perf_interval_secs = Time between performance summaries (seconds)
 
-# How many lines per second such a program may write into the log. A “worker” is a program here, not an agent.
-log--worker_forward_lines_per_sec = Worker log lines per second
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+log--perf_interval_secs---older = Performance summary interval (s)
 
-# Maximum tokens for MicroLLM generation.
-microllm_max_tokens = Generation token limit
+# How many lines each of the engine’s own programs may write into the log in a second.
+log--worker_forward_lines_per_sec = Log lines per second from a process
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+log--worker_forward_lines_per_sec---older = Worker log lines per second
+
+# How long a text may be at most that a model writes on this computer.
+microllm_max_tokens = Longest generated text (tokens)
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+microllm_max_tokens---older = Generation token limit
 
 # Heading for the models that are ready as soon as this part starts.
 preload_models = Startup models
@@ -97,8 +139,11 @@ preload_models--item--format = Format
 # The version of the small programs that compute the model on the graphics card.
 preload_models--item--kernel_revision = Kernel revision
 
-# How much text the model can take at once, in tokens.
-preload_models--item--max_tokens = Context limit
+# How long one text may be at most that the model reads.
+preload_models--item--max_tokens = Longest text (tokens)
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+preload_models--item--max_tokens---older = Context limit
 
 # The oldest driver of a graphics card by NVIDIA that is enough. CUDA is a name.
 preload_models--item--minimum_cuda_driver_api = Minimum CUDA driver
@@ -136,8 +181,20 @@ preload_models--item--task = Task
 # Where the file is that says how a text is cut into tokens.
 preload_models--item--tokenizer_path = Tokenizer path
 
-# Where the program is that computes the model. A “worker” is such a program here, not an agent.
-preload_models--item--worker_bin = Worker executable
+# Where the program is that computes the model.
+preload_models--item--worker_bin = Program that runs the model
 
-# The folder with what this program needs. A “worker” is a program here, not an agent.
-preload_models--item--worker_runtime_dir = Worker runtime folder
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+preload_models--item--worker_bin---older = Worker executable
+
+# Where the program that computes the model keeps files that it needs only for a while.
+preload_models--item--worker_runtime_dir = Folder for the program’s temporary files
+
+# The name in versions of Local AI Engine from before 2 January 2027. Remove it when nobody has such a version any more.
+preload_models--item--worker_runtime_dir---older = Worker runtime folder
+
+# Heading for how speech is turned into text on this computer.
+speech = Speech to text
+
+# Whether the model that turns speech into text stays in the RAM all the time, so that a voice message never waits for it.
+speech--keep_loaded = Keep the speech model loaded

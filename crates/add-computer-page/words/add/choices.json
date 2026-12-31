@@ -1,0 +1,5 @@
+{
+  "device": ["phone", "tablet", "computer"],
+  "secured": ["passcode", "screen_lock", "password"],
+  "check_by": ["icon", "fingerprint", "face", "screen_lock", "face_id", "touch_id", "windows_hello", "password", "then_verify"]
+}

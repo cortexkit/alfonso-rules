@@ -47,11 +47,12 @@ cache.hours.tz
     Saat dilimi | Time zone
 
 cache.keep_warm
-    Sohbetleri mesajlar arasında hazır tut | Keep conversations ready between messages
+    Sohbetlerin mesajlar arasında hazır tutulması | Keep chats ready between messages
     - Otomatik | Automatic
     - Her zaman | Always
     - Belirlenen saatlerde | Scheduled hours
     - Kapalı | Off
+    older: Sohbetleri mesajlar arasında hazır tut | Keep conversations ready between messages
 
 knowhow
     Beceri araması | Skill search
@@ -75,7 +76,8 @@ knowhow.provider
     - Kapalı | Off
 
 knowhow.semantic_ranking
-    Anlama göre aramayı kullan | Use meaning-based search
+    Bu projede anlama göre arama | Search by meaning in this project
+    older: Anlama göre aramayı kullan | Use meaning-based search
 
 notices
     Hatırlatmalar | Reminders
@@ -105,13 +107,16 @@ release_branches
     Yayın dalları | Release branches
 
 remote_exec
-    Yardımcı ajanlar için uzak derlemeler | Remote builds for workers
+    Yardımcı ajanların uzaktan çalıştırdığı komutlar | Remote runs for workers
+    older: Yardımcı ajanlar için uzak derlemeler | Remote builds for workers
 
 remote_exec.default_demand
-    Sunucudan istenen varsayılan özellikler | Default server requirements
+    Varsayılan derleme sunucusu | Default build server
+    older: Sunucudan istenen varsayılan özellikler | Default server requirements
 
 remote_exec.enabled
-    Uzak derlemelere ve testlere izin ver | Allow remote builds and tests
+    Uzaktan komut çalıştırma izni | Allow remote runs
+    older: Uzak derlemelere ve testlere izin ver | Allow remote builds and tests
 
 remote_tools
     Eşleştirilmiş bilgisayarlar | Paired computers
@@ -126,7 +131,8 @@ session_retention.athena
     İncelemeler ve şartname kampanyaları (gün) | Reviews and spec campaigns (days)
 
 session_retention.masons
-    Kod yazan yardımcı ajanlar (gün) | Coding workers (days)
+    Yardımcı ajanlar (gün) | Workers (days)
+    older: Kod yazan yardımcı ajanlar (gün) | Coding workers (days)
 
 session_retention.sidekicks
     Sidekick ajanları (gün) | Sidekicks (days)
@@ -138,7 +144,8 @@ workers.build_jobs
     Aynı anda yerel Rust derlemesi | Local Rust compiler slots
 
 workers.compaction
-    Kod yazan yardımcılarda Magic Context kullan | Use Magic Context for coding workers
+    Yardımcı ajanlar için Magic Context kullanımı | Use Magic Context for workers
+    older: Kod yazan yardımcılarda Magic Context kullan | Use Magic Context for coding workers
 
 workers.max_depth
     Görev devretme düzeyi | Delegation levels

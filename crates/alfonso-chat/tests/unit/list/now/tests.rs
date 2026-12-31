@@ -276,8 +276,8 @@ fn stop_everything_is_a_separate_choice_from_stopping_the_turn() {
 
 #[test]
 fn a_watch_can_withdraw_guarded_retry_without_closing_the_chat() {
-    let opening = fixture!("chat-list-retry-unsent-v2/opening.json");
-    let changed = fixture!("chat-list-retry-unsent-v2/changed.json");
+    let opening = fixture!("chat-list-retry-unsent-v3/opening.json");
+    let changed = fixture!("chat-list-retry-unsent-v3/changed.json");
     let mut desk = Desk::new();
     desk.held.opened(&serde_json::from_str(opening).unwrap());
     desk.take(Some(RECEIVED));
@@ -289,7 +289,7 @@ fn a_watch_can_withdraw_guarded_retry_without_closing_the_chat() {
     assert!(sender.steers());
     // The older sender is a separate opening at revision 4, not a rollback
     // of the current watch, which already delivered revision 5.
-    let older = fixture!("chat-list-retry-unsent-v2/older.json");
+    let older = fixture!("chat-list-retry-unsent-v3/older.json");
     let mut desk = Desk::new();
     desk.held.opened(&serde_json::from_str(older).unwrap());
     desk.take(Some(RECEIVED));

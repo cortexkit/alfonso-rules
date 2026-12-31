@@ -56,18 +56,21 @@ cache--hours--to = End time
 cache--hours--tz = Time zone
 
 # Keeps what the provider holds ready for a chat, so that the next reply comes faster. It can use up more of the limit.
-cache--keep_warm = Keep conversations ready between messages
+cache--keep_warm = Keep chats ready between messages
 
-# A choice of “Keep conversations ready between messages”.
+# The name before Agent Coordination 0.1.19. Remove it when nobody has an older version any more.
+cache--keep_warm---older = Keep conversations ready between messages
+
+# A choice of “Keep chats ready between messages”.
 cache--keep_warm---choice-auto = Automatic
 
-# A choice of “Keep conversations ready between messages”.
+# A choice of “Keep chats ready between messages”.
 cache--keep_warm---choice-always = Always
 
-# A choice of “Keep conversations ready between messages”.
+# A choice of “Keep chats ready between messages”.
 cache--keep_warm---choice-hours = Scheduled hours
 
-# A choice of “Keep conversations ready between messages”.
+# A choice of “Keep chats ready between messages”.
 cache--keep_warm---choice-off = Off
 
 # Fonsos can find skills by matching words and meaning.
@@ -97,8 +100,11 @@ knowhow--provider---choice-openai-compatible = OpenAI-compatible endpoint
 # A choice of “Search by meaning”.
 knowhow--provider---choice-off = Off
 
-# Turn off to keep this project’s searches and skill text out of the embedding service.
-knowhow--semantic_ranking = Use meaning-based search
+# Whether skills are also found by what they mean. When it’s off, the searches and skills of this project don’t go to the embedding service.
+knowhow--semantic_ranking = Search by meaning in this project
+
+# The name before Agent Coordination 0.1.20. Remove it when nobody has an older version any more.
+knowhow--semantic_ranking---older = Use meaning-based search
 
 # Manage reminders about open questions and delayed work.
 notices = Reminders
@@ -127,14 +133,23 @@ plans--apply_at_next_view_after_hours = Delay before applying (hours)
 # Count work merged into these branches as shipped, in addition to the default branch.
 release_branches = Release branches
 
-# These settings apply to delegated workers, not commands a Fonso runs directly.
-remote_exec = Remote builds for workers
+# Heading for commands of workers that run on a build server and not on this computer. What a Fonso itself runs has settings elsewhere.
+remote_exec = Remote runs for workers
 
-# Optional. Use these requirements when a worker requests a remote build without specifying them. For example, linux requests a Linux server.
-remote_exec--default_demand = Default server requirements
+# The name before Agent Coordination 0.1.19. Remove it when nobody has an older version any more.
+remote_exec---older = Remote builds for workers
 
-# Off unless you allow workers to send a copy of the project to a build server. A workspace or project can turn this off, but cannot grant permission.
-remote_exec--enabled = Allow remote builds and tests
+# The build server that a worker’s command goes to when the worker names none, for example one with Linux.
+remote_exec--default_demand = Default build server
+
+# The name before Agent Coordination 0.1.19. Remove it when nobody has an older version any more.
+remote_exec--default_demand---older = Default server requirements
+
+# Whether workers may send a copy of the project to a build server and run commands there.
+remote_exec--enabled = Allow remote runs
+
+# The name before Agent Coordination 0.1.19. Remove it when nobody has an older version any more.
+remote_exec--enabled---older = Allow remote builds and tests
 
 # Controls access to tools on other computers, separately from build servers.
 remote_tools = Paired computers
@@ -148,8 +163,11 @@ session_retention = Worker chat history
 # Includes chats used to gather evidence for a review.
 session_retention--athena = Reviews and spec campaigns (days)
 
-# How many days a finished worker’s chat, instructions and run record are kept. 0 deletes them soon after the work is settled.
-session_retention--masons = Coding workers (days)
+# Below the heading “Worker chat history”: how many days the chat of a finished worker is kept.
+session_retention--masons = Workers (days)
+
+# The name before Agent Coordination 0.1.19. Remove it when nobody has an older version any more.
+session_retention--masons---older = Coding workers (days)
 
 # Chats used for read-only research and comment reviews.
 session_retention--sidekicks = Sidekicks (days)
@@ -160,8 +178,11 @@ workers = Workers
 # Development only. Limits concurrent Rust compilations across worker checkouts. Zero or no value disables the limit. Not in the pages of settings; only a card shows it.
 workers--build_jobs = Local Rust compiler slots
 
-# On supported runners, coding workers can shorten long conversations and retrieve earlier details. This does not give them long-term memory.
-workers--compaction = Use Magic Context for coding workers
+# Whether workers may shorten a long chat and look up what was cut. Magic Context is the name of the program that does it.
+workers--compaction = Use Magic Context for workers
+
+# The name before Agent Coordination 0.1.19. Remove it when nobody has an older version any more.
+workers--compaction---older = Use Magic Context for coding workers
 
 # At 1, only the Fonso can start workers. At 2, those workers can also start workers.
 workers--max_depth = Delegation levels

@@ -47,11 +47,12 @@ cache.hours.tz
     Zeitzone | Time zone
 
 cache.keep_warm
-    Chats zwischen Nachrichten bereithalten | Keep conversations ready between messages
+    Chats zwischen Nachrichten bereithalten | Keep chats ready between messages
     - Automatisch | Automatic
     - Immer | Always
     - Zu festgelegten Zeiten | Scheduled hours
     - Aus | Off
+    older: Chats zwischen Nachrichten bereithalten | Keep conversations ready between messages
 
 knowhow
     Skill-Suche | Skill search
@@ -75,7 +76,8 @@ knowhow.provider
     - Aus | Off
 
 knowhow.semantic_ranking
-    Suche nach Bedeutung nutzen | Use meaning-based search
+    Suche nach Bedeutung in diesem Projekt | Search by meaning in this project
+    older: Suche nach Bedeutung nutzen | Use meaning-based search
 
 notices
     Erinnerungen | Reminders
@@ -105,13 +107,16 @@ release_branches
     Release-Branches | Release branches
 
 remote_exec
-    Remote-Builds für Hilfsagenten | Remote builds for workers
+    Remote-Ausführungen für Hilfsagenten | Remote runs for workers
+    older: Remote-Builds für Hilfsagenten | Remote builds for workers
 
 remote_exec.default_demand
-    Standardanforderungen an den Server | Default server requirements
+    Standard-Build-Server | Default build server
+    older: Standardanforderungen an den Server | Default server requirements
 
 remote_exec.enabled
-    Remote-Builds und -Tests erlauben | Allow remote builds and tests
+    Remote-Ausführungen erlauben | Allow remote runs
+    older: Remote-Builds und -Tests erlauben | Allow remote builds and tests
 
 remote_tools
     Gekoppelte Computer | Paired computers
@@ -126,7 +131,8 @@ session_retention.athena
     Durchsichten und Planungskampagnen (Tage) | Reviews and spec campaigns (days)
 
 session_retention.masons
-    Programmierende Hilfsagenten (Tage) | Coding workers (days)
+    Hilfsagenten (Tage) | Workers (days)
+    older: Programmierende Hilfsagenten (Tage) | Coding workers (days)
 
 session_retention.sidekicks
     Sidekicks (Tage) | Sidekicks (days)
@@ -138,7 +144,8 @@ workers.build_jobs
     Gleichzeitige lokale Rust-Compiler | Local Rust compiler slots
 
 workers.compaction
-    Magic Context für programmierende Hilfsagenten | Use Magic Context for coding workers
+    Magic Context für Hilfsagenten nutzen | Use Magic Context for workers
+    older: Magic Context für programmierende Hilfsagenten | Use Magic Context for coding workers
 
 workers.max_depth
     Ebenen der Weitergabe | Delegation levels

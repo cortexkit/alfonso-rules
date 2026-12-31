@@ -121,7 +121,9 @@ call_voice_gpt_live
     - Orkun (Türkçe) | Orkun (Turkish)
 
 interactive_max_s
-    Kısa kayıtların süre sınırı | Short recording limit
+    Kısa sayılan kayıtların en uzun süresi (saniye) | Recordings count as short up to (seconds)
+    older: Kısa kayıtların süre sınırı | Short recording limit
+    older: Kısa sayılan kaydın en uzun süresi (saniye) | Longest short recording (seconds)
 
 local_speech_model
     Bu bilgisayardaki konuşma tanıma modeli | Speech model on this computer
@@ -129,18 +131,21 @@ local_speech_model
     - Parakeet
 
 pack_max_bytes
-    Yazım ipuçlarının boyut sınırı | Spelling hints size limit
+    Yazım ipuçlarının boyut sınırı (bayt) | Spelling hints size limit (bytes)
+    older: Yazım ipuçlarının boyut sınırı | Spelling hints size limit
 
 privacy
     Gizlilik | Privacy
 
 privacy.image
-    Resimler | Images
+    Fonsoların yaptığı resimler | Images by Fonsos
+    older: Resimler | Images
 
 privacy.image.media
-    Resimler | Images
+    Gidebileceği yer | Where it may go
     - Bulut motorlarına izin ver | Cloud engines allowed
     - Cihazlarımda kalsın | Keep on my devices
+    older: Resimler | Images
 
 privacy.stream_transcribe
     Canlı dikte | Live dictation
@@ -149,11 +154,12 @@ privacy.stream_transcribe.bias_remote
     Yazım ipuçlarını gönder | Send spelling hints
 
 privacy.stream_transcribe.media
-    Ses | Audio
+    Gidebileceği yer | Where it may go
     - Bulut motorlarına izin ver | Cloud engines allowed
     - Cihazlarımda kalsın | Keep on my devices
     balanced, careful, open: Canlı dikte, buluttaki konuşma tanıma motorlarını kullanır | Live dictation uses cloud speech engines
     locked: Canlı dikte cihazlarınızda kalır | Live dictation stays on your devices
+    older: Ses | Audio
 
 privacy.transcribe
     Sesli mesajlar ve Fonsonun yazıya döktüğü kayıtlar | Voice messages and Fonso transcripts
@@ -164,32 +170,52 @@ privacy.transcribe.bias_remote
     locked: Fonso adları sesli mesajlarla veya Fonsonun yazıya döktüğü kayıtlarla birlikte gönderilmez | Fonso names never go with voice messages or Fonso transcripts
 
 privacy.transcribe.media
-    Ses | Audio
+    Gidebileceği yer | Where it may go
     - Bulut motorlarına izin ver | Cloud engines allowed
     - Cihazlarımda kalsın | Keep on my devices
     balanced, careful, open: Sesli mesajlar ve Fonsonun yazıya döktüğü kayıtlar için bulutta konuşma tanıma kullanılabilir | Voice messages and Fonso transcripts can use cloud speech engines
     locked: Sesli mesajlar ve Fonsonun yazıya döktüğü ses kayıtları cihazlarınızda kalır | Audio for voice messages and Fonso transcripts stays on your devices
+    older: Ses | Audio
+
+privacy.*
+    Diğer medya türleri | Other media
+
+privacy.*.media
+    Gidebileceği yer | Where it may go
+    - Bulut motorlarına izin ver | Cloud engines allowed
+    - Cihazlarımda kalsın | Keep on my devices
+    older: Ses | Audio
 
 provider_rate_per_min
-    Sağlayıcı başına istek sınırı | Provider request caps
+    Sağlayıcı başına istek sınırı (istek/dakika) | Provider limits (requests per minute)
+    older: Sağlayıcı başına istek sınırı | Provider request caps
+
+provider_rate_per_min.*
+    Dakikadaki istek sayısı | Requests per minute
 
 queue_depth
-    Kuyruk uzunluğu | Queue size
+    Kuyruktaki en fazla iş sayısı | Most jobs in the queue
+    older: Kuyruk uzunluğu | Queue size
+    older: Bekleyebilecek iş sayısı | Jobs that can wait
 
 queue_full_retry_ms
-    Kuyruk doluyken bekleme süresi | Retry wait when queue is full
+    Kuyruk doluyken yeniden deneme aralığı (milisaniye) | Wait before another try when the queue is full (milliseconds)
+    older: Kuyruk doluyken bekleme süresi | Retry wait when queue is full
 
 realtime_concurrency
     Aynı anda arama ve dikte | Calls and dictation at once
 
 renewal_retry_ms
-    Yenilemeyi yeniden deneme aralığı | Renewal retry wait
+    İzni yeniden istemek için bekleme süresi (milisaniye) | Wait before asking for a permission again (milliseconds)
+    older: Yenilemeyi yeniden deneme aralığı | Renewal retry wait
+    older: İzin yenileme isteğini yineleme aralığı (milisaniye) | Wait before a permission is renewed again (milliseconds)
 
 transcribe_concurrency
     Aynı anda yazıya dökülen kayıtlar | Transcriptions at once
 
 vendor_timeout_s
-    Sağlayıcı için süre sınırı | Provider timeout
+    Sağlayıcıya gönderilen istekler için süre sınırı (saniye) | Provider time limit (seconds)
+    older: Sağlayıcı için süre sınırı | Provider timeout
 
 voice_message_model
     Sesli mesaj modeli | Voice message model

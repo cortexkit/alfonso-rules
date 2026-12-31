@@ -4,6 +4,12 @@ Only the titles, on a phone, from Studio
 „Key Guard“ wurde von Studio entfernt
 Die Persona von Mara ist auf Studio nicht mehr installiert.
 Mara, Sable, Wren und noch 4 können auf Studio gerade keine Nachrichten annehmen
+Mara macht im neuesten Chat weiter.
+Mara kann im neuesten Chat noch nicht weitermachen.
+Der neueste Chat von Mara wurde noch nicht gefunden.
+Mara kann noch nicht weitermachen.
+Mara bleibt im jetzigen Chat.
+Mara, Sable, Wren und noch 4 können auf Studio gerade keine Nachrichten annehmen
 Der Chat von Mara ist nicht gestartet
 Der Chat von Mara lehnt Nachrichten ab
 Eigene Dateien von Mara sind noch auf Studio
@@ -36,6 +42,7 @@ Ausgabenlimit reicht vielleicht nicht für den nächsten Schritt: $5.00 pro Tag
 Ausgabenlimit aufgebraucht: $5.00 pro Monat
 Ein Hilfsagent von Mara kommt nicht weiter
 Arbeit wartet auf ein freies Modell
+Die Arbeit wartet auf deine Entscheidung zu einem Schlüssel mit Abrechnung pro Nutzung.
 Arbeit wartet, bis Example Model wieder frei ist
 Mara steckt beim Wechsel zu Claude Code fest
 Claude Code ist noch nicht bereit für Mara
@@ -151,6 +158,31 @@ Mara, Sable, Wren und noch 4 können auf Studio gerade keine Nachrichten annehme
 --- on a phone, from a computer without a name
 Mara, Sable, Wren und noch 4 können auf einem deiner Computer gerade keine Nachrichten annehmen
     Die Daten des Computers wurden kopiert oder wiederhergestellt, und CortexKit muss noch bestätigen, welche Fonsos auf ihm arbeiten. Nachrichten warten bis dahin. Sorg dafür, dass der Computer online ist. Falls es so bleibt, sieh nach, ob es ein Update gibt.
+
+=== fonso-newest-chat-goes-on
+--- on that computer
+Mara macht im neuesten Chat weiter.
+    Nach dem Zurücksetzen auf einen früheren Stand kannte CortexKit nur einen älteren Chat von Mara. Inzwischen hat CortexKit den neuesten Chat gefunden, und Mara arbeitet dort weiter.
+
+=== fonso-newest-chat-not-yet
+--- on that computer
+Mara kann im neuesten Chat noch nicht weitermachen.
+    CortexKit wurde auf einen früheren Stand zurückgesetzt. Mara muss zurück in den neuesten Chat, doch das Programm, in dem er läuft, kann ihn noch nicht fortsetzen. Nachrichten an Mara bleiben in der Warteschlange. CortexKit versucht es weiter.
+
+=== fonso-newest-chat-not-found
+--- on that computer
+Der neueste Chat von Mara wurde noch nicht gefunden.
+    Seit dem Zurücksetzen auf einen früheren Stand kennt CortexKit nur einen älteren, bereits beendeten Chat von Mara. Nachrichten an Mara bleiben in der Warteschlange, und CortexKit sucht jede Stunde erneut. Falls Mara auf einem anderen deiner Computer gearbeitet hat, schalte den Computer ein.
+
+=== fonso-newest-chat-not-known
+--- on that computer
+Mara kann noch nicht weitermachen.
+    Nach dem Zurücksetzen auf einen früheren Stand muss CortexKit erst herausfinden, welcher Chat von Mara der neueste ist. Das zuständige Programm antwortet noch nicht. Nachrichten an Mara bleiben in der Warteschlange, und CortexKit fragt weiter nach.
+
+=== fonso-newest-chat-newer-gone
+--- on that computer
+Mara bleibt im jetzigen Chat.
+    Du hast den neueren Chat gewählt, aber er ist nicht mehr da. Mara macht im jetzigen Chat weiter.
 
 === fonso-chat-missing
 --- on that computer
@@ -409,6 +441,11 @@ Ein Hilfsagent von Mara kommt nicht weiter
 --- on that computer
 Arbeit wartet auf ein freies Modell
     Eine Aufgabe wartet seit 27 Dec, 09:50. Alle Modelle, die für diese Arbeit erlaubt sind, sind beschäftigt oder haben ihr Limit erreicht. Nächster Versuch: 27 Dec, 10:10. Die Arbeit geht von selbst weiter.
+
+=== work-waits-for-paid-choice
+--- on that computer
+Die Arbeit wartet auf deine Entscheidung zu einem Schlüssel mit Abrechnung pro Nutzung.
+    Das einzige Modell, das diese Arbeit erledigen könnte, braucht einen Schlüssel, bei dem du für jede Nutzung zahlst. Entscheide unter „Anmeldungen und Schlüssel“, ob Fonsos ihn verwenden dürfen. Ohne deine Zustimmung wartet die Arbeit weiter.
 
 === work-waits-for-room
 --- on that computer

@@ -8,7 +8,8 @@ cancel_other_checkout_requires_force
     Arbeitskopie vor dem Abbrechen prüfen | Check the checkout before cancelling a job
 
 direct_exec_max_timeout_secs
-    Zeitlimit direkter Jobs (Sekunden) | Longest direct-run timeout (seconds)
+    Längstes Zeitlimit für einen direkten Job (Sekunden) | Longest time limit for a direct run (seconds)
+    older: Zeitlimit direkter Jobs (Sekunden) | Longest direct-run timeout (seconds)
 
 linux_jobs_online_by_default
     Linux-Jobs standardmäßig online | Linux jobs online by default
@@ -16,7 +17,8 @@ linux_jobs_online_by_default
     careful, locked: Build-Jobs unter Linux haben nur auf Anfrage Zugang zum Internet | Linux build jobs reach the internet only when they ask
 
 memory_sizes
-    RAM-Größen für Jobs | Job memory sizes
+    RAM-Bedarf je Job angeben lassen | Let jobs choose their RAM size
+    older: RAM-Größen für Jobs | Job memory sizes
 
 network_routing
     Internetzugang für Linux-Jobs | Internet access for Linux jobs

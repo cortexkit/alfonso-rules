@@ -1442,3 +1442,17 @@ fonso_persona_missing = { $computer ->
        *[other] Le persona de { $fonso } n’est plus installé sur { $computer }.
     }
 fonso_persona_missing_more = { $fonso } continue de travailler avec les instructions et les outils dont il dispose. Pour apporter des modifications, réinstallez le persona depuis le Catalogue ou choisissez-en un autre sur la page de { $fonso }.
+fonso_newest_chat = { $state ->
+        [goes_on] { $fonso } continue dans sa discussion la plus récente.
+        [not_yet] { $fonso } ne peut pas encore continuer dans sa discussion la plus récente.
+        [not_found] La discussion la plus récente de { $fonso } n’a pas encore été retrouvée.
+        [not_known] { $fonso } ne peut pas encore continuer.
+       *[newer_gone] { $fonso } reste dans sa discussion actuelle.
+    }
+fonso_newest_chat_more = { $state ->
+        [goes_on] En revenant à un état antérieur, { -cortexkit } ne connaissait plus qu’une ancienne discussion de { $fonso }. { -cortexkit } a retrouvé la plus récente et { $fonso } y travaille de nouveau.
+        [not_yet] { -cortexkit } est revenu à un état antérieur. { $fonso } doit reprendre sa discussion la plus récente, mais le programme qui la gère ne le permet pas encore. Les messages destinés à { $fonso } restent en attente et { -cortexkit } continue d’essayer.
+        [not_found] Depuis son retour à un état antérieur, { -cortexkit } ne connaît plus qu’une ancienne discussion de { $fonso }, déjà terminée. Les messages destinés à { $fonso } restent en attente et { -cortexkit } relance la recherche toutes les heures. Si { $fonso } a travaillé sur un autre de vos ordinateurs, allumez-le.
+        [not_known] Après son retour à un état antérieur, { -cortexkit } doit d’abord déterminer quelle discussion de { $fonso } est la plus récente. Le programme qui détient cette information n’a pas encore répondu. Les messages destinés à { $fonso } restent en attente et { -cortexkit } continue de l’interroger.
+       *[newer_gone] Vous avez choisi la discussion plus récente, mais elle n’est plus là. { $fonso } continue dans sa discussion actuelle.
+    }

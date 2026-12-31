@@ -5,10 +5,12 @@ antigravity.enabled
     运行 Antigravity | Run Antigravity
 
 antigravity.fork_tools
-    快速提问可用的工具 | Quick-question tools
+    快速提问可用的工具 | Tools for quick questions
+    older: 快速提问可用的工具 | Quick-question tools
 
 carry_containment
-    重新启动时让智能体程序继续运行 | Keep hosts across restarts
+    更新期间让聊天继续运行 | Keep chats running during an update
+    older: 重新启动时让智能体程序继续运行 | Keep hosts across restarts
 
 claude_code
     Claude Code
@@ -17,40 +19,69 @@ claude_code.enabled
     运行 Claude Code | Run Claude Code
 
 claude_code.fork_tools
-    快速提问可用的工具 | Quick-question tools
+    快速提问可用的工具 | Tools for quick questions
+    older: 快速提问可用的工具 | Quick-question tools
 
 opencode2
     OpenCode 2
 
 opencode2.drain_max_minutes
-    等待程序完成工作的时间 | Host drain time
+    重新启动前的最长等待时间（分钟） | Longest wait before a restart (minutes)
+    older: 等待程序完成工作的时间 | Host drain time
 
 opencode2.enabled
     运行 OpenCode 2 | Run OpenCode 2
 
 opencode2.enabled_providers
-    已启用的提供商 | Enabled providers
+    OpenCode 2 中的 AI 提供商 | AI providers in OpenCode 2
+    older: 已启用的提供商 | Enabled providers
 
 opencode2.env
     环境变量 | Environment variables
 
 opencode2.fork_tools
-    快速提问可用的工具 | Quick-question tools
+    快速提问可用的工具 | Tools for quick questions
+    older: 快速提问可用的工具 | Quick-question tools
 
 opencode2.worker_server
-    为辅助智能体使用单独的服务器 | Separate server for workers
+    辅助智能体单独使用的 OpenCode 2 | Separate OpenCode 2 for workers
+    older: 为辅助智能体使用单独的服务器 | Separate server for workers
 
 payer
-    会话的计费声明 | Session billing declarations
+    费用统计 | Counting costs
+    older: 会话的计费声明 | Session billing declarations
 
 payer.declare
-    声明计费信息的程序 | Declared billing hosts
+    纳入费用统计的程序 | Programs whose costs are counted
+    older: 声明计费信息的程序 | Declared billing hosts
+
+personal_apps
+    你自己的 OpenCode 和 Pi | Your own OpenCode and Pi
+
+personal_apps.*.background_extensions
+    后台工作的扩展 | Extensions for background work
+
+personal_apps.*.guidance
+    记忆使用说明 | Memory guidance
+
+personal_apps.*.guidance_skip_marks
+    跳过记忆使用说明的标记 | Marks that skip the memory guidance
+
+personal_apps.*.projects
+    各项目的单独设置 | Settings for single projects
+
+personal_apps.*.projects.*.guidance
+    记忆使用说明 | Memory guidance
+
+personal_apps.*.projects.*.guidance_skip_marks
+    跳过记忆使用说明的标记 | Marks that skip the memory guidance
 
 pi
     Pi
 
 pi.drain_max_minutes
-    等待程序完成工作的时间 | Host drain time
+    重新启动前的最长等待时间（分钟） | Longest wait before a restart (minutes)
+    older: 等待程序完成工作的时间 | Host drain time
 
 pi.enabled
     运行 Pi | Run Pi
@@ -59,10 +90,13 @@ pi.env
     环境变量 | Environment variables
 
 pi.fork_tools
-    快速提问可用的工具 | Quick-question tools
+    快速提问可用的工具 | Tools for quick questions
+    older: 快速提问可用的工具 | Quick-question tools
 
 pi.idle_stop_minutes
-    Pi 闲置多久后停止 | Pi idle timeout
+    多久后停止闲置的 Pi（分钟） | Stop an idle Pi after (minutes)
+    older: Pi 闲置多久后停止 | Pi idle timeout
 
 pi.sessions_max
-    并发的 Pi 会话 | Concurrent Pi sessions
+    同时运行的 Pi 程序上限 | Most Pi programs at once
+    older: 并发的 Pi 会话 | Concurrent Pi sessions

@@ -393,3 +393,67 @@ fn paused_and_queued_account_limit_use_the_same_reset_but_keep_the_retry() {
         );
     }
 }
+
+/// A chat whose accounts are used up, while its message waits and after it was refused. The run also names the next day, when the account
+/// that failed is free again: with several accounts another one can be free earlier, so that day alone says nothing about the message.
+#[test]
+fn recorded_chats_name_the_first_account_that_is_free_again() {
+    const FIRST: i64 = 1_900_000_300_000;
+    const FAILED: i64 = 1_900_086_400_000;
+    for (name, recorded, send_waits, send_refused, run_waits, run_ended) in [
+        (
+            "first",
+            fixture!("chat-list-pool-reset-v2/first_known_reset.json"),
+            Some(FIRST),
+            Some(FIRST),
+            Some(FIRST),
+            Some(FIRST),
+        ),
+        (
+            "several",
+            fixture!("chat-list-pool-reset-v2/multiple_accounts_no_time.json"),
+            None,
+            None,
+            None,
+            None,
+        ),
+        (
+            "one",
+            fixture!("chat-list-pool-reset-v2/one_account_no_time.json"),
+            None,
+            None,
+            None,
+            Some(FAILED),
+        ),
+        (
+            "no snapshot",
+            fixture!("chat-list-pool-reset-v2/no_snapshot.json"),
+            None,
+            None,
+            None,
+            Some(FAILED),
+        ),
+    ] {
+        let recorded: Value = serde_json::from_str(recorded).unwrap();
+        for (read, send, run) in [
+            ("waiting", send_waits, run_waits),
+            ("ended", send_refused, run_ended),
+        ] {
+            let entries = &recorded[read]["entries"];
+            let entry = serde_json::from_value(entries[3].clone()).unwrap();
+            let at = |reset: Option<AccountLimitReset>| reset.map(AccountLimitReset::resets_at_ms);
+            assert_eq!(
+                at(QueuedSend::of_entry(&entry).unwrap().account_limit_reset()),
+                send,
+                "{name}: the message, {read}"
+            );
+            let last: LastRun =
+                serde_json::from_value(entries[4]["content"]["lastRun"].clone()).unwrap();
+            assert_eq!(
+                at(last.account_limit_reset()),
+                run,
+                "{name}: the run, {read}"
+            );
+        }
+    }
+}

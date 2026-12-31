@@ -8,7 +8,8 @@ cancel_other_checkout_requires_force
     取消作业前检查工作树 | Check the checkout before cancelling a job
 
 direct_exec_max_timeout_secs
-    直接运行的最长时限（秒） | Longest direct-run timeout (seconds)
+    直接运行的最长时限（秒） | Longest time limit for a direct run (seconds)
+    older: 直接运行的最长时限（秒） | Longest direct-run timeout (seconds)
 
 linux_jobs_online_by_default
     Linux 作业默认联网 | Linux jobs online by default
@@ -16,7 +17,8 @@ linux_jobs_online_by_default
     careful, locked: Linux 构建作业只有在提出请求时才能访问互联网 | Linux build jobs reach the internet only when they ask
 
 memory_sizes
-    作业的内存大小 | Job memory sizes
+    允许作业指定所需内存 | Let jobs choose their RAM size
+    older: 作业的内存大小 | Job memory sizes
 
 network_routing
     Linux 作业的互联网访问权限 | Internet access for Linux jobs

@@ -28,8 +28,11 @@ browser = Fonso browser
 # Former setting, now fixed. Kept only so existing settings files still load; its value is ignored. Not in the pages of settings; only a card shows it.
 browser--browser_exit_observation_deadline_ms = Browser exit check time limit
 
-# Minutes without browser actions before the Fonso browser closes.
-browser--browser_idle_timeout_minutes = Close an unused browser after
+# After so many minutes in which nothing happens in it, the browser of a Fonso closes.
+browser--browser_idle_timeout_minutes = Close an unused browser after (minutes)
+
+# The name before Browser and Computer Use 0.5.0. Remove it when nobody has an older version any more.
+browser--browser_idle_timeout_minutes---older = Close an unused browser after
 
 # Former setting, replaced by the minutes setting. Used, rounded up to whole minutes, only when the minutes setting is not set. Not in the pages of settings; only a card shows it.
 browser--browser_idle_timeout_ms = Close an unused browser after (milliseconds)
@@ -43,13 +46,16 @@ browser--expected_identity = Expected browser identity
 # Former setting, now fixed. Kept only so existing settings files still load; its value is ignored. Not in the pages of settings; only a card shows it.
 browser--launch_handshake_deadline_ms = Browser start time limit
 
-# Whether a Fonso gets a browser of its own when it needs one. It uses the Google Chrome of this computer.
-browser--mode = Fonso browser
+# Whether each Fonso gets a browser of its own when it needs one, apart from the person’s. It uses the Google Chrome of this computer.
+browser--mode = Own browser for each Fonso
 
-# A choice of “Fonso browser”.
+# The name before Browser and Computer Use 0.5.0. Remove it when nobody has an older version any more.
+browser--mode---older = Fonso browser
+
+# A choice of “Own browser for each Fonso”.
 browser--mode---choice-automatic = Automatic
 
-# A choice of “Fonso browser”.
+# A choice of “Own browser for each Fonso”.
 browser--mode---choice-off = Off
 
 # Former setting, now fixed. Kept only so existing settings files still load; its value is ignored. Not in the pages of settings; only a card shows it.
@@ -89,12 +95,15 @@ computer_use--app_use = How apps are used
 computer_use--permission_notices = Tell you when your Mac asks for a permission
 
 # Whether the person is asked each time, or once for 30 minutes, before a Fonso uses the person’s own mouse in an app.
-computer_use--takeover_approval = Takeover approval
+computer_use--takeover_approval = Approval for using your mouse
 
-# Beside the safety levels balanced, careful and open: what the level means for “Takeover approval”.
+# The name before Browser and Computer Use 0.5.0. Remove it when nobody has an older version any more.
+computer_use--takeover_approval---older = Takeover approval
+
+# Beside the safety levels balanced, careful and open: what the level means for “Approval for using your mouse”.
 computer_use--takeover_approval---safety-balanced = One approval allows use of your mouse in an app for 30 minutes
 
-# Beside the safety level locked: what the level means for “Takeover approval”.
+# Beside the safety level locked: what the level means for “Approval for using your mouse”.
 computer_use--takeover_approval---safety-locked = Each use of your mouse asks you
 
 # Heading for how the browser and the apps are watched, so that something stuck is noticed. Not in the pages of settings; only a card shows it.

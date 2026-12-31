@@ -1,0 +1,1018 @@
+{
+ "schema": "cortexkit.settings-texts/v1",
+ "parts": [
+  {
+   "part": "aft",
+   "settings": [
+    {
+     "path": "backup",
+     "title": "Undo backups"
+    },
+    {
+     "path": "bash.memory_limit_mib",
+     "title": "Command memory limit (MiB)"
+    },
+    {
+     "path": "bash.subagent_background",
+     "title": "Subagent background commands"
+    },
+    {
+     "path": "bash.watch_sync_max_ms",
+     "title": "Maximum watch wait (milliseconds)"
+    },
+    {
+     "path": "bash.worker_wait_max_ms",
+     "title": "Maximum subagent wait (milliseconds)"
+    },
+    {
+     "path": "harnesses",
+     "title": "Per-agent overrides"
+    },
+    {
+     "path": "harnesses.*.bash.memory_limit_mib",
+     "title": "Command memory limit (MiB)"
+    },
+    {
+     "path": "harnesses.*.bash.subagent_background",
+     "title": "Subagent background commands"
+    },
+    {
+     "path": "harnesses.*.bash.watch_sync_max_ms",
+     "title": "Maximum watch wait (milliseconds)"
+    },
+    {
+     "path": "harnesses.*.bash.worker_wait_max_ms",
+     "title": "Maximum subagent wait (milliseconds)"
+    },
+    {
+     "path": "harnesses.*.search.rerank.model",
+     "title": "Model"
+    },
+    {
+     "path": "harnesses.*.semantic",
+     "title": "Meaning search"
+    },
+    {
+     "path": "indexes.semantic",
+     "title": "Meaning search index"
+    },
+    {
+     "path": "lsp.servers.*.root_markers",
+     "title": "Project root markers"
+    },
+    {
+     "path": "lsp.worker_rust_analyzers",
+     "title": "Maximum worker rust-analyzers"
+    },
+    {
+     "path": "memory",
+     "title": "Memory profile"
+    },
+    {
+     "path": "remote_exec.default_demand",
+     "title": "Default runner"
+    },
+    {
+     "path": "sandbox.escape",
+     "title": "Sandbox escape"
+    },
+    {
+     "path": "sandbox.profile.head",
+     "title": "Main agent sandbox level",
+     "safety": [
+      {
+       "level": "balanced",
+       "line": "Main agents' commands can't read passwords or keys"
+      },
+      {
+       "level": "careful",
+       "line": "Main agents' commands can't read passwords or keys"
+      },
+      {
+       "level": "locked",
+       "line": "Main agents' commands write only in the project and other allowed locations"
+      },
+      {
+       "level": "open",
+       "line": "Main agents' commands run without a sandbox"
+      }
+     ]
+    },
+    {
+     "path": "sandbox.profile.worker",
+     "title": "Worker sandbox level"
+    },
+    {
+     "path": "search.rerank.model",
+     "title": "Model"
+    },
+    {
+     "path": "semantic",
+     "title": "Meaning search"
+    },
+    {
+     "path": "semantic.model",
+     "title": "Model"
+    }
+   ]
+  },
+  {
+   "part": "broca",
+   "settings": [
+    {
+     "path": "cache.provider_ttl.*.kind",
+     "title": "Choice"
+    },
+    {
+     "path": "cache.provider_ttl.*.retention",
+     "title": "Provider retention preference"
+    },
+    {
+     "path": "context_management.default.kind",
+     "title": "Choice"
+    },
+    {
+     "path": "context_management.projects.*.kind",
+     "title": "Choice"
+    }
+   ]
+  },
+  {
+   "part": "callosum",
+   "settings": [
+    {
+     "path": "devices.call_time_limit_minutes",
+     "title": "Call time limit"
+    },
+    {
+     "path": "devices.calls_at_once",
+     "title": "Concurrent calls"
+    },
+    {
+     "path": "devices.change_records_max_mb",
+     "title": "Maximum change-record storage"
+    },
+    {
+     "path": "devices.max_message_mb",
+     "title": "Maximum message size"
+    },
+    {
+     "path": "devices.reconnect_grace_seconds",
+     "title": "Reconnect grace period"
+    }
+   ]
+  },
+  {
+   "part": "cerebellum",
+   "settings": [
+    {
+     "path": "browser.browser_idle_timeout_minutes",
+     "title": "Close an unused browser after"
+    },
+    {
+     "path": "browser.mode",
+     "title": "Fonso browser"
+    },
+    {
+     "path": "computer_use.takeover_approval",
+     "title": "Takeover approval"
+    }
+   ]
+  },
+  {
+   "part": "colliculus",
+   "settings": [
+    {
+     "path": "interactive_max_s",
+     "title": "Short recording limit"
+    },
+    {
+     "path": "interactive_max_s",
+     "title": "Longest short recording (seconds)"
+    },
+    {
+     "path": "pack_max_bytes",
+     "title": "Spelling hints size limit"
+    },
+    {
+     "path": "privacy.*.media",
+     "title": "Audio"
+    },
+    {
+     "path": "privacy.image",
+     "title": "Images"
+    },
+    {
+     "path": "privacy.image.media",
+     "title": "Images"
+    },
+    {
+     "path": "privacy.stream_transcribe.media",
+     "title": "Audio"
+    },
+    {
+     "path": "privacy.transcribe.media",
+     "title": "Audio"
+    },
+    {
+     "path": "provider_rate_per_min",
+     "title": "Provider request caps"
+    },
+    {
+     "path": "queue_depth",
+     "title": "Queue size"
+    },
+    {
+     "path": "queue_depth",
+     "title": "Jobs that can wait"
+    },
+    {
+     "path": "queue_full_retry_ms",
+     "title": "Retry wait when queue is full"
+    },
+    {
+     "path": "renewal_retry_ms",
+     "title": "Renewal retry wait"
+    },
+    {
+     "path": "renewal_retry_ms",
+     "title": "Wait before a permission is renewed again (milliseconds)"
+    },
+    {
+     "path": "vendor_timeout_s",
+     "title": "Provider timeout"
+    }
+   ]
+  },
+  {
+   "part": "magic-context",
+   "settings": [
+    {
+     "path": "caveman_text_compression",
+     "title": "Text compression"
+    },
+    {
+     "path": "caveman_text_compression.enabled",
+     "title": "Enable text compression"
+    },
+    {
+     "path": "caveman_text_compression.min_chars",
+     "title": "Minimum text length"
+    },
+    {
+     "path": "clock_note",
+     "title": "Clock note interval"
+    },
+    {
+     "path": "commit_cluster_trigger",
+     "title": "Summaries after commit clusters"
+    },
+    {
+     "path": "commit_cluster_trigger.enabled",
+     "title": "Enable commit cluster summaries"
+    },
+    {
+     "path": "commit_cluster_trigger.min_clusters",
+     "title": "Minimum commit clusters"
+    },
+    {
+     "path": "dreamer.max_tokens",
+     "title": "Maintenance token budget"
+    },
+    {
+     "path": "dreamer.tasks.classify-memories",
+     "title": "Memory classification"
+    },
+    {
+     "path": "dreamer.tasks.classify-memories.schedule",
+     "title": "Memory classification schedule"
+    },
+    {
+     "path": "dreamer.tasks.compress-cues",
+     "title": "Memory cue compression"
+    },
+    {
+     "path": "dreamer.tasks.compress-cues.schedule",
+     "title": "Memory cue compression schedule"
+    },
+    {
+     "path": "dreamer.tasks.curate",
+     "title": "Memory curation"
+    },
+    {
+     "path": "dreamer.tasks.curate-workspace",
+     "title": "Workspace memory curation"
+    },
+    {
+     "path": "dreamer.tasks.curate-workspace.schedule",
+     "title": "Workspace memory curation schedule"
+    },
+    {
+     "path": "dreamer.tasks.curate.schedule",
+     "title": "Memory curation schedule"
+    },
+    {
+     "path": "dreamer.tasks.keeper.schedule",
+     "title": "Memory keeper schedule"
+    },
+    {
+     "path": "dreamer.tasks.lift-workspace",
+     "title": "Workspace memory promotion"
+    },
+    {
+     "path": "dreamer.tasks.lift-workspace.schedule",
+     "title": "Workspace memory promotion schedule"
+    },
+    {
+     "path": "dreamer.tasks.maintain-docs",
+     "title": "Documentation maintenance"
+    },
+    {
+     "path": "dreamer.tasks.maintain-docs.schedule",
+     "title": "Documentation maintenance schedule"
+    },
+    {
+     "path": "dreamer.tasks.reflect-events",
+     "title": "Recurring mistake review"
+    },
+    {
+     "path": "dreamer.tasks.reflect-events.schedule",
+     "title": "Recurring mistake review schedule"
+    },
+    {
+     "path": "dreamer.tasks.refresh-primers",
+     "title": "Primer refresh"
+    },
+    {
+     "path": "dreamer.tasks.refresh-primers.schedule",
+     "title": "Primer refresh schedule"
+    },
+    {
+     "path": "dreamer.tasks.review-user-memories",
+     "title": "User memory review"
+    },
+    {
+     "path": "dreamer.tasks.review-user-memories.schedule",
+     "title": "User memory review schedule"
+    },
+    {
+     "path": "embedding",
+     "title": "Embeddings"
+    },
+    {
+     "path": "embedding.max_input_tokens",
+     "title": "Maximum input tokens"
+    },
+    {
+     "path": "embedding.provider",
+     "title": "Embedding provider"
+    },
+    {
+     "path": "execute_threshold_percentage",
+     "title": "Execute threshold"
+    },
+    {
+     "path": "execute_threshold_percentage.*",
+     "title": "Model execute threshold"
+    },
+    {
+     "path": "execute_threshold_tokens",
+     "title": "Execute threshold in tokens"
+    },
+    {
+     "path": "execute_threshold_tokens.*",
+     "title": "Model execute threshold in tokens"
+    },
+    {
+     "path": "history_budget_percentage",
+     "title": "History budget"
+    },
+    {
+     "path": "keep_reasoning_tokens",
+     "title": "Kept reasoning tokens"
+    },
+    {
+     "path": "keep_reasoning_tokens.*",
+     "title": "Reasoning tokens kept per model"
+    },
+    {
+     "path": "keep_subagents",
+     "title": "Keep summary sessions"
+    },
+    {
+     "path": "memory.auto_search",
+     "title": "Automatic memory search"
+    },
+    {
+     "path": "memory.auto_search.enabled",
+     "title": "Enable automatic search"
+    },
+    {
+     "path": "memory.auto_search.min_prompt_chars",
+     "title": "Minimum prompt length"
+    },
+    {
+     "path": "memory.auto_search.score_threshold",
+     "title": "Search score threshold"
+    },
+    {
+     "path": "memory.git_commit_indexing",
+     "title": "Commit indexing"
+    },
+    {
+     "path": "memory.git_commit_indexing.enabled",
+     "title": "Enable commit indexing"
+    },
+    {
+     "path": "memory.git_commit_indexing.max_commits",
+     "title": "Maximum indexed commits"
+    },
+    {
+     "path": "memory.git_commit_indexing.since_days",
+     "title": "Commit indexing lookback"
+    },
+    {
+     "path": "memory.injection_budget_tokens",
+     "title": "Memory injection budget"
+    },
+    {
+     "path": "mural",
+     "title": "Memory mural"
+    },
+    {
+     "path": "mural.enabled",
+     "title": "Enable memory mural"
+    },
+    {
+     "path": "prompt_surface",
+     "title": "Prompt presets"
+    },
+    {
+     "path": "prompt_surface.default",
+     "title": "Default prompt preset"
+    },
+    {
+     "path": "prompt_surface.guidance_override_path",
+     "title": "Guidance override file"
+    },
+    {
+     "path": "prompt_surface.guidance_override_text",
+     "title": "Guidance override text"
+    },
+    {
+     "path": "prompt_surface.models",
+     "title": "Model prompt presets"
+    },
+    {
+     "path": "prompt_surface.models.*",
+     "title": "Model prompt preset"
+    },
+    {
+     "path": "prompt_surface.tool_descriptions",
+     "title": "Tool description overrides"
+    },
+    {
+     "path": "protected_tokens",
+     "title": "Protected tokens"
+    },
+    {
+     "path": "protected_tokens.kind",
+     "title": "Protection mode"
+    },
+    {
+     "path": "protected_tokens.tokens",
+     "title": "Protected token count"
+    },
+    {
+     "path": "protected_tools",
+     "title": "Protected tools"
+    },
+    {
+     "path": "rerank",
+     "title": "Search reranking"
+    },
+    {
+     "path": "rerank.enabled",
+     "title": "Enable search reranking"
+    },
+    {
+     "path": "rerank.provider",
+     "title": "Reranking (older setting)"
+    },
+    {
+     "path": "rerank.timeout_ms",
+     "title": "Reranking timeout"
+    },
+    {
+     "path": "rerank.top_n",
+     "title": "Reranking candidate count"
+    }
+   ]
+  },
+  {
+   "part": "mcp-stdio-adapter",
+   "settings": [
+    {
+     "path": "servers.*.deadline_ms",
+     "title": "Request deadline (ms)"
+    },
+    {
+     "path": "servers.*.folders",
+     "title": "Folders"
+    },
+    {
+     "path": "servers.*.idle_ttl_ms",
+     "title": "Idle stop (ms)"
+    }
+   ]
+  },
+  {
+   "part": "motor",
+   "settings": [
+    {
+     "path": "direct_exec_max_timeout_secs",
+     "title": "Longest direct-run timeout (seconds)"
+    },
+    {
+     "path": "memory_sizes",
+     "title": "Job memory sizes"
+    }
+   ]
+  },
+  {
+   "part": "prefrontal",
+   "settings": [
+    {
+     "path": "cache.keep_warm",
+     "title": "Keep conversations ready between messages"
+    },
+    {
+     "path": "knowhow.semantic_ranking",
+     "title": "Use meaning-based search"
+    },
+    {
+     "path": "remote_exec",
+     "title": "Remote builds for workers"
+    },
+    {
+     "path": "remote_exec.default_demand",
+     "title": "Default server requirements"
+    },
+    {
+     "path": "remote_exec.enabled",
+     "title": "Allow remote builds and tests"
+    },
+    {
+     "path": "session_retention.masons",
+     "title": "Coding workers (days)"
+    },
+    {
+     "path": "workers.compaction",
+     "title": "Use Magic Context for coding workers"
+    }
+   ]
+  },
+  {
+   "part": "striatum",
+   "settings": [
+    {
+     "path": "accounts.floors",
+     "title": "Minimum quotas by pool"
+    },
+    {
+     "path": "accounts.floors.[].model",
+     "title": "Model covered by this minimum"
+    },
+    {
+     "path": "accounts.floors.[].pool",
+     "title": "Quota pool"
+    },
+    {
+     "path": "accounts.floors.[].remaining_percent",
+     "title": "Minimum remaining quota (%)"
+    },
+    {
+     "path": "accounts.floors.[].window_minutes",
+     "title": "Quota window (minutes)"
+    },
+    {
+     "path": "accounts.hold_when_reset_within",
+     "title": "Longest time to wait for a quota reset"
+    },
+    {
+     "path": "accounts.soft_quota_remaining_percent",
+     "title": "Preferred remaining quota (%)"
+    },
+    {
+     "path": "accounts.strategy",
+     "options": [
+      {
+       "value": "sticky",
+       "label": "Keep conversations on their account"
+      },
+      {
+       "value": "hybrid",
+       "label": "Keep conversations, spread new ones"
+      }
+     ]
+    },
+    {
+     "path": "accounts.weekly_reserve_percent",
+     "title": "Weekly quota kept from new conversations (%)"
+    },
+    {
+     "path": "consumer_priorities",
+     "title": "Consumer priorities"
+    },
+    {
+     "path": "consumers",
+     "title": "Consumers"
+    },
+    {
+     "path": "consumers.*.pin.model",
+     "title": "Pinned model"
+    },
+    {
+     "path": "consumers.*.runners",
+     "title": "Runner list override"
+    },
+    {
+     "path": "consumers.*.runners.[].harness",
+     "title": "Harness"
+    },
+    {
+     "path": "consumers.*.workload",
+     "title": "Workload name"
+    },
+    {
+     "path": "head_agents",
+     "title": "Agents allowed to use reserved quota"
+    },
+    {
+     "path": "model_limits.*.context_tokens",
+     "title": "Context tokens"
+    },
+    {
+     "path": "model_limits.*.output_tokens",
+     "title": "Output tokens"
+    },
+    {
+     "path": "model_limits.*.workloads",
+     "title": "Workload overrides"
+    },
+    {
+     "path": "model_limits.*.workloads.*",
+     "title": "Workload limit"
+    },
+    {
+     "path": "model_limits.*.workloads.*.context_tokens",
+     "title": "Context tokens"
+    },
+    {
+     "path": "model_limits.*.workloads.*.output_tokens",
+     "title": "Output tokens"
+    },
+    {
+     "path": "model_limits.alfonsos",
+     "title": "Alfonso overrides"
+    },
+    {
+     "path": "model_limits.alfonsos.*",
+     "title": "Alfonso limits"
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.context_tokens",
+     "title": "Context tokens"
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.output_tokens",
+     "title": "Output tokens"
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads",
+     "title": "Workload overrides"
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads.*",
+     "title": "Workload limit"
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads.*.context_tokens",
+     "title": "Context tokens"
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads.*.output_tokens",
+     "title": "Output tokens"
+    },
+    {
+     "path": "models.*.automatic_for",
+     "title": "Consumers that may choose automatically"
+    },
+    {
+     "path": "models.*.not_for",
+     "title": "Blocked consumers"
+    },
+    {
+     "path": "models.*.only_for",
+     "title": "Allowed consumers"
+    },
+    {
+     "path": "models.*.pin_only_for",
+     "title": "Consumers that must name a model"
+    },
+    {
+     "path": "overqualification",
+     "title": "Penalty for using stronger models"
+    },
+    {
+     "path": "overqualification.base",
+     "title": "Starting penalty"
+    },
+    {
+     "path": "overqualification.doubling",
+     "title": "Extra reasoning score to double the penalty"
+    },
+    {
+     "path": "overqualification.mode",
+     "title": "Penalty method"
+    },
+    {
+     "path": "overqualification.threshold",
+     "title": "Extra reasoning score allowed without penalty"
+    },
+    {
+     "path": "panels.audit.floor",
+     "title": "Minimum panel quality score"
+    },
+    {
+     "path": "panels.design_review.floor",
+     "title": "Minimum panel quality score"
+    },
+    {
+     "path": "panels.diagnose.floor",
+     "title": "Minimum panel quality score"
+    },
+    {
+     "path": "panels.evaluate.floor",
+     "title": "Minimum panel quality score"
+    },
+    {
+     "path": "panels.explain.floor",
+     "title": "Minimum panel quality score"
+    },
+    {
+     "path": "panels.lab.floor",
+     "title": "Minimum panel quality score"
+    },
+    {
+     "path": "panels.spec.floor",
+     "title": "Minimum panel quality score"
+    },
+    {
+     "path": "pin_origin_callers",
+     "title": "Callers allowed to mark user choices"
+    },
+    {
+     "path": "providers.*.accounts.floors",
+     "title": "Minimum quotas by pool"
+    },
+    {
+     "path": "providers.*.accounts.floors.[].model",
+     "title": "Model covered by this minimum"
+    },
+    {
+     "path": "providers.*.accounts.floors.[].pool",
+     "title": "Quota pool"
+    },
+    {
+     "path": "providers.*.accounts.floors.[].remaining_percent",
+     "title": "Minimum remaining quota (%)"
+    },
+    {
+     "path": "providers.*.accounts.floors.[].window_minutes",
+     "title": "Quota window (minutes)"
+    },
+    {
+     "path": "providers.*.accounts.hold_when_reset_within",
+     "title": "Longest time to wait for a quota reset"
+    },
+    {
+     "path": "providers.*.accounts.soft_quota_remaining_percent",
+     "title": "Preferred remaining quota (%)"
+    },
+    {
+     "path": "providers.*.accounts.strategy",
+     "options": [
+      {
+       "value": "sticky",
+       "label": "Keep conversations on their account"
+      },
+      {
+       "value": "hybrid",
+       "label": "Keep conversations, spread new ones"
+      }
+     ]
+    },
+    {
+     "path": "providers.*.accounts.weekly_reserve_percent",
+     "title": "Weekly quota kept from new conversations (%)"
+    },
+    {
+     "path": "providers.*.automatic_for",
+     "title": "Consumers that may choose automatically"
+    },
+    {
+     "path": "providers.*.banked_resets",
+     "title": "When to count saved quota resets"
+    },
+    {
+     "path": "providers.*.keep_free_percent",
+     "title": "Weekly quota kept free for agents (%)"
+    },
+    {
+     "path": "providers.*.not_for",
+     "title": "Blocked consumers"
+    },
+    {
+     "path": "providers.*.only_for",
+     "title": "Allowed consumers"
+    },
+    {
+     "path": "providers.*.pin_only_for",
+     "title": "Consumers that must name a model"
+    },
+    {
+     "path": "quota_model_pools",
+     "title": "Additional model quota pools"
+    },
+    {
+     "path": "quota_model_pools.[].model_prefix",
+     "title": "Model name prefix"
+    },
+    {
+     "path": "quota_model_pools.[].pool",
+     "title": "Additional quota pool"
+    },
+    {
+     "path": "runners.[].harness",
+     "title": "Harness"
+    }
+   ]
+  },
+  {
+   "part": "subc-mcp",
+   "settings": [
+    {
+     "path": "harness.*.providers.*.tools.overrides.*.enabled",
+     "title": "Expose"
+    },
+    {
+     "path": "harness.*.providers.*.tools.overrides.*.mode",
+     "title": "Call handling"
+    },
+    {
+     "path": "harness.*.replace_groups",
+     "title": "Groups to replace"
+    },
+    {
+     "path": "providers.*.tools.overrides.*.enabled",
+     "title": "Expose"
+    },
+    {
+     "path": "providers.*.tools.overrides.*.mode",
+     "title": "Call handling"
+    }
+   ]
+  },
+  {
+   "part": "synapse",
+   "settings": [
+    {
+     "path": "ane_direct.tight_packing",
+     "title": "Tight packing"
+    },
+    {
+     "path": "cache_max_bytes",
+     "title": "Model cache size"
+    },
+    {
+     "path": "inline.byte_budget",
+     "title": "In-flight byte budget"
+    },
+    {
+     "path": "inline.deadline_ms",
+     "title": "Request deadline (ms)"
+    },
+    {
+     "path": "inline.estimated_execution_ms",
+     "title": "Estimated run time (ms)"
+    },
+    {
+     "path": "inline.max_concurrent_workers",
+     "title": "Concurrent workers"
+    },
+    {
+     "path": "inline.max_queue_ms",
+     "title": "Queue wait limit (ms)"
+    },
+    {
+     "path": "jobs.bulk_quantum_tokens",
+     "title": "Bulk scheduling quantum"
+    },
+    {
+     "path": "jobs.execution_ttl_ms",
+     "title": "Run time limit (ms)"
+    },
+    {
+     "path": "jobs.result_page_bytes",
+     "title": "Result page size"
+    },
+    {
+     "path": "jobs.result_retention_ttl_ms",
+     "title": "Result retention (ms)"
+    },
+    {
+     "path": "log.perf_interval_secs",
+     "title": "Performance summary interval (s)"
+    },
+    {
+     "path": "log.worker_forward_lines_per_sec",
+     "title": "Worker log lines per second"
+    },
+    {
+     "path": "microllm_max_tokens",
+     "title": "Generation token limit"
+    },
+    {
+     "path": "preload_models.[].max_tokens",
+     "title": "Context limit"
+    },
+    {
+     "path": "preload_models.[].worker_bin",
+     "title": "Worker executable"
+    },
+    {
+     "path": "preload_models.[].worker_runtime_dir",
+     "title": "Worker runtime folder"
+    }
+   ]
+  },
+  {
+   "part": "thalamus-harness",
+   "settings": [
+    {
+     "path": "antigravity.fork_tools",
+     "title": "Quick-question tools"
+    },
+    {
+     "path": "carry_containment",
+     "title": "Keep hosts across restarts"
+    },
+    {
+     "path": "claude_code.fork_tools",
+     "title": "Quick-question tools"
+    },
+    {
+     "path": "opencode2.drain_max_minutes",
+     "title": "Host drain time"
+    },
+    {
+     "path": "opencode2.enabled_providers",
+     "title": "Enabled providers"
+    },
+    {
+     "path": "opencode2.fork_tools",
+     "title": "Quick-question tools"
+    },
+    {
+     "path": "opencode2.worker_server",
+     "title": "Separate server for workers"
+    },
+    {
+     "path": "payer",
+     "title": "Session billing declarations"
+    },
+    {
+     "path": "payer.declare",
+     "title": "Declared billing hosts"
+    },
+    {
+     "path": "pi.drain_max_minutes",
+     "title": "Host drain time"
+    },
+    {
+     "path": "pi.fork_tools",
+     "title": "Quick-question tools"
+    },
+    {
+     "path": "pi.idle_stop_minutes",
+     "title": "Pi idle timeout"
+    },
+    {
+     "path": "pi.sessions_max",
+     "title": "Concurrent Pi sessions"
+    }
+   ]
+  }
+ ]
+}

@@ -17,7 +17,8 @@ auto_update
     Automatic updates
 
 backup
-    Undo backups
+    Undo and local history
+    older: Undo backups
 
 backup.enabled
     Local history
@@ -80,7 +81,8 @@ bash.match_unreadable_text
     Check unreadable commands by text
 
 bash.memory_limit_mib
-    Command memory limit (MiB)
+    RAM limit per command (MiB)
+    older: Command memory limit (MiB)
 
 bash.powershell_tool
     Pi PowerShell tool
@@ -104,13 +106,16 @@ bash.runon_env
     Variables sent to remote runs
 
 bash.subagent_background
-    Subagent background commands
+    Background commands for workers
+    older: Subagent background commands
 
 bash.watch_sync_max_ms
-    Maximum watch wait (milliseconds)
+    Longest wait on a background command (milliseconds)
+    older: Maximum watch wait (milliseconds)
 
 bash.worker_wait_max_ms
-    Maximum subagent wait (milliseconds)
+    Longest wait of a worker (milliseconds)
+    older: Maximum subagent wait (milliseconds)
 
 bridge
     Plugin connection
@@ -201,7 +206,267 @@ github.write
     Post and edit comments
 
 harnesses
-    Per-agent overrides
+    Overrides per app
+    older: Per-agent overrides
+
+harnesses.*.bash
+    Shell commands
+
+harnesses.*.bash.background
+    Allow background commands
+
+harnesses.*.bash.changed_files
+    Report changed files
+
+harnesses.*.bash.compress
+    Shorten command output
+
+harnesses.*.bash.db_schema_hints
+    Database schema hints
+
+harnesses.*.bash.detach_on_user_message
+    Stop waiting on new message
+
+harnesses.*.bash.disclaim_privacy
+    Withhold macOS privacy access
+
+harnesses.*.bash.enabled
+    Allow shell commands
+
+harnesses.*.bash.env
+    Environment variables
+
+harnesses.*.bash.foreground_wait_window_ms
+    Move to background after (milliseconds)
+
+harnesses.*.bash.host_fallback
+    Fall back to host shell
+
+harnesses.*.bash.linux_scope
+    Linux command scopes
+
+harnesses.*.bash.linux_scope_max_runtime_secs
+    Command scope time limit (seconds)
+
+harnesses.*.bash.match_unreadable_text
+    Check unreadable commands by text
+
+harnesses.*.bash.memory_limit_mib
+    RAM limit per command (MiB)
+    older: Command memory limit (MiB)
+
+harnesses.*.bash.priority
+    Priority of commands and indexing
+
+harnesses.*.bash.rewrite
+    Rewrite common commands
+
+harnesses.*.bash.runon_env
+    Variables sent to remote runs
+
+harnesses.*.bash.subagent_background
+    Background commands for workers
+    older: Subagent background commands
+
+harnesses.*.bash.watch_sync_max_ms
+    Longest wait on a background command (milliseconds)
+    older: Maximum watch wait (milliseconds)
+
+harnesses.*.bash.worker_wait_max_ms
+    Longest wait of a worker (milliseconds)
+    older: Maximum subagent wait (milliseconds)
+
+harnesses.*.checker
+    Type checker per language
+
+harnesses.*.configure_warnings_delivery
+    Missing tool warnings
+    - Pop-up notice
+    - Log file only
+    - Message in the chat
+
+harnesses.*.disabled_tools
+    Disabled tools
+
+harnesses.*.edit_mode
+    Edit style
+    - Find and replace
+    - Tagged lines
+
+harnesses.*.file_access
+    File access
+
+harnesses.*.file_access.outside_project
+    Access outside the project
+
+harnesses.*.format_on_edit
+    Format after edits
+
+harnesses.*.formatter
+    Formatter per language
+
+harnesses.*.formatter_timeout_secs
+    Formatter time limit (seconds)
+
+harnesses.*.git
+    Git
+
+harnesses.*.git.co_author
+    Co-author credit
+
+harnesses.*.github
+    GitHub
+
+harnesses.*.github.read
+    Read issues and pull requests
+
+harnesses.*.github.write
+    Post and edit comments
+
+harnesses.*.inspect
+    Code health
+
+harnesses.*.inspect.categories
+    Checks to run
+
+harnesses.*.inspect.categories.complexity
+    Complex code
+
+harnesses.*.inspect.categories.cycles
+    Dependency cycles
+
+harnesses.*.inspect.categories.dead_code
+    Unused code
+
+harnesses.*.inspect.categories.diagnostics
+    Errors and warnings
+
+harnesses.*.inspect.categories.duplicates
+    Duplicate code
+
+harnesses.*.inspect.categories.todos
+    To-do comments
+
+harnesses.*.inspect.categories.unused_exports
+    Unused exports
+
+harnesses.*.inspect.diagnostics_timeout_ms
+    Error check time limit (milliseconds)
+
+harnesses.*.inspect.duplicates
+    Duplicate code options
+
+harnesses.*.inspect.duplicates.expected_mirrors
+    Expected mirrored files
+
+harnesses.*.inspect.duplicates.expected_mirrors.[].mirror
+    Mirror pattern
+
+harnesses.*.inspect.duplicates.expected_mirrors.[].source
+    Source pattern
+
+harnesses.*.inspect.enabled
+    Allow code health checks
+
+harnesses.*.inspect.tier2_pass_timeout_ms
+    Deep scan time limit (milliseconds)
+
+harnesses.*.lsp
+    Language servers
+
+harnesses.*.lsp.diagnostics_on_edit
+    Wait for errors after edits
+
+harnesses.*.pi
+    Pi and OMP
+
+harnesses.*.pi.external_access_ask
+    Ask before outside access
+
+harnesses.*.pi.tool_presentation
+    OMP tool placement
+
+harnesses.*.restrict_to_project_root
+    Keep edits inside project
+
+harnesses.*.revision_reads
+    Read past file versions
+
+harnesses.*.sandbox
+    Command sandbox
+
+harnesses.*.sandbox.read_deny
+    Extra blocked paths
+
+harnesses.*.sandbox.write_allow
+    Extra writable folders
+
+harnesses.*.sandbox.write_deny
+    Extra protected folders
+
+harnesses.*.search
+    Search
+
+harnesses.*.search.rerank
+    Result reranking
+
+harnesses.*.search.rerank.api_key
+    API key credential
+
+harnesses.*.search.rerank.backend
+    Provider
+
+harnesses.*.search.rerank.endpoint
+    Server address
+
+harnesses.*.search.rerank.model
+    Ranking model
+    older: Model
+
+harnesses.*.search.rerank.timeout_ms
+    Reranking time limit (milliseconds)
+
+harnesses.*.search.rerank.top_n
+    Results to rerank
+
+harnesses.*.semantic
+    Search by meaning
+    older: Meaning search
+
+harnesses.*.semantic.query_instruction
+    Search instruction
+
+harnesses.*.semantic.query_timeout_ms
+    Search time limit (milliseconds)
+
+harnesses.*.shell
+    Shell environment
+
+harnesses.*.shell.env_provider
+    Project environment loader
+
+harnesses.*.shell.env_provider.command
+    Loader command
+
+harnesses.*.shell.env_provider.kind
+    Loader type
+
+harnesses.*.shell.env_provider.timeout_ms
+    Loader time limit (milliseconds)
+
+harnesses.*.shell.env_provider.watch
+    Reload trigger files
+
+harnesses.*.type_checker_timeout_secs
+    Type checker time limit (seconds)
+
+harnesses.*.url_fetch_allow_private
+    Fetch from private networks
+
+harnesses.*.validate_on_edit
+    Validation after edits
+    - Syntax only
+    - Syntax and types
 
 idle
     Idle cleanup
@@ -231,7 +496,8 @@ indexes.callgraph
     Call graph index
 
 indexes.semantic
-    Meaning search index
+    Index for search by meaning
+    older: Meaning search index
 
 indexes.trigram
     Text index
@@ -317,16 +583,40 @@ lsp.python
 lsp.servers
     Custom language servers
 
+lsp.servers.*.args
+    Arguments
+
+lsp.servers.*.binary
+    Command
+
+lsp.servers.*.disabled
+    Disabled
+
+lsp.servers.*.env
+    Environment variables
+
+lsp.servers.*.extensions
+    File extensions
+
+lsp.servers.*.initialization_options
+    Startup options
+
+lsp.servers.*.root_markers
+    Files that mark the project folder
+    older: Project root markers
+
 lsp.versions
     Pinned versions
 
 lsp.worker_rust_analyzers
-    Maximum worker rust-analyzers
+    Most rust-analyzers for workers
+    older: Maximum worker rust-analyzers
 
 memory
-    Memory profile
+    RAM use
     - Lean
     - Balanced
+    older: Memory profile
 
 pi
     Pi and OMP
@@ -341,7 +631,8 @@ remote_exec
     Remote runs
 
 remote_exec.default_demand
-    Default runner
+    Default build server
+    older: Default runner
 
 remote_exec.enabled
     Allow remote runs
@@ -359,27 +650,32 @@ sandbox.close_cortexkit_data
     Keep file tools out of the CortexKit data folder
 
 sandbox.escape
-    Sandbox escape
+    Commands outside the sandbox
     - Allow
     - Ask me
     balanced, careful, locked: A command that leaves the sandbox asks you
     open: Commands leave the sandbox without asking
+    older: Sandbox escape
 
 sandbox.profile
     Sandbox levels
 
 sandbox.profile.head
-    Main agent sandbox level
+    Sandbox level for Fonsos
     - Off
     - Credentials only
     - Standard
     - Strict
-    balanced, careful: Main agents' commands can't read passwords or keys
-    locked: Main agents' commands write only in the project and other allowed locations
-    open: Main agents' commands run without a sandbox
+    balanced, careful: Fonsos' commands can't read passwords or keys
+    locked: Fonsos' commands write only in the project and other allowed locations
+    open: Fonsos' commands run without a sandbox
+    older: Main agent sandbox level
+    balanced, careful: older: Main agents' commands can't read passwords or keys
+    locked: older: Main agents' commands write only in the project and other allowed locations
+    open: older: Main agents' commands run without a sandbox
 
 sandbox.profile.worker
-    Worker sandbox level
+    Sandbox level for workers
     - Off
     - Credentials only
     - Standard
@@ -387,9 +683,14 @@ sandbox.profile.worker
     balanced, careful: Workers' commands also can't touch CortexKit's data or start-up files
     locked: Workers' commands write only in the project and other allowed locations
     open: Workers' commands can't read passwords or keys
+    older: Worker sandbox level
 
 sandbox.programs
     Programs that ask before they start
+
+sandbox.programs.*
+    - Ask me
+    - Run inside the sandbox
 
 sandbox.read_deny
     Extra blocked paths
@@ -425,7 +726,8 @@ search.rerank.endpoint
     Server address
 
 search.rerank.model
-    Model
+    Ranking model
+    older: Model
 
 search.rerank.timeout_ms
     Reranking time limit (milliseconds)
@@ -443,7 +745,8 @@ secrets.local.enabled
     Ask before a Fonso's command uses your sign-ins
 
 semantic
-    Meaning search
+    Search by meaning
+    older: Meaning search
 
 semantic.api_key
     API key credential
@@ -468,7 +771,8 @@ semantic.max_input_tokens
     Maximum input size (tokens)
 
 semantic.model
-    Model
+    Embedding model
+    older: Model
 
 semantic.query_instruction
     Search instruction
@@ -505,6 +809,9 @@ storage
 
 storage.cache_dir
     Cache folder
+
+storage.cache_dir.path
+    Folder
 
 subc
     Daemon connection

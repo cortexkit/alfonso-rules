@@ -44,8 +44,8 @@
     },
     {
      "path": "backup",
-     "title": "Undo backups",
-     "description": "Set how AFT keeps undo backups of the files that agents change."
+     "title": "Undo and local history",
+     "description": "Set how AFT keeps earlier versions of the files that agents change."
     },
     {
      "path": "backup.enabled",
@@ -70,7 +70,7 @@
     {
      "path": "bash.background",
      "title": "Allow background commands",
-     "description": "Let agents run long shell commands in the background. Applies to sessions that start after the change."
+     "description": "Let agents run long shell commands in the background. Applies to chats that start after the change."
     },
     {
      "path": "bash.changed_files",
@@ -104,7 +104,7 @@
     {
      "path": "bash.detach_on_user_message",
      "title": "Stop waiting on new message",
-     "description": "Stop waiting on a long shell command when you send a new message. Applies to sessions that start after the change.",
+     "description": "Stop waiting on a long shell command when you send a new message. Applies to chats that start after the change.",
      "hidden": true
     },
     {
@@ -120,6 +120,10 @@
     {
      "path": "bash.env",
      "title": "Environment variables",
+     "description": "Set environment variables for every local shell command that agents run."
+    },
+    {
+     "path": "bash.env.*",
      "description": "Set environment variables for every local shell command that agents run."
     },
     {
@@ -161,13 +165,13 @@
     },
     {
      "path": "bash.memory_limit_mib",
-     "title": "Command memory limit (MiB)",
-     "description": "Limit the memory, in MiB, that each local shell command can use."
+     "title": "RAM limit per command (MiB)",
+     "description": "Limit the RAM, in MiB, that each local shell command can use."
     },
     {
      "path": "bash.powershell_tool",
      "title": "Pi PowerShell tool",
-     "description": "In Pi, add the PowerShell tool when Pi does not report which of its tools are on. Applies to sessions that start after the change.",
+     "description": "In Pi, add the PowerShell tool when Pi does not report which of its tools are on. Applies to chats that start after the change.",
      "hidden": true
     },
     {
@@ -230,20 +234,20 @@
     },
     {
      "path": "bash.subagent_background",
-     "title": "Subagent background commands",
-     "description": "Let subagents run shell commands in the background.",
+     "title": "Background commands for workers",
+     "description": "Let workers run shell commands in the background.",
      "hidden": true
     },
     {
      "path": "bash.watch_sync_max_ms",
-     "title": "Maximum watch wait (milliseconds)",
+     "title": "Longest wait on a background command (milliseconds)",
      "description": "Set the longest time, in milliseconds, that one wait on a background command can block the agent.",
      "hidden": true
     },
     {
      "path": "bash.worker_wait_max_ms",
-     "title": "Maximum subagent wait (milliseconds)",
-     "description": "Set the longest time, in milliseconds, that a subagent waits on one command before it gets control back."
+     "title": "Longest wait of a worker (milliseconds)",
+     "description": "Set the longest time, in milliseconds, that a worker waits on one command before it gets control back."
     },
     {
      "path": "bridge",
@@ -259,6 +263,10 @@
     {
      "path": "checker",
      "title": "Type checker per language",
+     "description": "Choose a type checker for each language, instead of AFT's default."
+    },
+    {
+     "path": "checker.*",
      "description": "Choose a type checker for each language, instead of AFT's default."
     },
     {
@@ -312,7 +320,7 @@
     {
      "path": "edit_mode",
      "title": "Edit style",
-     "description": "Choose how agents read and edit files. Applies to sessions that start after the change.",
+     "description": "Choose how agents read and edit files. Applies to chats that start after the change.",
      "options": [
       {
        "value": "default",
@@ -391,6 +399,10 @@
      "description": "Choose a formatter for each language, instead of AFT's default."
     },
     {
+     "path": "formatter.*",
+     "description": "Choose a formatter for each language, instead of AFT's default."
+    },
+    {
      "path": "formatter_timeout_secs",
      "title": "Formatter time limit (seconds)",
      "description": "Stop a formatter that runs longer than this many seconds and report formatting as skipped."
@@ -437,14 +449,470 @@
     },
     {
      "path": "harnesses",
-     "title": "Per-agent overrides",
-     "description": "Override settings for one agent app only, such as OpenCode or Pi.",
+     "title": "Overrides per app",
+     "description": "Override settings for one app only, such as OpenCode or Pi.",
      "hidden": true
+    },
+    {
+     "path": "harnesses.*.bash",
+     "title": "Shell commands",
+     "description": "Control how agents run shell commands and how AFT handles their output."
+    },
+    {
+     "path": "harnesses.*.bash.background",
+     "title": "Allow background commands",
+     "description": "Let agents run long shell commands in the background. Applies to chats that start after the change."
+    },
+    {
+     "path": "harnesses.*.bash.changed_files",
+     "title": "Report changed files",
+     "description": "After each shell command, report the project files that the command changed."
+    },
+    {
+     "path": "harnesses.*.bash.compress",
+     "title": "Shorten command output",
+     "description": "Shorten the output of common build, test and Git commands so agents read less noise."
+    },
+    {
+     "path": "harnesses.*.bash.db_schema_hints",
+     "title": "Database schema hints",
+     "description": "Add a database schema hint when a command fails on a missing SQLite table or column."
+    },
+    {
+     "path": "harnesses.*.bash.detach_on_user_message",
+     "title": "Stop waiting on new message",
+     "description": "Stop waiting on a long shell command when you send a new message. Applies to chats that start after the change."
+    },
+    {
+     "path": "harnesses.*.bash.disclaim_privacy",
+     "title": "Withhold macOS privacy access",
+     "description": "On macOS, stop agent shell commands from using the privacy access that macOS gave the app; other systems ignore this setting."
+    },
+    {
+     "path": "harnesses.*.bash.enabled",
+     "title": "Allow shell commands",
+     "description": "Let agents run shell commands; when off, AFT refuses every shell command."
+    },
+    {
+     "path": "harnesses.*.bash.env",
+     "title": "Environment variables",
+     "description": "Set environment variables for every local shell command that agents run."
+    },
+    {
+     "path": "harnesses.*.bash.env.*",
+     "description": "Set environment variables for every local shell command that agents run."
+    },
+    {
+     "path": "harnesses.*.bash.foreground_wait_window_ms",
+     "title": "Move to background after (milliseconds)",
+     "description": "Move a shell command to the background after it runs for this many milliseconds."
+    },
+    {
+     "path": "harnesses.*.bash.host_fallback",
+     "title": "Fall back to host shell",
+     "description": "When AFT's command service is down, run shell commands directly on this machine after you approve each one."
+    },
+    {
+     "path": "harnesses.*.bash.linux_scope",
+     "title": "Linux command scopes",
+     "description": "On Linux, group each shell command's processes so AFT can limit and stop them together."
+    },
+    {
+     "path": "harnesses.*.bash.linux_scope_max_runtime_secs",
+     "title": "Command scope time limit (seconds)",
+     "description": "On Linux, stop a shell command that runs longer than this many seconds unless it sets its own time limit."
+    },
+    {
+     "path": "harnesses.*.bash.match_unreadable_text",
+     "title": "Check unreadable commands by text",
+     "description": "In OpenCode 2, check a shell command that AFT cannot read against your permission rules by its text instead of always asking you."
+    },
+    {
+     "path": "harnesses.*.bash.memory_limit_mib",
+     "title": "RAM limit per command (MiB)",
+     "description": "Limit the memory, in MiB, that each local shell command can use; off by default."
+    },
+    {
+     "path": "harnesses.*.bash.priority",
+     "title": "Priority of commands and indexing",
+     "description": "Choose Give way to your apps if builds, tests and other commands of your Fonsos, or the indexing of a new project, slow your own apps down. Those then stay quick, but large builds and the first index take longer, on a Mac several times as long."
+    },
+    {
+     "path": "harnesses.*.bash.rewrite",
+     "title": "Rewrite common commands",
+     "description": "Rewrite common bash commands (cat, grep, find, sed, ls) into AFT tool calls for faster, formatted output."
+    },
+    {
+     "path": "harnesses.*.bash.runon_env",
+     "title": "Variables sent to remote runs",
+     "description": "Choose which variables set in bash.env also go to commands on the remote build server."
+    },
+    {
+     "path": "harnesses.*.bash.subagent_background",
+     "title": "Background commands for workers",
+     "description": "Let subagents run shell commands in the background."
+    },
+    {
+     "path": "harnesses.*.bash.watch_sync_max_ms",
+     "title": "Longest wait on a background command (milliseconds)",
+     "description": "Set the longest time, in milliseconds, that one wait on a background command can block the agent."
+    },
+    {
+     "path": "harnesses.*.bash.worker_wait_max_ms",
+     "title": "Longest wait of a worker (milliseconds)",
+     "description": "Set the longest time, in milliseconds, that a subagent waits on one command before it gets control back."
+    },
+    {
+     "path": "harnesses.*.checker",
+     "title": "Type checker per language",
+     "description": "Choose a type checker for each language, instead of AFT's default."
+    },
+    {
+     "path": "harnesses.*.checker.*",
+     "description": "Choose a type checker for each language, instead of AFT's default."
+    },
+    {
+     "path": "harnesses.*.configure_warnings_delivery",
+     "title": "Missing tool warnings",
+     "description": "Choose how AFT tells you that a formatter, type checker or language server is missing.",
+     "options": [
+      {
+       "value": "toast",
+       "label": "Pop-up notice"
+      },
+      {
+       "value": "log",
+       "label": "Log file only"
+      },
+      {
+       "value": "chat",
+       "label": "Message in the chat"
+      }
+     ]
+    },
+    {
+     "path": "harnesses.*.disabled_tools",
+     "title": "Disabled tools",
+     "description": "List the AFT tools to turn off; by default, the move and delete tools are off."
+    },
+    {
+     "path": "harnesses.*.edit_mode",
+     "title": "Edit style",
+     "description": "Choose how agents read and edit files. Applies to chats that start after the change.",
+     "options": [
+      {
+       "value": "default",
+       "label": "Find and replace"
+      },
+      {
+       "value": "hashline",
+       "label": "Tagged lines"
+      }
+     ]
+    },
+    {
+     "path": "harnesses.*.file_access",
+     "title": "File access",
+     "description": "Settings for how AFT tools access files and folders."
+    },
+    {
+     "path": "harnesses.*.file_access.outside_project",
+     "title": "Access outside the project",
+     "description": "Choose what AFT's file tools may do outside the project. With `ask_to_change`, a Fonso reads there without a question and asks you before it writes, moves or deletes something. With `ask`, it asks before reading, too. Workers always ask. Saved logins stay closed in every case. The sandbox level is the limit for shell commands: with the sandbox off, a Fonso's commands can use every folder without asking."
+    },
+    {
+     "path": "harnesses.*.format_on_edit",
+     "title": "Format after edits",
+     "description": "Format each file with its language's formatter after an agent edits it; off by default."
+    },
+    {
+     "path": "harnesses.*.formatter",
+     "title": "Formatter per language",
+     "description": "Choose a formatter for each language, instead of AFT's default."
+    },
+    {
+     "path": "harnesses.*.formatter.*",
+     "description": "Choose a formatter for each language, instead of AFT's default."
+    },
+    {
+     "path": "harnesses.*.formatter_timeout_secs",
+     "title": "Formatter time limit (seconds)",
+     "description": "Stop a formatter that runs longer than this many seconds and report formatting as skipped."
+    },
+    {
+     "path": "harnesses.*.git",
+     "title": "Git",
+     "description": "Choose how commits that agents make name a co-author."
+    },
+    {
+     "path": "harnesses.*.git.co_author",
+     "title": "Co-author credit",
+     "description": "Add a co-author to commits that agents make: off, auto, or a Name <email> that you choose."
+    },
+    {
+     "path": "harnesses.*.github",
+     "title": "GitHub",
+     "description": "Choose what agents can do on GitHub."
+    },
+    {
+     "path": "harnesses.*.github.read",
+     "title": "Read issues and pull requests",
+     "description": "Enable structured issue:// and pr:// reads. github.write=true also enables this to keep comment ordinals visible."
+    },
+    {
+     "path": "harnesses.*.github.write",
+     "title": "Post and edit comments",
+     "description": "Let agents post and edit comments on issues and pull requests, which also lets them read these."
+    },
+    {
+     "path": "harnesses.*.inspect",
+     "title": "Code health",
+     "description": "Set up code health checks for the project."
+    },
+    {
+     "path": "harnesses.*.inspect.categories",
+     "title": "Checks to run",
+     "description": "Choose which kinds of code health checks run."
+    },
+    {
+     "path": "harnesses.*.inspect.categories.complexity",
+     "title": "Complex code",
+     "description": "Find functions that are hard to follow because they are too complex."
+    },
+    {
+     "path": "harnesses.*.inspect.categories.cycles",
+     "title": "Dependency cycles",
+     "description": "Find files and modules that depend on each other in a loop."
+    },
+    {
+     "path": "harnesses.*.inspect.categories.dead_code",
+     "title": "Unused code",
+     "description": "Find code that nothing uses."
+    },
+    {
+     "path": "harnesses.*.inspect.categories.diagnostics",
+     "title": "Errors and warnings",
+     "description": "Report errors and warnings from the project's language servers."
+    },
+    {
+     "path": "harnesses.*.inspect.categories.duplicates",
+     "title": "Duplicate code",
+     "description": "Find blocks of code that repeat in more than one place."
+    },
+    {
+     "path": "harnesses.*.inspect.categories.todos",
+     "title": "To-do comments",
+     "description": "Find to-do comments in the code."
+    },
+    {
+     "path": "harnesses.*.inspect.categories.unused_exports",
+     "title": "Unused exports",
+     "description": "Find exports that no other file uses."
+    },
+    {
+     "path": "harnesses.*.inspect.diagnostics_timeout_ms",
+     "title": "Error check time limit (milliseconds)",
+     "description": "Wait up to this many milliseconds for language servers to report errors during a health check."
+    },
+    {
+     "path": "harnesses.*.inspect.duplicates",
+     "title": "Duplicate code options",
+     "description": "Duplicate suppression config for the duplicates inspect category."
+    },
+    {
+     "path": "harnesses.*.inspect.duplicates.expected_mirrors",
+     "title": "Expected mirrored files",
+     "description": "List file pairs that are meant to be copies, so the duplicate check does not report them."
+    },
+    {
+     "path": "harnesses.*.inspect.duplicates.expected_mirrors.[].mirror",
+     "title": "Mirror pattern",
+     "description": "Their copies, as a path pattern."
+    },
+    {
+     "path": "harnesses.*.inspect.duplicates.expected_mirrors.[].source",
+     "title": "Source pattern",
+     "description": "The original files, as a path pattern."
+    },
+    {
+     "path": "harnesses.*.inspect.enabled",
+     "title": "Allow code health checks",
+     "description": "Let agents run code health checks."
+    },
+    {
+     "path": "harnesses.*.inspect.tier2_pass_timeout_ms",
+     "title": "Deep scan time limit (milliseconds)",
+     "description": "Stop one deep code scan after this many milliseconds."
+    },
+    {
+     "path": "harnesses.*.lsp",
+     "title": "Language servers",
+     "description": "Set up the language servers that check code for errors."
+    },
+    {
+     "path": "harnesses.*.lsp.diagnostics_on_edit",
+     "title": "Wait for errors after edits",
+     "description": "After each edit, wait for language servers to report errors in the file; off by default."
+    },
+    {
+     "path": "harnesses.*.pi",
+     "title": "Pi and OMP",
+     "description": "Settings that apply only to the Pi and OMP agent apps."
+    },
+    {
+     "path": "harnesses.*.pi.external_access_ask",
+     "title": "Ask before outside access",
+     "description": "In Pi, ask before an AFT tool reaches a path outside the project."
+    },
+    {
+     "path": "harnesses.*.pi.tool_presentation",
+     "title": "OMP tool placement",
+     "description": "In Pi and OMP, choose whether AFT tools show at the top level or where the host puts them."
+    },
+    {
+     "path": "harnesses.*.restrict_to_project_root",
+     "title": "Keep edits inside project",
+     "description": "Override settings for one agent app only, such as OpenCode or Pi."
+    },
+    {
+     "path": "harnesses.*.revision_reads",
+     "title": "Read past file versions",
+     "description": "Let agents read a file as it was at a past Git revision, such as a branch, tag or commit."
+    },
+    {
+     "path": "harnesses.*.sandbox",
+     "title": "Command sandbox",
+     "description": "Choose how strictly AFT limits what agent shell commands can read and write."
+    },
+    {
+     "path": "harnesses.*.sandbox.read_deny",
+     "title": "Extra blocked paths",
+     "description": "List more absolute paths that agents may not read. File tools always refuse them; commands do when their sandbox is on."
+    },
+    {
+     "path": "harnesses.*.sandbox.write_allow",
+     "title": "Extra writable folders",
+     "description": "List more absolute folders that commands may write to at the Strict level."
+    },
+    {
+     "path": "harnesses.*.sandbox.write_deny",
+     "title": "Extra protected folders",
+     "description": "List more absolute folders that sandboxed commands may not change. The project itself and folders that you approved stay writable."
+    },
+    {
+     "path": "harnesses.*.search",
+     "title": "Search",
+     "description": "Settings for AFT's code search."
+    },
+    {
+     "path": "harnesses.*.search.rerank",
+     "title": "Result reranking",
+     "description": "Reorder the top search results with a ranking model; on with Local AI Engine by default."
+    },
+    {
+     "path": "harnesses.*.search.rerank.api_key",
+     "title": "API key credential",
+     "description": "Name the CortexKit vault credential for the remote reranking server using a {vault:<credential id>} reference. In standalone mode, use an {env:NAME} reference instead."
+    },
+    {
+     "path": "harnesses.*.search.rerank.backend",
+     "title": "Provider",
+     "description": "Choose the reranking provider; the default is Local AI Engine."
+    },
+    {
+     "path": "harnesses.*.search.rerank.endpoint",
+     "title": "Server address",
+     "description": "Set the base address of the remote reranking server."
+    },
+    {
+     "path": "harnesses.*.search.rerank.model",
+     "title": "Ranking model",
+     "description": "Choose the reranking model; a remote server needs one, and Local AI Engine uses its default when none is set."
+    },
+    {
+     "path": "harnesses.*.search.rerank.timeout_ms",
+     "title": "Reranking time limit (milliseconds)",
+     "description": "Keep the original result order when reranking takes longer than this many milliseconds."
+    },
+    {
+     "path": "harnesses.*.search.rerank.top_n",
+     "title": "Results to rerank",
+     "description": "Set how many of the top search results get reordered."
+    },
+    {
+     "path": "harnesses.*.semantic",
+     "title": "Search by meaning",
+     "description": "Choose the service that powers meaning search, and how AFT connects to it."
+    },
+    {
+     "path": "harnesses.*.semantic.query_instruction",
+     "title": "Search instruction",
+     "description": "Choose the instruction that AFT sends to the embedding model with each search query."
+    },
+    {
+     "path": "harnesses.*.semantic.query_timeout_ms",
+     "title": "Search time limit (milliseconds)",
+     "description": "Wait up to this many milliseconds for the embedding of a search query."
+    },
+    {
+     "path": "harnesses.*.shell",
+     "title": "Shell environment",
+     "description": "Set up the environment that shell commands start with."
+    },
+    {
+     "path": "harnesses.*.shell.env_provider",
+     "title": "Project environment loader",
+     "description": "Load each project's environment variables before shell commands run; off by default."
+    },
+    {
+     "path": "harnesses.*.shell.env_provider.command",
+     "title": "Loader command",
+     "description": "Set the command that prints the project's environment; a custom loader needs one."
+    },
+    {
+     "path": "harnesses.*.shell.env_provider.kind",
+     "title": "Loader type",
+     "description": "`mise` (runs `mise env --json`), `direnv` (runs `direnv export json`; not supported on Windows) or `custom`."
+    },
+    {
+     "path": "harnesses.*.shell.env_provider.timeout_ms",
+     "title": "Loader time limit (milliseconds)",
+     "description": "Stop the environment loader after this many milliseconds."
+    },
+    {
+     "path": "harnesses.*.shell.env_provider.watch",
+     "title": "Reload trigger files",
+     "description": "List the files whose changes make a custom loader run again."
+    },
+    {
+     "path": "harnesses.*.type_checker_timeout_secs",
+     "title": "Type checker time limit (seconds)",
+     "description": "Stop a type checker that runs longer than this many seconds; the default is 30."
+    },
+    {
+     "path": "harnesses.*.url_fetch_allow_private",
+     "title": "Fetch from private networks",
+     "description": "Let agents fetch web pages from private network, loopback and link-local addresses."
+    },
+    {
+     "path": "harnesses.*.validate_on_edit",
+     "title": "Validation after edits",
+     "description": "Auto-validate after edits: 'syntax' (tree-sitter parse check) or 'full' (also runs type checker).",
+     "options": [
+      {
+       "value": "syntax",
+       "label": "Syntax only"
+      },
+      {
+       "value": "full",
+       "label": "Syntax and types"
+      }
+     ]
     },
     {
      "path": "idle",
      "title": "Idle cleanup",
-     "description": "Set how long AFT keeps index data for folders and checkouts that no session is using."
+     "description": "Set how long AFT keeps index data for folders and checkouts that no chat is using."
     },
     {
      "path": "idle.checkout_hours",
@@ -454,12 +922,12 @@
     {
      "path": "idle.root_ttl_minutes",
      "title": "Idle folder cleanup (minutes)",
-     "description": "Free a folder's search indexes from memory after this many minutes without tool use."
+     "description": "Free a folder's search indexes from RAM after this many minutes without tool use."
     },
     {
      "path": "index",
      "title": "Always-indexed folders",
-     "description": "Keep search indexes for folders that you choose, even when no session is open in them."
+     "description": "Keep search indexes for folders that you choose, even when no chat is open in them."
     },
     {
      "path": "index.roots",
@@ -488,7 +956,7 @@
     },
     {
      "path": "indexes.semantic",
-     "title": "Meaning search index",
+     "title": "Index for search by meaning",
      "description": "Build an index that lets search find code by meaning; it can download a model and use CPU."
     },
     {
@@ -609,7 +1077,7 @@
     {
      "path": "lsp.idle_shutdown",
      "title": "Shut down idle servers",
-     "description": "Stop language servers that sit idle, to free memory."
+     "description": "Stop language servers that sit idle, to free RAM."
     },
     {
      "path": "lsp.max_servers",
@@ -641,19 +1109,62 @@
      "description": "Add language servers of your own, each under a name you choose."
     },
     {
+     "path": "lsp.servers.*.args",
+     "title": "Arguments",
+     "description": "Extra command-line arguments passed to the LSP binary."
+    },
+    {
+     "path": "lsp.servers.*.binary",
+     "title": "Command",
+     "description": "LSP binary command (must be on PATH or absolute path). Optional when overriding a built-in server — the built-in's binary is inherited."
+    },
+    {
+     "path": "lsp.servers.*.disabled",
+     "title": "Disabled",
+     "description": "Disable this server entirely without removing the config block."
+    },
+    {
+     "path": "lsp.servers.*.env",
+     "title": "Environment variables",
+     "description": "Extra environment variables passed to the LSP server child process."
+    },
+    {
+     "path": "lsp.servers.*.env.*",
+     "description": "Extra environment variables passed to the LSP server child process."
+    },
+    {
+     "path": "lsp.servers.*.extensions",
+     "title": "File extensions",
+     "description": "File extensions this server handles (e.g. ['.tf', '.tfvars']). Optional when overriding a built-in server — the built-in's extensions are inherited."
+    },
+    {
+     "path": "lsp.servers.*.initialization_options",
+     "title": "Startup options",
+     "description": "JSON text passed as `initializationOptions` in the LSP `initialize` request. Invalid JSON prevents this server from starting."
+    },
+    {
+     "path": "lsp.servers.*.root_markers",
+     "title": "Files that mark the project folder",
+     "description": "Workspace root marker files. AFT walks up from each opened file looking for any of these."
+    },
+    {
      "path": "lsp.versions",
      "title": "Pinned versions",
      "description": "Pin language servers to exact versions."
     },
     {
+     "path": "lsp.versions.*",
+     "description": "Pin language servers to exact versions."
+    },
+    {
      "path": "lsp.worker_rust_analyzers",
-     "title": "Maximum worker rust-analyzers",
-     "description": "Set the most rust-analyzer processes that subagent sessions can run at once."
+     "title": "Most rust-analyzers for workers",
+     "description": "Set the most rust-analyzer processes that workers can run at once."
     },
     {
      "path": "memory",
-     "title": "Memory profile",
-     "description": "Choose lean to use less memory with slower builds, or balanced; by default, AFT picks from this machine's RAM.",
+     "title": "RAM use",
+     "description": "Choose Lean to use less RAM with slower builds, or Balanced. When nothing is chosen, AFT decides by how much RAM this computer has.",
      "options": [
       {
        "value": "lean",
@@ -688,8 +1199,8 @@
     },
     {
      "path": "remote_exec.default_demand",
-     "title": "Default runner",
-     "description": "Choose the runner that a remote run uses when the agent names none. For Linux, add ,net to request internet access or ,offline to rule it out; otherwise Remote Builds settings decide."
+     "title": "Default build server",
+     "description": "Choose the build server that a remote run uses when the agent names none. For Linux, add ,net to request internet access or ,offline to rule it out; otherwise Remote Builds settings decide."
     },
     {
      "path": "remote_exec.enabled",
@@ -699,7 +1210,7 @@
     {
      "path": "restrict_to_project_root",
      "title": "Keep edits inside project",
-     "description": "The settings of Agent Foundational Toolkit.",
+     "description": "An older name for \"Access outside the project\". When on, AFT's file tools refuse every path outside the project.",
      "hidden": true
     },
     {
@@ -715,11 +1226,11 @@
     {
      "path": "sandbox.close_cortexkit_data",
      "title": "Keep file tools out of the CortexKit data folder",
-     "description": "When on, file tools refuse every path in the CortexKit data folder. A session can still read its own command output, worker checkouts and the staging folder."
+     "description": "When on, file tools refuse every path in the CortexKit data folder. An agent can still read its own command output, worker checkouts and the staging folder."
     },
     {
      "path": "sandbox.escape",
-     "title": "Sandbox escape",
+     "title": "Commands outside the sandbox",
      "description": "Choose whether a Fonso needs your approval to run a command outside its sandbox. Workers always need it, except for programs that you always allow in this project.",
      "options": [
       {
@@ -753,12 +1264,12 @@
     {
      "path": "sandbox.profile",
      "title": "Sandbox levels",
-     "description": "Choose the sandbox level for each kind of session."
+     "description": "Choose one sandbox level for Fonsos and one for workers."
     },
     {
      "path": "sandbox.profile.head",
-     "title": "Main agent sandbox level",
-     "description": "Choose how strictly AFT limits a main agent's shell commands.",
+     "title": "Sandbox level for Fonsos",
+     "description": "Choose how strictly AFT limits a Fonso's shell commands.",
      "options": [
       {
        "value": "off",
@@ -780,26 +1291,26 @@
      "safety": [
       {
        "level": "balanced",
-       "line": "Main agents' commands can't read passwords or keys"
+       "line": "Fonsos' commands can't read passwords or keys"
       },
       {
        "level": "careful",
-       "line": "Main agents' commands can't read passwords or keys"
+       "line": "Fonsos' commands can't read passwords or keys"
       },
       {
        "level": "locked",
-       "line": "Main agents' commands write only in the project and other allowed locations"
+       "line": "Fonsos' commands write only in the project and other allowed locations"
       },
       {
        "level": "open",
-       "line": "Main agents' commands run without a sandbox"
+       "line": "Fonsos' commands run without a sandbox"
       }
      ]
     },
     {
      "path": "sandbox.profile.worker",
-     "title": "Worker sandbox level",
-     "description": "Choose how strictly AFT limits shell commands in worker sessions.",
+     "title": "Sandbox level for workers",
+     "description": "Choose how strictly AFT limits the shell commands of workers.",
      "options": [
       {
        "value": "off",
@@ -841,6 +1352,20 @@
      "path": "sandbox.programs",
      "title": "Programs that ask before they start",
      "description": "These programs use your logins or work outside the sandbox. When a Fonso's command starts one, you're asked. Add your own programs, or let one run inside the sandbox without a question."
+    },
+    {
+     "path": "sandbox.programs.*",
+     "description": "These programs use your logins or work outside the sandbox. When a Fonso's command starts one, you're asked. Add your own programs, or let one run inside the sandbox without a question.",
+     "options": [
+      {
+       "value": "ask",
+       "label": "Ask me"
+      },
+      {
+       "value": "inside",
+       "label": "Run inside the sandbox"
+      }
+     ]
     },
     {
      "path": "sandbox.read_deny",
@@ -917,7 +1442,7 @@
     },
     {
      "path": "search.rerank.model",
-     "title": "Model",
+     "title": "Ranking model",
      "description": "Choose the reranking model; a remote server needs one, and Local AI Engine uses its default when none is set."
     },
     {
@@ -947,8 +1472,8 @@
     },
     {
      "path": "semantic",
-     "title": "Meaning search",
-     "description": "Choose the service that powers meaning search, and how AFT connects to it."
+     "title": "Search by meaning",
+     "description": "Choose the service that powers search by meaning, and how AFT connects to it."
     },
     {
      "path": "semantic.api_key",
@@ -958,7 +1483,7 @@
     {
      "path": "semantic.backend",
      "title": "Provider",
-     "description": "Choose the embedding provider for meaning search.",
+     "description": "Choose the embedding provider for search by meaning.",
      "options": [
       {
        "value": "fastembed",
@@ -986,22 +1511,22 @@
     {
      "path": "semantic.max_batch_size",
      "title": "Maximum batch size",
-     "description": "Set the most items that AFT sends to the embedding provider in one batch. Applies to sessions that start after the change."
+     "description": "Set the most items that AFT sends to the embedding provider in one batch. Applies to chats that start after the change."
     },
     {
      "path": "semantic.max_files",
      "title": "Maximum files",
-     "description": "Set the most project files that meaning search indexes. Applies to sessions that start after the change."
+     "description": "Set the most project files that search by meaning indexes. Applies to chats that start after the change."
     },
     {
      "path": "semantic.max_input_tokens",
      "title": "Maximum input size (tokens)",
-     "description": "Set the most tokens a remote embedding provider gets per item; a change rebuilds the index. Applies to sessions that start after the change."
+     "description": "Set the most tokens a remote embedding provider gets per item; a change rebuilds the index. Applies to chats that start after the change."
     },
     {
      "path": "semantic.model",
-     "title": "Model",
-     "description": "Choose the embedding model; Local AI Engine uses its default model when none is set. Applies to sessions that start after the change."
+     "title": "Embedding model",
+     "description": "Choose the embedding model; Local AI Engine uses its default model when none is set. Applies to chats that start after the change."
     },
     {
      "path": "semantic.query_instruction",
@@ -1016,7 +1541,7 @@
     {
      "path": "semantic.timeout_ms",
      "title": "Indexing request time limit (milliseconds)",
-     "description": "Set the starting time limit, in milliseconds, for each embedding request; AFT raises it for large or slow batches. Applies to sessions that start after the change."
+     "description": "Set the starting time limit, in milliseconds, for each embedding request; AFT raises it for large or slow batches. Applies to chats that start after the change."
     },
     {
      "path": "shell",
@@ -1071,6 +1596,15 @@
      "path": "storage.cache_dir",
      "title": "Cache folder",
      "description": "Choose where AFT keeps its disk caches."
+    },
+    {
+     "path": "storage.cache_dir.kind",
+     "description": "Select the default cache behavior."
+    },
+    {
+     "path": "storage.cache_dir.path",
+     "title": "Folder",
+     "description": "Absolute path of an existing folder. ~ means your home folder."
     },
     {
      "path": "subc",
@@ -1144,6 +1678,20 @@
      "title": "Fonso overrides"
     },
     {
+     "path": "spend_limits.alfonso.*",
+     "title": "Limits by period"
+    },
+    {
+     "path": "spend_limits.alfonso.*.day_usd",
+     "title": "Daily limit",
+     "description": "Maximum paid usage in a day, in US dollars."
+    },
+    {
+     "path": "spend_limits.alfonso.*.month_usd",
+     "title": "Monthly limit",
+     "description": "Maximum paid usage in a month, in US dollars."
+    },
+    {
      "path": "spend_limits.alfonso_default",
      "title": "Default Fonso limits"
     },
@@ -1204,8 +1752,36 @@
      "title": "Project limits"
     },
     {
+     "path": "spend_limits.project.*",
+     "title": "Limits by period"
+    },
+    {
+     "path": "spend_limits.project.*.day_usd",
+     "title": "Daily limit",
+     "description": "Maximum paid usage in a day, in US dollars."
+    },
+    {
+     "path": "spend_limits.project.*.month_usd",
+     "title": "Monthly limit",
+     "description": "Maximum paid usage in a month, in US dollars."
+    },
+    {
      "path": "spend_limits.sign_in",
      "title": "Sign-in limits"
+    },
+    {
+     "path": "spend_limits.sign_in.*",
+     "title": "Limits by period"
+    },
+    {
+     "path": "spend_limits.sign_in.*.day_usd",
+     "title": "Daily limit",
+     "description": "Maximum paid usage in a day, in US dollars."
+    },
+    {
+     "path": "spend_limits.sign_in.*.month_usd",
+     "title": "Monthly limit",
+     "description": "Maximum paid usage in a month, in US dollars."
     },
     {
      "path": "spend_limits.time_zone",
@@ -1390,6 +1966,31 @@
      "description": "Choose how long each provider may reuse a cached prompt. Providers without an entry keep their usual cache lifetime."
     },
     {
+     "path": "cache.provider_ttl.*",
+     "title": "Provider",
+     "description": "One provider's cache settings."
+    },
+    {
+     "path": "cache.provider_ttl.*.ephemeral",
+     "title": "Short cache lifetime",
+     "description": "How long the provider keeps its short-lived cache markers."
+    },
+    {
+     "path": "cache.provider_ttl.*.kind",
+     "title": "What to use",
+     "description": "The option to use."
+    },
+    {
+     "path": "cache.provider_ttl.*.primary",
+     "title": "Main cache lifetime",
+     "description": "How long the provider keeps its main cache markers."
+    },
+    {
+     "path": "cache.provider_ttl.*.retention",
+     "title": "How long the provider should keep it",
+     "description": "How long the provider should retain cached content. Empty uses the provider's usual behaviour."
+    },
+    {
      "path": "chatgpt_force_https",
      "title": "Send ChatGPT requests over HTTPS (troubleshooting)",
      "description": "Use HTTPS instead of the usual WebSocket when ChatGPT connections have trouble."
@@ -1405,9 +2006,34 @@
      "description": "Use this choice for every project without its own entry."
     },
     {
+     "path": "context_management.default.kind",
+     "title": "What to use",
+     "description": "The option to use."
+    },
+    {
+     "path": "context_management.default.provider",
+     "title": "Module",
+     "description": "The installed module that edits the prompt."
+    },
+    {
      "path": "context_management.projects",
      "title": "Project overrides",
      "description": "Choose a different context manager by absolute project folder (a Unix path, or a Windows path with a drive letter or a network share)."
+    },
+    {
+     "path": "context_management.projects.*",
+     "title": "Project",
+     "description": "The context management choice for this project."
+    },
+    {
+     "path": "context_management.projects.*.kind",
+     "title": "What to use",
+     "description": "The option to use."
+    },
+    {
+     "path": "context_management.projects.*.provider",
+     "title": "Module",
+     "description": "The installed module that edits the prompt."
     },
     {
      "path": "harness_switch",
@@ -1439,6 +2065,16 @@
      "path": "providers",
      "title": "Provider address overrides",
      "description": "Send a provider's requests to a different address without changing its request format. Gateway sign-ins keep the address from the sign-in."
+    },
+    {
+     "path": "providers.*",
+     "title": "Provider",
+     "description": "One provider's address override."
+    },
+    {
+     "path": "providers.*.base_url",
+     "title": "Provider address",
+     "description": "The full HTTP or HTTPS address to use for this provider."
     },
     {
      "path": "session_storage",
@@ -1507,13 +2143,13 @@
     },
     {
      "path": "devices.call_time_limit_minutes",
-     "title": "Call time limit",
+     "title": "Request time limit (minutes)",
      "description": "Time limit in minutes for a call without a shorter deadline.",
      "hidden": true
     },
     {
      "path": "devices.calls_at_once",
-     "title": "Concurrent calls",
+     "title": "Requests at once",
      "description": "Maximum simultaneous calls per device connection.",
      "hidden": true
     },
@@ -1531,7 +2167,7 @@
     },
     {
      "path": "devices.change_records_max_mb",
-     "title": "Maximum change-record storage",
+     "title": "Maximum change-record storage (MB)",
      "description": "Maximum change-record storage per device in megabytes (1,048,576 bytes each).",
      "hidden": true
     },
@@ -1553,7 +2189,7 @@
     },
     {
      "path": "devices.max_message_mb",
-     "title": "Maximum message size",
+     "title": "Maximum message size (MB)",
      "description": "Maximum message size in megabytes (1,048,576 bytes each) per device connection.",
      "hidden": true
     },
@@ -1564,7 +2200,7 @@
     },
     {
      "path": "devices.reconnect_grace_seconds",
-     "title": "Reconnect grace period",
+     "title": "Time to reconnect (seconds)",
      "description": "Seconds a device has to resume its connection.",
      "hidden": true
     },
@@ -1664,7 +2300,7 @@
     },
     {
      "path": "browser.browser_idle_timeout_minutes",
-     "title": "Close an unused browser after",
+     "title": "Close an unused browser after (minutes)",
      "description": "Minutes without browser actions before the Fonso browser closes."
     },
     {
@@ -1693,8 +2329,8 @@
     },
     {
      "path": "browser.mode",
-     "title": "Fonso browser",
-     "description": "Find and verify the stable version of Google Chrome when a Fonso needs a browser.",
+     "title": "Own browser for each Fonso",
+     "description": "Lets each Fonso open websites in a browser of its own, the stable version of Google Chrome. With Off, Fonsos have no browser of their own.",
      "options": [
       {
        "value": "automatic",
@@ -1785,7 +2421,7 @@
     },
     {
      "path": "computer_use.takeover_approval",
-     "title": "Takeover approval",
+     "title": "Approval for using your mouse",
      "description": "Choose whether using your mouse in an app asks for every action or every 30 minutes.",
      "safety": [
       {
@@ -2410,7 +3046,7 @@
     },
     {
      "path": "interactive_max_s",
-     "title": "Short recording limit",
+     "title": "Recordings count as short up to (seconds)",
      "description": "Keep a slot free for recordings up to this length, in seconds, so longer recordings do not hold them up."
     },
     {
@@ -2431,7 +3067,7 @@
     },
     {
      "path": "pack_max_bytes",
-     "title": "Spelling hints size limit",
+     "title": "Spelling hints size limit (bytes)",
      "description": "Set how many bytes of Fonso, project and module names can go with a recording to help spelling."
     },
     {
@@ -2440,12 +3076,12 @@
     },
     {
      "path": "privacy.image",
-     "title": "Images",
+     "title": "Images by Fonsos",
      "description": "Controls privacy for the images that your Fonsos make."
     },
     {
      "path": "privacy.image.media",
-     "title": "Images",
+     "title": "Where it may go",
      "description": "Choose whether images can use a cloud engine or must stay on your devices.",
      "options": [
       {
@@ -2471,7 +3107,7 @@
     },
     {
      "path": "privacy.stream_transcribe.media",
-     "title": "Audio",
+     "title": "Where it may go",
      "description": "Choose whether live dictation audio can go to a cloud engine or stays on your devices.",
      "options": [
       {
@@ -2532,7 +3168,7 @@
     },
     {
      "path": "privacy.transcribe.media",
-     "title": "Audio",
+     "title": "Where it may go",
      "description": "Choose whether voice message audio or audio a Fonso transcribes can go to a cloud engine or stays on your devices.",
      "options": [
       {
@@ -2564,18 +3200,43 @@
      ]
     },
     {
+     "path": "privacy.*",
+     "title": "Other media",
+     "description": "Override privacy for this type of media."
+    },
+    {
+     "path": "privacy.*.media",
+     "title": "Where it may go",
+     "description": "Choose whether media can go to a cloud engine or stays on your devices.",
+     "options": [
+      {
+       "value": "remote_allowed",
+       "label": "Cloud engines allowed"
+      },
+      {
+       "value": "local_only",
+       "label": "Keep on my devices"
+      }
+     ]
+    },
+    {
      "path": "provider_rate_per_min",
-     "title": "Provider request caps",
+     "title": "Provider limits (requests per minute)",
      "description": "Set a cap on requests per minute for each provider. Providers without a cap are not rate limited."
     },
     {
+     "path": "provider_rate_per_min.*",
+     "title": "Requests per minute",
+     "description": "The cap on requests per minute for this provider."
+    },
+    {
      "path": "queue_depth",
-     "title": "Queue size",
+     "title": "Most jobs in the queue",
      "description": "Set how many jobs can wait."
     },
     {
      "path": "queue_full_retry_ms",
-     "title": "Retry wait when queue is full",
+     "title": "Wait before another try when the queue is full (milliseconds)",
      "description": "Set how long callers are told to wait when the queue is full, in milliseconds."
     },
     {
@@ -2585,7 +3246,7 @@
     },
     {
      "path": "renewal_retry_ms",
-     "title": "Renewal retry wait",
+     "title": "Wait before asking for a permission again (milliseconds)",
      "description": "Set how soon Voice and Media asks AI Model Routing again after it refused to renew a permission, and how long a report of a call or dictation may take before it is sent again, in milliseconds. Anything below 250 counts as 250."
     },
     {
@@ -2595,7 +3256,7 @@
     },
     {
      "path": "vendor_timeout_s",
-     "title": "Provider timeout",
+     "title": "Provider time limit (seconds)",
      "description": "Set how long a provider request may take, in seconds. Videos, most images and long recordings have their own, longer limits."
     },
     {
@@ -2885,7 +3546,7 @@
     {
      "path": "meteredUploadOptin",
      "title": "Upload on metered networks",
-     "description": "Allow scheduled backups and conversations to upload on a metered network."
+     "description": "Allow scheduled backups and chats to upload on a metered network."
     }
    ]
   },
@@ -3048,48 +3709,48 @@
    "settings": [
     {
      "path": "caveman_text_compression",
-     "title": "Text compression",
-     "description": "Older long text compressed by age."
+     "title": "Old long texts",
+     "description": "How long texts in a chat get shorter with age."
     },
     {
      "path": "caveman_text_compression.enabled",
-     "title": "Enable text compression",
-     "description": "Compress older long text, for sessions with a summarizer."
+     "title": "Shorten old long texts",
+     "description": "Long texts in a chat are shortened more and more as they get older. Workers' chats are left out."
     },
     {
      "path": "caveman_text_compression.min_chars",
-     "title": "Minimum text length",
+     "title": "Shortest text that is shortened (characters)",
      "description": "Shorter text stays as it is, 100 to 10,000 characters."
     },
     {
      "path": "clock_note",
-     "title": "Clock note interval",
-     "description": "How often an agent is told the time: \"off\", or a whole number of minutes or hours such as \"30m\" or \"1h\"."
+     "title": "Tell Fonsos and workers the time every",
+     "description": "How often they are told the time: \"off\", or a whole number of minutes or hours such as \"30m\" or \"1h\"."
     },
     {
      "path": "commit_cluster_trigger",
-     "title": "Summaries after commit clusters",
-     "description": "Summaries triggered by finished work."
+     "title": "Summaries after finished work",
+     "description": "Whether older history is also summarized when pieces of work are finished, not only when the chat fills up."
     },
     {
      "path": "commit_cluster_trigger.enabled",
-     "title": "Enable commit cluster summaries",
-     "description": "The summarizer runs, at any usage, once enough stretches of work ended in commits."
+     "title": "Summarize after finished work",
+     "description": "Once enough pieces of work ended in commits, older history is summarized, however full the chat is."
     },
     {
      "path": "commit_cluster_trigger.min_clusters",
-     "title": "Minimum commit clusters",
-     "description": "How many such stretches, at least 1."
+     "title": "Finished pieces of work before a summary",
+     "description": "How many pieces of work must have ended in commits, at least 1."
     },
     {
      "path": "dreamer",
      "title": "Background maintenance",
-     "description": "The dreamer's scheduled background tasks."
+     "description": "Tasks that keep memories and project documents up to date in the background, at set times."
     },
     {
      "path": "dreamer.enabled",
      "title": "Enable background maintenance",
-     "description": "Run the dreamer's tasks."
+     "description": "Run the tasks that keep memories and project documents up to date."
     },
     {
      "path": "dreamer.maintenance_default",
@@ -3110,7 +3771,7 @@
     },
     {
      "path": "dreamer.max_tokens",
-     "title": "Maintenance token budget",
+     "title": "Limit for one nightly task (tokens)",
      "description": "The most input and output tokens one task run may spend."
     },
     {
@@ -3119,49 +3780,81 @@
      "description": "Each project's maintenance settings, by project id, shown on the project's page."
     },
     {
+     "path": "dreamer.project_settings.*",
+     "title": "Project settings",
+     "description": "One project's maintenance settings."
+    },
+    {
+     "path": "dreamer.project_settings.*.branches",
+     "title": "Other live branches",
+     "description": "Branches people run besides the default branch; nightly tasks read them too."
+    },
+    {
+     "path": "dreamer.project_settings.*.maintenance",
+     "title": "Nightly maintenance",
+     "description": "Whether background maintenance runs for this project.",
+     "options": [
+      {
+       "value": "follow",
+       "label": "Follow the stack setting",
+       "description": "Nightly maintenance for projects decides."
+      },
+      {
+       "value": "on",
+       "label": "On",
+       "description": "Maintenance runs for this project."
+      },
+      {
+       "value": "off",
+       "label": "Off",
+       "description": "Maintenance never runs for this project."
+      }
+     ]
+    },
+    {
      "path": "dreamer.tasks",
      "title": "Maintenance task schedules",
      "description": "The schedule of each nightly task the installed memory packs declare."
     },
     {
      "path": "dreamer.tasks.classify-memories",
-     "title": "Memory classification",
-     "description": "The classify-memories task."
+     "title": "Rate memories",
+     "description": "Rates how important each new memory is and marks safety rules, so that the most important ones stay when there isn't room for all."
     },
     {
      "path": "dreamer.tasks.classify-memories.schedule",
-     "title": "Memory classification schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Rate memories: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.compress-cues",
-     "title": "Memory cue compression",
-     "description": "The compress-cues task."
+     "title": "Write short notes for the picture of memories",
+     "description": "Writes the short notes that the picture shows."
     },
     {
      "path": "dreamer.tasks.compress-cues.schedule",
-     "title": "Memory cue compression schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Write short notes for the picture of memories: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.curate",
-     "title": "Memory curation",
-     "description": "The curate task."
+     "title": "Tidy up memories",
+     "description": "Merges memories that say the same thing, shortens long ones and archives those that add nothing."
     },
     {
      "path": "dreamer.tasks.curate.schedule",
-     "title": "Memory curation schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Tidy up memories: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.curate-workspace",
-     "title": "Workspace memory curation",
-     "description": "The curate-workspace task."
+     "title": "Tidy up workspace memories",
+     "description": "The same tidy-up for the memories that all projects of a workspace share."
     },
     {
      "path": "dreamer.tasks.curate-workspace.schedule",
-     "title": "Workspace memory curation schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Tidy up workspace memories: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.keeper",
@@ -3191,69 +3884,119 @@
      "description": "Projects whose keeper runs on this computer. Unset means every project maintenance runs for; an empty list switches the keeper off on this computer."
     },
     {
+     "path": "dreamer.tasks.keeper.projects.kind",
+     "title": "Project selection mode",
+     "description": "Selects every project maintenance runs for."
+    },
+    {
+     "path": "dreamer.tasks.keeper.projects.projects",
+     "title": "Project IDs",
+     "description": "The project ids."
+    },
+    {
      "path": "dreamer.tasks.keeper.schedule",
-     "title": "Memory keeper schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Memory keeper: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.lift-workspace",
-     "title": "Workspace memory promotion",
-     "description": "The lift-workspace task."
+     "title": "Share memories with the workspace",
+     "description": "Moves memories that hold for every project of the workspace to the workspace's memories."
     },
     {
      "path": "dreamer.tasks.lift-workspace.schedule",
-     "title": "Workspace memory promotion schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Share memories with the workspace: schedule",
+     "description": "Has no effect: the task runs by itself, once for each project of a workspace."
     },
     {
      "path": "dreamer.tasks.maintain-docs",
-     "title": "Documentation maintenance",
-     "description": "The maintain-docs task."
+     "title": "Suggest changes to documents",
+     "description": "Suggests changes to the project's ARCHITECTURE.md and STRUCTURE.md when the code has moved on."
     },
     {
      "path": "dreamer.tasks.maintain-docs.schedule",
-     "title": "Documentation maintenance schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Suggest changes to documents: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
+    },
+    {
+     "path": "dreamer.tasks.map-memories",
+     "title": "Link memories to files",
+     "description": "Finds the files each memory is about, so that a later check knows what to read."
+    },
+    {
+     "path": "dreamer.tasks.map-memories.schedule",
+     "title": "Link memories to files: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.reflect-events",
-     "title": "Recurring mistake review",
-     "description": "The reflect-events task."
+     "title": "Learn from corrections",
+     "description": "Looks for mistakes and corrections that came up on several days, and saves what to do better as a memory."
     },
     {
      "path": "dreamer.tasks.reflect-events.schedule",
-     "title": "Recurring mistake review schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Learn from corrections: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.refresh-primers",
-     "title": "Primer refresh",
-     "description": "The refresh-primers task."
+     "title": "Update answers to repeated questions",
+     "description": "Checks the stored answers to repeated questions against the project and rewrites the ones that are out of date."
     },
     {
      "path": "dreamer.tasks.refresh-primers.schedule",
-     "title": "Primer refresh schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Update answers to repeated questions: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.review-user-memories",
-     "title": "User memory review",
-     "description": "The review-user-memories task."
+     "title": "Review what is known about you",
+     "description": "Checks what was noted about how you work and keeps what recurs as a memory."
     },
     {
      "path": "dreamer.tasks.review-user-memories.schedule",
-     "title": "User memory review schedule",
-     "description": "A five-field cron expression in the machine's time zone; empty switches the task off."
+     "title": "Review what is known about you: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
+    },
+    {
+     "path": "dreamer.tasks.verify",
+     "title": "Check memories against the project",
+     "description": "Reads the code behind memories that are new or whose files changed, and corrects or archives the ones that are no longer true."
+    },
+    {
+     "path": "dreamer.tasks.verify.schedule",
+     "title": "Check memories against the project: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
+    },
+    {
+     "path": "dreamer.tasks.verify-broad",
+     "title": "Check all memories against the project",
+     "description": "The full check: every memory is read against the project, not only the ones that are new or whose files changed."
+    },
+    {
+     "path": "dreamer.tasks.verify-broad.schedule",
+     "title": "Check all memories against the project: schedule",
+     "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "embedding",
-     "title": "Embeddings",
-     "description": "Embeddings for search by meaning."
+     "title": "Search by meaning",
+     "description": "The model that makes it possible to find texts by what they mean, not only by their words."
     },
     {
      "path": "embedding.api_key",
      "title": "Embedding API key",
      "description": "The vault credential that holds the embedding endpoint's API key."
+    },
+    {
+     "path": "embedding.api_key.kind",
+     "title": "API key mode",
+     "description": "Selects no API key."
+    },
+    {
+     "path": "embedding.api_key.key",
+     "title": "Vault credential",
+     "description": "The vault credential holding the key."
     },
     {
      "path": "embedding.dimensions",
@@ -3264,6 +4007,16 @@
      "path": "embedding.document_prefix",
      "title": "Document prefix",
      "description": "Text put before each document when it is embedded; unset uses what the model family calls for."
+    },
+    {
+     "path": "embedding.document_prefix.kind",
+     "title": "Document prefix mode",
+     "description": "Selects the prefix the model family calls for (empty text for none)."
+    },
+    {
+     "path": "embedding.document_prefix.text",
+     "title": "Document prefix text",
+     "description": "The document prefix text, used as written."
     },
     {
      "path": "embedding.endpoint",
@@ -3277,7 +4030,7 @@
     },
     {
      "path": "embedding.max_input_tokens",
-     "title": "Maximum input tokens",
+     "title": "Limit for one text (tokens)",
      "description": "The most tokens one input may hold; 0 uses the provider's limit."
     },
     {
@@ -3292,7 +4045,7 @@
     },
     {
      "path": "embedding.provider",
-     "title": "Embedding provider",
+     "title": "Search by meaning uses",
      "description": "Who makes search by meaning possible: the Local AI Engine, an OpenAI-compatible endpoint, or off (search by words only).",
      "options": [
       {
@@ -3323,34 +4076,59 @@
      "description": "The instruction sent with a search query; unset uses the wording the model family calls for."
     },
     {
+     "path": "embedding.query_instruction.kind",
+     "title": "Query instruction mode",
+     "description": "Selects the wording the model family calls for."
+    },
+    {
+     "path": "embedding.query_instruction.text",
+     "title": "Query instruction text",
+     "description": "The query instruction text, used as written."
+    },
+    {
      "path": "embedding.truncate",
      "title": "Truncation mode",
      "description": "The endpoint's truncate setting; empty sends none."
     },
     {
      "path": "execute_threshold_percentage",
-     "title": "Execute threshold",
+     "title": "Reduce context at (percent)",
      "description": "How full the context window gets, in percent, before Magic Context shrinks the prompt."
     },
     {
+     "path": "execute_threshold_percentage.*",
+     "title": "Reduce context for these models at (percent)",
+     "description": "How full the context window of these models gets before it is reduced, 20 to 90 percent."
+    },
+    {
      "path": "execute_threshold_tokens",
-     "title": "Execute threshold in tokens",
-     "description": "Execute thresholds in tokens for the models a key names; one that applies wins over every percentage."
+     "title": "Reduce context at (tokens)",
+     "description": "The same in tokens, for the models named here. Where it applies, it wins over the percentage."
+    },
+    {
+     "path": "execute_threshold_tokens.*",
+     "title": "Reduce context for these models at (tokens)",
+     "description": "How many tokens the context of these models holds before it is reduced, 5,000 to 2,000,000."
     },
     {
      "path": "history_budget_percentage",
-     "title": "History budget",
-     "description": "The history head's budget, as a share of the window up to the execute threshold, 0.05 to 0.5."
+     "title": "Share for summaries of older history",
+     "description": "How much room the summaries of older history get, as a share of the window up to the point where context is reduced, 0.05 to 0.5."
     },
     {
      "path": "keep_reasoning_tokens",
-     "title": "Kept reasoning tokens",
+     "title": "Reasoning that stays (tokens)",
      "description": "Reasoning tokens the newest assistant messages keep: `default`, provider/* and model keys."
     },
     {
+     "path": "keep_reasoning_tokens.*",
+     "title": "Reasoning that stays for these models (tokens)",
+     "description": "Reasoning tokens kept, 0 to 1,000,000."
+    },
+    {
      "path": "keep_subagents",
-     "title": "Keep summary sessions",
-     "description": "Keep a summary's child sessions for inspection instead of deleting them once their hold ends."
+     "title": "Keep the chats that write summaries",
+     "description": "Keep the side chats in which summaries were written, so that you can look at them, instead of deleting them when they are no longer needed."
     },
     {
      "path": "language",
@@ -4326,63 +5104,63 @@
     },
     {
      "path": "memory.auto_search",
-     "title": "Automatic memory search",
-     "description": "Memory hints on a person's message."
+     "title": "Memory hints",
+     "description": "A short hint on a message you write, with memories or earlier history that fit it."
     },
     {
      "path": "memory.auto_search.enabled",
-     "title": "Enable automatic search",
+     "title": "Add memory hints to messages",
      "description": "Add a memory hint to a person's message when a search finds something related."
     },
     {
      "path": "memory.auto_search.min_prompt_chars",
-     "title": "Minimum prompt length",
+     "title": "Shortest message with a hint (characters)",
      "description": "Shorter messages get no hint, 5 to 500 characters."
     },
     {
      "path": "memory.auto_search.score_threshold",
-     "title": "Search score threshold",
+     "title": "How well a hint must fit",
      "description": "The relevance a fragment needs to appear in the hint, 0.3 to 0.95."
     },
     {
      "path": "memory.enabled",
      "title": "Enable memory",
-     "description": "Project memories, primers and their search."
+     "description": "Project memories, stored answers to repeated questions, and the search in both."
     },
     {
      "path": "memory.git_commit_indexing",
-     "title": "Commit indexing",
-     "description": "Commit search."
+     "title": "Search in commits",
+     "description": "Which of the project's git commits a search also finds."
     },
     {
      "path": "memory.git_commit_indexing.enabled",
-     "title": "Enable commit indexing",
-     "description": "Index the project's commits for search."
+     "title": "Make commits searchable",
+     "description": "A search also finds the project's git commits."
     },
     {
      "path": "memory.git_commit_indexing.max_commits",
-     "title": "Maximum indexed commits",
+     "title": "Searchable commits per project",
      "description": "Commits kept per project, oldest evicted first, 100 to 20,000."
     },
     {
      "path": "memory.git_commit_indexing.since_days",
-     "title": "Commit indexing lookback",
-     "description": "How far back commits are indexed, 7 to 3,650 days."
+     "title": "How far back commits are searchable (days)",
+     "description": "Commits older than this are not found, 7 to 3,650 days."
     },
     {
      "path": "memory.injection_budget_tokens",
-     "title": "Memory injection budget",
-     "description": "Tokens for memories in the history head, 500 to 1,000,000. A fixed 4,000 for the user profile is added, and project memories, workspace memories and the user profile share the total. The total never exceeds the history budget's share of the window."
+     "title": "Memories in a chat (tokens)",
+     "description": "How much room memories get at the start of a chat, 500 to 1,000,000 tokens. What is known about you gets a fixed 4,000 on top. Your own, the workspace's and the project's memories share the total, which never takes more than the share for summaries of older history."
     },
     {
      "path": "mural",
-     "title": "Memory mural",
-     "description": "The memory mural."
+     "title": "Picture of memories",
+     "description": "A picture with short notes on the memories that didn't fit into the chat."
     },
     {
      "path": "mural.enabled",
-     "title": "Enable memory mural",
-     "description": "The history head carries an image of the project memories its memory budget left out, on models that read images."
+     "title": "Show more memories as a picture",
+     "description": "Models that read images get a picture with short notes on the project memories that didn't fit into the chat as text."
     },
     {
      "path": "project_docs",
@@ -4396,32 +5174,37 @@
     },
     {
      "path": "prompt_surface",
-     "title": "Prompt presets",
-     "description": "What the model is told about Magic Context."
+     "title": "What models are told about Magic Context",
+     "description": "The wording of the guidance and the tool descriptions that models get from Magic Context."
     },
     {
      "path": "prompt_surface.default",
-     "title": "Default prompt preset",
+     "title": "Wording for every model",
      "description": "The wording every model gets unless a model key says otherwise."
     },
     {
      "path": "prompt_surface.guidance_override_path",
-     "title": "Guidance override file",
+     "title": "Own guidance from a file",
      "description": "A file whose text replaces the built-in guidance section of the prompt."
     },
     {
      "path": "prompt_surface.guidance_override_text",
-     "title": "Guidance override text",
-     "description": "Text that replaces the built-in guidance section when no override file is named; empty keeps the built-in guidance."
+     "title": "Own guidance as text",
+     "description": "Text that replaces the built-in guidance section when no file is named for it; empty keeps the built-in guidance."
     },
     {
      "path": "prompt_surface.models",
-     "title": "Model prompt presets",
+     "title": "Wording for single models",
      "description": "The wording for the models a provider/model or model key names."
     },
     {
+     "path": "prompt_surface.models.*",
+     "title": "Wording for these models",
+     "description": "The full or the light wording, for the models this key names."
+    },
+    {
      "path": "prompt_surface.tool_descriptions",
-     "title": "Tool description overrides",
+     "title": "Own tool descriptions",
      "description": "Replacement descriptions for Magic Context's tools, by tool name."
     },
     {
@@ -4456,39 +5239,54 @@
     },
     {
      "path": "protected_tokens",
-     "title": "Protected tokens",
+     "title": "Newest tool results that stay (tokens)",
      "description": "How many tokens of the newest tool output routine cleanup leaves alone; unset picks a size from the window."
     },
     {
+     "path": "protected_tokens.kind",
+     "title": "How the amount is set",
+     "description": "Selects a size derived from the usable window."
+    },
+    {
+     "path": "protected_tokens.tokens",
+     "title": "Amount that stays (tokens)",
+     "description": "Tokens left alone, 4,000 to 1,000,000."
+    },
+    {
      "path": "protected_tools",
-     "title": "Protected tools",
+     "title": "Tools whose newest results stay",
      "description": "Tools whose newest results are never dropped automatically, with how many results each keeps."
     },
     {
+     "path": "protected_tools.*",
+     "title": "Kept results per tool",
+     "description": "How many of the tool's newest results are kept."
+    },
+    {
      "path": "rerank",
-     "title": "Search reranking",
-     "description": "Reranking an explicit prose search's best candidates."
+     "title": "Order of search results",
+     "description": "A second look at the best results of a search, which puts those that fit best first."
     },
     {
      "path": "rerank.enabled",
-     "title": "Enable search reranking",
-     "description": "Rerank explicit prose searches."
+     "title": "Sort results by how well they fit",
+     "description": "When a search is written as a question or a description, a model sorts its best results."
     },
     {
      "path": "rerank.provider",
-     "title": "Reranking (older setting)",
-     "description": "Off here means that searches in this project are not reranked, as when \"Enable search reranking\" is off.",
+     "title": "Sort results (older setting)",
+     "description": "Off here means that search results in this project are not sorted again, as when \"Sort results by how well they fit\" is off.",
      "hidden": true
     },
     {
      "path": "rerank.timeout_ms",
-     "title": "Reranking timeout",
-     "description": "How long the hosted reranker may take, 50 to 15,000 ms."
+     "title": "Time limit for sorting (milliseconds)",
+     "description": "How long the hosted service may take to sort the results, 50 to 15,000 milliseconds."
     },
     {
      "path": "rerank.top_n",
-     "title": "Reranking candidate count",
-     "description": "The most candidates sent, 1 to 20."
+     "title": "Results that are sorted",
+     "description": "How many of a search's best results the hosted service gets at most, 1 to 20."
     },
     {
      "path": "rerank_backend",
@@ -4499,6 +5297,16 @@
      "path": "rerank_backend.api_key",
      "title": "Reranker API key",
      "description": "The vault credential that holds the hosted reranker's API key."
+    },
+    {
+     "path": "rerank_backend.api_key.kind",
+     "title": "API key mode",
+     "description": "Selects no API key."
+    },
+    {
+     "path": "rerank_backend.api_key.key",
+     "title": "Vault credential",
+     "description": "The vault credential holding the key."
     },
     {
      "path": "rerank_backend.endpoint",
@@ -4541,6 +5349,79 @@
      "path": "servers",
      "title": "Servers",
      "description": "Third-party MCP servers available to the adapter"
+    },
+    {
+     "path": "servers.*",
+     "title": "Server"
+    },
+    {
+     "path": "servers.*.access",
+     "title": "Access",
+     "description": "Whether the server runs as you or can write only to selected folders, with or without internet access"
+    },
+    {
+     "path": "servers.*.args",
+     "title": "Arguments",
+     "description": "Arguments passed to the program"
+    },
+    {
+     "path": "servers.*.cache_tools_list",
+     "title": "Cache tool list",
+     "description": "Cache successful tool listings"
+    },
+    {
+     "path": "servers.*.command",
+     "title": "Program",
+     "description": "Program to launch"
+    },
+    {
+     "path": "servers.*.cwd",
+     "title": "Working folder",
+     "description": "Working directory for the program"
+    },
+    {
+     "path": "servers.*.deadline_ms",
+     "title": "Time limit for a request (milliseconds)",
+     "description": "Milliseconds allowed for a request; zero uses the default"
+    },
+    {
+     "path": "servers.*.disabled",
+     "title": "Disabled",
+     "description": "Prevent this server from starting"
+    },
+    {
+     "path": "servers.*.env",
+     "title": "Environment",
+     "description": "Environment variables passed to the program"
+    },
+    {
+     "path": "servers.*.env.*",
+     "title": "Variable"
+    },
+    {
+     "path": "servers.*.env.*.credential_ref",
+     "title": "Vault credential",
+     "description": "Vault credential to resolve when the child starts"
+    },
+    {
+     "path": "servers.*.env.*.value",
+     "title": "Value",
+     "description": "Ordinary non-secret environment value"
+    },
+    {
+     "path": "servers.*.folders",
+     "title": "Folders it may write to",
+     "description": "Absolute folders the server may write to when Access is limited"
+    },
+    {
+     "path": "servers.*.frame_ceiling_bytes",
+     "title": "Largest reply (bytes)",
+     "description": "Maximum size of a child reply frame in bytes"
+    },
+    {
+     "path": "servers.*.idle_ttl_ms",
+     "title": "Stop when idle for (milliseconds)",
+     "description": "Milliseconds before stopping an idle server; zero uses the default"
     }
    ]
   },
@@ -4564,7 +5445,7 @@
     },
     {
      "path": "direct_exec_max_timeout_secs",
-     "title": "Longest direct-run timeout (seconds)",
+     "title": "Longest time limit for a direct run (seconds)",
      "description": "The longest timeout, in seconds, a direct run can request. Runs with a longer timeout are refused before uploading files."
     },
     {
@@ -4592,7 +5473,7 @@
     },
     {
      "path": "memory_sizes",
-     "title": "Job memory sizes",
+     "title": "Let jobs choose their RAM size",
      "description": "Let jobs ask for a memory size. Linux sizes use whole GiB. macOS and Windows jobs reserve the smallest VM that fits the request."
     },
     {
@@ -4786,7 +5667,7 @@
     },
     {
      "path": "cache.keep_warm",
-     "title": "Keep conversations ready between messages",
+     "title": "Keep chats ready between messages",
      "description": "Automatic lets the runner decide when to refresh a Fonso’s cache. The model provider controls how long cached text lasts.",
      "options": [
       {
@@ -4853,7 +5734,7 @@
     },
     {
      "path": "knowhow.semantic_ranking",
-     "title": "Use meaning-based search",
+     "title": "Search by meaning in this project",
      "description": "Turn off to keep this project’s searches and skill text out of the embedding service."
     },
     {
@@ -4903,17 +5784,17 @@
     },
     {
      "path": "remote_exec",
-     "title": "Remote builds for workers",
+     "title": "Remote runs for workers",
      "description": "These settings apply to delegated workers, not commands a Fonso runs directly."
     },
     {
      "path": "remote_exec.default_demand",
-     "title": "Default server requirements",
+     "title": "Default build server",
      "description": "Optional. Use these requirements when a worker requests a remote build without specifying them. For example, linux requests a Linux server."
     },
     {
      "path": "remote_exec.enabled",
-     "title": "Allow remote builds and tests",
+     "title": "Allow remote runs",
      "description": "Off unless you allow workers to send a copy of the project to a build server. A workspace or project can turn this off, but cannot grant permission."
     },
     {
@@ -4938,7 +5819,7 @@
     },
     {
      "path": "session_retention.masons",
-     "title": "Coding workers (days)",
+     "title": "Workers (days)",
      "description": "How many days a finished worker's chat, instructions and run record are kept. 0 deletes them soon after the work is settled."
     },
     {
@@ -4959,7 +5840,7 @@
     },
     {
      "path": "workers.compaction",
-     "title": "Use Magic Context for coding workers",
+     "title": "Use Magic Context for workers",
      "description": "On supported runners, coding workers can shorten long conversations and retrieve earlier details. This does not give them long-term memory."
     },
     {
@@ -5070,33 +5951,33 @@
     },
     {
      "path": "accounts.floors",
-     "title": "Minimum quotas by pool",
-     "description": "Minimum remaining quota for individual quota pools."
+     "title": "Reserve per limit",
+     "description": "Share that has to stay free in single limits of a plan."
     },
     {
      "path": "accounts.floors.[].model",
-     "title": "Model covered by this minimum",
-     "description": "Model this floor applies to. Omit to apply it to every model using the pool."
+     "title": "Model that this reserve is for",
+     "description": "The model this reserve is for. Leave it out for every model that uses the limit."
     },
     {
      "path": "accounts.floors.[].pool",
-     "title": "Quota pool",
-     "description": "Name of the quota pool. Provide a pool name, a window length, or both."
+     "title": "Name of the limit",
+     "description": "Name of the plan's limit. Give a name, a length, or both."
     },
     {
      "path": "accounts.floors.[].remaining_percent",
-     "title": "Minimum remaining quota (%)",
-     "description": "Minimum quota that must remain in the pool, from 0 to 100 percent."
+     "title": "Reserve to keep (%)",
+     "description": "Share of the limit that has to stay free, from 0 to 100."
     },
     {
      "path": "accounts.floors.[].window_minutes",
-     "title": "Quota window (minutes)",
-     "description": "Length of the quota window in minutes. Provide a window length, a pool name, or both."
+     "title": "Limit resets after (minutes)",
+     "description": "Time after which the limit resets, in minutes, for example 300 for five hours. Give a length, a name, or both."
     },
     {
      "path": "accounts.hold_when_reset_within",
-     "title": "Longest time to wait for a quota reset",
-     "description": "Wait for an account only when its quota will reset within this time."
+     "title": "Longest time to wait for a limit's reset",
+     "description": "Wait for an account only when its limit resets within this time."
     },
     {
      "path": "accounts.max_hold",
@@ -5128,32 +6009,32 @@
     {
      "path": "accounts.paid_credits",
      "title": "Allow paid credits",
-     "description": "Allow calls to draw on the account's paid credits. When off, a conversation that already uses them leaves the account at its next run, or waits for the plan's reset."
+     "description": "Allow requests to draw on the account's paid credits. When off, a chat that already uses them leaves the account at its next run, or waits for the plan's reset."
     },
     {
      "path": "accounts.soft_quota_remaining_percent",
-     "title": "Preferred remaining quota (%)",
-     "description": "Prefer accounts with at least this percentage of quota remaining, from 0 to 100."
+     "title": "Prefer accounts with at least this left (%)",
+     "description": "Prefer accounts that have at least this share of their limits left, from 0 to 100."
     },
     {
      "path": "accounts.strategy",
      "title": "Account selection",
-     "description": "How routing chooses which of your accounts serves each conversation.",
+     "description": "How routing chooses which of your accounts serves each chat.",
      "options": [
       {
        "value": "sticky",
-       "label": "Keep conversations on their account",
-       "description": "Keep each conversation on its account and start new conversations on the account with the most headroom."
+       "label": "Keep chats on their account",
+       "description": "Keep each chat on its account and start new chats on the account with the most room."
       },
       {
        "value": "hybrid",
-       "label": "Keep conversations, spread new ones",
-       "description": "Keep each conversation on its account and start new ones on the account with the fewest runs in progress."
+       "label": "Keep chats, spread new ones",
+       "description": "Keep each chat on its account and start new ones on the account with the fewest runs in progress."
       },
       {
        "value": "round_robin",
        "label": "Spread every run",
-       "description": "Put each run on the account with the fewest runs in progress, without keeping conversations together."
+       "description": "Put each run on the account with the fewest runs in progress, without keeping chats together."
       },
       {
        "value": "ordered",
@@ -5165,12 +6046,12 @@
     {
      "path": "accounts.unknown_reset_retry",
      "title": "Retry delay when reset time is unknown (no longer used)",
-     "description": "This setting has no effect any more: an account whose quota reset time is unknown is tried again after 15 minutes. You can remove it."
+     "description": "This setting has no effect any more: an account whose limit has no known reset time is tried again after 15 minutes. You can remove it."
     },
     {
      "path": "accounts.weekly_reserve_percent",
-     "title": "Weekly quota kept from new conversations (%)",
-     "description": "Share of each weekly quota that new conversations leave free."
+     "title": "Weekly reserve, not for new chats (%)",
+     "description": "Share of each weekly limit that new chats leave free."
     },
     {
      "path": "catalog",
@@ -5193,6 +6074,20 @@
      "description": "Limits by provider/account."
     },
     {
+     "path": "concurrency.accounts.*",
+     "description": "Request limit for this account."
+    },
+    {
+     "path": "concurrency.accounts.*.limit",
+     "title": "Maximum simultaneous requests",
+     "description": "Maximum simultaneous requests, as a whole number of at least 1, or no limit."
+    },
+    {
+     "path": "concurrency.accounts.*.scope",
+     "title": "How to group requests for the limit",
+     "description": "Count requests per account, or separately for each model on the account. Omit it to count as the Model Catalog says, or per account when it says nothing."
+    },
+    {
      "path": "concurrency.enforcement_enabled",
      "title": "Enforce request limits",
      "description": "Choose whether requests over these limits are blocked or only counted."
@@ -5203,14 +6098,51 @@
      "description": "Limits by provider/model."
     },
     {
+     "path": "concurrency.models.*",
+     "description": "Request limit for this model."
+    },
+    {
+     "path": "concurrency.models.*.limit",
+     "title": "Maximum simultaneous requests",
+     "description": "Maximum simultaneous requests on this model, as a whole number of at least 1, or no limit."
+    },
+    {
      "path": "concurrency.plans",
      "title": "Limits by plan",
      "description": "Limits by provider/plan."
     },
     {
+     "path": "concurrency.plans.*",
+     "description": "Request limit for this plan."
+    },
+    {
+     "path": "concurrency.plans.*.limit",
+     "title": "Maximum simultaneous requests",
+     "description": "Maximum simultaneous requests, as a whole number of at least 1, or no limit."
+    },
+    {
+     "path": "concurrency.plans.*.scope",
+     "title": "How to group requests for the limit",
+     "description": "Count requests per account, or separately for each model on the account. Omit it to count as the Model Catalog says, or per account when it says nothing."
+    },
+    {
      "path": "concurrency.providers",
      "title": "Limits by provider",
      "description": "Limits by provider ID."
+    },
+    {
+     "path": "concurrency.providers.*",
+     "description": "Request limit for this provider."
+    },
+    {
+     "path": "concurrency.providers.*.limit",
+     "title": "Maximum simultaneous requests",
+     "description": "Maximum simultaneous requests, as a whole number of at least 1, or no limit."
+    },
+    {
+     "path": "concurrency.providers.*.scope",
+     "title": "How to group requests for the limit",
+     "description": "Count requests per account, or separately for each model on the account. Omit it to count as the Model Catalog says, or per account when it says nothing."
     },
     {
      "path": "consecutive_terminal_failure_threshold",
@@ -5219,13 +6151,154 @@
     },
     {
      "path": "consumer_priorities",
-     "title": "Consumer priorities",
-     "description": "Set scheduling priority for each consumer, using the most specific dotted name."
+     "title": "Which tasks go first",
+     "description": "Priority of each task for scheduling. The most specific dotted name counts."
+    },
+    {
+     "path": "consumer_priorities.*",
+     "description": "Priority of this task."
     },
     {
      "path": "consumers",
-     "title": "Consumers",
-     "description": "Routing preferences by consumer name."
+     "title": "Tasks",
+     "description": "Preferences for each task that asks for a model, by task name."
+    },
+    {
+     "path": "consumers.*",
+     "description": "Preferences for this task."
+    },
+    {
+     "path": "consumers.*.below_bar",
+     "title": "When no model meets the quality target",
+     "description": "Decline the request or try the best available model when none meets the quality target."
+    },
+    {
+     "path": "consumers.*.context_tokens",
+     "title": "Minimum context (tokens)",
+     "description": "Minimum context capacity in tokens."
+    },
+    {
+     "path": "consumers.*.eq",
+     "title": "Minimum judgment level",
+     "description": "Minimum collaboration quality requested, from 0 to 100."
+    },
+    {
+     "path": "consumers.*.iq",
+     "title": "Minimum reasoning level",
+     "description": "Minimum reasoning quality requested, from 0 to 100."
+    },
+    {
+     "path": "consumers.*.ladder",
+     "title": "Model preference order",
+     "description": "Routing tries these models from top to bottom and uses the first available one."
+    },
+    {
+     "path": "consumers.*.max_output_tokens",
+     "title": "Minimum output capacity (tokens)",
+     "description": "Minimum output capacity in tokens."
+    },
+    {
+     "path": "consumers.*.mode",
+     "title": "Model selection method",
+     "description": "Choose a model for each request or try models in the order listed."
+    },
+    {
+     "path": "consumers.*.owner",
+     "title": "Responsible module",
+     "description": "Module responsible for this task. Leave it out to use the module that declares the task."
+    },
+    {
+     "path": "consumers.*.pay_per_token",
+     "title": "Only use pay-per-token routes",
+     "description": "Limit this task to routes priced per token."
+    },
+    {
+     "path": "consumers.*.pin",
+     "title": "Fixed model",
+     "description": "Always use this model for this task, with an optional variant. Requests are refused while it can't serve."
+    },
+    {
+     "path": "consumers.*.pin.model",
+     "title": "Model to use",
+     "description": "Route to pin, written as provider/model."
+    },
+    {
+     "path": "consumers.*.pin.variant",
+     "title": "Model variant",
+     "description": "Optional named model variant. Omit to use the model's usual variant."
+    },
+    {
+     "path": "consumers.*.projects",
+     "title": "Model preferences by project",
+     "description": "Model preferences for this task in single projects."
+    },
+    {
+     "path": "consumers.*.projects.*",
+     "description": "Model preference in this project."
+    },
+    {
+     "path": "consumers.*.projects.*.pin",
+     "title": "Fixed model",
+     "description": "In this project, always use provider/model or provider/model:variant. Requests are refused while it can't serve; remove the entry for ordinary selection."
+    },
+    {
+     "path": "consumers.*.runner",
+     "title": "Preferred runner",
+     "description": "Name of the preferred module that runs this task's models."
+    },
+    {
+     "path": "consumers.*.runners",
+     "title": "Runners for this task",
+     "description": "Replace the list of runners for this task and its subtasks. An empty list disables all runners. Workspace and project settings can only narrow the list."
+    },
+    {
+     "path": "consumers.*.runners.[].harness",
+     "title": "App",
+     "description": "Use this entry only for one of the apps that the runner can run."
+    },
+    {
+     "path": "consumers.*.runners.[].module",
+     "title": "Runner module",
+     "description": "Name of the module that runs the selected model."
+    },
+    {
+     "path": "consumers.*.runners.[].routes",
+     "title": "Allowed routes",
+     "description": "Choose the providers, models, or variants this runner may use, or omit this setting to allow every route it supports."
+    },
+    {
+     "path": "consumers.*.runners.[].tool_capabilities",
+     "title": "Available tool capabilities",
+     "description": "Tools this runner can provide, named by capability tags."
+    },
+    {
+     "path": "consumers.*.runners.[].via_vault",
+     "title": "Require an account credential",
+     "description": "Require an available account credential before choosing this runner."
+    },
+    {
+     "path": "consumers.*.service_tier",
+     "title": "Service speed",
+     "description": "Service speed to request for this task. Omit to follow the broader routing policy."
+    },
+    {
+     "path": "consumers.*.service_tiers",
+     "title": "Service speeds by provider or model",
+     "description": "Service speed to request for particular model or provider IDs."
+    },
+    {
+     "path": "consumers.*.service_tiers.*",
+     "description": "Service speed for this provider or model."
+    },
+    {
+     "path": "consumers.*.tool_capabilities",
+     "title": "Required tool capabilities",
+     "description": "Tools the selected runner must provide, named by capability tags."
+    },
+    {
+     "path": "consumers.*.workload",
+     "title": "Name of the task group",
+     "description": "Name of the workload this task belongs to. Omit when it does not declare a workload."
     },
     {
      "path": "delegated_providers",
@@ -5239,8 +6312,8 @@
     },
     {
      "path": "head_agents",
-     "title": "Agents allowed to use reserved quota",
-     "description": "Names of operator-facing agents allowed to use reserved subscription quota, ignoring case. A list here replaces the built-in names; an empty list means no agent."
+     "title": "Agents that may use the weekly reserve",
+     "description": "Names of the agents you chat with that may use the weekly reserve. Capital letters don't matter. A list here replaces the built-in names; an empty list means no agent."
     },
     {
      "path": "min_best_effort_adequacy",
@@ -5254,8 +6327,83 @@
     },
     {
      "path": "model_limits.alfonsos",
-     "title": "Alfonso overrides",
-     "description": "Apply these rules first to calls attributed to the named Alfonso."
+     "title": "Fonso overrides",
+     "description": "These rules go first for the work of the named Fonso."
+    },
+    {
+     "path": "model_limits.alfonsos.*",
+     "title": "Fonso limits",
+     "description": "Limits for the work of this Fonso."
+    },
+    {
+     "path": "model_limits.alfonsos.*.*",
+     "title": "Provider or model limit",
+     "description": "Token limits for this provider or model."
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.context_tokens",
+     "title": "Most context (tokens)",
+     "description": "Cap the total context window in tokens without raising the catalog window."
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.output_tokens",
+     "title": "Longest answer (tokens)",
+     "description": "Cap generated output in tokens without raising a known catalog limit."
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads",
+     "title": "Limits per task",
+     "description": "More specific limits for these tasks and their subtasks."
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads.*",
+     "title": "Limit for this task",
+     "description": "Token limits for this task and its subtasks."
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads.*.context_tokens",
+     "title": "Most context (tokens)",
+     "description": "Cap the total context window in tokens for this task."
+    },
+    {
+     "path": "model_limits.alfonsos.*.*.workloads.*.output_tokens",
+     "title": "Longest answer (tokens)",
+     "description": "Cap generated output in tokens for this task."
+    },
+    {
+     "path": "model_limits.*",
+     "title": "Provider or model limit",
+     "description": "Token limits for this provider or model."
+    },
+    {
+     "path": "model_limits.*.context_tokens",
+     "title": "Most context (tokens)",
+     "description": "Cap the total context window in tokens without raising the catalog window."
+    },
+    {
+     "path": "model_limits.*.output_tokens",
+     "title": "Longest answer (tokens)",
+     "description": "Cap generated output in tokens without raising a known catalog limit."
+    },
+    {
+     "path": "model_limits.*.workloads",
+     "title": "Limits per task",
+     "description": "More specific limits for these tasks and their subtasks."
+    },
+    {
+     "path": "model_limits.*.workloads.*",
+     "title": "Limit for this task",
+     "description": "Token limits for this task and its subtasks."
+    },
+    {
+     "path": "model_limits.*.workloads.*.context_tokens",
+     "title": "Most context (tokens)",
+     "description": "Cap the total context window in tokens for this task."
+    },
+    {
+     "path": "model_limits.*.workloads.*.output_tokens",
+     "title": "Longest answer (tokens)",
+     "description": "Cap generated output in tokens for this task."
     },
     {
      "path": "models",
@@ -5263,29 +6411,103 @@
      "description": "Override catalog values or routing rules by provider/model or provider/model/variant."
     },
     {
+     "path": "models.*",
+     "description": "Overrides for this model or model variant."
+    },
+    {
+     "path": "models.*.automatic_for",
+     "title": "Tasks that may choose it automatically",
+     "description": "These tasks and their subtasks may choose this provider or model automatically, although it otherwise has to be named."
+    },
+    {
+     "path": "models.*.cost_per_mtok_out",
+     "title": "Price per million output tokens (USD)",
+     "description": "Override cost in US dollars per million output tokens, from 0 upward."
+    },
+    {
+     "path": "models.*.elo",
+     "title": "Reasoning score override",
+     "description": "Override the model's reasoning score. Use a number greater than 0, or omit to use the catalog score."
+    },
+    {
+     "path": "models.*.eq",
+     "title": "Judgment score override",
+     "description": "Override the model's collaboration score. Use a number greater than 0, or omit to use the catalog score."
+    },
+    {
+     "path": "models.*.not_for",
+     "title": "Blocked tasks",
+     "description": "These tasks and their subtasks can't use it. Leave it out to keep the broader list."
+    },
+    {
+     "path": "models.*.only_for",
+     "title": "Allowed tasks",
+     "description": "Only these tasks and their subtasks can use it. Leave it out to keep the broader list."
+    },
+    {
+     "path": "models.*.output_tokens_per_second",
+     "title": "Generation speed (tokens per second)",
+     "description": "Override generation speed in output tokens per second, from 0 upward. Omit to use measured or catalog speed."
+    },
+    {
+     "path": "models.*.pin_only",
+     "title": "Require an explicitly named model",
+     "description": "Require an explicitly named model instead of choosing it automatically. Omit to follow the provider or billing policy."
+    },
+    {
+     "path": "models.*.pin_only_for",
+     "title": "Tasks that must name a model",
+     "description": "Only these tasks and their subtasks have to name the model."
+    },
+    {
+     "path": "models.*.service_tier",
+     "title": "Service speed",
+     "description": "Service speed to request for this provider or model. Omit to follow the broader routing policy."
+    },
+    {
+     "path": "models.*.speed_multiplier",
+     "title": "Speed comparison multiplier",
+     "description": "Multiply the speed used to compare this model with others. Use a number greater than 0 and up to 2."
+    },
+    {
+     "path": "models.*.subscription",
+     "title": "Treat as a flat-rate subscription",
+     "description": "Set true for a flat-rate subscription or false for pay-per-use, overriding each key's own cost setting."
+    },
+    {
+     "path": "models.*.subscription_multiplier",
+     "title": "Subscription cost divisor (ignored)",
+     "description": "This setting is ignored. Set the subscription cost multiplier on the provider instead."
+    },
+    {
+     "path": "models.*.vision",
+     "title": "Image support",
+     "description": "Override whether the model can read images. Omit to use catalog support."
+    },
+    {
      "path": "overqualification",
-     "title": "Penalty for using stronger models",
+     "title": "Extra weight against stronger models",
      "description": "How much to discourage using a stronger model than a request needs."
     },
     {
      "path": "overqualification.base",
-     "title": "Starting penalty",
-     "description": "Set the starting penalty for reasoning quality above the request's target."
+     "title": "Starting weight",
+     "description": "Extra weight as soon as a model's reasoning score is above the request's target."
     },
     {
      "path": "overqualification.doubling",
-     "title": "Extra reasoning score to double the penalty",
-     "description": "Set how much extra reasoning quality doubles the penalty."
+     "title": "Extra reasoning score that doubles the weight",
+     "description": "Set how much extra reasoning quality doubles the weight."
     },
     {
      "path": "overqualification.mode",
-     "title": "Penalty method",
-     "description": "Add a penalty or multiply the estimated cost. If you leave this unset, Routing multiplies the cost unless you set a starting penalty or either extra reasoning score. Then it adds a penalty."
+     "title": "How the weight counts",
+     "description": "Add the weight, or multiply the estimated cost by it. If you leave this unset, Routing multiplies the cost unless you set a starting weight or either extra reasoning score. Then it adds the weight."
     },
     {
      "path": "overqualification.threshold",
-     "title": "Extra reasoning score allowed without penalty",
-     "description": "Allow this much reasoning quality above the target before adding a penalty."
+     "title": "Extra reasoning score without extra weight",
+     "description": "Allow this much reasoning quality above the target before any weight counts."
     },
     {
      "path": "paid_keys",
@@ -5319,8 +6541,8 @@
     },
     {
      "path": "panels.audit.floor",
-     "title": "Minimum panel quality score",
-     "description": "Set the minimum quality score for a panel seat, or omit it to use the request's quality rules."
+     "title": "Lowest quality score of a panel's models",
+     "description": "Set the lowest quality score that each model on the panel must have, or omit it to use the request's quality rules."
     },
     {
      "path": "panels.audit.top_k",
@@ -5349,8 +6571,8 @@
     },
     {
      "path": "panels.design_review.floor",
-     "title": "Minimum panel quality score",
-     "description": "Set the minimum quality score for a panel seat, or omit it to use the request's quality rules."
+     "title": "Lowest quality score of a panel's models",
+     "description": "Set the lowest quality score that each model on the panel must have, or omit it to use the request's quality rules."
     },
     {
      "path": "panels.design_review.top_k",
@@ -5379,8 +6601,8 @@
     },
     {
      "path": "panels.diagnose.floor",
-     "title": "Minimum panel quality score",
-     "description": "Set the minimum quality score for a panel seat, or omit it to use the request's quality rules."
+     "title": "Lowest quality score of a panel's models",
+     "description": "Set the lowest quality score that each model on the panel must have, or omit it to use the request's quality rules."
     },
     {
      "path": "panels.diagnose.top_k",
@@ -5409,8 +6631,8 @@
     },
     {
      "path": "panels.evaluate.floor",
-     "title": "Minimum panel quality score",
-     "description": "Set the minimum quality score for a panel seat, or omit it to use the request's quality rules."
+     "title": "Lowest quality score of a panel's models",
+     "description": "Set the lowest quality score that each model on the panel must have, or omit it to use the request's quality rules."
     },
     {
      "path": "panels.evaluate.top_k",
@@ -5439,8 +6661,8 @@
     },
     {
      "path": "panels.explain.floor",
-     "title": "Minimum panel quality score",
-     "description": "Set the minimum quality score for a panel seat, or omit it to use the request's quality rules."
+     "title": "Lowest quality score of a panel's models",
+     "description": "Set the lowest quality score that each model on the panel must have, or omit it to use the request's quality rules."
     },
     {
      "path": "panels.explain.top_k",
@@ -5469,8 +6691,8 @@
     },
     {
      "path": "panels.lab.floor",
-     "title": "Minimum panel quality score",
-     "description": "Set the minimum quality score for a panel seat, or omit it to use the request's quality rules."
+     "title": "Lowest quality score of a panel's models",
+     "description": "Set the lowest quality score that each model on the panel must have, or omit it to use the request's quality rules."
     },
     {
      "path": "panels.lab.top_k",
@@ -5499,8 +6721,8 @@
     },
     {
      "path": "panels.spec.floor",
-     "title": "Minimum panel quality score",
-     "description": "Set the minimum quality score for a panel seat, or omit it to use the request's quality rules."
+     "title": "Lowest quality score of a panel's models",
+     "description": "Set the lowest quality score that each model on the panel must have, or omit it to use the request's quality rules."
     },
     {
      "path": "panels.spec.top_k",
@@ -5514,8 +6736,8 @@
     },
     {
      "path": "pin_origin_callers",
-     "title": "Callers allowed to mark user choices",
-     "description": "Allow these callers to mark a model as explicitly chosen. The job can then use the weekly quota kept free for agents, whether a person or an agent chose the model."
+     "title": "Programs that may say a model was chosen by name",
+     "description": "These programs may mark a model as chosen by name. The job can then use the weekly reserve for your chats, whether you or a Fonso chose the model."
     },
     {
      "path": "providers",
@@ -5523,9 +6745,191 @@
      "description": "Routing and account settings by provider ID."
     },
     {
+     "path": "providers.*",
+     "description": "Settings for this provider."
+    },
+    {
+     "path": "providers.*.accounts",
+     "title": "Account settings override",
+     "description": "Account selection and spending rules that override the global account settings for this provider."
+    },
+    {
+     "path": "providers.*.accounts.floors",
+     "title": "Reserve per limit",
+     "description": "Share that has to stay free in single limits of a plan. Leave unset to use the default account setting."
+    },
+    {
+     "path": "providers.*.accounts.floors.[].model",
+     "title": "Model that this reserve is for",
+     "description": "The model this reserve is for. Leave it out for every model that uses the limit."
+    },
+    {
+     "path": "providers.*.accounts.floors.[].pool",
+     "title": "Name of the limit",
+     "description": "Name of the plan's limit. Give a name, a length, or both."
+    },
+    {
+     "path": "providers.*.accounts.floors.[].remaining_percent",
+     "title": "Reserve to keep (%)",
+     "description": "Share of the limit that has to stay free, from 0 to 100."
+    },
+    {
+     "path": "providers.*.accounts.floors.[].window_minutes",
+     "title": "Limit resets after (minutes)",
+     "description": "Time after which the limit resets, in minutes, for example 300 for five hours. Give a length, a name, or both."
+    },
+    {
+     "path": "providers.*.accounts.hold_when_reset_within",
+     "title": "Longest time to wait for a limit's reset",
+     "description": "Wait for an account only when its limit resets within this time. Leave unset to use the default account setting."
+    },
+    {
+     "path": "providers.*.accounts.max_hold",
+     "title": "Maximum wait for an account",
+     "description": "Set the longest time a request may wait for an account. Leave unset to use the default account setting."
+    },
+    {
+     "path": "providers.*.accounts.metered_fallback",
+     "title": "Allow pay-per-token fallback",
+     "description": "Allow this provider to use a pay-per-token account when its subscription accounts are unavailable, also when they only pause for a moment."
+    },
+    {
+     "path": "providers.*.accounts.order",
+     "title": "Preferred account order",
+     "description": "Fixed order uses this list for new chats and when a chat must change accounts. Leave unset to use the default account setting."
+    },
+    {
+     "path": "providers.*.accounts.ordered",
+     "title": "Main or fallback accounts first",
+     "description": "For the ordered strategy, whether your preferred account order is tried from the first account or from the last. Leave unset to use the default account setting.",
+     "options": [
+      {
+       "value": "main-first",
+       "label": "Main accounts first",
+       "description": "Try accounts in the preferred order."
+      },
+      {
+       "value": "fallback-first",
+       "label": "Fallback accounts first",
+       "description": "Try accounts in reverse preferred order."
+      }
+     ]
+    },
+    {
+     "path": "providers.*.accounts.paid_credits",
+     "title": "Allow paid credits",
+     "description": "Allow requests to draw on the account's paid credits. When off, a chat that already uses them leaves the account at its next run, or waits for the plan's reset. Leave unset to use the default account setting."
+    },
+    {
+     "path": "providers.*.accounts.soft_quota_remaining_percent",
+     "title": "Prefer accounts with at least this left (%)",
+     "description": "Prefer accounts that have at least this share of their limits left, from 0 to 100. Leave unset to use the default account setting."
+    },
+    {
+     "path": "providers.*.accounts.strategy",
+     "title": "Account selection",
+     "description": "How routing chooses which of your accounts serves each chat. Leave unset to use the default account setting.",
+     "options": [
+      {
+       "value": "sticky",
+       "label": "Keep chats on their account",
+       "description": "Keep each chat on its account and start new chats on the account with the most room."
+      },
+      {
+       "value": "hybrid",
+       "label": "Keep chats, spread new ones",
+       "description": "Keep each chat on its account and start new ones on the account with the fewest runs in progress."
+      },
+      {
+       "value": "round_robin",
+       "label": "Spread every run",
+       "description": "Put each run on the account with the fewest runs in progress, without keeping chats together."
+      },
+      {
+       "value": "ordered",
+       "label": "Fixed order",
+       "description": "Use the first available account in the list for new chats and keep each chat on its account until it must move."
+      }
+     ]
+    },
+    {
+     "path": "providers.*.accounts.unknown_reset_retry",
+     "title": "Retry delay when reset time is unknown (no longer used)",
+     "description": "This setting has no effect any more: an account whose limit has no known reset time is tried again after 15 minutes. You can remove it."
+    },
+    {
+     "path": "providers.*.accounts.weekly_reserve_percent",
+     "title": "Weekly reserve, not for new chats (%)",
+     "description": "Share of each weekly limit that new chats leave free. Leave unset to use the default account setting."
+    },
+    {
+     "path": "providers.*.automatic_for",
+     "title": "Tasks that may choose it automatically",
+     "description": "These tasks and their subtasks may choose this provider or model automatically, although it otherwise has to be named."
+    },
+    {
+     "path": "providers.*.banked_resets",
+     "title": "When to count saved resets",
+     "description": "Count saved resets as extra room in the weekly limit, either always or only when Usage Limits can use one by itself to keep work going."
+    },
+    {
+     "path": "providers.*.keep_free_percent",
+     "title": "Weekly reserve for your chats (%)",
+     "description": "Keeps this share of each account's weekly limit free for your chats, from 0 to 100. Background work whose model routing chooses doesn't start on an account that has no more than this left. Work that has already started may finish there, and a job that names its model may use the reserve, also when a Fonso named it."
+    },
+    {
+     "path": "providers.*.models",
+     "title": "Allowed models",
+     "description": "Models this provider may serve. Omit to allow every model offered by the provider."
+    },
+    {
+     "path": "providers.*.not_for",
+     "title": "Blocked tasks",
+     "description": "These tasks and their subtasks can't use it. Leave it out to keep the broader list."
+    },
+    {
+     "path": "providers.*.only_for",
+     "title": "Allowed tasks",
+     "description": "Only these tasks and their subtasks can use it. Leave it out to keep the broader list."
+    },
+    {
+     "path": "providers.*.pin_only",
+     "title": "Require an explicitly named model",
+     "description": "Require an explicitly named model instead of choosing it automatically. Omit to follow the provider or billing policy."
+    },
+    {
+     "path": "providers.*.pin_only_for",
+     "title": "Tasks that must name a model",
+     "description": "Only these tasks and their subtasks have to name the model."
+    },
+    {
+     "path": "providers.*.prompt_cache",
+     "title": "Allow prompt caching",
+     "description": "Allow this provider to use cached prompts when available."
+    },
+    {
+     "path": "providers.*.service_tier",
+     "title": "Service speed",
+     "description": "Service speed to request for this provider or model. Omit to follow the broader routing policy."
+    },
+    {
+     "path": "providers.*.subscription",
+     "title": "Treat as a flat-rate subscription",
+     "description": "Set true for a flat-rate subscription or false for pay-per-use, overriding each key's own cost setting."
+    },
+    {
+     "path": "providers.*.subscription_multiplier",
+     "title": "Subscription cost divisor",
+     "description": "Divide the estimated cost of using a subscription by this number. Use a number greater than 0."
+    },
+    {
      "path": "purchased_credit_for",
      "title": "Tasks allowed to spend bought API credit",
      "description": "Who may spend the API credit you bought at a provider, by provider ID. Without an entry, it's used like any other pay-per-use key. A list names the only tasks that may spend it, on runs that name one of the provider's models. An empty list means no task. With an entry, a key whose balances Usage Limits can't read counts as one that spends bought credit."
+    },
+    {
+     "path": "purchased_credit_for.*",
+     "description": "The only tasks that may spend this provider's bought API credit, on runs that name its model. An empty list means no task."
     },
     {
      "path": "quality_at_100",
@@ -5534,18 +6938,18 @@
     },
     {
      "path": "quota_model_pools",
-     "title": "Additional model quota pools",
-     "description": "Additional quota pools that apply only to models with a matching name prefix."
+     "title": "Limits for certain models",
+     "description": "Extra limits of a plan that count only for models whose name begins in a certain way."
     },
     {
      "path": "quota_model_pools.[].model_prefix",
-     "title": "Model name prefix",
-     "description": "Beginning of the model name that this quota rule matches."
+     "title": "Beginning of the model name",
+     "description": "The limit is for models whose name begins with this."
     },
     {
      "path": "quota_model_pools.[].pool",
-     "title": "Additional quota pool",
-     "description": "Name of the additional quota pool used by matching models."
+     "title": "Name of the extra limit",
+     "description": "Name of the limit that these models use."
     },
     {
      "path": "retention",
@@ -5570,7 +6974,7 @@
     {
      "path": "retention.model_route_decisions_full_detail_days",
      "title": "Full routing decision details (days)",
-     "description": "Set how many days to keep full scores and quota details for routing decisions."
+     "description": "Set how many days to keep full scores and details of the limits for routing decisions."
     },
     {
      "path": "retention.model_route_decisions_full_detail_sample_one_in",
@@ -5589,8 +6993,8 @@
     },
     {
      "path": "runners.[].harness",
-     "title": "Harness",
-     "description": "Restrict this entry to one of the runner's named execution environments."
+     "title": "App",
+     "description": "Use this entry only for one of the apps that the runner can run."
     },
     {
      "path": "runners.[].module",
@@ -5616,6 +7020,10 @@
      "path": "subscription_multipliers",
      "title": "Subscription cost divisors",
      "description": "Divide estimated subscription costs by provider-specific numbers greater than 0; provider settings take precedence."
+    },
+    {
+     "path": "subscription_multipliers.*",
+     "description": "Positive number to divide this provider's estimated subscription cost by."
     }
    ]
   },
@@ -5626,6 +7034,111 @@
      "path": "harness",
      "title": "App overlays",
      "description": "Settings for one app, by its name, for example claude-code"
+    },
+    {
+     "path": "harness.*",
+     "title": "App",
+     "description": "App settings overlay"
+    },
+    {
+     "path": "harness.*.prompts",
+     "title": "Prompts",
+     "description": "Prompt visibility"
+    },
+    {
+     "path": "harness.*.prompts.default_enabled",
+     "title": "Show prompts by default",
+     "description": "Show prompts without an override"
+    },
+    {
+     "path": "harness.*.prompts.overrides",
+     "title": "Prompt overrides",
+     "description": "Overrides by prompt name"
+    },
+    {
+     "path": "harness.*.prompts.overrides.*",
+     "title": "Prompt",
+     "description": "Prompt override"
+    },
+    {
+     "path": "harness.*.prompts.overrides.*.enabled",
+     "title": "Show",
+     "description": "Show this prompt"
+    },
+    {
+     "path": "harness.*.providers",
+     "title": "Providers",
+     "description": "Providers by module id"
+    },
+    {
+     "path": "harness.*.providers.*",
+     "title": "Provider",
+     "description": "Provider settings"
+    },
+    {
+     "path": "harness.*.providers.*.enabled",
+     "title": "Enabled",
+     "description": "Expose this provider"
+    },
+    {
+     "path": "harness.*.providers.*.namespace",
+     "title": "Tool name prefix",
+     "description": "Tool name prefix; defaults to the module id"
+    },
+    {
+     "path": "harness.*.providers.*.tools",
+     "title": "Tools",
+     "description": "Tool policy"
+    },
+    {
+     "path": "harness.*.providers.*.tools.default_enabled",
+     "title": "Expose tools by default",
+     "description": "Expose tools without an override"
+    },
+    {
+     "path": "harness.*.providers.*.tools.overrides",
+     "title": "Tool overrides",
+     "description": "Overrides by tool name"
+    },
+    {
+     "path": "harness.*.providers.*.tools.overrides.*",
+     "title": "Tool",
+     "description": "Tool override"
+    },
+    {
+     "path": "harness.*.providers.*.tools.overrides.*.description",
+     "title": "Description",
+     "description": "Replace the provider's tool description"
+    },
+    {
+     "path": "harness.*.providers.*.tools.overrides.*.enabled",
+     "title": "Offer to apps",
+     "description": "Expose this tool"
+    },
+    {
+     "path": "harness.*.providers.*.tools.overrides.*.mode",
+     "title": "What happens when it is used",
+     "description": "Forward calls or acknowledge them locally"
+    },
+    {
+     "path": "harness.*.providers.*.tools.overrides.*.upfront",
+     "title": "Show before search",
+     "description": "Expose this tool before search"
+    },
+    {
+     "path": "harness.*.refresh",
+     "title": "When changes apply",
+     "description": "When settings changes affect attached hosts"
+    },
+    {
+     "path": "harness.*.replace_groups",
+     "title": "App tools that CortexKit replaces",
+     "description": "Use CortexKit tools instead of these groups of app tools. Set this in user settings only."
+    },
+    {
+     "path": "harness.*.surface_mode",
+     "title": "Tool exposure",
+     "description": "Expose tools directly or through search"
     },
     {
      "path": "prompts",
@@ -5643,9 +7156,74 @@
      "description": "Overrides by prompt name"
     },
     {
+     "path": "prompts.overrides.*",
+     "title": "Prompt",
+     "description": "Prompt override"
+    },
+    {
+     "path": "prompts.overrides.*.enabled",
+     "title": "Show",
+     "description": "Show this prompt"
+    },
+    {
      "path": "providers",
      "title": "Providers",
      "description": "Providers by module id"
+    },
+    {
+     "path": "providers.*",
+     "title": "Provider",
+     "description": "Provider settings"
+    },
+    {
+     "path": "providers.*.enabled",
+     "title": "Enabled",
+     "description": "Expose this provider"
+    },
+    {
+     "path": "providers.*.namespace",
+     "title": "Tool name prefix",
+     "description": "Tool name prefix; defaults to the module id"
+    },
+    {
+     "path": "providers.*.tools",
+     "title": "Tools",
+     "description": "Tool policy"
+    },
+    {
+     "path": "providers.*.tools.default_enabled",
+     "title": "Expose tools by default",
+     "description": "Expose tools without an override"
+    },
+    {
+     "path": "providers.*.tools.overrides",
+     "title": "Tool overrides",
+     "description": "Overrides by tool name"
+    },
+    {
+     "path": "providers.*.tools.overrides.*",
+     "title": "Tool",
+     "description": "Tool override"
+    },
+    {
+     "path": "providers.*.tools.overrides.*.description",
+     "title": "Description",
+     "description": "Replace the provider's tool description"
+    },
+    {
+     "path": "providers.*.tools.overrides.*.enabled",
+     "title": "Offer to apps",
+     "description": "Expose this tool"
+    },
+    {
+     "path": "providers.*.tools.overrides.*.mode",
+     "title": "What happens when it is used",
+     "description": "Forward calls or acknowledge them locally"
+    },
+    {
+     "path": "providers.*.tools.overrides.*.upfront",
+     "title": "Show before search",
+     "description": "Expose this tool before search"
     },
     {
      "path": "refresh",
@@ -5665,17 +7243,17 @@
     {
      "path": "ane_direct",
      "title": "Apple Neural Engine",
-     "description": "Direct Apple Neural Engine serving settings."
+     "description": "How models run on the Neural Engine."
     },
     {
      "path": "ane_direct.tight_packing",
-     "title": "Tight packing",
-     "description": "Enable tight packing on the direct ANE lane."
+     "title": "Several short texts at once",
+     "description": "Calculates several short texts in one go on the Neural Engine. Faster on some Macs for large requests; the results stay the same."
     },
     {
      "path": "cache_max_bytes",
-     "title": "Model cache size",
-     "description": "Model cache size budget in bytes."
+     "title": "Space for downloaded models (bytes)",
+     "description": "When the files of downloaded models take more space than this, files that no model needs any more are removed."
     },
     {
      "path": "certify_observation",
@@ -5686,32 +7264,32 @@
     {
      "path": "hf_endpoint",
      "title": "Model download address",
-     "description": "Base URL for Hugging Face model downloads."
+     "description": "Where models are downloaded from. Change it only to use a mirror of Hugging Face."
     },
     {
      "path": "inline",
      "title": "Direct requests",
-     "description": "Limits for synchronous model requests."
+     "description": "Limits for requests that are answered at once. Larger ones become background jobs."
     },
     {
      "path": "inline.byte_budget",
-     "title": "In-flight byte budget",
-     "description": "Byte budget for in-flight inline requests."
+     "title": "RAM for requests in progress (bytes)",
+     "description": "A new request is refused while its texts don't fit into this space beside the others."
     },
     {
      "path": "inline.deadline_ms",
-     "title": "Request deadline (ms)",
-     "description": "Inline request deadline in milliseconds."
+     "title": "Time limit for a request (milliseconds)",
+     "description": "Counts when the program that asks sets no limit of its own."
     },
     {
      "path": "inline.estimated_execution_ms",
-     "title": "Estimated run time (ms)",
-     "description": "Estimated inline execution time for admission, in milliseconds."
+     "title": "Expected run time (milliseconds)",
+     "description": "How long a request usually takes. The engine uses it to tell whether a new request can finish in time."
     },
     {
      "path": "inline.max_concurrent_workers",
-     "title": "Concurrent workers",
-     "description": "Maximum concurrent inline workers."
+     "title": "Models running at the same time",
+     "description": "A lower number takes less memory of the graphics card."
     },
     {
      "path": "inline.max_items",
@@ -5720,58 +7298,58 @@
     },
     {
      "path": "inline.max_queue_ms",
-     "title": "Queue wait limit (ms)",
-     "description": "Maximum time to queue an inline request, in milliseconds."
+     "title": "Longest expected wait (milliseconds)",
+     "description": "A request that would probably wait longer than this for its turn is refused at once."
     },
     {
      "path": "inline.max_tokens",
      "title": "Tokens per request",
-     "description": "Maximum input tokens in one inline request."
+     "description": "The most tokens in all texts of one request that is answered at once."
     },
     {
      "path": "jobs",
      "title": "Background jobs",
-     "description": "Limits and retention for background jobs."
+     "description": "Limits for large requests, and how long their results are kept."
     },
     {
      "path": "jobs.bulk_quantum_tokens",
-     "title": "Bulk scheduling quantum",
-     "description": "Token quantum when scheduling bulk jobs."
+     "title": "Tokens per step of a job",
+     "description": "A waiting search goes first after each step, so smaller steps make searches wait less."
     },
     {
      "path": "jobs.execution_ttl_ms",
-     "title": "Run time limit (ms)",
-     "description": "Time allowed for job execution, in milliseconds."
+     "title": "Time limit for a job (milliseconds)",
+     "description": "A job that runs longer ends without the rest of its results."
     },
     {
      "path": "jobs.result_page_bytes",
-     "title": "Result page size",
-     "description": "Target size of a job result page, in bytes."
+     "title": "Size of a page of results (bytes)",
+     "description": "A job hands over its results in pages of about this size."
     },
     {
      "path": "jobs.result_retention_ttl_ms",
-     "title": "Result retention (ms)",
-     "description": "Time to retain completed job results, in milliseconds."
+     "title": "Keep results for (milliseconds)",
+     "description": "How long the program that asked can read the results of a finished job."
     },
     {
      "path": "log",
      "title": "Logging",
-     "description": "Performance and worker logging settings."
+     "description": "What the engine writes into its log."
     },
     {
      "path": "log.perf_interval_secs",
-     "title": "Performance summary interval (s)",
-     "description": "Interval for performance summaries in seconds; zero disables them."
+     "title": "Time between performance summaries (seconds)",
+     "description": "0 turns them off."
     },
     {
      "path": "log.worker_forward_lines_per_sec",
-     "title": "Worker log lines per second",
-     "description": "Maximum forwarded log lines per second from a worker."
+     "title": "Log lines per second from a process",
+     "description": "The most lines that one of the engine's own processes may add to the log in a second."
     },
     {
      "path": "microllm_max_tokens",
-     "title": "Generation token limit",
-     "description": "Maximum tokens for MicroLLM generation."
+     "title": "Longest generated text (tokens)",
+     "description": "A request for generated text can't ask for more than this."
     },
     {
      "path": "preload_models",
@@ -5825,8 +7403,8 @@
     },
     {
      "path": "preload_models.[].max_tokens",
-     "title": "Context limit",
-     "description": "Model context limit in tokens."
+     "title": "Longest text (tokens)",
+     "description": "The most tokens the model takes in one text."
     },
     {
      "path": "preload_models.[].minimum_cuda_driver_api",
@@ -5890,13 +7468,23 @@
     },
     {
      "path": "preload_models.[].worker_bin",
-     "title": "Worker executable",
-     "description": "Path to the worker executable."
+     "title": "Program that runs the model",
+     "description": "Path to the program that runs the model in a process of its own."
     },
     {
      "path": "preload_models.[].worker_runtime_dir",
-     "title": "Worker runtime folder",
-     "description": "Path to the worker runtime directory."
+     "title": "Folder for the program's temporary files",
+     "description": "Path to the folder in which that program keeps its temporary files."
+    },
+    {
+     "path": "speech",
+     "title": "Speech to text",
+     "description": "How speech is turned into text."
+    },
+    {
+     "path": "speech.keep_loaded",
+     "title": "Keep the speech model loaded",
+     "description": "Voice messages never wait for the speech model to load. It takes 3 to 4 GB of memory all the time. When this is off, the model loads when it is needed and leaves memory after ten quiet minutes."
     }
    ]
   },
@@ -5906,7 +7494,7 @@
     {
      "path": "antigravity",
      "title": "Antigravity",
-     "description": "Configure how CortexKit runs Antigravity sessions."
+     "description": "How CortexKit runs chats in Antigravity."
     },
     {
      "path": "antigravity.enabled",
@@ -5915,18 +7503,18 @@
     },
     {
      "path": "antigravity.fork_tools",
-     "title": "Quick-question tools",
-     "description": "Let quick questions that opt in use read-only tools."
+     "title": "Tools for quick questions",
+     "description": "A quick question may look things up with tools that change nothing, when the app asks for that."
     },
     {
      "path": "carry_containment",
-     "title": "Keep hosts across restarts",
-     "description": "Keep hosts running across a module restart when the daemon supports carrying them."
+     "title": "Keep chats running during an update",
+     "description": "Answers in OpenCode 2 and Pi go on while Third-Party Harnesses restarts or is updated."
     },
     {
      "path": "claude_code",
      "title": "Claude Code",
-     "description": "Configure how CortexKit runs Claude Code sessions."
+     "description": "How CortexKit runs chats in Claude Code."
     },
     {
      "path": "claude_code.enabled",
@@ -5935,18 +7523,18 @@
     },
     {
      "path": "claude_code.fork_tools",
-     "title": "Quick-question tools",
-     "description": "Let quick questions that opt in use read-only tools."
+     "title": "Tools for quick questions",
+     "description": "A quick question may look things up with tools that change nothing, when the app asks for that."
     },
     {
      "path": "opencode2",
      "title": "OpenCode 2",
-     "description": "Configure how CortexKit runs OpenCode 2 sessions."
+     "description": "How CortexKit runs chats in OpenCode 2."
     },
     {
      "path": "opencode2.drain_max_minutes",
-     "title": "Host drain time",
-     "description": "Wait from 0 to 60 minutes for a host kept across restarts to finish work before replacement; 0 replaces it immediately."
+     "title": "Longest wait before a restart (minutes)",
+     "description": "When an update has to restart this program, answers that are being written get this long to finish. From 0 to 60; 0 restarts it at once."
     },
     {
      "path": "opencode2.enabled",
@@ -5955,43 +7543,82 @@
     },
     {
      "path": "opencode2.enabled_providers",
-     "title": "Enabled providers",
-     "description": "Enable only these OpenCode providers, or omit this setting to use installed logins and launcher defaults."
+     "title": "AI providers in OpenCode 2",
+     "description": "Offer only the models of these providers. Without this setting, OpenCode 2 offers every provider that it can sign in to."
     },
     {
      "path": "opencode2.env",
      "title": "Environment variables",
-     "description": "Add environment variables for this host; CortexKit's host values take precedence."
+     "description": "The program starts with these variables. Where CortexKit sets the same one, CortexKit's value counts."
+    },
+    {
+     "path": "opencode2.env.*",
+     "description": "Environment variable value."
     },
     {
      "path": "opencode2.fork_tools",
-     "title": "Quick-question tools",
-     "description": "Let quick questions that opt in use read-only tools."
+     "title": "Tools for quick questions",
+     "description": "A quick question may look things up with tools that change nothing, when the app asks for that."
     },
     {
      "path": "opencode2.worker_server",
-     "title": "Separate server for workers",
-     "description": "Use a separate OpenCode 2 server for new worker sessions."
+     "title": "Separate OpenCode 2 for workers",
+     "description": "New workers run in an OpenCode 2 of their own, so that they don't slow down your Fonsos."
     },
     {
      "path": "payer",
-     "title": "Session billing declarations",
-     "description": "Configure session declarations for the billing feed."
+     "title": "Counting costs",
+     "description": "How the use of your chat programs is counted."
     },
     {
      "path": "payer.declare",
-     "title": "Declared billing hosts",
-     "description": "Choose which hosts send session declarations to the billing feed."
+     "title": "Programs whose costs are counted",
+     "description": "Third-Party Harnesses tells Spending Tracker about the chats of these programs. This doesn't switch a program on or off."
+    },
+    {
+     "path": "personal_apps",
+     "title": "Your own OpenCode and Pi",
+     "description": "Choose how CortexKit works in your own OpenCode and Pi, by app profile on this computer."
+    },
+    {
+     "path": "personal_apps.*.background_extensions",
+     "title": "Extensions for background work",
+     "description": "Load these Pi extensions when Pi works in the background, for example one that signs you in."
+    },
+    {
+     "path": "personal_apps.*.guidance",
+     "title": "Memory guidance",
+     "description": "Tell the model how to use Magic Context's tools. On when left out."
+    },
+    {
+     "path": "personal_apps.*.guidance_skip_marks",
+     "title": "Marks that skip the memory guidance",
+     "description": "Leave the guidance out for an agent whose own text holds one of these marks."
+    },
+    {
+     "path": "personal_apps.*.projects",
+     "title": "Settings for single projects",
+     "description": "Choose something else for a single project, by its project ID."
+    },
+    {
+     "path": "personal_apps.*.projects.*.guidance",
+     "title": "Memory guidance",
+     "description": "Tell the model how to use Magic Context's tools. On when left out."
+    },
+    {
+     "path": "personal_apps.*.projects.*.guidance_skip_marks",
+     "title": "Marks that skip the memory guidance",
+     "description": "Leave the guidance out for an agent whose own text holds one of these marks."
     },
     {
      "path": "pi",
      "title": "Pi",
-     "description": "Configure how CortexKit runs Pi sessions."
+     "description": "How CortexKit runs chats in Pi."
     },
     {
      "path": "pi.drain_max_minutes",
-     "title": "Host drain time",
-     "description": "Wait from 0 to 60 minutes for a host kept across restarts to finish work before replacement; 0 replaces it immediately."
+     "title": "Longest wait before a restart (minutes)",
+     "description": "When an update has to restart this program, answers that are being written get this long to finish. From 0 to 60; 0 restarts it at once."
     },
     {
      "path": "pi.enabled",
@@ -6001,22 +7628,26 @@
     {
      "path": "pi.env",
      "title": "Environment variables",
-     "description": "Add environment variables for this host; CortexKit's host values take precedence."
+     "description": "The program starts with these variables. Where CortexKit sets the same one, CortexKit's value counts."
+    },
+    {
+     "path": "pi.env.*",
+     "description": "Environment variable value."
     },
     {
      "path": "pi.fork_tools",
-     "title": "Quick-question tools",
-     "description": "Let quick questions that opt in use read-only tools."
+     "title": "Tools for quick questions",
+     "description": "A quick question may look things up with tools that change nothing, when the app asks for that."
     },
     {
      "path": "pi.idle_stop_minutes",
-     "title": "Pi idle timeout",
-     "description": "Stop an on-demand Pi with no active run or waiting message after 1 to 4,294,967,295 idle minutes."
+     "title": "Stop an idle Pi after (minutes)",
+     "description": "A Pi that has had nothing to do for this long is stopped. It starts again with the next message. At least 1."
     },
     {
      "path": "pi.sessions_max",
-     "title": "Concurrent Pi sessions",
-     "description": "Allow from 1 to 4,294,967,295 on-demand Pi processes at once."
+     "title": "Most Pi programs at once",
+     "description": "Each chat in Pi has a Pi of its own. When there are more chats than this, the ones idle the longest are stopped until their next message. At least 1."
     }
    ]
   },

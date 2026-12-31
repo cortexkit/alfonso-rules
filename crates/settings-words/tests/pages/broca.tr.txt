@@ -28,6 +28,23 @@ cache
 cache.provider_ttl
     Sağlayıcıya göre önbellek süresi | Cache lifetime by provider
 
+cache.provider_ttl.*
+    Sağlayıcı | Provider
+
+cache.provider_ttl.*.ephemeral
+    Kısa süreli önbelleğin süresi | Short cache lifetime
+
+cache.provider_ttl.*.kind
+    Kullanılacak seçenek | What to use
+    older: Seçenek | Choice
+
+cache.provider_ttl.*.primary
+    Ana önbelleğin süresi | Main cache lifetime
+
+cache.provider_ttl.*.retention
+    Sağlayıcıdan istenen saklama süresi | How long the provider should keep it
+    older: Sağlayıcıdan istenen saklama süresi | Provider retention preference
+
 chatgpt_force_https
     ChatGPT isteklerini HTTPS ile gönder (sorun giderme) | Send ChatGPT requests over HTTPS (troubleshooting)
 
@@ -37,8 +54,25 @@ context_management
 context_management.default
     Tüm projeler için varsayılan | Default for every project
 
+context_management.default.kind
+    Kullanılacak seçenek | What to use
+    older: Seçenek | Choice
+
+context_management.default.provider
+    Bölüm | Module
+
 context_management.projects
     Projeye özel seçimler | Project overrides
+
+context_management.projects.*
+    Proje | Project
+
+context_management.projects.*.kind
+    Kullanılacak seçenek | What to use
+    older: Seçenek | Choice
+
+context_management.projects.*.provider
+    Bölüm | Module
 
 harness_switch
     Sohbet aktarma uyumluluğu | Chat transfer compatibility
@@ -57,6 +91,12 @@ private_content_providers
 
 providers
     Sağlayıcılar için özel adresler | Provider address overrides
+
+providers.*
+    Sağlayıcı | Provider
+
+providers.*.base_url
+    Sağlayıcının adresi | Provider address
 
 session_storage
     Sohbetlerin saklanması | Chat storage

@@ -19,6 +19,7 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/card-words/words/actions` | The names of what a Fonso may do on GitHub or with a saved secret, as they stand on a card that a person signs. The Credential Vault publishes the English, and it's part of what is signed, so it never changes here |
 | `crates/settings-words/words/aft` and its neighbors | What the settings of each part are called, the labels of their choices, the headings of a page, and what a safety level means for a setting. The parts publish the English, so it never changes here |
 | `crates/package-words/words/catalog`, `install` and `project` | The Catalog and its packages, the review before something is installed or updated, and the page of a project |
+| `crates/add-computer-page/words/add` | The page on which a person adds a new computer by its code, and the card about it on their other devices |
 | `crates/automations-page/words/page` | The phones’ page with everything that Fonsos have set up to run by itself: its headings, how many of a kind need the person, and when the next one comes |
 | `crates/chat-words/words/steps` | The titles of steps, what they say while running, and what they count as in a folded stretch |
 | `crates/chat-words/words/served` | The phrases for known summaries sent by other parts of CortexKit; `known.json` matches the four original words the service sends to the right phrase |
@@ -314,6 +315,7 @@ The names of the settings come from the parts of CortexKit, in the file `crates/
 | `bash--changed_files---choice-list` | The label of its choice `list` |
 | `bash--project_filters---safety-balanced` | What the safety level `balanced` means for it. Other levels with the same English share this sentence |
 | `group---prompt_cache` | The heading “Prompt cache” on the page of the part |
+| `memory---older` | The title that an older version of the part still sends, from `older-texts.json` beside that file. A choice, a heading and a safety level can have this ending, too |
 
 `item` stands for an entry of a list, and `any` for a name that the person chooses.
 

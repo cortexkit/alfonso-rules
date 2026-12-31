@@ -8,9 +8,13 @@ mod published;
 mod words;
 
 fn main() -> Result<(), Box<dyn Error>> {
-    let texts = Path::new("fixtures/settings-texts.json");
+    let texts = words::Texts {
+        newest: Path::new("fixtures/settings-texts.json"),
+        older: Path::new("fixtures/older-texts.json"),
+    };
     let terms = sentences_build::shared_terms();
-    for read in [texts, Path::new("words"), Path::new("build"), &terms] {
+    let own = [Path::new("words"), Path::new("build"), &terms];
+    for read in [texts.newest, texts.older].into_iter().chain(own) {
         println!("cargo::rerun-if-changed={}", read.display());
     }
     let out = env::var("OUT_DIR")?;

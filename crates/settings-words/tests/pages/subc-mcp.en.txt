@@ -1,6 +1,72 @@
 harness
     App overlays
 
+harness.*
+    App
+
+harness.*.prompts
+    Prompts
+
+harness.*.prompts.default_enabled
+    Show prompts by default
+
+harness.*.prompts.overrides
+    Prompt overrides
+
+harness.*.prompts.overrides.*
+    Prompt
+
+harness.*.prompts.overrides.*.enabled
+    Show
+
+harness.*.providers
+    Providers
+
+harness.*.providers.*
+    Provider
+
+harness.*.providers.*.enabled
+    Enabled
+
+harness.*.providers.*.namespace
+    Tool name prefix
+
+harness.*.providers.*.tools
+    Tools
+
+harness.*.providers.*.tools.default_enabled
+    Expose tools by default
+
+harness.*.providers.*.tools.overrides
+    Tool overrides
+
+harness.*.providers.*.tools.overrides.*
+    Tool
+
+harness.*.providers.*.tools.overrides.*.description
+    Description
+
+harness.*.providers.*.tools.overrides.*.enabled
+    Offer to apps
+    older: Expose
+
+harness.*.providers.*.tools.overrides.*.mode
+    What happens when it is used
+    older: Call handling
+
+harness.*.providers.*.tools.overrides.*.upfront
+    Show before search
+
+harness.*.refresh
+    When changes apply
+
+harness.*.replace_groups
+    App tools that CortexKit replaces
+    older: Groups to replace
+
+harness.*.surface_mode
+    Tool exposure
+
 prompts
     Prompts
 
@@ -10,8 +76,49 @@ prompts.default_enabled
 prompts.overrides
     Prompt overrides
 
+prompts.overrides.*
+    Prompt
+
+prompts.overrides.*.enabled
+    Show
+
 providers
     Providers
+
+providers.*
+    Provider
+
+providers.*.enabled
+    Enabled
+
+providers.*.namespace
+    Tool name prefix
+
+providers.*.tools
+    Tools
+
+providers.*.tools.default_enabled
+    Expose tools by default
+
+providers.*.tools.overrides
+    Tool overrides
+
+providers.*.tools.overrides.*
+    Tool
+
+providers.*.tools.overrides.*.description
+    Description
+
+providers.*.tools.overrides.*.enabled
+    Offer to apps
+    older: Expose
+
+providers.*.tools.overrides.*.mode
+    What happens when it is used
+    older: Call handling
+
+providers.*.tools.overrides.*.upfront
+    Show before search
 
 refresh
     When changes apply

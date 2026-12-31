@@ -5,10 +5,12 @@ antigravity.enabled
     Antigravity ausführen | Run Antigravity
 
 antigravity.fork_tools
-    Werkzeuge für schnelle Fragen | Quick-question tools
+    Werkzeuge für schnelle Fragen | Tools for quick questions
+    older: Werkzeuge für schnelle Fragen | Quick-question tools
 
 carry_containment
-    Programme bei Neustarts weiterlaufen lassen | Keep hosts across restarts
+    Chats während eines Updates weiterlaufen lassen | Keep chats running during an update
+    older: Programme bei Neustarts weiterlaufen lassen | Keep hosts across restarts
 
 claude_code
     Claude Code
@@ -17,40 +19,69 @@ claude_code.enabled
     Claude Code ausführen | Run Claude Code
 
 claude_code.fork_tools
-    Werkzeuge für schnelle Fragen | Quick-question tools
+    Werkzeuge für schnelle Fragen | Tools for quick questions
+    older: Werkzeuge für schnelle Fragen | Quick-question tools
 
 opencode2
     OpenCode 2
 
 opencode2.drain_max_minutes
-    Zeit, um laufende Arbeit zu beenden | Host drain time
+    Längste Wartezeit vor einem Neustart (Minuten) | Longest wait before a restart (minutes)
+    older: Zeit, um laufende Arbeit zu beenden | Host drain time
 
 opencode2.enabled
     OpenCode 2 ausführen | Run OpenCode 2
 
 opencode2.enabled_providers
-    Eingeschaltete Anbieter | Enabled providers
+    KI-Anbieter in OpenCode 2 | AI providers in OpenCode 2
+    older: Eingeschaltete Anbieter | Enabled providers
 
 opencode2.env
     Umgebungsvariablen | Environment variables
 
 opencode2.fork_tools
-    Werkzeuge für schnelle Fragen | Quick-question tools
+    Werkzeuge für schnelle Fragen | Tools for quick questions
+    older: Werkzeuge für schnelle Fragen | Quick-question tools
 
 opencode2.worker_server
-    Eigener Server für Hilfsagenten | Separate server for workers
+    Eigenes OpenCode 2 für Hilfsagenten | Separate OpenCode 2 for workers
+    older: Eigener Server für Hilfsagenten | Separate server for workers
 
 payer
-    Abrechnungsangaben zu Chats | Session billing declarations
+    Erfassung der Kosten | Counting costs
+    older: Abrechnungsangaben zu Chats | Session billing declarations
 
 payer.declare
-    Programme mit Angaben zur Abrechnung | Declared billing hosts
+    Programme, deren Kosten erfasst werden | Programs whose costs are counted
+    older: Programme mit Angaben zur Abrechnung | Declared billing hosts
+
+personal_apps
+    Dein eigenes OpenCode und Pi | Your own OpenCode and Pi
+
+personal_apps.*.background_extensions
+    Erweiterungen für Hintergrundarbeit | Extensions for background work
+
+personal_apps.*.guidance
+    Hinweise zum Gedächtnis | Memory guidance
+
+personal_apps.*.guidance_skip_marks
+    Markierungen zum Überspringen der Gedächtnishinweise | Marks that skip the memory guidance
+
+personal_apps.*.projects
+    Einstellungen für einzelne Projekte | Settings for single projects
+
+personal_apps.*.projects.*.guidance
+    Hinweise zum Gedächtnis | Memory guidance
+
+personal_apps.*.projects.*.guidance_skip_marks
+    Markierungen zum Überspringen der Gedächtnishinweise | Marks that skip the memory guidance
 
 pi
     Pi
 
 pi.drain_max_minutes
-    Zeit, um laufende Arbeit zu beenden | Host drain time
+    Längste Wartezeit vor einem Neustart (Minuten) | Longest wait before a restart (minutes)
+    older: Zeit, um laufende Arbeit zu beenden | Host drain time
 
 pi.enabled
     Pi ausführen | Run Pi
@@ -59,10 +90,13 @@ pi.env
     Umgebungsvariablen | Environment variables
 
 pi.fork_tools
-    Werkzeuge für schnelle Fragen | Quick-question tools
+    Werkzeuge für schnelle Fragen | Tools for quick questions
+    older: Werkzeuge für schnelle Fragen | Quick-question tools
 
 pi.idle_stop_minutes
-    Pi beenden nach Leerlauf | Pi idle timeout
+    Leerlauf bis zum Stoppen von Pi (Minuten) | Stop an idle Pi after (minutes)
+    older: Pi beenden nach Leerlauf | Pi idle timeout
 
 pi.sessions_max
-    Gleichzeitige Pi-Chats | Concurrent Pi sessions
+    Höchstzahl gleichzeitiger Pi-Programme | Most Pi programs at once
+    older: Gleichzeitige Pi-Chats | Concurrent Pi sessions

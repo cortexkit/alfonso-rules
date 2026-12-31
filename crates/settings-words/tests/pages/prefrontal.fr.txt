@@ -47,11 +47,12 @@ cache.hours.tz
     Fuseau horaire | Time zone
 
 cache.keep_warm
-    Garder les discussions prêtes entre messages | Keep conversations ready between messages
+    Garder les discussions prêtes entre messages | Keep chats ready between messages
     - Automatique | Automatic
     - Toujours | Always
     - Aux heures prévues | Scheduled hours
     - Désactivé | Off
+    older: Garder les discussions prêtes entre messages | Keep conversations ready between messages
 
 knowhow
     Recherche de compétences | Skill search
@@ -75,7 +76,8 @@ knowhow.provider
     - Désactivé | Off
 
 knowhow.semantic_ranking
-    Utiliser la recherche par le sens | Use meaning-based search
+    Recherche par le sens dans ce projet | Search by meaning in this project
+    older: Utiliser la recherche par le sens | Use meaning-based search
 
 notices
     Rappels | Reminders
@@ -105,13 +107,16 @@ release_branches
     Branches de publication | Release branches
 
 remote_exec
-    Compilations à distance des auxiliaires | Remote builds for workers
+    Exécutions à distance pour les agents auxiliaires | Remote runs for workers
+    older: Compilations à distance des auxiliaires | Remote builds for workers
 
 remote_exec.default_demand
-    Exigences par défaut pour le serveur | Default server requirements
+    Serveur de compilation par défaut | Default build server
+    older: Exigences par défaut pour le serveur | Default server requirements
 
 remote_exec.enabled
-    Autoriser compilations et tests à distance | Allow remote builds and tests
+    Autoriser les exécutions à distance | Allow remote runs
+    older: Autoriser compilations et tests à distance | Allow remote builds and tests
 
 remote_tools
     Ordinateurs associés | Paired computers
@@ -120,13 +125,14 @@ remote_tools.enabled
     Utiliser les outils des ordinateurs associés | Use tools on paired computers
 
 session_retention
-    Historique des discussions d’auxiliaires | Worker chat history
+    Historique des discussions des agents auxiliaires | Worker chat history
 
 session_retention.athena
     Relectures et campagnes de spécification (jours) | Reviews and spec campaigns (days)
 
 session_retention.masons
-    Auxiliaires de programmation (jours) | Coding workers (days)
+    Agents auxiliaires (jours) | Workers (days)
+    older: Auxiliaires de programmation (jours) | Coding workers (days)
 
 session_retention.sidekicks
     Sidekicks (jours) | Sidekicks (days)
@@ -138,13 +144,14 @@ workers.build_jobs
     Compilations Rust locales simultanées | Local Rust compiler slots
 
 workers.compaction
-    Magic Context pour auxiliaires de programmation | Use Magic Context for coding workers
+    Utiliser Magic Context pour les agents auxiliaires | Use Magic Context for workers
+    older: Magic Context pour auxiliaires de programmation | Use Magic Context for coding workers
 
 workers.max_depth
     Niveaux de délégation | Delegation levels
 
 workers.max_running
-    Auxiliaires simultanés par projet | Concurrent workers per project
+    Agents auxiliaires simultanés par projet | Concurrent workers per project
 
 workers.stall
     Avis de progression | Progress notices
@@ -159,10 +166,10 @@ workers.stall.tool_call_minutes
     Appel d’outil long (minutes) | Long tool call (minutes)
 
 workers.test_threads
-    Threads locaux de test Rust par auxiliaire | Local Rust test threads per worker
+    Threads locaux de test Rust par agent auxiliaire | Local Rust test threads per worker
 
 worktrees
-    Copies de travail des auxiliaires | Worker checkouts
+    Copies de travail des agents auxiliaires | Worker checkouts
 
 worktrees.cleanup
     Espace disque | Disk space
@@ -171,7 +178,7 @@ worktrees.cleanup.build_output
     Fichiers générés | Generated files
 
 worktrees.cleanup.build_output.enabled
-    Supprimer les builds des auxiliaires terminés | Delete finished workers’ build output
+    Supprimer les fichiers générés en fin de tâche des agents auxiliaires | Delete finished workers’ build output
 
 worktrees.cleanup.inactive_minutes
     Retirer les copies inactives après (minutes) | Remove inactive checkouts after (minutes)

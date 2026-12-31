@@ -4,6 +4,12 @@ La fonction « Key Guard » a été désactivée sur Studio
 La fonction « Key Guard » a été retirée de Studio
 Le persona de Mara n’est plus installé sur Studio.
 Mara, Sable, Wren et 4 autres ne peuvent pas recevoir de messages sur Studio pour le moment
+Mara continue dans sa discussion la plus récente.
+Mara ne peut pas encore continuer dans sa discussion la plus récente.
+La discussion la plus récente de Mara n’a pas encore été retrouvée.
+Mara ne peut pas encore continuer.
+Mara reste dans sa discussion actuelle.
+Mara, Sable, Wren et 4 autres ne peuvent pas recevoir de messages sur Studio pour le moment
 La discussion de Mara n’a pas démarré
 La discussion de Mara refuse les messages
 Les fichiers propres à Mara sont encore sur Studio
@@ -36,6 +42,7 @@ Limite de dépenses peut-être insuffisante pour la prochaine étape : $5.00 pa
 Limite de dépenses épuisée : $5.00 par mois
 Un agent auxiliaire de Mara n’avance plus
 Du travail attend qu’un modèle se libère
+Le travail est en attente de votre décision concernant une clé facturée à l’utilisation.
 Du travail attend, car Example Model n’est pas libre
 Le passage de Mara à Claude Code s’est arrêté à mi-chemin
 Claude Code n’est pas encore prêt pour Mara
@@ -151,6 +158,31 @@ Mara, Sable, Wren et 4 autres ne peuvent pas recevoir de messages sur Studio pou
 --- on a phone, from a computer without a name
 Mara, Sable, Wren et 4 autres ne peuvent pas recevoir de messages sur l’un de vos ordinateurs pour le moment
     Les données de l’ordinateur ont été copiées ou restaurées, et CortexKit doit encore confirmer quels Fonsos y travaillent. Les messages attendent cette confirmation. Vérifiez que l’ordinateur est en ligne. Si la situation ne change pas, recherchez les mises à jour.
+
+=== fonso-newest-chat-goes-on
+--- on that computer
+Mara continue dans sa discussion la plus récente.
+    En revenant à un état antérieur, CortexKit ne connaissait plus qu’une ancienne discussion de Mara. CortexKit a retrouvé la plus récente et Mara y travaille de nouveau.
+
+=== fonso-newest-chat-not-yet
+--- on that computer
+Mara ne peut pas encore continuer dans sa discussion la plus récente.
+    CortexKit est revenu à un état antérieur. Mara doit reprendre sa discussion la plus récente, mais le programme qui la gère ne le permet pas encore. Les messages destinés à Mara restent en attente et CortexKit continue d’essayer.
+
+=== fonso-newest-chat-not-found
+--- on that computer
+La discussion la plus récente de Mara n’a pas encore été retrouvée.
+    Depuis son retour à un état antérieur, CortexKit ne connaît plus qu’une ancienne discussion de Mara, déjà terminée. Les messages destinés à Mara restent en attente et CortexKit relance la recherche toutes les heures. Si Mara a travaillé sur un autre de vos ordinateurs, allumez-le.
+
+=== fonso-newest-chat-not-known
+--- on that computer
+Mara ne peut pas encore continuer.
+    Après son retour à un état antérieur, CortexKit doit d’abord déterminer quelle discussion de Mara est la plus récente. Le programme qui détient cette information n’a pas encore répondu. Les messages destinés à Mara restent en attente et CortexKit continue de l’interroger.
+
+=== fonso-newest-chat-newer-gone
+--- on that computer
+Mara reste dans sa discussion actuelle.
+    Vous avez choisi la discussion plus récente, mais elle n’est plus là. Mara continue dans sa discussion actuelle.
 
 === fonso-chat-missing
 --- on that computer
@@ -409,6 +441,11 @@ Un agent auxiliaire de Mara n’avance plus
 --- on that computer
 Du travail attend qu’un modèle se libère
     Une tâche attend. Début de l’attente : 27 Dec, 09:50. Tous les modèles que ce travail peut utiliser sont occupés ou ont épuisé leur limite. Prochain essai : 27 Dec, 10:10. Le travail continuera tout seul.
+
+=== work-waits-for-paid-choice
+--- on that computer
+Le travail est en attente de votre décision concernant une clé facturée à l’utilisation.
+    Le seul modèle qui pourrait faire ce travail nécessite une clé dont chaque utilisation vous est facturée. Dans « Sessions et clés », indiquez si les Fonsos peuvent l’utiliser. Sans votre accord, le travail reste en attente.
 
 === work-waits-for-room
 --- on that computer

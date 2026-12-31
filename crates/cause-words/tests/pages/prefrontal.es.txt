@@ -1604,6 +1604,22 @@ fonso_needs_spending_check_more (sentence)
     all: La aprobación anterior ya no vale para este trabajo, así que no se envió nada. Escribe a f1 para continuar. Entonces se comprobará otra vez el coste.
     fonso without a name: La aprobación anterior ya no vale para este trabajo, así que no se envió nada. Escribe a f2 para continuar. Entonces se comprobará otra vez el coste.
 
+fonso_newest_chat (title)
+    all: f1 sigue en su chat más reciente.
+    fonso without a name: f2 sigue en su chat más reciente.
+    state not_yet: f1 todavía no puede seguir en su chat más reciente.
+    state not_found: Aún no se ha encontrado el chat más reciente de f1.
+    state not_known: f1 todavía no puede seguir.
+    state newer_gone: f1 se queda en su chat actual.
+
+fonso_newest_chat_more (sentence)
+    all: Al volver a un estado anterior, CortexKit solo tenía constancia de un chat anterior de f1. Ya ha encontrado el más reciente y f1 ha retomado el trabajo allí.
+    fonso without a name: Al volver a un estado anterior, CortexKit solo tenía constancia de un chat anterior de f2. Ya ha encontrado el más reciente y f2 ha retomado el trabajo allí.
+    state not_yet: CortexKit volvió a un estado anterior. f1 tiene que retomar su chat más reciente, pero el programa que lo lleva aún no puede reanudarlo. Los mensajes para f1 quedan pendientes de entrega y CortexKit sigue intentándolo.
+    state not_found: Al volver a un estado anterior, CortexKit solo tiene constancia de un chat anterior de f1 que ya terminó. Los mensajes para f1 quedan pendientes de entrega y CortexKit vuelve a buscar cada hora. Si f1 trabajó en otro de tus equipos, enciéndelo.
+    state not_known: Al volver a un estado anterior, CortexKit tiene que averiguar cuál es el chat más reciente de f1, pero el programa que puede indicárselo aún no responde. Los mensajes para f1 quedan pendientes de entrega y CortexKit sigue intentando obtener una respuesta.
+    state newer_gone: Elegiste el chat más reciente, pero ya no está. f1 sigue en su chat actual.
+
 fonso_persona_missing (title)
     all: La «persona» de f1 ya no está instalada en este equipo.
     on studio: La «persona» de f1 ya no está instalada en studio.

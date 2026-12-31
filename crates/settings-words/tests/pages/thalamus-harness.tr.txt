@@ -5,10 +5,12 @@ antigravity.enabled
     Antigravity çalışsın | Run Antigravity
 
 antigravity.fork_tools
-    Hızlı sorular için araçlar | Quick-question tools
+    Hızlı sorular için araçlar | Tools for quick questions
+    older: Hızlı sorular için araçlar | Quick-question tools
 
 carry_containment
-    Yeniden başlatmada programlar açık kalsın | Keep hosts across restarts
+    Güncelleme sırasında sohbetlerin sürmesi | Keep chats running during an update
+    older: Yeniden başlatmada programlar açık kalsın | Keep hosts across restarts
 
 claude_code
     Claude Code
@@ -17,40 +19,69 @@ claude_code.enabled
     Claude Code çalışsın | Run Claude Code
 
 claude_code.fork_tools
-    Hızlı sorular için araçlar | Quick-question tools
+    Hızlı sorular için araçlar | Tools for quick questions
+    older: Hızlı sorular için araçlar | Quick-question tools
 
 opencode2
     OpenCode 2
 
 opencode2.drain_max_minutes
-    Programa işini bitirmesi için verilen süre | Host drain time
+    Yeniden başlatmadan önceki en uzun bekleme süresi (dakika) | Longest wait before a restart (minutes)
+    older: Programa işini bitirmesi için verilen süre | Host drain time
 
 opencode2.enabled
     OpenCode 2 çalışsın | Run OpenCode 2
 
 opencode2.enabled_providers
-    Etkin sağlayıcılar | Enabled providers
+    OpenCode 2 içindeki yapay zekâ sağlayıcıları | AI providers in OpenCode 2
+    older: Etkin sağlayıcılar | Enabled providers
 
 opencode2.env
     Ortam değişkenleri | Environment variables
 
 opencode2.fork_tools
-    Hızlı sorular için araçlar | Quick-question tools
+    Hızlı sorular için araçlar | Tools for quick questions
+    older: Hızlı sorular için araçlar | Quick-question tools
 
 opencode2.worker_server
-    Yardımcı ajanlar için ayrı sunucu | Separate server for workers
+    Yardımcı ajanlar için ayrı OpenCode 2 | Separate OpenCode 2 for workers
+    older: Yardımcı ajanlar için ayrı sunucu | Separate server for workers
 
 payer
-    Sohbetlerin faturalama bildirimleri | Session billing declarations
+    Maliyetlerin hesaba katılması | Counting costs
+    older: Sohbetlerin faturalama bildirimleri | Session billing declarations
 
 payer.declare
-    Faturalama bilgisi bildiren programlar | Declared billing hosts
+    Maliyeti hesaba katılan programlar | Programs whose costs are counted
+    older: Faturalama bilgisi bildiren programlar | Declared billing hosts
+
+personal_apps
+    Kişisel OpenCode ve Pi kullanımı | Your own OpenCode and Pi
+
+personal_apps.*.background_extensions
+    Arka plan işleri için Pi eklentileri | Extensions for background work
+
+personal_apps.*.guidance
+    Bellek yönergeleri | Memory guidance
+
+personal_apps.*.guidance_skip_marks
+    Bellek yönergelerini atlama işaretleri | Marks that skip the memory guidance
+
+personal_apps.*.projects
+    Projeye özel ayarlar | Settings for single projects
+
+personal_apps.*.projects.*.guidance
+    Bellek yönergeleri | Memory guidance
+
+personal_apps.*.projects.*.guidance_skip_marks
+    Bellek yönergelerini atlama işaretleri | Marks that skip the memory guidance
 
 pi
     Pi
 
 pi.drain_max_minutes
-    Programa işini bitirmesi için verilen süre | Host drain time
+    Yeniden başlatmadan önceki en uzun bekleme süresi (dakika) | Longest wait before a restart (minutes)
+    older: Programa işini bitirmesi için verilen süre | Host drain time
 
 pi.enabled
     Pi çalışsın | Run Pi
@@ -59,10 +90,13 @@ pi.env
     Ortam değişkenleri | Environment variables
 
 pi.fork_tools
-    Hızlı sorular için araçlar | Quick-question tools
+    Hızlı sorular için araçlar | Tools for quick questions
+    older: Hızlı sorular için araçlar | Quick-question tools
 
 pi.idle_stop_minutes
-    Boştaki Pi programının kapanma süresi | Pi idle timeout
+    Pi durdurulmadan önceki boşta kalma süresi (dakika) | Stop an idle Pi after (minutes)
+    older: Boştaki Pi programının kapanma süresi | Pi idle timeout
 
 pi.sessions_max
-    Eşzamanlı Pi sohbetleri | Concurrent Pi sessions
+    Eşzamanlı Pi programı sayısı sınırı | Most Pi programs at once
+    older: Eşzamanlı Pi sohbetleri | Concurrent Pi sessions

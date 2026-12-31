@@ -28,7 +28,8 @@
 //! assert_eq!(page.needs, [NeedRow::One { key: "3".into(), need: Need::RunFailed }]);
 //! let RunRow::Kind { count: 2, says: Some(KindSays::Next(next)), .. } = &page.running[0] else { panic!("two reminders") };
 //! let line = words::next(sentences::Language::English, *next, &Utc);
-//! assert_eq!(sentences::text(&line), "Next: today at 18:00");
+//! // The app writes the time as the device is set: "Next: today at 18:00", or "6:00 PM".
+//! assert!(sentences::text(&line).starts_with("Next: today at "));
 //! // Then the first reminder is over, and the row has to name the second one.
 //! assert_eq!(page.changes_at, Some(64_800_000));
 //! ```

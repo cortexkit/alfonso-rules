@@ -1604,6 +1604,22 @@ fonso_needs_spending_check_more (sentence)
     all: The approval from before doesn’t fit this work any more, so nothing was sent. Write to f1 to go on. The cost is checked again then.
     fonso without a name: The approval from before doesn’t fit this work any more, so nothing was sent. Write to f2 to go on. The cost is checked again then.
 
+fonso_newest_chat (title)
+    all: f1 goes on in its newest chat.
+    fonso without a name: f2 goes on in its newest chat.
+    state not_yet: f1 can’t go on in its newest chat yet.
+    state not_found: f1’s newest chat can’t be found.
+    state not_known: f1 can’t go on yet.
+    state newer_gone: f1 stays in its current chat.
+
+fonso_newest_chat_more (sentence)
+    all: After CortexKit went back to an older state, it knew only an older chat of f1. It has found the newest one, and f1 works there now.
+    fonso without a name: After CortexKit went back to an older state, it knew only an older chat of f2. It has found the newest one, and f2 works there now.
+    state not_yet: After CortexKit went back to an older state, f1 has to change over to its newest chat, and the program that runs that chat doesn’t accept the change yet. Its messages wait, and CortexKit keeps trying.
+    state not_found: After CortexKit went back to an older state, it knows only an older chat of f1, which has ended. Its messages wait, and CortexKit looks again every hour. If f1 worked on another of your computers, start that computer.
+    state not_known: CortexKit went back to an older state, so it first has to find out which chat of f1 is the newest. The program that knows it doesn’t answer yet. The messages for f1 wait, and CortexKit keeps asking.
+    state newer_gone: You chose the newer chat, but it isn’t there any more. f1 goes on in its current chat.
+
 fonso_persona_missing (title)
     all: f1’s persona isn’t installed on this computer any more.
     on studio: f1’s persona isn’t installed on studio any more.

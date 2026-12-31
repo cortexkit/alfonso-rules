@@ -3,7 +3,8 @@
 use std::{fmt::Write as _, fs, path::Path};
 
 use automations_page::*;
-use sentences::{Language, Sentence, text};
+use chrono::TimeZone as _;
+use sentences::{Language, Piece, Sentence, TimeForm, text};
 
 use crate::zones::{self, Clocks, DAY, HOUR, utc};
 
@@ -149,7 +150,7 @@ fn draw(language: Language, zone: &Clocks) -> String {
             } => {
                 let says = match says {
                     Some(KindSays::Line(line)) => line.as_str().to_owned(),
-                    Some(KindSays::Next(when)) => text(&words::next(language, *when, zone)),
+                    Some(KindSays::Next(when)) => timed(words::next(language, *when, zone), zone),
                     None => String::new(),
                 };
                 format!("- {}: {says} · {count}", title.as_str())
@@ -186,18 +187,30 @@ fn draw(language: Language, zone: &Clocks) -> String {
             line(&format!(
                 "- {} · {}",
                 name(&due.key),
-                text(&words::moment(language, due.when, zone))
+                timed(words::moment(language, due.when, zone), zone)
             ));
         }
     }
     out
 }
 
+/// The sentence as an app shows it that writes 24 hours.
+fn timed(mut sentence: Sentence, zone: &Clocks) -> String {
+    for piece in &mut sentence.pieces {
+        if let Piece::Time { at, form } = piece {
+            assert_eq!(*form, TimeForm::Clock);
+            let at = zone.timestamp_millis_opt(*at).unwrap();
+            *piece = Piece::Words(at.naive_local().format("%H:%M").to_string());
+        }
+    }
+    text(&sentence)
+}
+
 fn sentences(language: Language, zone: &Clocks) -> String {
     let l = language;
     let mut out = String::new();
     let mut line = |mark: &str, all: &[Sentence]| {
-        let all: Vec<_> = all.iter().map(text).collect();
+        let all: Vec<_> = (all.iter()).map(|one| timed(one.clone(), zone)).collect();
         writeln!(out, "  {mark}: {}", all.join(" | ")).unwrap();
     };
     line(

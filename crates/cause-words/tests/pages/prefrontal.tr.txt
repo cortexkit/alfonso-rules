@@ -1604,6 +1604,22 @@ fonso_needs_spending_check_more (sentence)
     all: Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için f1 ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
     fonso without a name: Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için f2 ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
 
+fonso_newest_chat (title)
+    all: f1 en yeni sohbetinde çalışmaya devam ediyor.
+    fonso without a name: f2 en yeni sohbetinde çalışmaya devam ediyor.
+    state not_yet: f1 en yeni sohbetine henüz dönemiyor.
+    state not_found: f1 adlı Fonsonun en yeni sohbeti henüz bulunamadı.
+    state not_known: f1 henüz devam edemiyor.
+    state newer_gone: f1 şimdiki sohbetinde kalıyor.
+
+fonso_newest_chat_more (sentence)
+    all: CortexKit önceki bir duruma döndüğünde f1 adlı Fonsonun yalnızca eski bir sohbetini biliyordu. Şimdi en yeni sohbeti buldu ve f1 orada çalışmaya devam ediyor.
+    fonso without a name: CortexKit önceki bir duruma döndüğünde f2 adlı Fonsonun yalnızca eski bir sohbetini biliyordu. Şimdi en yeni sohbeti buldu ve f2 orada çalışmaya devam ediyor.
+    state not_yet: CortexKit önceki bir duruma döndü. f1 en yeni sohbetine dönmeli, ama sohbeti yürüten program henüz buna izin vermiyor. f1 için gönderilen mesajlar iletilmek üzere bekliyor. CortexKit denemeyi sürdürüyor.
+    state not_found: CortexKit önceki bir duruma döndü. Şu an f1 adlı Fonsonun yalnızca sona ermiş eski bir sohbetini biliyor. f1 için gönderilen mesajlar iletilmek üzere bekliyor. CortexKit en yeni sohbeti her saat yeniden arıyor. f1 başka bir bilgisayarınızda çalıştıysa o bilgisayarı açın.
+    state not_known: CortexKit önceki bir duruma döndüğü için f1 adlı Fonsonun en yeni sohbetini belirlemesi gerekiyor. Bu bilgiyi veren program henüz yanıt vermedi. f1 için gönderilen mesajlar iletilmek üzere bekliyor. CortexKit programdan yanıt istemeyi sürdürüyor.
+    state newer_gone: Daha yeni sohbeti seçtiniz, ancak o sohbet artık yok. f1 şimdiki sohbetinde çalışmaya devam ediyor.
+
 fonso_persona_missing (title)
     all: f1 için seçilen persona artık bu bilgisayarda yüklü değil.
     on studio: f1 için seçilen persona artık studio bilgisayarında yüklü değil.

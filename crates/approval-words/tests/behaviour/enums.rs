@@ -875,3 +875,40 @@ fn verification_method_matches_the_action_on_the_button() {
         no_naked_quotes(&said);
     }
 }
+
+/// The sign on the button is the check. A small line that asks for it as well would say it twice, but the line of the second tap is another thing.
+#[test]
+fn a_sign_for_the_check_leaves_no_words_for_it_below_the_button() {
+    let offer = phone_approval::Offer {
+        id: "yes".into(),
+        label: CardText {
+            text: "Run once".into(),
+            at: phone_approval::At::AsWritten,
+        },
+        detail: None,
+        allows: true,
+        is_dangerous: false,
+        takes_two_taps: false,
+        is_armed: false,
+        needs_check: true,
+        then_a_tap_is_enough: false,
+        signs: None,
+        pale: None,
+        is_ready: true,
+        waits_for_the_end: false,
+    };
+    let below = |check, is_armed| {
+        let source = phone_approval::Page {
+            options: vec![phone_approval::Offer {
+                is_armed,
+                ..offer.clone()
+            }],
+            ..blank()
+        };
+        let said = page(&source, &App { check, ..APP }).options.remove(0);
+        said.hint.map(|hint| text(&hint))
+    };
+    assert_eq!(below(CheckBy::Icon, false), None);
+    assert!(below(CheckBy::ThenVerify, false).is_some());
+    assert!(below(CheckBy::Icon, true).is_some());
+}

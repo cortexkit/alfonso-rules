@@ -4,6 +4,12 @@ Key Guard, Studio bilgisayarında kapatıldı
 Key Guard, Studio bilgisayarından kaldırıldı
 Mara için seçilen persona artık Studio bilgisayarında yüklü değil.
 Mara, Sable, Wren ve 4 tane daha şu anda Studio bilgisayarında mesaj alamıyor
+Mara en yeni sohbetinde çalışmaya devam ediyor.
+Mara en yeni sohbetine henüz dönemiyor.
+Mara adlı Fonsonun en yeni sohbeti henüz bulunamadı.
+Mara henüz devam edemiyor.
+Mara şimdiki sohbetinde kalıyor.
+Mara, Sable, Wren ve 4 tane daha şu anda Studio bilgisayarında mesaj alamıyor
 Mara için sohbet başlamadı
 Mara için sohbet mesajları reddediyor
 Mara adlı Fonsonun kendi dosyaları hâlâ Studio bilgisayarında
@@ -36,6 +42,7 @@ Harcama sınırı sonraki adıma yetmeyebilir: günde $5.00
 Harcama sınırınız doldu: ayda $5.00
 Mara için çalışan bir yardımcı ajan takıldı
 İşler boş bir model bekliyor
+İş, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
 İşler Example Model modelinin boşalmasını bekliyor
 Mara, Claude Code programına geçerken yarı yolda kaldı
 Claude Code, Mara için henüz hazır değil
@@ -151,6 +158,31 @@ Mara, Sable, Wren ve 4 tane daha şu anda Studio bilgisayarında mesaj alamıyor
 --- on a phone, from a computer without a name
 Mara, Sable, Wren ve 4 tane daha şu anda bilgisayarlarınızdan birinde mesaj alamıyor
     Bilgisayarın verileri kopyalandı veya geri yüklendi. Mesajlar, CortexKit orada hangi Fonsoların çalıştığını doğrulayana kadar bekler. Bilgisayarın çevrimiçi olduğundan emin olun. Durum değişmezse güncelleme olup olmadığına bakın.
+
+=== fonso-newest-chat-goes-on
+--- on that computer
+Mara en yeni sohbetinde çalışmaya devam ediyor.
+    CortexKit önceki bir duruma döndüğünde Mara adlı Fonsonun yalnızca eski bir sohbetini biliyordu. Şimdi en yeni sohbeti buldu ve Mara orada çalışmaya devam ediyor.
+
+=== fonso-newest-chat-not-yet
+--- on that computer
+Mara en yeni sohbetine henüz dönemiyor.
+    CortexKit önceki bir duruma döndü. Mara en yeni sohbetine dönmeli, ama sohbeti yürüten program henüz buna izin vermiyor. Mara için gönderilen mesajlar iletilmek üzere bekliyor. CortexKit denemeyi sürdürüyor.
+
+=== fonso-newest-chat-not-found
+--- on that computer
+Mara adlı Fonsonun en yeni sohbeti henüz bulunamadı.
+    CortexKit önceki bir duruma döndü. Şu an Mara adlı Fonsonun yalnızca sona ermiş eski bir sohbetini biliyor. Mara için gönderilen mesajlar iletilmek üzere bekliyor. CortexKit en yeni sohbeti her saat yeniden arıyor. Mara başka bir bilgisayarınızda çalıştıysa o bilgisayarı açın.
+
+=== fonso-newest-chat-not-known
+--- on that computer
+Mara henüz devam edemiyor.
+    CortexKit önceki bir duruma döndüğü için Mara adlı Fonsonun en yeni sohbetini belirlemesi gerekiyor. Bu bilgiyi veren program henüz yanıt vermedi. Mara için gönderilen mesajlar iletilmek üzere bekliyor. CortexKit programdan yanıt istemeyi sürdürüyor.
+
+=== fonso-newest-chat-newer-gone
+--- on that computer
+Mara şimdiki sohbetinde kalıyor.
+    Daha yeni sohbeti seçtiniz, ancak o sohbet artık yok. Mara şimdiki sohbetinde çalışmaya devam ediyor.
 
 === fonso-chat-missing
 --- on that computer
@@ -409,6 +441,11 @@ Mara için çalışan bir yardımcı ajan takıldı
 --- on that computer
 İşler boş bir model bekliyor
     Bir görev bekliyor. Beklemenin başlangıcı: 27 Dec, 09:50. Bu işin kullanabileceği modellerin hepsi meşgul veya sınırı dolmuş. Sonraki deneme: 27 Dec, 10:10. İş kendiliğinden devam edecek.
+
+=== work-waits-for-paid-choice
+--- on that computer
+İş, kullanım başına ücret alınan bir anahtarla ilgili kararınızı bekliyor.
+    Bu işi yapabilecek tek model, her kullanımında ücret ödediğiniz bir anahtar gerektiriyor. “Oturumlar ve anahtarlar” sayfasında Fonsoların bu anahtarı kullanıp kullanamayacağına karar verin. Onay vermediğiniz sürece iş bekleyecek.
 
 === work-waits-for-room
 --- on that computer

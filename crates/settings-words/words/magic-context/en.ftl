@@ -1,26 +1,47 @@
 # The settings of the Context and Memory Manager: it makes long chats shorter and remembers what matters. “Magic Context” is its older name.
 # Names of settings, their choices and what a safety level means for them. Each stands in a narrow row, so keep it short.
 
-# Heading for shortening long, older texts in a chat, the more the older they are.
-caveman_text_compression = Text compression
+# Heading for shortening long texts in a chat, the more the older they are.
+caveman_text_compression = Old long texts
 
-# Compress older long text, for sessions with a summarizer.
-caveman_text_compression--enabled = Enable text compression
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+caveman_text_compression---older = Text compression
 
-# Shorter text stays as it is, 100 to 10,000 characters.
-caveman_text_compression--min_chars = Minimum text length
+# Whether long texts in a chat are shortened more and more as they get older. The chats of workers are left out.
+caveman_text_compression--enabled = Shorten old long texts
 
-# How often an agent is told the time: “off”, or a whole number of minutes or hours such as “30m” or “1h”.
-clock_note = Clock note interval
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+caveman_text_compression--enabled---older = Enable text compression
 
-# Heading for summaries that are made when a piece of work seems finished. A commit is a saved step of work in Git.
-commit_cluster_trigger = Summaries after commit clusters
+# A shorter text stays as it is, 100 to 10,000 characters.
+caveman_text_compression--min_chars = Shortest text that is shortened (characters)
 
-# The summarizer runs, at any usage, once enough stretches of work ended in commits.
-commit_cluster_trigger--enabled = Enable commit cluster summaries
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+caveman_text_compression--min_chars---older = Minimum text length
 
-# How many such stretches, at least 1.
-commit_cluster_trigger--min_clusters = Minimum commit clusters
+# How often Fonsos and workers are told the time: “off”, or a whole number of minutes or hours such as “30m” or “1h”.
+clock_note = Tell Fonsos and workers the time every
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+clock_note---older = Clock note interval
+
+# Heading for summaries that are made when pieces of work are finished, and not only when the chat fills up.
+commit_cluster_trigger = Summaries after finished work
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+commit_cluster_trigger---older = Summaries after commit clusters
+
+# Whether older history is summarized once enough pieces of work ended in commits, however full the chat is. A commit is a saved step of work in Git.
+commit_cluster_trigger--enabled = Summarize after finished work
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+commit_cluster_trigger--enabled---older = Enable commit cluster summaries
+
+# How many pieces of work must have ended in commits before a summary is made, at least 1.
+commit_cluster_trigger--min_clusters = Finished pieces of work before a summary
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+commit_cluster_trigger--min_clusters---older = Minimum commit clusters
 
 # Heading for what tidies up the memory of the projects at night.
 dreamer = Background maintenance
@@ -37,38 +58,83 @@ dreamer--maintenance_default---choice-all = Every project with chats
 # A choice of “Nightly maintenance for projects”. Maintenance runs only for projects switched on on their own page.
 dreamer--maintenance_default---choice-listed = Only projects switched on
 
-# The most input and output tokens one task run may spend.
-dreamer--max_tokens = Maintenance token budget
+# The most tokens that a model may read and write in one run of a task at night.
+dreamer--max_tokens = Limit for one nightly task (tokens)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--max_tokens---older = Maintenance token budget
 
 # Each project’s maintenance settings, by project id, shown on the project’s page.
 dreamer--project_settings = Project settings
 
+# Heading for the background maintenance of one project.
+dreamer--project_settings--any = Project settings
+
+# Git branches that people work with besides the default one. The nightly tasks read them, too.
+dreamer--project_settings--any--branches = Other live branches
+
+# Whether the background maintenance runs for this project.
+dreamer--project_settings--any--maintenance = Nightly maintenance
+
+# A choice of “Nightly maintenance”. The setting “Nightly maintenance for projects” decides, which is for all of them.
+dreamer--project_settings--any--maintenance---choice-follow = Follow the stack setting
+
+# A choice of “Nightly maintenance”. It runs for this project.
+dreamer--project_settings--any--maintenance---choice-on = On
+
+# A choice of “Nightly maintenance”. It never runs for this project.
+dreamer--project_settings--any--maintenance---choice-off = Off
+
 # The schedule of each nightly task the installed memory packs declare.
 dreamer--tasks = Maintenance task schedules
 
-# A task at night: sort the memories of a project by kind and importance. A “memory” is one thing that a Fonso remembers.
-dreamer--tasks--classify-memories = Memory classification
+# A task at night: rate how important each new memory is and mark safety rules, so that the most important ones stay when there isn’t room for all. A “memory” is one thing that a Fonso remembers.
+dreamer--tasks--classify-memories = Rate memories
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--classify-memories--schedule = Memory classification schedule
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--classify-memories---older = Memory classification
 
-# A task at night: shorten the cues, the few words by which a memory is found again.
-dreamer--tasks--compress-cues = Memory cue compression
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--classify-memories--schedule = Rate memories: schedule
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--compress-cues--schedule = Memory cue compression schedule
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--classify-memories--schedule---older = Memory classification schedule
 
-# A task at night: look through the memories of a project, join double ones and remove old ones.
-dreamer--tasks--curate = Memory curation
+# A task at night: write the short notes that the picture for models shows. See “Picture of memories”.
+dreamer--tasks--compress-cues = Write short notes for the picture of memories
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--curate--schedule = Memory curation schedule
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--compress-cues---older = Memory cue compression
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--compress-cues--schedule = Write short notes for the picture of memories: schedule
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--compress-cues--schedule---older = Memory cue compression schedule
+
+# A task at night: merge memories that say the same, shorten long ones and archive those that add nothing.
+dreamer--tasks--curate = Tidy up memories
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--curate---older = Memory curation
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--curate--schedule = Tidy up memories: schedule
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--curate--schedule---older = Memory curation schedule
 
 # The same task for the memories that all projects of a workspace share.
-dreamer--tasks--curate-workspace = Workspace memory curation
+dreamer--tasks--curate-workspace = Tidy up workspace memories
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--curate-workspace--schedule = Workspace memory curation schedule
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--curate-workspace---older = Workspace memory curation
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--curate-workspace--schedule = Tidy up workspace memories: schedule
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--curate-workspace--schedule---older = Workspace memory curation schedule
 
 # A task at night, called “the keeper”: compare the memories with how the project is today.
 dreamer--tasks--keeper = Memory keeper
@@ -85,44 +151,110 @@ dreamer--tasks--keeper--apply---choice-when_sure = Apply when very sure (90 or a
 # Projects whose keeper runs on this computer. Unset means every project maintenance runs for; an empty list switches the keeper off on this computer.
 dreamer--tasks--keeper--projects = Memory keeper projects
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--keeper--schedule = Memory keeper schedule
+# Whether the memory keeper looks after every project or only after some.
+dreamer--tasks--keeper--projects--kind = Project selection mode
 
-# A task at night: copy a memory of one project to the memory of its workspace, if it’s good for all projects there.
-dreamer--tasks--lift-workspace = Workspace memory promotion
+# The projects that the memory keeper looks after, by their ids.
+dreamer--tasks--keeper--projects--projects = Project IDs
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--lift-workspace--schedule = Workspace memory promotion schedule
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--keeper--schedule = Memory keeper: schedule
 
-# A task at night: propose corrections for the documents of a project.
-dreamer--tasks--maintain-docs = Documentation maintenance
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--keeper--schedule---older = Memory keeper schedule
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--maintain-docs--schedule = Documentation maintenance schedule
+# A task at night: move a memory that is right for every project of the workspace to the memories of the workspace.
+dreamer--tasks--lift-workspace = Share memories with the workspace
 
-# A task at night: look for mistakes that happen again and again, and learn from them.
-dreamer--tasks--reflect-events = Recurring mistake review
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--lift-workspace---older = Workspace memory promotion
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--reflect-events--schedule = Recurring mistake review schedule
+# When this task runs. The value has no effect, because the task runs by itself, once for each project of a workspace. The English doesn’t say so.
+dreamer--tasks--lift-workspace--schedule = Share memories with the workspace: schedule
 
-# A task at night: bring the “primers” up to date, short answers to questions about the project that come up again and again.
-dreamer--tasks--refresh-primers = Primer refresh
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--lift-workspace--schedule---older = Workspace memory promotion schedule
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--refresh-primers--schedule = Primer refresh schedule
+# A task at night: suggest changes to the project’s ARCHITECTURE.md and STRUCTURE.md when the code has moved on.
+dreamer--tasks--maintain-docs = Suggest changes to documents
 
-# A task at night: look through what is remembered about the person, not about a project.
-dreamer--tasks--review-user-memories = User memory review
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--maintain-docs---older = Documentation maintenance
 
-# A five-field cron expression in the machine’s time zone; empty switches the task off.
-dreamer--tasks--review-user-memories--schedule = User memory review schedule
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--maintain-docs--schedule = Suggest changes to documents: schedule
 
-# Heading for the search by meaning. An “embedding” turns a text into numbers, so that similar texts are found.
-embedding = Embeddings
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--maintain-docs--schedule---older = Documentation maintenance schedule
+
+# A task at night: find the files that each memory is about, so that a later check knows what to read.
+dreamer--tasks--map-memories = Link memories to files
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--map-memories--schedule = Link memories to files: schedule
+
+# A task at night: look for mistakes and corrections that came up on several days, and save as a memory what to do better.
+dreamer--tasks--reflect-events = Learn from corrections
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--reflect-events---older = Recurring mistake review
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--reflect-events--schedule = Learn from corrections: schedule
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--reflect-events--schedule---older = Recurring mistake review schedule
+
+# A task at night: check the stored answers to questions about the project that come up again and again, and rewrite those that are out of date.
+dreamer--tasks--refresh-primers = Update answers to repeated questions
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--refresh-primers---older = Primer refresh
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--refresh-primers--schedule = Update answers to repeated questions: schedule
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--refresh-primers--schedule---older = Primer refresh schedule
+
+# A task at night: check what was noted about how the person works, and keep as a memory what comes up again.
+dreamer--tasks--review-user-memories = Review what is known about you
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--review-user-memories---older = User memory review
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--review-user-memories--schedule = Review what is known about you: schedule
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+dreamer--tasks--review-user-memories--schedule---older = User memory review schedule
+
+# A task at night: read the code behind memories that are new or whose files changed, and correct or archive those that are no longer true.
+dreamer--tasks--verify = Check memories against the project
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--verify--schedule = Check memories against the project: schedule
+
+# The full check at night: every memory is compared with the project, not only those that are new or whose files changed.
+dreamer--tasks--verify-broad = Check all memories against the project
+
+# When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
+dreamer--tasks--verify-broad--schedule = Check all memories against the project: schedule
+
+# Heading for the model that makes it possible to find texts by what they mean, not only by their words.
+embedding = Search by meaning
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+embedding---older = Embeddings
 
 # The vault credential that holds the embedding endpoint’s API key.
 embedding--api_key = Embedding API key
+
+# Whether there is no API key, or one from the vault.
+embedding--api_key--kind = API key mode
+
+# Which entry of the vault holds the API key.
+embedding--api_key--key = Vault credential
 
 # The vector width to ask for, 1 to 8,192; 0 keeps the model’s own.
 embedding--dimensions = Embedding dimensions
@@ -130,14 +262,23 @@ embedding--dimensions = Embedding dimensions
 # Text put before each document when it is embedded; unset uses what the model family calls for.
 embedding--document_prefix = Document prefix
 
+# Whether the words in front of each document are the usual ones for the model or the person’s own.
+embedding--document_prefix--kind = Document prefix mode
+
+# The person’s own words in front of each document.
+embedding--document_prefix--text = Document prefix text
+
 # The OpenAI-compatible endpoint’s base URL.
 embedding--endpoint = Embedding endpoint
 
 # What the endpoint is told a stored text is, for services that ask for it. Empty tells it nothing.
 embedding--input_type = Document input type
 
-# The most tokens one input may hold; 0 uses the provider’s limit.
-embedding--max_input_tokens = Maximum input tokens
+# The most tokens that one text may have when it’s prepared for the search. 0 uses the limit of the provider.
+embedding--max_input_tokens = Limit for one text (tokens)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+embedding--max_input_tokens---older = Maximum input tokens
 
 # With the Local AI Engine, an empty embedding model uses the computer’s default model for this task.
 embedding--model = Embedding model
@@ -145,16 +286,19 @@ embedding--model = Embedding model
 # The Local AI Engine module that serves embeddings, on this computer or a paired one.
 embedding--module = Embedding module
 
-# Who makes search by meaning possible: the Local AI Engine, an OpenAI-compatible endpoint, or off (search by words only).
-embedding--provider = Embedding provider
+# Who makes search by meaning possible: the Local AI Engine, a service on the internet, or nobody (search by words only).
+embedding--provider = Search by meaning uses
 
-# A choice of “Embedding provider”. Runs on this computer.
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+embedding--provider---older = Embedding provider
+
+# A choice of “Search by meaning uses”. Runs on this computer.
 embedding--provider---choice-synapse = { -local-ai-engine }
 
-# A choice of “Embedding provider”. A remote endpoint with the OpenAI embeddings API.
+# A choice of “Search by meaning uses”. A remote endpoint with the OpenAI embeddings API.
 embedding--provider---choice-openai-compatible = OpenAI-compatible service
 
-# A choice of “Embedding provider”. Search by words only.
+# A choice of “Search by meaning uses”. Search by words only.
 embedding--provider---choice-off = Off
 
 # What the endpoint is told a search is, for services that ask for it. Empty tells it nothing.
@@ -163,23 +307,62 @@ embedding--query_input_type = Query input type
 # The instruction sent with a search query; unset uses the wording the model family calls for.
 embedding--query_instruction = Query instruction
 
+# Whether the instruction for a search is the usual one for the model or the person’s own.
+embedding--query_instruction--kind = Query instruction mode
+
+# The person’s own instruction for a search.
+embedding--query_instruction--text = Query instruction text
+
 # The endpoint’s truncate setting; empty sends none.
 embedding--truncate = Truncation mode
 
-# How full the context may get before it’s made smaller. “Execute” only means that it happens then, so say what happens.
-execute_threshold_percentage = Execute threshold
+# How full the context gets, in percent, before older parts of the chat are taken out or summarized. Behind the name stands a number.
+execute_threshold_percentage = Reduce context at (percent)
 
-# The same as the threshold before it, as a number of tokens and for single models.
-execute_threshold_tokens = Execute threshold in tokens
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+execute_threshold_percentage---older = Execute threshold
 
-# How much of the context the older part of the chat may take.
-history_budget_percentage = History budget
+# The same for the models that the person named, 20 to 90 percent.
+execute_threshold_percentage--any = Reduce context for these models at (percent)
 
-# Reasoning tokens the newest assistant messages keep: `default`, provider/* and model keys.
-keep_reasoning_tokens = Kept reasoning tokens
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+execute_threshold_percentage--any---older = Model execute threshold
 
-# The small chats in which a summary was written are kept, so that somebody can look at them later.
-keep_subagents = Keep summary sessions
+# The same as a number of tokens, for single models. Where it’s set, it counts instead of the percentage.
+execute_threshold_tokens = Reduce context at (tokens)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+execute_threshold_tokens---older = Execute threshold in tokens
+
+# How large the context of the models that the person named gets before it’s made smaller, 5,000 to 2,000,000 tokens.
+execute_threshold_tokens--any = Reduce context for these models at (tokens)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+execute_threshold_tokens--any---older = Model execute threshold in tokens
+
+# How much of the context the summaries of the older part of the chat may take. The value is a number from 0.05 to 0.5, so 0.1 is a tenth.
+history_budget_percentage = Share for summaries of older history
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+history_budget_percentage---older = History budget
+
+# How much of what the model thought before its newest messages stays in the context. Older thoughts are taken out.
+keep_reasoning_tokens = Reasoning that stays (tokens)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+keep_reasoning_tokens---older = Kept reasoning tokens
+
+# The same for the models that the person named, 0 to 1,000,000 tokens.
+keep_reasoning_tokens--any = Reasoning that stays for these models (tokens)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+keep_reasoning_tokens--any---older = Reasoning tokens kept per model
+
+# The side chats in which summaries were written stay, so that the person can look at them. Otherwise they’re deleted when they’re no longer needed.
+keep_subagents = Keep the chats that write summaries
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+keep_subagents---older = Keep summary sessions
 
 # The language the summarizer writes its prose in. English unless you pick another.
 language = Summary language
@@ -763,41 +946,74 @@ memory = Memory
 # After each summary, the summarizer saves the new or changed project memories it found. Off: only agents and these background tasks change memories: the memory keeper, the weekly tidy-up and learning from corrections.
 memory--auto_promote = Save memories from summaries
 
-# Memory hints on a person’s message.
-memory--auto_search = Automatic memory search
+# Heading for the short hints that a message of the person gets: memories or earlier parts of the chat that fit it. The model reads them.
+memory--auto_search = Memory hints
 
-# Add a memory hint to a person’s message when a search finds something related.
-memory--auto_search--enabled = Enable automatic search
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--auto_search---older = Automatic memory search
 
-# Shorter messages get no hint, 5 to 500 characters.
-memory--auto_search--min_prompt_chars = Minimum prompt length
+# A hint is added to a message of the person when a search finds something that fits it.
+memory--auto_search--enabled = Add memory hints to messages
 
-# The relevance a fragment needs to appear in the hint, 0.3 to 0.95.
-memory--auto_search--score_threshold = Search score threshold
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--auto_search--enabled---older = Enable automatic search
+
+# A shorter message gets no hint, 5 to 500 characters.
+memory--auto_search--min_prompt_chars = Shortest message with a hint (characters)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--auto_search--min_prompt_chars---older = Minimum prompt length
+
+# How much a memory must have to do with the message to be in the hint. The value is a number from 0.3 to 0.95, and a higher one means fewer hints that fit better.
+memory--auto_search--score_threshold = How well a hint must fit
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--auto_search--score_threshold---older = Search score threshold
 
 # Project memories, primers and their search.
 memory--enabled = Enable memory
 
 # Heading for finding the commits of a project again. A commit is a saved step of work in Git.
-memory--git_commit_indexing = Commit indexing
+memory--git_commit_indexing = Search in commits
 
-# Index the project’s commits for search.
-memory--git_commit_indexing--enabled = Enable commit indexing
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--git_commit_indexing---older = Commit indexing
 
-# Commits kept per project, oldest evicted first, 100 to 20,000.
-memory--git_commit_indexing--max_commits = Maximum indexed commits
+# Whether a search also finds the commits of the project.
+memory--git_commit_indexing--enabled = Make commits searchable
 
-# How far back commits are indexed, 7 to 3,650 days.
-memory--git_commit_indexing--since_days = Commit indexing lookback
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--git_commit_indexing--enabled---older = Enable commit indexing
 
-# Tokens for memories in the history head, 500 to 1,000,000. A fixed 4,000 for the user profile is added, and project memories, workspace memories and the user profile share the total.
-memory--injection_budget_tokens = Memory injection budget
+# At most this many commits of a project are kept for the search, 100 to 20,000. When there are more, the oldest ones go.
+memory--git_commit_indexing--max_commits = Searchable commits per project
 
-# Heading for the “mural”: a picture that shows a model the memories for which there was no room as text.
-mural = Memory mural
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--git_commit_indexing--max_commits---older = Maximum indexed commits
 
-# The history head carries an image of the project memories its memory budget left out, on models that read images.
-mural--enabled = Enable memory mural
+# Older commits aren’t found, 7 to 3,650 days.
+memory--git_commit_indexing--since_days = How far back commits are searchable (days)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--git_commit_indexing--since_days---older = Commit indexing lookback
+
+# How much room memories get at the start of a chat, 500 to 1,000,000 tokens. What is known about the person gets 4,000 more.
+memory--injection_budget_tokens = Memories in a chat (tokens)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+memory--injection_budget_tokens---older = Memory injection budget
+
+# Heading for a picture that a model gets, with short notes on the memories for which there was no room as text.
+mural = Picture of memories
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+mural---older = Memory mural
+
+# Models that can read images get this picture. The person never sees it, so say who it’s for.
+mural--enabled = Show more memories as a picture
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+mural--enabled---older = Enable memory mural
 
 # The project documents included in chats.
 project_docs = Project documents
@@ -805,23 +1021,47 @@ project_docs = Project documents
 # Include the project’s ARCHITECTURE.md and STRUCTURE.md at the start of the chat. Turning this off does not stop nightly documentation proposals.
 project_docs--enabled = Include project documents
 
-# Heading for the texts with which a model learns how to use this part.
-prompt_surface = Prompt presets
+# Heading for the texts from which a model learns how to use Magic Context: the guidance and the descriptions of its tools.
+prompt_surface = What models are told about Magic Context
 
-# The wording every model gets unless a model key says otherwise.
-prompt_surface--default = Default prompt preset
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+prompt_surface---older = Prompt presets
 
-# A file whose text replaces the built-in guidance section of the prompt.
-prompt_surface--guidance_override_path = Guidance override file
+# Which ready-made version of these texts a model gets: the full or the light one. Single models can get another one.
+prompt_surface--default = Wording for every model
 
-# Text that replaces the built-in guidance section when no override file is named; empty keeps the built-in guidance.
-prompt_surface--guidance_override_text = Guidance override text
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+prompt_surface--default---older = Default prompt preset
 
-# The wording for the models a provider/model or model key names.
-prompt_surface--models = Model prompt presets
+# A file whose text replaces the built-in guidance for models.
+prompt_surface--guidance_override_path = Own guidance from a file
 
-# Replacement descriptions for Magic Context’s tools, by tool name.
-prompt_surface--tool_descriptions = Tool description overrides
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+prompt_surface--guidance_override_path---older = Guidance override file
+
+# Text that replaces the built-in guidance for models when no file is named for it. Empty keeps the built-in one.
+prompt_surface--guidance_override_text = Own guidance as text
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+prompt_surface--guidance_override_text---older = Guidance override text
+
+# The version of these texts for the models that the person names.
+prompt_surface--models = Wording for single models
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+prompt_surface--models---older = Model prompt presets
+
+# The full or the light version, for the models that the person named.
+prompt_surface--models--any = Wording for these models
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+prompt_surface--models--any---older = Model prompt preset
+
+# Descriptions of the person’s own that replace the built-in ones of Magic Context’s tools, by the name of the tool.
+prompt_surface--tool_descriptions = Own tool descriptions
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+prompt_surface--tool_descriptions---older = Tool description overrides
 
 # Replaces the tool’s built-in description; empty keeps the built-in one.
 prompt_surface--tool_descriptions--ctx_expand = ctx_expand description
@@ -841,32 +1081,74 @@ prompt_surface--tool_descriptions--ctx_reduce = ctx_reduce description
 # Replaces the tool’s built-in description; empty keeps the built-in one.
 prompt_surface--tool_descriptions--ctx_search = ctx_search description
 
-# How many tokens of the newest tool output routine cleanup leaves alone; unset picks a size from the window.
-protected_tokens = Protected tokens
+# How much of the newest results of tools always stays in the context. Unset, a size is picked from the window of the model.
+protected_tokens = Newest tool results that stay (tokens)
 
-# Tools whose newest results are never dropped automatically, with how many results each keeps.
-protected_tools = Protected tools
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+protected_tokens---older = Protected tokens
 
-# Heading for sorting search results again, by how well they fit.
-rerank = Search reranking
+# Whether the amount is worked out from the window of the model or is a fixed number.
+protected_tokens--kind = How the amount is set
 
-# Whether the results of a search in whole sentences are sorted again, by how well they fit.
-rerank--enabled = Enable search reranking
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+protected_tokens--kind---older = Protection mode
 
-# Off here means that searches in this project are not reranked, as when “Enable search reranking” is off. Not in the pages of settings; only a card shows it.
-rerank--provider = Reranking (older setting)
+# The fixed number, 4,000 to 1,000,000.
+protected_tokens--tokens = Amount that stays (tokens)
 
-# How long the hosted reranker may take, 50 to 15,000 ms.
-rerank--timeout_ms = Reranking timeout
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+protected_tokens--tokens---older = Protected token count
 
-# The most candidates sent, 1 to 20.
-rerank--top_n = Reranking candidate count
+# Tools whose newest results are never taken out of the context by themselves, and how many results each of them keeps.
+protected_tools = Tools whose newest results stay
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+protected_tools---older = Protected tools
+
+# How many of the newest results of a tool are kept.
+protected_tools--any = Kept results per tool
+
+# Heading for a second look at the best results of a search, which puts those that fit best first.
+rerank = Order of search results
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+rerank---older = Search reranking
+
+# Whether a model sorts the best results of a search that is written as a question or a description.
+rerank--enabled = Sort results by how well they fit
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+rerank--enabled---older = Enable search reranking
+
+# Off here means that search results in this project aren’t sorted again, as when “Sort results by how well they fit” is off. Not in the pages of settings; only a card shows it.
+rerank--provider = Sort results (older setting)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+rerank--provider---older = Reranking (older setting)
+
+# How long the hosted service may take to sort the results, 50 to 15,000 milliseconds.
+rerank--timeout_ms = Time limit for sorting (milliseconds)
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+rerank--timeout_ms---older = Reranking timeout
+
+# How many of the best results of a search the hosted service gets at most, 1 to 20.
+rerank--top_n = Results that are sorted
+
+# The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
+rerank--top_n---older = Reranking candidate count
 
 # Heading for the service that sorts search results again.
 rerank_backend = Reranker backend
 
 # The vault credential that holds the hosted reranker’s API key.
 rerank_backend--api_key = Reranker API key
+
+# Whether there is no API key, or one from the vault.
+rerank_backend--api_key--kind = API key mode
+
+# Which entry of the vault holds the API key.
+rerank_backend--api_key--key = Vault credential
 
 # The web address of the service that sorts search results again.
 rerank_backend--endpoint = Reranker endpoint

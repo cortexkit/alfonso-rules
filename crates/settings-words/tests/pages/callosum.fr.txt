@@ -23,10 +23,12 @@ devices.access_changes_from
     D’où autoriser l’accès des appareils | Allow device access changes from
 
 devices.call_time_limit_minutes
-    Durée maximale d’un appel | Call time limit
+    Délai maximal des requêtes (minutes) | Request time limit (minutes)
+    older: Durée maximale d’un appel | Call time limit
 
 devices.calls_at_once
-    Appels simultanés | Concurrent calls
+    Nombre maximal de requêtes simultanées | Requests at once
+    older: Appels simultanés | Concurrent calls
 
 devices.change_records_keep_hours
     Heures de conservation des changements | Hours to keep change records
@@ -35,7 +37,8 @@ devices.change_records_max
     Nombre maximal de changements | Maximum change records
 
 devices.change_records_max_mb
-    Espace maximal des journaux de changements | Maximum change-record storage
+    Espace maximal des journaux de changements (Mo) | Maximum change-record storage (MB)
+    older: Espace maximal des journaux de changements | Maximum change-record storage
 
 devices.confirm_hub_change
     Confirmer votre identité pour changer de centre | Verify it's you to change the message hub
@@ -47,13 +50,15 @@ devices.live_watches
     Suivis en direct | Live watches
 
 devices.max_message_mb
-    Taille maximale des messages | Maximum message size
+    Taille maximale des messages (Mo) | Maximum message size (MB)
+    older: Taille maximale des messages | Maximum message size
 
 devices.quantum_safe_link
     Connexions résistantes aux attaques quantiques | Quantum-safe connections
 
 devices.reconnect_grace_seconds
-    Délai accordé pour se reconnecter | Reconnect grace period
+    Temps accordé pour se reconnecter (secondes) | Time to reconnect (seconds)
+    older: Délai accordé pour se reconnecter | Reconnect grace period
 
 network
     Réseau | Network

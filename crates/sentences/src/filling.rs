@@ -343,6 +343,14 @@ impl Filling {
         })
     }
 
+    /// The time of day of a moment, for a sentence that names the day in its own words.
+    pub fn clock(at: Millis) -> Self {
+        Self::of(Piece::Time {
+            at,
+            form: TimeForm::Clock,
+        })
+    }
+
     /// The deadline on the app's steady clock. The app shows how long is left before that deadline.
     pub fn countdown(until: Millis) -> Self {
         Self::of(Piece::Countdown { until })

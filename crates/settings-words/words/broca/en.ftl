@@ -43,6 +43,27 @@ cache = Prompt cache
 # Choose how long each provider may reuse a cached prompt. Providers without an entry keep their usual cache lifetime.
 cache--provider_ttl = Cache lifetime by provider
 
+# Heading for the cache settings of one provider.
+cache--provider_ttl--any = Provider
+
+# How long a provider keeps the part of its prompt cache that is meant for a short time.
+cache--provider_ttl--any--ephemeral = Short cache lifetime
+
+# Which of the possible options is used. “Choice” is the thing chosen, not the act of choosing.
+cache--provider_ttl--any--kind = What to use
+
+# The name before Model Runner 0.4.305. Remove it when nobody has an older version any more.
+cache--provider_ttl--any--kind---older = Choice
+
+# How long a provider keeps the main part of its prompt cache.
+cache--provider_ttl--any--primary = Main cache lifetime
+
+# How long the provider is asked to keep what is in the cache. It’s a wish. Empty means as usual for this provider.
+cache--provider_ttl--any--retention = How long the provider should keep it
+
+# The name before Model Runner 0.4.305. Remove it when nobody has an older version any more.
+cache--provider_ttl--any--retention---older = Provider retention preference
+
 # Use HTTPS instead of the usual WebSocket when ChatGPT connections have trouble.
 chatgpt_force_https = Send ChatGPT requests over HTTPS (troubleshooting)
 
@@ -52,8 +73,29 @@ context_management = Context management (Magic Context or none), by project
 # Use this choice for every project without its own entry.
 context_management--default = Default for every project
 
+# Which of the possible options is used. “Choice” is the thing chosen, not the act of choosing.
+context_management--default--kind = What to use
+
+# The name before Model Runner 0.4.305. Remove it when nobody has an older version any more.
+context_management--default--kind---older = Choice
+
+# The installed part of CortexKit that keeps the context small, such as Magic Context.
+context_management--default--provider = Module
+
 # Choose a different context manager by absolute project folder (a Unix path, or a Windows path with a drive letter or a network share).
 context_management--projects = Project overrides
+
+# Heading for the choice of one project.
+context_management--projects--any = Project
+
+# Which of the possible options is used. “Choice” is the thing chosen, not the act of choosing.
+context_management--projects--any--kind = What to use
+
+# The name before Model Runner 0.4.305. Remove it when nobody has an older version any more.
+context_management--projects--any--kind---older = Choice
+
+# The installed part of CortexKit that keeps the context small, such as Magic Context.
+context_management--projects--any--provider = Module
 
 # Accepted for older settings files. Model Runner always offers chat transfers. Not in the pages of settings; only a card shows it.
 harness_switch = Chat transfer compatibility
@@ -72,6 +114,12 @@ private_content_providers = Providers trusted with private browser content
 
 # Sends the requests to a provider to another address than its usual one.
 providers = Provider address overrides
+
+# Heading for the address of one provider.
+providers--any = Provider
+
+# The whole address, with http or https, to which the requests for this provider go.
+providers--any--base_url = Provider address
 
 # Choose whether new chats are encrypted.
 session_storage = Chat storage

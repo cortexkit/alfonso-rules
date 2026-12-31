@@ -1,5 +1,5 @@
 //! Every text as a person reads it: `tests/pages` has a file for each part and each language. A setting stands above its choices, with the
-//! published English beside each line.
+//! published English beside each line. What only an older version of the part says stands below the newest texts of the setting.
 //!
 //! After a change of words, run this test with `UPDATE=1` and read what changed in the files.
 
@@ -14,7 +14,13 @@ fn pages() {
     let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/pages");
     let update = std::env::var_os("UPDATE").is_some();
     let mut pages: BTreeMap<String, String> = BTreeMap::new();
-    let needed = needed();
+    let mut needed = needed();
+    let mut places = BTreeMap::new();
+    for (at, one) in needed.iter().enumerate() {
+        let place = (one.part.clone(), one.path.clone());
+        places.entry(place).or_insert(at);
+    }
+    needed.sort_by_key(|one| places.get(&(one.part.clone(), one.path.clone())).copied());
     for language in Language::ALL {
         let mut before = None;
         for (at, one) in needed.iter().enumerate() {
@@ -49,6 +55,11 @@ fn pages() {
                     format!("    {}: ", levels.join(", "))
                 }
                 _ => "    ".to_owned(),
+            };
+            let label = if one.is_older {
+                format!("{label}older: ")
+            } else {
+                label
             };
             let said = one.said(language);
             if language == Language::English || said == one.english {

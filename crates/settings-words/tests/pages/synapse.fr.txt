@@ -2,10 +2,12 @@ ane_direct
     Apple Neural Engine
 
 ane_direct.tight_packing
-    Regroupement serré | Tight packing
+    Plusieurs textes courts à la fois | Several short texts at once
+    older: Regroupement serré | Tight packing
 
 cache_max_bytes
-    Taille du cache des modèles | Model cache size
+    Espace pour les modèles téléchargés (octets) | Space for downloaded models (bytes)
+    older: Taille du cache des modèles | Model cache size
 
 certify_observation
     Observations de certification | Certification observations
@@ -17,22 +19,27 @@ inline
     Requêtes directes | Direct requests
 
 inline.byte_budget
-    Budget d’octets en cours | In-flight byte budget
+    RAM pour les requêtes en cours (octets) | RAM for requests in progress (bytes)
+    older: Budget d’octets en cours | In-flight byte budget
 
 inline.deadline_ms
-    Délai maximal par requête (ms) | Request deadline (ms)
+    Délai maximal d’une requête (millisecondes) | Time limit for a request (milliseconds)
+    older: Délai maximal par requête (ms) | Request deadline (ms)
 
 inline.estimated_execution_ms
-    Durée d’exécution estimée (ms) | Estimated run time (ms)
+    Durée d’exécution prévue (millisecondes) | Expected run time (milliseconds)
+    older: Durée d’exécution estimée (ms) | Estimated run time (ms)
 
 inline.max_concurrent_workers
-    Processus de travail simultanés | Concurrent workers
+    Nombre maximal de modèles lancés en même temps | Models running at the same time
+    older: Processus de travail simultanés | Concurrent workers
 
 inline.max_items
     Éléments par requête | Items per request
 
 inline.max_queue_ms
-    Attente maximale dans la file (ms) | Queue wait limit (ms)
+    Attente prévue maximale (millisecondes) | Longest expected wait (milliseconds)
+    older: Attente maximale dans la file (ms) | Queue wait limit (ms)
 
 inline.max_tokens
     Tokens par requête | Tokens per request
@@ -41,28 +48,35 @@ jobs
     Tâches en arrière-plan | Background jobs
 
 jobs.bulk_quantum_tokens
-    Unité de planification par lots | Bulk scheduling quantum
+    Tokens par étape d’une tâche | Tokens per step of a job
+    older: Unité de planification par lots | Bulk scheduling quantum
 
 jobs.execution_ttl_ms
-    Durée d’exécution maximale (ms) | Run time limit (ms)
+    Délai maximal d’une tâche (millisecondes) | Time limit for a job (milliseconds)
+    older: Durée d’exécution maximale (ms) | Run time limit (ms)
 
 jobs.result_page_bytes
-    Taille d’une page de résultats | Result page size
+    Taille d’une page de résultats (octets) | Size of a page of results (bytes)
+    older: Taille d’une page de résultats | Result page size
 
 jobs.result_retention_ttl_ms
-    Conservation des résultats (ms) | Result retention (ms)
+    Durée de conservation des résultats (millisecondes) | Keep results for (milliseconds)
+    older: Conservation des résultats (ms) | Result retention (ms)
 
 log
     Journaux | Logging
 
 log.perf_interval_secs
-    Intervalle du bilan de performances (s) | Performance summary interval (s)
+    Temps entre deux bilans de performances (secondes) | Time between performance summaries (seconds)
+    older: Intervalle du bilan de performances (s) | Performance summary interval (s)
 
 log.worker_forward_lines_per_sec
-    Lignes de journal par seconde et processus | Worker log lines per second
+    Limite de journalisation par processus (lignes par seconde) | Log lines per second from a process
+    older: Lignes de journal par seconde et processus | Worker log lines per second
 
 microllm_max_tokens
-    Limite de tokens générés | Generation token limit
+    Longueur maximale du texte généré (tokens) | Longest generated text (tokens)
+    older: Limite de tokens générés | Generation token limit
 
 preload_models
     Modèles au démarrage | Startup models
@@ -95,7 +109,8 @@ preload_models.[].kernel_revision
     Révision du kernel | Kernel revision
 
 preload_models.[].max_tokens
-    Limite de contexte | Context limit
+    Longueur maximale du texte d’entrée (tokens) | Longest text (tokens)
+    older: Limite de contexte | Context limit
 
 preload_models.[].minimum_cuda_driver_api
     Pilote CUDA minimal | Minimum CUDA driver
@@ -134,7 +149,15 @@ preload_models.[].tokenizer_path
     Chemin du tokenizer | Tokenizer path
 
 preload_models.[].worker_bin
-    Programme du processus de travail | Worker executable
+    Programme qui exécute le modèle | Program that runs the model
+    older: Programme du processus de travail | Worker executable
 
 preload_models.[].worker_runtime_dir
-    Dossier d’exécution du processus | Worker runtime folder
+    Dossier des fichiers temporaires du programme | Folder for the program's temporary files
+    older: Dossier d’exécution du processus | Worker runtime folder
+
+speech
+    Reconnaissance vocale | Speech to text
+
+speech.keep_loaded
+    Garder le modèle de reconnaissance vocale chargé | Keep the speech model loaded

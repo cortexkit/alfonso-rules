@@ -1,2 +1,50 @@
 servers
     Servers
+
+servers.*
+    Server
+
+servers.*.access
+    Access
+
+servers.*.args
+    Arguments
+
+servers.*.cache_tools_list
+    Cache tool list
+
+servers.*.command
+    Program
+
+servers.*.cwd
+    Working folder
+
+servers.*.deadline_ms
+    Time limit for a request (milliseconds)
+    older: Request deadline (ms)
+
+servers.*.disabled
+    Disabled
+
+servers.*.env
+    Environment
+
+servers.*.env.*
+    Variable
+
+servers.*.env.*.credential_ref
+    Vault credential
+
+servers.*.env.*.value
+    Value
+
+servers.*.folders
+    Folders it may write to
+    older: Folders
+
+servers.*.frame_ceiling_bytes
+    Largest reply (bytes)
+
+servers.*.idle_ttl_ms
+    Stop when idle for (milliseconds)
+    older: Idle stop (ms)

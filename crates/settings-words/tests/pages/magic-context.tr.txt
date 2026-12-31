@@ -1,23 +1,30 @@
 caveman_text_compression
-    Metin sıkıştırması | Text compression
+    Eski uzun metinler | Old long texts
+    older: Metin sıkıştırması | Text compression
 
 caveman_text_compression.enabled
-    Metin sıkıştırmasını aç | Enable text compression
+    Eski uzun metinlerin kısaltılması | Shorten old long texts
+    older: Metin sıkıştırmasını aç | Enable text compression
 
 caveman_text_compression.min_chars
-    En az metin uzunluğu | Minimum text length
+    Kısaltma için en kısa metin (karakter) | Shortest text that is shortened (characters)
+    older: En az metin uzunluğu | Minimum text length
 
 clock_note
-    Saat notu aralığı | Clock note interval
+    Fonsolara ve yardımcı ajanlara saat bildirme sıklığı | Tell Fonsos and workers the time every
+    older: Saat notu aralığı | Clock note interval
 
 commit_cluster_trigger
-    Commit gruplarından sonra özet | Summaries after commit clusters
+    Biten işlerden sonra özet | Summaries after finished work
+    older: Commit gruplarından sonra özet | Summaries after commit clusters
 
 commit_cluster_trigger.enabled
-    Commit grubu özetlerini aç | Enable commit cluster summaries
+    İşler bitince özet çıkarılması | Summarize after finished work
+    older: Commit grubu özetlerini aç | Enable commit cluster summaries
 
 commit_cluster_trigger.min_clusters
-    En az commit grubu | Minimum commit clusters
+    Özet için gereken bitmiş iş sayısı | Finished pieces of work before a summary
+    older: En az commit grubu | Minimum commit clusters
 
 dreamer
     Arka plan bakımı | Background maintenance
@@ -31,37 +38,58 @@ dreamer.maintenance_default
     - Yalnızca bakımın açık olduğu projeler | Only projects switched on
 
 dreamer.max_tokens
-    Bakım için token bütçesi | Maintenance token budget
+    Bir gece görevi için sınır (token) | Limit for one nightly task (tokens)
+    older: Bakım için token bütçesi | Maintenance token budget
 
 dreamer.project_settings
     Proje ayarları | Project settings
+
+dreamer.project_settings.*
+    Proje ayarları | Project settings
+
+dreamer.project_settings.*.branches
+    Diğer etkin dallar | Other live branches
+
+dreamer.project_settings.*.maintenance
+    Gece bakımı | Nightly maintenance
+    - Genel ayara uy | Follow the stack setting
+    - Açık | On
+    - Kapalı | Off
 
 dreamer.tasks
     Bakım görevlerinin zamanlaması | Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    Bellek kayıtlarının sınıflandırılması | Memory classification
+    Bellek kayıtlarının öneminin değerlendirilmesi | Rate memories
+    older: Bellek kayıtlarının sınıflandırılması | Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    Bellek sınıflandırmasının zamanlaması | Memory classification schedule
+    Zamanlama: bellek kayıtlarının öneminin değerlendirilmesi | Rate memories: schedule
+    older: Bellek sınıflandırmasının zamanlaması | Memory classification schedule
 
 dreamer.tasks.compress-cues
-    Bellek ipuçlarının sıkıştırılması | Memory cue compression
+    Bellek görseli için kısa notların yazılması | Write short notes for the picture of memories
+    older: Bellek ipuçlarının sıkıştırılması | Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    Bellek ipucu sıkıştırmasının zamanlaması | Memory cue compression schedule
+    Zamanlama: bellek görseli için kısa notların yazılması | Write short notes for the picture of memories: schedule
+    older: Bellek ipucu sıkıştırmasının zamanlaması | Memory cue compression schedule
 
 dreamer.tasks.curate
-    Bellek kayıtlarının ayıklanması | Memory curation
+    Bellek kayıtlarının düzenlenmesi | Tidy up memories
+    older: Bellek kayıtlarının ayıklanması | Memory curation
 
 dreamer.tasks.curate.schedule
-    Bellek ayıklamasının zamanlaması | Memory curation schedule
+    Zamanlama: bellek kayıtlarının düzenlenmesi | Tidy up memories: schedule
+    older: Bellek ayıklamasının zamanlaması | Memory curation schedule
 
 dreamer.tasks.curate-workspace
-    Çalışma alanı belleğinin ayıklanması | Workspace memory curation
+    Çalışma alanındaki bellek kayıtlarının düzenlenmesi | Tidy up workspace memories
+    older: Çalışma alanı belleğinin ayıklanması | Workspace memory curation
 
 dreamer.tasks.curate-workspace.schedule
-    Çalışma alanı belleği ayıklamasının zamanlaması | Workspace memory curation schedule
+    Zamanlama: çalışma alanındaki bellek kayıtlarının düzenlenmesi | Tidy up workspace memories: schedule
+    older: Çalışma alanı belleği ayıklamasının zamanlaması | Workspace memory curation schedule
 
 dreamer.tasks.keeper
     Bellek denetçisi | Memory keeper
@@ -74,50 +102,98 @@ dreamer.tasks.keeper.apply
 dreamer.tasks.keeper.projects
     Bellek denetçisinin projeleri | Memory keeper projects
 
+dreamer.tasks.keeper.projects.kind
+    Proje seçme yöntemi | Project selection mode
+
+dreamer.tasks.keeper.projects.projects
+    Proje kimlikleri | Project IDs
+
 dreamer.tasks.keeper.schedule
-    Bellek denetçisinin zamanlaması | Memory keeper schedule
+    Zamanlama: bellek denetçisi | Memory keeper: schedule
+    older: Bellek denetçisinin zamanlaması | Memory keeper schedule
 
 dreamer.tasks.lift-workspace
-    Kayıtların çalışma alanı belleğine alınması | Workspace memory promotion
+    Bellek kayıtlarının çalışma alanına aktarımı | Share memories with the workspace
+    older: Kayıtların çalışma alanı belleğine alınması | Workspace memory promotion
 
 dreamer.tasks.lift-workspace.schedule
-    Çalışma alanı belleğine almanın zamanlaması | Workspace memory promotion schedule
+    Zamanlama: çalışma alanına bellek kaydı aktarımı (etkisiz) | Share memories with the workspace: schedule
+    older: Çalışma alanı belleğine almanın zamanlaması | Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    Belgelerin bakımı | Documentation maintenance
+    Proje belgeleri için değişiklik önerilmesi | Suggest changes to documents
+    older: Belgelerin bakımı | Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    Belge bakımının zamanlaması | Documentation maintenance schedule
+    Zamanlama: proje belgeleri için değişiklik önerilmesi | Suggest changes to documents: schedule
+    older: Belge bakımının zamanlaması | Documentation maintenance schedule
+
+dreamer.tasks.map-memories
+    Bellek kayıtlarının dosyalarla ilişkilendirilmesi | Link memories to files
+
+dreamer.tasks.map-memories.schedule
+    Zamanlama: bellek kayıtlarının dosyalarla ilişkilendirilmesi | Link memories to files: schedule
 
 dreamer.tasks.reflect-events
-    Yinelenen hataların incelenmesi | Recurring mistake review
+    Düzeltmelerden ders çıkarılması | Learn from corrections
+    older: Yinelenen hataların incelenmesi | Recurring mistake review
 
 dreamer.tasks.reflect-events.schedule
-    Hata incelemesinin zamanlaması | Recurring mistake review schedule
+    Zamanlama: düzeltmelerden ders çıkarılması | Learn from corrections: schedule
+    older: Hata incelemesinin zamanlaması | Recurring mistake review schedule
 
 dreamer.tasks.refresh-primers
-    Sık sorulanların güncellenmesi | Primer refresh
+    Tekrarlanan soruların yanıtlarının güncellenmesi | Update answers to repeated questions
+    older: Sık sorulanların güncellenmesi | Primer refresh
 
 dreamer.tasks.refresh-primers.schedule
-    Sık sorulanları güncelleme zamanı | Primer refresh schedule
+    Zamanlama: tekrarlanan soruların yanıtlarının güncellenmesi | Update answers to repeated questions: schedule
+    older: Sık sorulanları güncelleme zamanı | Primer refresh schedule
 
 dreamer.tasks.review-user-memories
-    Kullanıcı belleğinin incelenmesi | User memory review
+    Kullanıcının çalışma biçimine dair notların incelenmesi | Review what is known about you
+    older: Kullanıcı belleğinin incelenmesi | User memory review
 
 dreamer.tasks.review-user-memories.schedule
-    Kullanıcı belleği incelemesinin zamanlaması | User memory review schedule
+    Zamanlama: kullanıcının çalışma biçimine dair notların incelenmesi | Review what is known about you: schedule
+    older: Kullanıcı belleği incelemesinin zamanlaması | User memory review schedule
+
+dreamer.tasks.verify
+    Bellek kayıtlarının projeyle karşılaştırılması | Check memories against the project
+
+dreamer.tasks.verify.schedule
+    Zamanlama: bellek kayıtlarının projeyle karşılaştırılması | Check memories against the project: schedule
+
+dreamer.tasks.verify-broad
+    Tüm bellek kayıtlarının projeyle karşılaştırılması | Check all memories against the project
+
+dreamer.tasks.verify-broad.schedule
+    Zamanlama: tüm bellek kayıtlarının projeyle karşılaştırılması | Check all memories against the project: schedule
 
 embedding
-    Embedding | Embeddings
+    Anlama göre arama | Search by meaning
+    older: Embedding | Embeddings
 
 embedding.api_key
     Embedding API anahtarı | Embedding API key
+
+embedding.api_key.kind
+    API anahtarının türü | API key mode
+
+embedding.api_key.key
+    Kasadaki kimlik bilgisi | Vault credential
 
 embedding.dimensions
     Embedding boyutu | Embedding dimensions
 
 embedding.document_prefix
     Belge ön eki | Document prefix
+
+embedding.document_prefix.kind
+    Belge ön ekinin türü | Document prefix mode
+
+embedding.document_prefix.text
+    Belge ön ekinin metni | Document prefix text
 
 embedding.endpoint
     Embedding uç noktası | Embedding endpoint
@@ -126,7 +202,8 @@ embedding.input_type
     Belgelerin girdi türü | Document input type
 
 embedding.max_input_tokens
-    En fazla girdi token’ı | Maximum input tokens
+    Bir metnin uzunluk sınırı (token) | Limit for one text (tokens)
+    older: En fazla girdi token’ı | Maximum input tokens
 
 embedding.model
     Embedding modeli | Embedding model
@@ -135,10 +212,11 @@ embedding.module
     Embedding bölümü | Embedding module
 
 embedding.provider
-    Embedding sağlayıcısı | Embedding provider
+    Anlama göre arama için kullanılan hizmet | Search by meaning uses
     - Yerel Yapay Zekâ Motoru | Local AI Engine
     - OpenAI uyumlu hizmet | OpenAI-compatible service
     - Kapalı | Off
+    older: Embedding sağlayıcısı | Embedding provider
 
 embedding.query_input_type
     Aramaların girdi türü | Query input type
@@ -146,23 +224,46 @@ embedding.query_input_type
 embedding.query_instruction
     Arama talimatı | Query instruction
 
+embedding.query_instruction.kind
+    Arama talimatının türü | Query instruction mode
+
+embedding.query_instruction.text
+    Arama talimatının metni | Query instruction text
+
 embedding.truncate
     Kısaltma yöntemi | Truncation mode
 
 execute_threshold_percentage
-    Bağlam küçültme eşiği | Execute threshold
+    Bağlamın küçültüleceği doluluk (%) | Reduce context at (percent)
+    older: Bağlam küçültme eşiği | Execute threshold
+
+execute_threshold_percentage.*
+    Bu modellerde bağlamın küçültüleceği doluluk (%) | Reduce context for these models at (percent)
+    older: Modelin bağlam küçültme eşiği | Model execute threshold
 
 execute_threshold_tokens
-    Bağlam küçültme eşiği (token) | Execute threshold in tokens
+    Bağlamın küçültüleceği boyut (token) | Reduce context at (tokens)
+    older: Bağlam küçültme eşiği (token) | Execute threshold in tokens
+
+execute_threshold_tokens.*
+    Bu modellerde bağlamın küçültüleceği boyut (token) | Reduce context for these models at (tokens)
+    older: Modelin bağlam küçültme eşiği (token) | Model execute threshold in tokens
 
 history_budget_percentage
-    Geçmiş için bütçe | History budget
+    Sohbetin önceki bölümünün özetlerine ayrılan pay | Share for summaries of older history
+    older: Geçmiş için bütçe | History budget
 
 keep_reasoning_tokens
-    Saklanan düşünme token’ları | Kept reasoning tokens
+    Saklanan düşünceler (token) | Reasoning that stays (tokens)
+    older: Saklanan düşünme token’ları | Kept reasoning tokens
+
+keep_reasoning_tokens.*
+    Bu modellerin saklanan düşünceleri (token) | Reasoning that stays for these models (tokens)
+    older: Model başına saklanan düşünme token’ları | Reasoning tokens kept per model
 
 keep_subagents
-    Özetleme sohbetlerini sakla | Keep summary sessions
+    Özetlerin yazıldığı sohbetlerin saklanması | Keep the chats that write summaries
+    older: Özetleme sohbetlerini sakla | Keep summary sessions
 
 language
     Özet dili | Summary language
@@ -365,40 +466,51 @@ memory.auto_promote
     Özetlerden belleğe kaydet | Save memories from summaries
 
 memory.auto_search
-    Otomatik bellek araması | Automatic memory search
+    Bellek ipuçları | Memory hints
+    older: Otomatik bellek araması | Automatic memory search
 
 memory.auto_search.enabled
-    Otomatik aramayı aç | Enable automatic search
+    Mesajlara bellek ipuçlarının eklenmesi | Add memory hints to messages
+    older: Otomatik aramayı aç | Enable automatic search
 
 memory.auto_search.min_prompt_chars
-    En az mesaj uzunluğu | Minimum prompt length
+    İpucu eklenen en kısa mesaj (karakter) | Shortest message with a hint (characters)
+    older: En az mesaj uzunluğu | Minimum prompt length
 
 memory.auto_search.score_threshold
-    Arama puanı eşiği | Search score threshold
+    İpucunun mesajla ilgisi için alt sınır | How well a hint must fit
+    older: Arama puanı eşiği | Search score threshold
 
 memory.enabled
     Belleği aç | Enable memory
 
 memory.git_commit_indexing
-    Commit dizini | Commit indexing
+    Commit geçmişinde arama | Search in commits
+    older: Commit dizini | Commit indexing
 
 memory.git_commit_indexing.enabled
-    Commit dizinini aç | Enable commit indexing
+    Commit geçmişinin aranabilir olması | Make commits searchable
+    older: Commit dizinini aç | Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    Dizinde en fazla commit | Maximum indexed commits
+    Proje başına aranabilir en fazla commit sayısı | Searchable commits per project
+    older: Dizinde en fazla commit | Maximum indexed commits
 
 memory.git_commit_indexing.since_days
-    Dizindeki commit geçmişi | Commit indexing lookback
+    Aranabilir commit geçmişinin süresi (gün) | How far back commits are searchable (days)
+    older: Dizindeki commit geçmişi | Commit indexing lookback
 
 memory.injection_budget_tokens
-    Bağlama eklenen bellek bütçesi | Memory injection budget
+    Sohbette bellek kayıtlarına ayrılan yer (token) | Memories in a chat (tokens)
+    older: Bağlama eklenen bellek bütçesi | Memory injection budget
 
 mural
-    Bellek görseli | Memory mural
+    Bellek görseli | Picture of memories
+    older: Bellek görseli | Memory mural
 
 mural.enabled
-    Bellek görselini kullan | Enable memory mural
+    Modellere ek bellek kayıtlarının görsel olarak sunulması | Show more memories as a picture
+    older: Bellek görselini kullan | Enable memory mural
 
 project_docs
     Proje belgeleri | Project documents
@@ -407,22 +519,32 @@ project_docs.enabled
     Proje belgelerini ekle | Include project documents
 
 prompt_surface
-    Hazır istemler | Prompt presets
+    Modellere Magic Context hakkında verilen bilgi | What models are told about Magic Context
+    older: Hazır istemler | Prompt presets
 
 prompt_surface.default
-    Varsayılan hazır istem | Default prompt preset
+    Modellere verilen varsayılan metin | Wording for every model
+    older: Varsayılan hazır istem | Default prompt preset
 
 prompt_surface.guidance_override_path
-    Yönergenin yerine geçen dosya | Guidance override file
+    Özel yönergenin alındığı dosya | Own guidance from a file
+    older: Yönergenin yerine geçen dosya | Guidance override file
 
 prompt_surface.guidance_override_text
-    Yönergenin yerine geçen metin | Guidance override text
+    Metin olarak yazılan özel yönerge | Own guidance as text
+    older: Yönergenin yerine geçen metin | Guidance override text
 
 prompt_surface.models
-    Modele göre hazır istem | Model prompt presets
+    Belirli modellere verilen metin | Wording for single models
+    older: Modele göre hazır istem | Model prompt presets
+
+prompt_surface.models.*
+    Bu modellere verilen metin | Wording for these models
+    older: Modelin hazır istemi | Model prompt preset
 
 prompt_surface.tool_descriptions
-    Özel araç açıklamaları | Tool description overrides
+    Özel araç açıklamaları | Own tool descriptions
+    older: Özel araç açıklamaları | Tool description overrides
 
 prompt_surface.tool_descriptions.ctx_expand
     ctx_expand açıklaması | ctx_expand description
@@ -443,31 +565,55 @@ prompt_surface.tool_descriptions.ctx_search
     ctx_search açıklaması | ctx_search description
 
 protected_tokens
-    Korunan token’lar | Protected tokens
+    Saklanan en yeni araç sonuçları (token) | Newest tool results that stay (tokens)
+    older: Korunan token’lar | Protected tokens
+
+protected_tokens.kind
+    Miktarın belirlenme şekli | How the amount is set
+    older: Koruma yöntemi | Protection mode
+
+protected_tokens.tokens
+    Saklanan miktar (token) | Amount that stays (tokens)
+    older: Korunan token sayısı | Protected token count
 
 protected_tools
-    Korunan araçlar | Protected tools
+    En yeni sonuçları saklanan araçlar | Tools whose newest results stay
+    older: Korunan araçlar | Protected tools
+
+protected_tools.*
+    Araç başına saklanan sonuçlar | Kept results per tool
 
 rerank
-    Arama sonuçlarının yeniden sıralanması | Search reranking
+    Arama sonuçlarının sırası | Order of search results
+    older: Arama sonuçlarının yeniden sıralanması | Search reranking
 
 rerank.enabled
-    Yeniden sıralamayı aç | Enable search reranking
+    Sonuçların uygunluğa göre sıralanması | Sort results by how well they fit
+    older: Yeniden sıralamayı aç | Enable search reranking
 
 rerank.provider
-    Yeniden sıralama ayarı (eski) | Reranking (older setting)
+    Sonuçların sıralanması (eski ayar) | Sort results (older setting)
+    older: Yeniden sıralama ayarı (eski) | Reranking (older setting)
 
 rerank.timeout_ms
-    Yeniden sıralama için süre sınırı | Reranking timeout
+    Sıralama için süre sınırı (milisaniye) | Time limit for sorting (milliseconds)
+    older: Yeniden sıralama için süre sınırı | Reranking timeout
 
 rerank.top_n
-    Yeniden sıralanacak aday sayısı | Reranking candidate count
+    Sıralanacak sonuç sayısı | Results that are sorted
+    older: Yeniden sıralanacak aday sayısı | Reranking candidate count
 
 rerank_backend
     Yeniden sıralama hizmeti | Reranker backend
 
 rerank_backend.api_key
     Sıralama hizmetinin API anahtarı | Reranker API key
+
+rerank_backend.api_key.kind
+    API anahtarının türü | API key mode
+
+rerank_backend.api_key.key
+    Kasadaki kimlik bilgisi | Vault credential
 
 rerank_backend.endpoint
     Sıralama hizmetinin uç noktası | Reranker endpoint

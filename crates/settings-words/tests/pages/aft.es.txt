@@ -17,7 +17,8 @@ auto_update
     Actualizaciones automáticas | Automatic updates
 
 backup
-    Copias para deshacer | Undo backups
+    Deshacer e historial local | Undo and local history
+    older: Copias para deshacer | Undo backups
 
 backup.enabled
     Historial local | Local history
@@ -59,7 +60,7 @@ bash.env
     Variables de entorno | Environment variables
 
 bash.foreground_wait_window_ms
-    Pasar a segundo plano tras (ms) | Move to background after (milliseconds)
+    Espera antes de pasar a segundo plano (milisegundos) | Move to background after (milliseconds)
 
 bash.host_fallback
     Usar la shell del sistema si hace falta | Fall back to host shell
@@ -68,19 +69,20 @@ bash.linux_scope
     Grupos de comandos en Linux | Linux command scopes
 
 bash.linux_scope_max_runtime_secs
-    Límite del grupo de comandos (segundos) | Command scope time limit (seconds)
+    Límite de tiempo del grupo de comandos (segundos) | Command scope time limit (seconds)
 
 bash.long_running_reminder_enabled
     Recordar los comandos en curso | Running command reminders
 
 bash.long_running_reminder_interval_ms
-    Intervalo de recordatorio (ms) | Reminder interval (milliseconds)
+    Intervalo de recordatorio (milisegundos) | Reminder interval (milliseconds)
 
 bash.match_unreadable_text
     Comandos ilegibles: comprobar su texto | Check unreadable commands by text
 
 bash.memory_limit_mib
-    Límite de memoria por comando (MiB) | Command memory limit (MiB)
+    Límite de RAM por comando (MiB) | RAM limit per command (MiB)
+    older: Límite de memoria por comando (MiB) | Command memory limit (MiB)
 
 bash.powershell_tool
     Herramienta PowerShell de Pi | Pi PowerShell tool
@@ -104,19 +106,22 @@ bash.runon_env
     Variables para ejecuciones remotas | Variables sent to remote runs
 
 bash.subagent_background
-    Auxiliares: comandos en segundo plano | Subagent background commands
+    Comandos en segundo plano para agentes auxiliares | Background commands for workers
+    older: Auxiliares: comandos en segundo plano | Subagent background commands
 
 bash.watch_sync_max_ms
-    Espera máxima de seguimiento (ms) | Maximum watch wait (milliseconds)
+    Espera máxima por un comando en segundo plano (milisegundos) | Longest wait on a background command (milliseconds)
+    older: Espera máxima de seguimiento (ms) | Maximum watch wait (milliseconds)
 
 bash.worker_wait_max_ms
-    Espera máxima de los auxiliares (ms) | Maximum subagent wait (milliseconds)
+    Espera máxima de un agente auxiliar (milisegundos) | Longest wait of a worker (milliseconds)
+    older: Espera máxima de los auxiliares (ms) | Maximum subagent wait (milliseconds)
 
 bridge
     Conexión del complemento | Plugin connection
 
 bridge.request_timeout_ms
-    Límite de tiempo por solicitud (ms) | Request time limit (milliseconds)
+    Límite de tiempo por solicitud (milisegundos) | Request time limit (milliseconds)
 
 checker
     Verificador de tipos por lenguaje | Type checker per language
@@ -174,7 +179,7 @@ formatter
     Formateador por lenguaje | Formatter per language
 
 formatter_timeout_secs
-    Límite del formateador (segundos) | Formatter time limit (seconds)
+    Límite de tiempo del formateador (segundos) | Formatter time limit (seconds)
 
 gh_shim
     Programa gh gestionado | Managed gh program
@@ -201,7 +206,267 @@ github.write
     Publicar y editar comentarios | Post and edit comments
 
 harnesses
-    Ajustes por programa de agentes | Per-agent overrides
+    Ajustes por aplicación | Overrides per app
+    older: Ajustes por programa de agentes | Per-agent overrides
+
+harnesses.*.bash
+    Comandos de shell | Shell commands
+
+harnesses.*.bash.background
+    Permitir comandos en segundo plano | Allow background commands
+
+harnesses.*.bash.changed_files
+    Informar de archivos modificados | Report changed files
+
+harnesses.*.bash.compress
+    Acortar la salida de comandos | Shorten command output
+
+harnesses.*.bash.db_schema_hints
+    Pistas del esquema de base de datos | Database schema hints
+
+harnesses.*.bash.detach_on_user_message
+    Dejar de esperar si llega un mensaje | Stop waiting on new message
+
+harnesses.*.bash.disclaim_privacy
+    Negar permisos de privacidad de macOS | Withhold macOS privacy access
+
+harnesses.*.bash.enabled
+    Permitir comandos de shell | Allow shell commands
+
+harnesses.*.bash.env
+    Variables de entorno | Environment variables
+
+harnesses.*.bash.foreground_wait_window_ms
+    Espera antes de pasar a segundo plano (milisegundos) | Move to background after (milliseconds)
+
+harnesses.*.bash.host_fallback
+    Usar la shell del sistema si hace falta | Fall back to host shell
+
+harnesses.*.bash.linux_scope
+    Grupos de comandos en Linux | Linux command scopes
+
+harnesses.*.bash.linux_scope_max_runtime_secs
+    Límite de tiempo del grupo de comandos (segundos) | Command scope time limit (seconds)
+
+harnesses.*.bash.match_unreadable_text
+    Comandos ilegibles: comprobar su texto | Check unreadable commands by text
+
+harnesses.*.bash.memory_limit_mib
+    Límite de RAM por comando (MiB) | RAM limit per command (MiB)
+    older: Límite de memoria por comando (MiB) | Command memory limit (MiB)
+
+harnesses.*.bash.priority
+    Prioridad de comandos e indexación | Priority of commands and indexing
+
+harnesses.*.bash.rewrite
+    Reescribir comandos comunes | Rewrite common commands
+
+harnesses.*.bash.runon_env
+    Variables para ejecuciones remotas | Variables sent to remote runs
+
+harnesses.*.bash.subagent_background
+    Comandos en segundo plano para agentes auxiliares | Background commands for workers
+    older: Auxiliares: comandos en segundo plano | Subagent background commands
+
+harnesses.*.bash.watch_sync_max_ms
+    Espera máxima por un comando en segundo plano (milisegundos) | Longest wait on a background command (milliseconds)
+    older: Espera máxima de seguimiento (ms) | Maximum watch wait (milliseconds)
+
+harnesses.*.bash.worker_wait_max_ms
+    Espera máxima de un agente auxiliar (milisegundos) | Longest wait of a worker (milliseconds)
+    older: Espera máxima de los auxiliares (ms) | Maximum subagent wait (milliseconds)
+
+harnesses.*.checker
+    Verificador de tipos por lenguaje | Type checker per language
+
+harnesses.*.configure_warnings_delivery
+    Avisos de herramientas que faltan | Missing tool warnings
+    - Aviso emergente | Pop-up notice
+    - Solo en el archivo de registro | Log file only
+    - Mensaje en el chat | Message in the chat
+
+harnesses.*.disabled_tools
+    Herramientas desactivadas | Disabled tools
+
+harnesses.*.edit_mode
+    Modo de edición | Edit style
+    - Buscar y reemplazar | Find and replace
+    - Líneas etiquetadas | Tagged lines
+
+harnesses.*.file_access
+    Acceso a archivos | File access
+
+harnesses.*.file_access.outside_project
+    Acceso fuera del proyecto | Access outside the project
+
+harnesses.*.format_on_edit
+    Dar formato tras cada cambio | Format after edits
+
+harnesses.*.formatter
+    Formateador por lenguaje | Formatter per language
+
+harnesses.*.formatter_timeout_secs
+    Límite de tiempo del formateador (segundos) | Formatter time limit (seconds)
+
+harnesses.*.git
+    Git
+
+harnesses.*.git.co_author
+    Mención de coautoría | Co-author credit
+
+harnesses.*.github
+    GitHub
+
+harnesses.*.github.read
+    Leer issues y pull requests | Read issues and pull requests
+
+harnesses.*.github.write
+    Publicar y editar comentarios | Post and edit comments
+
+harnesses.*.inspect
+    Estado del código | Code health
+
+harnesses.*.inspect.categories
+    Comprobaciones activas | Checks to run
+
+harnesses.*.inspect.categories.complexity
+    Código complejo | Complex code
+
+harnesses.*.inspect.categories.cycles
+    Ciclos de dependencias | Dependency cycles
+
+harnesses.*.inspect.categories.dead_code
+    Código sin usar | Unused code
+
+harnesses.*.inspect.categories.diagnostics
+    Errores y advertencias | Errors and warnings
+
+harnesses.*.inspect.categories.duplicates
+    Código duplicado | Duplicate code
+
+harnesses.*.inspect.categories.todos
+    Comentarios TODO | To-do comments
+
+harnesses.*.inspect.categories.unused_exports
+    Exportaciones sin usar | Unused exports
+
+harnesses.*.inspect.diagnostics_timeout_ms
+    Límite de tiempo para comprobar errores (milisegundos) | Error check time limit (milliseconds)
+
+harnesses.*.inspect.duplicates
+    Opciones de código duplicado | Duplicate code options
+
+harnesses.*.inspect.duplicates.expected_mirrors
+    Copias intencionadas de archivos | Expected mirrored files
+
+harnesses.*.inspect.duplicates.expected_mirrors.[].mirror
+    Patrón de las copias | Mirror pattern
+
+harnesses.*.inspect.duplicates.expected_mirrors.[].source
+    Patrón de los originales | Source pattern
+
+harnesses.*.inspect.enabled
+    Permitir comprobaciones del código | Allow code health checks
+
+harnesses.*.inspect.tier2_pass_timeout_ms
+    Límite de tiempo del análisis profundo (milisegundos) | Deep scan time limit (milliseconds)
+
+harnesses.*.lsp
+    Servidores de lenguaje | Language servers
+
+harnesses.*.lsp.diagnostics_on_edit
+    Esperar errores tras cada cambio | Wait for errors after edits
+
+harnesses.*.pi
+    Pi y OMP | Pi and OMP
+
+harnesses.*.pi.external_access_ask
+    Preguntar antes de salir del proyecto | Ask before outside access
+
+harnesses.*.pi.tool_presentation
+    Lugar de las herramientas en OMP | OMP tool placement
+
+harnesses.*.restrict_to_project_root
+    Limitar los cambios al proyecto | Keep edits inside project
+
+harnesses.*.revision_reads
+    Leer versiones anteriores de archivos | Read past file versions
+
+harnesses.*.sandbox
+    Entorno aislado para comandos | Command sandbox
+
+harnesses.*.sandbox.read_deny
+    Otras rutas bloqueadas | Extra blocked paths
+
+harnesses.*.sandbox.write_allow
+    Otras carpetas donde se puede escribir | Extra writable folders
+
+harnesses.*.sandbox.write_deny
+    Otras carpetas protegidas | Extra protected folders
+
+harnesses.*.search
+    Búsqueda | Search
+
+harnesses.*.search.rerank
+    Reordenación de resultados | Result reranking
+
+harnesses.*.search.rerank.api_key
+    Clave de API de la bóveda | API key credential
+
+harnesses.*.search.rerank.backend
+    Proveedor | Provider
+
+harnesses.*.search.rerank.endpoint
+    Dirección del servidor | Server address
+
+harnesses.*.search.rerank.model
+    Modelo de reordenación | Ranking model
+    older: Modelo | Model
+
+harnesses.*.search.rerank.timeout_ms
+    Límite de tiempo de la reordenación (milisegundos) | Reranking time limit (milliseconds)
+
+harnesses.*.search.rerank.top_n
+    Resultados que se reordenan | Results to rerank
+
+harnesses.*.semantic
+    Búsqueda por significado | Search by meaning
+    older: Búsqueda por significado | Meaning search
+
+harnesses.*.semantic.query_instruction
+    Instrucción de búsqueda | Search instruction
+
+harnesses.*.semantic.query_timeout_ms
+    Límite de tiempo de búsqueda (milisegundos) | Search time limit (milliseconds)
+
+harnesses.*.shell
+    Entorno de shell | Shell environment
+
+harnesses.*.shell.env_provider
+    Cargador del entorno del proyecto | Project environment loader
+
+harnesses.*.shell.env_provider.command
+    Comando del cargador | Loader command
+
+harnesses.*.shell.env_provider.kind
+    Tipo de cargador | Loader type
+
+harnesses.*.shell.env_provider.timeout_ms
+    Límite de tiempo para cargar el entorno del proyecto (milisegundos) | Loader time limit (milliseconds)
+
+harnesses.*.shell.env_provider.watch
+    Archivos que activan la recarga | Reload trigger files
+
+harnesses.*.type_checker_timeout_secs
+    Límite de tiempo del verificador de tipos (segundos) | Type checker time limit (seconds)
+
+harnesses.*.url_fetch_allow_private
+    Obtener páginas de redes privadas | Fetch from private networks
+
+harnesses.*.validate_on_edit
+    Comprobación tras cada cambio | Validation after edits
+    - Solo la sintaxis | Syntax only
+    - Sintaxis y tipos | Syntax and types
 
 idle
     Limpieza por inactividad | Idle cleanup
@@ -231,7 +496,8 @@ indexes.callgraph
     Índice del grafo de llamadas | Call graph index
 
 indexes.semantic
-    Índice de búsqueda por significado | Meaning search index
+    Índice para la búsqueda por significado | Index for search by meaning
+    older: Índice de búsqueda por significado | Meaning search index
 
 indexes.trigram
     Índice de texto | Text index
@@ -264,7 +530,7 @@ inspect.categories.unused_exports
     Exportaciones sin usar | Unused exports
 
 inspect.diagnostics_timeout_ms
-    Límite para comprobar errores (ms) | Error check time limit (milliseconds)
+    Límite de tiempo para comprobar errores (milisegundos) | Error check time limit (milliseconds)
 
 inspect.duplicates
     Opciones de código duplicado | Duplicate code options
@@ -282,7 +548,7 @@ inspect.enabled
     Permitir comprobaciones del código | Allow code health checks
 
 inspect.tier2_pass_timeout_ms
-    Límite del análisis profundo (ms) | Deep scan time limit (milliseconds)
+    Límite de tiempo del análisis profundo (milisegundos) | Deep scan time limit (milliseconds)
 
 lsp
     Servidores de lenguaje | Language servers
@@ -317,16 +583,40 @@ lsp.python
 lsp.servers
     Servidores de lenguaje propios | Custom language servers
 
+lsp.servers.*.args
+    Argumentos | Arguments
+
+lsp.servers.*.binary
+    Comando | Command
+
+lsp.servers.*.disabled
+    Desactivado | Disabled
+
+lsp.servers.*.env
+    Variables de entorno | Environment variables
+
+lsp.servers.*.extensions
+    Extensiones de archivo | File extensions
+
+lsp.servers.*.initialization_options
+    Opciones de inicio | Startup options
+
+lsp.servers.*.root_markers
+    Archivos que marcan la carpeta del proyecto | Files that mark the project folder
+    older: Archivos que marcan la carpeta del proyecto | Project root markers
+
 lsp.versions
     Versiones fijadas | Pinned versions
 
 lsp.worker_rust_analyzers
-    Máximo de rust-analyzer de auxiliares | Maximum worker rust-analyzers
+    Máximo de rust-analyzer para agentes auxiliares | Most rust-analyzers for workers
+    older: Máximo de rust-analyzer de auxiliares | Maximum worker rust-analyzers
 
 memory
-    Perfil de memoria | Memory profile
+    Uso de RAM | RAM use
     - Ahorro | Lean
     - Equilibrado | Balanced
+    older: Perfil de memoria | Memory profile
 
 pi
     Pi y OMP | Pi and OMP
@@ -341,7 +631,8 @@ remote_exec
     Ejecuciones remotas | Remote runs
 
 remote_exec.default_demand
-    Máquina predeterminada | Default runner
+    Servidor de compilación predeterminado | Default build server
+    older: Máquina predeterminada | Default runner
 
 remote_exec.enabled
     Permitir ejecuciones remotas | Allow remote runs
@@ -359,27 +650,32 @@ sandbox.close_cortexkit_data
     Vetar los datos de CortexKit a las herramientas de archivos | Keep file tools out of the CortexKit data folder
 
 sandbox.escape
-    Salida del entorno aislado | Sandbox escape
+    Comandos fuera del entorno aislado | Commands outside the sandbox
     - Permitir | Allow
     - Preguntarme | Ask me
     balanced, careful, locked: Se te pregunta antes de que un comando salga del entorno aislado | A command that leaves the sandbox asks you
     open: Los comandos salen del entorno aislado sin preguntar | Commands leave the sandbox without asking
+    older: Salida del entorno aislado | Sandbox escape
 
 sandbox.profile
     Niveles de aislamiento | Sandbox levels
 
 sandbox.profile.head
-    Aislamiento del agente principal | Main agent sandbox level
+    Nivel del entorno aislado para los Fonsos | Sandbox level for Fonsos
     - Desactivado | Off
     - Proteger solo las credenciales | Credentials only
     - Estándar | Standard
     - Estricto | Strict
-    balanced, careful: Los comandos de los agentes principales no pueden leer contraseñas ni claves | Main agents' commands can't read passwords or keys
-    locked: Los comandos de los agentes principales solo escriben en el proyecto y en otros lugares permitidos | Main agents' commands write only in the project and other allowed locations
-    open: Los comandos de los agentes principales se ejecutan sin entorno aislado | Main agents' commands run without a sandbox
+    balanced, careful: Los comandos de los Fonsos no pueden leer contraseñas ni claves | Fonsos' commands can't read passwords or keys
+    locked: Los comandos de los Fonsos solo escriben en el proyecto y en otros lugares permitidos | Fonsos' commands write only in the project and other allowed locations
+    open: Los comandos de los Fonsos se ejecutan sin entorno aislado | Fonsos' commands run without a sandbox
+    older: Aislamiento del agente principal | Main agent sandbox level
+    balanced, careful: older: Los comandos de los agentes principales no pueden leer contraseñas ni claves | Main agents' commands can't read passwords or keys
+    locked: older: Los comandos de los agentes principales solo escriben en el proyecto y en otros lugares permitidos | Main agents' commands write only in the project and other allowed locations
+    open: older: Los comandos de los agentes principales se ejecutan sin entorno aislado | Main agents' commands run without a sandbox
 
 sandbox.profile.worker
-    Aislamiento de los agentes auxiliares | Worker sandbox level
+    Nivel del entorno aislado para los agentes auxiliares | Sandbox level for workers
     - Desactivado | Off
     - Proteger solo las credenciales | Credentials only
     - Estándar | Standard
@@ -387,17 +683,22 @@ sandbox.profile.worker
     balanced, careful: Los comandos de los agentes auxiliares tampoco pueden tocar los datos de CortexKit ni los archivos de inicio | Workers' commands also can't touch CortexKit's data or start-up files
     locked: Los comandos de los agentes auxiliares solo escriben en el proyecto y en otros lugares permitidos | Workers' commands write only in the project and other allowed locations
     open: Los comandos de los agentes auxiliares no pueden leer contraseñas ni claves | Workers' commands can't read passwords or keys
+    older: Aislamiento de los agentes auxiliares | Worker sandbox level
 
 sandbox.programs
     Programas que preguntan antes de iniciarse | Programs that ask before they start
+
+sandbox.programs.*
+    - Preguntarme | Ask me
+    - Ejecutar dentro del entorno aislado | Run inside the sandbox
 
 sandbox.read_deny
     Otras rutas bloqueadas | Extra blocked paths
 
 sandbox.worker_escape_route
-    Si un auxiliar quiere salir del entorno aislado | Worker requests to run outside the sandbox
+    Si un agente auxiliar quiere salir del entorno aislado | Worker requests to run outside the sandbox
     - Preguntarme | Ask you
-    - Preguntar al Fonso del auxiliar | Ask the worker's Fonso
+    - Preguntar al Fonso del agente auxiliar | Ask the worker's Fonso
 
 sandbox.write_allow
     Otras carpetas donde se puede escribir | Extra writable folders
@@ -425,10 +726,11 @@ search.rerank.endpoint
     Dirección del servidor | Server address
 
 search.rerank.model
-    Modelo | Model
+    Modelo de reordenación | Ranking model
+    older: Modelo | Model
 
 search.rerank.timeout_ms
-    Límite de la reordenación (ms) | Reranking time limit (milliseconds)
+    Límite de tiempo de la reordenación (milisegundos) | Reranking time limit (milliseconds)
 
 search.rerank.top_n
     Resultados que se reordenan | Results to rerank
@@ -443,7 +745,8 @@ secrets.local.enabled
     Preguntar antes de que un comando use tus sesiones | Ask before a Fonso's command uses your sign-ins
 
 semantic
-    Búsqueda por significado | Meaning search
+    Búsqueda por significado | Search by meaning
+    older: Búsqueda por significado | Meaning search
 
 semantic.api_key
     Clave de API de la bóveda | API key credential
@@ -468,16 +771,17 @@ semantic.max_input_tokens
     Entrada máxima (tokens) | Maximum input size (tokens)
 
 semantic.model
-    Modelo | Model
+    Modelo de embeddings | Embedding model
+    older: Modelo | Model
 
 semantic.query_instruction
     Instrucción de búsqueda | Search instruction
 
 semantic.query_timeout_ms
-    Límite de tiempo de búsqueda (ms) | Search time limit (milliseconds)
+    Límite de tiempo de búsqueda (milisegundos) | Search time limit (milliseconds)
 
 semantic.timeout_ms
-    Límite por solicitud de indexación (ms) | Indexing request time limit (milliseconds)
+    Límite de tiempo por solicitud de indexación (milisegundos) | Indexing request time limit (milliseconds)
 
 shell
     Entorno de shell | Shell environment
@@ -495,7 +799,7 @@ shell.env_provider.kind
     - Mi propio comando | Your own command
 
 shell.env_provider.timeout_ms
-    Límite del cargador (ms) | Loader time limit (milliseconds)
+    Límite de tiempo para cargar el entorno del proyecto (milisegundos) | Loader time limit (milliseconds)
 
 shell.env_provider.watch
     Archivos que activan la recarga | Reload trigger files
@@ -505,6 +809,9 @@ storage
 
 storage.cache_dir
     Carpeta de caché | Cache folder
+
+storage.cache_dir.path
+    Carpeta | Folder
 
 subc
     Conexión al servicio en segundo plano | Daemon connection
@@ -516,7 +823,7 @@ subc.connection_file
     Archivo de conexión | Connection file
 
 type_checker_timeout_secs
-    Límite del verificador de tipos (segundos) | Type checker time limit (seconds)
+    Límite de tiempo del verificador de tipos (segundos) | Type checker time limit (seconds)
 
 url_fetch_allow_private
     Obtener páginas de redes privadas | Fetch from private networks

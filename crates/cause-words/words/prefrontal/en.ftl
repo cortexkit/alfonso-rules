@@ -2300,3 +2300,21 @@ fonso_persona_missing = { $computer ->
 
 # The text below the title of `fonso_persona_missing`. A Fonso's page is its page in Alfonso.
 fonso_persona_missing_more = { $fonso } goes on with the instructions and tools that it has. To change something about it, install the persona again from the Catalog, or choose another one on { $fonso }’s page.
+
+# A Fonso's chat after CortexKit went back to an older state, by an undo of an update or a restore: it goes on in its newest chat, waits for it, or that chat can't be found.
+fonso_newest_chat = { $state ->
+        [goes_on] { $fonso } goes on in its newest chat.
+        [not_yet] { $fonso } can’t go on in its newest chat yet.
+        [not_found] { $fonso }’s newest chat can’t be found.
+        [not_known] { $fonso } can’t go on yet.
+       *[newer_gone] { $fonso } stays in its current chat.
+    }
+
+# The text below the title of `fonso_newest_chat`: what happened and what is done next.
+fonso_newest_chat_more = { $state ->
+        [goes_on] After { -cortexkit } went back to an older state, it knew only an older chat of { $fonso }. It has found the newest one, and { $fonso } works there now.
+        [not_yet] After { -cortexkit } went back to an older state, { $fonso } has to change over to its newest chat, and the program that runs that chat doesn’t accept the change yet. Its messages wait, and { -cortexkit } keeps trying.
+        [not_found] After { -cortexkit } went back to an older state, it knows only an older chat of { $fonso }, which has ended. Its messages wait, and { -cortexkit } looks again every hour. If { $fonso } worked on another of your computers, start that computer.
+        [not_known] { -cortexkit } went back to an older state, so it first has to find out which chat of { $fonso } is the newest. The program that knows it doesn’t answer yet. The messages for { $fonso } wait, and { -cortexkit } keeps asking.
+       *[newer_gone] You chose the newer chat, but it isn’t there any more. { $fonso } goes on in its current chat.
+    }

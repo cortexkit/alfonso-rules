@@ -458,9 +458,9 @@ perm_sheet_goes_away_on = Bu yasak şu bilgisayarlarda kalkar: { $computers }.
 
 perm_sheet_not_signed = { WORDS($device, -this-device-first) } imzalayamadığı için hiçbir şey değişmedi. Tekrar deneyin.
 
-perm_sheet_scroll = Onaylamak için aşağı kaydırın
+perm_sheet_scroll = Onaylamak için aşağı kaydır
 
-perm_sheet_scroll_again = Yeniden izin vermek için sona kadar kaydırın
+perm_sheet_scroll_again = Yeniden izin vermek için sona kadar kaydır
 
 perm_sheet_some = { NUMBER($count) } / { NUMBER($total) }
 

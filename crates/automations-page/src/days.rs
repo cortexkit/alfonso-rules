@@ -51,11 +51,6 @@ pub(crate) fn date_of<Zone: TimeZone>(at: Millis, zone: &Zone) -> NaiveDate {
     local(at, zone).map(|at| at.date()).unwrap_or_default()
 }
 
-/// The time of day of a moment.
-pub(crate) fn time_of<Zone: TimeZone>(at: Millis, zone: &Zone) -> NaiveTime {
-    local(at, zone).map(|at| at.time()).unwrap_or_default()
-}
-
 /// Now, and where the person is.
 pub(crate) struct Calendar<'a, Zone> {
     pub(crate) now: Millis,

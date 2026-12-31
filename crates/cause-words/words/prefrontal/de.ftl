@@ -1438,3 +1438,17 @@ fonso_persona_missing = { $computer ->
        *[other] Die Persona von { $fonso } ist auf { $computer } nicht mehr installiert.
     }
 fonso_persona_missing_more = { $fonso } arbeitet mit den bisherigen Anweisungen und Werkzeugen weiter. Um etwas zu ändern, installiere die Persona erneut aus dem Katalog oder wähle auf der Seite von { $fonso } eine andere aus.
+fonso_newest_chat = { $state ->
+        [goes_on] { $fonso } macht im neuesten Chat weiter.
+        [not_yet] { $fonso } kann im neuesten Chat noch nicht weitermachen.
+        [not_found] Der neueste Chat von { $fonso } wurde noch nicht gefunden.
+        [not_known] { $fonso } kann noch nicht weitermachen.
+       *[newer_gone] { $fonso } bleibt im jetzigen Chat.
+    }
+fonso_newest_chat_more = { $state ->
+        [goes_on] Nach dem Zurücksetzen auf einen früheren Stand kannte { -cortexkit } nur einen älteren Chat von { $fonso }. Inzwischen hat { -cortexkit } den neuesten Chat gefunden, und { $fonso } arbeitet dort weiter.
+        [not_yet] { -cortexkit } wurde auf einen früheren Stand zurückgesetzt. { $fonso } muss zurück in den neuesten Chat, doch das Programm, in dem er läuft, kann ihn noch nicht fortsetzen. Nachrichten an { $fonso } bleiben in der Warteschlange. { -cortexkit } versucht es weiter.
+        [not_found] Seit dem Zurücksetzen auf einen früheren Stand kennt { -cortexkit } nur einen älteren, bereits beendeten Chat von { $fonso }. Nachrichten an { $fonso } bleiben in der Warteschlange, und { -cortexkit } sucht jede Stunde erneut. Falls { $fonso } auf einem anderen deiner Computer gearbeitet hat, schalte den Computer ein.
+        [not_known] Nach dem Zurücksetzen auf einen früheren Stand muss { -cortexkit } erst herausfinden, welcher Chat von { $fonso } der neueste ist. Das zuständige Programm antwortet noch nicht. Nachrichten an { $fonso } bleiben in der Warteschlange, und { -cortexkit } fragt weiter nach.
+       *[newer_gone] Du hast den neueren Chat gewählt, aber er ist nicht mehr da. { $fonso } macht im jetzigen Chat weiter.
+    }

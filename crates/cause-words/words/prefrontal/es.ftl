@@ -1447,3 +1447,17 @@ fonso_persona_missing = { $computer ->
        *[other] La «persona» de { $fonso } ya no está instalada en { $computer }.
     }
 fonso_persona_missing_more = { $fonso } sigue trabajando con las instrucciones y herramientas que tiene. Para hacer cambios, vuelve a instalar la «persona» desde el Catálogo o elige otra en la página de { $fonso }.
+fonso_newest_chat = { $state ->
+        [goes_on] { $fonso } sigue en su chat más reciente.
+        [not_yet] { $fonso } todavía no puede seguir en su chat más reciente.
+        [not_found] Aún no se ha encontrado el chat más reciente de { $fonso }.
+        [not_known] { $fonso } todavía no puede seguir.
+       *[newer_gone] { $fonso } se queda en su chat actual.
+    }
+fonso_newest_chat_more = { $state ->
+        [goes_on] Al volver a un estado anterior, { -cortexkit } solo tenía constancia de un chat anterior de { $fonso }. Ya ha encontrado el más reciente y { $fonso } ha retomado el trabajo allí.
+        [not_yet] { -cortexkit } volvió a un estado anterior. { $fonso } tiene que retomar su chat más reciente, pero el programa que lo lleva aún no puede reanudarlo. Los mensajes para { $fonso } quedan pendientes de entrega y { -cortexkit } sigue intentándolo.
+        [not_found] Al volver a un estado anterior, { -cortexkit } solo tiene constancia de un chat anterior de { $fonso } que ya terminó. Los mensajes para { $fonso } quedan pendientes de entrega y { -cortexkit } vuelve a buscar cada hora. Si { $fonso } trabajó en otro de tus equipos, enciéndelo.
+        [not_known] Al volver a un estado anterior, { -cortexkit } tiene que averiguar cuál es el chat más reciente de { $fonso }, pero el programa que puede indicárselo aún no responde. Los mensajes para { $fonso } quedan pendientes de entrega y { -cortexkit } sigue intentando obtener una respuesta.
+       *[newer_gone] Elegiste el chat más reciente, pero ya no está. { $fonso } sigue en su chat actual.
+    }

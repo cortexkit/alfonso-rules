@@ -17,7 +17,8 @@ auto_update
     Automatische Updates | Automatic updates
 
 backup
-    Sicherungen zum Rückgängigmachen | Undo backups
+    Rückgängig machen und lokaler Verlauf | Undo and local history
+    older: Sicherungen zum Rückgängigmachen | Undo backups
 
 backup.enabled
     Lokaler Verlauf | Local history
@@ -59,7 +60,7 @@ bash.env
     Umgebungsvariablen | Environment variables
 
 bash.foreground_wait_window_ms
-    In den Hintergrund nach (ms) | Move to background after (milliseconds)
+    Wartezeit bis zum Wechsel in den Hintergrund (Millisekunden) | Move to background after (milliseconds)
 
 bash.host_fallback
     Ersatzweise die System-Shell nutzen | Fall back to host shell
@@ -74,13 +75,14 @@ bash.long_running_reminder_enabled
     An laufende Befehle erinnern | Running command reminders
 
 bash.long_running_reminder_interval_ms
-    Erinnerungsintervall (ms) | Reminder interval (milliseconds)
+    Erinnerungsintervall (Millisekunden) | Reminder interval (milliseconds)
 
 bash.match_unreadable_text
     Unlesbare Befehle am Text prüfen | Check unreadable commands by text
 
 bash.memory_limit_mib
-    RAM-Limit pro Befehl (MiB) | Command memory limit (MiB)
+    RAM-Limit pro Befehl (MiB) | RAM limit per command (MiB)
+    older: RAM-Limit pro Befehl (MiB) | Command memory limit (MiB)
 
 bash.powershell_tool
     PowerShell-Werkzeug für Pi | Pi PowerShell tool
@@ -104,19 +106,22 @@ bash.runon_env
     Variablen für Remote-Ausführungen | Variables sent to remote runs
 
 bash.subagent_background
-    Hintergrundbefehle von Hilfsagenten | Subagent background commands
+    Hintergrundbefehle für Hilfsagenten | Background commands for workers
+    older: Hintergrundbefehle von Hilfsagenten | Subagent background commands
 
 bash.watch_sync_max_ms
-    Maximale Wartezeit beim Beobachten (ms) | Maximum watch wait (milliseconds)
+    Längste Wartezeit auf einen Hintergrundbefehl (Millisekunden) | Longest wait on a background command (milliseconds)
+    older: Maximale Wartezeit beim Beobachten (ms) | Maximum watch wait (milliseconds)
 
 bash.worker_wait_max_ms
-    Maximale Wartezeit für Hilfsagenten (ms) | Maximum subagent wait (milliseconds)
+    Längste Wartezeit eines Hilfsagenten (Millisekunden) | Longest wait of a worker (milliseconds)
+    older: Maximale Wartezeit für Hilfsagenten (ms) | Maximum subagent wait (milliseconds)
 
 bridge
     Plugin-Verbindung | Plugin connection
 
 bridge.request_timeout_ms
-    Zeitlimit für Anfragen (ms) | Request time limit (milliseconds)
+    Zeitlimit für Anfragen (Millisekunden) | Request time limit (milliseconds)
 
 checker
     Typprüfer je Sprache | Type checker per language
@@ -201,7 +206,267 @@ github.write
     Kommentare schreiben und bearbeiten | Post and edit comments
 
 harnesses
-    Eigene Einstellungen je Agentenprogramm | Per-agent overrides
+    Eigene Einstellungen je App | Overrides per app
+    older: Eigene Einstellungen je Agentenprogramm | Per-agent overrides
+
+harnesses.*.bash
+    Shell-Befehle | Shell commands
+
+harnesses.*.bash.background
+    Befehle im Hintergrund erlauben | Allow background commands
+
+harnesses.*.bash.changed_files
+    Geänderte Dateien melden | Report changed files
+
+harnesses.*.bash.compress
+    Befehlsausgabe kürzen | Shorten command output
+
+harnesses.*.bash.db_schema_hints
+    Hinweise zum Datenbankschema | Database schema hints
+
+harnesses.*.bash.detach_on_user_message
+    Bei neuer Nachricht nicht mehr warten | Stop waiting on new message
+
+harnesses.*.bash.disclaim_privacy
+    macOS-Datenschutzrechte vorenthalten | Withhold macOS privacy access
+
+harnesses.*.bash.enabled
+    Shell-Befehle erlauben | Allow shell commands
+
+harnesses.*.bash.env
+    Umgebungsvariablen | Environment variables
+
+harnesses.*.bash.foreground_wait_window_ms
+    Wartezeit bis zum Wechsel in den Hintergrund (Millisekunden) | Move to background after (milliseconds)
+
+harnesses.*.bash.host_fallback
+    Ersatzweise die System-Shell nutzen | Fall back to host shell
+
+harnesses.*.bash.linux_scope
+    Befehlsgruppen unter Linux | Linux command scopes
+
+harnesses.*.bash.linux_scope_max_runtime_secs
+    Zeitlimit für Befehlsgruppen (Sekunden) | Command scope time limit (seconds)
+
+harnesses.*.bash.match_unreadable_text
+    Unlesbare Befehle am Text prüfen | Check unreadable commands by text
+
+harnesses.*.bash.memory_limit_mib
+    RAM-Limit pro Befehl (MiB) | RAM limit per command (MiB)
+    older: RAM-Limit pro Befehl (MiB) | Command memory limit (MiB)
+
+harnesses.*.bash.priority
+    Priorität von Befehlen und Indizierung | Priority of commands and indexing
+
+harnesses.*.bash.rewrite
+    Gängige Befehle umschreiben | Rewrite common commands
+
+harnesses.*.bash.runon_env
+    Variablen für Remote-Ausführungen | Variables sent to remote runs
+
+harnesses.*.bash.subagent_background
+    Hintergrundbefehle für Hilfsagenten | Background commands for workers
+    older: Hintergrundbefehle von Hilfsagenten | Subagent background commands
+
+harnesses.*.bash.watch_sync_max_ms
+    Längste Wartezeit auf einen Hintergrundbefehl (Millisekunden) | Longest wait on a background command (milliseconds)
+    older: Maximale Wartezeit beim Beobachten (ms) | Maximum watch wait (milliseconds)
+
+harnesses.*.bash.worker_wait_max_ms
+    Längste Wartezeit eines Hilfsagenten (Millisekunden) | Longest wait of a worker (milliseconds)
+    older: Maximale Wartezeit für Hilfsagenten (ms) | Maximum subagent wait (milliseconds)
+
+harnesses.*.checker
+    Typprüfer je Sprache | Type checker per language
+
+harnesses.*.configure_warnings_delivery
+    Warnungen bei fehlenden Werkzeugen | Missing tool warnings
+    - Pop-up-Hinweis | Pop-up notice
+    - Nur in der Protokolldatei | Log file only
+    - Nachricht im Chat | Message in the chat
+
+harnesses.*.disabled_tools
+    Deaktivierte Werkzeuge | Disabled tools
+
+harnesses.*.edit_mode
+    Bearbeitungsweise | Edit style
+    - Suchen und Ersetzen | Find and replace
+    - Zeilen mit Kennung | Tagged lines
+
+harnesses.*.file_access
+    Dateizugriff | File access
+
+harnesses.*.file_access.outside_project
+    Zugriff außerhalb des Projekts | Access outside the project
+
+harnesses.*.format_on_edit
+    Nach Änderungen formatieren | Format after edits
+
+harnesses.*.formatter
+    Formatierer je Sprache | Formatter per language
+
+harnesses.*.formatter_timeout_secs
+    Zeitlimit für Formatierer (Sekunden) | Formatter time limit (seconds)
+
+harnesses.*.git
+    Git
+
+harnesses.*.git.co_author
+    Nennung als Mitautor | Co-author credit
+
+harnesses.*.github
+    GitHub
+
+harnesses.*.github.read
+    Issues und Pull Requests lesen | Read issues and pull requests
+
+harnesses.*.github.write
+    Kommentare schreiben und bearbeiten | Post and edit comments
+
+harnesses.*.inspect
+    Codequalität | Code health
+
+harnesses.*.inspect.categories
+    Auszuführende Prüfungen | Checks to run
+
+harnesses.*.inspect.categories.complexity
+    Komplexer Code | Complex code
+
+harnesses.*.inspect.categories.cycles
+    Abhängigkeitszyklen | Dependency cycles
+
+harnesses.*.inspect.categories.dead_code
+    Ungenutzter Code | Unused code
+
+harnesses.*.inspect.categories.diagnostics
+    Fehler und Warnungen | Errors and warnings
+
+harnesses.*.inspect.categories.duplicates
+    Doppelter Code | Duplicate code
+
+harnesses.*.inspect.categories.todos
+    TODO-Kommentare | To-do comments
+
+harnesses.*.inspect.categories.unused_exports
+    Ungenutzte Exporte | Unused exports
+
+harnesses.*.inspect.diagnostics_timeout_ms
+    Zeitlimit für Fehlerprüfung (Millisekunden) | Error check time limit (milliseconds)
+
+harnesses.*.inspect.duplicates
+    Optionen für doppelten Code | Duplicate code options
+
+harnesses.*.inspect.duplicates.expected_mirrors
+    Gewollte Dateikopien | Expected mirrored files
+
+harnesses.*.inspect.duplicates.expected_mirrors.[].mirror
+    Pfadmuster der Kopien | Mirror pattern
+
+harnesses.*.inspect.duplicates.expected_mirrors.[].source
+    Pfadmuster der Originale | Source pattern
+
+harnesses.*.inspect.enabled
+    Prüfungen der Codequalität erlauben | Allow code health checks
+
+harnesses.*.inspect.tier2_pass_timeout_ms
+    Zeitlimit für die Tiefenprüfung (Millisekunden) | Deep scan time limit (milliseconds)
+
+harnesses.*.lsp
+    Sprachserver | Language servers
+
+harnesses.*.lsp.diagnostics_on_edit
+    Nach Änderungen auf Fehler warten | Wait for errors after edits
+
+harnesses.*.pi
+    Pi und OMP | Pi and OMP
+
+harnesses.*.pi.external_access_ask
+    Vor Zugriff außerhalb des Projekts fragen | Ask before outside access
+
+harnesses.*.pi.tool_presentation
+    Platz der Werkzeuge in OMP | OMP tool placement
+
+harnesses.*.restrict_to_project_root
+    Änderungen nur innerhalb des Projekts | Keep edits inside project
+
+harnesses.*.revision_reads
+    Frühere Dateiversionen lesen | Read past file versions
+
+harnesses.*.sandbox
+    Sandbox für Befehle | Command sandbox
+
+harnesses.*.sandbox.read_deny
+    Zusätzlich gesperrte Pfade | Extra blocked paths
+
+harnesses.*.sandbox.write_allow
+    Zusätzlich beschreibbare Ordner | Extra writable folders
+
+harnesses.*.sandbox.write_deny
+    Zusätzlich geschützte Ordner | Extra protected folders
+
+harnesses.*.search
+    Suche | Search
+
+harnesses.*.search.rerank
+    Neusortierung der Ergebnisse | Result reranking
+
+harnesses.*.search.rerank.api_key
+    API-Schlüssel aus dem Tresor | API key credential
+
+harnesses.*.search.rerank.backend
+    Anbieter | Provider
+
+harnesses.*.search.rerank.endpoint
+    Serveradresse | Server address
+
+harnesses.*.search.rerank.model
+    Modell für die Neusortierung | Ranking model
+    older: Modell | Model
+
+harnesses.*.search.rerank.timeout_ms
+    Zeitlimit für die Neusortierung (Millisekunden) | Reranking time limit (milliseconds)
+
+harnesses.*.search.rerank.top_n
+    Anzahl neu zu sortierender Ergebnisse | Results to rerank
+
+harnesses.*.semantic
+    Suche nach Bedeutung | Search by meaning
+    older: Suche nach Bedeutung | Meaning search
+
+harnesses.*.semantic.query_instruction
+    Suchanweisung | Search instruction
+
+harnesses.*.semantic.query_timeout_ms
+    Zeitlimit für die Suche (Millisekunden) | Search time limit (milliseconds)
+
+harnesses.*.shell
+    Shell-Umgebung | Shell environment
+
+harnesses.*.shell.env_provider
+    Lader für die Projektumgebung | Project environment loader
+
+harnesses.*.shell.env_provider.command
+    Befehl des Laders | Loader command
+
+harnesses.*.shell.env_provider.kind
+    Art des Laders | Loader type
+
+harnesses.*.shell.env_provider.timeout_ms
+    Zeitlimit fürs Laden der Projektumgebung (Millisekunden) | Loader time limit (milliseconds)
+
+harnesses.*.shell.env_provider.watch
+    Dateien, die neues Laden auslösen | Reload trigger files
+
+harnesses.*.type_checker_timeout_secs
+    Zeitlimit für Typprüfer (Sekunden) | Type checker time limit (seconds)
+
+harnesses.*.url_fetch_allow_private
+    Seiten aus privaten Netzwerken abrufen | Fetch from private networks
+
+harnesses.*.validate_on_edit
+    Prüfung nach Änderungen | Validation after edits
+    - Nur Syntax | Syntax only
+    - Syntax und Typen | Syntax and types
 
 idle
     Aufräumen bei Leerlauf | Idle cleanup
@@ -231,7 +496,8 @@ indexes.callgraph
     Index des Aufrufgraphen | Call graph index
 
 indexes.semantic
-    Index für die Suche nach Bedeutung | Meaning search index
+    Index für die Suche nach Bedeutung | Index for search by meaning
+    older: Index für die Suche nach Bedeutung | Meaning search index
 
 indexes.trigram
     Textindex | Text index
@@ -264,7 +530,7 @@ inspect.categories.unused_exports
     Ungenutzte Exporte | Unused exports
 
 inspect.diagnostics_timeout_ms
-    Zeitlimit für Fehlerprüfung (ms) | Error check time limit (milliseconds)
+    Zeitlimit für Fehlerprüfung (Millisekunden) | Error check time limit (milliseconds)
 
 inspect.duplicates
     Optionen für doppelten Code | Duplicate code options
@@ -282,7 +548,7 @@ inspect.enabled
     Prüfungen der Codequalität erlauben | Allow code health checks
 
 inspect.tier2_pass_timeout_ms
-    Zeitlimit für die Tiefenprüfung (ms) | Deep scan time limit (milliseconds)
+    Zeitlimit für die Tiefenprüfung (Millisekunden) | Deep scan time limit (milliseconds)
 
 lsp
     Sprachserver | Language servers
@@ -317,16 +583,40 @@ lsp.python
 lsp.servers
     Eigene Sprachserver | Custom language servers
 
+lsp.servers.*.args
+    Argumente | Arguments
+
+lsp.servers.*.binary
+    Befehl | Command
+
+lsp.servers.*.disabled
+    Deaktiviert | Disabled
+
+lsp.servers.*.env
+    Umgebungsvariablen | Environment variables
+
+lsp.servers.*.extensions
+    Dateiendungen | File extensions
+
+lsp.servers.*.initialization_options
+    Startoptionen | Startup options
+
+lsp.servers.*.root_markers
+    Dateien, die den Projektordner kennzeichnen | Files that mark the project folder
+    older: Dateien, die den Projektordner kennzeichnen | Project root markers
+
 lsp.versions
     Festgelegte Versionen | Pinned versions
 
 lsp.worker_rust_analyzers
-    rust-analyzer für Hilfsagenten (max.) | Maximum worker rust-analyzers
+    Max. rust-analyzer-Prozesse für Hilfsagenten | Most rust-analyzers for workers
+    older: rust-analyzer für Hilfsagenten (max.) | Maximum worker rust-analyzers
 
 memory
-    Speicherprofil | Memory profile
+    RAM-Nutzung | RAM use
     - Sparsam | Lean
     - Ausgewogen | Balanced
+    older: Speicherprofil | Memory profile
 
 pi
     Pi und OMP | Pi and OMP
@@ -341,7 +631,8 @@ remote_exec
     Remote-Ausführungen | Remote runs
 
 remote_exec.default_demand
-    Standardmaschine | Default runner
+    Standard-Build-Server | Default build server
+    older: Standardmaschine | Default runner
 
 remote_exec.enabled
     Remote-Ausführungen erlauben | Allow remote runs
@@ -359,27 +650,32 @@ sandbox.close_cortexkit_data
     Dateiwerkzeuge vom CortexKit-Datenordner fernhalten | Keep file tools out of the CortexKit data folder
 
 sandbox.escape
-    Verlassen der Sandbox | Sandbox escape
+    Befehle außerhalb der Sandbox | Commands outside the sandbox
     - Erlauben | Allow
     - Mich fragen | Ask me
     balanced, careful, locked: Bevor ein Befehl die Sandbox verlässt, wirst du gefragt | A command that leaves the sandbox asks you
     open: Befehle verlassen die Sandbox ohne Nachfrage | Commands leave the sandbox without asking
+    older: Verlassen der Sandbox | Sandbox escape
 
 sandbox.profile
     Sandbox-Stufen | Sandbox levels
 
 sandbox.profile.head
-    Sandbox-Stufe des Hauptagenten | Main agent sandbox level
+    Sandbox-Stufe für Fonsos | Sandbox level for Fonsos
     - Aus | Off
     - Nur Zugangsdaten schützen | Credentials only
     - Standard
     - Streng | Strict
-    balanced, careful: Befehle der Hauptagenten können keine Passwörter oder Schlüssel lesen | Main agents' commands can't read passwords or keys
-    locked: Befehle der Hauptagenten schreiben nur im Projekt und an anderen erlaubten Orten | Main agents' commands write only in the project and other allowed locations
-    open: Befehle der Hauptagenten laufen ohne Sandbox | Main agents' commands run without a sandbox
+    balanced, careful: Befehle der Fonsos können keine Passwörter oder Schlüssel lesen | Fonsos' commands can't read passwords or keys
+    locked: Befehle der Fonsos schreiben nur im Projekt und an anderen erlaubten Orten | Fonsos' commands write only in the project and other allowed locations
+    open: Befehle der Fonsos laufen ohne Sandbox | Fonsos' commands run without a sandbox
+    older: Sandbox-Stufe des Hauptagenten | Main agent sandbox level
+    balanced, careful: older: Befehle der Hauptagenten können keine Passwörter oder Schlüssel lesen | Main agents' commands can't read passwords or keys
+    locked: older: Befehle der Hauptagenten schreiben nur im Projekt und an anderen erlaubten Orten | Main agents' commands write only in the project and other allowed locations
+    open: older: Befehle der Hauptagenten laufen ohne Sandbox | Main agents' commands run without a sandbox
 
 sandbox.profile.worker
-    Sandbox-Stufe der Hilfsagenten | Worker sandbox level
+    Sandbox-Stufe für Hilfsagenten | Sandbox level for workers
     - Aus | Off
     - Nur Zugangsdaten schützen | Credentials only
     - Standard
@@ -387,9 +683,14 @@ sandbox.profile.worker
     balanced, careful: Befehle der Hilfsagenten kommen auch nicht an die Daten von CortexKit und an Startdateien | Workers' commands also can't touch CortexKit's data or start-up files
     locked: Befehle der Hilfsagenten schreiben nur im Projekt und an anderen erlaubten Orten | Workers' commands write only in the project and other allowed locations
     open: Befehle der Hilfsagenten können keine Passwörter oder Schlüssel lesen | Workers' commands can't read passwords or keys
+    older: Sandbox-Stufe der Hilfsagenten | Worker sandbox level
 
 sandbox.programs
     Programme, die vor dem Start fragen | Programs that ask before they start
+
+sandbox.programs.*
+    - Mich fragen | Ask me
+    - In der Sandbox ausführen | Run inside the sandbox
 
 sandbox.read_deny
     Zusätzlich gesperrte Pfade | Extra blocked paths
@@ -425,10 +726,11 @@ search.rerank.endpoint
     Serveradresse | Server address
 
 search.rerank.model
-    Modell | Model
+    Modell für die Neusortierung | Ranking model
+    older: Modell | Model
 
 search.rerank.timeout_ms
-    Zeitlimit für die Neusortierung (ms) | Reranking time limit (milliseconds)
+    Zeitlimit für die Neusortierung (Millisekunden) | Reranking time limit (milliseconds)
 
 search.rerank.top_n
     Anzahl neu zu sortierender Ergebnisse | Results to rerank
@@ -443,7 +745,8 @@ secrets.local.enabled
     Fragen, bevor Fonso-Befehle Anmeldungen nutzen | Ask before a Fonso's command uses your sign-ins
 
 semantic
-    Suche nach Bedeutung | Meaning search
+    Suche nach Bedeutung | Search by meaning
+    older: Suche nach Bedeutung | Meaning search
 
 semantic.api_key
     API-Schlüssel aus dem Tresor | API key credential
@@ -468,16 +771,17 @@ semantic.max_input_tokens
     Maximale Eingabe (Token) | Maximum input size (tokens)
 
 semantic.model
-    Modell | Model
+    Embedding-Modell | Embedding model
+    older: Modell | Model
 
 semantic.query_instruction
     Suchanweisung | Search instruction
 
 semantic.query_timeout_ms
-    Zeitlimit für die Suche (ms) | Search time limit (milliseconds)
+    Zeitlimit für die Suche (Millisekunden) | Search time limit (milliseconds)
 
 semantic.timeout_ms
-    Zeitlimit für die Indizierung (ms) | Indexing request time limit (milliseconds)
+    Zeitlimit je Anfrage zur Indizierung (Millisekunden) | Indexing request time limit (milliseconds)
 
 shell
     Shell-Umgebung | Shell environment
@@ -495,7 +799,7 @@ shell.env_provider.kind
     - Eigener Befehl | Your own command
 
 shell.env_provider.timeout_ms
-    Zeitlimit des Laders (ms) | Loader time limit (milliseconds)
+    Zeitlimit fürs Laden der Projektumgebung (Millisekunden) | Loader time limit (milliseconds)
 
 shell.env_provider.watch
     Dateien, die neues Laden auslösen | Reload trigger files
@@ -505,6 +809,9 @@ storage
 
 storage.cache_dir
     Cache-Ordner | Cache folder
+
+storage.cache_dir.path
+    Ordner | Folder
 
 subc
     Verbindung zum Hintergrunddienst | Daemon connection

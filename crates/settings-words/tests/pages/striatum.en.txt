@@ -2,22 +2,28 @@ accounts
     Default account settings
 
 accounts.floors
-    Minimum quotas by pool
+    Reserve per limit
+    older: Minimum quotas by pool
 
 accounts.floors.[].model
-    Model covered by this minimum
+    Model that this reserve is for
+    older: Model covered by this minimum
 
 accounts.floors.[].pool
-    Quota pool
+    Name of the limit
+    older: Quota pool
 
 accounts.floors.[].remaining_percent
-    Minimum remaining quota (%)
+    Reserve to keep (%)
+    older: Minimum remaining quota (%)
 
 accounts.floors.[].window_minutes
-    Quota window (minutes)
+    Limit resets after (minutes)
+    older: Quota window (minutes)
 
 accounts.hold_when_reset_within
-    Longest time to wait for a quota reset
+    Longest time to wait for a limit's reset
+    older: Longest time to wait for a quota reset
 
 accounts.max_hold
     Maximum wait for an account
@@ -34,20 +40,24 @@ accounts.paid_credits
     Allow paid credits
 
 accounts.soft_quota_remaining_percent
-    Preferred remaining quota (%)
+    Prefer accounts with at least this left (%)
+    older: Preferred remaining quota (%)
 
 accounts.strategy
     Account selection
-    - Keep conversations on their account
-    - Keep conversations, spread new ones
+    - Keep chats on their account
+    - Keep chats, spread new ones
     - Spread every run
     - Fixed order
+    - older: Keep conversations on their account
+    - older: Keep conversations, spread new ones
 
 accounts.unknown_reset_retry
     Retry delay when reset time is unknown (no longer used)
 
 accounts.weekly_reserve_percent
-    Weekly quota kept from new conversations (%)
+    Weekly reserve, not for new chats (%)
+    older: Weekly quota kept from new conversations (%)
 
 catalog
     Model catalog refresh
@@ -61,26 +71,128 @@ concurrency
 concurrency.accounts
     Limits by account
 
+concurrency.accounts.*.limit
+    Maximum simultaneous requests
+
+concurrency.accounts.*.scope
+    How to group requests for the limit
+
 concurrency.enforcement_enabled
     Enforce request limits
 
 concurrency.models
     Limits by model
 
+concurrency.models.*.limit
+    Maximum simultaneous requests
+
 concurrency.plans
     Limits by plan
 
+concurrency.plans.*.limit
+    Maximum simultaneous requests
+
+concurrency.plans.*.scope
+    How to group requests for the limit
+
 concurrency.providers
     Limits by provider
+
+concurrency.providers.*.limit
+    Maximum simultaneous requests
+
+concurrency.providers.*.scope
+    How to group requests for the limit
 
 consecutive_terminal_failure_threshold
     Failures before a route is avoided
 
 consumer_priorities
-    Consumer priorities
+    Which tasks go first
+    older: Consumer priorities
 
 consumers
-    Consumers
+    Tasks
+    older: Consumers
+
+consumers.*.below_bar
+    When no model meets the quality target
+
+consumers.*.context_tokens
+    Minimum context (tokens)
+
+consumers.*.eq
+    Minimum judgment level
+
+consumers.*.iq
+    Minimum reasoning level
+
+consumers.*.ladder
+    Model preference order
+
+consumers.*.max_output_tokens
+    Minimum output capacity (tokens)
+
+consumers.*.mode
+    Model selection method
+
+consumers.*.owner
+    Responsible module
+
+consumers.*.pay_per_token
+    Only use pay-per-token routes
+
+consumers.*.pin
+    Fixed model
+
+consumers.*.pin.model
+    Model to use
+    older: Pinned model
+
+consumers.*.pin.variant
+    Model variant
+
+consumers.*.projects
+    Model preferences by project
+
+consumers.*.projects.*.pin
+    Fixed model
+
+consumers.*.runner
+    Preferred runner
+
+consumers.*.runners
+    Runners for this task
+    older: Runner list override
+
+consumers.*.runners.[].harness
+    App
+    older: Harness
+
+consumers.*.runners.[].module
+    Runner module
+
+consumers.*.runners.[].routes
+    Allowed routes
+
+consumers.*.runners.[].tool_capabilities
+    Available tool capabilities
+
+consumers.*.runners.[].via_vault
+    Require an account credential
+
+consumers.*.service_tier
+    Service speed
+
+consumers.*.service_tiers
+    Service speeds by provider or model
+
+consumers.*.tool_capabilities
+    Required tool capabilities
+
+consumers.*.workload
+    Name of the task group
+    older: Workload name
 
 delegated_providers
     Providers for delegated work
@@ -89,7 +201,8 @@ demand_exponent
     How quickly the reasoning target rises
 
 head_agents
-    Agents allowed to use reserved quota
+    Agents that may use the weekly reserve
+    older: Agents allowed to use reserved quota
 
 min_best_effort_adequacy
     Minimum fit for a fallback model
@@ -98,25 +211,135 @@ model_limits
     Model token limits
 
 model_limits.alfonsos
-    Alfonso overrides
+    Fonso overrides
+    older: Alfonso overrides
+
+model_limits.alfonsos.*
+    Fonso limits
+    older: Alfonso limits
+
+model_limits.alfonsos.*.*
+    Provider or model limit
+
+model_limits.alfonsos.*.*.context_tokens
+    Most context (tokens)
+    older: Context tokens
+
+model_limits.alfonsos.*.*.output_tokens
+    Longest answer (tokens)
+    older: Output tokens
+
+model_limits.alfonsos.*.*.workloads
+    Limits per task
+    older: Workload overrides
+
+model_limits.alfonsos.*.*.workloads.*
+    Limit for this task
+    older: Workload limit
+
+model_limits.alfonsos.*.*.workloads.*.context_tokens
+    Most context (tokens)
+    older: Context tokens
+
+model_limits.alfonsos.*.*.workloads.*.output_tokens
+    Longest answer (tokens)
+    older: Output tokens
+
+model_limits.*
+    Provider or model limit
+
+model_limits.*.context_tokens
+    Most context (tokens)
+    older: Context tokens
+
+model_limits.*.output_tokens
+    Longest answer (tokens)
+    older: Output tokens
+
+model_limits.*.workloads
+    Limits per task
+    older: Workload overrides
+
+model_limits.*.workloads.*
+    Limit for this task
+    older: Workload limit
+
+model_limits.*.workloads.*.context_tokens
+    Most context (tokens)
+    older: Context tokens
+
+model_limits.*.workloads.*.output_tokens
+    Longest answer (tokens)
+    older: Output tokens
 
 models
     Model overrides
 
+models.*.automatic_for
+    Tasks that may choose it automatically
+    older: Consumers that may choose automatically
+
+models.*.cost_per_mtok_out
+    Price per million output tokens (USD)
+
+models.*.elo
+    Reasoning score override
+
+models.*.eq
+    Judgment score override
+
+models.*.not_for
+    Blocked tasks
+    older: Blocked consumers
+
+models.*.only_for
+    Allowed tasks
+    older: Allowed consumers
+
+models.*.output_tokens_per_second
+    Generation speed (tokens per second)
+
+models.*.pin_only
+    Require an explicitly named model
+
+models.*.pin_only_for
+    Tasks that must name a model
+    older: Consumers that must name a model
+
+models.*.service_tier
+    Service speed
+
+models.*.speed_multiplier
+    Speed comparison multiplier
+
+models.*.subscription
+    Treat as a flat-rate subscription
+
+models.*.subscription_multiplier
+    Subscription cost divisor (ignored)
+
+models.*.vision
+    Image support
+
 overqualification
-    Penalty for using stronger models
+    Extra weight against stronger models
+    older: Penalty for using stronger models
 
 overqualification.base
-    Starting penalty
+    Starting weight
+    older: Starting penalty
 
 overqualification.doubling
-    Extra reasoning score to double the penalty
+    Extra reasoning score that doubles the weight
+    older: Extra reasoning score to double the penalty
 
 overqualification.mode
-    Penalty method
+    How the weight counts
+    older: Penalty method
 
 overqualification.threshold
-    Extra reasoning score allowed without penalty
+    Extra reasoning score without extra weight
+    older: Extra reasoning score allowed without penalty
 
 paid_keys
     When to use pay-per-use keys
@@ -137,7 +360,8 @@ panels.audit.extra_by
     Selection of additional models
 
 panels.audit.floor
-    Minimum panel quality score
+    Lowest quality score of a panel's models
+    older: Minimum panel quality score
 
 panels.audit.top_k
     Number of leading models
@@ -155,7 +379,8 @@ panels.design_review.extra_by
     Selection of additional models
 
 panels.design_review.floor
-    Minimum panel quality score
+    Lowest quality score of a panel's models
+    older: Minimum panel quality score
 
 panels.design_review.top_k
     Number of leading models
@@ -173,7 +398,8 @@ panels.diagnose.extra_by
     Selection of additional models
 
 panels.diagnose.floor
-    Minimum panel quality score
+    Lowest quality score of a panel's models
+    older: Minimum panel quality score
 
 panels.diagnose.top_k
     Number of leading models
@@ -191,7 +417,8 @@ panels.evaluate.extra_by
     Selection of additional models
 
 panels.evaluate.floor
-    Minimum panel quality score
+    Lowest quality score of a panel's models
+    older: Minimum panel quality score
 
 panels.evaluate.top_k
     Number of leading models
@@ -209,7 +436,8 @@ panels.explain.extra_by
     Selection of additional models
 
 panels.explain.floor
-    Minimum panel quality score
+    Lowest quality score of a panel's models
+    older: Minimum panel quality score
 
 panels.explain.top_k
     Number of leading models
@@ -227,7 +455,8 @@ panels.lab.extra_by
     Selection of additional models
 
 panels.lab.floor
-    Minimum panel quality score
+    Lowest quality score of a panel's models
+    older: Minimum panel quality score
 
 panels.lab.top_k
     Number of leading models
@@ -245,7 +474,8 @@ panels.spec.extra_by
     Selection of additional models
 
 panels.spec.floor
-    Minimum panel quality score
+    Lowest quality score of a panel's models
+    older: Minimum panel quality score
 
 panels.spec.top_k
     Number of leading models
@@ -254,10 +484,117 @@ personal_models
     Personal model orders
 
 pin_origin_callers
-    Callers allowed to mark user choices
+    Programs that may say a model was chosen by name
+    older: Callers allowed to mark user choices
 
 providers
     Providers
+
+providers.*.accounts
+    Account settings override
+
+providers.*.accounts.floors
+    Reserve per limit
+    older: Minimum quotas by pool
+
+providers.*.accounts.floors.[].model
+    Model that this reserve is for
+    older: Model covered by this minimum
+
+providers.*.accounts.floors.[].pool
+    Name of the limit
+    older: Quota pool
+
+providers.*.accounts.floors.[].remaining_percent
+    Reserve to keep (%)
+    older: Minimum remaining quota (%)
+
+providers.*.accounts.floors.[].window_minutes
+    Limit resets after (minutes)
+    older: Quota window (minutes)
+
+providers.*.accounts.hold_when_reset_within
+    Longest time to wait for a limit's reset
+    older: Longest time to wait for a quota reset
+
+providers.*.accounts.max_hold
+    Maximum wait for an account
+
+providers.*.accounts.metered_fallback
+    Allow pay-per-token fallback
+
+providers.*.accounts.order
+    Preferred account order
+
+providers.*.accounts.ordered
+    Main or fallback accounts first
+    - Main accounts first
+    - Fallback accounts first
+
+providers.*.accounts.paid_credits
+    Allow paid credits
+
+providers.*.accounts.soft_quota_remaining_percent
+    Prefer accounts with at least this left (%)
+    older: Preferred remaining quota (%)
+
+providers.*.accounts.strategy
+    Account selection
+    - Keep chats on their account
+    - Keep chats, spread new ones
+    - Spread every run
+    - Fixed order
+    - older: Keep conversations on their account
+    - older: Keep conversations, spread new ones
+
+providers.*.accounts.unknown_reset_retry
+    Retry delay when reset time is unknown (no longer used)
+
+providers.*.accounts.weekly_reserve_percent
+    Weekly reserve, not for new chats (%)
+    older: Weekly quota kept from new conversations (%)
+
+providers.*.automatic_for
+    Tasks that may choose it automatically
+    older: Consumers that may choose automatically
+
+providers.*.banked_resets
+    When to count saved resets
+    older: When to count saved quota resets
+
+providers.*.keep_free_percent
+    Weekly reserve for your chats (%)
+    older: Weekly quota kept free for agents (%)
+
+providers.*.models
+    Allowed models
+
+providers.*.not_for
+    Blocked tasks
+    older: Blocked consumers
+
+providers.*.only_for
+    Allowed tasks
+    older: Allowed consumers
+
+providers.*.pin_only
+    Require an explicitly named model
+
+providers.*.pin_only_for
+    Tasks that must name a model
+    older: Consumers that must name a model
+
+providers.*.prompt_cache
+    Allow prompt caching
+
+providers.*.service_tier
+    Service speed
+
+providers.*.subscription
+    Treat as a flat-rate subscription
+
+providers.*.subscription_multiplier
+    Subscription cost divisor
 
 purchased_credit_for
     Tasks allowed to spend bought API credit
@@ -266,13 +603,16 @@ quality_at_100
     Quality score for difficulty 100
 
 quota_model_pools
-    Additional model quota pools
+    Limits for certain models
+    older: Additional model quota pools
 
 quota_model_pools.[].model_prefix
-    Model name prefix
+    Beginning of the model name
+    older: Model name prefix
 
 quota_model_pools.[].pool
-    Additional quota pool
+    Name of the extra limit
+    older: Additional quota pool
 
 retention
     Routing history retention
@@ -299,7 +639,8 @@ runners
     Runners routing may use
 
 runners.[].harness
-    Harness
+    App
+    older: Harness
 
 runners.[].module
     Runner module

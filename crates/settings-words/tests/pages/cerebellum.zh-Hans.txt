@@ -18,7 +18,8 @@ browser.browser_exit_observation_deadline_ms
     浏览器退出检查的时限 | Browser exit check time limit
 
 browser.browser_idle_timeout_minutes
-    多久后关闭闲置的浏览器 | Close an unused browser after
+    多久后关闭闲置的浏览器（分钟） | Close an unused browser after (minutes)
+    older: 多久后关闭闲置的浏览器 | Close an unused browser after
 
 browser.browser_idle_timeout_ms
     多久后关闭闲置的浏览器（毫秒） | Close an unused browser after (milliseconds)
@@ -33,9 +34,10 @@ browser.launch_handshake_deadline_ms
     浏览器启动时限 | Browser start time limit
 
 browser.mode
-    Fonso 的浏览器 | Fonso browser
+    为每个 Fonso 提供独立浏览器 | Own browser for each Fonso
     - 自动 | Automatic
     - 关闭 | Off
+    older: Fonso 的浏览器 | Fonso browser
 
 browser.navigation_settle_deadline_ms
     页面加载时限 | Page load time limit
@@ -66,9 +68,10 @@ computer_use.permission_notices
     Mac 请求权限时通知我 | Tell you when your Mac asks for a permission
 
 computer_use.takeover_approval
-    接管鼠标的批准 | Takeover approval
+    Fonso 操控你的鼠标：批准频率 | Approval for using your mouse
     balanced, careful, open: 一次批准允许在一个应用中使用你的鼠标 30 分钟 | One approval allows use of your mouse in an app for 30 minutes
     locked: 每次使用你的鼠标都会询问你 | Each use of your mouse asks you
+    older: 接管鼠标的批准 | Takeover approval
 
 health
     状态检查 | Health checks

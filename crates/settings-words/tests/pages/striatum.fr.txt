@@ -2,22 +2,28 @@ accounts
     Réglages par défaut des comptes | Default account settings
 
 accounts.floors
-    Quota minimal par groupe | Minimum quotas by pool
+    Réserve par limite | Reserve per limit
+    older: Quota minimal par groupe | Minimum quotas by pool
 
 accounts.floors.[].model
-    Modèle concerné par ce minimum | Model covered by this minimum
+    Modèle concerné par cette réserve | Model that this reserve is for
+    older: Modèle concerné par ce minimum | Model covered by this minimum
 
 accounts.floors.[].pool
-    Groupe de quota | Quota pool
+    Nom de la limite | Name of the limit
+    older: Groupe de quota | Quota pool
 
 accounts.floors.[].remaining_percent
-    Quota restant minimal (%) | Minimum remaining quota (%)
+    Réserve à garder (%) | Reserve to keep (%)
+    older: Quota restant minimal (%) | Minimum remaining quota (%)
 
 accounts.floors.[].window_minutes
-    Période du quota (minutes) | Quota window (minutes)
+    Réinitialisation de la limite après (minutes) | Limit resets after (minutes)
+    older: Période du quota (minutes) | Quota window (minutes)
 
 accounts.hold_when_reset_within
-    Attente maximale d’une réinitialisation du quota | Longest time to wait for a quota reset
+    Attente maximale de la réinitialisation d’une limite | Longest time to wait for a limit's reset
+    older: Attente maximale d’une réinitialisation du quota | Longest time to wait for a quota reset
 
 accounts.max_hold
     Attente maximale pour un compte | Maximum wait for an account
@@ -34,26 +40,30 @@ accounts.paid_credits
     Autoriser les crédits payants | Allow paid credits
 
 accounts.soft_quota_remaining_percent
-    Quota restant préféré (%) | Preferred remaining quota (%)
+    Minimum restant pour privilégier un compte (%) | Prefer accounts with at least this left (%)
+    older: Quota restant préféré (%) | Preferred remaining quota (%)
 
 accounts.strategy
     Choix du compte | Account selection
-    - Garder les discussions sur leur compte | Keep conversations on their account
-    - Garder les discussions, répartir les nouvelles | Keep conversations, spread new ones
+    - Garder les discussions sur leur compte | Keep chats on their account
+    - Garder les discussions, répartir les nouvelles | Keep chats, spread new ones
     - Répartir chaque exécution | Spread every run
     - Ordre fixe | Fixed order
+    - older: Garder les discussions sur leur compte | Keep conversations on their account
+    - older: Garder les discussions, répartir les nouvelles | Keep conversations, spread new ones
 
 accounts.unknown_reset_retry
     Attente si la date de réinitialisation est inconnue (plus utilisé) | Retry delay when reset time is unknown (no longer used)
 
 accounts.weekly_reserve_percent
-    Quota hebdo fermé aux nouvelles discussions (%) | Weekly quota kept from new conversations (%)
+    Réserve hebdomadaire, hors nouvelles discussions (%) | Weekly reserve, not for new chats (%)
+    older: Quota hebdo fermé aux nouvelles discussions (%) | Weekly quota kept from new conversations (%)
 
 catalog
     Actualisation du catalogue de modèles | Model catalog refresh
 
 catalog.poll_ms
-    Intervalle d’actualisation (ms) | Refresh interval (milliseconds)
+    Intervalle d’actualisation (millisecondes) | Refresh interval (milliseconds)
 
 concurrency
     Limites de requêtes simultanées | Concurrent request limits
@@ -61,26 +71,128 @@ concurrency
 concurrency.accounts
     Limites par compte | Limits by account
 
+concurrency.accounts.*.limit
+    Nombre maximal de requêtes simultanées | Maximum simultaneous requests
+
+concurrency.accounts.*.scope
+    Regroupement des requêtes pour la limite | How to group requests for the limit
+
 concurrency.enforcement_enabled
     Appliquer les limites de requêtes | Enforce request limits
 
 concurrency.models
     Limites par modèle | Limits by model
 
+concurrency.models.*.limit
+    Nombre maximal de requêtes simultanées | Maximum simultaneous requests
+
 concurrency.plans
     Limites par formule | Limits by plan
 
+concurrency.plans.*.limit
+    Nombre maximal de requêtes simultanées | Maximum simultaneous requests
+
+concurrency.plans.*.scope
+    Regroupement des requêtes pour la limite | How to group requests for the limit
+
 concurrency.providers
     Limites par fournisseur | Limits by provider
+
+concurrency.providers.*.limit
+    Nombre maximal de requêtes simultanées | Maximum simultaneous requests
+
+concurrency.providers.*.scope
+    Regroupement des requêtes pour la limite | How to group requests for the limit
 
 consecutive_terminal_failure_threshold
     Échecs avant d’éviter une route | Failures before a route is avoided
 
 consumer_priorities
-    Priorité des demandes de modèles | Consumer priorities
+    Tâches à traiter en premier | Which tasks go first
+    older: Priorité des demandes de modèles | Consumer priorities
 
 consumers
-    Qui demande des modèles | Consumers
+    Tâches | Tasks
+    older: Qui demande des modèles | Consumers
+
+consumers.*.below_bar
+    Si aucun modèle n’atteint la qualité visée | When no model meets the quality target
+
+consumers.*.context_tokens
+    Contexte minimal (tokens) | Minimum context (tokens)
+
+consumers.*.eq
+    Score minimal de discernement | Minimum judgment level
+
+consumers.*.iq
+    Niveau minimal de raisonnement | Minimum reasoning level
+
+consumers.*.ladder
+    Ordre préféré des modèles | Model preference order
+
+consumers.*.max_output_tokens
+    Capacité de sortie minimale (tokens) | Minimum output capacity (tokens)
+
+consumers.*.mode
+    Méthode de choix du modèle | Model selection method
+
+consumers.*.owner
+    Module responsable | Responsible module
+
+consumers.*.pay_per_token
+    Uniquement les comptes facturés au token | Only use pay-per-token routes
+
+consumers.*.pin
+    Modèle fixe | Fixed model
+
+consumers.*.pin.model
+    Modèle à utiliser | Model to use
+    older: Modèle fixé | Pinned model
+
+consumers.*.pin.variant
+    Variante du modèle | Model variant
+
+consumers.*.projects
+    Préférences de modèles par projet | Model preferences by project
+
+consumers.*.projects.*.pin
+    Modèle fixe | Fixed model
+
+consumers.*.runner
+    Exécuteur préféré | Preferred runner
+
+consumers.*.runners
+    Exécuteurs pour cette tâche | Runners for this task
+    older: Liste d’exécuteurs personnalisée | Runner list override
+
+consumers.*.runners.[].harness
+    Application | App
+    older: Programme d’agents | Harness
+
+consumers.*.runners.[].module
+    Module d’exécution | Runner module
+
+consumers.*.runners.[].routes
+    Routes autorisées | Allowed routes
+
+consumers.*.runners.[].tool_capabilities
+    Capacités d’outils disponibles | Available tool capabilities
+
+consumers.*.runners.[].via_vault
+    Exiger un identifiant de compte | Require an account credential
+
+consumers.*.service_tier
+    Vitesse du service | Service speed
+
+consumers.*.service_tiers
+    Vitesse par fournisseur ou modèle | Service speeds by provider or model
+
+consumers.*.tool_capabilities
+    Capacités d’outils requises | Required tool capabilities
+
+consumers.*.workload
+    Nom du groupe de tâches | Name of the task group
+    older: Nom du groupe de tâches | Workload name
 
 delegated_providers
     Fournisseurs du travail délégué | Providers for delegated work
@@ -89,7 +201,8 @@ demand_exponent
     Vitesse de hausse du raisonnement visé | How quickly the reasoning target rises
 
 head_agents
-    Agents autorisés à utiliser le quota réservé | Agents allowed to use reserved quota
+    Agents autorisés à utiliser la réserve hebdomadaire | Agents that may use the weekly reserve
+    older: Agents autorisés à utiliser le quota réservé | Agents allowed to use reserved quota
 
 min_best_effort_adequacy
     Adéquation minimale d’un modèle de secours | Minimum fit for a fallback model
@@ -98,25 +211,135 @@ model_limits
     Limites de tokens des modèles | Model token limits
 
 model_limits.alfonsos
-    Limites propres à un Alfonso | Alfonso overrides
+    Limites propres à un Fonso | Fonso overrides
+    older: Limites propres à un Alfonso | Alfonso overrides
+
+model_limits.alfonsos.*
+    Limites du Fonso | Fonso limits
+    older: Limites de l’Alfonso | Alfonso limits
+
+model_limits.alfonsos.*.*
+    Limite pour un fournisseur ou un modèle | Provider or model limit
+
+model_limits.alfonsos.*.*.context_tokens
+    Contexte maximal (tokens) | Most context (tokens)
+    older: Tokens de contexte | Context tokens
+
+model_limits.alfonsos.*.*.output_tokens
+    Réponse la plus longue (tokens) | Longest answer (tokens)
+    older: Tokens de sortie | Output tokens
+
+model_limits.alfonsos.*.*.workloads
+    Limites par tâche | Limits per task
+    older: Limites propres à une tâche | Workload overrides
+
+model_limits.alfonsos.*.*.workloads.*
+    Limite pour cette tâche | Limit for this task
+    older: Limite de la tâche | Workload limit
+
+model_limits.alfonsos.*.*.workloads.*.context_tokens
+    Contexte maximal (tokens) | Most context (tokens)
+    older: Tokens de contexte | Context tokens
+
+model_limits.alfonsos.*.*.workloads.*.output_tokens
+    Réponse la plus longue (tokens) | Longest answer (tokens)
+    older: Tokens de sortie | Output tokens
+
+model_limits.*
+    Limite pour un fournisseur ou un modèle | Provider or model limit
+
+model_limits.*.context_tokens
+    Contexte maximal (tokens) | Most context (tokens)
+    older: Tokens de contexte | Context tokens
+
+model_limits.*.output_tokens
+    Réponse la plus longue (tokens) | Longest answer (tokens)
+    older: Tokens de sortie | Output tokens
+
+model_limits.*.workloads
+    Limites par tâche | Limits per task
+    older: Limites propres à une tâche | Workload overrides
+
+model_limits.*.workloads.*
+    Limite pour cette tâche | Limit for this task
+    older: Limite de la tâche | Workload limit
+
+model_limits.*.workloads.*.context_tokens
+    Contexte maximal (tokens) | Most context (tokens)
+    older: Tokens de contexte | Context tokens
+
+model_limits.*.workloads.*.output_tokens
+    Réponse la plus longue (tokens) | Longest answer (tokens)
+    older: Tokens de sortie | Output tokens
 
 models
     Réglages propres à un modèle | Model overrides
 
+models.*.automatic_for
+    Tâches autorisées à le choisir automatiquement | Tasks that may choose it automatically
+    older: Qui peut le choisir automatiquement | Consumers that may choose automatically
+
+models.*.cost_per_mtok_out
+    Prix par million de tokens de sortie (dollars américains) | Price per million output tokens (USD)
+
+models.*.elo
+    Score de raisonnement personnalisé | Reasoning score override
+
+models.*.eq
+    Score de discernement personnalisé | Judgment score override
+
+models.*.not_for
+    Tâches exclues | Blocked tasks
+    older: Qui ne peut pas l’utiliser | Blocked consumers
+
+models.*.only_for
+    Tâches autorisées | Allowed tasks
+    older: Qui peut l’utiliser | Allowed consumers
+
+models.*.output_tokens_per_second
+    Vitesse de génération (tokens par seconde) | Generation speed (tokens per second)
+
+models.*.pin_only
+    Seulement si le modèle est nommé explicitement | Require an explicitly named model
+
+models.*.pin_only_for
+    Tâches qui doivent nommer un modèle | Tasks that must name a model
+    older: Qui doit nommer un modèle | Consumers that must name a model
+
+models.*.service_tier
+    Vitesse du service | Service speed
+
+models.*.speed_multiplier
+    Facteur pour comparer la vitesse | Speed comparison multiplier
+
+models.*.subscription
+    Traiter comme un abonnement à prix fixe | Treat as a flat-rate subscription
+
+models.*.subscription_multiplier
+    Diviseur du coût de l’abonnement (ignoré) | Subscription cost divisor (ignored)
+
+models.*.vision
+    Prise en charge des images | Image support
+
 overqualification
-    Pénalité pour les modèles plus puissants | Penalty for using stronger models
+    Poids supplémentaire pour les modèles trop puissants | Extra weight against stronger models
+    older: Pénalité pour les modèles plus puissants | Penalty for using stronger models
 
 overqualification.base
-    Pénalité de départ | Starting penalty
+    Poids de départ | Starting weight
+    older: Pénalité de départ | Starting penalty
 
 overqualification.doubling
-    Points en plus qui doublent la pénalité | Extra reasoning score to double the penalty
+    Points de raisonnement en plus qui doublent le poids | Extra reasoning score that doubles the weight
+    older: Points en plus qui doublent la pénalité | Extra reasoning score to double the penalty
 
 overqualification.mode
-    Mode de pénalité | Penalty method
+    Application du poids | How the weight counts
+    older: Mode de pénalité | Penalty method
 
 overqualification.threshold
-    Points en plus sans pénalité | Extra reasoning score allowed without penalty
+    Points de raisonnement en plus sans poids supplémentaire | Extra reasoning score without extra weight
+    older: Points en plus sans pénalité | Extra reasoning score allowed without penalty
 
 paid_keys
     Quand utiliser les clés payées à l’usage | When to use pay-per-use keys
@@ -137,7 +360,8 @@ panels.audit.extra_by
     Choix des modèles supplémentaires | Selection of additional models
 
 panels.audit.floor
-    Score de qualité minimal du panel | Minimum panel quality score
+    Score de qualité minimal des modèles d’un panel | Lowest quality score of a panel's models
+    older: Score de qualité minimal du panel | Minimum panel quality score
 
 panels.audit.top_k
     Nombre de modèles de tête | Number of leading models
@@ -155,7 +379,8 @@ panels.design_review.extra_by
     Choix des modèles supplémentaires | Selection of additional models
 
 panels.design_review.floor
-    Score de qualité minimal du panel | Minimum panel quality score
+    Score de qualité minimal des modèles d’un panel | Lowest quality score of a panel's models
+    older: Score de qualité minimal du panel | Minimum panel quality score
 
 panels.design_review.top_k
     Nombre de modèles de tête | Number of leading models
@@ -173,7 +398,8 @@ panels.diagnose.extra_by
     Choix des modèles supplémentaires | Selection of additional models
 
 panels.diagnose.floor
-    Score de qualité minimal du panel | Minimum panel quality score
+    Score de qualité minimal des modèles d’un panel | Lowest quality score of a panel's models
+    older: Score de qualité minimal du panel | Minimum panel quality score
 
 panels.diagnose.top_k
     Nombre de modèles de tête | Number of leading models
@@ -191,7 +417,8 @@ panels.evaluate.extra_by
     Choix des modèles supplémentaires | Selection of additional models
 
 panels.evaluate.floor
-    Score de qualité minimal du panel | Minimum panel quality score
+    Score de qualité minimal des modèles d’un panel | Lowest quality score of a panel's models
+    older: Score de qualité minimal du panel | Minimum panel quality score
 
 panels.evaluate.top_k
     Nombre de modèles de tête | Number of leading models
@@ -209,7 +436,8 @@ panels.explain.extra_by
     Choix des modèles supplémentaires | Selection of additional models
 
 panels.explain.floor
-    Score de qualité minimal du panel | Minimum panel quality score
+    Score de qualité minimal des modèles d’un panel | Lowest quality score of a panel's models
+    older: Score de qualité minimal du panel | Minimum panel quality score
 
 panels.explain.top_k
     Nombre de modèles de tête | Number of leading models
@@ -227,7 +455,8 @@ panels.lab.extra_by
     Choix des modèles supplémentaires | Selection of additional models
 
 panels.lab.floor
-    Score de qualité minimal du panel | Minimum panel quality score
+    Score de qualité minimal des modèles d’un panel | Lowest quality score of a panel's models
+    older: Score de qualité minimal du panel | Minimum panel quality score
 
 panels.lab.top_k
     Nombre de modèles de tête | Number of leading models
@@ -245,7 +474,8 @@ panels.spec.extra_by
     Choix des modèles supplémentaires | Selection of additional models
 
 panels.spec.floor
-    Score de qualité minimal du panel | Minimum panel quality score
+    Score de qualité minimal des modèles d’un panel | Lowest quality score of a panel's models
+    older: Score de qualité minimal du panel | Minimum panel quality score
 
 panels.spec.top_k
     Nombre de modèles de tête | Number of leading models
@@ -254,10 +484,117 @@ personal_models
     Ordres de modèles personnels | Personal model orders
 
 pin_origin_callers
-    Appelants autorisés à signaler vos choix | Callers allowed to mark user choices
+    Programmes autorisés à signaler un choix explicite de modèle | Programs that may say a model was chosen by name
+    older: Appelants autorisés à signaler vos choix | Callers allowed to mark user choices
 
 providers
     Fournisseurs | Providers
+
+providers.*.accounts
+    Réglages propres aux comptes | Account settings override
+
+providers.*.accounts.floors
+    Réserve par limite | Reserve per limit
+    older: Quota minimal par groupe | Minimum quotas by pool
+
+providers.*.accounts.floors.[].model
+    Modèle concerné par cette réserve | Model that this reserve is for
+    older: Modèle concerné par ce minimum | Model covered by this minimum
+
+providers.*.accounts.floors.[].pool
+    Nom de la limite | Name of the limit
+    older: Groupe de quota | Quota pool
+
+providers.*.accounts.floors.[].remaining_percent
+    Réserve à garder (%) | Reserve to keep (%)
+    older: Quota restant minimal (%) | Minimum remaining quota (%)
+
+providers.*.accounts.floors.[].window_minutes
+    Réinitialisation de la limite après (minutes) | Limit resets after (minutes)
+    older: Période du quota (minutes) | Quota window (minutes)
+
+providers.*.accounts.hold_when_reset_within
+    Attente maximale de la réinitialisation d’une limite | Longest time to wait for a limit's reset
+    older: Attente maximale d’une réinitialisation du quota | Longest time to wait for a quota reset
+
+providers.*.accounts.max_hold
+    Attente maximale pour un compte | Maximum wait for an account
+
+providers.*.accounts.metered_fallback
+    Se rabattre sur un compte facturé au token | Allow pay-per-token fallback
+
+providers.*.accounts.order
+    Ordre préféré des comptes | Preferred account order
+
+providers.*.accounts.ordered
+    Comptes principaux ou de secours d’abord | Main or fallback accounts first
+    - Comptes principaux d’abord | Main accounts first
+    - Comptes de secours d’abord | Fallback accounts first
+
+providers.*.accounts.paid_credits
+    Autoriser les crédits payants | Allow paid credits
+
+providers.*.accounts.soft_quota_remaining_percent
+    Minimum restant pour privilégier un compte (%) | Prefer accounts with at least this left (%)
+    older: Quota restant préféré (%) | Preferred remaining quota (%)
+
+providers.*.accounts.strategy
+    Choix du compte | Account selection
+    - Garder les discussions sur leur compte | Keep chats on their account
+    - Garder les discussions, répartir les nouvelles | Keep chats, spread new ones
+    - Répartir chaque exécution | Spread every run
+    - Ordre fixe | Fixed order
+    - older: Garder les discussions sur leur compte | Keep conversations on their account
+    - older: Garder les discussions, répartir les nouvelles | Keep conversations, spread new ones
+
+providers.*.accounts.unknown_reset_retry
+    Attente si la date de réinitialisation est inconnue (plus utilisé) | Retry delay when reset time is unknown (no longer used)
+
+providers.*.accounts.weekly_reserve_percent
+    Réserve hebdomadaire, hors nouvelles discussions (%) | Weekly reserve, not for new chats (%)
+    older: Quota hebdo fermé aux nouvelles discussions (%) | Weekly quota kept from new conversations (%)
+
+providers.*.automatic_for
+    Tâches autorisées à le choisir automatiquement | Tasks that may choose it automatically
+    older: Qui peut le choisir automatiquement | Consumers that may choose automatically
+
+providers.*.banked_resets
+    Quand compter les réinitialisations en réserve | When to count saved resets
+    older: Quand compter les réinitialisations de quota en réserve | When to count saved quota resets
+
+providers.*.keep_free_percent
+    Réserve hebdomadaire pour vos discussions (%) | Weekly reserve for your chats (%)
+    older: Quota hebdo réservé aux agents (%) | Weekly quota kept free for agents (%)
+
+providers.*.models
+    Modèles autorisés | Allowed models
+
+providers.*.not_for
+    Tâches exclues | Blocked tasks
+    older: Qui ne peut pas l’utiliser | Blocked consumers
+
+providers.*.only_for
+    Tâches autorisées | Allowed tasks
+    older: Qui peut l’utiliser | Allowed consumers
+
+providers.*.pin_only
+    Seulement si le modèle est nommé explicitement | Require an explicitly named model
+
+providers.*.pin_only_for
+    Tâches qui doivent nommer un modèle | Tasks that must name a model
+    older: Qui doit nommer un modèle | Consumers that must name a model
+
+providers.*.prompt_cache
+    Autoriser le cache du prompt | Allow prompt caching
+
+providers.*.service_tier
+    Vitesse du service | Service speed
+
+providers.*.subscription
+    Traiter comme un abonnement à prix fixe | Treat as a flat-rate subscription
+
+providers.*.subscription_multiplier
+    Diviseur du coût de l’abonnement | Subscription cost divisor
 
 purchased_credit_for
     Tâches autorisées à dépenser le crédit d’API acheté | Tasks allowed to spend bought API credit
@@ -266,13 +603,16 @@ quality_at_100
     Score de qualité pour la difficulté 100 | Quality score for difficulty 100
 
 quota_model_pools
-    Groupes de quota supplémentaires par modèle | Additional model quota pools
+    Limites pour certains modèles | Limits for certain models
+    older: Groupes de quota supplémentaires par modèle | Additional model quota pools
 
 quota_model_pools.[].model_prefix
-    Préfixe du nom de modèle | Model name prefix
+    Début du nom du modèle | Beginning of the model name
+    older: Préfixe du nom de modèle | Model name prefix
 
 quota_model_pools.[].pool
-    Groupe de quota supplémentaire | Additional quota pool
+    Nom de la limite supplémentaire | Name of the extra limit
+    older: Groupe de quota supplémentaire | Additional quota pool
 
 retention
     Conservation de l’historique de routage | Routing history retention
@@ -299,7 +639,8 @@ runners
     Exécuteurs que le routage peut utiliser | Runners routing may use
 
 runners.[].harness
-    Programme d’agents | Harness
+    Application | App
+    older: Programme d’agents | Harness
 
 runners.[].module
     Module d’exécution | Runner module

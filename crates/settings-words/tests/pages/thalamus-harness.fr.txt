@@ -5,10 +5,12 @@ antigravity.enabled
     Exécuter Antigravity | Run Antigravity
 
 antigravity.fork_tools
-    Outils des questions rapides | Quick-question tools
+    Outils pour les questions rapides | Tools for quick questions
+    older: Outils des questions rapides | Quick-question tools
 
 carry_containment
-    Garder les programmes lors des redémarrages | Keep hosts across restarts
+    Garder les discussions actives pendant une mise à jour | Keep chats running during an update
+    older: Garder les programmes lors des redémarrages | Keep hosts across restarts
 
 claude_code
     Claude Code
@@ -17,40 +19,69 @@ claude_code.enabled
     Exécuter Claude Code | Run Claude Code
 
 claude_code.fork_tools
-    Outils des questions rapides | Quick-question tools
+    Outils pour les questions rapides | Tools for quick questions
+    older: Outils des questions rapides | Quick-question tools
 
 opencode2
     OpenCode 2
 
 opencode2.drain_max_minutes
-    Délai pour finir le travail en cours | Host drain time
+    Attente maximale avant un redémarrage (minutes) | Longest wait before a restart (minutes)
+    older: Délai pour finir le travail en cours | Host drain time
 
 opencode2.enabled
     Exécuter OpenCode 2 | Run OpenCode 2
 
 opencode2.enabled_providers
-    Fournisseurs activés | Enabled providers
+    Fournisseurs d’IA dans OpenCode 2 | AI providers in OpenCode 2
+    older: Fournisseurs activés | Enabled providers
 
 opencode2.env
     Variables d’environnement | Environment variables
 
 opencode2.fork_tools
-    Outils des questions rapides | Quick-question tools
+    Outils pour les questions rapides | Tools for quick questions
+    older: Outils des questions rapides | Quick-question tools
 
 opencode2.worker_server
-    Serveur distinct pour les auxiliaires | Separate server for workers
+    OpenCode 2 distinct pour les agents auxiliaires | Separate OpenCode 2 for workers
+    older: Serveur distinct pour les auxiliaires | Separate server for workers
 
 payer
-    Déclarations de facturation | Session billing declarations
+    Comptage des coûts | Counting costs
+    older: Déclarations de facturation | Session billing declarations
 
 payer.declare
-    Programmes qui déclarent la facturation | Declared billing hosts
+    Programmes dont les coûts sont comptés | Programs whose costs are counted
+    older: Programmes qui déclarent la facturation | Declared billing hosts
+
+personal_apps
+    Vos propres OpenCode et Pi | Your own OpenCode and Pi
+
+personal_apps.*.background_extensions
+    Extensions pour le travail en arrière-plan | Extensions for background work
+
+personal_apps.*.guidance
+    Consignes sur la mémoire | Memory guidance
+
+personal_apps.*.guidance_skip_marks
+    Marques pour ignorer les consignes sur la mémoire | Marks that skip the memory guidance
+
+personal_apps.*.projects
+    Réglages pour certains projets | Settings for single projects
+
+personal_apps.*.projects.*.guidance
+    Consignes sur la mémoire | Memory guidance
+
+personal_apps.*.projects.*.guidance_skip_marks
+    Marques pour ignorer les consignes sur la mémoire | Marks that skip the memory guidance
 
 pi
     Pi
 
 pi.drain_max_minutes
-    Délai pour finir le travail en cours | Host drain time
+    Attente maximale avant un redémarrage (minutes) | Longest wait before a restart (minutes)
+    older: Délai pour finir le travail en cours | Host drain time
 
 pi.enabled
     Exécuter Pi | Run Pi
@@ -59,10 +90,13 @@ pi.env
     Variables d’environnement | Environment variables
 
 pi.fork_tools
-    Outils des questions rapides | Quick-question tools
+    Outils pour les questions rapides | Tools for quick questions
+    older: Outils des questions rapides | Quick-question tools
 
 pi.idle_stop_minutes
-    Arrêt de Pi après inactivité | Pi idle timeout
+    Arrêter un Pi inactif après (minutes) | Stop an idle Pi after (minutes)
+    older: Arrêt de Pi après inactivité | Pi idle timeout
 
 pi.sessions_max
-    Discussions Pi simultanées | Concurrent Pi sessions
+    Nombre maximal de programmes Pi simultanés | Most Pi programs at once
+    older: Discussions Pi simultanées | Concurrent Pi sessions

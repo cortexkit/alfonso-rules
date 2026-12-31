@@ -5,10 +5,11 @@ use crate::{Kind, needed};
 /// "Yorum gönderme" also says "don't send a comment". So a name of a setting ends like that only where nobody can read it as a no.
 #[test]
 fn a_turkish_name_never_reads_like_a_dont() {
-    const HARMLESS: [&str; 4] = [
-        // A search, and the space where data is kept: both are nouns of every day.
+    const HARMLESS: [&str; 5] = [
+        // A search, the space where data is kept, and an app: all are nouns of every day.
         "arama",
         "depolama",
+        "uygulama",
         // "Routing", as in the name of the part itself.
         "yönlendirme",
         // Here the setting really says that commands don't get something.

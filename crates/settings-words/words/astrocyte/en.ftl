@@ -16,6 +16,15 @@ spend_limits = Spend limits
 # Heading for the limits of single Fonsos. They count in place of the default ones.
 spend_limits--alfonso = Fonso overrides
 
+# Heading for the limits of one Fonso: one for a day and one for a month.
+spend_limits--alfonso--any = Limits by period
+
+# The most that one Fonso may spend in a day, in US dollars.
+spend_limits--alfonso--any--day_usd = Daily limit
+
+# The most that one Fonso may spend in a month, in US dollars.
+spend_limits--alfonso--any--month_usd = Monthly limit
+
 # Heading for the limits that every Fonso has if it has none of its own.
 spend_limits--alfonso_default = Default Fonso limits
 
@@ -49,8 +58,26 @@ spend_limits--overall--month_usd = Monthly limit
 # Heading for the limits of single projects.
 spend_limits--project = Project limits
 
+# Heading for the limits of one project: one for a day and one for a month.
+spend_limits--project--any = Limits by period
+
+# The most that one project may spend in a day, in US dollars.
+spend_limits--project--any--day_usd = Daily limit
+
+# The most that one project may spend in a month, in US dollars.
+spend_limits--project--any--month_usd = Monthly limit
+
 # Heading for the limits of single sign-ins at a provider, such as one Claude account.
 spend_limits--sign_in = Sign-in limits
+
+# Heading for the limits of one sign-in: one for a day and one for a month.
+spend_limits--sign_in--any = Limits by period
+
+# The most that one sign-in may spend in a day, in US dollars.
+spend_limits--sign_in--any--day_usd = Daily limit
+
+# The most that one sign-in may spend in a month, in US dollars.
+spend_limits--sign_in--any--month_usd = Monthly limit
 
 # Use this IANA time zone for daily and monthly resets. Leave it unset to use this computer’s time zone.
 spend_limits--time_zone = Spend limit time zone

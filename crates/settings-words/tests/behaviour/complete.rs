@@ -6,7 +6,7 @@ use std::{
 
 use sentences::Language;
 
-use crate::{Kind, PUBLISHED, needed, published};
+use crate::{Kind, PUBLISHED, needed, published, repeats};
 
 #[test]
 fn every_published_text_is_there_in_every_language() {
@@ -44,6 +44,37 @@ fn every_file_has_the_same_sentences() {
     }
 }
 
+/// An older name goes away one day. Whoever cleans up knows from its note when that is.
+#[test]
+fn every_older_sentence_says_until_when_it_stays() {
+    let words = Path::new(env!("CARGO_MANIFEST_DIR")).join("words");
+    let parts: BTreeSet<String> = needed().into_iter().map(|one| one.part).collect();
+    let mut count = 0;
+    for part in parts {
+        let file = fs::read_to_string(words.join(&part).join("en.ftl")).unwrap();
+        let mut above = "";
+        for line in file.lines() {
+            if line.contains("---older") && line.contains(" = ") {
+                let is_said = above.starts_with("# ") && above.contains(" when nobody has ");
+                assert!(
+                    is_said,
+                    "{part}: `{line}` has no note that says when to remove it"
+                );
+                count += 1;
+            }
+            above = line;
+        }
+    }
+    let all = needed();
+    let older = all
+        .iter()
+        .filter(|one| one.is_older && repeats(one, &all).is_none());
+    let texts: BTreeSet<_> = older
+        .map(|one| (&one.part, one.kind, &one.path, &one.english))
+        .collect();
+    assert_eq!(count, texts.len());
+}
+
 /// Two choices that sound the same would let somebody take one and think of the other.
 #[test]
 fn no_two_choices_of_a_setting_sound_the_same() {
@@ -52,7 +83,10 @@ fn no_two_choices_of_a_setting_sound_the_same() {
         for one in needed().iter().filter(|one| one.kind == Kind::Choice) {
             let said = one.said(language).to_lowercase();
             let key = (one.part.clone(), one.path.clone(), said);
-            if let Some(other) = seen.insert(key, one.of.clone()) {
+            // The older and the newest label of one choice may well sound the same.
+            if let Some(other) = seen.insert(key, one.of.clone())
+                && other != one.of
+            {
                 panic!("{language:?}: {one:?} sounds like {other}");
             }
         }

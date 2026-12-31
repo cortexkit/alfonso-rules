@@ -13,6 +13,15 @@ spend_limits
 spend_limits.alfonso
     Eigene Limits einzelner Fonsos | Fonso overrides
 
+spend_limits.alfonso.*
+    Limits je Zeitraum | Limits by period
+
+spend_limits.alfonso.*.day_usd
+    Tageslimit (US-Dollar) | Daily limit
+
+spend_limits.alfonso.*.month_usd
+    Monatslimit (US-Dollar) | Monthly limit
+
 spend_limits.alfonso_default
     Standardlimits für Fonsos | Default Fonso limits
 
@@ -42,8 +51,26 @@ spend_limits.overall.month_usd
 spend_limits.project
     Projektlimits | Project limits
 
+spend_limits.project.*
+    Limits je Zeitraum | Limits by period
+
+spend_limits.project.*.day_usd
+    Tageslimit (US-Dollar) | Daily limit
+
+spend_limits.project.*.month_usd
+    Monatslimit (US-Dollar) | Monthly limit
+
 spend_limits.sign_in
     Limits je Anmeldung | Sign-in limits
+
+spend_limits.sign_in.*
+    Limits je Zeitraum | Limits by period
+
+spend_limits.sign_in.*.day_usd
+    Tageslimit (US-Dollar) | Daily limit
+
+spend_limits.sign_in.*.month_usd
+    Monatslimit (US-Dollar) | Monthly limit
 
 spend_limits.time_zone
     Zeitzone der Ausgabenlimits | Spend limit time zone

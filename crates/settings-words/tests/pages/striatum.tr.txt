@@ -2,22 +2,28 @@ accounts
     Varsayılan hesap ayarları | Default account settings
 
 accounts.floors
-    Her kotada kalacak en az pay | Minimum quotas by pool
+    Sınır başına ayrılan pay | Reserve per limit
+    older: Her kotada kalacak en az pay | Minimum quotas by pool
 
 accounts.floors.[].model
-    Bu alt sınırın geçerli olduğu model | Model covered by this minimum
+    Ayrılan payın geçerli olduğu model | Model that this reserve is for
+    older: Bu alt sınırın geçerli olduğu model | Model covered by this minimum
 
 accounts.floors.[].pool
-    Kota havuzu | Quota pool
+    Sınırın adı | Name of the limit
+    older: Kota havuzu | Quota pool
 
 accounts.floors.[].remaining_percent
-    En az kalan kota (%) | Minimum remaining quota (%)
+    Ayrılan pay (%) | Reserve to keep (%)
+    older: En az kalan kota (%) | Minimum remaining quota (%)
 
 accounts.floors.[].window_minutes
-    Kota dönemi (dakika) | Quota window (minutes)
+    Sınırın yenilenme süresi (dakika) | Limit resets after (minutes)
+    older: Kota dönemi (dakika) | Quota window (minutes)
 
 accounts.hold_when_reset_within
-    Kota sıfırlanana dek en uzun bekleme süresi | Longest time to wait for a quota reset
+    Bir sınırın sıfırlanması için en uzun bekleme süresi | Longest time to wait for a limit's reset
+    older: Kota sıfırlanana dek en uzun bekleme süresi | Longest time to wait for a quota reset
 
 accounts.max_hold
     Bir hesap için en uzun bekleme süresi | Maximum wait for an account
@@ -34,26 +40,30 @@ accounts.paid_credits
     Ücretli kredilere izin ver | Allow paid credits
 
 accounts.soft_quota_remaining_percent
-    Tercih edilen kalan kota (%) | Preferred remaining quota (%)
+    Hesap tercihinde asgari kalan pay (%) | Prefer accounts with at least this left (%)
+    older: Tercih edilen kalan kota (%) | Preferred remaining quota (%)
 
 accounts.strategy
     Hesap seçimi | Account selection
-    - Sohbetler kendi hesabında kalsın | Keep conversations on their account
-    - Sohbetler kalsın, yeniler dağıtılsın | Keep conversations, spread new ones
+    - Sohbetler kendi hesabında kalsın | Keep chats on their account
+    - Sohbetler kalsın, yeniler dağıtılsın | Keep chats, spread new ones
     - Her çalışmayı dağıt | Spread every run
     - Sabit sıra | Fixed order
+    - older: Sohbetler kendi hesabında kalsın | Keep conversations on their account
+    - older: Sohbetler kalsın, yeniler dağıtılsın | Keep conversations, spread new ones
 
 accounts.unknown_reset_retry
     Sıfırlanma zamanı bilinmiyorsa bekleme süresi (artık kullanılmıyor) | Retry delay when reset time is unknown (no longer used)
 
 accounts.weekly_reserve_percent
-    Yeni sohbetlere kapalı haftalık kota (%) | Weekly quota kept from new conversations (%)
+    Haftalık sınırdan ayrılan pay, yeni sohbetler hariç (%) | Weekly reserve, not for new chats (%)
+    older: Yeni sohbetlere kapalı haftalık kota (%) | Weekly quota kept from new conversations (%)
 
 catalog
     Model kataloğunun yenilenmesi | Model catalog refresh
 
 catalog.poll_ms
-    Yenileme aralığı (ms) | Refresh interval (milliseconds)
+    Yenileme aralığı (milisaniye) | Refresh interval (milliseconds)
 
 concurrency
     Eşzamanlı istek sınırları | Concurrent request limits
@@ -61,26 +71,128 @@ concurrency
 concurrency.accounts
     Hesap başına sınırlar | Limits by account
 
+concurrency.accounts.*.limit
+    En fazla eşzamanlı istek sayısı | Maximum simultaneous requests
+
+concurrency.accounts.*.scope
+    Sınır için isteklerin sayılma şekli | How to group requests for the limit
+
 concurrency.enforcement_enabled
     İstek sınırlarını uygula | Enforce request limits
 
 concurrency.models
     Model başına sınırlar | Limits by model
 
+concurrency.models.*.limit
+    En fazla eşzamanlı istek sayısı | Maximum simultaneous requests
+
 concurrency.plans
     Abonelik başına sınırlar | Limits by plan
 
+concurrency.plans.*.limit
+    En fazla eşzamanlı istek sayısı | Maximum simultaneous requests
+
+concurrency.plans.*.scope
+    Sınır için isteklerin sayılma şekli | How to group requests for the limit
+
 concurrency.providers
     Sağlayıcı başına sınırlar | Limits by provider
+
+concurrency.providers.*.limit
+    En fazla eşzamanlı istek sayısı | Maximum simultaneous requests
+
+concurrency.providers.*.scope
+    Sınır için isteklerin sayılma şekli | How to group requests for the limit
 
 consecutive_terminal_failure_threshold
     Bir yoldan kaçınmadan önceki hata sayısı | Failures before a route is avoided
 
 consumer_priorities
-    İstek yapanların öncelikleri | Consumer priorities
+    Görevlerin öncelik sırası | Which tasks go first
+    older: İstek yapanların öncelikleri | Consumer priorities
 
 consumers
-    İstek yapanlar | Consumers
+    Görevler | Tasks
+    older: İstek yapanlar | Consumers
+
+consumers.*.below_bar
+    Kalite hedefi tutmazsa izlenecek yol | When no model meets the quality target
+
+consumers.*.context_tokens
+    En küçük bağlam boyutu (token) | Minimum context (tokens)
+
+consumers.*.eq
+    En düşük karar verme puanı | Minimum judgment level
+
+consumers.*.iq
+    En düşük akıl yürütme düzeyi | Minimum reasoning level
+
+consumers.*.ladder
+    Tercih edilen model sırası | Model preference order
+
+consumers.*.max_output_tokens
+    En az çıktı kapasitesi (token) | Minimum output capacity (tokens)
+
+consumers.*.mode
+    Model seçme yöntemi | Model selection method
+
+consumers.*.owner
+    Sorumlu bölüm | Responsible module
+
+consumers.*.pay_per_token
+    Yalnızca token başına ücretli hesaplar | Only use pay-per-token routes
+
+consumers.*.pin
+    Sabit model | Fixed model
+
+consumers.*.pin.model
+    Kullanılacak model | Model to use
+    older: Sabitlenen model | Pinned model
+
+consumers.*.pin.variant
+    Model çeşidi | Model variant
+
+consumers.*.projects
+    Projeye göre model tercihleri | Model preferences by project
+
+consumers.*.projects.*.pin
+    Sabit model | Fixed model
+
+consumers.*.runner
+    Tercih edilen çalıştırıcı | Preferred runner
+
+consumers.*.runners
+    Bu görevin çalıştırıcıları | Runners for this task
+    older: Özel çalıştırıcı listesi | Runner list override
+
+consumers.*.runners.[].harness
+    Uygulama | App
+    older: Ajan programı | Harness
+
+consumers.*.runners.[].module
+    Modeli çalıştıran bölüm | Runner module
+
+consumers.*.runners.[].routes
+    İzin verilen yollar | Allowed routes
+
+consumers.*.runners.[].tool_capabilities
+    Sunulan araç yetenekleri | Available tool capabilities
+
+consumers.*.runners.[].via_vault
+    Hesap kimlik bilgisi zorunlu olsun | Require an account credential
+
+consumers.*.service_tier
+    Hizmet hızı | Service speed
+
+consumers.*.service_tiers
+    Sağlayıcı veya modele göre hizmet hızı | Service speeds by provider or model
+
+consumers.*.tool_capabilities
+    Gereken araç yetenekleri | Required tool capabilities
+
+consumers.*.workload
+    Görev grubunun adı | Name of the task group
+    older: Görev grubunun adı | Workload name
 
 delegated_providers
     Devredilen işler için sağlayıcılar | Providers for delegated work
@@ -89,7 +201,8 @@ demand_exponent
     Akıl yürütme hedefinin yükselme hızı | How quickly the reasoning target rises
 
 head_agents
-    Ayrılmış kotayı kullanabilen ajanlar | Agents allowed to use reserved quota
+    Haftalık ayrılan payı kullanabilen ajanlar | Agents that may use the weekly reserve
+    older: Ayrılmış kotayı kullanabilen ajanlar | Agents allowed to use reserved quota
 
 min_best_effort_adequacy
     Yedek model için en az uygunluk | Minimum fit for a fallback model
@@ -98,25 +211,135 @@ model_limits
     Modellerin token sınırları | Model token limits
 
 model_limits.alfonsos
-    Alfonso başına özel sınırlar | Alfonso overrides
+    Fonsoya özel sınırlar | Fonso overrides
+    older: Alfonso başına özel sınırlar | Alfonso overrides
+
+model_limits.alfonsos.*
+    Fonsonun sınırları | Fonso limits
+    older: Alfonsonun sınırları | Alfonso limits
+
+model_limits.alfonsos.*.*
+    Sağlayıcı veya model sınırı | Provider or model limit
+
+model_limits.alfonsos.*.*.context_tokens
+    En büyük bağlam (token) | Most context (tokens)
+    older: Bağlam token’ları | Context tokens
+
+model_limits.alfonsos.*.*.output_tokens
+    En uzun yanıt (token) | Longest answer (tokens)
+    older: Çıktı token’ları | Output tokens
+
+model_limits.alfonsos.*.*.workloads
+    Görev başına sınırlar | Limits per task
+    older: Göreve özel sınırlar | Workload overrides
+
+model_limits.alfonsos.*.*.workloads.*
+    Bu görevin sınırı | Limit for this task
+    older: Görevin sınırı | Workload limit
+
+model_limits.alfonsos.*.*.workloads.*.context_tokens
+    En büyük bağlam (token) | Most context (tokens)
+    older: Bağlam token’ları | Context tokens
+
+model_limits.alfonsos.*.*.workloads.*.output_tokens
+    En uzun yanıt (token) | Longest answer (tokens)
+    older: Çıktı token’ları | Output tokens
+
+model_limits.*
+    Sağlayıcı veya model sınırı | Provider or model limit
+
+model_limits.*.context_tokens
+    En büyük bağlam (token) | Most context (tokens)
+    older: Bağlam token’ları | Context tokens
+
+model_limits.*.output_tokens
+    En uzun yanıt (token) | Longest answer (tokens)
+    older: Çıktı token’ları | Output tokens
+
+model_limits.*.workloads
+    Görev başına sınırlar | Limits per task
+    older: Göreve özel sınırlar | Workload overrides
+
+model_limits.*.workloads.*
+    Bu görevin sınırı | Limit for this task
+    older: Görevin sınırı | Workload limit
+
+model_limits.*.workloads.*.context_tokens
+    En büyük bağlam (token) | Most context (tokens)
+    older: Bağlam token’ları | Context tokens
+
+model_limits.*.workloads.*.output_tokens
+    En uzun yanıt (token) | Longest answer (tokens)
+    older: Çıktı token’ları | Output tokens
 
 models
     Modele özel ayarlar | Model overrides
 
+models.*.automatic_for
+    Otomatik seçebilen görevler | Tasks that may choose it automatically
+    older: Otomatik seçebilenler | Consumers that may choose automatically
+
+models.*.cost_per_mtok_out
+    Bir milyon çıktı token’ının fiyatı (ABD doları) | Price per million output tokens (USD)
+
+models.*.elo
+    Özel akıl yürütme puanı | Reasoning score override
+
+models.*.eq
+    Özel karar verme puanı | Judgment score override
+
+models.*.not_for
+    Hariç tutulan görevler | Blocked tasks
+    older: Kullanamayanlar | Blocked consumers
+
+models.*.only_for
+    İzin verilen görevler | Allowed tasks
+    older: Kullanabilenler | Allowed consumers
+
+models.*.output_tokens_per_second
+    Yazma hızı (saniye başına token) | Generation speed (tokens per second)
+
+models.*.pin_only
+    Modeli adıyla belirtme zorunluluğu | Require an explicitly named model
+
+models.*.pin_only_for
+    Model belirtmesi gereken görevler | Tasks that must name a model
+    older: Model belirtmesi gerekenler | Consumers that must name a model
+
+models.*.service_tier
+    Hizmet hızı | Service speed
+
+models.*.speed_multiplier
+    Hız karşılaştırma çarpanı | Speed comparison multiplier
+
+models.*.subscription
+    Sabit ücretli abonelik sayılması | Treat as a flat-rate subscription
+
+models.*.subscription_multiplier
+    Abonelik maliyetinin böleni (dikkate alınmaz) | Subscription cost divisor (ignored)
+
+models.*.vision
+    Resim desteği | Image support
+
 overqualification
-    Daha güçlü model kullanmanın cezası | Penalty for using stronger models
+    Gereğinden güçlü modeller için ek ağırlık | Extra weight against stronger models
+    older: Daha güçlü model kullanmanın cezası | Penalty for using stronger models
 
 overqualification.base
-    Başlangıç cezası | Starting penalty
+    Başlangıç ağırlığı | Starting weight
+    older: Başlangıç cezası | Starting penalty
 
 overqualification.doubling
-    Cezayı ikiye katlayan ek puan | Extra reasoning score to double the penalty
+    Ağırlığı ikiye katlayan ek akıl yürütme puanı | Extra reasoning score that doubles the weight
+    older: Cezayı ikiye katlayan ek puan | Extra reasoning score to double the penalty
 
 overqualification.mode
-    Ceza yöntemi | Penalty method
+    Ağırlığın hesaba katılma şekli | How the weight counts
+    older: Ceza yöntemi | Penalty method
 
 overqualification.threshold
-    Ceza almayan ek puan | Extra reasoning score allowed without penalty
+    Ek ağırlık getirmeyen ek akıl yürütme puanı | Extra reasoning score without extra weight
+    older: Ceza almayan ek puan | Extra reasoning score allowed without penalty
 
 paid_keys
     Kullandıkça ödenen anahtar ne zaman kullanılsın | When to use pay-per-use keys
@@ -137,7 +360,8 @@ panels.audit.extra_by
     Ek modellerin seçimi | Selection of additional models
 
 panels.audit.floor
-    Kurul için en düşük kalite puanı | Minimum panel quality score
+    Kuruldaki modeller için en düşük kalite puanı | Lowest quality score of a panel's models
+    older: Kurul için en düşük kalite puanı | Minimum panel quality score
 
 panels.audit.top_k
     Öncü model sayısı | Number of leading models
@@ -155,7 +379,8 @@ panels.design_review.extra_by
     Ek modellerin seçimi | Selection of additional models
 
 panels.design_review.floor
-    Kurul için en düşük kalite puanı | Minimum panel quality score
+    Kuruldaki modeller için en düşük kalite puanı | Lowest quality score of a panel's models
+    older: Kurul için en düşük kalite puanı | Minimum panel quality score
 
 panels.design_review.top_k
     Öncü model sayısı | Number of leading models
@@ -173,7 +398,8 @@ panels.diagnose.extra_by
     Ek modellerin seçimi | Selection of additional models
 
 panels.diagnose.floor
-    Kurul için en düşük kalite puanı | Minimum panel quality score
+    Kuruldaki modeller için en düşük kalite puanı | Lowest quality score of a panel's models
+    older: Kurul için en düşük kalite puanı | Minimum panel quality score
 
 panels.diagnose.top_k
     Öncü model sayısı | Number of leading models
@@ -191,7 +417,8 @@ panels.evaluate.extra_by
     Ek modellerin seçimi | Selection of additional models
 
 panels.evaluate.floor
-    Kurul için en düşük kalite puanı | Minimum panel quality score
+    Kuruldaki modeller için en düşük kalite puanı | Lowest quality score of a panel's models
+    older: Kurul için en düşük kalite puanı | Minimum panel quality score
 
 panels.evaluate.top_k
     Öncü model sayısı | Number of leading models
@@ -209,7 +436,8 @@ panels.explain.extra_by
     Ek modellerin seçimi | Selection of additional models
 
 panels.explain.floor
-    Kurul için en düşük kalite puanı | Minimum panel quality score
+    Kuruldaki modeller için en düşük kalite puanı | Lowest quality score of a panel's models
+    older: Kurul için en düşük kalite puanı | Minimum panel quality score
 
 panels.explain.top_k
     Öncü model sayısı | Number of leading models
@@ -227,7 +455,8 @@ panels.lab.extra_by
     Ek modellerin seçimi | Selection of additional models
 
 panels.lab.floor
-    Kurul için en düşük kalite puanı | Minimum panel quality score
+    Kuruldaki modeller için en düşük kalite puanı | Lowest quality score of a panel's models
+    older: Kurul için en düşük kalite puanı | Minimum panel quality score
 
 panels.lab.top_k
     Öncü model sayısı | Number of leading models
@@ -245,7 +474,8 @@ panels.spec.extra_by
     Ek modellerin seçimi | Selection of additional models
 
 panels.spec.floor
-    Kurul için en düşük kalite puanı | Minimum panel quality score
+    Kuruldaki modeller için en düşük kalite puanı | Lowest quality score of a panel's models
+    older: Kurul için en düşük kalite puanı | Minimum panel quality score
 
 panels.spec.top_k
     Öncü model sayısı | Number of leading models
@@ -254,10 +484,117 @@ personal_models
     Kişisel model sıraları | Personal model orders
 
 pin_origin_callers
-    Kullanıcı seçimi bildirebilen istemciler | Callers allowed to mark user choices
+    Modelin adıyla seçildiğini bildirebilen programlar | Programs that may say a model was chosen by name
+    older: Kullanıcı seçimi bildirebilen istemciler | Callers allowed to mark user choices
 
 providers
     Sağlayıcılar | Providers
+
+providers.*.accounts
+    Özel hesap ayarları | Account settings override
+
+providers.*.accounts.floors
+    Sınır başına ayrılan pay | Reserve per limit
+    older: Her kotada kalacak en az pay | Minimum quotas by pool
+
+providers.*.accounts.floors.[].model
+    Ayrılan payın geçerli olduğu model | Model that this reserve is for
+    older: Bu alt sınırın geçerli olduğu model | Model covered by this minimum
+
+providers.*.accounts.floors.[].pool
+    Sınırın adı | Name of the limit
+    older: Kota havuzu | Quota pool
+
+providers.*.accounts.floors.[].remaining_percent
+    Ayrılan pay (%) | Reserve to keep (%)
+    older: En az kalan kota (%) | Minimum remaining quota (%)
+
+providers.*.accounts.floors.[].window_minutes
+    Sınırın yenilenme süresi (dakika) | Limit resets after (minutes)
+    older: Kota dönemi (dakika) | Quota window (minutes)
+
+providers.*.accounts.hold_when_reset_within
+    Bir sınırın sıfırlanması için en uzun bekleme süresi | Longest time to wait for a limit's reset
+    older: Kota sıfırlanana dek en uzun bekleme süresi | Longest time to wait for a quota reset
+
+providers.*.accounts.max_hold
+    Bir hesap için en uzun bekleme süresi | Maximum wait for an account
+
+providers.*.accounts.metered_fallback
+    Gerekirse token başına ücretli hesap kullanımı | Allow pay-per-token fallback
+
+providers.*.accounts.order
+    Tercih edilen hesap sırası | Preferred account order
+
+providers.*.accounts.ordered
+    Önce ana hesaplar mı, yedekler mi | Main or fallback accounts first
+    - Önce ana hesaplar | Main accounts first
+    - Önce yedek hesaplar | Fallback accounts first
+
+providers.*.accounts.paid_credits
+    Ücretli kredilere izin ver | Allow paid credits
+
+providers.*.accounts.soft_quota_remaining_percent
+    Hesap tercihinde asgari kalan pay (%) | Prefer accounts with at least this left (%)
+    older: Tercih edilen kalan kota (%) | Preferred remaining quota (%)
+
+providers.*.accounts.strategy
+    Hesap seçimi | Account selection
+    - Sohbetler kendi hesabında kalsın | Keep chats on their account
+    - Sohbetler kalsın, yeniler dağıtılsın | Keep chats, spread new ones
+    - Her çalışmayı dağıt | Spread every run
+    - Sabit sıra | Fixed order
+    - older: Sohbetler kendi hesabında kalsın | Keep conversations on their account
+    - older: Sohbetler kalsın, yeniler dağıtılsın | Keep conversations, spread new ones
+
+providers.*.accounts.unknown_reset_retry
+    Sıfırlanma zamanı bilinmiyorsa bekleme süresi (artık kullanılmıyor) | Retry delay when reset time is unknown (no longer used)
+
+providers.*.accounts.weekly_reserve_percent
+    Haftalık sınırdan ayrılan pay, yeni sohbetler hariç (%) | Weekly reserve, not for new chats (%)
+    older: Yeni sohbetlere kapalı haftalık kota (%) | Weekly quota kept from new conversations (%)
+
+providers.*.automatic_for
+    Otomatik seçebilen görevler | Tasks that may choose it automatically
+    older: Otomatik seçebilenler | Consumers that may choose automatically
+
+providers.*.banked_resets
+    Sıfırlama haklarının hesaba katıldığı durumlar | When to count saved resets
+    older: Kota sıfırlama haklarının hesaba katıldığı durumlar | When to count saved quota resets
+
+providers.*.keep_free_percent
+    Kişisel sohbetler için haftalık pay (%) | Weekly reserve for your chats (%)
+    older: Ajanlara ayrılan haftalık kota (%) | Weekly quota kept free for agents (%)
+
+providers.*.models
+    İzin verilen modeller | Allowed models
+
+providers.*.not_for
+    Hariç tutulan görevler | Blocked tasks
+    older: Kullanamayanlar | Blocked consumers
+
+providers.*.only_for
+    İzin verilen görevler | Allowed tasks
+    older: Kullanabilenler | Allowed consumers
+
+providers.*.pin_only
+    Modeli adıyla belirtme zorunluluğu | Require an explicitly named model
+
+providers.*.pin_only_for
+    Model belirtmesi gereken görevler | Tasks that must name a model
+    older: Model belirtmesi gerekenler | Consumers that must name a model
+
+providers.*.prompt_cache
+    İstem önbelleği izni | Allow prompt caching
+
+providers.*.service_tier
+    Hizmet hızı | Service speed
+
+providers.*.subscription
+    Sabit ücretli abonelik sayılması | Treat as a flat-rate subscription
+
+providers.*.subscription_multiplier
+    Abonelik maliyetinin böleni | Subscription cost divisor
 
 purchased_credit_for
     Satın alınan API kredisini harcayabilen görevler | Tasks allowed to spend bought API credit
@@ -266,13 +603,16 @@ quality_at_100
     Zorluk 100 için kalite puanı | Quality score for difficulty 100
 
 quota_model_pools
-    Modeller için ek kota havuzları | Additional model quota pools
+    Belirli modeller için sınırlar | Limits for certain models
+    older: Modeller için ek kota havuzları | Additional model quota pools
 
 quota_model_pools.[].model_prefix
-    Model adının ön eki | Model name prefix
+    Model adının başı | Beginning of the model name
+    older: Model adının ön eki | Model name prefix
 
 quota_model_pools.[].pool
-    Ek kota havuzu | Additional quota pool
+    Ek sınırın adı | Name of the extra limit
+    older: Ek kota havuzu | Additional quota pool
 
 retention
     Yönlendirme geçmişinin saklanması | Routing history retention
@@ -299,7 +639,8 @@ runners
     Yönlendirmenin kullanacağı çalıştırıcılar | Runners routing may use
 
 runners.[].harness
-    Ajan programı | Harness
+    Uygulama | App
+    older: Ajan programı | Harness
 
 runners.[].module
     Modeli çalıştıran bölüm | Runner module

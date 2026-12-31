@@ -5,10 +5,12 @@ antigravity.enabled
     Ejecutar Antigravity | Run Antigravity
 
 antigravity.fork_tools
-    Herramientas para preguntas rápidas | Quick-question tools
+    Herramientas para preguntas rápidas | Tools for quick questions
+    older: Herramientas para preguntas rápidas | Quick-question tools
 
 carry_containment
-    Mantener los programas al reiniciar | Keep hosts across restarts
+    Mantener los chats en marcha durante una actualización | Keep chats running during an update
+    older: Mantener los programas al reiniciar | Keep hosts across restarts
 
 claude_code
     Claude Code
@@ -17,40 +19,69 @@ claude_code.enabled
     Ejecutar Claude Code | Run Claude Code
 
 claude_code.fork_tools
-    Herramientas para preguntas rápidas | Quick-question tools
+    Herramientas para preguntas rápidas | Tools for quick questions
+    older: Herramientas para preguntas rápidas | Quick-question tools
 
 opencode2
     OpenCode 2
 
 opencode2.drain_max_minutes
-    Tiempo para terminar el trabajo en curso | Host drain time
+    Espera máxima antes de reiniciar (minutos) | Longest wait before a restart (minutes)
+    older: Tiempo para terminar el trabajo en curso | Host drain time
 
 opencode2.enabled
     Ejecutar OpenCode 2 | Run OpenCode 2
 
 opencode2.enabled_providers
-    Proveedores activados | Enabled providers
+    Proveedores de IA en OpenCode 2 | AI providers in OpenCode 2
+    older: Proveedores activados | Enabled providers
 
 opencode2.env
     Variables de entorno | Environment variables
 
 opencode2.fork_tools
-    Herramientas para preguntas rápidas | Quick-question tools
+    Herramientas para preguntas rápidas | Tools for quick questions
+    older: Herramientas para preguntas rápidas | Quick-question tools
 
 opencode2.worker_server
-    Servidor aparte para los auxiliares | Separate server for workers
+    OpenCode 2 aparte para agentes auxiliares | Separate OpenCode 2 for workers
+    older: Servidor aparte para los auxiliares | Separate server for workers
 
 payer
-    Declaraciones de facturación de chats | Session billing declarations
+    Recuento de costes | Counting costs
+    older: Declaraciones de facturación de chats | Session billing declarations
 
 payer.declare
-    Programas que declaran la facturación | Declared billing hosts
+    Programas cuyos costes se cuentan | Programs whose costs are counted
+    older: Programas que declaran la facturación | Declared billing hosts
+
+personal_apps
+    Tus propios OpenCode y Pi | Your own OpenCode and Pi
+
+personal_apps.*.background_extensions
+    Extensiones para el trabajo en segundo plano | Extensions for background work
+
+personal_apps.*.guidance
+    Indicaciones sobre la memoria | Memory guidance
+
+personal_apps.*.guidance_skip_marks
+    Marcas para omitir las indicaciones sobre la memoria | Marks that skip the memory guidance
+
+personal_apps.*.projects
+    Ajustes para proyectos concretos | Settings for single projects
+
+personal_apps.*.projects.*.guidance
+    Indicaciones sobre la memoria | Memory guidance
+
+personal_apps.*.projects.*.guidance_skip_marks
+    Marcas para omitir las indicaciones sobre la memoria | Marks that skip the memory guidance
 
 pi
     Pi
 
 pi.drain_max_minutes
-    Tiempo para terminar el trabajo en curso | Host drain time
+    Espera máxima antes de reiniciar (minutos) | Longest wait before a restart (minutes)
+    older: Tiempo para terminar el trabajo en curso | Host drain time
 
 pi.enabled
     Ejecutar Pi | Run Pi
@@ -59,10 +90,13 @@ pi.env
     Variables de entorno | Environment variables
 
 pi.fork_tools
-    Herramientas para preguntas rápidas | Quick-question tools
+    Herramientas para preguntas rápidas | Tools for quick questions
+    older: Herramientas para preguntas rápidas | Quick-question tools
 
 pi.idle_stop_minutes
-    Cierre de Pi por inactividad | Pi idle timeout
+    Detener un Pi inactivo tras (minutos) | Stop an idle Pi after (minutes)
+    older: Cierre de Pi por inactividad | Pi idle timeout
 
 pi.sessions_max
-    Chats de Pi simultáneos | Concurrent Pi sessions
+    Máximo de programas Pi a la vez | Most Pi programs at once
+    older: Chats de Pi simultáneos | Concurrent Pi sessions

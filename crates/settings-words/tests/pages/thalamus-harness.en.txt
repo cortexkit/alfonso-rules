@@ -5,10 +5,12 @@ antigravity.enabled
     Run Antigravity
 
 antigravity.fork_tools
-    Quick-question tools
+    Tools for quick questions
+    older: Quick-question tools
 
 carry_containment
-    Keep hosts across restarts
+    Keep chats running during an update
+    older: Keep hosts across restarts
 
 claude_code
     Claude Code
@@ -17,40 +19,69 @@ claude_code.enabled
     Run Claude Code
 
 claude_code.fork_tools
-    Quick-question tools
+    Tools for quick questions
+    older: Quick-question tools
 
 opencode2
     OpenCode 2
 
 opencode2.drain_max_minutes
-    Host drain time
+    Longest wait before a restart (minutes)
+    older: Host drain time
 
 opencode2.enabled
     Run OpenCode 2
 
 opencode2.enabled_providers
-    Enabled providers
+    AI providers in OpenCode 2
+    older: Enabled providers
 
 opencode2.env
     Environment variables
 
 opencode2.fork_tools
-    Quick-question tools
+    Tools for quick questions
+    older: Quick-question tools
 
 opencode2.worker_server
-    Separate server for workers
+    Separate OpenCode 2 for workers
+    older: Separate server for workers
 
 payer
-    Session billing declarations
+    Counting costs
+    older: Session billing declarations
 
 payer.declare
-    Declared billing hosts
+    Programs whose costs are counted
+    older: Declared billing hosts
+
+personal_apps
+    Your own OpenCode and Pi
+
+personal_apps.*.background_extensions
+    Extensions for background work
+
+personal_apps.*.guidance
+    Memory guidance
+
+personal_apps.*.guidance_skip_marks
+    Marks that skip the memory guidance
+
+personal_apps.*.projects
+    Settings for single projects
+
+personal_apps.*.projects.*.guidance
+    Memory guidance
+
+personal_apps.*.projects.*.guidance_skip_marks
+    Marks that skip the memory guidance
 
 pi
     Pi
 
 pi.drain_max_minutes
-    Host drain time
+    Longest wait before a restart (minutes)
+    older: Host drain time
 
 pi.enabled
     Run Pi
@@ -59,10 +90,13 @@ pi.env
     Environment variables
 
 pi.fork_tools
-    Quick-question tools
+    Tools for quick questions
+    older: Quick-question tools
 
 pi.idle_stop_minutes
-    Pi idle timeout
+    Stop an idle Pi after (minutes)
+    older: Pi idle timeout
 
 pi.sessions_max
-    Concurrent Pi sessions
+    Most Pi programs at once
+    older: Concurrent Pi sessions

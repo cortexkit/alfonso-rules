@@ -15,13 +15,14 @@ browser
     Navigateur du Fonso | Fonso browser
 
 browser.browser_exit_observation_deadline_ms
-    Délai de contrôle de fermeture du navigateur | Browser exit check time limit
+    Délai maximal du contrôle de fermeture du navigateur | Browser exit check time limit
 
 browser.browser_idle_timeout_minutes
-    Fermer un navigateur inutilisé après | Close an unused browser after
+    Fermer un navigateur inutilisé après (minutes) | Close an unused browser after (minutes)
+    older: Fermer un navigateur inutilisé après | Close an unused browser after
 
 browser.browser_idle_timeout_ms
-    Fermer un navigateur inutilisé après (ms) | Close an unused browser after (milliseconds)
+    Fermer un navigateur inutilisé après (millisecondes) | Close an unused browser after (milliseconds)
 
 browser.executable_path
     Programme du navigateur | Browser program
@@ -30,18 +31,19 @@ browser.expected_identity
     Identité attendue du navigateur | Expected browser identity
 
 browser.launch_handshake_deadline_ms
-    Délai de démarrage du navigateur | Browser start time limit
+    Délai maximal de démarrage du navigateur | Browser start time limit
 
 browser.mode
-    Navigateur du Fonso | Fonso browser
+    Navigateur propre à chaque Fonso | Own browser for each Fonso
     - Automatique | Automatic
     - Désactivé | Off
+    older: Navigateur du Fonso | Fonso browser
 
 browser.navigation_settle_deadline_ms
-    Délai de chargement d’une page | Page load time limit
+    Délai maximal de chargement d’une page | Page load time limit
 
 browser.termination_grace_period_ms
-    Délai de fermeture du navigateur | Browser close time limit
+    Délai maximal de fermeture du navigateur | Browser close time limit
 
 browser.website_approval
     Approbation des sites web | Website approval
@@ -66,9 +68,10 @@ computer_use.permission_notices
     Me prévenir quand le Mac demande une autorisation | Tell you when your Mac asks for a permission
 
 computer_use.takeover_approval
-    Approbation pour utiliser la souris | Takeover approval
+    Approbation pour utiliser votre souris | Approval for using your mouse
     balanced, careful, open: Une approbation autorise l’utilisation de votre souris dans une application pendant 30 minutes | One approval allows use of your mouse in an app for 30 minutes
     locked: Votre accord est demandé à chaque utilisation de votre souris | Each use of your mouse asks you
+    older: Approbation pour utiliser la souris | Takeover approval
 
 health
     Contrôles d’état | Health checks

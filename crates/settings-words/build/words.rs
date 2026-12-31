@@ -12,8 +12,16 @@ use sentences_build::{Folder, Listed, Place, Problem, Schema, Sources};
 
 use super::published::{self, Kind, Text};
 
+/// The two files with the published texts.
+#[derive(Clone, Copy)]
+pub struct Texts<'a> {
+    pub newest: &'a Path,
+    /// What older versions of the parts still send, where the newest one says something else.
+    pub older: &'a Path,
+}
+
 /// The table and the published texts, as Rust.
-pub fn build(words: &Path, texts: &Path, terms: PathBuf) -> Result<String, Vec<Problem>> {
+pub fn build(words: &Path, texts: Texts, terms: PathBuf) -> Result<String, Vec<Problem>> {
     let whole = |file: &Path, says: String| Problem {
         at: Place {
             file: file.to_owned(),
@@ -21,8 +29,35 @@ pub fn build(words: &Path, texts: &Path, terms: PathBuf) -> Result<String, Vec<P
         },
         says,
     };
-    let json = fs::read_to_string(texts).map_err(|error| vec![whole(texts, error.to_string())])?;
-    let published = published::read(&json).map_err(|error| vec![whole(texts, error)])?;
+    let open = |file: &Path| {
+        fs::read_to_string(file).map_err(|error| vec![whole(file, error.to_string())])
+    };
+    let newest = open(texts.newest)?;
+    let older = open(texts.older)?;
+    let mut published =
+        published::read(&newest).map_err(|error| vec![whole(texts.newest, error)])?;
+    published
+        .extend(published::read_older(&older).map_err(|error| vec![whole(texts.older, error)])?);
+    let place_of = |one: &Text| {
+        let (file, json) = if one.is_older {
+            (texts.older, &older)
+        } else {
+            (texts.newest, &newest)
+        };
+        Place {
+            file: file.to_owned(),
+            line: line_of(json, one),
+        }
+    };
+    let speakers = published::speakers(&published);
+    // Texts without a sentence of their own, and the ones that say it for them.
+    let repeats: BTreeMap<(&str, &str), (&Text, &Text)> = published
+        .iter()
+        .zip(&speakers)
+        .filter_map(|(one, speaker)| Some((one, published.get(*speaker)?)))
+        .filter(|(one, speaker)| one.id != speaker.id)
+        .map(|(one, speaker)| ((&*one.part, &*one.id), (one, speaker)))
+        .collect();
     let mut parts: BTreeMap<&str, Vec<&Text>> = BTreeMap::new();
     for one in &published {
         parts.entry(&one.part).or_default().push(one);
@@ -40,24 +75,57 @@ pub fn build(words: &Path, texts: &Path, terms: PathBuf) -> Result<String, Vec<P
     }
     for (part, its) in &parts {
         let mut ids = BTreeSet::new();
-        let mut said = BTreeSet::new();
+        let mut said = BTreeMap::new();
         for one in its {
+            let mut wrong = |says| {
+                problems.push(Problem {
+                    at: place_of(one),
+                    says,
+                });
+            };
             if !ids.insert(&one.id) {
-                let says = format!("two texts of `{part}` would be called `{}`", one.id);
-                problems.push(whole(texts, says));
+                wrong(format!(
+                    "two texts of `{part}` would be called `{}`",
+                    one.id
+                ));
             }
             // An app looks for a choice by its English. With the same words for two choices it could say the wrong one.
-            if !said.insert((one.kind, &one.path, &one.english)) {
-                let says = format!("`{part}` has “{}” twice in `{}`", one.english, one.path);
-                problems.push(whole(texts, says));
+            let before = said.insert((one.kind, &one.path, &one.english), one.is_older);
+            match before {
+                None => {}
+                // The newest texts come first, so this one is older and says what the newest one says.
+                Some(false) if one.is_older => wrong(format!(
+                    "“{}” in `{}` is the newest text of `{part}`, so it’s no older one. Remove it here, and its sentence from the word files",
+                    one.english, one.path
+                )),
+                Some(_) => wrong(format!(
+                    "`{part}` has “{}” twice in `{}`",
+                    one.english, one.path
+                )),
             }
         }
     }
 
-    let folders = parts.iter().map(|(part, its)| Folder {
-        path: words.join(part),
-        name: (*part).to_owned(),
-        schema: Schema::Described(its.iter().map(|one| listed(one, texts, &json)).collect()),
+    problems.extend(
+        parts
+            .keys()
+            .flat_map(|part| unneeded(&words.join(part), part, &repeats)),
+    );
+
+    let folders = parts.iter().map(|(part, its)| {
+        let listed = its.iter().map(|one| Listed {
+            id: one.id.clone(),
+            values: Vec::new(),
+            note: 0,
+            // Such a sentence has to be missing, and `unneeded` says so better than the general check could.
+            is_retired: repeats.contains_key(&(*part, &*one.id)),
+            at: place_of(one),
+        });
+        Folder {
+            path: words.join(part),
+            name: (*part).to_owned(),
+            schema: Schema::Described(listed.collect()),
+        }
     });
     let sources = Sources {
         terms: vec![terms],
@@ -77,8 +145,9 @@ pub fn build(words: &Path, texts: &Path, terms: PathBuf) -> Result<String, Vec<P
         .map(|(place, entry)| (entry.key(), place))
         .collect();
     let mut rows: BTreeMap<&str, Vec<Row>> = BTreeMap::new();
-    for one in &published {
-        let key = format!("{}/{}", one.part, one.id);
+    for (one, speaker) in published.iter().zip(&speakers) {
+        let speaker = published.get(*speaker).unwrap_or(one);
+        let key = format!("{}/{}", one.part, speaker.id);
         let list = match one.kind {
             Kind::Title => "TITLES",
             Kind::Choice => "CHOICES",
@@ -98,6 +167,10 @@ pub fn build(words: &Path, texts: &Path, terms: PathBuf) -> Result<String, Vec<P
             };
             let written = english_of(&table, &key);
             if with_plain_marks(&written) != with_plain_marks(english) {
+                // Two settings with one title can still be described differently. Then the description is only for the one that has the sentence.
+                if speaker.id != one.id {
+                    continue;
+                }
                 problems.push(whole(
                     &words.join(&one.part).join("en.ftl"),
                     format!("`{}` says “{written}”, and “{english}” is published. Read the translations again, too", one.id),
@@ -134,17 +207,36 @@ fn write_rows(source: &mut String, name: &str, mut rows: Vec<Row>) {
     source.push_str("];\n");
 }
 
-fn listed(text: &Text, file: &Path, json: &str) -> Listed {
-    Listed {
-        id: text.id.clone(),
-        values: Vec::new(),
-        note: 0,
-        is_retired: false,
-        at: Place {
-            file: file.to_owned(),
-            line: line_of(json, text),
-        },
+/// The sentences in the files of this part that somebody wrote although another one says the same. If only one of the two was corrected later,
+/// the same setting would have two names.
+fn unneeded(
+    folder: &Path,
+    part: &str,
+    repeats: &BTreeMap<(&str, &str), (&Text, &Text)>,
+) -> Vec<Problem> {
+    let mut problems = Vec::new();
+    for language in Language::ALL {
+        let file = folder.join(format!("{}.ftl", language.tag()));
+        // A file that can't be read is a problem that `sentences-build` names.
+        let lines = fs::read_to_string(&file).unwrap_or_default();
+        for (line, words) in lines.lines().enumerate() {
+            let id = words.split('=').next().unwrap_or_default().trim_end();
+            let Some((one, speaker)) = repeats.get(&(part, id)) else {
+                continue;
+            };
+            problems.push(Problem {
+                at: Place {
+                    file: file.clone(),
+                    line: line + 1,
+                },
+                says: format!(
+                    "`{id}` isn’t needed: `{}` only repeats `{}` with the same English, so both have the sentence `{}`. Remove this one",
+                    one.path, speaker.path, speaker.id
+                ),
+            });
+        }
     }
+    problems
 }
 
 /// The line of the file on which this setting begins to be described, or 0 if it's written in another way than usual.

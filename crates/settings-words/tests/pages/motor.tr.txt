@@ -8,7 +8,8 @@ cancel_other_checkout_requires_force
     İptalden önce çalışma kopyasını denetle | Check the checkout before cancelling a job
 
 direct_exec_max_timeout_secs
-    Doğrudan işler için süre sınırı (saniye) | Longest direct-run timeout (seconds)
+    Doğrudan işlerde istenebilecek en uzun süre (saniye) | Longest time limit for a direct run (seconds)
+    older: Doğrudan işler için süre sınırı (saniye) | Longest direct-run timeout (seconds)
 
 linux_jobs_online_by_default
     Linux işleri varsayılan olarak çevrimiçi | Linux jobs online by default
@@ -16,7 +17,8 @@ linux_jobs_online_by_default
     careful, locked: Linux derleme işleri internete yalnızca istediklerinde erişir | Linux build jobs reach the internet only when they ask
 
 memory_sizes
-    İşlerin bellek boyutları | Job memory sizes
+    İşlerin RAM ihtiyacını belirtmesi | Let jobs choose their RAM size
+    older: İşlerin bellek boyutları | Job memory sizes
 
 network_routing
     Linux işleri için internet erişimi | Internet access for Linux jobs

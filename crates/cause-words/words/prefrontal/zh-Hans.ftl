@@ -1384,3 +1384,17 @@ fonso_persona_missing = { $computer ->
        *[other] { $fonso } 的角色设定已不在 { $computer } 上。
     }
 fonso_persona_missing_more = { $fonso } 会继续使用现有的指令和工具工作。如需更改，请从目录重新安装该角色设定，或在 { $fonso } 的页面上选择其他角色设定。
+fonso_newest_chat = { $state ->
+        [goes_on] { $fonso } 已在最新的聊天中继续工作。
+        [not_yet] { $fonso } 还不能在最新的聊天中继续工作。
+        [not_found] 尚未找到 { $fonso } 最新的聊天。
+        [not_known] { $fonso } 还不能继续工作。
+       *[newer_gone] { $fonso } 留在当前的聊天中。
+    }
+fonso_newest_chat_more = { $state ->
+        [goes_on] { -cortexkit } 回到较早的状态后，只能看到 { $fonso } 之前的一个聊天。现在已找到最新的聊天，{ $fonso } 已在那里继续工作。
+        [not_yet] { -cortexkit } 回到了较早的状态。{ $fonso } 需要回到最新的聊天，但管理该聊天的程序暂时还不能恢复它。发给 { $fonso } 的消息仍在等待送达，{ -cortexkit } 会继续尝试。
+        [not_found] { -cortexkit } 回到了较早的状态，目前只能看到 { $fonso } 之前一个已经结束的聊天。发给 { $fonso } 的消息仍在等待送达，{ -cortexkit } 每小时会再找一次。如果 { $fonso } 曾在你的另一台电脑上工作，请打开那台电脑。
+        [not_known] { -cortexkit } 回到较早的状态后，需要先确认 { $fonso } 的哪个聊天是最新的。能提供这个信息的程序还没回应。发给 { $fonso } 的消息仍在等待送达，{ -cortexkit } 会继续查询。
+       *[newer_gone] 你选择了较新的聊天，但这个聊天已经不存在了。{ $fonso } 会在当前的聊天中继续工作。
+    }

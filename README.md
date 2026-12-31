@@ -28,6 +28,7 @@
 | [`automations-page`](crates/automations-page) | What stands where on the page with everything that Fonsos have set up to run by itself: what needs the person, what runs, the page of one kind, a search, and when the page changes next. With its words in six languages. It reads nothing | iPhone, Android |
 | [`restore-words`](crates/restore-words) | The words for those restore views in six languages; it decides nothing and sends nothing | Connected Devices and Automations on iPhone and Android |
 | [`remove-computer`](crates/remove-computer) | How a phone removes a lost, sold or given away computer from the person’s account: what to ask, sign and send next, the page in six languages, and the list of keys and passwords that it had. The signature and its check stay with the app | The account’s push service (`removals-other`) on iPhone and Android |
+| [`add-computer-page`](crates/add-computer-page) | The page on which a person adds a new computer by the code that it shows: which page stands there, when a yes counts, what the app does next, also after a restart, and the card about it on the other devices. With its words in six languages. The exchange, the signatures and the check stay with the app | iPhone, Android, computers |
 | [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
 | [`devices-page`](crates/devices-page) | The rows, questions and results of that page in six languages. It decides nothing | iPhone, Android |
 | [`presence-results`](crates/presence-results) | Whether a computer accepted a signed answer to “Verify it’s you”, and what to say if it didn’t | iPhone, Android |
@@ -148,6 +149,41 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.55.0
+
+**New and older names of settings are both translated.** Most parts of CortexKit give their settings clearer names these days, and computers get their updates on different days.
+`settings_words` knows both, so there's nothing to do for that. It also knows the settings below a name that the person chose, such as one provider or one app: ask `path_at` with the
+pointer first, as before. An entry that has no title of its own, such as one provider, is called by the name that the person chose.
+
+**With `CheckBy::Icon`, `OptionWords::hint` no longer asks for the check.** The sign on the button is enough. For somebody who can't see it, the app says the sign's meaning, and the
+hint for a second tap stays.
+
+**`TimeForm::Clock` is new: only the time of day.** `automations_page::words::next` and `moment` give it instead of a finished "18:00", so that the app writes the time as the device
+is set, with 12 or 24 hours, like every other time on the page.
+
+**A new computer is added with one code and one yes, and the page for it is the same everywhere: the new crate `add-computer-page`.** The new computer shows a code. On a phone, a tablet or another
+computer somebody scans or types it, sees what the new computer will be connected with, and says yes.
+
+- **The loop:** make one `Adding::new(on)` for each time that the page opens. Give everything that happens to `handle`, with a steady clock, and carry out the orders that it gives, one after the other. After each call
+  draw `page()` with `words::page`, and set one timer to `wakes_at()`, which gives `Event::Woke`. Keep the `Adding` until `is_over()`, also when the page is closed.
+- **After sleep, first the answers, then `Event::Woke`.** Only that event lets a time run out. When the device has a network again, give `Event::Online`: what waits for its next try goes at once.
+- **Each order with a number wants an answer with the same number,** also `NoAnswer`. While a person stands before the system's check (`Check`, `TakeBack`) nothing runs out.
+- **Buttons:** hand back `button.key` with `Event::Pressed`. A key belongs to the page on which it stood, so don't build or keep one. Draw the sign of the check only where `button.checks` is true. “Continue” is
+  the exception: hand in the text with `Event::Typed`, and ask `typed(text)` at each letter how the digits look and whether the button works.
+- **Nothing moves from the question to “Done”.** The rows keep their keys and their order. Keep the height of the card, of `below` and of both buttons when their words change, and a free place for `note` above
+  the buttons. Scroll a long list and never shorten it.
+- **The network:** pass on what the service says with `Network::read`, in `Exchanged::Met` if it's there by then. Whatever is missing counts as another network. Look up the name of the country from the
+  service's code yourself.
+- **The paired computers:** give `Event::Paired` right before `Event::Exchanged`, when the new computer's machine id is known, and again at each change. `same_machine` marks an earlier entry of the same
+  computer. A computer that can't take the yes from this device has `takes_yes: false`: it's named apart from the others and gets no connection.
+- **Store what `Store` gives, with the bytes that belong to it, before anything is sent.** After a start, make an `Adding::kept` of each stored text and give it `Event::Woke` at once. `Kept::from_text` never
+  fails. One without a `request()` can't be read any more, so delete it.
+- **`TakeIn` and `TakeOut` say when the new computer is one of this device's own.** Both can come twice.
+- **Secrets:** hand the scanned text over and keep no copy. `Code::into_exchange` gives a text that is wiped when it goes away. An address that opens the app is never a code: only the app's own camera counts.
+- **Count the codes that didn't match** in a list that you store, and ask `tries::wait_until` before each exchange.
+- **On the person's other devices** the news about a new computer is a card, `Added::new`, with the same orders, events and page. `words::notice` has the words for the system's notification, and
+  `words::press_continue_there` stands beside the new computer in the list until somebody has pressed “Continue” on it.
 
 ### Moving to 0.54.0
 

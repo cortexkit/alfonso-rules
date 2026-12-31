@@ -78,6 +78,31 @@ fn a_plan_names_a_setting_by_a_pointer() {
     );
     assert_eq!(path_at("aft", "/index/roots/first/path"), None);
     assert_eq!(path_at("aft", "/index/roots//path"), None);
+    // What stands below a name that the person chose.
+    assert_eq!(
+        path_at("aft", "/harnesses/opencode/search/rerank/top_n"),
+        Some("harnesses.*.search.rerank.top_n")
+    );
+    let limits = "/model_limits/alfonsos/Ada/openai~1gpt/workloads/chat.title/output_tokens";
+    assert_eq!(
+        path_at("striatum", limits),
+        Some("model_limits.alfonsos.*.*.workloads.*.output_tokens")
+    );
+    // Images have a setting of their own, and all other media share one.
+    assert_eq!(
+        path_at("colliculus", "/privacy/image/media"),
+        Some("privacy.image.media")
+    );
+    assert_eq!(
+        path_at("colliculus", "/privacy/video/media"),
+        Some("privacy.*.media")
+    );
+    // The entry for one program has no title, but it has choices.
+    let program = path_at("aft", "/sandbox/programs/git");
+    assert_eq!(program, Some("sandbox.programs.*"));
+    assert!(choice(Language::German, "aft", program.unwrap(), "Ask me").is_some());
+    // An entry with neither says nothing that an app could look for.
+    assert_eq!(path_at("striatum", "/models/openai~1gpt"), None);
     // A name with a dot is one name and not two.
     assert_eq!(path_at("aft", "/search.rerank/top_n"), None);
     assert_eq!(path_at("aft", "search/rerank"), None);

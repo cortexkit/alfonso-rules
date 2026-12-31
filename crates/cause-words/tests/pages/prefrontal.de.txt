@@ -1604,6 +1604,22 @@ fonso_needs_spending_check_more (sentence)
     all: Die frühere Genehmigung passt nicht mehr zu dieser Arbeit, deshalb wurde nichts gesendet. Schreib f1, um weiterzumachen. Die Kosten werden dann neu geprüft.
     fonso without a name: Die frühere Genehmigung passt nicht mehr zu dieser Arbeit, deshalb wurde nichts gesendet. Schreib f2, um weiterzumachen. Die Kosten werden dann neu geprüft.
 
+fonso_newest_chat (title)
+    all: f1 macht im neuesten Chat weiter.
+    fonso without a name: f2 macht im neuesten Chat weiter.
+    state not_yet: f1 kann im neuesten Chat noch nicht weitermachen.
+    state not_found: Der neueste Chat von f1 wurde noch nicht gefunden.
+    state not_known: f1 kann noch nicht weitermachen.
+    state newer_gone: f1 bleibt im jetzigen Chat.
+
+fonso_newest_chat_more (sentence)
+    all: Nach dem Zurücksetzen auf einen früheren Stand kannte CortexKit nur einen älteren Chat von f1. Inzwischen hat CortexKit den neuesten Chat gefunden, und f1 arbeitet dort weiter.
+    fonso without a name: Nach dem Zurücksetzen auf einen früheren Stand kannte CortexKit nur einen älteren Chat von f2. Inzwischen hat CortexKit den neuesten Chat gefunden, und f2 arbeitet dort weiter.
+    state not_yet: CortexKit wurde auf einen früheren Stand zurückgesetzt. f1 muss zurück in den neuesten Chat, doch das Programm, in dem er läuft, kann ihn noch nicht fortsetzen. Nachrichten an f1 bleiben in der Warteschlange. CortexKit versucht es weiter.
+    state not_found: Seit dem Zurücksetzen auf einen früheren Stand kennt CortexKit nur einen älteren, bereits beendeten Chat von f1. Nachrichten an f1 bleiben in der Warteschlange, und CortexKit sucht jede Stunde erneut. Falls f1 auf einem anderen deiner Computer gearbeitet hat, schalte den Computer ein.
+    state not_known: Nach dem Zurücksetzen auf einen früheren Stand muss CortexKit erst herausfinden, welcher Chat von f1 der neueste ist. Das zuständige Programm antwortet noch nicht. Nachrichten an f1 bleiben in der Warteschlange, und CortexKit fragt weiter nach.
+    state newer_gone: Du hast den neueren Chat gewählt, aber er ist nicht mehr da. f1 macht im jetzigen Chat weiter.
+
 fonso_persona_missing (title)
     all: Die Persona von f1 ist auf diesem Computer nicht mehr installiert.
     on studio: Die Persona von f1 ist auf studio nicht mehr installiert.

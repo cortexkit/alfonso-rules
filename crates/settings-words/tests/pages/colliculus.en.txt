@@ -121,7 +121,9 @@ call_voice_gpt_live
     - Orkun (Turkish)
 
 interactive_max_s
-    Short recording limit
+    Recordings count as short up to (seconds)
+    older: Short recording limit
+    older: Longest short recording (seconds)
 
 local_speech_model
     Speech model on this computer
@@ -129,18 +131,21 @@ local_speech_model
     - Parakeet
 
 pack_max_bytes
-    Spelling hints size limit
+    Spelling hints size limit (bytes)
+    older: Spelling hints size limit
 
 privacy
     Privacy
 
 privacy.image
-    Images
+    Images by Fonsos
+    older: Images
 
 privacy.image.media
-    Images
+    Where it may go
     - Cloud engines allowed
     - Keep on my devices
+    older: Images
 
 privacy.stream_transcribe
     Live dictation
@@ -149,11 +154,12 @@ privacy.stream_transcribe.bias_remote
     Send spelling hints
 
 privacy.stream_transcribe.media
-    Audio
+    Where it may go
     - Cloud engines allowed
     - Keep on my devices
     balanced, careful, open: Live dictation uses cloud speech engines
     locked: Live dictation stays on your devices
+    older: Audio
 
 privacy.transcribe
     Voice messages and Fonso transcripts
@@ -164,32 +170,52 @@ privacy.transcribe.bias_remote
     locked: Fonso names never go with voice messages or Fonso transcripts
 
 privacy.transcribe.media
-    Audio
+    Where it may go
     - Cloud engines allowed
     - Keep on my devices
     balanced, careful, open: Voice messages and Fonso transcripts can use cloud speech engines
     locked: Audio for voice messages and Fonso transcripts stays on your devices
+    older: Audio
+
+privacy.*
+    Other media
+
+privacy.*.media
+    Where it may go
+    - Cloud engines allowed
+    - Keep on my devices
+    older: Audio
 
 provider_rate_per_min
-    Provider request caps
+    Provider limits (requests per minute)
+    older: Provider request caps
+
+provider_rate_per_min.*
+    Requests per minute
 
 queue_depth
-    Queue size
+    Most jobs in the queue
+    older: Queue size
+    older: Jobs that can wait
 
 queue_full_retry_ms
-    Retry wait when queue is full
+    Wait before another try when the queue is full (milliseconds)
+    older: Retry wait when queue is full
 
 realtime_concurrency
     Calls and dictation at once
 
 renewal_retry_ms
-    Renewal retry wait
+    Wait before asking for a permission again (milliseconds)
+    older: Renewal retry wait
+    older: Wait before a permission is renewed again (milliseconds)
 
 transcribe_concurrency
     Transcriptions at once
 
 vendor_timeout_s
-    Provider timeout
+    Provider time limit (seconds)
+    older: Provider timeout
 
 voice_message_model
     Voice message model

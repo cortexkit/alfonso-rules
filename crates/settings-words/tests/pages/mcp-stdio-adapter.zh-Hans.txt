@@ -1,2 +1,50 @@
 servers
     服务器 | Servers
+
+servers.*
+    服务器 | Server
+
+servers.*.access
+    访问权限 | Access
+
+servers.*.args
+    参数 | Arguments
+
+servers.*.cache_tools_list
+    缓存工具列表 | Cache tool list
+
+servers.*.command
+    程序 | Program
+
+servers.*.cwd
+    工作文件夹 | Working folder
+
+servers.*.deadline_ms
+    请求时限（毫秒） | Time limit for a request (milliseconds)
+    older: 请求时限（毫秒） | Request deadline (ms)
+
+servers.*.disabled
+    已停用 | Disabled
+
+servers.*.env
+    环境变量 | Environment
+
+servers.*.env.*
+    变量 | Variable
+
+servers.*.env.*.credential_ref
+    保险库中的凭据 | Vault credential
+
+servers.*.env.*.value
+    值 | Value
+
+servers.*.folders
+    允许写入的文件夹 | Folders it may write to
+    older: 允许写入的文件夹 | Folders
+
+servers.*.frame_ceiling_bytes
+    单次回复的大小上限（字节） | Largest reply (bytes)
+
+servers.*.idle_ttl_ms
+    闲置多久后停止（毫秒） | Stop when idle for (milliseconds)
+    older: 闲置多久后停止（毫秒） | Idle stop (ms)

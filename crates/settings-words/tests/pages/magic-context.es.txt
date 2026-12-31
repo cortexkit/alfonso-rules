@@ -1,23 +1,30 @@
 caveman_text_compression
-    Compresión de texto | Text compression
+    Textos largos antiguos | Old long texts
+    older: Compresión de texto | Text compression
 
 caveman_text_compression.enabled
-    Activar la compresión de texto | Enable text compression
+    Acortar los textos largos antiguos | Shorten old long texts
+    older: Activar la compresión de texto | Enable text compression
 
 caveman_text_compression.min_chars
-    Longitud mínima del texto | Minimum text length
+    Acortar textos a partir de (caracteres) | Shortest text that is shortened (characters)
+    older: Longitud mínima del texto | Minimum text length
 
 clock_note
-    Intervalo del aviso de la hora | Clock note interval
+    Cada cuánto reciben la hora los Fonsos y agentes auxiliares | Tell Fonsos and workers the time every
+    older: Intervalo del aviso de la hora | Clock note interval
 
 commit_cluster_trigger
-    Resúmenes tras grupos de commits | Summaries after commit clusters
+    Resúmenes tras terminar trabajos | Summaries after finished work
+    older: Resúmenes tras grupos de commits | Summaries after commit clusters
 
 commit_cluster_trigger.enabled
-    Activar resúmenes tras commits | Enable commit cluster summaries
+    Resumir tras terminar trabajos | Summarize after finished work
+    older: Activar resúmenes tras commits | Enable commit cluster summaries
 
 commit_cluster_trigger.min_clusters
-    Mínimo de grupos de commits | Minimum commit clusters
+    Trabajos terminados antes de un resumen | Finished pieces of work before a summary
+    older: Mínimo de grupos de commits | Minimum commit clusters
 
 dreamer
     Mantenimiento en segundo plano | Background maintenance
@@ -31,37 +38,58 @@ dreamer.maintenance_default
     - Solo los proyectos activados | Only projects switched on
 
 dreamer.max_tokens
-    Presupuesto de tokens (mantenimiento) | Maintenance token budget
+    Límite por tarea nocturna (tokens) | Limit for one nightly task (tokens)
+    older: Presupuesto de tokens (mantenimiento) | Maintenance token budget
 
 dreamer.project_settings
     Ajustes de los proyectos | Project settings
+
+dreamer.project_settings.*
+    Ajustes del proyecto | Project settings
+
+dreamer.project_settings.*.branches
+    Otras ramas activas | Other live branches
+
+dreamer.project_settings.*.maintenance
+    Mantenimiento nocturno | Nightly maintenance
+    - Seguir el ajuste general | Follow the stack setting
+    - Activado | On
+    - Desactivado | Off
 
 dreamer.tasks
     Programación del mantenimiento | Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    Clasificación de recuerdos | Memory classification
+    Valorar la importancia de los recuerdos | Rate memories
+    older: Clasificación de recuerdos | Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    Horario: clasificación de recuerdos | Memory classification schedule
+    Valorar la importancia de los recuerdos: programación | Rate memories: schedule
+    older: Horario: clasificación de recuerdos | Memory classification schedule
 
 dreamer.tasks.compress-cues
-    Compresión de pistas de memoria | Memory cue compression
+    Notas breves para la imagen de los recuerdos | Write short notes for the picture of memories
+    older: Compresión de pistas de memoria | Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    Horario: compresión de pistas de memoria | Memory cue compression schedule
+    Notas para la imagen de los recuerdos: programación | Write short notes for the picture of memories: schedule
+    older: Horario: compresión de pistas de memoria | Memory cue compression schedule
 
 dreamer.tasks.curate
-    Depuración de recuerdos | Memory curation
+    Organizar los recuerdos | Tidy up memories
+    older: Depuración de recuerdos | Memory curation
 
 dreamer.tasks.curate.schedule
-    Horario: depuración de recuerdos | Memory curation schedule
+    Organizar los recuerdos: programación | Tidy up memories: schedule
+    older: Horario: depuración de recuerdos | Memory curation schedule
 
 dreamer.tasks.curate-workspace
-    Depuración de la memoria del espacio | Workspace memory curation
+    Organizar los recuerdos del espacio de trabajo | Tidy up workspace memories
+    older: Depuración de la memoria del espacio | Workspace memory curation
 
 dreamer.tasks.curate-workspace.schedule
-    Horario: depuración de memoria del espacio | Workspace memory curation schedule
+    Organizar los recuerdos del espacio de trabajo: programación | Tidy up workspace memories: schedule
+    older: Horario: depuración de memoria del espacio | Workspace memory curation schedule
 
 dreamer.tasks.keeper
     Guardián de la memoria | Memory keeper
@@ -74,50 +102,98 @@ dreamer.tasks.keeper.apply
 dreamer.tasks.keeper.projects
     Proyectos del guardián de la memoria | Memory keeper projects
 
+dreamer.tasks.keeper.projects.kind
+    Modo de selección de proyectos | Project selection mode
+
+dreamer.tasks.keeper.projects.projects
+    ID de los proyectos | Project IDs
+
 dreamer.tasks.keeper.schedule
-    Horario del guardián de la memoria | Memory keeper schedule
+    Guardián de la memoria: programación | Memory keeper: schedule
+    older: Horario del guardián de la memoria | Memory keeper schedule
 
 dreamer.tasks.lift-workspace
-    Paso a la memoria del espacio | Workspace memory promotion
+    Compartir recuerdos con el espacio de trabajo | Share memories with the workspace
+    older: Paso a la memoria del espacio | Workspace memory promotion
 
 dreamer.tasks.lift-workspace.schedule
-    Horario: paso a la memoria del espacio | Workspace memory promotion schedule
+    Compartir recuerdos con el espacio de trabajo: programación (sin efecto) | Share memories with the workspace: schedule
+    older: Horario: paso a la memoria del espacio | Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    Mantenimiento de la documentación | Documentation maintenance
+    Proponer cambios en los documentos del proyecto | Suggest changes to documents
+    older: Mantenimiento de la documentación | Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    Horario: mantenimiento de documentación | Documentation maintenance schedule
+    Proponer cambios en los documentos del proyecto: programación | Suggest changes to documents: schedule
+    older: Horario: mantenimiento de documentación | Documentation maintenance schedule
+
+dreamer.tasks.map-memories
+    Vincular recuerdos con archivos | Link memories to files
+
+dreamer.tasks.map-memories.schedule
+    Vincular recuerdos con archivos: programación | Link memories to files: schedule
 
 dreamer.tasks.reflect-events
-    Revisión de errores repetidos | Recurring mistake review
+    Aprender de las correcciones | Learn from corrections
+    older: Revisión de errores repetidos | Recurring mistake review
 
 dreamer.tasks.reflect-events.schedule
-    Horario: revisión de errores repetidos | Recurring mistake review schedule
+    Aprender de las correcciones: programación | Learn from corrections: schedule
+    older: Horario: revisión de errores repetidos | Recurring mistake review schedule
 
 dreamer.tasks.refresh-primers
-    Actualizar respuestas frecuentes | Primer refresh
+    Actualizar las respuestas a preguntas repetidas | Update answers to repeated questions
+    older: Actualizar respuestas frecuentes | Primer refresh
 
 dreamer.tasks.refresh-primers.schedule
-    Horario: actualizar respuestas frecuentes | Primer refresh schedule
+    Actualizar las respuestas a preguntas repetidas: programación | Update answers to repeated questions: schedule
+    older: Horario: actualizar respuestas frecuentes | Primer refresh schedule
 
 dreamer.tasks.review-user-memories
-    Revisión de recuerdos sobre el usuario | User memory review
+    Revisar las notas sobre cómo trabajas | Review what is known about you
+    older: Revisión de recuerdos sobre el usuario | User memory review
 
 dreamer.tasks.review-user-memories.schedule
-    Horario: revisión de recuerdos del usuario | User memory review schedule
+    Revisar las notas sobre cómo trabajas: programación | Review what is known about you: schedule
+    older: Horario: revisión de recuerdos del usuario | User memory review schedule
+
+dreamer.tasks.verify
+    Contrastar recuerdos con el proyecto | Check memories against the project
+
+dreamer.tasks.verify.schedule
+    Contrastar recuerdos con el proyecto: programación | Check memories against the project: schedule
+
+dreamer.tasks.verify-broad
+    Contrastar todos los recuerdos con el proyecto | Check all memories against the project
+
+dreamer.tasks.verify-broad.schedule
+    Contrastar todos los recuerdos con el proyecto: programación | Check all memories against the project: schedule
 
 embedding
-    Embeddings
+    Búsqueda por significado | Search by meaning
+    older: Embeddings
 
 embedding.api_key
     Clave de API para embeddings | Embedding API key
+
+embedding.api_key.kind
+    Tipo de clave de API | API key mode
+
+embedding.api_key.key
+    Credencial de la bóveda | Vault credential
 
 embedding.dimensions
     Dimensiones de los embeddings | Embedding dimensions
 
 embedding.document_prefix
     Prefijo de los documentos | Document prefix
+
+embedding.document_prefix.kind
+    Tipo de prefijo de los documentos | Document prefix mode
+
+embedding.document_prefix.text
+    Texto del prefijo de los documentos | Document prefix text
 
 embedding.endpoint
     Endpoint de embeddings | Embedding endpoint
@@ -126,7 +202,8 @@ embedding.input_type
     Tipo de entrada de los documentos | Document input type
 
 embedding.max_input_tokens
-    Máximo de tokens de entrada | Maximum input tokens
+    Longitud máxima de un texto (tokens) | Limit for one text (tokens)
+    older: Máximo de tokens de entrada | Maximum input tokens
 
 embedding.model
     Modelo de embeddings | Embedding model
@@ -135,10 +212,11 @@ embedding.module
     Módulo de embeddings | Embedding module
 
 embedding.provider
-    Proveedor de embeddings | Embedding provider
+    Servicio para la búsqueda por significado | Search by meaning uses
     - Motor de IA local | Local AI Engine
     - Servicio compatible con OpenAI | OpenAI-compatible service
     - Desactivado | Off
+    older: Proveedor de embeddings | Embedding provider
 
 embedding.query_input_type
     Tipo de entrada de las búsquedas | Query input type
@@ -146,23 +224,46 @@ embedding.query_input_type
 embedding.query_instruction
     Instrucción de búsqueda | Query instruction
 
+embedding.query_instruction.kind
+    Tipo de instrucción de búsqueda | Query instruction mode
+
+embedding.query_instruction.text
+    Texto de la instrucción de búsqueda | Query instruction text
+
 embedding.truncate
     Modo de recorte | Truncation mode
 
 execute_threshold_percentage
-    Umbral para reducir el contexto | Execute threshold
+    Reducir el contexto al llegar a (%) | Reduce context at (percent)
+    older: Umbral para reducir el contexto | Execute threshold
+
+execute_threshold_percentage.*
+    Reducir el contexto de estos modelos al llegar a (%) | Reduce context for these models at (percent)
+    older: Umbral del modelo para reducir el contexto | Model execute threshold
 
 execute_threshold_tokens
-    Umbral para reducir (tokens) | Execute threshold in tokens
+    Reducir el contexto al llegar a (tokens) | Reduce context at (tokens)
+    older: Umbral para reducir (tokens) | Execute threshold in tokens
+
+execute_threshold_tokens.*
+    Reducir el contexto de estos modelos al llegar a (tokens) | Reduce context for these models at (tokens)
+    older: Umbral del modelo para reducir (tokens) | Model execute threshold in tokens
 
 history_budget_percentage
-    Presupuesto para el historial | History budget
+    Parte del contexto para los resúmenes del historial antiguo | Share for summaries of older history
+    older: Presupuesto para el historial | History budget
 
 keep_reasoning_tokens
-    Tokens de razonamiento conservados | Kept reasoning tokens
+    Razonamiento que se conserva (tokens) | Reasoning that stays (tokens)
+    older: Tokens de razonamiento conservados | Kept reasoning tokens
+
+keep_reasoning_tokens.*
+    Razonamiento de estos modelos que se conserva (tokens) | Reasoning that stays for these models (tokens)
+    older: Tokens de razonamiento conservados por modelo | Reasoning tokens kept per model
 
 keep_subagents
-    Conservar los chats de resumen | Keep summary sessions
+    Conservar los chats en los que se escriben resúmenes | Keep the chats that write summaries
+    older: Conservar los chats de resumen | Keep summary sessions
 
 language
     Idioma de los resúmenes | Summary language
@@ -365,40 +466,51 @@ memory.auto_promote
     Guardar recuerdos de los resúmenes | Save memories from summaries
 
 memory.auto_search
-    Búsqueda automática en la memoria | Automatic memory search
+    Pistas para los mensajes | Memory hints
+    older: Búsqueda automática en la memoria | Automatic memory search
 
 memory.auto_search.enabled
-    Activar la búsqueda automática | Enable automatic search
+    Añadir pistas a los mensajes | Add memory hints to messages
+    older: Activar la búsqueda automática | Enable automatic search
 
 memory.auto_search.min_prompt_chars
-    Longitud mínima del mensaje | Minimum prompt length
+    Mensaje más corto con pista (caracteres) | Shortest message with a hint (characters)
+    older: Longitud mínima del mensaje | Minimum prompt length
 
 memory.auto_search.score_threshold
-    Puntuación mínima de búsqueda | Search score threshold
+    Hasta qué punto debe encajar una pista | How well a hint must fit
+    older: Puntuación mínima de búsqueda | Search score threshold
 
 memory.enabled
     Activar la memoria | Enable memory
 
 memory.git_commit_indexing
-    Indexación de commits | Commit indexing
+    Búsqueda en los commits | Search in commits
+    older: Indexación de commits | Commit indexing
 
 memory.git_commit_indexing.enabled
-    Activar la indexación de commits | Enable commit indexing
+    Incluir los commits en la búsqueda | Make commits searchable
+    older: Activar la indexación de commits | Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    Máximo de commits indexados | Maximum indexed commits
+    Máximo de commits por proyecto en la búsqueda | Searchable commits per project
+    older: Máximo de commits indexados | Maximum indexed commits
 
 memory.git_commit_indexing.since_days
-    Antigüedad de los commits indexados | Commit indexing lookback
+    Antigüedad máxima de los commits en la búsqueda (días) | How far back commits are searchable (days)
+    older: Antigüedad de los commits indexados | Commit indexing lookback
 
 memory.injection_budget_tokens
-    Presupuesto de memoria en el contexto | Memory injection budget
+    Espacio para los recuerdos en un chat (tokens) | Memories in a chat (tokens)
+    older: Presupuesto de memoria en el contexto | Memory injection budget
 
 mural
-    Imagen de la memoria | Memory mural
+    Imagen de los recuerdos | Picture of memories
+    older: Imagen de la memoria | Memory mural
 
 mural.enabled
-    Activar la imagen de la memoria | Enable memory mural
+    Mostrar más recuerdos a los modelos como imagen | Show more memories as a picture
+    older: Activar la imagen de la memoria | Enable memory mural
 
 project_docs
     Documentos del proyecto | Project documents
@@ -407,22 +519,32 @@ project_docs.enabled
     Incluir los documentos del proyecto | Include project documents
 
 prompt_surface
-    Prompts predefinidos | Prompt presets
+    Qué se dice a los modelos sobre Magic Context | What models are told about Magic Context
+    older: Prompts predefinidos | Prompt presets
 
 prompt_surface.default
-    Prompt predefinido por defecto | Default prompt preset
+    Versión del texto por defecto | Wording for every model
+    older: Prompt predefinido por defecto | Default prompt preset
 
 prompt_surface.guidance_override_path
-    Archivo que sustituye la guía | Guidance override file
+    Guía propia desde un archivo | Own guidance from a file
+    older: Archivo que sustituye la guía | Guidance override file
 
 prompt_surface.guidance_override_text
-    Texto que sustituye la guía | Guidance override text
+    Guía propia como texto | Own guidance as text
+    older: Texto que sustituye la guía | Guidance override text
 
 prompt_surface.models
-    Prompts predefinidos por modelo | Model prompt presets
+    Versión del texto para modelos concretos | Wording for single models
+    older: Prompts predefinidos por modelo | Model prompt presets
+
+prompt_surface.models.*
+    Versión del texto para estos modelos | Wording for these models
+    older: Prompt predefinido del modelo | Model prompt preset
 
 prompt_surface.tool_descriptions
-    Descripciones propias de herramientas | Tool description overrides
+    Descripciones propias de herramientas | Own tool descriptions
+    older: Descripciones propias de herramientas | Tool description overrides
 
 prompt_surface.tool_descriptions.ctx_expand
     Descripción de ctx_expand | ctx_expand description
@@ -443,31 +565,55 @@ prompt_surface.tool_descriptions.ctx_search
     Descripción de ctx_search | ctx_search description
 
 protected_tokens
-    Tokens protegidos | Protected tokens
+    Últimos resultados de herramientas que se conservan (tokens) | Newest tool results that stay (tokens)
+    older: Tokens protegidos | Protected tokens
+
+protected_tokens.kind
+    Cómo se fija la cantidad | How the amount is set
+    older: Modo de protección | Protection mode
+
+protected_tokens.tokens
+    Cantidad que se conserva (tokens) | Amount that stays (tokens)
+    older: Número de tokens protegidos | Protected token count
 
 protected_tools
-    Herramientas protegidas | Protected tools
+    Herramientas cuyos últimos resultados se conservan | Tools whose newest results stay
+    older: Herramientas protegidas | Protected tools
+
+protected_tools.*
+    Resultados conservados por herramienta | Kept results per tool
 
 rerank
-    Reordenación de los resultados | Search reranking
+    Orden de los resultados de búsqueda | Order of search results
+    older: Reordenación de los resultados | Search reranking
 
 rerank.enabled
-    Activar la reordenación | Enable search reranking
+    Ordenar los resultados por relevancia | Sort results by how well they fit
+    older: Activar la reordenación | Enable search reranking
 
 rerank.provider
-    Reordenación (ajuste antiguo) | Reranking (older setting)
+    Ordenar los resultados (ajuste antiguo) | Sort results (older setting)
+    older: Reordenación (ajuste antiguo) | Reranking (older setting)
 
 rerank.timeout_ms
-    Límite de tiempo de la reordenación | Reranking timeout
+    Límite de tiempo para ordenar (milisegundos) | Time limit for sorting (milliseconds)
+    older: Límite de tiempo de la reordenación | Reranking timeout
 
 rerank.top_n
-    Candidatos que se reordenan | Reranking candidate count
+    Número de resultados que se ordenan | Results that are sorted
+    older: Candidatos que se reordenan | Reranking candidate count
 
 rerank_backend
     Servicio de reordenación | Reranker backend
 
 rerank_backend.api_key
     Clave de API de la reordenación | Reranker API key
+
+rerank_backend.api_key.kind
+    Tipo de clave de API | API key mode
+
+rerank_backend.api_key.key
+    Credencial de la bóveda | Vault credential
 
 rerank_backend.endpoint
     Endpoint de la reordenación | Reranker endpoint

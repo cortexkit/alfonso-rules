@@ -1,0 +1,71 @@
+groups
+    Routing
+    Providers
+    Storage
+    Prompt cache
+    Context
+    Importing chats
+    Privacy
+
+account_selection
+    Account selection
+
+account_selection.routing_module
+    Routing module to use when several are installed
+
+anthropic_fallbacks
+    Claude refusal handling
+
+anthropic_fallbacks.mode
+    When Claude refuses a reply (Model Runner retries / Anthropic retries / off)
+
+backup_classes
+    Chats kept in backups (Fonso chats, workers, sidekicks...)
+
+cache
+    Prompt cache
+
+cache.provider_ttl
+    Cache lifetime by provider
+
+chatgpt_force_https
+    Send ChatGPT requests over HTTPS (troubleshooting)
+
+context_management
+    Context management (Magic Context or none), by project
+
+context_management.default
+    Default for every project
+
+context_management.projects
+    Project overrides
+
+harness_switch
+    Chat transfer compatibility
+
+import
+    Chat imports
+
+import.roots
+    Folders imports may read
+
+max_same_account_wait
+    Wait for an account's limit to reset (minutes)
+
+private_content_providers
+    Providers trusted with private browser content
+
+providers
+    Provider address overrides
+
+session_storage
+    Chat storage
+
+session_storage.encryption
+    Encrypt saved chats
+
+storage_sync
+    Drive writes
+
+storage_sync.full_flush
+    Flush the drive's cache on every save (macOS)

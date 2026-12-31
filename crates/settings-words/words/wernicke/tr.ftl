@@ -1,0 +1,11 @@
+account_service_url = Hesap hizmetinin URL’si
+org = Kuruluş
+service_account = Hizmet hesabı
+service_signing_key = Hizmetin imza anahtarı
+slack_manager = Slack yönetim uygulaması
+teams_port = Microsoft Teams portu
+who_can_ask = Sohbet botlarına kim soru sorabilir
+who_can_ask---choice-members = Kuruluşun bağlantılı her üyesi
+who_can_ask---choice-owner = Yalnızca bu bilgisayarda oturumu açık hesap
+who_can_ask---safety-balanced = Sohbet botları, kuruluşunuzun bağlantılı her üyesine yanıt verir.
+who_can_ask---safety-locked = Sohbet botları yalnızca bu bilgisayarda oturumu açık hesaba yanıt verir.

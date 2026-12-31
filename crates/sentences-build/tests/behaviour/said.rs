@@ -7,7 +7,13 @@ use sentences_build::{Built, Folder, Listed, Phrase, Place, Schema, Sources, bui
 
 /// A table from these files, with a list of values for the only sentence, `sample`.
 fn made(name: &str, files: &[(&str, &str)], values: Vec<Wanted<String>>) -> Built {
-    let path = std::env::temp_dir().join(format!("sentences-build-{}-{name}", std::process::id()));
+    // The tests run at the same time, and two of them can have a list of the same name.
+    static TURN: std::sync::atomic::AtomicU32 = std::sync::atomic::AtomicU32::new(0);
+    let turn = TURN.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let path = std::env::temp_dir().join(format!(
+        "sentences-build-{}-{turn}-{name}",
+        std::process::id()
+    ));
     fs::create_dir_all(&path).unwrap();
     for (language, words) in files {
         fs::write(path.join(format!("{language}.ftl")), words).unwrap();
@@ -73,6 +79,29 @@ fn an_exact_number_wins_over_a_plural_word_and_each_language_has_its_own() {
         );
         assert_eq!(says(&built, Language::French, &values).unwrap(), in_french);
         assert_eq!(says(&built, Language::German, &values).unwrap(), in_english);
+    }
+}
+
+/// Fluent has no dot in the name of a form, so a file writes `[events_edit]` for the word `events.edit`.
+#[test]
+fn a_word_with_a_dot_has_its_form_with_an_underscore() {
+    let words = "sample = { $change ->\n    [events_edit] Edit an event\n    [notes_edit] Edit a note\n   *[other] Change something\n}\n";
+    let change = |options: [&str; 2]| {
+        let options = options.map(str::to_owned).to_vec();
+        vec![wanted("change", Kind::Choice(options), false)]
+    };
+    let built = made(
+        "dots",
+        &[("en", words)],
+        change(["events.edit", "notes.edit"]),
+    );
+    for (word, expected) in [
+        ("events.edit", "Edit an event"),
+        ("notes.edit", "Edit a note"),
+        ("events_edit", "Change something"),
+    ] {
+        let said = says(&built, Language::English, &[Some(Filling::choice(word))]);
+        assert_eq!(said.as_deref(), Some(expected), "{word}");
     }
 }
 
@@ -326,6 +355,62 @@ fn the_table_gives_back_what_the_list_says() {
         },
     ];
     assert_eq!(wants, expected);
+}
+
+/// A name is said although its description isn't translated yet, and the description has its own key.
+#[test]
+fn a_name_can_have_a_description_that_a_translation_lacks() {
+    let path = std::env::temp_dir().join(format!("sentences-build-{}-names", std::process::id()));
+    fs::create_dir_all(&path).unwrap();
+    let write = |language: &str, words: &str| {
+        fs::write(path.join(format!("{language}.ftl")), words).unwrap();
+    };
+    write("en", "sample = Name\n    .description = What it does.\n");
+    write("de", "sample = Name auf Deutsch\n");
+    write("tr", "sample = Ad\n    .description = Ne yaptığı.\n");
+    let sources = Sources {
+        terms: Vec::new(),
+        folders: vec![Folder {
+            path: path.clone(),
+            name: "words".to_owned(),
+            schema: Schema::Described(vec![Listed {
+                id: "sample".to_owned(),
+                values: Vec::new(),
+                note: 0,
+                is_retired: false,
+                at: Place {
+                    file: "list".into(),
+                    line: 1,
+                },
+            }]),
+        }],
+        names: Vec::new(),
+    };
+    let built = build(&sources).unwrap();
+    let says = |key: &str, language| {
+        let entry = built.table().find(key)?;
+        let said = entry.has(language).then(|| entry.message(language))??;
+        Some(text(&said.say(&[])?.says))
+    };
+    assert_eq!(
+        says("words/sample", Language::German).as_deref(),
+        Some("Name auf Deutsch")
+    );
+    assert_eq!(
+        says("words/sample.description", Language::English).as_deref(),
+        Some("What it does.")
+    );
+    assert_eq!(
+        says("words/sample.description", Language::Turkish).as_deref(),
+        Some("Ne yaptığı.")
+    );
+    assert_eq!(says("words/sample.description", Language::German), None);
+
+    write("en", "sample = Name\n");
+    let problems = build(&sources).unwrap_err();
+    fs::remove_dir_all(&path).unwrap();
+    let says: Vec<&str> = problems.iter().map(|one| one.says.as_str()).collect();
+    assert_eq!(says, ["the English `sample` has no `.description`"]);
 }
 
 /// Exactly as many characters as a window of the system has room for, in the longest branch and without the value.

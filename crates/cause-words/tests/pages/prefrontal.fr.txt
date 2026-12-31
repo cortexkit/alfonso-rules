@@ -1160,6 +1160,9 @@ task_cost_changed
     all: Ce que cette tâche peut coûter a changé depuis son approbation, donc elle s’est arrêtée avant l’étape suivante.
         help: Demandez à son Fonso de la relancer. Le coût sera alors vérifié à nouveau.
 
+task_cost_declined
+    all: Vous n’avez pas autorisé la dépense liée à l’étape suivante. La tâche s’est donc arrêtée.
+
 task_ended_without_result
     all: Cette tâche s’est terminée par une erreur et n’a rien livré.
 

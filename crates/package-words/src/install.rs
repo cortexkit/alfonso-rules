@@ -507,9 +507,10 @@ fn ticks(page: &Page, around: &Around<'_>) -> Option<TicksSays> {
 
 fn yes(page: &Page, around: &Around<'_>) -> YesSays {
     let l = around.language();
-    // Only what the ticks allow is signed here, and then the system asks at once. Otherwise the computer decides whether and how it asks.
+    // Only what the ticks allow is signed here, and then the system asks at once. Otherwise the computer decides whether and how it asks,
+    // so the button can't name a check. With `Icon` its words name none anyway.
     let signs = page.permissions.as_ref().is_some_and(|its| its.ticked > 0);
-    let check = if signs {
+    let check = if signs || around.app.check == CheckBy::Icon {
         around.app.check
     } else {
         CheckBy::ThenVerify

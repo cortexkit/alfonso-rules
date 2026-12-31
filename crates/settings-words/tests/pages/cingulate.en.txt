@@ -1,0 +1,6 @@
+card_check
+    Verify it's you for approvals
+    - Tap to approve
+    - Verify it's you to approve
+    balanced, open: Everyday approvals need a tap
+    careful, locked: Everyday approvals need you to verify it's you

@@ -223,6 +223,10 @@ restore_review_not_ready
     all: La liste des automatisations à vérifier n’est pas encore prête.
         help: Réessayez dans un instant.
 
+restore_schedule_unreadable
+    all: Impossible de lire l’horaire enregistré de cette automatisation. Elle reste donc désactivée.
+        help: Supprimez-la et configurez-la à nouveau.
+
 restore_stage_failed
     all: La copie venant de la sauvegarde n’a pas pu être préparée. Ce qui était là avant n’a pas changé.
         help: Vérifiez que le disque fonctionne et qu’il reste de l’espace libre, puis réessayez.

@@ -1,0 +1,96 @@
+=== reminders.complete, with the standing approval ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Erinnerung als erledigt markieren
+Card question: Diese Erinnerung als erledigt markieren?
+Target: Reminders
+End: Noch <left until 5600000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Read first: Änderung · Nur hier zu sehen
+About the text: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste als erledigt markieren, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+Option: Einmal erlauben
+Option: Immer erlauben, Erinnerungen in dieser Liste als erledigt zu markieren
+Hint: Zum Genehmigen bestätigen, dass du es bist
+Option: Nicht erlauben
+
+=== reminders.edit, a new due time with alerts ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Erinnerung bearbeiten
+Card question: Diese Erinnerung bearbeiten?
+Target: Reminders
+End: Noch <left until 5600000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Read first: Änderung · Nur hier zu sehen
+About the text: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+Option: Einmal erlauben
+Option: Immer erlauben, Erinnerungen in dieser Liste zu bearbeiten
+Hint: Zum Genehmigen bestätigen, dass du es bist
+Option: Nicht erlauben
+
+=== events.create, with the standing approval ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Ereignis erstellen
+Card question: Dieses Ereignis erstellen?
+Target: Calendar
+End: Noch <left until 5600000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Read first: Änderung · Nur hier zu sehen
+About the text: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Ereignisse in diesem Kalender erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+Option: Einmal erlauben
+Option: Immer erlauben, Ereignisse in diesem Kalender zu erstellen
+Hint: Zum Genehmigen bestätigen, dass du es bist
+Option: Nicht erlauben
+
+=== events.edit, an event with an invitee, once only ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Ereignis bearbeiten
+Card question: Dieses Ereignis bearbeiten?
+Target: Calendar
+End: Noch <left until 5600000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Read first: Änderung · Nur hier zu sehen
+About the text: Die eingeladenen Personen werden vielleicht benachrichtigt.
+Option: Einmal erlauben
+Option: Nicht erlauben
+
+=== events.delete ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Ereignis löschen
+Card question: Dieses Ereignis löschen?
+Target: Calendar
+End: Noch <left until 5600000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Read first: Änderung · Nur hier zu sehen
+About the text: Die eingeladenen Personen werden vielleicht benachrichtigt.
+About the text: Das Ereignis hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+Option: Einmal erlauben
+Option: Nicht erlauben
+
+=== contacts.edit, a contact in two groups, one of them shared ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Kontakt bearbeiten
+Card question: Diesen Kontakt bearbeiten?
+Target: Contacts
+End: Noch <left until 5600000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Read first: Änderung · Nur hier zu sehen
+Option: Einmal erlauben
+Option: Nicht erlauben
+
+=== reminders.delete, a text near the size limit ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Erinnerung löschen
+Card question: Diese Erinnerung löschen?
+Target: Reminders
+End: Noch <left until 5600000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Read first: Änderung · Nur hier zu sehen
+About the text: Die Erinnerung hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+Option: Einmal erlauben
+Option: Nicht erlauben

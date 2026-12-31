@@ -11,7 +11,7 @@ use crate::{
     parts::{home_name, marked, name, render, unnamed},
     w,
 };
-use sentences::{Language, Of, Sentence};
+use sentences::{Filling, Language, Of, Sentence};
 
 /// Words around the changes and their effects, in the order of the page and the settings facts.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -58,8 +58,12 @@ pub struct SettingsWords {
 pub struct ChangeWords {
     /// The app's name for the module when the computer hasn't provided one.
     pub module: Option<Sentence>,
-    /// The value before in the person's language, where the computer's word for it is one that every setting can have, such as "On". It stands in
-    /// the place of [`from`](phone_approval::ChangeWords::from). `None` for every other value: then the computer's words stand there.
+    /// What the setting is called, in the person's language. It stands in the place of [`title`](phone_approval::ChangeWords::title). `None` if the
+    /// computer's title isn't exactly the one that the module publishes for this setting: then the computer's words stand there, as English.
+    pub title: Option<Sentence>,
+    /// The value before in the person's language, where the computer's word for it is the label of one of this setting's choices, such as "Ask me
+    /// first", or one that every setting can have, such as "On". It stands in the place of [`from`](phone_approval::ChangeWords::from). `None` for
+    /// every other value, so also for all that a person wrote: then the computer's words stand there.
     pub from: Option<Sentence>,
     /// The same for the value afterwards, in the place of [`to`](phone_approval::ChangeWords::to).
     pub to: Option<Sentence>,
@@ -378,13 +382,21 @@ pub(crate) fn show(
 
 fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&str>) -> ChangeWords {
     let change = settings.changes.get(row.change);
+    let known = change.and_then(|one| Known::at(&one.module_id, &one.path));
+    let value_words = |value: &[Part]| {
+        let english = plain(value)?;
+        let label = known.as_ref().and_then(|one| one.choice(lang, english));
+        label.or_else(|| common(lang, english))
+    };
     ChangeWords {
         module: row
             .words
             .is_none()
             .then(|| heading(lang, change.map_or("", |one| &one.module_id))),
-        from: row.words.as_ref().and_then(|one| common(lang, &one.from)),
-        to: row.words.as_ref().and_then(|one| common(lang, &one.to)),
+        title: (row.words.as_ref().zip(known.as_ref()))
+            .and_then(|(one, known)| known.title(lang, plain(&one.title)?)),
+        from: row.words.as_ref().and_then(|one| value_words(&one.from)),
+        to: row.words.as_ref().and_then(|one| value_words(&one.to)),
         values: change.map(|one| {
             (
                 value(lang, &one.old),
@@ -398,12 +410,69 @@ fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&st
     }
 }
 
+/// A text without anything in it that nobody can see. With such a character it isn't one that a module publishes.
+fn plain(text: &[Part]) -> Option<&str> {
+    match text {
+        [Part::Words(text)] => Some(text),
+        _ => None,
+    }
+}
+
+/// A setting whose texts are published.
+struct Known<'a> {
+    module: &'a str,
+    path: &'static str,
+}
+
+impl<'a> Known<'a> {
+    fn at(module_id: &'a str, pointer: &str) -> Option<Self> {
+        let module = match module_id {
+            // Earlier computers used other ids for the same part.
+            "subc" => "daemon",
+            "prefrontal-core" | "reserved:prefrontal-core" => "prefrontal",
+            "thalamus" => "thalamus-harness",
+            same => same,
+        };
+        let path = settings_words::path_at(module, pointer)?;
+        Some(Self { module, path })
+    }
+
+    fn choice(&self, lang: Language, english: &str) -> Option<Sentence> {
+        settings_words::choice(lang, self.module, self.path, english)
+    }
+
+    /// The setting's own title, or one with the title of its group before it, as in "Search: Enabled". If one of the two isn't known, all of it
+    /// stays English.
+    fn title(&self, lang: Language, english: &str) -> Option<Sentence> {
+        const MARK: &str = ": ";
+        let own = |english| settings_words::title(lang, self.module, self.path, english);
+        own(english).or_else(|| {
+            english.match_indices(MARK).find_map(|(at, _)| {
+                let (group, rest) = english.split_at_checked(at)?;
+                let setting = own(rest.strip_prefix(MARK)?)?;
+                let group = self.group(lang, group)?;
+                Some(w::settings::settings_in_group(
+                    lang,
+                    Filling::words(group),
+                    Filling::words(setting),
+                ))
+            })
+        })
+    }
+
+    /// What stands above this setting: another one that it belongs to, or a heading on the module's page of settings.
+    fn group(&self, lang: Language, english: &str) -> Option<Sentence> {
+        let above = self.path.rmatch_indices('.');
+        above
+            .filter_map(|(at, _)| self.path.get(..at))
+            .find_map(|path| settings_words::title(lang, self.module, path, english))
+            .or_else(|| settings_words::group(lang, self.module, english))
+    }
+}
+
 /// A value that every setting can have. The computer writes it in English, and nothing else can be meant by exactly these letters.
-fn common(lang: Language, value: &[Part]) -> Option<Sentence> {
-    let [Part::Words(text)] = value else {
-        return None;
-    };
-    Some(match text.as_str() {
+fn common(lang: Language, value: &str) -> Option<Sentence> {
+    Some(match value {
         "On" => w::settings::settings_value_on(lang),
         "Off" => w::settings::settings_value_off(lang),
         "not set" => w::settings::settings_not_set(lang),
@@ -654,7 +723,7 @@ pub(crate) fn module(id: &str) -> w::Module {
         "striatum" => w::Module::Striatum,
         "subc-mcp" => w::Module::Mcp,
         "synapse" => w::Module::Synapse,
-        "thalamus" => w::Module::Thalamus,
+        "thalamus" | "thalamus-harness" => w::Module::Thalamus,
         "wernicke" => w::Module::Wernicke,
         _ => w::Module::OtherService,
     }

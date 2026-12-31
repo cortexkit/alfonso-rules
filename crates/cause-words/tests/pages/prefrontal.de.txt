@@ -1160,6 +1160,9 @@ task_cost_changed
     all: Was diese Aufgabe kosten kann, hat sich seit der Genehmigung geändert. Deshalb wurde sie vor dem nächsten Schritt gestoppt.
         help: Bitte ihren Fonso, die Aufgabe noch einmal zu starten. Die Kosten werden dann neu geprüft.
 
+task_cost_declined
+    all: Die Aufgabe wurde gestoppt, weil du die Kosten für den nächsten Schritt nicht genehmigt hast.
+
 task_ended_without_result
     all: Diese Aufgabe endete mit einem Fehler und hat nichts geliefert.
 

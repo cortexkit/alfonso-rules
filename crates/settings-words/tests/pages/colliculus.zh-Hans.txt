@@ -1,0 +1,210 @@
+groups
+    通话 | Calls
+    限制 | Limits
+    语音消息 | Voice messages
+    隐私 | Privacy
+
+call_model
+    通话模型 | Call model
+    - OpenAI GPT-Live 1.2
+    - Google Gemini Live 1
+    - Google Gemini Live Duplex 1
+
+call_voice_gemini
+    通话语音 | Call voice
+    - Fola
+    - Zephyr（明亮） | Zephyr (Bright)
+    - Puck（欢快） | Puck (Upbeat)
+    - Charon（讲解型） | Charon (Informative)
+    - Kore（坚定） | Kore (Firm)
+    - Fenrir（易激动） | Fenrir (Excitable)
+    - Leda（年轻） | Leda (Youthful)
+    - Orus（坚定） | Orus (Firm)
+    - Aoede（轻快） | Aoede (Breezy)
+    - Callirrhoe（随和） | Callirrhoe (Easy-going)
+    - Autonoe（明亮） | Autonoe (Bright)
+    - Enceladus（气声） | Enceladus (Breathy)
+    - Iapetus（清晰） | Iapetus (Clear)
+    - Umbriel（随和） | Umbriel (Easy-going)
+    - Algieba（顺滑） | Algieba (Smooth)
+    - Despina（顺滑） | Despina (Smooth)
+    - Erinome（清晰） | Erinome (Clear)
+    - Algenib（沙哑） | Algenib (Gravelly)
+    - Rasalgethi（讲解型） | Rasalgethi (Informative)
+    - Laomedeia（欢快） | Laomedeia (Upbeat)
+    - Achernar（柔和） | Achernar (Soft)
+    - Alnilam（坚定） | Alnilam (Firm)
+    - Schedar（平稳） | Schedar (Even)
+    - Gacrux（成熟） | Gacrux (Mature)
+    - Pulcherrima（直率） | Pulcherrima (Forward)
+    - Achird（友好） | Achird (Friendly)
+    - Zubenelgenubi（随意） | Zubenelgenubi (Casual)
+    - Vindemiatrix（温柔） | Vindemiatrix (Gentle)
+    - Sadachbia（活泼） | Sadachbia (Lively)
+    - Sadaltager（博学） | Sadaltager (Knowledgeable)
+    - Sulafat（温暖） | Sulafat (Warm)
+
+call_voice_gemini_duplex
+    通话语音 | Call voice
+    - Fola
+    - Zephyr（明亮） | Zephyr (Bright)
+    - Puck（欢快） | Puck (Upbeat)
+    - Charon（讲解型） | Charon (Informative)
+    - Kore（坚定） | Kore (Firm)
+    - Fenrir（易激动） | Fenrir (Excitable)
+    - Leda（年轻） | Leda (Youthful)
+    - Orus（坚定） | Orus (Firm)
+    - Aoede（轻快） | Aoede (Breezy)
+    - Callirrhoe（随和） | Callirrhoe (Easy-going)
+    - Autonoe（明亮） | Autonoe (Bright)
+    - Enceladus（气声） | Enceladus (Breathy)
+    - Iapetus（清晰） | Iapetus (Clear)
+    - Umbriel（随和） | Umbriel (Easy-going)
+    - Algieba（顺滑） | Algieba (Smooth)
+    - Despina（顺滑） | Despina (Smooth)
+    - Erinome（清晰） | Erinome (Clear)
+    - Algenib（沙哑） | Algenib (Gravelly)
+    - Rasalgethi（讲解型） | Rasalgethi (Informative)
+    - Laomedeia（欢快） | Laomedeia (Upbeat)
+    - Achernar（柔和） | Achernar (Soft)
+    - Alnilam（坚定） | Alnilam (Firm)
+    - Schedar（平稳） | Schedar (Even)
+    - Gacrux（成熟） | Gacrux (Mature)
+    - Pulcherrima（直率） | Pulcherrima (Forward)
+    - Achird（友好） | Achird (Friendly)
+    - Zubenelgenubi（随意） | Zubenelgenubi (Casual)
+    - Vindemiatrix（温柔） | Vindemiatrix (Gentle)
+    - Sadachbia（活泼） | Sadachbia (Lively)
+    - Sadaltager（博学） | Sadaltager (Knowledgeable)
+    - Sulafat（温暖） | Sulafat (Warm)
+
+call_voice_gpt_live
+    通话语音 | Call voice
+    - Marin
+    - Yomna（阿拉伯语，埃及） | Yomna (Arabic, Egyptian)
+    - Nader（阿拉伯语，埃及） | Nader (Arabic, Egyptian)
+    - Pearl（英语，澳大利亚） | Pearl (English, Australian)
+    - Quartz（英语，澳大利亚） | Quartz (English, Australian)
+    - Ripple（英语，澳大利亚） | Ripple (English, Australian)
+    - Halo（英语，英国） | Halo (English, British)
+    - Vesper（英语，英国） | Vesper (English, British)
+    - Aabha（英语，印度） | Aabha (English, Indian)
+    - Willow（英语，爱尔兰） | Willow (English, Irish)
+    - Stone（英语，爱尔兰） | Stone (English, Irish)
+    - Gleam（英语，北美） | Gleam (English, North American)
+    - Meridian（英语，北美） | Meridian (English, North American)
+    - Bossa（葡萄牙语，巴西） | Bossa (Portuguese, Brazilian)
+    - Tempo（葡萄牙语，巴西） | Tempo (Portuguese, Brazilian)
+    - Beacon（英语，菲律宾） | Beacon (English, Filipino)
+    - Delta（英语，美国南部） | Delta (English, Southern U.S.)
+    - Cinder（英语，美国南部） | Cinder (English, Southern U.S.)
+    - Calandria（西班牙语，阿根廷） | Calandria (Spanish, Argentine)
+    - Compás（西班牙语，阿根廷） | Compás (Spanish, Argentine)
+    - Hornero（西班牙语，阿根廷） | Hornero (Spanish, Argentine)
+    - Luciérnaga（西班牙语，墨西哥） | Luciérnaga (Spanish, Mexican)
+    - Destello（西班牙语，墨西哥） | Destello (Spanish, Mexican)
+    - Senda（西班牙语，西班牙） | Senda (Spanish, Spain)
+    - Lino（西班牙语，西班牙） | Lino (Spanish, Spain)
+    - Nuri（德语） | Nuri (German)
+    - Juni（德语） | Juni (German)
+    - Flitz（德语） | Flitz (German)
+    - Brise（法语） | Brise (French)
+    - Sillage（法语） | Sillage (French)
+    - Nira（印地语） | Nira (Hindi)
+    - Harema（日语） | Harema (Japanese)
+    - Shida（日语） | Shida (Japanese)
+    - Noeul（韩语） | Noeul (Korean)
+    - Sandeul（韩语） | Sandeul (Korean)
+    - Bailin（普通话） | Bailin (Mandarin Chinese)
+    - Tanyang（普通话） | Tanyang (Mandarin Chinese)
+    - Yaz（土耳其语） | Yaz (Turkish)
+    - Orkun（土耳其语） | Orkun (Turkish)
+
+interactive_max_s
+    短录音的时长上限 | Short recording limit
+
+local_speech_model
+    这台电脑上的语音识别模型 | Speech model on this computer
+    - Qwen3-ASR
+    - Parakeet
+
+pack_max_bytes
+    拼写提示的大小上限 | Spelling hints size limit
+
+privacy
+    隐私 | Privacy
+
+privacy.image
+    图片 | Images
+
+privacy.image.media
+    图片 | Images
+    - 允许使用云端引擎 | Cloud engines allowed
+    - 只留在我的设备上 | Keep on my devices
+
+privacy.stream_transcribe
+    实时听写 | Live dictation
+
+privacy.stream_transcribe.bias_remote
+    发送拼写提示 | Send spelling hints
+
+privacy.stream_transcribe.media
+    音频 | Audio
+    - 允许使用云端引擎 | Cloud engines allowed
+    - 只留在我的设备上 | Keep on my devices
+    balanced, careful, open: 实时听写使用云端语音引擎 | Live dictation uses cloud speech engines
+    locked: 实时听写只留在你的设备上 | Live dictation stays on your devices
+
+privacy.transcribe
+    语音消息和 Fonso 转写 | Voice messages and Fonso transcripts
+
+privacy.transcribe.bias_remote
+    发送拼写提示 | Send spelling hints
+    balanced, careful, open: Fonso 的名称会随语音消息和 Fonso 转写一起发送，以便拼写更准确 | Fonso names go with voice messages and Fonso transcripts for better spelling
+    locked: Fonso 的名称绝不会随语音消息或 Fonso 转写一起发送 | Fonso names never go with voice messages or Fonso transcripts
+
+privacy.transcribe.media
+    音频 | Audio
+    - 允许使用云端引擎 | Cloud engines allowed
+    - 只留在我的设备上 | Keep on my devices
+    balanced, careful, open: 语音消息和 Fonso 转写可以使用云端语音引擎 | Voice messages and Fonso transcripts can use cloud speech engines
+    locked: 语音消息和 Fonso 转写的音频只留在你的设备上 | Audio for voice messages and Fonso transcripts stays on your devices
+
+provider_rate_per_min
+    各提供商的请求上限 | Provider request caps
+
+queue_depth
+    队列长度 | Queue size
+
+queue_full_retry_ms
+    队列已满时的重试等待 | Retry wait when queue is full
+
+realtime_concurrency
+    同时进行的通话和听写 | Calls and dictation at once
+
+renewal_retry_ms
+    续期重试的等待时间 | Renewal retry wait
+
+transcribe_concurrency
+    同时进行的转写 | Transcriptions at once
+
+vendor_timeout_s
+    提供商时限 | Provider timeout
+
+voice_message_model
+    语音消息模型 | Voice message model
+    - 自动 | Automatic
+    - Qwen3-ASR（在这台电脑上） | Qwen3-ASR (on this computer)
+    - Parakeet（在这台电脑上） | Parakeet (on this computer)
+    - Google Gemini 4 Hydrogen
+    - Google Gemini 3.5 Transcribe
+    - OpenAI GPT Transcribe
+    - Deepgram Nova-3
+    - AssemblyAI STT 3.7
+    - Speechmatics Enhanced
+    - Rev AI Machine Transcription
+
+voice_message_order
+    语音消息 | Voice messages
+    - 优先在这台电脑上 | On this computer first
+    - 优先在线 | Online first

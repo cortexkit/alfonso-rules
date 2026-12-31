@@ -1,0 +1,11 @@
+account_service_url = 账户服务 URL
+org = 组织
+service_account = 服务账户
+service_signing_key = 服务的签名密钥
+slack_manager = Slack 管理应用
+teams_port = Microsoft Teams 端口
+who_can_ask = 谁可以向聊天机器人提问
+who_can_ask---choice-members = 组织中任何已关联的成员
+who_can_ask---choice-owner = 仅限这台电脑所登录的账户
+who_can_ask---safety-balanced = 聊天机器人会回答你的组织中任何已关联的成员。
+who_can_ask---safety-locked = 聊天机器人只回答这台电脑所登录的账户。

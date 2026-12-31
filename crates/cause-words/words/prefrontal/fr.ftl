@@ -788,6 +788,7 @@ switch_turn_waits_for_sign_in = Ce Fonso est au milieu d’une réponse qui atte
     .help = Connectez-vous ou arrêtez cette réponse. Puis réessayez.
 switch_turn_waits_for_spending = Ce Fonso est au milieu d’une réponse qui attend votre décision sur une limite de dépenses.
     .help = Décidez ou arrêtez cette réponse. Puis réessayez.
+task_cost_declined = Vous n’avez pas autorisé la dépense liée à l’étape suivante. La tâche s’est donc arrêtée.
 task_goes_on_without_extra_cost = Une limite de dépenses a été atteinte. La tâche continue avec un modèle sans frais supplémentaires. Vous n’avez rien à faire.
 task_waits_for_model = { $waits_for ->
     [missing] La tâche attend un modèle.

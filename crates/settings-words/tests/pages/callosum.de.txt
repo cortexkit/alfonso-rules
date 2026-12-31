@@ -1,0 +1,75 @@
+audit
+    Audit-Protokoll | Audit
+
+audit.keep_days
+    Audit-Einträge aufbewahren (Tage) | Days to keep audit records
+
+audit.max_records
+    Maximale Anzahl Audit-Einträge | Maximum audit records
+
+cloud
+    Cloud
+
+cloud.relay_url
+    URL des Relays | Relay URL
+
+cloud.service_url
+    URL des Dienstes | Service URL
+
+devices
+    Geräte | Devices
+
+devices.access_changes_from
+    Wo Gerätezugriff gewährt werden darf | Allow device access changes from
+
+devices.call_time_limit_minutes
+    Zeitlimit für Aufrufe | Call time limit
+
+devices.calls_at_once
+    Gleichzeitige Aufrufe | Concurrent calls
+
+devices.change_records_keep_hours
+    Änderungseinträge behalten (Stunden) | Hours to keep change records
+
+devices.change_records_max
+    Maximale Anzahl Änderungseinträge | Maximum change records
+
+devices.change_records_max_mb
+    Maximaler Speicher für Änderungseinträge | Maximum change-record storage
+
+devices.confirm_hub_change
+    Identität bestätigen vor Wechsel der Zentrale | Verify it's you to change the message hub
+
+devices.confirm_sharing_on
+    Identität bestätigen vor dem Teilen | Verify it's you to turn on sharing
+
+devices.live_watches
+    Laufende Beobachtungen | Live watches
+
+devices.max_message_mb
+    Maximale Nachrichtengröße | Maximum message size
+
+devices.quantum_safe_link
+    Quantensichere Verbindungen | Quantum-safe connections
+
+devices.reconnect_grace_seconds
+    Zeit zum Wiederverbinden | Reconnect grace period
+
+network
+    Netzwerk | Network
+
+network.announce_on_local_network
+    Im lokalen Netzwerk sichtbar sein | Announce on the local network
+
+network.listen_address
+    Adresse für eingehende Verbindungen | Listen address
+
+network.router_port_mapping
+    Portweiterleitung im Router (UPnP) | Router port mapping (UPnP)
+
+remote_tools
+    Werkzeuge anderer Computer | Remote tools
+
+remote_tools.enabled
+    Werkzeuge auf anderen Computern nutzen | Use tools on other computers
+    locked: Deine Werkzeuge auf anderen Computern sind aus | Your tools on other computers are off

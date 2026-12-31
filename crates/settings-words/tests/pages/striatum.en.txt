@@ -1,0 +1,317 @@
+accounts
+    Default account settings
+
+accounts.floors
+    Minimum quotas by pool
+
+accounts.floors.[].model
+    Model covered by this minimum
+
+accounts.floors.[].pool
+    Quota pool
+
+accounts.floors.[].remaining_percent
+    Minimum remaining quota (%)
+
+accounts.floors.[].window_minutes
+    Quota window (minutes)
+
+accounts.hold_when_reset_within
+    Longest time to wait for a quota reset
+
+accounts.max_hold
+    Maximum wait for an account
+
+accounts.order
+    Preferred account order
+
+accounts.ordered
+    Main or fallback accounts first
+    - Main accounts first
+    - Fallback accounts first
+
+accounts.paid_credits
+    Allow paid credits
+
+accounts.soft_quota_remaining_percent
+    Preferred remaining quota (%)
+
+accounts.strategy
+    Account selection
+    - Keep conversations on their account
+    - Keep conversations, spread new ones
+    - Spread every run
+    - Fixed order
+
+accounts.unknown_reset_retry
+    Retry delay when reset time is unknown (no longer used)
+
+accounts.weekly_reserve_percent
+    Weekly quota kept from new conversations (%)
+
+catalog
+    Model catalog refresh
+
+catalog.poll_ms
+    Refresh interval (milliseconds)
+
+concurrency
+    Concurrent request limits
+
+concurrency.accounts
+    Limits by account
+
+concurrency.enforcement_enabled
+    Enforce request limits
+
+concurrency.models
+    Limits by model
+
+concurrency.plans
+    Limits by plan
+
+concurrency.providers
+    Limits by provider
+
+consecutive_terminal_failure_threshold
+    Failures before a route is avoided
+
+consumer_priorities
+    Consumer priorities
+
+consumers
+    Consumers
+
+delegated_providers
+    Providers for delegated work
+
+demand_exponent
+    How quickly the reasoning target rises
+
+head_agents
+    Agents allowed to use reserved quota
+
+min_best_effort_adequacy
+    Minimum fit for a fallback model
+
+model_limits
+    Model token limits
+
+model_limits.alfonsos
+    Alfonso overrides
+
+models
+    Model overrides
+
+overqualification
+    Penalty for using stronger models
+
+overqualification.base
+    Starting penalty
+
+overqualification.doubling
+    Extra reasoning score to double the penalty
+
+overqualification.mode
+    Penalty method
+
+overqualification.threshold
+    Extra reasoning score allowed without penalty
+
+paid_keys
+    When to use pay-per-use keys
+
+panels
+    Model selection for panels
+
+panels.audit
+    Audit panel
+
+panels.audit.by
+    Ranking for leading models
+
+panels.audit.extra
+    Number of additional models
+
+panels.audit.extra_by
+    Selection of additional models
+
+panels.audit.floor
+    Minimum panel quality score
+
+panels.audit.top_k
+    Number of leading models
+
+panels.design_review
+    Design review panel
+
+panels.design_review.by
+    Ranking for leading models
+
+panels.design_review.extra
+    Number of additional models
+
+panels.design_review.extra_by
+    Selection of additional models
+
+panels.design_review.floor
+    Minimum panel quality score
+
+panels.design_review.top_k
+    Number of leading models
+
+panels.diagnose
+    Diagnosis panel
+
+panels.diagnose.by
+    Ranking for leading models
+
+panels.diagnose.extra
+    Number of additional models
+
+panels.diagnose.extra_by
+    Selection of additional models
+
+panels.diagnose.floor
+    Minimum panel quality score
+
+panels.diagnose.top_k
+    Number of leading models
+
+panels.evaluate
+    Evaluation panel
+
+panels.evaluate.by
+    Ranking for leading models
+
+panels.evaluate.extra
+    Number of additional models
+
+panels.evaluate.extra_by
+    Selection of additional models
+
+panels.evaluate.floor
+    Minimum panel quality score
+
+panels.evaluate.top_k
+    Number of leading models
+
+panels.explain
+    Explanation panel
+
+panels.explain.by
+    Ranking for leading models
+
+panels.explain.extra
+    Number of additional models
+
+panels.explain.extra_by
+    Selection of additional models
+
+panels.explain.floor
+    Minimum panel quality score
+
+panels.explain.top_k
+    Number of leading models
+
+panels.lab
+    Lab panel
+
+panels.lab.by
+    Ranking for leading models
+
+panels.lab.extra
+    Number of additional models
+
+panels.lab.extra_by
+    Selection of additional models
+
+panels.lab.floor
+    Minimum panel quality score
+
+panels.lab.top_k
+    Number of leading models
+
+panels.spec
+    Specification panel
+
+panels.spec.by
+    Ranking for leading models
+
+panels.spec.extra
+    Number of additional models
+
+panels.spec.extra_by
+    Selection of additional models
+
+panels.spec.floor
+    Minimum panel quality score
+
+panels.spec.top_k
+    Number of leading models
+
+personal_models
+    Personal model orders
+
+pin_origin_callers
+    Callers allowed to mark user choices
+
+providers
+    Providers
+
+purchased_credit_for
+    Tasks allowed to spend bought API credit
+
+quality_at_100
+    Quality score for difficulty 100
+
+quota_model_pools
+    Additional model quota pools
+
+quota_model_pools.[].model_prefix
+    Model name prefix
+
+quota_model_pools.[].pool
+    Additional quota pool
+
+retention
+    Routing history retention
+
+retention.account_observation_days
+    Runner reports (days)
+
+retention.account_selection_days
+    Account selections (days)
+
+retention.model_route_decisions_days
+    Routing decision summaries (days)
+
+retention.model_route_decisions_full_detail_days
+    Full routing decision details (days)
+
+retention.model_route_decisions_full_detail_sample_one_in
+    Long-term detail sampling (one in N)
+
+retention.model_route_usage_days
+    Request usage records (days)
+
+runners
+    Runners routing may use
+
+runners.[].harness
+    Harness
+
+runners.[].module
+    Runner module
+
+runners.[].routes
+    Allowed routes
+
+runners.[].tool_capabilities
+    Available tool capabilities
+
+runners.[].via_vault
+    Require an account credential
+
+subscription_multipliers
+    Subscription cost divisors

@@ -1,0 +1,50 @@
+claude
+    Claude
+
+claude.auto_use_resets
+    Gespeicherte Resets automatisch nutzen | Automatically use saved resets
+
+claude.saved_resets
+    Gespeicherte Resets nutzen | Use saved resets
+    - Nur von Hand | Only by hand
+    - Bevor er verfällt | Before it expires
+    - Wenn Arbeit stoppen würde und bevor er verfällt | When work would stop, and before it expires
+
+codex
+    ChatGPT
+
+codex.auto_use_resets
+    Gespeicherte Resets automatisch nutzen | Automatically use saved resets
+
+codex.redeem_on_account_wall_min_reset_secs
+    Reset für ein Konto am Limit nutzen | Use a reset on a limited account
+
+codex.saved_resets
+    Gespeicherte Resets nutzen | Use saved resets
+    - Nur von Hand | Only by hand
+    - Bevor er verfällt | Before it expires
+    - Wenn Arbeit stoppen würde und bevor er verfällt | When work would stop, and before it expires
+
+litellm
+    LiteLLM
+
+litellm.base_url
+    Proxy-URL | Proxy URL
+
+muse
+    Meta Muse
+
+muse.team_id
+    Team-ID | Team ID
+
+saved_resets
+    Gespeicherte Resets | Saved resets
+
+saved_resets.at_limit_before_expiry_secs
+    Am Limit: ein Reset, der bald verfällt | A reset that ends soon, at the limit
+
+saved_resets.before_expiry_secs
+    Letzte Chance, bevor ein Reset verfällt | Last chance before a reset ends
+
+saved_resets.min_wait_secs
+    Kürzeste Wartezeit, die einen Reset lohnt | Shortest wait worth a reset

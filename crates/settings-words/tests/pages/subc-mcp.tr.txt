@@ -1,0 +1,20 @@
+harness
+    Uygulamaya özel ayarlar | App overlays
+
+prompts
+    İstemler | Prompts
+
+prompts.default_enabled
+    İstemleri varsayılan olarak göster | Show prompts by default
+
+prompts.overrides
+    İsteme özel ayarlar | Prompt overrides
+
+providers
+    Sağlayıcılar | Providers
+
+refresh
+    Değişikliklerin geçerli olacağı an | When changes apply
+
+surface_mode
+    Araçların sunulma şekli | Tool exposure

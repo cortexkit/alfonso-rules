@@ -138,7 +138,16 @@ fn where_a_computers_own_reason_may_stand() {
         let has_times = [", next", ", end", ", same", ", time"]
             .iter()
             .any(|time| name.contains(time));
-        if !matches!(state, State::Waiting { .. } | State::Stopped { .. }) || has_times {
+        // Nothing is said while only the files are going out.
+        let is_silent = matches!(
+            state,
+            State::Waiting {
+                what: WaitsFor::Files,
+                ..
+            }
+        );
+        if !matches!(state, State::Waiting { .. } | State::Stopped { .. }) || has_times || is_silent
+        {
             continue;
         }
         let own = says(&state, &to_rowan(), Language::English);

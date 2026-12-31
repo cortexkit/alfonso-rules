@@ -1,0 +1,88 @@
+approvals
+    批准 | Approvals
+
+approvals.device_check
+    批准时验证身份 | Verify it's you for approvals
+
+approvals.website_access
+    每次批准的网站访问权限 | Website access per approval
+    - 完全访问网站 | Full site access
+    - 按级别询问 | Ask by level
+    balanced, open: 一次批准就会在列出的网站上给予“完全访问网站” | One approval gives Full site access on named sites
+    careful, locked: 按需批准“浏览”、“编辑”或“完全访问网站” | Approve Browse, Edit or Full site access as needed
+
+browser
+    Fonso 的浏览器 | Fonso browser
+
+browser.browser_exit_observation_deadline_ms
+    浏览器退出检查的时限 | Browser exit check time limit
+
+browser.browser_idle_timeout_minutes
+    多久后关闭闲置的浏览器 | Close an unused browser after
+
+browser.browser_idle_timeout_ms
+    多久后关闭闲置的浏览器（毫秒） | Close an unused browser after (milliseconds)
+
+browser.executable_path
+    浏览器程序 | Browser program
+
+browser.expected_identity
+    预期的浏览器身份 | Expected browser identity
+
+browser.launch_handshake_deadline_ms
+    浏览器启动时限 | Browser start time limit
+
+browser.mode
+    Fonso 的浏览器 | Fonso browser
+    - 自动 | Automatic
+    - 关闭 | Off
+
+browser.navigation_settle_deadline_ms
+    页面加载时限 | Page load time limit
+
+browser.termination_grace_period_ms
+    浏览器关闭时限 | Browser close time limit
+
+browser.website_approval
+    网站批准 | Website approval
+    balanced, careful, locked: 每个新网站都会询问你 | Each new website asks you
+    open: 所有公开网站最高到“编辑”；“完全访问网站”仅限列出的网站 | All public websites up to Edit; Full site access only on named sites
+
+computer_use
+    桌面控制 | Desktop control
+
+computer_use.agent_cursor
+    显示 Fonso 的光标 | Show the Fonso's cursor
+
+computer_use.app_approval
+    应用批准 | App approval
+    balanced, careful, locked: 每个新应用都会询问你 | Each new app asks you
+    open: 已签名的应用不询问 | Signed apps don't ask
+
+computer_use.app_use
+    应用的使用方式 | How apps are used
+
+computer_use.permission_notices
+    Mac 请求权限时通知我 | Tell you when your Mac asks for a permission
+
+computer_use.takeover_approval
+    接管鼠标的批准 | Takeover approval
+    balanced, careful, open: 一次批准允许在一个应用中使用你的鼠标 30 分钟 | One approval allows use of your mouse in an app for 30 minutes
+    locked: 每次使用你的鼠标都会询问你 | Each use of your mouse asks you
+
+health
+    状态检查 | Health checks
+
+health.dispatch_heartbeat_stale_ms
+    多久后报告卡住的操作 | Report a stuck action after
+
+health.queue_age_stale_ms
+    多久后报告等待中的操作 | Report a waiting action after
+
+user_browser
+    你的 Chrome 标签页 | Your Chrome tabs
+
+user_browser.website_approval
+    你的 Chrome 标签页中的网站批准 | Website approval in your Chrome tabs
+    balanced, careful, locked: 你的 Chrome 中每个新网站都会询问你 | Each new website in your Chrome asks you
+    open: 你的 Chrome：所有公开网站最高到“编辑”；完全访问仅限列出的网站 | Your Chrome: all public websites up to Edit; Full only on named sites

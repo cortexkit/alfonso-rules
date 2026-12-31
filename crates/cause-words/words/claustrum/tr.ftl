@@ -73,6 +73,8 @@ key_store_unavailable = { $computer ->
        *[other] { $computer } bilgisayarının parola deposu kilitli veya yanıt vermiyor.
     }
     .help = Kasanın kendi anahtarını okuyabilmesi için parola deposunun kilidini açın.
+restore_no_recovery_key = Bu yedekteki kasanın hiç kurtarma anahtarı olmamış. Bu yüzden kasanın kopyasını kimse açamaz. Diğer verileriniz yine de geri yüklenebilir.
+    .help = Bu bilgisayarda yeniden oturum açın ve anahtarlarınızla parolalarınızı yeniden kaydedin.
 needs_recovery_key = Kasa, bu yedeğin kurtarma anahtarını istiyor.
     .help = Yedek alındığında kullandığınız kurtarma anahtarını girin.
 needs_sign_in = Kayıtlı bir anahtarla veya oturumla ilgilenmeniz gerekiyor.

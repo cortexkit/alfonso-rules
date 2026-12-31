@@ -10,6 +10,9 @@ e881dd44ced3a76c4a7a8283ad99bc61a61a2e840e91776eca1a4887c0229ab2  call-card-v1/d
 16891ee2357855289d86a0080ad157330d984716af063067cc3ce4533cebe772  chat-list-asleep-v1-pretag/an-hour-later.json
 16891ee2357855289d86a0080ad157330d984716af063067cc3ce4533cebe772  chat-list-asleep-v1-pretag/asleep.json
 86f08e0c08c7e3e5a5f9dc5f53538c8198ede52d3c4e4fdd590dd07f6370769b  chat-list-asleep-v1-pretag/awake.json
+8db07cac9e61f0bc561e424b3269a61dc85f19329231a26cfdb5b340b9b1beff  chat-list-awaits-record-v1/README.md
+c277fc79283c7a178ce56e15fb4e74c0eabaabe3ae4ca1d6b66d79eb1b2c36c6  chat-list-awaits-record-v1/SHA256SUMS
+c48bdafbb003d70257ce818550ee206c75edbd24de6ad84f941da4e8340d6a81  chat-list-awaits-record-v1/awaits-record.json
 58eca63e9e270e537e2f46472584600748dc15d9a10a6fe48d94feba12d8bbc4  chat-list-changed-by-v1/full.json
 11d235b2d06e5deb3d1b693f27bd78c5362994c7be4234d4bc98fddfd74561ba  chat-list-changed-by-v1/simple.json
 c81671b687f6537c3049a6d614a85c5dfd77bd8bf031b9ed22da11a30a2247af  chat-list-draft-6/chat-states.json

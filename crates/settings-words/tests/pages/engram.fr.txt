@@ -1,0 +1,5 @@
+backupHour
+    Heure préférée de sauvegarde | Preferred backup hour
+
+meteredUploadOptin
+    Envoyer même en connexion limitée | Upload on metered networks

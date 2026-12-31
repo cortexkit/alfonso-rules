@@ -1,0 +1,5 @@
+backupHour
+    Preferred backup hour
+
+meteredUploadOptin
+    Upload on metered networks

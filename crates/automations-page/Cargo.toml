@@ -1,0 +1,28 @@
+[package]
+name = "automations-page"
+description = "What stands where on the phones' page of automations, and its words: without connection, clock, thread or file"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# For the look of a time and a date.
+chat-words.workspace = true
+# Only the calendar. The moment and the time zone come from the app.
+chrono.workspace = true
+sentences.workspace = true
+# For a search that finds "Zoë" when somebody types "zoe".
+unicode-normalization = "0.1.26"
+
+[build-dependencies]
+sentences-build.workspace = true
+
+# One test program for all behaviour, so that a change in the library links once and not once per topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

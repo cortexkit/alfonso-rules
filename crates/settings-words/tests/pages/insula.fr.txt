@@ -1,0 +1,50 @@
+claude
+    Claude
+
+claude.auto_use_resets
+    Utiliser automatiquement les réinitialisations en réserve | Automatically use saved resets
+
+claude.saved_resets
+    Utiliser les réinitialisations en réserve | Use saved resets
+    - À la main uniquement | Only by hand
+    - Avant son expiration | Before it expires
+    - Si le travail va s’arrêter, et avant expiration | When work would stop, and before it expires
+
+codex
+    ChatGPT
+
+codex.auto_use_resets
+    Utiliser automatiquement les réinitialisations en réserve | Automatically use saved resets
+
+codex.redeem_on_account_wall_min_reset_secs
+    Utiliser une réinitialisation à la limite du compte | Use a reset on a limited account
+
+codex.saved_resets
+    Utiliser les réinitialisations en réserve | Use saved resets
+    - À la main uniquement | Only by hand
+    - Avant son expiration | Before it expires
+    - Si le travail va s’arrêter, et avant expiration | When work would stop, and before it expires
+
+litellm
+    LiteLLM
+
+litellm.base_url
+    URL du proxy | Proxy URL
+
+muse
+    Meta Muse
+
+muse.team_id
+    ID de l’équipe | Team ID
+
+saved_resets
+    Réinitialisations en réserve | Saved resets
+
+saved_resets.at_limit_before_expiry_secs
+    À la limite : une réinitialisation qui expire bientôt | A reset that ends soon, at the limit
+
+saved_resets.before_expiry_secs
+    Dernière chance avant l’expiration | Last chance before a reset ends
+
+saved_resets.min_wait_secs
+    Attente minimale qui justifie une réinitialisation | Shortest wait worth a reset

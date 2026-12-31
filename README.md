@@ -25,6 +25,7 @@
 | [`outbox-words`](crates/outbox-words) | The words for messages and posts that wait or have stopped, and for the actions the outbox offers | iPhone, Android, computers |
 | [`phone-restore`](crates/phone-restore) | Reads or watches one open computer's restore and keeps its checklist ticks with the right run | Connected Devices on iPhone and Android |
 | [`automation-review`](crates/automation-review) | Reads the review and reminders for one restored computer, and follows a person's choice until its outcome is known | Automations on iPhone and Android |
+| [`automations-page`](crates/automations-page) | What stands where on the page with everything that Fonsos have set up to run by itself: what needs the person, what runs, the page of one kind, a search, and when the page changes next. With its words in six languages. It reads nothing | iPhone, Android |
 | [`restore-words`](crates/restore-words) | The words for those restore views in six languages; it decides nothing and sends nothing | Connected Devices and Automations on iPhone and Android |
 | [`remove-computer`](crates/remove-computer) | How a phone removes a lost, sold or given away computer from the person’s account: what to ask, sign and send next, the page in six languages, and the list of keys and passwords that it had. The signature and its check stay with the app | The account’s push service (`removals-other`) on iPhone and Android |
 | [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
@@ -33,9 +34,11 @@
 | [`approval-standing`](crates/approval-standing) | Whether a computer counts approvals from this phone, so that a page can say it before the person answers: when to ask, which answer counts, and "Ask again". Its sentences are in `approval-words` | iPhone, Android |
 | [`review-news`](crates/review-news) | Whether a Fonso answered the person’s notes on a question’s document, or replaced it, since this device showed it last, and the line that says so | iPhone and Android |
 | [`permission-words`](crates/permission-words) | The words for permissions, the history of answers, and folder approvals | iPhone, Android, computers |
+| [`settings-words`](crates/settings-words) | What the settings of CortexKit are called, with their choices, the headings of a page and what a safety level means for them, in six languages. It answers only for exactly the published English | iPhone, Android, computers |
 | [`phone-catalog`](crates/phone-catalog) | The Catalog of plugins, personas, skills and automations: the list, its search and filters, the page of a package, and the switch for automatic updates | Android; the iPhone and computers next |
 | [`phone-install`](crates/phone-install) | What a package may do, before a person installs, updates or approves it, and what became of the request | Android; the iPhone and computers next |
 | [`phone-project`](crates/phone-project) | The page of a project on one computer: its folders, Fonsos, kind and memory pack, and changing the last two | Android; the iPhone and computers next |
+| [`new-fonso`](crates/new-fonso) | Where a new Fonso works: the rows in which a person picks a workspace and a project or makes new ones, their order, the search and the words, in six languages. It makes nothing itself | iPhone, Android, computers |
 | [`package-words`](crates/package-words) | The words for these three, in six languages. It decides nothing | iPhone, Android, computers |
 | [`alfonso-chat`](crates/alfonso-chat) | The state of an open chat: what is held, how a screen follows it, and how the words appear. It also gives apps the rows and facts below. | computers, Android |
 | [`alfonso-chat-rows`](crates/chat-rows) | The rows a chat has and the words they show, from its messages and calls | `alfonso-chat` |
@@ -145,6 +148,85 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.54.0
+
+**A changed setting is called by its name in the person's language.** The computer sends “Ask before restarting or stopping modules” in English, also to an app in Turkish.
+
+- **On a card with changed settings:** `approval_words::ChangeWords` has a new member, `title`. Draw `Some(words)` in place of `phone_approval::ChangeWords::title`. For
+  `None` draw the computer's title as before, with English for the screen reader. It's `None` for a setting that this version doesn't know, and when the computer's title
+  isn't exactly the published one. A title with a heading before it, such as “Search: Enabled”, is translated as a whole or not at all.
+- `from` and `to` now also have the label of a choice, such as “Ask me first”. There's nothing to change if you already draw `Some(words)` in place of the computer's words.
+- **An app that builds a `ChangeWords` itself,** for example for a preview, has one more member to give: `title`. `None` is always right.
+
+**The cards on which a Fonso asks to change one thing in Calendar, Contacts, Reminders or Notes can be read in all six languages.** The complete text of the change stays in English,
+because it comes from the computer. So the sentences that protect somebody have to stand in the person's language beside it.
+
+- **On the page of an approval:** `approval_words::TextWords` has a new member, `notes`. Draw all of them above the text that the person opens, each as a paragraph of its own. They
+  say what a lasting yes allows from then on, that a deletion can't be undone, or that invited people may be notified. In English there are none, because the text has them itself. Other
+  cards with such a text have them, too, such as an email of Service Connections.
+- **An app that draws a card with `card-words` alone** finds the same sentences in `Words::preview_note`.
+- **In the question before a permission is revoked,** the permission stands in the person's language as on its row, also for the other parts of CortexKit. An app that uses
+  `permission_words::permissions::question` has nothing to do. One that draws `phone_permissions::Question` itself takes `read` first and `subject`, `sentence` and `removal_note` for what it
+  lacks. One that builds a `Question` itself, for example for a preview, has this one more member to give: `None` is always right.
+
+**The pages of settings get the same words from the new crate `settings-words`.** Ask with the id of the part, the path as the part publishes it, and the English that came from the computer:
+
+| For | Ask |
+|---|---|
+| the name of a setting | `settings_words::title(language, part, path, english)` |
+| the label of a choice | `settings_words::choice(language, part, path, english)` |
+| a heading of the page | `settings_words::group(language, part, english)` |
+| the line beside a safety level | `settings_words::safety(language, part, path, english)` |
+| what a setting does | `settings_words::description(language, part, path, english)`, which has no translations yet |
+
+Each gives `None` when the English isn't letter for letter the published one, because the part may mean something else by now. Then draw the English. `settings_words::path_at` finds the
+path for a JSON pointer, as a plan has it.
+
+**A notice whose details are still coming keeps its place.** `alfonso-chat` draws a module's notice with `awaitsRecord` as a card of its own from the start, so nothing in the chat
+moves when the details come. There's nothing to change in an app.
+
+**A step of the work doesn't guess any more.** While a Fonso is still writing what a call does, `alfonso-chat` names only the kind of thing, “Command…” or “Board…”, and the row takes its
+own words once the input is there. Until now it said “bash” or “Update the board” for some seconds, and then something else. There's nothing to change in an app, unless it makes rows with
+`chat_rows::rows::tools::row` itself: then `row_without_input` is for such a call.
+
+**While only a message's files are going out, `outbox_words::message` gives `None`.** Until now it said “Sending its files…”, and an app that marks a message with words as waiting
+marked nearly every one with a picture.
+
+**Picking where a new Fonso works is the same on phones and computers with the new crate `new-fonso`.** Give `new_fonso::rows` what the app knows of the workspaces, projects and paired
+computers, what it can do, the step and what is typed. Draw its sections, and what `new_fonso::above` gives above them: a question, the search hint, and the line for a list that is still read or
+couldn't be. The steps' movement, the form and everything that is sent stay in the app. **Nothing is made before the last press on the form:** a pick is only ids and names until then.
+
+- **Pass on what nobody has read as that,** with `List::Reading`, `List::Unread`, `Head::Unknown`, or `None` for a count. An empty list says that there is nothing, and a 0 that somebody has counted.
+- **Each section says what its rows are,** in `kind`. The rows that make something have a section of their own, `SectionKind::New`. While nothing is typed, a phone can show it at the top. Once something is
+  typed, keep the order that comes: then these rows stand below everything that matches.
+- **For a form with a row for the project and one for the workspace** there are `Step::AnyProject` and `Step::AnyWorkspace`: the projects of all workspaces in one list, those of the chosen workspace first, and its head in the list of workspaces. Of two projects with the same name, each says where it is.
+- **"No project"** stands among the new ones with `Abilities::without_project`. The app then makes a project without a folder in that workspace, called like the new Fonso. The computer app gives `false`.
+- **What the computer lets this app make** is in `Abilities::can_make_project` and `can_make_workspace`. The computer app gives `true` for both. With `false`, only what is there can be picked, and the
+  search hint asks for no new name.
+- **For the computer app** some things are different from its own rules: “Create project …” and “New project from a folder…” stand below everything that matches, also below “Head of Studio”. “No workspace”
+  has no row for another computer, and its search hint is “Pick a project”. While projects are read, the line speaks of projects.
+
+**A build script with a `match` on `sentences_build::Schema`** has one more kind of folder, `Described`. A word of a list may have a dot, such as `events.edit`. Its form is then called
+`[events_edit]`, because Fluent allows no dot there.
+
+**With `CheckBy::Icon`, an install or update without a ticked permission says only “Install” or “Update”,** as with one. Until now it said “Install, then verify it’s you” there.
+
+**The phones' page of automations gets its order and its words from the new crate `automations-page`.** An app keeps its reader, its watch and its taps. It no longer decides which row stands where.
+
+- **What you give:** one `Automation` for each row of each computer, with its name, its short line, its kind, whether it runs (`Stands`), what it needs, and its times. One that reaches every Fonso has `reaches_everyone`, so that no filter hides it. Begin with `Automation::new` and add
+  what the computer said. Fill `kind` for an older computer, too: with the package of the persona that keeps the automation, else with its template. Don't hand over removed ones. Make
+  `Automations::new(all)` once for each new answer and keep it: sorting is done there, and every page and each letter of a search is made from it.
+- **What you get:** `page` gives the main page, or what was found once something is typed. `kind_page` is the page behind a row of a kind, and `None` when there's no automation of it any more.
+  `paused_page` is the list behind “Paused”. All three have keys: draw a row of a single automation from your own facts, and say yourself why it needs the person. `left_out` says how many aren't
+  on a page, and why: the filter, the words that were typed, or a review after a restore whose card stands above the list.
+- **When you ask again:** when your facts change, when the person types or filters, when the phone's time zone changes, and at `changes_at`. Never by a timer of your own. How long ago a run was isn't part of
+  the page, so that line stays yours.
+- **What you say yourself:** `is_empty` means that there's no automation at all. With none removed either, draw `words::nothing_yet`. A page that only the filter has emptied has `is_empty: false`.
+- **The words** are in `automations_page::words`: `several` for “5 of 24 failed”, `next` for “Next: today at 18:00”, `moment` for the right side of a row that runs a single time (a late one of an earlier day has its date), and a function for each
+  heading and link. The headings come in capitals. “More” belongs only below an `About::Purpose`: an `About::Line` is all that there is.
+
+Names, purposes, values and what was typed are `TheirWords`. Their `Debug` shows nothing, so everything from this crate can go into a log. Keys and ids are shown, so don't make a key out of a name.
 
 ### Moving to 0.53.0
 

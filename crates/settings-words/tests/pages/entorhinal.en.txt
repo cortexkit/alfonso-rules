@@ -1,0 +1,5 @@
+agent_requests
+    Fonso requests
+    balanced, careful: Fonsos' project and package requests ask you, with Always allow
+    locked: Fonsos' project and package requests ask you with the computer's check
+    open: Fonsos' project and package requests go ahead without asking

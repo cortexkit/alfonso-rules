@@ -94,6 +94,7 @@ command_printed = Ausgabe: „{ $output }“
 watch_matched = Erwartete Ausgabe da
 still_running = Läuft noch
 command_ended = Beendet
+notice_sent = Hat einen Hinweis gesendet
 command_exit = Exit-Code { $code }
 file_size_bytes = { $number } B
 file_size_kilobytes = { $number } KB

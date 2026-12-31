@@ -495,6 +495,11 @@ Installing · Nothing is signed here, so the computer may ask
   [ 更新，随后请验证身份 ]
   [ 批准 studio · a12f 使用，随后请验证身份 ]
 
+Installing · Nothing is signed here, and the app draws a sign for the check
+  [ 安装 ]
+  [ 更新 ]
+  [ 批准 studio · a12f 使用 ]
+
 Installing · What names the device · AndroidPhone
   未发送：这部手机没能先把请求记录下来。没有安装任何内容。
   这部手机无权在 studio · a12f 上执行此操作。

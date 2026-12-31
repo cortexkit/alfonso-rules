@@ -1,0 +1,106 @@
+Ereignisse bearbeiten
+    Der Kalender „A calendar“ (An account)
+
+Erinnerungen als erledigt markieren
+    Die Liste „Example“ (iCloud)
+
+Erinnerungen als nicht erledigt markieren
+    Die Liste ohne Namen (iCloud)
+
+Erinnerungen erstellen
+    Die Liste „Example“
+
+Erinnerungen bearbeiten
+    Die Liste ohne Namen
+
+Ereignisse erstellen
+    Der Kalender „Example“ (iCloud)
+
+Ereignisse bearbeiten
+    Der Kalender ohne Namen (iCloud)
+
+Kontakte erstellen
+    Die Kontakte in „Example“
+
+Kontakte bearbeiten
+    Die Kontakte in einem unbenannten Konto oder einer unbenannten Kontaktliste
+
+Notizen erstellen
+    Der Ordner „Example“ (iCloud)
+
+Text zu Notizen hinzufügen
+    Der Ordner ohne Namen (iCloud)
+
+Text in Notizen ersetzen
+    Der Ordner „Example“
+
+Erinnerungen löschen
+    Die Liste ohne Namen
+
+Ereignisse löschen
+    Der Kalender „Example“ (iCloud)
+
+Kontakte löschen
+    Die Kontakte in einem unbenannten Konto oder einer unbenannten Kontaktliste (iCloud)
+
+Sample: Alle Chats
+
+Sample: 1 App
+
+Sample: 3 Apps
+
+Sample: 1 App und 2 Kalender
+
+Sample: 1 Kalender
+
+Sample: 3 Kalender
+
+Sample: 1 Kalender und 2 Chats
+
+Sample: 1 Chat
+
+Sample: 3 Chats
+
+Sample: 1 Chat und 2 Befehle
+
+Sample: 1 Befehl
+
+Sample: 3 Befehle
+
+Sample: 1 Befehl und 2 Kontaktlisten
+
+Sample: 1 Kontaktliste
+
+Sample: 3 Kontaktlisten
+
+Sample: 1 Kontaktliste und 2 Mail-Befehle
+
+Sample: 1 Mail-Befehl
+
+Sample: 3 Mail-Befehle
+
+Sample: 1 Mail-Befehl und 2 Postfächer
+
+Sample: 1 Postfach
+
+Sample: 3 Postfächer
+
+Sample: 1 Postfach und 2 Notizordner
+
+Sample: 1 Notizordner
+
+Sample: 3 Notizordner
+
+Sample: 1 Notizordner und 2 Erinnerungslisten
+
+Sample: 1 Erinnerungsliste
+
+Sample: 3 Erinnerungslisten
+
+Sample: 1 Erinnerungsliste und 2 Websites
+
+Sample: 1 Website
+
+Sample: 3 Websites
+
+Sample: 1 Website und 2 Apps

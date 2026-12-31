@@ -1,0 +1,488 @@
+workspaces: a long list
+  [Pick a workspace, or type a new one’s name]
+  (Listed) 
+    Workspace: Bakery | 1 project · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projects · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 project · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projects · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projects · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projects · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projects · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projects · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projects · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projects · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projects · 9 Fonsos | workspace w-studio
+    Workspace: No workspace | 2 projects · 0 Fonsos | no workspace
+  (New) 
+    New: New workspace… | Type its name | NameWorkspace
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+workspaces: an empty list
+  [Pick a workspace, or type a new one’s name]
+  (New) 
+    New: New workspace… | Type its name | NameWorkspace
+
+workspaces: a name that is there
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+workspaces: a name that isn’t there
+  [Lighthouse]
+  (New) 
+    New: Create workspace “Lighthouse” | Next, make its first project | make workspace Lighthouse
+
+workspaces: a part of names
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: Create workspace “ard” | Next, make its first project | make workspace ard
+
+workspaces: still reading
+  [Pick a workspace, or type a new one’s name]
+  Reading the workspaces…
+  no rows
+
+workspaces: couldn’t be read
+  [Pick a workspace, or type a new one’s name]
+  The workspaces can’t be read right now.
+  (AnotherComputer) 
+    New: On another computer… | Make the project on Shed first | AnotherComputer
+
+workspaces: couldn’t be read, with a name
+  [Lighthouse]
+  The workspaces can’t be read right now.
+  no rows
+
+projects of Studio: a long list
+  [Pick a project, or type a new one’s name]
+  (Listed) Projects
+    Project: Bakery | Has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | No head yet: the new Fonso becomes its head | project w-studio/Poster 01
+    Project: Poster 02 | No head yet: the new Fonso becomes its head | project w-studio/Poster 02
+    Project: Poster 03 | No head yet: the new Fonso becomes its head | project w-studio/Poster 03
+    Project: Poster 04 | No head yet: the new Fonso becomes its head | project w-studio/Poster 04
+    Project: Poster 05 | No head yet: the new Fonso becomes its head | project w-studio/Poster 05
+    Project: Poster 06 | No head yet: the new Fonso becomes its head | project w-studio/Poster 06
+    Project: Poster 07 | No head yet: the new Fonso becomes its head | project w-studio/Poster 07
+    Project: Poster 08 | No head yet: the new Fonso becomes its head | project w-studio/Poster 08
+    Project: Poster 09 | No head yet: the new Fonso becomes its head | project w-studio/Poster 09
+    Project: Poster 10 | No head yet: the new Fonso becomes its head | project w-studio/Poster 10
+    Project: Recipes | Has a head: the new Fonso joins under Ada | project w-studio/Recipes
+  (New) 
+    New: New project from a folder… | Opens the folder picker | FromFolder
+    New: New project without a folder… | Type its name | NameProject
+  (WorkspaceHead) Workspace
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+projects of Studio: an empty list
+  [Pick a project, or type a new one’s name]
+  (New) Projects
+    New: New project from a folder… | Opens the folder picker | FromFolder
+    New: New project without a folder… | Type its name | NameProject
+  (WorkspaceHead) Workspace
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+
+projects of Studio: a name that is there
+  [bakery]
+  (Listed) Projects
+    Project: Bakery | Has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of Studio: a name that isn’t there
+  [Lighthouse]
+  (New) Projects
+    New: Create project “Lighthouse” | No folder: for work that isn’t code or files | make project Lighthouse
+
+projects of Studio: a part of names
+  [ake]
+  (Listed) Projects
+    Project: Bakery | Has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+  (New) 
+    New: Create project “ake” | No folder: for work that isn’t code or files | make project ake
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+projects of Studio: still reading
+  [Pick a project, or type a new one’s name]
+  Reading the projects…
+  no rows
+
+projects of Studio: couldn’t be read
+  [Pick a project, or type a new one’s name]
+  The projects can’t be read right now.
+  (AnotherComputer) 
+    New: On another computer… | Make the project on Shed first | AnotherComputer
+
+projects of Studio: couldn’t be read, with a name
+  [Lighthouse]
+  The projects can’t be read right now.
+  no rows
+
+projects in no workspace: a long list
+  [Pick a project]
+  (Listed) Projects
+    Project: Bakery | No head yet: the new Fonso becomes its head | project none/Bakery
+    Project: Letters | Has a head: the new Fonso joins under Ada | project none/Letters
+
+projects in no workspace: an empty list
+  [Pick a project]
+  no rows
+
+projects in no workspace: a name that is there
+  [bakery]
+  (Listed) Projects
+    Project: Bakery | No head yet: the new Fonso becomes its head | project none/Bakery
+
+projects in no workspace: a name that isn’t there
+  [Lighthouse]
+  no rows
+
+projects in no workspace: a part of names
+  [ake]
+  (Listed) Projects
+    Project: Bakery | No head yet: the new Fonso becomes its head | project none/Bakery
+
+projects in no workspace: still reading
+  [Pick a project]
+  Reading the projects…
+  no rows
+
+projects in no workspace: couldn’t be read
+  [Pick a project]
+  The projects can’t be read right now.
+  no rows
+
+projects in no workspace: couldn’t be read, with a name
+  [Lighthouse]
+  The projects can’t be read right now.
+  no rows
+
+a workspace for Bakery: a long list
+  Which workspace should Bakery go into?
+  [Pick a workspace, or type a new one’s name]
+  (Listed) 
+    Workspace: Bakery | 1 project · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projects · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 project · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projects · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projects · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projects · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projects · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projects · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projects · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projects · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projects · 9 Fonsos | workspace w-studio
+  (New) 
+    New: New workspace… | Type its name | NameWorkspace
+
+a workspace for Bakery: an empty list
+  Which workspace should Bakery go into?
+  [Pick a workspace, or type a new one’s name]
+  (New) 
+    New: New workspace… | Type its name | NameWorkspace
+
+a workspace for Bakery: a name that is there
+  Which workspace should Bakery go into?
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+a workspace for Bakery: a name that isn’t there
+  Which workspace should Bakery go into?
+  [Lighthouse]
+  (New) 
+    New: Create workspace “Lighthouse” | Its first project is Bakery | make workspace Lighthouse
+
+a workspace for Bakery: a part of names
+  Which workspace should Bakery go into?
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: Create workspace “ard” | Its first project is Bakery | make workspace ard
+
+a workspace for Bakery: still reading
+  Which workspace should Bakery go into?
+  [Pick a workspace, or type a new one’s name]
+  Reading the workspaces…
+  no rows
+
+a workspace for Bakery: couldn’t be read
+  Which workspace should Bakery go into?
+  [Pick a workspace, or type a new one’s name]
+  The workspaces can’t be read right now.
+  no rows
+
+a workspace for Bakery: couldn’t be read, with a name
+  Which workspace should Bakery go into?
+  [Lighthouse]
+  The workspaces can’t be read right now.
+  no rows
+
+projects of a new workspace
+  [Pick a project, or type a new one’s name]
+  (New) Projects
+    New: New project from a folder… | Opens the folder picker | FromFolder
+    New: New project without a folder… | Type its name | NameProject
+
+projects of a new workspace: a name
+  [Trees]
+  (New) Projects
+    New: Create project “Trees” | No folder: for work that isn’t code or files | make project Trees
+
+projects of Studio: the workspace’s name
+  [Studio]
+  (WorkspaceHead) Workspace
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+  (New) Projects
+    New: Create project “Studio” | No folder: for work that isn’t code or files | make project Studio
+
+projects of Studio on a phone
+  [Pick a project, or type a new one’s name]
+  (Listed) 14 projects
+    Project: Bakery | Has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | No head yet: the new Fonso becomes its head | project w-studio/Poster 01
+    Project: Poster 02 | No head yet: the new Fonso becomes its head | project w-studio/Poster 02
+    Project: Poster 03 | No head yet: the new Fonso becomes its head | project w-studio/Poster 03
+    Project: Poster 04 | No head yet: the new Fonso becomes its head | project w-studio/Poster 04
+    Project: Poster 05 | No head yet: the new Fonso becomes its head | project w-studio/Poster 05
+    Project: Poster 06 | No head yet: the new Fonso becomes its head | project w-studio/Poster 06
+    Project: Poster 07 | No head yet: the new Fonso becomes its head | project w-studio/Poster 07
+    Project: Poster 08 | No head yet: the new Fonso becomes its head | project w-studio/Poster 08
+    Project: Poster 09 | No head yet: the new Fonso becomes its head | project w-studio/Poster 09
+    Project: Poster 10 | No head yet: the new Fonso becomes its head | project w-studio/Poster 10
+    Project: Recipes | Has a head: the new Fonso joins under Ada | project w-studio/Recipes
+  (New) 
+    Project: No project | For work that doesn’t belong to a project | no project in Studio
+    New: New project… | Type its name | NameProject
+  (WorkspaceHead) Workspace
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+projects of Studio on a phone: a part of names
+  [pro]
+  (WorkspaceHead) Workspace
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+  (New) Projects
+    Project: No project | For work that doesn’t belong to a project | no project in Studio
+    New: Create project “pro” | No folder: for work that isn’t code or files | make project pro
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+projects of Studio on a phone: an empty list
+  [Pick a project, or type a new one’s name]
+  (New) Projects
+    Project: No project | For work that doesn’t belong to a project | no project in Studio
+    New: New project… | Type its name | NameProject
+  (WorkspaceHead) Workspace
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+
+projects of Studio on a phone: still reading
+  [Pick a project, or type a new one’s name]
+  Reading the projects…
+  (New) 
+    Project: No project | For work that doesn’t belong to a project | no project in Studio
+
+projects in no workspace on a phone
+  [Pick a project]
+  (Listed) 2 projects
+    Project: Bakery | No head yet: the new Fonso becomes its head | project none/Bakery
+    Project: Letters | Has a head: the new Fonso joins under Ada | project none/Letters
+
+workspaces, where nothing can be made
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+workspaces, where nothing can be made: no list
+  [Pick a workspace]
+  The workspaces can’t be read right now.
+  (AnotherComputer) 
+    New: On another computer… | Make the project on Shed first | AnotherComputer
+
+projects, where nothing can be made
+  [Pick a project]
+  (WorkspaceHead) Workspace
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+
+projects, where nothing can be made: a part of names
+  [ake]
+  (Listed) Projects
+    Project: Bakery | In no workspace, no head yet: the new Fonso becomes its head | project none/Bakery
+    Project: Bakery | In Garden, no head yet: the new Fonso becomes its head | project w-garden/Bakery
+    Project: Bakery | In Garden shed | project w-shed/Bakery
+    Project: Bakery | In Studio, has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+projects of all workspaces
+  [Pick a project, or type a new one’s name]
+  (Listed) Studio
+    Project: Bakery | In Studio, has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | No head yet: the new Fonso becomes its head | project w-studio/Poster 01
+    Project: Poster 02 | No head yet: the new Fonso becomes its head | project w-studio/Poster 02
+    Project: Poster 03 | No head yet: the new Fonso becomes its head | project w-studio/Poster 03
+    Project: Poster 04 | No head yet: the new Fonso becomes its head | project w-studio/Poster 04
+    Project: Poster 05 | No head yet: the new Fonso becomes its head | project w-studio/Poster 05
+    Project: Poster 06 | No head yet: the new Fonso becomes its head | project w-studio/Poster 06
+    Project: Poster 07 | No head yet: the new Fonso becomes its head | project w-studio/Poster 07
+    Project: Poster 08 | No head yet: the new Fonso becomes its head | project w-studio/Poster 08
+    Project: Poster 09 | No head yet: the new Fonso becomes its head | project w-studio/Poster 09
+    Project: Poster 10 | No head yet: the new Fonso becomes its head | project w-studio/Poster 10
+    Project: Recipes | Has a head: the new Fonso joins under Ada | project w-studio/Recipes
+  (Listed) Other projects
+    Project: Bakery | In no workspace, no head yet: the new Fonso becomes its head | project none/Bakery
+    Project: Bakery | In Garden, no head yet: the new Fonso becomes its head | project w-garden/Bakery
+    Project: Bakery | In Garden shed | project w-shed/Bakery
+    Project: Beds | No head yet: the new Fonso becomes its head | project w-garden/Beds
+    Project: Letters | In no workspace, has a head: the new Fonso joins under Ada | project none/Letters
+    Project: Letters | In Garden shed, has a head: the new Fonso joins under it | project w-shed/Letters
+  (New) 
+    Project: No project | For work that doesn’t belong to a project | no project in Studio
+    New: New project… | Type its name | NameProject
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+workspaces, with Studio chosen
+  [Pick a workspace, or type a new one’s name]
+  (Listed) 
+    Workspace: Bakery | 1 project · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projects · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 project · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projects · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projects · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projects · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projects · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projects · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projects · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projects · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projects · 9 Fonsos | workspace w-studio
+    Workspace: No workspace | 2 projects · 0 Fonsos | no workspace
+  (WorkspaceHead) 
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+  (New) 
+    New: New workspace… | Type its name | NameWorkspace
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+workspaces, with Studio chosen, where nothing can be made
+  [Pick a workspace]
+  (Listed) 
+    Workspace: Bakery | 1 project · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projects | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projects · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 project · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projects · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projects · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projects · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projects · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projects · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projects · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projects · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projects · 9 Fonsos | workspace w-studio
+    Workspace: No workspace | 2 projects · 0 Fonsos | no workspace
+  (WorkspaceHead) 
+    Workspace: Head of Studio | Leads every project in Studio, reports to you | WorkspaceHead
+  (AnotherComputer) 
+    New: On another computer… | Make the project on one of your other computers first | AnotherComputer
+
+projects of all workspaces: a workspace’s name
+  [Garden]
+  (Listed) Projects
+    Project: Bakery | In Garden, no head yet: the new Fonso becomes its head | project w-garden/Bakery
+    Project: Bakery | In Garden shed | project w-shed/Bakery
+    Project: Beds | No head yet: the new Fonso becomes its head | project w-garden/Beds
+    Project: Letters | In Garden shed, has a head: the new Fonso joins under it | project w-shed/Letters
+  (New) 
+    New: Create project “Garden” | No folder: for work that isn’t code or files | make project Garden
+
+projects of all workspaces: a name that is there
+  [bakery]
+  (Listed) Projects
+    Project: Bakery | In no workspace, no head yet: the new Fonso becomes its head | project none/Bakery
+    Project: Bakery | In Garden, no head yet: the new Fonso becomes its head | project w-garden/Bakery
+    Project: Bakery | In Garden shed | project w-shed/Bakery
+    Project: Bakery | In Studio, has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of all workspaces: an empty list
+  [Pick a project, or type a new one’s name]
+  (New) Projects
+    Project: No project | For work that doesn’t belong to a project | no project in Studio
+    New: New project… | Type its name | NameProject
+
+projects of all workspaces: couldn’t be read
+  [Pick a project, or type a new one’s name]
+  The projects can’t be read right now.
+  (New) 
+    Project: No project | For work that doesn’t belong to a project | no project in Studio
+  (AnotherComputer) 
+    New: On another computer… | Make the project on Shed first | AnotherComputer
+
+projects of a new workspace on a phone
+  [Pick a project, or type a new one’s name]
+  (New) Projects
+    Project: No project | For work that doesn’t belong to a project | no project in Orchard (new)
+    New: New project… | Type its name | NameProject
+
+one other computer
+  [Pick a project, or type a new one’s name]
+  (New) Projects
+    Project: No project | For work that doesn’t belong to a project | no project in Orchard (new)
+    New: New project… | Type its name | NameProject
+  (AnotherComputer) 
+    New: On another computer… | Make the project on Shed first | AnotherComputer
+
+an app that can do nothing of it
+  [bakery]
+  (Listed) Projects
+    Project: Bakery | Has a head: the new Fonso joins under Clio | project w-studio/Bakery
+    Project: Bakery oven | No head yet: the new Fonso becomes its head | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+a workspace for a project without a name
+  Which workspace should this project go into?
+  [Lighthouse]
+  (New) 
+    New: Create workspace “Lighthouse” | This project will be its first | make workspace Lighthouse
+
+around the lists
+  New Fonso…
+  Pick a workspace and a project, then hire
+  Create
+  New Fonso
+  Choose a project folder
+  Pick
+  Back
+  Orchard (new)
+  Trees (new)

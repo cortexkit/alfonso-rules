@@ -78,6 +78,7 @@ command_printed = Şunu yazdı: “{ $output }”
 watch_matched = Beklenen metin geldi
 still_running = Hâlâ çalışıyor
 command_ended = Sona erdi
+notice_sent = Bir duyuru gönderdi
 command_exit = Çıkış kodu: { $code }
 file_size_bytes = { $number } B
 file_size_kilobytes = { $number } KB

@@ -1,0 +1,527 @@
+groups
+    Dosya değişiklikleri | Edits
+    Araçlar | Tools
+
+$schema
+    Düzenleyici şemasının adresi | Editor schema address
+
+approvals
+    Onaylar | Approvals
+
+approvals.card_check
+    Onaylar için kimlik doğrulaması | Verify it's you for approvals
+    - Dokunarak onayla | Tap to approve
+    - Kimlik doğrulayarak onayla | Verify it's you to approve
+
+auto_update
+    Otomatik güncellemeler | Automatic updates
+
+backup
+    Geri alma yedekleri | Undo backups
+
+backup.enabled
+    Yerel geçmiş | Local history
+
+backup.max_depth
+    Dosya başına geri alma adımı | Undo steps per file
+
+backup.max_file_size
+    En büyük dosya boyutu (bayt) | Maximum file size (bytes)
+
+bash
+    Kabuk komutları | Shell commands
+
+bash.background
+    Arka plan komutlarına izin ver | Allow background commands
+
+bash.changed_files
+    Değişen dosyaları bildir | Report changed files
+    - Kapalı | Off
+    - Dosya listesi | List of files
+    - Değişiklikler | Changes
+
+bash.compress
+    Komut çıktısını kısalt | Shorten command output
+
+bash.db_schema_hints
+    Veritabanı şeması için ipuçları | Database schema hints
+
+bash.detach_on_user_message
+    Yeni mesaj gelince beklemeyi bırak | Stop waiting on new message
+
+bash.disclaim_privacy
+    macOS gizlilik izinlerini komutlara verme | Withhold macOS privacy access
+
+bash.enabled
+    Kabuk komutlarına izin ver | Allow shell commands
+
+bash.env
+    Ortam değişkenleri | Environment variables
+
+bash.foreground_wait_window_ms
+    Arka plana alma süresi (ms) | Move to background after (milliseconds)
+
+bash.host_fallback
+    Yedek olarak sistem kabuğunu kullan | Fall back to host shell
+
+bash.linux_scope
+    Linux komut grupları | Linux command scopes
+
+bash.linux_scope_max_runtime_secs
+    Komut grubu süre sınırı (saniye) | Command scope time limit (seconds)
+
+bash.long_running_reminder_enabled
+    Uzun süren komutları hatırlat | Running command reminders
+
+bash.long_running_reminder_interval_ms
+    Hatırlatma aralığı (ms) | Reminder interval (milliseconds)
+
+bash.match_unreadable_text
+    Okunamayan komutu metninden denetle | Check unreadable commands by text
+
+bash.memory_limit_mib
+    Komut başına bellek sınırı (MiB) | Command memory limit (MiB)
+
+bash.powershell_tool
+    Pi için PowerShell aracı | Pi PowerShell tool
+
+bash.priority
+    Komutların ve dizinlemenin önceliği | Priority of commands and indexing
+    - Uygulamalarıma öncelik ver | Give way to your apps
+    - Normal
+
+bash.project_filters
+    Projelerin çıktı filtreleri | Project output filters
+    - Her zaman | Always
+    - Yalnızca güvenilen projeler | Trusted projects only
+    balanced, careful, locked: Bir projenin çıktı filtreleri ancak siz o projeye güvenince çalışır | A project's output filters run after you trust it
+    open: Bir projenin çıktı filtreleri sormadan çalışır | A project's output filters run without asking
+
+bash.rewrite
+    Yaygın komutları dönüştür | Rewrite common commands
+
+bash.runon_env
+    Uzak sunucuya gönderilen değişkenler | Variables sent to remote runs
+
+bash.subagent_background
+    Yardımcı ajanların arka plan komutları | Subagent background commands
+
+bash.watch_sync_max_ms
+    Komut izlerken en uzun bekleme süresi (ms) | Maximum watch wait (milliseconds)
+
+bash.worker_wait_max_ms
+    Yardımcı ajanın en uzun bekleme süresi (ms) | Maximum subagent wait (milliseconds)
+
+bridge
+    Eklenti bağlantısı | Plugin connection
+
+bridge.request_timeout_ms
+    İstek süre sınırı (ms) | Request time limit (milliseconds)
+
+checker
+    Dile göre tip denetleyicisi | Type checker per language
+
+configure_warnings_delivery
+    Eksik araç uyarıları | Missing tool warnings
+    - Açılır uyarı | Pop-up notice
+    - Yalnızca günlük dosyası | Log file only
+    - Sohbette mesaj | Message in the chat
+
+dev
+    Kıyaslama testi geliştirme ayarları | Benchmark development settings
+
+dev.text_overrides
+    Araç kataloğu için yedek metinler | Tool catalog text overrides
+
+disabled_tools
+    Devre dışı araçlar | Disabled tools
+
+durability
+    Diske güvenli yazım | Disk write safety
+
+durability.macos_full_sync
+    macOS’te verileri diske tam aktar | Full macOS disk flush
+
+edit_mode
+    Düzenleme biçimi | Edit style
+    - Bul ve değiştir | Find and replace
+    - Etiketli satırlar | Tagged lines
+
+experimental
+    Deneysel özellikler | Experimental features
+
+experimental.lsp_ty
+    Pyright yanında ty da çalışsın | Run ty alongside Pyright
+
+file_access
+    Dosya erişimi | File access
+
+file_access.outside_project
+    Proje dışına erişim | Access outside the project
+    - İzin ver | Allow
+    - Değişiklikten önce sor | Ask before a change
+    - Okumadan önce de sor | Ask before reading too
+    - Reddet | Refuse
+    balanced: Dosya araçları proje dışını sormadan okur, değişiklikten önce sorar | File tools read outside the project without asking, and ask before a change
+    careful: Dosya araçları projenin dışına çıkmadan önce sorar | File tools ask before leaving the project
+    locked: Dosya araçları projenin dışına çıkmaz | File tools stay inside the project
+    open: Dosya araçları her klasöre sormadan erişir | File tools reach any folder without asking
+
+format_on_edit
+    Değişiklikten sonra biçimlendir | Format after edits
+
+formatter
+    Dile göre biçimlendirici | Formatter per language
+
+formatter_timeout_secs
+    Biçimlendirici süre sınırı (saniye) | Formatter time limit (seconds)
+
+gh_shim
+    Yönetilen gh programı | Managed gh program
+
+gh_shim.binary_path
+    Programın yolu | Program path
+
+git
+    Git
+
+git.co_author
+    Ortak yazar bilgisi | Co-author credit
+
+github
+    GitHub
+
+github.read
+    Issue ve pull request kayıtlarını oku | Read issues and pull requests
+
+github.shim
+    GitHub botları | GitHub bots
+
+github.write
+    Yorum yaz ve düzenle | Post and edit comments
+
+harnesses
+    Ajan programına özel ayarlar | Per-agent overrides
+
+idle
+    Boştayken temizlik | Idle cleanup
+
+idle.checkout_hours
+    Boştaki kopyaların temizliği (saat) | Idle checkout cleanup (hours)
+
+idle.root_ttl_minutes
+    Boştaki klasörlerin temizliği (dakika) | Idle folder cleanup (minutes)
+
+index
+    Dizini hep hazır tutulan klasörler | Always-indexed folders
+
+index.roots
+    Klasörler | Folders
+
+index.roots.[].indexes
+    Arama dizinleri | Indexes
+
+index.roots.[].path
+    Klasör | Folder
+
+indexes
+    Arka planda hazırlanan dizinler | Background indexes
+
+indexes.callgraph
+    Çağrı grafiği dizini | Call graph index
+
+indexes.semantic
+    Anlama göre arama dizini | Meaning search index
+
+indexes.trigram
+    Metin dizini | Text index
+
+inspect
+    Kod sağlığı | Code health
+
+inspect.categories
+    Yapılacak kontroller | Checks to run
+
+inspect.categories.complexity
+    Karmaşık kod | Complex code
+
+inspect.categories.cycles
+    Bağımlılık döngüleri | Dependency cycles
+
+inspect.categories.dead_code
+    Kullanılmayan kod | Unused code
+
+inspect.categories.diagnostics
+    Hatalar ve uyarılar | Errors and warnings
+
+inspect.categories.duplicates
+    Yinelenen kod | Duplicate code
+
+inspect.categories.todos
+    TODO yorumları | To-do comments
+
+inspect.categories.unused_exports
+    Kullanılmayan export’lar | Unused exports
+
+inspect.diagnostics_timeout_ms
+    Hata kontrolü süre sınırı (ms) | Error check time limit (milliseconds)
+
+inspect.duplicates
+    Yinelenen kod seçenekleri | Duplicate code options
+
+inspect.duplicates.expected_mirrors
+    Bilerek kopyalanan dosyalar | Expected mirrored files
+
+inspect.duplicates.expected_mirrors.[].mirror
+    Kopyaların yol kalıbı | Mirror pattern
+
+inspect.duplicates.expected_mirrors.[].source
+    Asıl dosyaların yol kalıbı | Source pattern
+
+inspect.enabled
+    Kod sağlığı kontrollerine izin ver | Allow code health checks
+
+inspect.tier2_pass_timeout_ms
+    Derin tarama süre sınırı (ms) | Deep scan time limit (milliseconds)
+
+lsp
+    Dil sunucuları | Language servers
+
+lsp.auto_install
+    Sunucuları otomatik yükle | Install servers automatically
+
+lsp.diagnostics_on_edit
+    Değişiklikten sonra hataları bekle | Wait for errors after edits
+
+lsp.disabled
+    Devre dışı yerleşik sunucular | Disabled built-in servers
+
+lsp.grace_days
+    Sürümün en az yaşı (gün) | Minimum release age (days)
+
+lsp.idle_minutes
+    Boştayken kapanma süresi (dakika) | Idle shutdown (minutes)
+
+lsp.idle_shutdown
+    Boştaki sunucuları kapat | Shut down idle servers
+
+lsp.max_servers
+    Aynı anda çalışan en fazla sunucu | Maximum running servers
+
+lsp.python
+    Python dil sunucusu | Python language server
+    - Pyright
+    - ty
+    - Otomatik | Automatic
+
+lsp.servers
+    Özel dil sunucuları | Custom language servers
+
+lsp.versions
+    Sabitlenmiş sürümler | Pinned versions
+
+lsp.worker_rust_analyzers
+    Yardımcı ajanlar için rust-analyzer sınırı | Maximum worker rust-analyzers
+
+memory
+    Bellek profili | Memory profile
+    - Tasarruflu | Lean
+    - Dengeli | Balanced
+
+pi
+    Pi ve OMP | Pi and OMP
+
+pi.external_access_ask
+    Proje dışına erişmeden önce sor | Ask before outside access
+
+pi.tool_presentation
+    OMP içinde araçların yeri | OMP tool placement
+
+remote_exec
+    Uzaktan çalıştırılan komutlar | Remote runs
+
+remote_exec.default_demand
+    Varsayılan derleme makinesi | Default runner
+
+remote_exec.enabled
+    Uzaktan komut çalıştırmaya izin ver | Allow remote runs
+
+restrict_to_project_root
+    Değişiklikleri proje içinde tut | Keep edits inside project
+
+revision_reads
+    Eski dosya sürümlerini oku | Read past file versions
+
+sandbox
+    Komutlar için korumalı alan | Command sandbox
+
+sandbox.close_cortexkit_data
+    CortexKit veri klasörünü dosya araçlarına kapat | Keep file tools out of the CortexKit data folder
+
+sandbox.escape
+    Korumalı alandan çıkış | Sandbox escape
+    - İzin ver | Allow
+    - Bana sor | Ask me
+    balanced, careful, locked: Bir komut korumalı alandan çıkmadan önce size sorulur | A command that leaves the sandbox asks you
+    open: Komutlar korumalı alandan sormadan çıkar | Commands leave the sandbox without asking
+
+sandbox.profile
+    Korumalı alan düzeyleri | Sandbox levels
+
+sandbox.profile.head
+    Ana ajanın korumalı alan düzeyi | Main agent sandbox level
+    - Kapalı | Off
+    - Yalnızca kimlik bilgilerini koru | Credentials only
+    - Standart | Standard
+    - Sıkı | Strict
+    balanced, careful: Ana ajanların komutları parolaları ve anahtarları okuyamaz | Main agents' commands can't read passwords or keys
+    locked: Ana ajanların komutları yalnızca projeye ve izin verilen diğer yerlere yazar | Main agents' commands write only in the project and other allowed locations
+    open: Ana ajanların komutları korumalı alan olmadan çalışır | Main agents' commands run without a sandbox
+
+sandbox.profile.worker
+    Yardımcı ajanın korumalı alan düzeyi | Worker sandbox level
+    - Kapalı | Off
+    - Yalnızca kimlik bilgilerini koru | Credentials only
+    - Standart | Standard
+    - Sıkı | Strict
+    balanced, careful: Yardımcı ajanların komutları CortexKit verilerine ve başlangıç dosyalarına da dokunamaz | Workers' commands also can't touch CortexKit's data or start-up files
+    locked: Yardımcı ajanların komutları yalnızca projeye ve izin verilen diğer yerlere yazar | Workers' commands write only in the project and other allowed locations
+    open: Yardımcı ajanların komutları parolaları ve anahtarları okuyamaz | Workers' commands can't read passwords or keys
+
+sandbox.programs
+    Başlatmadan önce onay istenen programlar | Programs that ask before they start
+
+sandbox.read_deny
+    Okunması yasak ek yollar | Extra blocked paths
+
+sandbox.worker_escape_route
+    Yardımcı ajan korumalı alandan çıkmak isterse | Worker requests to run outside the sandbox
+    - Bana sor | Ask you
+    - Yardımcı ajanın Fonsosuna sor | Ask the worker's Fonso
+
+sandbox.write_allow
+    Yazılabilen ek klasörler | Extra writable folders
+
+sandbox.write_deny
+    Değişiklikten korunan ek klasörler | Extra protected folders
+
+search
+    Arama | Search
+
+search.rerank
+    Sonuçların yeniden sıralanması | Result reranking
+
+search.rerank.api_key
+    Kasadaki API anahtarı | API key credential
+
+search.rerank.backend
+    Sağlayıcı | Provider
+    - Kapalı | Off
+    - Yerel ONNX modeli | Local ONNX model
+    - Uzak sunucu | Remote server
+    - Yerel Yapay Zekâ Motoru | Local AI Engine
+
+search.rerank.endpoint
+    Sunucu adresi | Server address
+
+search.rerank.model
+    Model
+
+search.rerank.timeout_ms
+    Yeniden sıralama süre sınırı (ms) | Reranking time limit (milliseconds)
+
+search.rerank.top_n
+    Yeniden sıralanacak sonuç sayısı | Results to rerank
+
+secrets
+    Oturumlar | Sign-ins
+
+secrets.local
+    Oturum kartları | Sign-in cards
+
+secrets.local.enabled
+    Bir Fonso komutu oturumlarımı kullanmadan önce sor | Ask before a Fonso's command uses your sign-ins
+
+semantic
+    Anlama göre arama | Meaning search
+
+semantic.api_key
+    Kasadaki API anahtarı | API key credential
+
+semantic.backend
+    Sağlayıcı | Provider
+    - FastEmbed
+    - OpenAI uyumlu | OpenAI-compatible
+    - Ollama
+    - Yerel Yapay Zekâ Motoru | Local AI Engine
+
+semantic.base_url
+    Sunucu adresi | Server address
+
+semantic.max_batch_size
+    Tek seferde en fazla öğe | Maximum batch size
+
+semantic.max_files
+    En fazla dosya | Maximum files
+
+semantic.max_input_tokens
+    En büyük girdi (token) | Maximum input size (tokens)
+
+semantic.model
+    Model
+
+semantic.query_instruction
+    Arama talimatı | Search instruction
+
+semantic.query_timeout_ms
+    Arama süre sınırı (ms) | Search time limit (milliseconds)
+
+semantic.timeout_ms
+    Dizin isteği süre sınırı (ms) | Indexing request time limit (milliseconds)
+
+shell
+    Kabuk ortamı | Shell environment
+
+shell.env_provider
+    Proje ortamı yükleyicisi | Project environment loader
+
+shell.env_provider.command
+    Yükleyicinin komutu | Loader command
+
+shell.env_provider.kind
+    Yükleyicinin türü | Loader type
+    - mise
+    - direnv
+    - Kendi komutum | Your own command
+
+shell.env_provider.timeout_ms
+    Yükleyici süre sınırı (ms) | Loader time limit (milliseconds)
+
+shell.env_provider.watch
+    Yeniden yüklemeyi başlatan dosyalar | Reload trigger files
+
+storage
+    Depolama | Storage
+
+storage.cache_dir
+    Önbellek klasörü | Cache folder
+
+subc
+    Arka plan hizmeti bağlantısı | Daemon connection
+
+subc.client_reaper
+    Silinen çalışma kopyalarını unut | Forget deleted checkouts
+
+subc.connection_file
+    Bağlantı dosyası | Connection file
+
+type_checker_timeout_secs
+    Tip denetleyicisi süre sınırı (saniye) | Type checker time limit (seconds)
+
+url_fetch_allow_private
+    Özel ağlardan sayfa al | Fetch from private networks
+
+validate_on_edit
+    Değişiklikten sonra denetim | Validation after edits
+    - Yalnızca söz dizimi | Syntax only
+    - Söz dizimi ve tipler | Syntax and types

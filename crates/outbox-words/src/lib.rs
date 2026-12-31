@@ -26,7 +26,9 @@ mod words {
 }
 
 pub use cause_words::Step;
-use chat_outbox::{Awaits, Command, ComputerId, FonsoId, Offers, Room, State, To, Unsent};
+use chat_outbox::{
+    Awaits, Command, ComputerId, FonsoId, Offers, Room, State, To, Unsent, WaitsFor,
+};
 pub use sentences::{Language, Sentence, Where};
 
 use words::{actions, waiting as w};
@@ -155,11 +157,16 @@ struct Page<'a> {
     around: &'a Around<'a>,
 }
 
-/// A message or a post of this device. `None` when its computer has it and there's nothing more to say.
+/// A message or a post of this device. `None` when its computer has it and there's nothing more to say, and while only its files are going out:
+/// they show how far they are themselves, and with a large picture that takes long without anything being wrong.
 pub fn message(state: &State, to: &To, around: &Around<'_>) -> Option<Says> {
     let page = Page { to, around };
     match state {
         State::OnItsWay => Some(Says::new(w::post_sending(around.language), None)),
+        State::Waiting {
+            what: WaitsFor::Files,
+            ..
+        } => None,
         State::Waiting {
             what,
             may_have_arrived,

@@ -10,7 +10,6 @@ Waiting: Answer: no
 Waiting: Place: no
 Waiting: Move: no
 Waiting: Agreement: no
-Waiting: Files: no
 Waiting: Storage: no
 Stopped: restore, Underway: no
 Stopped: restore, Needs folder: no

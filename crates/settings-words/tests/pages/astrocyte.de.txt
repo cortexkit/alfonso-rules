@@ -1,0 +1,52 @@
+harness_ingest
+    Nutzung lokaler Apps | Local app usage
+
+harness_ingest.enabled
+    Nutzung lokaler Apps lesen | Read local app usage
+
+harness_ingest.exclude
+    Nutzungsquellen überspringen | Skip usage sources
+
+spend_limits
+    Ausgabenlimits | Spend limits
+
+spend_limits.alfonso
+    Eigene Limits einzelner Fonsos | Fonso overrides
+
+spend_limits.alfonso_default
+    Standardlimits für Fonsos | Default Fonso limits
+
+spend_limits.alfonso_default.day_usd
+    Tageslimit | Daily limit
+
+spend_limits.alfonso_default.month_usd
+    Monatslimit | Monthly limit
+
+spend_limits.at_limit
+    Wenn ein Ausgabenlimit erreicht ist | At a spend limit
+    balanced, careful, open: Ausgaben über dem Limit werden abgelehnt. | Refuse spending above the limit.
+    locked: Vor Ausgaben über dem Limit wird deine Genehmigung eingeholt. | Ask for approval before spending above the limit.
+
+spend_limits.media
+    Medienregeln für Fonsos | Fonso media rules
+
+spend_limits.overall
+    Gesamtlimits | Overall limits
+
+spend_limits.overall.day_usd
+    Tageslimit | Daily limit
+
+spend_limits.overall.month_usd
+    Monatslimit | Monthly limit
+
+spend_limits.project
+    Projektlimits | Project limits
+
+spend_limits.sign_in
+    Limits je Anmeldung | Sign-in limits
+
+spend_limits.time_zone
+    Zeitzone der Ausgabenlimits | Spend limit time zone
+
+spend_limits.when_unreachable
+    Wenn andere Computer nicht erreichbar sind | When this computer can't reach the others

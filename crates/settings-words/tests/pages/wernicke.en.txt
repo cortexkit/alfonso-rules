@@ -1,0 +1,24 @@
+account_service_url
+    Account service URL
+
+org
+    Organization
+
+service_account
+    Service account
+
+service_signing_key
+    Service signing key
+
+slack_manager
+    Slack manager app
+
+teams_port
+    Microsoft Teams port
+
+who_can_ask
+    Who can ask chat bots
+    - Any linked member of your organization
+    - Only the account this computer is signed into
+    balanced, careful, open: Chat bots answer any linked member of your organization.
+    locked: Chat bots answer only the account this computer is signed into.

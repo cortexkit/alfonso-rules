@@ -1,0 +1,5 @@
+backupHour
+    首选备份时间 | Preferred backup hour
+
+meteredUploadOptin
+    在按流量计费的网络上也上传 | Upload on metered networks

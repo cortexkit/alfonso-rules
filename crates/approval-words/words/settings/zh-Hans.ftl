@@ -495,6 +495,7 @@ settings_hidden = 隐藏的值
 settings_hidden_other = 已隐藏，与原值不同
 settings_hidden_same = 同一个隐藏的值
 settings_hidden_unknown = 已隐藏，无法判断是否有变化
+settings_in_group = { $group }：{ $setting }
 settings_keep_note = 如果保留已批准的设置，文件会保持原样，其中的新值不会生效。
 settings_loosens = 会削弱一项保护
 settings_no = 关闭

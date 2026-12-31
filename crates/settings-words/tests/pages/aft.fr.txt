@@ -1,0 +1,527 @@
+groups
+    Modifications | Edits
+    Outils | Tools
+
+$schema
+    Adresse du schéma pour éditeurs | Editor schema address
+
+approvals
+    Approbations | Approvals
+
+approvals.card_check
+    Confirmation d’identité pour approuver | Verify it's you for approvals
+    - Toucher pour approuver | Tap to approve
+    - Confirmer mon identité pour approuver | Verify it's you to approve
+
+auto_update
+    Mises à jour automatiques | Automatic updates
+
+backup
+    Sauvegardes pour annuler | Undo backups
+
+backup.enabled
+    Historique local | Local history
+
+backup.max_depth
+    Étapes d’annulation par fichier | Undo steps per file
+
+backup.max_file_size
+    Taille maximale des fichiers (octets) | Maximum file size (bytes)
+
+bash
+    Commandes shell | Shell commands
+
+bash.background
+    Autoriser les commandes en arrière-plan | Allow background commands
+
+bash.changed_files
+    Signaler les fichiers modifiés | Report changed files
+    - Désactivé | Off
+    - Liste des fichiers | List of files
+    - Modifications | Changes
+
+bash.compress
+    Raccourcir la sortie des commandes | Shorten command output
+
+bash.db_schema_hints
+    Aide sur le schéma de base de données | Database schema hints
+
+bash.detach_on_user_message
+    Ne plus attendre si un message arrive | Stop waiting on new message
+
+bash.disclaim_privacy
+    Ne pas donner aux commandes les accès privés de macOS | Withhold macOS privacy access
+
+bash.enabled
+    Autoriser les commandes shell | Allow shell commands
+
+bash.env
+    Variables d’environnement | Environment variables
+
+bash.foreground_wait_window_ms
+    Passer en arrière-plan après (ms) | Move to background after (milliseconds)
+
+bash.host_fallback
+    Shell du système en secours | Fall back to host shell
+
+bash.linux_scope
+    Groupes de commandes sous Linux | Linux command scopes
+
+bash.linux_scope_max_runtime_secs
+    Durée maximale du groupe de commandes (secondes) | Command scope time limit (seconds)
+
+bash.long_running_reminder_enabled
+    Rappels des commandes en cours | Running command reminders
+
+bash.long_running_reminder_interval_ms
+    Intervalle des rappels (ms) | Reminder interval (milliseconds)
+
+bash.match_unreadable_text
+    Commandes illisibles : contrôler leur texte | Check unreadable commands by text
+
+bash.memory_limit_mib
+    Limite de mémoire par commande (Mio) | Command memory limit (MiB)
+
+bash.powershell_tool
+    Outil PowerShell de Pi | Pi PowerShell tool
+
+bash.priority
+    Priorité des commandes et de l’indexation | Priority of commands and indexing
+    - Donner la priorité à mes applications | Give way to your apps
+    - Normale | Normal
+
+bash.project_filters
+    Filtres de sortie des projets | Project output filters
+    - Toujours | Always
+    - Projets de confiance uniquement | Trusted projects only
+    balanced, careful, locked: Les filtres de sortie d’un projet ne s’exécutent qu’une fois qu’il a votre confiance | A project's output filters run after you trust it
+    open: Les filtres de sortie d’un projet s’exécutent sans demander | A project's output filters run without asking
+
+bash.rewrite
+    Réécrire les commandes courantes | Rewrite common commands
+
+bash.runon_env
+    Variables envoyées à distance | Variables sent to remote runs
+
+bash.subagent_background
+    Auxiliaires : commandes en arrière-plan | Subagent background commands
+
+bash.watch_sync_max_ms
+    Attente maximale de suivi (ms) | Maximum watch wait (milliseconds)
+
+bash.worker_wait_max_ms
+    Attente maximale des auxiliaires (ms) | Maximum subagent wait (milliseconds)
+
+bridge
+    Connexion de l’extension | Plugin connection
+
+bridge.request_timeout_ms
+    Délai maximal des requêtes (ms) | Request time limit (milliseconds)
+
+checker
+    Vérificateur de types par langage | Type checker per language
+
+configure_warnings_delivery
+    Alertes d’outils manquants | Missing tool warnings
+    - Avis à l’écran | Pop-up notice
+    - Fichier journal uniquement | Log file only
+    - Message dans la discussion | Message in the chat
+
+dev
+    Réglages de développement (benchmarks) | Benchmark development settings
+
+dev.text_overrides
+    Textes de remplacement des outils | Tool catalog text overrides
+
+disabled_tools
+    Outils désactivés | Disabled tools
+
+durability
+    Écriture sûre sur le disque | Disk write safety
+
+durability.macos_full_sync
+    Écriture complète sur disque (macOS) | Full macOS disk flush
+
+edit_mode
+    Mode de modification | Edit style
+    - Rechercher et remplacer | Find and replace
+    - Lignes étiquetées | Tagged lines
+
+experimental
+    Fonctions expérimentales | Experimental features
+
+experimental.lsp_ty
+    Exécuter ty en plus de Pyright | Run ty alongside Pyright
+
+file_access
+    Accès aux fichiers | File access
+
+file_access.outside_project
+    Accès hors du projet | Access outside the project
+    - Autoriser | Allow
+    - Demander avant une modification | Ask before a change
+    - Demander aussi avant de lire | Ask before reading too
+    - Refuser | Refuse
+    balanced: Les outils de fichiers lisent hors du projet sans demander, mais demandent avant une modification | File tools read outside the project without asking, and ask before a change
+    careful: Les outils de fichiers demandent avant de sortir du projet | File tools ask before leaving the project
+    locked: Les outils de fichiers restent dans le projet | File tools stay inside the project
+    open: Les outils de fichiers accèdent à n’importe quel dossier sans demander | File tools reach any folder without asking
+
+format_on_edit
+    Mettre en forme après modification | Format after edits
+
+formatter
+    Outil de formatage par langage | Formatter per language
+
+formatter_timeout_secs
+    Délai maximal du formatage (secondes) | Formatter time limit (seconds)
+
+gh_shim
+    Programme gh géré | Managed gh program
+
+gh_shim.binary_path
+    Chemin du programme | Program path
+
+git
+    Git
+
+git.co_author
+    Mention de coauteur | Co-author credit
+
+github
+    GitHub
+
+github.read
+    Lire les issues et les pull requests | Read issues and pull requests
+
+github.shim
+    Bots GitHub | GitHub bots
+
+github.write
+    Publier et modifier des commentaires | Post and edit comments
+
+harnesses
+    Réglages par programme d’agents | Per-agent overrides
+
+idle
+    Nettoyage en cas d’inactivité | Idle cleanup
+
+idle.checkout_hours
+    Nettoyer les copies inactives (heures) | Idle checkout cleanup (hours)
+
+idle.root_ttl_minutes
+    Nettoyer les dossiers inactifs (minutes) | Idle folder cleanup (minutes)
+
+index
+    Dossiers toujours indexés | Always-indexed folders
+
+index.roots
+    Dossiers | Folders
+
+index.roots.[].indexes
+    Index | Indexes
+
+index.roots.[].path
+    Dossier | Folder
+
+indexes
+    Index en arrière-plan | Background indexes
+
+indexes.callgraph
+    Index du graphe d’appels | Call graph index
+
+indexes.semantic
+    Index de recherche par le sens | Meaning search index
+
+indexes.trigram
+    Index de texte | Text index
+
+inspect
+    Qualité du code | Code health
+
+inspect.categories
+    Contrôles à effectuer | Checks to run
+
+inspect.categories.complexity
+    Code complexe | Complex code
+
+inspect.categories.cycles
+    Cycles de dépendances | Dependency cycles
+
+inspect.categories.dead_code
+    Code inutilisé | Unused code
+
+inspect.categories.diagnostics
+    Erreurs et avertissements | Errors and warnings
+
+inspect.categories.duplicates
+    Code dupliqué | Duplicate code
+
+inspect.categories.todos
+    Commentaires TODO | To-do comments
+
+inspect.categories.unused_exports
+    Exports inutilisés | Unused exports
+
+inspect.diagnostics_timeout_ms
+    Délai du contrôle des erreurs (ms) | Error check time limit (milliseconds)
+
+inspect.duplicates
+    Options du code dupliqué | Duplicate code options
+
+inspect.duplicates.expected_mirrors
+    Copies de fichiers voulues | Expected mirrored files
+
+inspect.duplicates.expected_mirrors.[].mirror
+    Motif des copies | Mirror pattern
+
+inspect.duplicates.expected_mirrors.[].source
+    Motif des originaux | Source pattern
+
+inspect.enabled
+    Autoriser les contrôles du code | Allow code health checks
+
+inspect.tier2_pass_timeout_ms
+    Délai de l’analyse approfondie (ms) | Deep scan time limit (milliseconds)
+
+lsp
+    Serveurs de langage | Language servers
+
+lsp.auto_install
+    Installer les serveurs automatiquement | Install servers automatically
+
+lsp.diagnostics_on_edit
+    Attendre les erreurs après modification | Wait for errors after edits
+
+lsp.disabled
+    Serveurs intégrés désactivés | Disabled built-in servers
+
+lsp.grace_days
+    Ancienneté minimale (jours) | Minimum release age (days)
+
+lsp.idle_minutes
+    Arrêt après inactivité (minutes) | Idle shutdown (minutes)
+
+lsp.idle_shutdown
+    Arrêter les serveurs inactifs | Shut down idle servers
+
+lsp.max_servers
+    Nombre maximal de serveurs actifs | Maximum running servers
+
+lsp.python
+    Serveur de langage Python | Python language server
+    - Pyright
+    - ty
+    - Automatique | Automatic
+
+lsp.servers
+    Serveurs de langage personnalisés | Custom language servers
+
+lsp.versions
+    Versions fixées | Pinned versions
+
+lsp.worker_rust_analyzers
+    Maximum de rust-analyzer (auxiliaires) | Maximum worker rust-analyzers
+
+memory
+    Profil de mémoire | Memory profile
+    - Économe | Lean
+    - Équilibré | Balanced
+
+pi
+    Pi et OMP | Pi and OMP
+
+pi.external_access_ask
+    Demander avant un accès hors du projet | Ask before outside access
+
+pi.tool_presentation
+    Place des outils dans OMP | OMP tool placement
+
+remote_exec
+    Exécutions à distance | Remote runs
+
+remote_exec.default_demand
+    Machine par défaut | Default runner
+
+remote_exec.enabled
+    Autoriser les exécutions à distance | Allow remote runs
+
+restrict_to_project_root
+    Limiter les modifications au projet | Keep edits inside project
+
+revision_reads
+    Lire d’anciennes versions de fichiers | Read past file versions
+
+sandbox
+    Bac à sable des commandes | Command sandbox
+
+sandbox.close_cortexkit_data
+    Outils de fichiers sans accès aux données CortexKit | Keep file tools out of the CortexKit data folder
+
+sandbox.escape
+    Sortie du bac à sable | Sandbox escape
+    - Autoriser | Allow
+    - Me demander | Ask me
+    balanced, careful, locked: Votre accord est demandé avant qu’une commande sorte du bac à sable | A command that leaves the sandbox asks you
+    open: Les commandes sortent du bac à sable sans demander | Commands leave the sandbox without asking
+
+sandbox.profile
+    Niveaux du bac à sable | Sandbox levels
+
+sandbox.profile.head
+    Bac à sable de l’agent principal | Main agent sandbox level
+    - Désactivé | Off
+    - Protéger seulement les identifiants | Credentials only
+    - Standard
+    - Strict
+    balanced, careful: Les commandes des agents principaux ne peuvent lire ni mots de passe ni clés | Main agents' commands can't read passwords or keys
+    locked: Les commandes des agents principaux n’écrivent que dans le projet et aux autres emplacements autorisés | Main agents' commands write only in the project and other allowed locations
+    open: Les commandes des agents principaux s’exécutent sans bac à sable | Main agents' commands run without a sandbox
+
+sandbox.profile.worker
+    Bac à sable des agents auxiliaires | Worker sandbox level
+    - Désactivé | Off
+    - Protéger seulement les identifiants | Credentials only
+    - Standard
+    - Strict
+    balanced, careful: Les commandes des agents auxiliaires ne peuvent pas non plus toucher aux données de CortexKit ni aux fichiers de démarrage | Workers' commands also can't touch CortexKit's data or start-up files
+    locked: Les commandes des agents auxiliaires n’écrivent que dans le projet et aux autres emplacements autorisés | Workers' commands write only in the project and other allowed locations
+    open: Les commandes des agents auxiliaires ne peuvent lire ni mots de passe ni clés | Workers' commands can't read passwords or keys
+
+sandbox.programs
+    Programmes qui demandent avant de démarrer | Programs that ask before they start
+
+sandbox.read_deny
+    Autres chemins bloqués | Extra blocked paths
+
+sandbox.worker_escape_route
+    Si un auxiliaire veut sortir du bac à sable | Worker requests to run outside the sandbox
+    - Me demander | Ask you
+    - Demander au Fonso de l’auxiliaire | Ask the worker's Fonso
+
+sandbox.write_allow
+    Autres dossiers où écrire | Extra writable folders
+
+sandbox.write_deny
+    Autres dossiers protégés | Extra protected folders
+
+search
+    Recherche | Search
+
+search.rerank
+    Reclassement des résultats | Result reranking
+
+search.rerank.api_key
+    Clé d’API du coffre | API key credential
+
+search.rerank.backend
+    Fournisseur | Provider
+    - Désactivé | Off
+    - Modèle ONNX local | Local ONNX model
+    - Serveur distant | Remote server
+    - Moteur d’IA local | Local AI Engine
+
+search.rerank.endpoint
+    Adresse du serveur | Server address
+
+search.rerank.model
+    Modèle | Model
+
+search.rerank.timeout_ms
+    Délai du reclassement (ms) | Reranking time limit (milliseconds)
+
+search.rerank.top_n
+    Nombre de résultats à reclasser | Results to rerank
+
+secrets
+    Sessions | Sign-ins
+
+secrets.local
+    Cartes de connexion | Sign-in cards
+
+secrets.local.enabled
+    Demander avant qu’une commande utilise vos sessions | Ask before a Fonso's command uses your sign-ins
+
+semantic
+    Recherche par le sens | Meaning search
+
+semantic.api_key
+    Clé d’API du coffre | API key credential
+
+semantic.backend
+    Fournisseur | Provider
+    - FastEmbed
+    - Compatible avec OpenAI | OpenAI-compatible
+    - Ollama
+    - Moteur d’IA local | Local AI Engine
+
+semantic.base_url
+    Adresse du serveur | Server address
+
+semantic.max_batch_size
+    Taille maximale des lots | Maximum batch size
+
+semantic.max_files
+    Nombre maximal de fichiers | Maximum files
+
+semantic.max_input_tokens
+    Entrée maximale (tokens) | Maximum input size (tokens)
+
+semantic.model
+    Modèle | Model
+
+semantic.query_instruction
+    Instruction de recherche | Search instruction
+
+semantic.query_timeout_ms
+    Délai maximal de recherche (ms) | Search time limit (milliseconds)
+
+semantic.timeout_ms
+    Délai des requêtes d’indexation (ms) | Indexing request time limit (milliseconds)
+
+shell
+    Environnement shell | Shell environment
+
+shell.env_provider
+    Chargeur de l’environnement du projet | Project environment loader
+
+shell.env_provider.command
+    Commande du chargeur | Loader command
+
+shell.env_provider.kind
+    Type de chargeur | Loader type
+    - mise
+    - direnv
+    - Ma propre commande | Your own command
+
+shell.env_provider.timeout_ms
+    Délai du chargeur (ms) | Loader time limit (milliseconds)
+
+shell.env_provider.watch
+    Fichiers qui relancent le chargement | Reload trigger files
+
+storage
+    Stockage | Storage
+
+storage.cache_dir
+    Dossier du cache | Cache folder
+
+subc
+    Connexion au service d’arrière-plan | Daemon connection
+
+subc.client_reaper
+    Oublier les copies de travail supprimées | Forget deleted checkouts
+
+subc.connection_file
+    Fichier de connexion | Connection file
+
+type_checker_timeout_secs
+    Délai du vérificateur de types (secondes) | Type checker time limit (seconds)
+
+url_fetch_allow_private
+    Récupérer des pages de réseaux privés | Fetch from private networks
+
+validate_on_edit
+    Contrôle après modification | Validation after edits
+    - Syntaxe uniquement | Syntax only
+    - Syntaxe et types | Syntax and types

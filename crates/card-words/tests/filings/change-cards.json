@@ -1,0 +1,1494 @@
+[
+ {
+  "case": "reminders.complete",
+  "card": {
+   "kind": "consent",
+   "title": "Mark a reminder as done",
+   "prompt": "Mark this reminder as done?",
+   "target": {
+    "kind": "app",
+    "label": "Reminders"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\n“Always allow” also approves this change. This Fonso can then go on marking reminders as done in this list without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow marking reminders as done in this list"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "reminders.complete"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "reminders.complete"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "reminders.complete"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "reminders.complete"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "reminders.reopen",
+  "card": {
+   "kind": "consent",
+   "title": "Mark a reminder as not done",
+   "prompt": "Mark this reminder as not done?",
+   "target": {
+    "kind": "app",
+    "label": "Reminders"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nNothing in this reminder would be different.\n\n“Always allow” also approves this change. This Fonso can then go on marking reminders as not done in this list without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow marking reminders as not done in this list"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "reminders.reopen"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "reminders.reopen"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "nothing_would_be_different",
+      "values": {
+       "item": "reminder"
+      }
+     },
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "reminders.reopen"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "reminders.reopen"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "reminders.create",
+  "card": {
+   "kind": "consent",
+   "title": "Create a reminder",
+   "prompt": "Create this reminder?",
+   "target": {
+    "kind": "app",
+    "label": "Reminders"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nNo alert is added for the due time.\n\n“Always allow” also approves this change. This Fonso can then go on creating reminders in this list without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow creating reminders in this list"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "reminders.create"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "reminders.create"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "no_alert_for_due_time"
+     },
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "reminders.create"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "reminders.create"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "reminders.edit",
+  "card": {
+   "kind": "consent",
+   "title": "Edit a reminder",
+   "prompt": "Edit this reminder?",
+   "target": {
+    "kind": "app",
+    "label": "Reminders"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\n“Always allow” also approves this change. This Fonso can then go on editing reminders in this list without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow editing reminders in this list"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "reminders.edit"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "reminders.edit"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "reminders.edit"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "reminders.edit"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "events.create",
+  "card": {
+   "kind": "consent",
+   "title": "Create an event",
+   "prompt": "Create this event?",
+   "target": {
+    "kind": "app",
+    "label": "Calendar"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nNothing in this event would be different.\n\n“Always allow” also approves this change. This Fonso can then go on creating events in this calendar without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow creating events in this calendar"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "events.create"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "events.create"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "nothing_would_be_different",
+      "values": {
+       "item": "event"
+      }
+     },
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "events.create"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "events.create"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "events.edit",
+  "card": {
+   "kind": "consent",
+   "title": "Edit an event",
+   "prompt": "Edit this event?",
+   "target": {
+    "kind": "app",
+    "label": "Calendar"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nThe event's location is also a place on the map. This change removes that place and leaves only the text of the location, if there is any.\n\n“Always allow” also approves this change. This Fonso can then go on editing events in this calendar without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow editing events in this calendar"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "events.edit"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "events.edit"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "map_place_removed"
+     },
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "events.edit"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "events.edit"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "contacts.create",
+  "card": {
+   "kind": "consent",
+   "title": "Create a contact",
+   "prompt": "Create this contact?",
+   "target": {
+    "kind": "app",
+    "label": "Contacts"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\n“Always allow” also approves this change. This Fonso can then go on creating contacts in this place without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow creating contacts in this place"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "contacts.create"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "contacts.create"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "contacts.create"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "contacts.create"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "contacts.edit",
+  "card": {
+   "kind": "consent",
+   "title": "Edit a contact",
+   "prompt": "Edit this contact?",
+   "target": {
+    "kind": "app",
+    "label": "Contacts"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nNothing in this contact would be different.\n\n“Always allow” also approves this change. This Fonso can then go on editing contacts in this place without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow editing contacts in this place"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "contacts.edit"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "contacts.edit"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "nothing_would_be_different",
+      "values": {
+       "item": "contact"
+      }
+     },
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "contacts.edit"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "contacts.edit"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "notes.create",
+  "card": {
+   "kind": "consent",
+   "title": "Create a note",
+   "prompt": "Create this note?",
+   "target": {
+    "kind": "app",
+    "label": "Notes"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\n“Always allow” also approves this change. This Fonso can then go on creating notes in this folder without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow creating notes in this folder"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "notes.create"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "notes.create"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "notes.create"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "notes.create"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "notes.append",
+  "card": {
+   "kind": "consent",
+   "title": "Add to a note",
+   "prompt": "Add this text to the note?",
+   "target": {
+    "kind": "app",
+    "label": "Notes"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nAdded as an unticked item.\n\n“Always allow” also approves this change. This Fonso can then go on adding text to notes in this folder without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow adding text to notes in this folder"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "notes.append"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "notes.append"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "added_as_an_unticked_item"
+     },
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "notes.append"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "notes.append"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "notes.edit",
+  "card": {
+   "kind": "consent",
+   "title": "Replace text in a note",
+   "prompt": "Replace this text in the note?",
+   "target": {
+    "kind": "app",
+    "label": "Notes"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\n“Always allow” also approves this change. This Fonso can then go on replacing text in notes in this folder without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow replacing text in notes in this folder"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "notes.edit"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "notes.edit"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "notes.edit"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "notes.edit"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "reminders.delete",
+  "card": {
+   "kind": "consent",
+   "title": "Delete a reminder",
+   "prompt": "Delete this reminder?",
+   "target": {
+    "kind": "app",
+    "label": "Reminders"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nThe reminder may have details that aren't shown here. This can't be undone in Alfonso."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "reminders.delete"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "reminders.delete"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "change_cannot_be_undone",
+      "values": {
+       "item": "reminder"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "events.delete",
+  "card": {
+   "kind": "consent",
+   "title": "Delete an event",
+   "prompt": "Delete this event?",
+   "target": {
+    "kind": "app",
+    "label": "Calendar"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nThe invitees may be notified.\n\nThe event may have details that aren't shown here. This can't be undone in Alfonso."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "events.delete"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "events.delete"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "invitees_may_be_notified"
+     },
+     {
+      "code": "change_cannot_be_undone",
+      "values": {
+       "item": "event"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "contacts.delete",
+  "card": {
+   "kind": "consent",
+   "title": "Delete a contact",
+   "prompt": "Delete this contact?",
+   "target": {
+    "kind": "app",
+    "label": "Contacts"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nThis removes the contact from its account and from every group it is in, not only from the place on this card.\n\nThe contact may have details that aren't shown here. This can't be undone in Alfonso."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "contacts.delete"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "contacts.delete"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "contact_leaves_every_group"
+     },
+     {
+      "code": "change_cannot_be_undone",
+      "values": {
+       "item": "contact"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "notes.delete",
+  "card": {
+   "kind": "consent",
+   "title": "Delete a note",
+   "prompt": "Delete this note?",
+   "target": {
+    "kind": "app",
+    "label": "Notes"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nNotes keeps the note in Recently Deleted for up to 30 days."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "notes.delete"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "notes.delete"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "notes_keeps_recently_deleted"
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "notes.append, to a plain list",
+  "card": {
+   "kind": "consent",
+   "title": "Add to a note",
+   "prompt": "Add this text to the note?",
+   "target": {
+    "kind": "app",
+    "label": "Notes"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nAdded as a list item.\n\n“Always allow” also approves this change. This Fonso can then go on adding text to notes in this folder without asking, until you revoke that in Permissions."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "grant",
+     "id": "always",
+     "label": "Always allow adding text to notes in this folder"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "notes.append"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "notes.append"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "added_as_a_list_item"
+     },
+     {
+      "code": "always_allow_change_note",
+      "values": {
+       "change": "notes.append"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "always": {
+      "label": {
+       "code": "always_allow_change",
+       "values": {
+        "change": "notes.append"
+       }
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "notes.delete, with details not shown",
+  "card": {
+   "kind": "consent",
+   "title": "Delete a note",
+   "prompt": "Delete this note?",
+   "target": {
+    "kind": "app",
+    "label": "Notes"
+   },
+   "transient_preview": {
+    "label": "Change",
+    "text": "Computer: “Studio”\n\nThe note may have details that aren't shown here. This can't be undone in Alfonso."
+   },
+   "options": [
+    {
+     "effect": "grant",
+     "id": "once",
+     "label": "Allow once"
+    },
+    {
+     "effect": "decline",
+     "id": "deny",
+     "label": "Don't allow"
+    }
+   ],
+   "words": {
+    "title": {
+     "code": "change_item",
+     "values": {
+      "change": "notes.delete"
+     }
+    },
+    "prompt": {
+     "code": "ask_to_change_item",
+     "values": {
+      "change": "notes.delete"
+     }
+    },
+    "target": {
+     "label": "as_written"
+    },
+    "transient_preview": {
+     "label": {
+      "code": "change"
+     }
+    },
+    "preview_notes": [
+     {
+      "code": "change_cannot_be_undone",
+      "values": {
+       "item": "note"
+      }
+     }
+    ],
+    "options": {
+     "once": {
+      "label": {
+       "code": "allow_once"
+      }
+     },
+     "deny": {
+      "label": {
+       "code": "dont_allow"
+      }
+     }
+    }
+   }
+  }
+ },
+ {
+  "case": "ability-note-folders",
+  "card": {
+   "card_picks": {
+    "sections": [
+     {
+      "item_noun": "note folder",
+      "key": "list",
+      "kind": "ability.store.list",
+      "label": "Note folders it may read",
+      "max": 1,
+      "min": 0,
+      "options": [
+       {
+        "id": "s2775461b5f5121de4a6ddeb5",
+        "label": "Work"
+       }
+      ]
+     }
+    ]
+   },
+   "kind": "consent",
+   "options": [
+    {
+     "effect": "grant",
+     "id": "allow",
+     "label": "Allow"
+    },
+    {
+     "effect": "decline",
+     "id": "decline",
+     "label": "Decline"
+    }
+   ],
+   "prompt": "@cortexkit · version 1.0.0\nIt can read.\nThis gives the Fonso read access only. Making changes is a separate setting.",
+   "target": {
+    "kind": "ability",
+    "label": "Notes"
+   },
+   "title": "Let Cedar use Notes?",
+   "words": {
+    "options": {
+     "allow": {
+      "label": {
+       "code": "allow"
+      }
+     },
+     "decline": {
+      "label": {
+       "code": "decline"
+      }
+     }
+    },
+    "picks": {
+     "list": {
+      "item_noun": {
+       "code": "noun_note_folder"
+      },
+      "label": {
+       "code": "note_folders_it_may_read"
+      },
+      "rows": {
+       "s2775461b5f5121de4a6ddeb5": {
+        "label": "as_written"
+       }
+      }
+     }
+    },
+    "prompt": {
+     "join": "lines",
+     "of": [
+      {
+       "code": "publisher_and_version",
+       "values": {
+        "publisher": "@cortexkit",
+        "version": "1.0.0"
+       }
+      },
+      {
+       "code": "can_read"
+      },
+      {
+       "code": "organizer_turn_on_read_only"
+      }
+     ]
+    },
+    "target": {
+     "label": {
+      "code": "the_ability",
+      "values": {
+       "ability": {
+        "id": "@cortexkit/ability-notes",
+        "name": "Notes"
+       }
+      }
+     }
+    },
+    "title": {
+     "code": "let_fonso_use_ability",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-notes",
+       "name": "Notes"
+      },
+      "fonso": {
+       "id": "agent-cedar",
+       "name": "Cedar"
+      }
+     }
+    }
+   }
+  }
+ }
+]

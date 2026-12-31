@@ -38,6 +38,7 @@ pub(crate) fn changes(page: &mut Page) {
         subject: subject.clone(),
         sentence: p::TheirWords::of("Cedar can send this mail.", 100),
         names_actions: false,
+        read: None,
         mail: None,
         removal_note: None,
         asks_again: true,

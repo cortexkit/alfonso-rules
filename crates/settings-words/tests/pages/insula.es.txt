@@ -1,0 +1,50 @@
+claude
+    Claude
+
+claude.auto_use_resets
+    Usar restablecimientos guardados automáticamente | Automatically use saved resets
+
+claude.saved_resets
+    Usar restablecimientos guardados | Use saved resets
+    - Solo a mano | Only by hand
+    - Antes de que caduque | Before it expires
+    - Si el trabajo se va a parar y antes de que caduque | When work would stop, and before it expires
+
+codex
+    ChatGPT
+
+codex.auto_use_resets
+    Usar restablecimientos guardados automáticamente | Automatically use saved resets
+
+codex.redeem_on_account_wall_min_reset_secs
+    Usar un restablecimiento en una cuenta al límite | Use a reset on a limited account
+
+codex.saved_resets
+    Usar restablecimientos guardados | Use saved resets
+    - Solo a mano | Only by hand
+    - Antes de que caduque | Before it expires
+    - Si el trabajo se va a parar y antes de que caduque | When work would stop, and before it expires
+
+litellm
+    LiteLLM
+
+litellm.base_url
+    URL del proxy | Proxy URL
+
+muse
+    Meta Muse
+
+muse.team_id
+    ID del equipo de Meta | Team ID
+
+saved_resets
+    Restablecimientos guardados | Saved resets
+
+saved_resets.at_limit_before_expiry_secs
+    Al límite: un restablecimiento que caduca pronto | A reset that ends soon, at the limit
+
+saved_resets.before_expiry_secs
+    Última oportunidad de usar un restablecimiento | Last chance before a reset ends
+
+saved_resets.min_wait_secs
+    Espera mínima que merece un restablecimiento | Shortest wait worth a reset

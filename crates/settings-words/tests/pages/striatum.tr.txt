@@ -1,0 +1,317 @@
+accounts
+    Varsayılan hesap ayarları | Default account settings
+
+accounts.floors
+    Her kotada kalacak en az pay | Minimum quotas by pool
+
+accounts.floors.[].model
+    Bu alt sınırın geçerli olduğu model | Model covered by this minimum
+
+accounts.floors.[].pool
+    Kota havuzu | Quota pool
+
+accounts.floors.[].remaining_percent
+    En az kalan kota (%) | Minimum remaining quota (%)
+
+accounts.floors.[].window_minutes
+    Kota dönemi (dakika) | Quota window (minutes)
+
+accounts.hold_when_reset_within
+    Kota sıfırlanana dek en uzun bekleme süresi | Longest time to wait for a quota reset
+
+accounts.max_hold
+    Bir hesap için en uzun bekleme süresi | Maximum wait for an account
+
+accounts.order
+    Tercih edilen hesap sırası | Preferred account order
+
+accounts.ordered
+    Önce ana hesaplar mı, yedekler mi | Main or fallback accounts first
+    - Önce ana hesaplar | Main accounts first
+    - Önce yedek hesaplar | Fallback accounts first
+
+accounts.paid_credits
+    Ücretli kredilere izin ver | Allow paid credits
+
+accounts.soft_quota_remaining_percent
+    Tercih edilen kalan kota (%) | Preferred remaining quota (%)
+
+accounts.strategy
+    Hesap seçimi | Account selection
+    - Sohbetler kendi hesabında kalsın | Keep conversations on their account
+    - Sohbetler kalsın, yeniler dağıtılsın | Keep conversations, spread new ones
+    - Her çalışmayı dağıt | Spread every run
+    - Sabit sıra | Fixed order
+
+accounts.unknown_reset_retry
+    Sıfırlanma zamanı bilinmiyorsa bekleme süresi (artık kullanılmıyor) | Retry delay when reset time is unknown (no longer used)
+
+accounts.weekly_reserve_percent
+    Yeni sohbetlere kapalı haftalık kota (%) | Weekly quota kept from new conversations (%)
+
+catalog
+    Model kataloğunun yenilenmesi | Model catalog refresh
+
+catalog.poll_ms
+    Yenileme aralığı (ms) | Refresh interval (milliseconds)
+
+concurrency
+    Eşzamanlı istek sınırları | Concurrent request limits
+
+concurrency.accounts
+    Hesap başına sınırlar | Limits by account
+
+concurrency.enforcement_enabled
+    İstek sınırlarını uygula | Enforce request limits
+
+concurrency.models
+    Model başına sınırlar | Limits by model
+
+concurrency.plans
+    Abonelik başına sınırlar | Limits by plan
+
+concurrency.providers
+    Sağlayıcı başına sınırlar | Limits by provider
+
+consecutive_terminal_failure_threshold
+    Bir yoldan kaçınmadan önceki hata sayısı | Failures before a route is avoided
+
+consumer_priorities
+    İstek yapanların öncelikleri | Consumer priorities
+
+consumers
+    İstek yapanlar | Consumers
+
+delegated_providers
+    Devredilen işler için sağlayıcılar | Providers for delegated work
+
+demand_exponent
+    Akıl yürütme hedefinin yükselme hızı | How quickly the reasoning target rises
+
+head_agents
+    Ayrılmış kotayı kullanabilen ajanlar | Agents allowed to use reserved quota
+
+min_best_effort_adequacy
+    Yedek model için en az uygunluk | Minimum fit for a fallback model
+
+model_limits
+    Modellerin token sınırları | Model token limits
+
+model_limits.alfonsos
+    Alfonso başına özel sınırlar | Alfonso overrides
+
+models
+    Modele özel ayarlar | Model overrides
+
+overqualification
+    Daha güçlü model kullanmanın cezası | Penalty for using stronger models
+
+overqualification.base
+    Başlangıç cezası | Starting penalty
+
+overqualification.doubling
+    Cezayı ikiye katlayan ek puan | Extra reasoning score to double the penalty
+
+overqualification.mode
+    Ceza yöntemi | Penalty method
+
+overqualification.threshold
+    Ceza almayan ek puan | Extra reasoning score allowed without penalty
+
+paid_keys
+    Kullandıkça ödenen anahtar ne zaman kullanılsın | When to use pay-per-use keys
+
+panels
+    Danışma kurulları için model seçimi | Model selection for panels
+
+panels.audit
+    Denetim kurulu | Audit panel
+
+panels.audit.by
+    Öncü modellerin sıralanması | Ranking for leading models
+
+panels.audit.extra
+    Ek model sayısı | Number of additional models
+
+panels.audit.extra_by
+    Ek modellerin seçimi | Selection of additional models
+
+panels.audit.floor
+    Kurul için en düşük kalite puanı | Minimum panel quality score
+
+panels.audit.top_k
+    Öncü model sayısı | Number of leading models
+
+panels.design_review
+    Tasarım inceleme kurulu | Design review panel
+
+panels.design_review.by
+    Öncü modellerin sıralanması | Ranking for leading models
+
+panels.design_review.extra
+    Ek model sayısı | Number of additional models
+
+panels.design_review.extra_by
+    Ek modellerin seçimi | Selection of additional models
+
+panels.design_review.floor
+    Kurul için en düşük kalite puanı | Minimum panel quality score
+
+panels.design_review.top_k
+    Öncü model sayısı | Number of leading models
+
+panels.diagnose
+    Teşhis kurulu | Diagnosis panel
+
+panels.diagnose.by
+    Öncü modellerin sıralanması | Ranking for leading models
+
+panels.diagnose.extra
+    Ek model sayısı | Number of additional models
+
+panels.diagnose.extra_by
+    Ek modellerin seçimi | Selection of additional models
+
+panels.diagnose.floor
+    Kurul için en düşük kalite puanı | Minimum panel quality score
+
+panels.diagnose.top_k
+    Öncü model sayısı | Number of leading models
+
+panels.evaluate
+    Değerlendirme kurulu | Evaluation panel
+
+panels.evaluate.by
+    Öncü modellerin sıralanması | Ranking for leading models
+
+panels.evaluate.extra
+    Ek model sayısı | Number of additional models
+
+panels.evaluate.extra_by
+    Ek modellerin seçimi | Selection of additional models
+
+panels.evaluate.floor
+    Kurul için en düşük kalite puanı | Minimum panel quality score
+
+panels.evaluate.top_k
+    Öncü model sayısı | Number of leading models
+
+panels.explain
+    Açıklama kurulu | Explanation panel
+
+panels.explain.by
+    Öncü modellerin sıralanması | Ranking for leading models
+
+panels.explain.extra
+    Ek model sayısı | Number of additional models
+
+panels.explain.extra_by
+    Ek modellerin seçimi | Selection of additional models
+
+panels.explain.floor
+    Kurul için en düşük kalite puanı | Minimum panel quality score
+
+panels.explain.top_k
+    Öncü model sayısı | Number of leading models
+
+panels.lab
+    Laboratuvar kurulu | Lab panel
+
+panels.lab.by
+    Öncü modellerin sıralanması | Ranking for leading models
+
+panels.lab.extra
+    Ek model sayısı | Number of additional models
+
+panels.lab.extra_by
+    Ek modellerin seçimi | Selection of additional models
+
+panels.lab.floor
+    Kurul için en düşük kalite puanı | Minimum panel quality score
+
+panels.lab.top_k
+    Öncü model sayısı | Number of leading models
+
+panels.spec
+    Şartname kurulu | Specification panel
+
+panels.spec.by
+    Öncü modellerin sıralanması | Ranking for leading models
+
+panels.spec.extra
+    Ek model sayısı | Number of additional models
+
+panels.spec.extra_by
+    Ek modellerin seçimi | Selection of additional models
+
+panels.spec.floor
+    Kurul için en düşük kalite puanı | Minimum panel quality score
+
+panels.spec.top_k
+    Öncü model sayısı | Number of leading models
+
+personal_models
+    Kişisel model sıraları | Personal model orders
+
+pin_origin_callers
+    Kullanıcı seçimi bildirebilen istemciler | Callers allowed to mark user choices
+
+providers
+    Sağlayıcılar | Providers
+
+purchased_credit_for
+    Satın alınan API kredisini harcayabilen görevler | Tasks allowed to spend bought API credit
+
+quality_at_100
+    Zorluk 100 için kalite puanı | Quality score for difficulty 100
+
+quota_model_pools
+    Modeller için ek kota havuzları | Additional model quota pools
+
+quota_model_pools.[].model_prefix
+    Model adının ön eki | Model name prefix
+
+quota_model_pools.[].pool
+    Ek kota havuzu | Additional quota pool
+
+retention
+    Yönlendirme geçmişinin saklanması | Routing history retention
+
+retention.account_observation_days
+    Çalıştırıcı raporları (gün) | Runner reports (days)
+
+retention.account_selection_days
+    Hesap seçimleri (gün) | Account selections (days)
+
+retention.model_route_decisions_days
+    Yönlendirme kararlarının özetleri (gün) | Routing decision summaries (days)
+
+retention.model_route_decisions_full_detail_days
+    Yönlendirme kararlarının ayrıntıları (gün) | Full routing decision details (days)
+
+retention.model_route_decisions_full_detail_sample_one_in
+    Uzun süre saklanan ayrıntılar (N karardan biri) | Long-term detail sampling (one in N)
+
+retention.model_route_usage_days
+    İsteklerin kullanım kayıtları (gün) | Request usage records (days)
+
+runners
+    Yönlendirmenin kullanacağı çalıştırıcılar | Runners routing may use
+
+runners.[].harness
+    Ajan programı | Harness
+
+runners.[].module
+    Modeli çalıştıran bölüm | Runner module
+
+runners.[].routes
+    İzin verilen yollar | Allowed routes
+
+runners.[].tool_capabilities
+    Sunulan araç yetenekleri | Available tool capabilities
+
+runners.[].via_vault
+    Hesap kimlik bilgisi zorunlu olsun | Require an account credential
+
+subscription_multipliers
+    Abonelik maliyetinin bölenleri | Subscription cost divisors

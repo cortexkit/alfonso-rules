@@ -389,7 +389,7 @@ impl Permissions {
         )
     }
 
-    fn read_group(&self, group: &Group) -> Option<PermissionText> {
+    pub(crate) fn read_group(&self, group: &Group) -> Option<PermissionText> {
         let first = &group.copies[0];
         let words = self.read_copy(first);
         let has_line = group.copies.iter().find(|copy| copy.row.line.is_some());

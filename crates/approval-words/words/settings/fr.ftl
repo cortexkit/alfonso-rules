@@ -495,6 +495,7 @@ settings_hidden = une valeur masquée
 settings_hidden_other = une valeur masquée différente
 settings_hidden_same = la même valeur masquée
 settings_hidden_unknown = valeur masquée : impossible de savoir si elle a changé
+settings_in_group = { $group } : { $setting }
 settings_keep_note = Si vous gardez les réglages approuvés, le fichier reste tel quel et ses nouvelles valeurs n’ont aucun effet.
 settings_loosens = Affaiblit une protection
 settings_no = désactivé

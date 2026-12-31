@@ -287,6 +287,15 @@ fonso_chrome_not_checked
     on one without a name: Es ließ sich nicht feststellen, ob ein Chrome-Fenster, das auf dem Computer für einen Fonso geöffnet wurde, noch verwendet wird. Das heißt nicht, dass etwas nicht stimmt.
         help: Falls das so bleibt, starte „Browser- und Computernutzung“ neu.
 
+mail_limits_damaged
+    all: „Browser- und Computernutzung“ kann die Beschränkungen für den Zugriff auf Apple Mail nicht lesen. Fonsos können die Fähigkeiten für Apple Mail nicht verwenden.
+        help: Hol dir Hilfe auf cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+mail_limits_newer
+    all: Eine neuere Version hat die Beschränkungen für den Zugriff auf Apple Mail gespeichert.
+        help: Aktualisiere „Browser- und Computernutzung“.
+
 mail_may_still_finish
     all: Was du ausgeschaltet oder widerrufen hast, gilt nicht mehr. Höchstens eine E-Mail, die Apple Mail schon hatte, wird noch gesendet oder als Entwurf gespeichert.
 
@@ -453,6 +462,8 @@ reader_unverified
     store mail: Deine E-Mails können nicht gelesen werden, weil ein Teil von „Browser- und Computernutzung“ nicht zu dieser Version gehört.
         help: Aktualisiere „Browser- und Computernutzung“ oder installiere es noch einmal.
     store messages: Deine Chats in „Nachrichten“ können nicht gelesen werden, weil ein Teil von „Browser- und Computernutzung“ nicht zu dieser Version gehört.
+        help: Aktualisiere „Browser- und Computernutzung“ oder installiere es noch einmal.
+    store notes: Deine Notizen in „Notizen“ können nicht gelesen werden, weil ein Teil von „Browser- und Computernutzung“ nicht zu dieser Version gehört.
         help: Aktualisiere „Browser- und Computernutzung“ oder installiere es noch einmal.
     store reminders: Deine Erinnerungen können nicht gelesen werden, weil ein Teil von „Browser- und Computernutzung“ nicht zu dieser Version gehört.
         help: Aktualisiere „Browser- und Computernutzung“ oder installiere es noch einmal.
@@ -635,6 +646,8 @@ store_failed
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob die App mit diesen Daten noch funktioniert.
     store messages: Deine Chats in „Nachrichten“ können im Moment nicht gelesen werden.
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob die App mit diesen Daten noch funktioniert.
+    store notes: Deine Notizen in „Notizen“ können im Moment nicht gelesen werden.
+        help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob die App mit diesen Daten noch funktioniert.
     store reminders: Deine Erinnerungen können im Moment nicht gelesen werden.
         help: Versuch es gleich noch einmal. Falls das so bleibt, prüfe, ob die App mit diesen Daten noch funktioniert.
 
@@ -646,6 +659,8 @@ store_format_unknown
     store mail: Deine E-Mails können nicht gelesen werden, weil diese Version von „Browser- und Computernutzung“ nicht weiß, wie sie gespeichert sind.
         help: Aktualisiere „Browser- und Computernutzung“.
     store messages: Deine Chats in „Nachrichten“ können nicht gelesen werden, weil diese Version von „Browser- und Computernutzung“ nicht weiß, wie sie gespeichert sind.
+        help: Aktualisiere „Browser- und Computernutzung“.
+    store notes: Deine Notizen in „Notizen“ können nicht gelesen werden, weil diese Version von „Browser- und Computernutzung“ nicht weiß, wie sie gespeichert sind.
         help: Aktualisiere „Browser- und Computernutzung“.
     store reminders: Deine Erinnerungen können nicht gelesen werden, weil diese Version von „Browser- und Computernutzung“ nicht weiß, wie sie gespeichert sind.
         help: Aktualisiere „Browser- und Computernutzung“.
@@ -663,6 +678,8 @@ store_setup_declined
         help: Erlaube den Zugriff in den Systemeinstellungen dieses Computers und versuch es dann noch einmal.
     store messages: „Browser- und Computernutzung“ hat keinen Zugriff auf deine Chats in „Nachrichten“ bekommen.
         help: Erlaube den Zugriff in den Systemeinstellungen dieses Computers und versuch es dann noch einmal.
+    store notes: „Browser- und Computernutzung“ hat keinen Zugriff auf deine Notizen in „Notizen“ bekommen.
+        help: Erlaube den Zugriff in den Systemeinstellungen dieses Computers und versuch es dann noch einmal.
     store reminders: „Browser- und Computernutzung“ hat keinen Zugriff auf deine Erinnerungen bekommen.
         help: Erlaube den Zugriff in den Systemeinstellungen dieses Computers und versuch es dann noch einmal.
 
@@ -679,6 +696,8 @@ store_setup_needed
         help: Erlaube es direkt auf diesem Computer und versuch es dann noch einmal.
     store messages: „Browser- und Computernutzung“ darf deine Chats in „Nachrichten“ noch nicht lesen.
         help: Erlaube es direkt auf diesem Computer und versuch es dann noch einmal.
+    store notes: „Browser- und Computernutzung“ darf deine Notizen in „Notizen“ noch nicht lesen.
+        help: Erlaube es direkt auf diesem Computer und versuch es dann noch einmal.
     store reminders: „Browser- und Computernutzung“ darf deine Erinnerungen noch nicht lesen.
         help: Erlaube es direkt auf diesem Computer und versuch es dann noch einmal.
 
@@ -690,6 +709,8 @@ store_slow
     store mail: Es hat zu lange gedauert, deine E-Mails zu lesen.
         help: Versuch es gleich noch einmal.
     store messages: Es hat zu lange gedauert, deine Chats in „Nachrichten“ zu lesen.
+        help: Versuch es gleich noch einmal.
+    store notes: Es hat zu lange gedauert, deine Notizen in „Notizen“ zu lesen.
         help: Versuch es gleich noch einmal.
     store reminders: Es hat zu lange gedauert, deine Erinnerungen zu lesen.
         help: Versuch es gleich noch einmal.
@@ -707,6 +728,8 @@ store_unsupported
         help: Vielleicht hilft ein Update des Systems. Sonst verwende einen anderen Computer.
     store messages: Deine Chats in „Nachrichten“ können mit dem System dieses Computers nicht gelesen werden.
         help: Vielleicht hilft ein Update des Systems. Sonst verwende einen anderen Computer.
+    store notes: Deine Notizen in „Notizen“ können mit dem System dieses Computers nicht gelesen werden.
+        help: Vielleicht hilft ein Update des Systems. Sonst verwende einen anderen Computer.
     store reminders: Deine Erinnerungen können mit dem System dieses Computers nicht gelesen werden.
         help: Vielleicht hilft ein Update des Systems. Sonst verwende einen anderen Computer.
 
@@ -714,6 +737,54 @@ Phrases
 
 a_browser_on_this_computer (sentence)
     all: Ein Browser auf diesem Computer.
+
+ability_all_chats (label)
+    all: Bike Rides: Alle Chats
+
+ability_with_count (label)
+    all: Bike Rides: 2 Apps
+    count 0: Bike Rides: 0 Apps
+    count 1: Bike Rides: 1 App
+    count 5: Bike Rides: 5 Apps
+    count 1000000: Bike Rides: 1000000 Apps
+    noun noun_calendar: Bike Rides: 2 Kalender
+    noun noun_chat: Bike Rides: 2 Chats
+    noun noun_command: Bike Rides: 2 Befehle
+    noun noun_contact_group: Bike Rides: 2 Kontaktlisten
+    noun noun_mail_command: Bike Rides: 2 Mail-Befehle
+    noun noun_mailbox: Bike Rides: 2 Postfächer
+    noun noun_note_folder: Bike Rides: 2 Notizordner
+    noun noun_reminder_list: Bike Rides: 2 Erinnerungslisten
+    noun noun_site: Bike Rides: 2 Websites
+
+ability_with_two_counts (label)
+    all: Bike Rides: 2 Apps und 2 Apps
+    count 0: Bike Rides: 0 Apps und 2 Apps
+    count 1: Bike Rides: 1 App und 2 Apps
+    count 5: Bike Rides: 5 Apps und 2 Apps
+    count 1000000: Bike Rides: 1000000 Apps und 2 Apps
+    noun noun_calendar: Bike Rides: 2 Kalender und 2 Apps
+    noun noun_chat: Bike Rides: 2 Chats und 2 Apps
+    noun noun_command: Bike Rides: 2 Befehle und 2 Apps
+    noun noun_contact_group: Bike Rides: 2 Kontaktlisten und 2 Apps
+    noun noun_mail_command: Bike Rides: 2 Mail-Befehle und 2 Apps
+    noun noun_mailbox: Bike Rides: 2 Postfächer und 2 Apps
+    noun noun_note_folder: Bike Rides: 2 Notizordner und 2 Apps
+    noun noun_reminder_list: Bike Rides: 2 Erinnerungslisten und 2 Apps
+    noun noun_site: Bike Rides: 2 Websites und 2 Apps
+    second_count 0: Bike Rides: 2 Apps und 0 Apps
+    second_count 1: Bike Rides: 2 Apps und 1 App
+    second_count 5: Bike Rides: 2 Apps und 5 Apps
+    second_count 1000000: Bike Rides: 2 Apps und 1000000 Apps
+    second_noun noun_calendar: Bike Rides: 2 Apps und 2 Kalender
+    second_noun noun_chat: Bike Rides: 2 Apps und 2 Chats
+    second_noun noun_command: Bike Rides: 2 Apps und 2 Befehle
+    second_noun noun_contact_group: Bike Rides: 2 Apps und 2 Kontaktlisten
+    second_noun noun_mail_command: Bike Rides: 2 Apps und 2 Mail-Befehle
+    second_noun noun_mailbox: Bike Rides: 2 Apps und 2 Postfächer
+    second_noun noun_note_folder: Bike Rides: 2 Apps und 2 Notizordner
+    second_noun noun_reminder_list: Bike Rides: 2 Apps und 2 Erinnerungslisten
+    second_noun noun_site: Bike Rides: 2 Apps und 2 Websites
 
 access_on_listed_sites (label)
     all: Surfen auf den auf dieser Karte genannten Websites
@@ -734,6 +805,12 @@ account (label)
 account_without_junk (label)
     without account: Weiteres Konto 2 (model.json) · alle Postfächer außer Junk, Spam und Papierkorb
     without number: model.json (model.json) · alle Postfächer außer Junk, Spam und Papierkorb
+
+added_as_a_list_item (sentence)
+    all: Wird als Listenpunkt hinzugefügt.
+
+added_as_an_unticked_item (sentence)
+    all: Wird als nicht abgehakter Punkt hinzugefügt.
 
 all_chats (label)
     all: Alle Chats
@@ -792,6 +869,9 @@ allow_on_sites_for_a_while (button)
     sites 2 of 7: Für höchstens 1:30 erlauben nur auf diesen Websites (ohne Subdomains): a.txt, b.txt und noch 5
     sites 2 of 1000002: Für höchstens 1:30 erlauben nur auf diesen Websites (ohne Subdomains): a.txt, b.txt und noch 1000000
 
+allow_once (button)
+    all: Einmal erlauben
+
 allow_this_call_once (button)
     all: Einmal erlauben, nur für diese eine Aktion
 
@@ -804,6 +884,32 @@ allow_until_app_closes (button)
 always_allow_app (button)
     all: Immer erlauben: model.json
     without app: Immer erlauben: eine App ohne lesbaren Namen
+
+always_allow_change (button)
+    all: Immer erlauben, Erinnerungen in dieser Liste als erledigt zu markieren
+    change reminders.reopen: Immer erlauben, Erinnerungen in dieser Liste als nicht erledigt zu markieren
+    change reminders.create: Immer erlauben, Erinnerungen in dieser Liste zu erstellen
+    change reminders.edit: Immer erlauben, Erinnerungen in dieser Liste zu bearbeiten
+    change events.create: Immer erlauben, Ereignisse in diesem Kalender zu erstellen
+    change events.edit: Immer erlauben, Ereignisse in diesem Kalender zu bearbeiten
+    change contacts.create: Immer erlauben, Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste zu erstellen
+    change contacts.edit: Immer erlauben, Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste zu bearbeiten
+    change notes.create: Immer erlauben, Notizen in diesem Ordner zu erstellen
+    change notes.append: Immer erlauben, Text zu Notizen in diesem Ordner hinzuzufügen
+    change notes.edit: Immer erlauben, Text in Notizen in diesem Ordner zu ersetzen
+
+always_allow_change_note (sentence)
+    all: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste als erledigt markieren, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change reminders.reopen: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste als nicht erledigt markieren, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change reminders.create: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change reminders.edit: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change events.create: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Ereignisse in diesem Kalender erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change events.edit: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Ereignisse in diesem Kalender bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change contacts.create: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change contacts.edit: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change notes.create: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Notizen in diesem Ordner erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change notes.append: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Text zu Notizen in diesem Ordner hinzufügen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+    change notes.edit: „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Text in Notizen in diesem Ordner ersetzen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
 
 always_allow_computer (button)
     all: Den ganzen Computer immer erlauben, außer Terminals
@@ -887,6 +993,23 @@ ask_for_website_access (sentence)
     public browse: Eigener Browser des Fonsos: „Surfen“ auf den auf dieser Karte genannten Websites erlauben oder „Surfen“ auf allen öffentlichen Websites?
     public edit: Eigener Browser des Fonsos: „Surfen“ auf den auf dieser Karte genannten Websites erlauben oder „Bearbeiten“ auf allen öffentlichen Websites?
 
+ask_to_change_item (sentence)
+    all: Diese Erinnerung als erledigt markieren?
+    change reminders.reopen: Diese Erinnerung als nicht erledigt markieren?
+    change reminders.create: Diese Erinnerung erstellen?
+    change reminders.edit: Diese Erinnerung bearbeiten?
+    change events.create: Dieses Ereignis erstellen?
+    change events.edit: Dieses Ereignis bearbeiten?
+    change contacts.create: Diesen Kontakt erstellen?
+    change contacts.edit: Diesen Kontakt bearbeiten?
+    change notes.create: Diese Notiz erstellen?
+    change notes.append: Diesen Text zur Notiz hinzufügen?
+    change notes.edit: Diesen Text in der Notiz ersetzen?
+    change reminders.delete: Diese Erinnerung löschen?
+    change events.delete: Dieses Ereignis löschen?
+    change contacts.delete: Diesen Kontakt löschen?
+    change notes.delete: Diese Notiz löschen?
+
 ask_to_clear_the_record (sentence)
     all: Den letzten Fonso-Browser vergessen, damit sich ein neuer öffnen kann?
 
@@ -964,6 +1087,56 @@ can_read (sentence)
 can_read_and_act (sentence)
     all: Kann lesen, Schaltflächen drücken, Felder ausfüllen und tippen.
 
+change (label)
+    all: Änderung
+
+change_cannot_be_undone (sentence)
+    all: Die Erinnerung hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+    item event: Das Ereignis hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+    item contact: Der Kontakt hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+    item note: Die Notiz hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+
+change_item (title)
+    all: Erinnerung als erledigt markieren
+    change reminders.reopen: Erinnerung als nicht erledigt markieren
+    change reminders.create: Erinnerung erstellen
+    change reminders.edit: Erinnerung bearbeiten
+    change events.create: Ereignis erstellen
+    change events.edit: Ereignis bearbeiten
+    change contacts.create: Kontakt erstellen
+    change contacts.edit: Kontakt bearbeiten
+    change notes.create: Notiz erstellen
+    change notes.append: Text zu einer Notiz hinzufügen
+    change notes.edit: Text in einer Notiz ersetzen
+    change reminders.delete: Erinnerung löschen
+    change events.delete: Ereignis löschen
+    change contacts.delete: Kontakt löschen
+    change notes.delete: Notiz löschen
+
+change_permission (label)
+    all: Erinnerungen als erledigt markieren
+    change reminders.reopen: Erinnerungen als nicht erledigt markieren
+    change reminders.create: Erinnerungen erstellen
+    change reminders.edit: Erinnerungen bearbeiten
+    change events.create: Ereignisse erstellen
+    change events.edit: Ereignisse bearbeiten
+    change contacts.create: Kontakte erstellen
+    change contacts.edit: Kontakte bearbeiten
+    change notes.create: Notizen erstellen
+    change notes.append: Text zu Notizen hinzufügen
+    change notes.edit: Text in Notizen ersetzen
+    change reminders.delete: Erinnerungen löschen
+    change events.delete: Ereignisse löschen
+    change contacts.delete: Kontakte löschen
+
+change_permission_place (label)
+    all: Die Liste „model.json“ (model.json)
+    without account: Die Liste „model.json“
+    kind calendar: Der Kalender „model.json“ (model.json)
+    kind contacts: Die Kontakte in „model.json“ (model.json)
+    kind folder: Der Ordner „model.json“ (model.json)
+    without place: Die Liste ohne Namen (model.json)
+
 chats_it_may_read (label)
     all: Chats, die gelesen werden dürfen
 
@@ -983,7 +1156,10 @@ commands (label)
     all: Befehle
 
 contact_groups_it_may_read (label)
-    all: Kontaktgruppen, die gelesen werden dürfen
+    all: Kontaktlisten, die gelesen werden dürfen
+
+contact_leaves_every_group (sentence)
+    all: Der Kontakt wird aus seinem Konto und aus allen Kontaktlisten gelöscht, in denen er steht. Das betrifft nicht nur das Konto oder die Liste auf dieser Karte.
 
 copy_a_login (title)
     all: Login kopieren
@@ -1066,6 +1242,9 @@ in_a_new_empty_window (sentence)
 in_your_login_store (sentence)
     all: Im „Zugangsdaten-Tresor“ auf diesem Computer.
 
+invitees_may_be_notified (sentence)
+    all: Die eingeladenen Personen werden vielleicht benachrichtigt.
+
 keep_it_locked (button)
     all: Gesperrt lassen
 
@@ -1101,6 +1280,9 @@ mail_it_may_read (label)
 mailboxes_it_may_read (label)
     all: Postfächer, die gelesen werden dürfen
 
+map_place_removed (sentence)
+    all: Zum Ort des Ereignisses ist auch ein Punkt auf der Landkarte gespeichert. Diese Änderung entfernt den Punkt und lässt nur die Ortsangabe als Text stehen, falls es eine gibt.
+
 may_sign_you_out_elsewhere (sentence)
     all: Manche Websites erlauben nur eine Anmeldung gleichzeitig. Wenn du dich hier anmeldest, wirst du auf dieser Website vielleicht in deinen anderen Browsern abgemeldet.
 
@@ -1124,6 +1306,9 @@ named_access_covers (sentence)
     access edit: Bearbeiten: Seiten lesen, auf gewöhnliche Links und Schaltflächen klicken, tippen und Formularfelder ändern.
     access full: Voller Website-Zugriff: Lesen, klicken, Formulare ausfüllen und dauerhafte Änderungen vornehmen. Dazu gehören Speichern, Senden und Veröffentlichen sowie das Abschicken von Anmeldeformularen, Zahlungsformularen und Formularen, die der Browser nicht vollständig prüfen kann.
 
+no_alert_for_due_time (sentence)
+    all: Für diese Erinnerung erhältst du zur eingestellten Uhrzeit keine Mitteilung.
+
 no_cookie_is_read (sentence)
     all: Der Fonso kann diese Website dann in deinem Namen nutzen. Kein Fonso und kein Hilfsagent liest die Cookies selbst.
 
@@ -1132,6 +1317,17 @@ not_audited (sentence)
 
 note (label)
     all: Hinweis
+
+note_folders_it_may_read (label)
+    all: Notizordner, die gelesen werden dürfen
+
+notes_keeps_recently_deleted (sentence)
+    all: „Notizen“ behält die Notiz bis zu 30 Tage lang im Ordner „Zuletzt gelöscht“.
+
+nothing_would_be_different (sentence)
+    all: An dieser Erinnerung würde sich nichts ändern.
+    item event: An diesem Ereignis würde sich nichts ändern.
+    item contact: An diesem Kontakt würde sich nichts ändern.
 
 noun_app (value)
     all: App
@@ -1146,13 +1342,16 @@ noun_command (value)
     all: Befehl
 
 noun_contact_group (value)
-    all: Kontaktgruppe
+    all: Kontaktliste
 
 noun_mail_command (value)
     all: Befehl
 
 noun_mailbox (value)
     all: Postfach
+
+noun_note_folder (value)
+    all: Notizordner
 
 noun_reminder_list (value)
     all: Erinnerungsliste
@@ -1175,6 +1374,9 @@ only_over_https (sentence)
 
 opened_after_sign_in (label)
     all: Nach der Anmeldung geöffnet
+
+organizer_turn_on_read_only (sentence)
+    all: Damit kann der Fonso nur lesen. Für Änderungen gibt es eine eigene Einstellung.
 
 original_email (label)
     all: Ursprüngliche E-Mail

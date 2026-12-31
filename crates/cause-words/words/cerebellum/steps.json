@@ -10,6 +10,7 @@
   "deny_needs_your_device": "open_permissions",
   "deny_unread": "open_updates",
   "fonso_chrome_left_open": "restart_module",
+  "mail_limits_newer": "open_updates",
   "permission_change_interrupted": "restart_module",
   "permission_folder_unsafe": "restart_module",
   "permission_gone": "open_permissions",

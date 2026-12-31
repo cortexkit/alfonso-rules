@@ -1,0 +1,484 @@
+caveman_text_compression
+    Text compression
+
+caveman_text_compression.enabled
+    Enable text compression
+
+caveman_text_compression.min_chars
+    Minimum text length
+
+clock_note
+    Clock note interval
+
+commit_cluster_trigger
+    Summaries after commit clusters
+
+commit_cluster_trigger.enabled
+    Enable commit cluster summaries
+
+commit_cluster_trigger.min_clusters
+    Minimum commit clusters
+
+dreamer
+    Background maintenance
+
+dreamer.enabled
+    Enable background maintenance
+
+dreamer.maintenance_default
+    Nightly maintenance for projects
+    - Every project with chats
+    - Only projects switched on
+
+dreamer.max_tokens
+    Maintenance token budget
+
+dreamer.project_settings
+    Project settings
+
+dreamer.tasks
+    Maintenance task schedules
+
+dreamer.tasks.classify-memories
+    Memory classification
+
+dreamer.tasks.classify-memories.schedule
+    Memory classification schedule
+
+dreamer.tasks.compress-cues
+    Memory cue compression
+
+dreamer.tasks.compress-cues.schedule
+    Memory cue compression schedule
+
+dreamer.tasks.curate
+    Memory curation
+
+dreamer.tasks.curate.schedule
+    Memory curation schedule
+
+dreamer.tasks.curate-workspace
+    Workspace memory curation
+
+dreamer.tasks.curate-workspace.schedule
+    Workspace memory curation schedule
+
+dreamer.tasks.keeper
+    Memory keeper
+
+dreamer.tasks.keeper.apply
+    Memory keeper applies changes
+    - Propose every change
+    - Apply when very sure (90 or above), propose the rest
+
+dreamer.tasks.keeper.projects
+    Memory keeper projects
+
+dreamer.tasks.keeper.schedule
+    Memory keeper schedule
+
+dreamer.tasks.lift-workspace
+    Workspace memory promotion
+
+dreamer.tasks.lift-workspace.schedule
+    Workspace memory promotion schedule
+
+dreamer.tasks.maintain-docs
+    Documentation maintenance
+
+dreamer.tasks.maintain-docs.schedule
+    Documentation maintenance schedule
+
+dreamer.tasks.reflect-events
+    Recurring mistake review
+
+dreamer.tasks.reflect-events.schedule
+    Recurring mistake review schedule
+
+dreamer.tasks.refresh-primers
+    Primer refresh
+
+dreamer.tasks.refresh-primers.schedule
+    Primer refresh schedule
+
+dreamer.tasks.review-user-memories
+    User memory review
+
+dreamer.tasks.review-user-memories.schedule
+    User memory review schedule
+
+embedding
+    Embeddings
+
+embedding.api_key
+    Embedding API key
+
+embedding.dimensions
+    Embedding dimensions
+
+embedding.document_prefix
+    Document prefix
+
+embedding.endpoint
+    Embedding endpoint
+
+embedding.input_type
+    Document input type
+
+embedding.max_input_tokens
+    Maximum input tokens
+
+embedding.model
+    Embedding model
+
+embedding.module
+    Embedding module
+
+embedding.provider
+    Embedding provider
+    - Local AI Engine
+    - OpenAI-compatible service
+    - Off
+
+embedding.query_input_type
+    Query input type
+
+embedding.query_instruction
+    Query instruction
+
+embedding.truncate
+    Truncation mode
+
+execute_threshold_percentage
+    Execute threshold
+
+execute_threshold_tokens
+    Execute threshold in tokens
+
+history_budget_percentage
+    History budget
+
+keep_reasoning_tokens
+    Kept reasoning tokens
+
+keep_subagents
+    Keep summary sessions
+
+language
+    Summary language
+    - English
+    - Arabic (العربية)
+    - Bangla (বাংলা)
+    - Chinese (中文)
+    - Czech (Čeština)
+    - Danish (dansk)
+    - Dutch (Nederlands)
+    - Finnish (suomi)
+    - French (français)
+    - German (Deutsch)
+    - Greek (Ελληνικά)
+    - Hebrew (עברית)
+    - Hindi (हिन्दी)
+    - Hungarian (magyar)
+    - Indonesian (Indonesia)
+    - Italian (Italiano)
+    - Japanese (日本語)
+    - Korean (한국어)
+    - Malay (Melayu)
+    - Norwegian (norsk)
+    - Persian (فارسی)
+    - Polish (polski)
+    - Portuguese (Português)
+    - Romanian (română)
+    - Russian (Русский)
+    - Spanish (Español)
+    - Swedish (Svenska)
+    - Thai (ไทย)
+    - Turkish (Türkçe)
+    - Ukrainian (Українська)
+    - Urdu (اردو)
+    - Vietnamese (Tiếng Việt)
+    - Abkhazian
+    - Afar
+    - Afrikaans
+    - Akan
+    - Albanian (shqip)
+    - Amharic (አማርኛ)
+    - Aragonese
+    - Armenian (հայերեն)
+    - Assamese (অসমীয়া)
+    - Avaric
+    - Avestan
+    - Aymara
+    - Azerbaijani (azərbaycan)
+    - Bambara (bamanakan)
+    - Bashkir (башҡорт)
+    - Basque (euskara)
+    - Belarusian (беларуская)
+    - Bhojpuri
+    - Bislama
+    - Bosnian (bosanski)
+    - Breton (brezhoneg)
+    - Bulgarian (български)
+    - Burmese (မြန်မာ)
+    - Catalan (català)
+    - Chamorro
+    - Chechen (нохчийн)
+    - Church Slavic
+    - Chuvash (чӑваш чӗлхи)
+    - Cornish (kernewek)
+    - Corsican
+    - Cree
+    - Croatian (Hrvatski)
+    - Divehi
+    - Dzongkha (རྫོང་ཁ)
+    - Esperanto
+    - Estonian (eesti)
+    - Ewe (eʋegbe)
+    - Faroese (føroyskt)
+    - Fijian
+    - Fula (Pulaar)
+    - Galician (galego)
+    - Ganda (Luganda)
+    - Georgian (ქართული)
+    - Guarani
+    - Gujarati (ગુજરાતી)
+    - Haitian Creole
+    - Hausa
+    - Hebrew (עברית), old code iw
+    - Herero
+    - Hiri Motu
+    - Icelandic (íslenska)
+    - Ido
+    - Igbo
+    - Indonesian (Indonesia), old code in
+    - Interlingua (interlingua)
+    - Interlingue
+    - Inuktitut
+    - Inupiaq
+    - Irish (Gaeilge)
+    - Javanese (Jawa)
+    - Javanese (Jawa), old code jw
+    - Kalaallisut (kalaallisut)
+    - Kannada (ಕನ್ನಡ)
+    - Kanuri
+    - Kashmiri (کٲشُر)
+    - Kazakh (қазақ тілі)
+    - Khmer (ខ្មែរ)
+    - Kikuyu (Gikuyu)
+    - Kinyarwanda (Ikinyarwanda)
+    - Komi
+    - Kongo
+    - Kuanyama
+    - Kurdish (kurdî (kurmancî))
+    - Kyrgyz (кыргызча)
+    - Lao (ລາວ)
+    - Latin
+    - Latvian (latviešu)
+    - Limburgish
+    - Lingala (lingála)
+    - Lithuanian (lietuvių)
+    - Luba-Katanga (Tshiluba)
+    - Luxembourgish (Lëtzebuergesch)
+    - Macedonian (македонски)
+    - Malagasy
+    - Malayalam (മലയാളം)
+    - Maltese (Malti)
+    - Manx (Gaelg)
+    - Marathi (मराठी)
+    - Marshallese
+    - Mongolian (монгол)
+    - Māori
+    - Nauru
+    - Navajo
+    - Ndonga
+    - Nepali (नेपाली)
+    - North Ndebele (isiNdebele)
+    - Northern Sami (davvisámegiella)
+    - Norwegian Bokmål (norsk bokmål)
+    - Norwegian Nynorsk (norsk nynorsk)
+    - Nyanja
+    - Occitan (occitan)
+    - Odia (ଓଡ଼ିଆ)
+    - Ojibwa
+    - Oromo (Oromoo)
+    - Ossetic (ирон)
+    - Pali
+    - Pashto (پښتو)
+    - Punjabi (ਪੰਜਾਬੀ)
+    - Quechua (Runasimi)
+    - Romanian (română), old code mo
+    - Romansh (rumantsch)
+    - Rundi (Ikirundi)
+    - Samoan
+    - Sango (Sängö)
+    - Sanskrit (संस्कृत भाषा)
+    - Sardinian (sardu)
+    - Scottish Gaelic (Gàidhlig)
+    - Serbian (српски)
+    - Serbo-Croatian
+    - Shona (chiShona)
+    - Sichuan Yi (ꆈꌠꉙ)
+    - Sindhi (سنڌي)
+    - Sinhala (සිංහල)
+    - Slovak (Slovenčina)
+    - Slovenian (slovenščina)
+    - Somali (Soomaali)
+    - South Ndebele
+    - Southern Sotho (Sesotho)
+    - Sundanese (Basa Sunda)
+    - Swahili (Kiswahili)
+    - Swati
+    - Tagalog
+    - Tahitian
+    - Tajik (тоҷикӣ)
+    - Tamil (தமிழ்)
+    - Tatar (татар)
+    - Telugu (తెలుగు)
+    - Tibetan (བོད་སྐད་)
+    - Tigrinya (ትግርኛ)
+    - Tongan (lea fakatonga)
+    - Tsonga
+    - Tswana (Setswana)
+    - Turkmen (Türkmen dili)
+    - Twi
+    - Uyghur (ئۇيغۇرچە)
+    - Uzbek (o‘zbek)
+    - Venda
+    - Volapük
+    - Walloon
+    - Welsh (Cymraeg)
+    - Western Frisian (Frysk)
+    - Wolof
+    - Xhosa (IsiXhosa)
+    - Yiddish (ייִדיש)
+    - Yiddish (ייִדיש), old code ji
+    - Yoruba (Èdè Yorùbá)
+    - Zhuang (Vahcuengh)
+    - Zulu (isiZulu)
+    - English, stated in the prompt
+
+memory
+    Memory
+
+memory.auto_promote
+    Save memories from summaries
+
+memory.auto_search
+    Automatic memory search
+
+memory.auto_search.enabled
+    Enable automatic search
+
+memory.auto_search.min_prompt_chars
+    Minimum prompt length
+
+memory.auto_search.score_threshold
+    Search score threshold
+
+memory.enabled
+    Enable memory
+
+memory.git_commit_indexing
+    Commit indexing
+
+memory.git_commit_indexing.enabled
+    Enable commit indexing
+
+memory.git_commit_indexing.max_commits
+    Maximum indexed commits
+
+memory.git_commit_indexing.since_days
+    Commit indexing lookback
+
+memory.injection_budget_tokens
+    Memory injection budget
+
+mural
+    Memory mural
+
+mural.enabled
+    Enable memory mural
+
+project_docs
+    Project documents
+
+project_docs.enabled
+    Include project documents
+
+prompt_surface
+    Prompt presets
+
+prompt_surface.default
+    Default prompt preset
+
+prompt_surface.guidance_override_path
+    Guidance override file
+
+prompt_surface.guidance_override_text
+    Guidance override text
+
+prompt_surface.models
+    Model prompt presets
+
+prompt_surface.tool_descriptions
+    Tool description overrides
+
+prompt_surface.tool_descriptions.ctx_expand
+    ctx_expand description
+
+prompt_surface.tool_descriptions.ctx_keep
+    ctx_keep description
+
+prompt_surface.tool_descriptions.ctx_memory
+    ctx_memory description
+
+prompt_surface.tool_descriptions.ctx_note
+    ctx_note description
+
+prompt_surface.tool_descriptions.ctx_reduce
+    ctx_reduce description
+
+prompt_surface.tool_descriptions.ctx_search
+    ctx_search description
+
+protected_tokens
+    Protected tokens
+
+protected_tools
+    Protected tools
+
+rerank
+    Search reranking
+
+rerank.enabled
+    Enable search reranking
+
+rerank.provider
+    Reranking (older setting)
+
+rerank.timeout_ms
+    Reranking timeout
+
+rerank.top_n
+    Reranking candidate count
+
+rerank_backend
+    Reranker backend
+
+rerank_backend.api_key
+    Reranker API key
+
+rerank_backend.endpoint
+    Reranker endpoint
+
+rerank_backend.model
+    Reranker model
+
+rerank_backend.module
+    Reranker module
+
+rerank_backend.provider
+    Reranker provider
+    - Local AI Engine
+    - Remote service

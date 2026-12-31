@@ -1,0 +1,75 @@
+audit
+    Audit
+
+audit.keep_days
+    Days to keep audit records
+
+audit.max_records
+    Maximum audit records
+
+cloud
+    Cloud
+
+cloud.relay_url
+    Relay URL
+
+cloud.service_url
+    Service URL
+
+devices
+    Devices
+
+devices.access_changes_from
+    Allow device access changes from
+
+devices.call_time_limit_minutes
+    Call time limit
+
+devices.calls_at_once
+    Concurrent calls
+
+devices.change_records_keep_hours
+    Hours to keep change records
+
+devices.change_records_max
+    Maximum change records
+
+devices.change_records_max_mb
+    Maximum change-record storage
+
+devices.confirm_hub_change
+    Verify it's you to change the message hub
+
+devices.confirm_sharing_on
+    Verify it's you to turn on sharing
+
+devices.live_watches
+    Live watches
+
+devices.max_message_mb
+    Maximum message size
+
+devices.quantum_safe_link
+    Quantum-safe connections
+
+devices.reconnect_grace_seconds
+    Reconnect grace period
+
+network
+    Network
+
+network.announce_on_local_network
+    Announce on the local network
+
+network.listen_address
+    Listen address
+
+network.router_port_mapping
+    Router port mapping (UPnP)
+
+remote_tools
+    Remote tools
+
+remote_tools.enabled
+    Use tools on other computers
+    locked: Your tools on other computers are off

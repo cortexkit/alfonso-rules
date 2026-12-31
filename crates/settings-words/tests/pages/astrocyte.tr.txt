@@ -1,0 +1,52 @@
+harness_ingest
+    Yerel uygulamaların kullanımı | Local app usage
+
+harness_ingest.enabled
+    Yerel uygulamaların kullanımını oku | Read local app usage
+
+harness_ingest.exclude
+    Atlanacak kullanım kaynakları | Skip usage sources
+
+spend_limits
+    Harcama sınırları | Spend limits
+
+spend_limits.alfonso
+    Fonsoya özel sınırlar | Fonso overrides
+
+spend_limits.alfonso_default
+    Fonsolar için varsayılan sınırlar | Default Fonso limits
+
+spend_limits.alfonso_default.day_usd
+    Günlük sınır | Daily limit
+
+spend_limits.alfonso_default.month_usd
+    Aylık sınır | Monthly limit
+
+spend_limits.at_limit
+    Harcama sınırına gelince | At a spend limit
+    balanced, careful, open: Sınırı aşan harcama reddedilir. | Refuse spending above the limit.
+    locked: Sınırı aşan harcamadan önce onay istenir. | Ask for approval before spending above the limit.
+
+spend_limits.media
+    Fonsolar için medya kuralları | Fonso media rules
+
+spend_limits.overall
+    Toplam sınırlar | Overall limits
+
+spend_limits.overall.day_usd
+    Günlük sınır | Daily limit
+
+spend_limits.overall.month_usd
+    Aylık sınır | Monthly limit
+
+spend_limits.project
+    Proje sınırları | Project limits
+
+spend_limits.sign_in
+    Oturum sınırları | Sign-in limits
+
+spend_limits.time_zone
+    Harcama sınırlarının saat dilimi | Spend limit time zone
+
+spend_limits.when_unreachable
+    Diğer bilgisayarlara ulaşılamayınca | When this computer can't reach the others

@@ -1,0 +1,479 @@
+workspaces: a long list
+  [选择工作区，或输入新工作区的名称]
+  (Listed) 
+    Workspace: Bakery | 1 个项目 · 1 个 Fonso | workspace w-bakery
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 个项目 · 1 个 Fonso | workspace w-1
+    Workspace: Market 2 | 1 个项目 · 2 个 Fonso | workspace w-2
+    Workspace: Market 3 | 2 个项目 · 3 个 Fonso | workspace w-3
+    Workspace: Market 4 | 3 个项目 · 4 个 Fonso | workspace w-4
+    Workspace: Market 5 | 4 个项目 · 5 个 Fonso | workspace w-5
+    Workspace: Market 6 | 5 个项目 · 6 个 Fonso | workspace w-6
+    Workspace: Market 7 | 6 个项目 · 7 个 Fonso | workspace w-7
+    Workspace: Market 8 | 7 个项目 · 8 个 Fonso | workspace w-8
+    Workspace: Market 9 | 8 个项目 · 9 个 Fonso | workspace w-9
+    Workspace: Studio | 14 个项目 · 9 个 Fonso | workspace w-studio
+    Workspace: 无工作区 | 2 个项目 · 0 个 Fonso | no workspace
+  (New) 
+    New: 新建工作区… | 输入名称 | NameWorkspace
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在你的其他电脑中的任意一台上创建项目 | AnotherComputer
+
+workspaces: an empty list
+  [选择工作区，或输入新工作区的名称]
+  (New) 
+    New: 新建工作区… | 输入名称 | NameWorkspace
+
+workspaces: a name that is there
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+workspaces: a name that isn’t there
+  [Lighthouse]
+  (New) 
+    New: 创建工作区“Lighthouse” | 接下来为新工作区创建第一个项目 | make workspace Lighthouse
+
+workspaces: a part of names
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: 创建工作区“ard” | 接下来为新工作区创建第一个项目 | make workspace ard
+
+workspaces: still reading
+  [选择工作区，或输入新工作区的名称]
+  正在加载工作区…
+  no rows
+
+workspaces: couldn’t be read
+  [选择工作区，或输入新工作区的名称]
+  暂时无法加载工作区。
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在 Shed 上创建项目 | AnotherComputer
+
+workspaces: couldn’t be read, with a name
+  [Lighthouse]
+  暂时无法加载工作区。
+  no rows
+
+projects of Studio: a long list
+  [选择项目，或输入新项目的名称]
+  (Listed) 项目
+    Project: Bakery | 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 01
+    Project: Poster 02 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 02
+    Project: Poster 03 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 03
+    Project: Poster 04 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 04
+    Project: Poster 05 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 05
+    Project: Poster 06 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 06
+    Project: Poster 07 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 07
+    Project: Poster 08 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 08
+    Project: Poster 09 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 09
+    Project: Poster 10 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 10
+    Project: Recipes | 新 Fonso 将向 Ada 汇报 | project w-studio/Recipes
+  (New) 
+    New: 从文件夹新建项目… | 打开文件夹选择器 | FromFolder
+    New: 新建不带文件夹的项目… | 输入名称 | NameProject
+  (WorkspaceHead) 工作区
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在你的其他电脑中的任意一台上创建项目 | AnotherComputer
+
+projects of Studio: an empty list
+  [选择项目，或输入新项目的名称]
+  (New) 项目
+    New: 从文件夹新建项目… | 打开文件夹选择器 | FromFolder
+    New: 新建不带文件夹的项目… | 输入名称 | NameProject
+  (WorkspaceHead) 工作区
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+
+projects of Studio: a name that is there
+  [bakery]
+  (Listed) 项目
+    Project: Bakery | 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of Studio: a name that isn’t there
+  [Lighthouse]
+  (New) 项目
+    New: 创建项目“Lighthouse” | 没有文件夹：用于不涉及代码或文件的工作 | make project Lighthouse
+
+projects of Studio: a part of names
+  [ake]
+  (Listed) 项目
+    Project: Bakery | 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+  (New) 
+    New: 创建项目“ake” | 没有文件夹：用于不涉及代码或文件的工作 | make project ake
+
+projects of Studio: still reading
+  [选择项目，或输入新项目的名称]
+  正在加载项目…
+  no rows
+
+projects of Studio: couldn’t be read
+  [选择项目，或输入新项目的名称]
+  暂时无法加载项目。
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在 Shed 上创建项目 | AnotherComputer
+
+projects of Studio: couldn’t be read, with a name
+  [Lighthouse]
+  暂时无法加载项目。
+  no rows
+
+projects in no workspace: a long list
+  [选择项目]
+  (Listed) 项目
+    Project: Bakery | 暂无负责人，将由新 Fonso 负责 | project none/Bakery
+    Project: Letters | 新 Fonso 将向 Ada 汇报 | project none/Letters
+
+projects in no workspace: an empty list
+  [选择项目]
+  no rows
+
+projects in no workspace: a name that is there
+  [bakery]
+  (Listed) 项目
+    Project: Bakery | 暂无负责人，将由新 Fonso 负责 | project none/Bakery
+
+projects in no workspace: a name that isn’t there
+  [Lighthouse]
+  no rows
+
+projects in no workspace: a part of names
+  [ake]
+  (Listed) 项目
+    Project: Bakery | 暂无负责人，将由新 Fonso 负责 | project none/Bakery
+
+projects in no workspace: still reading
+  [选择项目]
+  正在加载项目…
+  no rows
+
+projects in no workspace: couldn’t be read
+  [选择项目]
+  暂时无法加载项目。
+  no rows
+
+projects in no workspace: couldn’t be read, with a name
+  [Lighthouse]
+  暂时无法加载项目。
+  no rows
+
+a workspace for Bakery: a long list
+  要把 Bakery 放进哪个工作区？
+  [选择工作区，或输入新工作区的名称]
+  (Listed) 
+    Workspace: Bakery | 1 个项目 · 1 个 Fonso | workspace w-bakery
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 个项目 · 1 个 Fonso | workspace w-1
+    Workspace: Market 2 | 1 个项目 · 2 个 Fonso | workspace w-2
+    Workspace: Market 3 | 2 个项目 · 3 个 Fonso | workspace w-3
+    Workspace: Market 4 | 3 个项目 · 4 个 Fonso | workspace w-4
+    Workspace: Market 5 | 4 个项目 · 5 个 Fonso | workspace w-5
+    Workspace: Market 6 | 5 个项目 · 6 个 Fonso | workspace w-6
+    Workspace: Market 7 | 6 个项目 · 7 个 Fonso | workspace w-7
+    Workspace: Market 8 | 7 个项目 · 8 个 Fonso | workspace w-8
+    Workspace: Market 9 | 8 个项目 · 9 个 Fonso | workspace w-9
+    Workspace: Studio | 14 个项目 · 9 个 Fonso | workspace w-studio
+  (New) 
+    New: 新建工作区… | 输入名称 | NameWorkspace
+
+a workspace for Bakery: an empty list
+  要把 Bakery 放进哪个工作区？
+  [选择工作区，或输入新工作区的名称]
+  (New) 
+    New: 新建工作区… | 输入名称 | NameWorkspace
+
+a workspace for Bakery: a name that is there
+  要把 Bakery 放进哪个工作区？
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+a workspace for Bakery: a name that isn’t there
+  要把 Bakery 放进哪个工作区？
+  [Lighthouse]
+  (New) 
+    New: 创建工作区“Lighthouse” | 首个项目：Bakery | make workspace Lighthouse
+
+a workspace for Bakery: a part of names
+  要把 Bakery 放进哪个工作区？
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: 创建工作区“ard” | 首个项目：Bakery | make workspace ard
+
+a workspace for Bakery: still reading
+  要把 Bakery 放进哪个工作区？
+  [选择工作区，或输入新工作区的名称]
+  正在加载工作区…
+  no rows
+
+a workspace for Bakery: couldn’t be read
+  要把 Bakery 放进哪个工作区？
+  [选择工作区，或输入新工作区的名称]
+  暂时无法加载工作区。
+  no rows
+
+a workspace for Bakery: couldn’t be read, with a name
+  要把 Bakery 放进哪个工作区？
+  [Lighthouse]
+  暂时无法加载工作区。
+  no rows
+
+projects of a new workspace
+  [选择项目，或输入新项目的名称]
+  (New) 项目
+    New: 从文件夹新建项目… | 打开文件夹选择器 | FromFolder
+    New: 新建不带文件夹的项目… | 输入名称 | NameProject
+
+projects of a new workspace: a name
+  [Trees]
+  (New) 项目
+    New: 创建项目“Trees” | 没有文件夹：用于不涉及代码或文件的工作 | make project Trees
+
+projects of Studio: the workspace’s name
+  [Studio]
+  (WorkspaceHead) 工作区
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+  (New) 项目
+    New: 创建项目“Studio” | 没有文件夹：用于不涉及代码或文件的工作 | make project Studio
+
+projects of Studio on a phone
+  [选择项目，或输入新项目的名称]
+  (Listed) 14 个项目
+    Project: Bakery | 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 01
+    Project: Poster 02 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 02
+    Project: Poster 03 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 03
+    Project: Poster 04 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 04
+    Project: Poster 05 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 05
+    Project: Poster 06 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 06
+    Project: Poster 07 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 07
+    Project: Poster 08 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 08
+    Project: Poster 09 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 09
+    Project: Poster 10 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 10
+    Project: Recipes | 新 Fonso 将向 Ada 汇报 | project w-studio/Recipes
+  (New) 
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Studio
+    New: 新建项目… | 输入名称 | NameProject
+  (WorkspaceHead) 工作区
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在你的其他电脑中的任意一台上创建项目 | AnotherComputer
+
+projects of Studio on a phone: a part of names
+  [pro]
+  (New) 项目
+    New: 创建项目“pro” | 没有文件夹：用于不涉及代码或文件的工作 | make project pro
+
+projects of Studio on a phone: an empty list
+  [选择项目，或输入新项目的名称]
+  (New) 项目
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Studio
+    New: 新建项目… | 输入名称 | NameProject
+  (WorkspaceHead) 工作区
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+
+projects of Studio on a phone: still reading
+  [选择项目，或输入新项目的名称]
+  正在加载项目…
+  (New) 
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Studio
+
+projects in no workspace on a phone
+  [选择项目]
+  (Listed) 2 个项目
+    Project: Bakery | 暂无负责人，将由新 Fonso 负责 | project none/Bakery
+    Project: Letters | 新 Fonso 将向 Ada 汇报 | project none/Letters
+
+workspaces, where nothing can be made
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+workspaces, where nothing can be made: no list
+  [选择工作区]
+  暂时无法加载工作区。
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在 Shed 上创建项目 | AnotherComputer
+
+projects, where nothing can be made
+  [选择项目]
+  (WorkspaceHead) 工作区
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+
+projects, where nothing can be made: a part of names
+  [ake]
+  (Listed) 项目
+    Project: Bakery | 无工作区 · 暂无负责人，将由新 Fonso 负责 | project none/Bakery
+    Project: Bakery | 工作区：Garden · 暂无负责人，将由新 Fonso 负责 | project w-garden/Bakery
+    Project: Bakery | 工作区：Garden shed | project w-shed/Bakery
+    Project: Bakery | 工作区：Studio · 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of all workspaces
+  [选择项目，或输入新项目的名称]
+  (Listed) Studio
+    Project: Bakery | 工作区：Studio · 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 01
+    Project: Poster 02 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 02
+    Project: Poster 03 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 03
+    Project: Poster 04 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 04
+    Project: Poster 05 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 05
+    Project: Poster 06 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 06
+    Project: Poster 07 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 07
+    Project: Poster 08 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 08
+    Project: Poster 09 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 09
+    Project: Poster 10 | 暂无负责人，将由新 Fonso 负责 | project w-studio/Poster 10
+    Project: Recipes | 新 Fonso 将向 Ada 汇报 | project w-studio/Recipes
+  (Listed) 其他项目
+    Project: Bakery | 无工作区 · 暂无负责人，将由新 Fonso 负责 | project none/Bakery
+    Project: Bakery | 工作区：Garden · 暂无负责人，将由新 Fonso 负责 | project w-garden/Bakery
+    Project: Bakery | 工作区：Garden shed | project w-shed/Bakery
+    Project: Beds | 暂无负责人，将由新 Fonso 负责 | project w-garden/Beds
+    Project: Letters | 无工作区 · 新 Fonso 将向 Ada 汇报 | project none/Letters
+    Project: Letters | 工作区：Garden shed · 新 Fonso 将向项目负责人汇报 | project w-shed/Letters
+  (New) 
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Studio
+    New: 新建项目… | 输入名称 | NameProject
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在你的其他电脑中的任意一台上创建项目 | AnotherComputer
+
+workspaces, with Studio chosen
+  [选择工作区，或输入新工作区的名称]
+  (Listed) 
+    Workspace: Bakery | 1 个项目 · 1 个 Fonso | workspace w-bakery
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 个项目 · 1 个 Fonso | workspace w-1
+    Workspace: Market 2 | 1 个项目 · 2 个 Fonso | workspace w-2
+    Workspace: Market 3 | 2 个项目 · 3 个 Fonso | workspace w-3
+    Workspace: Market 4 | 3 个项目 · 4 个 Fonso | workspace w-4
+    Workspace: Market 5 | 4 个项目 · 5 个 Fonso | workspace w-5
+    Workspace: Market 6 | 5 个项目 · 6 个 Fonso | workspace w-6
+    Workspace: Market 7 | 6 个项目 · 7 个 Fonso | workspace w-7
+    Workspace: Market 8 | 7 个项目 · 8 个 Fonso | workspace w-8
+    Workspace: Market 9 | 8 个项目 · 9 个 Fonso | workspace w-9
+    Workspace: Studio | 14 个项目 · 9 个 Fonso | workspace w-studio
+    Workspace: 无工作区 | 2 个项目 · 0 个 Fonso | no workspace
+  (WorkspaceHead) 
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+  (New) 
+    New: 新建工作区… | 输入名称 | NameWorkspace
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在你的其他电脑中的任意一台上创建项目 | AnotherComputer
+
+workspaces, with Studio chosen, where nothing can be made
+  [选择工作区]
+  (Listed) 
+    Workspace: Bakery | 1 个项目 · 1 个 Fonso | workspace w-bakery
+    Workspace: Garden | 3 个项目 | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 个项目 · 1 个 Fonso | workspace w-1
+    Workspace: Market 2 | 1 个项目 · 2 个 Fonso | workspace w-2
+    Workspace: Market 3 | 2 个项目 · 3 个 Fonso | workspace w-3
+    Workspace: Market 4 | 3 个项目 · 4 个 Fonso | workspace w-4
+    Workspace: Market 5 | 4 个项目 · 5 个 Fonso | workspace w-5
+    Workspace: Market 6 | 5 个项目 · 6 个 Fonso | workspace w-6
+    Workspace: Market 7 | 6 个项目 · 7 个 Fonso | workspace w-7
+    Workspace: Market 8 | 7 个项目 · 8 个 Fonso | workspace w-8
+    Workspace: Market 9 | 8 个项目 · 9 个 Fonso | workspace w-9
+    Workspace: Studio | 14 个项目 · 9 个 Fonso | workspace w-studio
+    Workspace: 无工作区 | 2 个项目 · 0 个 Fonso | no workspace
+  (WorkspaceHead) 
+    Workspace: Studio 工作区的负责人 | 负责 Studio 中的所有项目，向你汇报 | WorkspaceHead
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在你的其他电脑中的任意一台上创建项目 | AnotherComputer
+
+projects of all workspaces: a workspace’s name
+  [Garden]
+  (Listed) 项目
+    Project: Bakery | 工作区：Garden · 暂无负责人，将由新 Fonso 负责 | project w-garden/Bakery
+    Project: Bakery | 工作区：Garden shed | project w-shed/Bakery
+    Project: Beds | 暂无负责人，将由新 Fonso 负责 | project w-garden/Beds
+    Project: Letters | 工作区：Garden shed · 新 Fonso 将向项目负责人汇报 | project w-shed/Letters
+  (New) 
+    New: 创建项目“Garden” | 没有文件夹：用于不涉及代码或文件的工作 | make project Garden
+
+projects of all workspaces: a name that is there
+  [bakery]
+  (Listed) 项目
+    Project: Bakery | 无工作区 · 暂无负责人，将由新 Fonso 负责 | project none/Bakery
+    Project: Bakery | 工作区：Garden · 暂无负责人，将由新 Fonso 负责 | project w-garden/Bakery
+    Project: Bakery | 工作区：Garden shed | project w-shed/Bakery
+    Project: Bakery | 工作区：Studio · 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of all workspaces: an empty list
+  [选择项目，或输入新项目的名称]
+  (New) 项目
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Studio
+    New: 新建项目… | 输入名称 | NameProject
+
+projects of all workspaces: couldn’t be read
+  [选择项目，或输入新项目的名称]
+  暂时无法加载项目。
+  (New) 
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Studio
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在 Shed 上创建项目 | AnotherComputer
+
+projects of a new workspace on a phone
+  [选择项目，或输入新项目的名称]
+  (New) 项目
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Orchard (new)
+    New: 新建项目… | 输入名称 | NameProject
+
+one other computer
+  [选择项目，或输入新项目的名称]
+  (New) 项目
+    Project: 无项目 | 用于不属于任何项目的工作 | no project in Orchard (new)
+    New: 新建项目… | 输入名称 | NameProject
+  (AnotherComputer) 
+    New: 在另一台电脑上… | 先在 Shed 上创建项目 | AnotherComputer
+
+an app that can do nothing of it
+  [bakery]
+  (Listed) 项目
+    Project: Bakery | 新 Fonso 将向 Clio 汇报 | project w-studio/Bakery
+    Project: Bakery oven | 暂无负责人，将由新 Fonso 负责 | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+a workspace for a project without a name
+  要把这个项目放进哪个工作区？
+  [Lighthouse]
+  (New) 
+    New: 创建工作区“Lighthouse” | 此项目将成为新工作区的第一个项目 | make workspace Lighthouse
+
+around the lists
+  聘用 Fonso…
+  先选工作区和项目，再聘用 Fonso
+  创建
+  聘用 Fonso
+  选择项目文件夹
+  选择
+  返回
+  Orchard（新）
+  Trees（新）

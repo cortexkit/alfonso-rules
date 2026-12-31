@@ -221,6 +221,10 @@ restore_review_not_ready
     all: La lista de automatizaciones para revisar aún no está lista.
         help: Vuelve a intentarlo dentro de un momento.
 
+restore_schedule_unreadable
+    all: No se puede leer el horario guardado de esta automatización, así que sigue desactivada.
+        help: Quítala y vuelve a configurarla.
+
 restore_stage_failed
     all: No se pudo preparar la copia recuperada. Lo que ya había no ha cambiado.
         help: Comprueba que el disco funciona y tiene espacio libre, y vuelve a intentarlo.

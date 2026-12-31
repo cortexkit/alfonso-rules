@@ -1,0 +1,75 @@
+audit
+    Journal d’audit | Audit
+
+audit.keep_days
+    Jours de conservation de l’audit | Days to keep audit records
+
+audit.max_records
+    Nombre maximal d’entrées d’audit | Maximum audit records
+
+cloud
+    Cloud
+
+cloud.relay_url
+    URL du relais | Relay URL
+
+cloud.service_url
+    URL du service | Service URL
+
+devices
+    Appareils | Devices
+
+devices.access_changes_from
+    D’où autoriser l’accès des appareils | Allow device access changes from
+
+devices.call_time_limit_minutes
+    Durée maximale d’un appel | Call time limit
+
+devices.calls_at_once
+    Appels simultanés | Concurrent calls
+
+devices.change_records_keep_hours
+    Heures de conservation des changements | Hours to keep change records
+
+devices.change_records_max
+    Nombre maximal de changements | Maximum change records
+
+devices.change_records_max_mb
+    Espace maximal des journaux de changements | Maximum change-record storage
+
+devices.confirm_hub_change
+    Confirmer votre identité pour changer de centre | Verify it's you to change the message hub
+
+devices.confirm_sharing_on
+    Confirmer votre identité pour activer le partage | Verify it's you to turn on sharing
+
+devices.live_watches
+    Suivis en direct | Live watches
+
+devices.max_message_mb
+    Taille maximale des messages | Maximum message size
+
+devices.quantum_safe_link
+    Connexions résistantes aux attaques quantiques | Quantum-safe connections
+
+devices.reconnect_grace_seconds
+    Délai accordé pour se reconnecter | Reconnect grace period
+
+network
+    Réseau | Network
+
+network.announce_on_local_network
+    S’annoncer sur le réseau local | Announce on the local network
+
+network.listen_address
+    Adresse d’écoute | Listen address
+
+network.router_port_mapping
+    Redirection de port du routeur (UPnP) | Router port mapping (UPnP)
+
+remote_tools
+    Outils distants | Remote tools
+
+remote_tools.enabled
+    Utiliser les outils d’autres ordinateurs | Use tools on other computers
+    locked: Vos outils sur les autres ordinateurs sont désactivés | Your tools on other computers are off

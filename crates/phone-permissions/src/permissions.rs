@@ -279,7 +279,11 @@ struct Params<'a> {
 impl Permissions {
     /// What language a page asked for next will read its rows in.
     pub fn set_language(&mut self, language: sentences::Language) -> bool {
-        std::mem::replace(&mut self.language, language) != language
+        let is_new = std::mem::replace(&mut self.language, language) != language;
+        if is_new {
+            self.read_question();
+        }
+        is_new
     }
     /// One without computers.
     pub fn new() -> Self {

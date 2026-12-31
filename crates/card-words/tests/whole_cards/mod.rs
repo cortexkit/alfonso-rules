@@ -100,6 +100,10 @@ fn write(page: &mut String, title: &str, card: &Value, words: &Words, zone: Engl
     if let Some(label) = say("transient_preview/label") {
         writeln!(page, "\n    {label}").unwrap();
     }
+    // An app puts them above the text of the preview, which no card has with it.
+    for note in (0..).map_while(|at| say(&format!("preview_notes/{at}"))) {
+        writeln!(page, "        {note}").unwrap();
+    }
     for section in card["card_picks"]["sections"]
         .as_array()
         .into_iter()

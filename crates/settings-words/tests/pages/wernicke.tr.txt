@@ -1,0 +1,24 @@
+account_service_url
+    Hesap hizmetinin URL’si | Account service URL
+
+org
+    Kuruluş | Organization
+
+service_account
+    Hizmet hesabı | Service account
+
+service_signing_key
+    Hizmetin imza anahtarı | Service signing key
+
+slack_manager
+    Slack yönetim uygulaması | Slack manager app
+
+teams_port
+    Microsoft Teams portu | Microsoft Teams port
+
+who_can_ask
+    Sohbet botlarına kim soru sorabilir | Who can ask chat bots
+    - Kuruluşun bağlantılı her üyesi | Any linked member of your organization
+    - Yalnızca bu bilgisayarda oturumu açık hesap | Only the account this computer is signed into
+    balanced, careful, open: Sohbet botları, kuruluşunuzun bağlantılı her üyesine yanıt verir. | Chat bots answer any linked member of your organization.
+    locked: Sohbet botları yalnızca bu bilgisayarda oturumu açık hesaba yanıt verir. | Chat bots answer only the account this computer is signed into.

@@ -15,6 +15,7 @@ phone-approval.workspace = true
 phone-signed.workspace = true
 sentences.workspace = true
 service-answers.workspace = true
+settings-words.workspace = true
 
 [build-dependencies]
 sentences-build.workspace = true

@@ -1113,6 +1113,9 @@ list/not_checked
 list/not_deleted
     Not deleted: ‹reason›
 
+list/notice_sent
+    Sent a notice
+
 list/older_need_update
     Older messages need a newer version of CortexKit. Update it on this computer to read them.
     Older messages need a newer version of CortexKit. Update it on studio to read them.
@@ -1670,6 +1673,9 @@ steps/board_changes
     2 changes
     5 changes
 
+steps/board_now
+    Working on the board
+
 steps/board_read_did
     Read the board 3 times
     Read the board
@@ -1946,6 +1952,9 @@ steps/note_write_now
 steps/note_write_title
     Note
 
+steps/notes_now
+    Working with notes
+
 steps/notice_send_did
     Sent 3 notices
     Sent 1 notice
@@ -1984,6 +1993,9 @@ steps/panel_list_now
 
 steps/panel_list_title
     List consults
+
+steps/panel_now
+    Working with a panel
 
 steps/panel_pause_now
     Pausing a consult
@@ -2133,6 +2145,9 @@ steps/research_tasks
 steps/research_title
     Research
 
+steps/review_now
+    Working on a review
+
 steps/room_close_now
     Closing a room
 
@@ -2214,6 +2229,9 @@ steps/room_urgent_title
 steps/rooms_manage_did
     Managed rooms
 
+steps/rooms_now
+    Working with rooms
+
 steps/run_command_now
     Running a command
 
@@ -2279,6 +2297,60 @@ steps/unknown_tool_now
 
 steps/unseen_tool_now
     Using ‹tool›
+
+steps/unwritten_automation
+    Automation…
+
+steps/unwritten_board
+    Board…
+
+steps/unwritten_browser
+    Browser…
+
+steps/unwritten_command
+    Command…
+
+steps/unwritten_computer
+    Computer…
+
+steps/unwritten_file
+    File…
+
+steps/unwritten_file_change
+    File change…
+
+steps/unwritten_memory
+    Memory…
+
+steps/unwritten_messages
+    Messages…
+
+steps/unwritten_note
+    Note…
+
+steps/unwritten_panel
+    Panel…
+
+steps/unwritten_program
+    Program…
+
+steps/unwritten_question
+    Question…
+
+steps/unwritten_research
+    Research…
+
+steps/unwritten_review
+    Review…
+
+steps/unwritten_room
+    Room…
+
+steps/unwritten_search
+    Search…
+
+steps/unwritten_worker
+    Worker…
 
 steps/use_browser_did
     Used the browser 3 times

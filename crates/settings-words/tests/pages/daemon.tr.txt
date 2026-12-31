@@ -1,0 +1,53 @@
+confirm_module_control
+    Bölümü durdurmadan veya yeniden başlatmadan önce sor | Ask before restarting or stopping modules
+    balanced, careful, open: Bir bölüm durdurulurken veya yeniden başlatılırken onay istenmez | Restarting or stopping a module doesn't ask
+    locked: Bir bölümü durdurmadan, yeniden başlatmadan veya yeniden yüklemeden önce onayınız istenir | Restarting, stopping or reloading a module asks you
+
+confirm_update_undo
+    Güncellemeyi geri almadan önce sor | Ask before undoing an update
+    balanced, open: Bir güncelleme geri alınırken sorulmaz | Undoing an update doesn't ask
+    careful, locked: Bir güncelleme geri alınmadan önce size sorulur | Undoing an update asks you
+
+dangerous_from_terminal
+    Terminalden tehlikeli işlemler | Dangerous actions from the terminal
+    - Bana sor | Ask
+    - Reddet, yalnızca Alfonso uygulamasından yapılsın | Refuse, use the Alfonso app
+    balanced, careful, open: Tehlikeli işlemler, uygulamadan da ck ile de yapılsa size sorulur | Dangerous actions ask you, from the app or from ck
+    locked: Tehlikeli işlemler yalnızca Alfonso uygulamasından yapılabilir | Dangerous actions work only from the Alfonso app
+
+proxy
+    Proxy
+
+proxy.address
+    Proxy adresi | Proxy address
+
+proxy.direct
+    Proxy kullanılmayan sunucular | Servers without the proxy
+
+question_details
+    Sorularda teknik ayrıntıları göster | Show technical details in questions
+
+routine_actions
+    Gündelik işlemler | Routine actions
+    - Bana sorma | Don't ask
+    - Alfonso uygulamasında bana sorma | Don't ask in the Alfonso app
+    - Her zaman bana sor | Always ask
+    balanced, careful: Bir Fonsonun adını değiştirmek gibi gündelik işlemler yalnızca Alfonso uygulamasının dışında sorulur | Routine actions like renaming a Fonso ask only outside the Alfonso app
+    locked: Bir Fonsonun adını değiştirmek gibi gündelik işlemler uygulamada bile size sorulur | Routine actions like renaming a Fonso ask you, even in the app
+    open: Bir Fonsonun adını değiştirmek gibi gündelik işlemler sorulmaz | Routine actions like renaming a Fonso don't ask
+
+screen_reader_actions
+    Ekran okuyucu işlemleri | Screen-reader actions
+    - Bir doğrulama 15 dakika yetsin | Allow one check for 15 minutes
+    - Her işlemi ayrı doğrula | Check each action
+    balanced, careful, open: Ekran okuyucu işlemleri: bu bilgisayardaki Alfonso uygulamasında 15 dakikada bir doğrulama | Screen-reader actions: one check per 15 min in the Alfonso app on this computer
+    locked: Bu bilgisayardaki Alfonso uygulamasında her ekran okuyucu işlemi size sorulur | Every screen-reader action in the Alfonso app on this computer asks you
+
+settings_changes
+    Ayar değişiklikleri | Settings changes
+    - Sormadan uygula | Apply without asking
+    - Bir kural gevşeyecekse bana sor | Ask when a change loosens a rule
+    - Her zaman bana sor | Always ask
+    balanced: Bir kuralı gevşeten ayar değişikliği size sorulur | A settings change that loosens a rule asks you
+    careful, locked: Her ayar değişikliği size sorulur | Every settings change asks you
+    open: Ayar değişiklikleri sormadan geçerli olur | Settings changes apply without asking

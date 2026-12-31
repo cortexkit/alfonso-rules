@@ -78,6 +78,7 @@ command_printed = 输出“{ $output }”
 watch_matched = 等待的内容已出现
 still_running = 仍在运行
 command_ended = 已结束
+notice_sent = 发送了一条提示
 command_exit = 退出代码 { $code }
 file_size_bytes = { $number } B
 file_size_kilobytes = { $number } KB

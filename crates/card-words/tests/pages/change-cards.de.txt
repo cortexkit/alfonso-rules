@@ -1,0 +1,506 @@
+=== reminders.complete, with the standing approval
+
+Erinnerung als erledigt markieren
+
+Diese Erinnerung als erledigt markieren?
+
+Reminders
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste als erledigt markieren, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Erinnerungen in dieser Liste als erledigt zu markieren ]
+[ Nicht erlauben ]
+
+
+=== reminders.edit, a new due time with alerts
+
+Erinnerung bearbeiten
+
+Diese Erinnerung bearbeiten?
+
+Reminders
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Erinnerungen in dieser Liste zu bearbeiten ]
+[ Nicht erlauben ]
+
+
+=== events.create, with the standing approval
+
+Ereignis erstellen
+
+Dieses Ereignis erstellen?
+
+Calendar
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Ereignisse in diesem Kalender erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Ereignisse in diesem Kalender zu erstellen ]
+[ Nicht erlauben ]
+
+
+=== events.edit, an event with an invitee, once only
+
+Ereignis bearbeiten
+
+Dieses Ereignis bearbeiten?
+
+Calendar
+
+
+    Änderung
+        Die eingeladenen Personen werden vielleicht benachrichtigt.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== events.delete
+
+Ereignis löschen
+
+Dieses Ereignis löschen?
+
+Calendar
+
+
+    Änderung
+        Die eingeladenen Personen werden vielleicht benachrichtigt.
+        Das Ereignis hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== contacts.edit, a contact in two groups, one of them shared
+
+Kontakt bearbeiten
+
+Diesen Kontakt bearbeiten?
+
+Contacts
+
+
+    Änderung
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== reminders.delete, a text near the size limit
+
+Erinnerung löschen
+
+Diese Erinnerung löschen?
+
+Reminders
+
+
+    Änderung
+        Die Erinnerung hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== notes.create, with the standing approval
+
+Notiz erstellen
+
+Diese Notiz erstellen?
+
+Notes
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Notizen in diesem Ordner erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Notizen in diesem Ordner zu erstellen ]
+[ Nicht erlauben ]
+
+
+=== notes.append, with the standing approval
+
+Text zu einer Notiz hinzufügen
+
+Diesen Text zur Notiz hinzufügen?
+
+Notes
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Text zu Notizen in diesem Ordner hinzufügen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Text zu Notizen in diesem Ordner hinzuzufügen ]
+[ Nicht erlauben ]
+
+
+=== notes.append, in a shared folder, once only
+
+Text zu einer Notiz hinzufügen
+
+Diesen Text zur Notiz hinzufügen?
+
+Notes
+
+
+    Änderung
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== notes.edit, with the standing approval
+
+Text in einer Notiz ersetzen
+
+Diesen Text in der Notiz ersetzen?
+
+Notes
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Text in Notizen in diesem Ordner ersetzen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Text in Notizen in diesem Ordner zu ersetzen ]
+[ Nicht erlauben ]
+
+
+=== notes.delete, once only
+
+Notiz löschen
+
+Diese Notiz löschen?
+
+Notes
+
+
+    Änderung
+        „Notizen“ behält die Notiz bis zu 30 Tage lang im Ordner „Zuletzt gelöscht“.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== reminders.complete
+
+Erinnerung als erledigt markieren
+
+Diese Erinnerung als erledigt markieren?
+
+Reminders
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste als erledigt markieren, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Erinnerungen in dieser Liste als erledigt zu markieren ]
+[ Nicht erlauben ]
+
+
+=== reminders.reopen
+
+Erinnerung als nicht erledigt markieren
+
+Diese Erinnerung als nicht erledigt markieren?
+
+Reminders
+
+
+    Änderung
+        An dieser Erinnerung würde sich nichts ändern.
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste als nicht erledigt markieren, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Erinnerungen in dieser Liste als nicht erledigt zu markieren ]
+[ Nicht erlauben ]
+
+
+=== reminders.create
+
+Erinnerung erstellen
+
+Diese Erinnerung erstellen?
+
+Reminders
+
+
+    Änderung
+        Für diese Erinnerung erhältst du zur eingestellten Uhrzeit keine Mitteilung.
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Erinnerungen in dieser Liste zu erstellen ]
+[ Nicht erlauben ]
+
+
+=== reminders.edit
+
+Erinnerung bearbeiten
+
+Diese Erinnerung bearbeiten?
+
+Reminders
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Erinnerungen in dieser Liste bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Erinnerungen in dieser Liste zu bearbeiten ]
+[ Nicht erlauben ]
+
+
+=== events.create
+
+Ereignis erstellen
+
+Dieses Ereignis erstellen?
+
+Calendar
+
+
+    Änderung
+        An diesem Ereignis würde sich nichts ändern.
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Ereignisse in diesem Kalender erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Ereignisse in diesem Kalender zu erstellen ]
+[ Nicht erlauben ]
+
+
+=== events.edit
+
+Ereignis bearbeiten
+
+Dieses Ereignis bearbeiten?
+
+Calendar
+
+
+    Änderung
+        Zum Ort des Ereignisses ist auch ein Punkt auf der Landkarte gespeichert. Diese Änderung entfernt den Punkt und lässt nur die Ortsangabe als Text stehen, falls es eine gibt.
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Ereignisse in diesem Kalender bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Ereignisse in diesem Kalender zu bearbeiten ]
+[ Nicht erlauben ]
+
+
+=== contacts.create
+
+Kontakt erstellen
+
+Diesen Kontakt erstellen?
+
+Contacts
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste zu erstellen ]
+[ Nicht erlauben ]
+
+
+=== contacts.edit
+
+Kontakt bearbeiten
+
+Diesen Kontakt bearbeiten?
+
+Contacts
+
+
+    Änderung
+        An diesem Kontakt würde sich nichts ändern.
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste bearbeiten, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Kontakte im hier genannten Konto oder in der hier genannten Kontaktliste zu bearbeiten ]
+[ Nicht erlauben ]
+
+
+=== notes.create
+
+Notiz erstellen
+
+Diese Notiz erstellen?
+
+Notes
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Notizen in diesem Ordner erstellen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Notizen in diesem Ordner zu erstellen ]
+[ Nicht erlauben ]
+
+
+=== notes.append
+
+Text zu einer Notiz hinzufügen
+
+Diesen Text zur Notiz hinzufügen?
+
+Notes
+
+
+    Änderung
+        Wird als nicht abgehakter Punkt hinzugefügt.
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Text zu Notizen in diesem Ordner hinzufügen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Text zu Notizen in diesem Ordner hinzuzufügen ]
+[ Nicht erlauben ]
+
+
+=== notes.edit
+
+Text in einer Notiz ersetzen
+
+Diesen Text in der Notiz ersetzen?
+
+Notes
+
+
+    Änderung
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Text in Notizen in diesem Ordner ersetzen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Text in Notizen in diesem Ordner zu ersetzen ]
+[ Nicht erlauben ]
+
+
+=== reminders.delete
+
+Erinnerung löschen
+
+Diese Erinnerung löschen?
+
+Reminders
+
+
+    Änderung
+        Die Erinnerung hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== events.delete
+
+Ereignis löschen
+
+Dieses Ereignis löschen?
+
+Calendar
+
+
+    Änderung
+        Die eingeladenen Personen werden vielleicht benachrichtigt.
+        Das Ereignis hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== contacts.delete
+
+Kontakt löschen
+
+Diesen Kontakt löschen?
+
+Contacts
+
+
+    Änderung
+        Der Kontakt wird aus seinem Konto und aus allen Kontaktlisten gelöscht, in denen er steht. Das betrifft nicht nur das Konto oder die Liste auf dieser Karte.
+        Der Kontakt hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== notes.delete
+
+Notiz löschen
+
+Diese Notiz löschen?
+
+Notes
+
+
+    Änderung
+        „Notizen“ behält die Notiz bis zu 30 Tage lang im Ordner „Zuletzt gelöscht“.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== notes.append, to a plain list
+
+Text zu einer Notiz hinzufügen
+
+Diesen Text zur Notiz hinzufügen?
+
+Notes
+
+
+    Änderung
+        Wird als Listenpunkt hinzugefügt.
+        „Immer erlauben“ genehmigt auch diese Änderung. Ab dann darf dieser Fonso ohne Rückfrage Text zu Notizen in diesem Ordner hinzufügen, bis du die Berechtigung unter „Berechtigungen“ widerrufst.
+
+[ Einmal erlauben ]
+[ Immer erlauben, Text zu Notizen in diesem Ordner hinzuzufügen ]
+[ Nicht erlauben ]
+
+
+=== notes.delete, with details not shown
+
+Notiz löschen
+
+Diese Notiz löschen?
+
+Notes
+
+
+    Änderung
+        Die Notiz hat vielleicht Angaben, die hier nicht zu sehen sind. Die Löschung lässt sich in Alfonso nicht rückgängig machen.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== ability-note-folders
+
+Darf Cedar die Fähigkeit „Notes“ verwenden?
+
+@cortexkit · Version 1.0.0
+Kann lesen.
+Damit kann der Fonso nur lesen. Für Änderungen gibt es eine eigene Einstellung.
+
+Notes
+
+
+    Notizordner, die gelesen werden dürfen
+        ( ) Work
+
+[ Erlauben ]
+[ Ablehnen ]

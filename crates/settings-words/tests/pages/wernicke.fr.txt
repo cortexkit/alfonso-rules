@@ -1,0 +1,24 @@
+account_service_url
+    URL du service de comptes | Account service URL
+
+org
+    Organisation | Organization
+
+service_account
+    Compte de service | Service account
+
+service_signing_key
+    Clé de signature du service | Service signing key
+
+slack_manager
+    Application de gestion Slack | Slack manager app
+
+teams_port
+    Port de Microsoft Teams | Microsoft Teams port
+
+who_can_ask
+    Qui peut interroger les robots de discussion | Who can ask chat bots
+    - Tout membre associé de votre organisation | Any linked member of your organization
+    - Uniquement le compte connecté sur cet ordinateur | Only the account this computer is signed into
+    balanced, careful, open: Les robots de discussion répondent à tout membre associé de votre organisation. | Chat bots answer any linked member of your organization.
+    locked: Les robots de discussion ne répondent qu’au compte connecté sur cet ordinateur. | Chat bots answer only the account this computer is signed into.

@@ -1,0 +1,198 @@
+$schema
+    架构 URI | Schema URI
+
+artifacts
+    来自 Fonso 的文件 | Files from Fonsos
+
+artifacts.max_mb
+    共享文件大小上限（MB） | Maximum shared file size (MB)
+
+athena
+    规划任务 | Spec campaigns
+
+athena.rigor
+    核验 | Verification
+
+athena.rigor.user_ceiling
+    最高核验级别 | Maximum verification
+    - 不做额外检查 | No extra checks
+    - 检查每个部分 | Check each part
+    - 检查每个部分和完整结果 | Check each part and the complete result
+
+attachments
+    从手机上传的文件 | Phone uploads
+
+attachments.max_mb
+    手机上传大小上限（MB） | Maximum phone upload (MB)
+
+autonomy
+    问题 | Questions
+
+autonomy.level
+    如果你不回答 | If you don’t answer
+
+cache
+    提示词缓存 | Prompt cache
+
+cache.hours
+    每日定时计划 | Daily schedule
+
+cache.hours.from
+    开始时间 | Start time
+
+cache.hours.to
+    结束时间 | End time
+
+cache.hours.tz
+    时区 | Time zone
+
+cache.keep_warm
+    在消息之间让聊天保持就绪 | Keep conversations ready between messages
+    - 自动 | Automatic
+    - 始终 | Always
+    - 在设定的时段 | Scheduled hours
+    - 关闭 | Off
+
+knowhow
+    技能搜索 | Skill search
+
+knowhow.api_key
+    API 密钥 | API key
+
+knowhow.endpoint
+    嵌入服务的 URL | Embeddings URL
+
+knowhow.max_input_tokens
+    每次请求的输入上限（token） | Maximum input per request (tokens)
+
+knowhow.model
+    嵌入模型 | Embedding model
+
+knowhow.provider
+    语义搜索 | Search by meaning
+    - 本地 AI 引擎（Synapse） | Local AI Engine (Synapse)
+    - 兼容 OpenAI 的端点 | OpenAI-compatible endpoint
+    - 关闭 | Off
+
+knowhow.semantic_ranking
+    使用语义搜索 | Use meaning-based search
+
+notices
+    提醒 | Reminders
+
+notices.decision_wait_minutes
+    未回答问题的提醒（分钟） | Unanswered question reminder (minutes)
+
+notices.quiet_hours
+    安静时段 | Quiet hours
+
+notices.quiet_hours.end
+    结束时间 | End time
+
+notices.quiet_hours.start
+    开始时间 | Start time
+
+plans
+    工具和指令的更改 | Tool and instruction changes
+
+plans.apply_at_next_view
+    缩减上下文时应用 | Apply during context reduction
+
+plans.apply_at_next_view_after_hours
+    应用前的等待时间（小时） | Delay before applying (hours)
+
+release_branches
+    发布分支 | Release branches
+
+remote_exec
+    辅助智能体的远程构建 | Remote builds for workers
+
+remote_exec.default_demand
+    对服务器的默认要求 | Default server requirements
+
+remote_exec.enabled
+    允许远程构建和测试 | Allow remote builds and tests
+
+remote_tools
+    已配对的电脑 | Paired computers
+
+remote_tools.enabled
+    使用已配对电脑上的工具 | Use tools on paired computers
+
+session_retention
+    辅助智能体的聊天历史记录 | Worker chat history
+
+session_retention.athena
+    审阅和规划任务（天） | Reviews and spec campaigns (days)
+
+session_retention.masons
+    编程用辅助智能体（天） | Coding workers (days)
+
+session_retention.sidekicks
+    Sidekick（天） | Sidekicks (days)
+
+workers
+    辅助智能体 | Workers
+
+workers.build_jobs
+    本地 Rust 编译并发数 | Local Rust compiler slots
+
+workers.compaction
+    编程用辅助智能体使用 Magic Context | Use Magic Context for coding workers
+
+workers.max_depth
+    委派层级 | Delegation levels
+
+workers.max_running
+    每个项目同时运行的辅助智能体 | Concurrent workers per project
+
+workers.stall
+    进度提示 | Progress notices
+
+workers.stall.no_progress_minutes
+    没有进展（分钟） | No progress (minutes)
+
+workers.stall.renotify_minutes
+    多久后重复（分钟） | Repeat after (minutes)
+
+workers.stall.tool_call_minutes
+    耗时较长的工具调用（分钟） | Long tool call (minutes)
+
+workers.test_threads
+    每个辅助智能体的本地 Rust 测试线程数 | Local Rust test threads per worker
+
+worktrees
+    辅助智能体的工作树 | Worker checkouts
+
+worktrees.cleanup
+    磁盘空间 | Disk space
+
+worktrees.cleanup.build_output
+    生成的文件 | Generated files
+
+worktrees.cleanup.build_output.enabled
+    删除已完成任务的辅助智能体的构建输出 | Delete finished workers’ build output
+
+worktrees.cleanup.inactive_minutes
+    多久后移除闲置的工作树（分钟） | Remove inactive checkouts after (minutes)
+
+worktrees.hydrate
+    依赖项 | Dependencies
+
+worktrees.hydrate.enabled
+    复制本地依赖项 | Copy local dependencies
+
+worktrees.pool
+    提前准备 | Advance preparation
+
+worktrees.pool.size
+    预先备好的工作树 | Checkouts to keep ready
+
+worktrees.prepare
+    准备命令 | Setup commands
+
+worktrees.review_grace_hours
+    保留已完成的工作树供审阅（小时） | Keep finished checkouts for review (hours)
+
+worktrees.root
+    工作树文件夹 | Checkout folder

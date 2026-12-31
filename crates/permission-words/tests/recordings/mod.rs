@@ -354,6 +354,93 @@ fn a_question_about_a_signed_permission_says_its_actions_in_the_persons_language
     }
 }
 
+/// A recorded permission of Browser and Computer Use: one kind of change in one calendar. The question before a revoke names both, in the
+/// person's language.
+#[test]
+fn a_permission_for_changes_says_what_and_where_on_its_row_and_in_the_question() {
+    let cases = read(&fixtures("phone-permissions").join("ability-changes-v1/permissions.json"));
+    let grants = cases[0]["reply"]["grants"].as_array().unwrap();
+    let list = p::answer("v1", &[p::module("cerebellum", grants)]);
+    let own = |language, readings: Vec<permission_words::Reading>| -> Vec<String> {
+        let mut page = Page {
+            language,
+            text: String::new(),
+        };
+        readings.into_iter().for_each(|one| page.reading(one));
+        (page.text.lines())
+            .map(|line| line.trim().to_owned())
+            .collect()
+    };
+    for (language, what, place, revoke) in [
+        (
+            Language::English,
+            "Edit events",
+            "The calendar “A calendar” (An account)",
+            "Revoke",
+        ),
+        (
+            Language::Turkish,
+            "Etkinlikleri düzenlemek",
+            "“A calendar” takvimi (An account)",
+            "Geri al",
+        ),
+        (
+            Language::Spanish,
+            "Editar eventos",
+            "El calendario «A calendar» (An account)",
+            "Revocar",
+        ),
+        (
+            Language::German,
+            "Ereignisse bearbeiten",
+            "Der Kalender „A calendar“ (An account)",
+            "Widerrufen",
+        ),
+        (
+            Language::French,
+            "Modifier des événements",
+            "Le calendrier «\u{202f}A calendar\u{202f}» (An account)",
+            "Révoquer",
+        ),
+        (
+            Language::SimplifiedChinese,
+            "编辑日程",
+            "日历“A calendar”（An account）",
+            "撤销",
+        ),
+    ] {
+        let app = app(language, Device::IPhone, CheckBy::FaceId);
+        let around = permissions::Around {
+            app: &app,
+            several_computers: false,
+            now: NOW,
+        };
+        let mut rules = p::paired(1);
+        rules.set_language(language);
+        p::hears(&mut rules, 0, &list, NOW);
+        let row = p::only(&rules);
+        let says = permissions::row(&row, &around);
+        assert_eq!(own(language, vec![says.title]), [what]);
+        let lines = own(
+            language,
+            says.lines.into_iter().map(|line| line.says).collect(),
+        );
+        assert!(lines.contains(&place.to_owned()), "{lines:?}");
+        let buttons: Vec<_> = says
+            .buttons
+            .iter()
+            .map(|one| sentences::text(&one.words))
+            .collect();
+        assert_eq!(buttons, [revoke]);
+
+        for ask in rules.press(&row.key) {
+            let _ = rules.heard(ask.id, p::Came::Answer(&list), NOW);
+        }
+        let asked = permissions::question(&p::question(&rules), &app);
+        assert_eq!(own(language, asked.paragraphs), [what, place]);
+    }
+}
+
 /// A recorded history, in which a person has allowed the use of saved secrets. The names of what was allowed stand in it beside "Can send".
 #[test]
 fn an_answer_in_the_history_says_what_was_allowed_in_the_persons_language() {

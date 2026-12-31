@@ -73,7 +73,8 @@ impl Page<'_> {
                 w::post_agree_text(l, self.at(Some(id)), self.recipient_to()),
             ),
             WaitsFor::Refusal { by, next, until } => self.refusal(by, *next, *until, causes),
-            WaitsFor::Files => Says::new(w::post_files(l), None),
+            // `message` leaves these out.
+            WaitsFor::Files => Says::new(w::post_sending(l), None),
             WaitsFor::Storage => Says::new(w::post_storage(l, device), w::post_storage_text(l)),
         }
     }

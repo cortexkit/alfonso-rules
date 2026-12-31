@@ -495,6 +495,7 @@ settings_hidden = gizli bir değer
 settings_hidden_other = başka bir gizli değer
 settings_hidden_same = aynı gizli değer
 settings_hidden_unknown = gizli, değişti mi bilinmiyor
+settings_in_group = { $group }: { $setting }
 settings_keep_note = Onaylı ayarları korursanız dosya olduğu gibi kalır, içindeki yeni değerler ise geçerli olmaz.
 settings_loosens = Bir korumayı zayıflatır
 settings_no = kapalı

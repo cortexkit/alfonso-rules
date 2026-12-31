@@ -1,0 +1,5 @@
+agent_requests
+    Fonso 的请求 | Fonso requests
+    balanced, careful: Fonso 的项目和软件包请求会询问你，并提供“始终允许” | Fonsos' project and package requests ask you, with Always allow
+    locked: Fonso 的项目和软件包请求会询问你，并需要通过电脑的身份验证 | Fonsos' project and package requests ask you with the computer's check
+    open: Fonso 的项目和软件包请求无需询问即可继续 | Fonsos' project and package requests go ahead without asking

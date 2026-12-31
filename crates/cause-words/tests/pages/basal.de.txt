@@ -221,6 +221,10 @@ restore_review_not_ready
     all: Die Liste der Automatisierungen zum Prüfen ist noch nicht fertig.
         help: Versuch es gleich noch einmal.
 
+restore_schedule_unreadable
+    all: Der gespeicherte Zeitplan dieser Automatisierung lässt sich nicht lesen. Deshalb bleibt sie aus.
+        help: Entferne sie und richte sie neu ein.
+
 restore_stage_failed
     all: Die Kopie aus der Sicherung konnte nicht vorbereitet werden. An dem, was vorher da war, hat sich nichts geändert.
         help: Prüf, ob der Datenträger funktioniert und noch Platz hat, und versuch es dann noch einmal.

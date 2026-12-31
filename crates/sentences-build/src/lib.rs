@@ -79,6 +79,9 @@ pub struct Folder {
 pub enum Schema {
     /// From this list.
     Listed(Vec<Listed>),
+    /// From this list, too. Each sentence is the name of something and can have a `.description`, a longer text about it. The table has
+    /// that under a key of its own, "name/id.description", because a language can lack it and still say the name.
+    Described(Vec<Listed>),
     /// Causes and phrases in the same folder and table, with stricter checks for phrases.
     WithPhrases {
         /// The causes.
@@ -320,7 +323,7 @@ fn read_folder(
     };
     let mut phrases = BTreeMap::new();
     let listed = match &folder.schema {
-        Schema::Listed(listed) => listed.clone(),
+        Schema::Listed(listed) | Schema::Described(listed) => listed.clone(),
         Schema::WithPhrases {
             causes,
             phrases: definitions,
@@ -341,6 +344,7 @@ fn read_folder(
         }
     };
 
+    let can_describe = matches!(folder.schema, Schema::Described(_));
     let ids: BTreeSet<&str> = listed.iter().map(|one| one.id.as_str()).collect();
     for message in &english.messages {
         if !ids.contains(message.id.name) {
@@ -371,6 +375,9 @@ fn read_folder(
             phrase,
             choices,
         );
+        if !can_describe {
+            no_description(&english, message, problems);
+        }
         if let Some(phrase) = phrase {
             phrases::check(&english, message, phrase, &compiled, None, problems);
         }
@@ -389,6 +396,9 @@ fn read_folder(
             };
             let phrase = phrases.get(&one.id);
             let compiled = compile(file, message, &one.values, terms, problems, phrase, choices);
+            if !can_describe {
+                no_description(file, message, problems);
+            }
             if let Some(phrase) = phrase {
                 phrases::check(file, message, phrase, &compiled, Some(english), problems);
             }
@@ -446,6 +456,27 @@ fn read_folder(
             .into_iter()
             .collect();
         messages.insert(Language::English, english);
+        let descriptions: BTreeMap<Language, Compiled> = messages
+            .iter_mut()
+            .filter_map(|(language, compiled)| {
+                let says = compiled.description.take()?;
+                let described = Compiled {
+                    says,
+                    ..Compiled::default()
+                };
+                Some((*language, described))
+            })
+            .collect();
+        if descriptions.contains_key(&Language::English) {
+            let entry = Entry {
+                note: one.note,
+                values: one.values.clone(),
+                command: None,
+                link: None,
+                messages: descriptions,
+            };
+            entries.insert(format!("{}/{id}.description", folder.name), entry);
+        }
         let entry = Entry {
             note: one.note,
             values: one.values,
@@ -454,6 +485,21 @@ fn read_folder(
             messages,
         };
         entries.insert(format!("{}/{id}", folder.name), entry);
+    }
+}
+
+/// In a folder whose sentences aren't names, no app would ever show a description.
+fn no_description(
+    file: &File,
+    message: &fluent_syntax::ast::Message<&'static str>,
+    problems: &mut Vec<Problem>,
+) {
+    let mut names = message.attributes.iter().map(|one| one.id.name);
+    if let Some(name) = names.find(|name| *name == "description") {
+        problems.push(Problem {
+            at: file.place(name),
+            says: "only the name of a setting has `.description`".to_owned(),
+        });
     }
 }
 
@@ -485,6 +531,11 @@ fn compare(
     for (name, part, in_english) in [
         ("short", &translation.short, &english.short),
         ("help", &translation.help, &english.help),
+        (
+            "description",
+            &translation.description,
+            &english.description,
+        ),
     ] {
         if part.is_some() && in_english.is_none() {
             report(id, format!("the English `{id}` has no `.{name}`"));

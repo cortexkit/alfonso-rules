@@ -1,0 +1,41 @@
+The page
+  À TRAITER
+  - Nightly backup check
+  - Processor watch: 5 sur 24 en échec
+  - Self-check: 3 arrêtées automatiquement
+  ACTIVES
+  - Timed reminder: Prochaine : aujourd’hui à 18:00 · 71
+  - Board reminders: Finds forgotten work on a Fonso’s board · 38
+  - Processor watch: Wakes the owner when a program works too hard · 24
+  - Morning note
+  - Nightly backup check
+  [En pause · 1]
+  [Retirées]
+  [Ce que les Fonsos peuvent configurer]
+  
+  AUJOURD’HUI
+  - Send the old reminder · 29 déc.
+  - Email the team · 18:00
+  DEMAIN
+  - Order filters · 09:41
+  PLUS TARD
+  - Check the report · 4 janv. 2027
+  - Timed reminder 4 · 9 janv. 2027
+
+Every sentence
+  headings: À TRAITER | ACTIVES | EN PAUSE | AUJOURD’HUI | DEMAIN | PLUS TARD | EXÉCUTIONS
+  links: En pause | Retirées | Ce que les Fonsos peuvent configurer
+  beside a found one: En pause
+  nothing: Aucune automatisation pour le moment.
+  Approval: 1 attend votre approbation | 3 attendent votre approbation | 1 sur 24 attend votre approbation | 5 sur 24 attendent votre approbation
+  UpdateApproval: 1 : mise à jour à approuver | 3 : mise à jour à approuver | 1 sur 24 : mise à jour à approuver | 5 sur 24 : mise à jour à approuver
+  Key: 1 attend une clé | 3 attendent une clé | 1 sur 24 attend une clé | 5 sur 24 attendent une clé
+  SignIn: 1 attend que vous vous connectiez | 3 attendent que vous vous connectiez | 1 sur 24 attend que vous vous connectiez | 5 sur 24 attendent que vous vous connectiez
+  RunFailed: 1 en échec | 3 en échec | 1 sur 24 en échec | 5 sur 24 en échec
+  Decision: 1 attend votre décision | 3 attendent votre décision | 1 sur 24 attend votre décision | 5 sur 24 attendent votre décision
+  StoppedByComputer: 1 arrêtée automatiquement | 3 arrêtées automatiquement | 1 sur 24 arrêtée automatiquement | 5 sur 24 arrêtées automatiquement
+  StoppedByMove: 1 arrêtée : Fonso déplacé | 3 arrêtées : Fonso déplacé | 1 sur 24 arrêtée : Fonso déplacé | 5 sur 24 arrêtées : Fonso déplacé
+  next: Prochaine : aujourd’hui à 18:00 | Prochaine : demain à 09:41 | Prochaine : le 1er mai à 09:05 | Prochaine : le 4 janv. 2027 à 09:00
+  runs: Dernière exécution | 20 dernières exécutions | Tout va bien
+  failed runs: 1 échec | 3 échecs
+  no runs: Elle n’a pas encore été exécutée.

@@ -139,6 +139,9 @@ restore_home_unconfirmed = { -automations } can’t confirm that this Fonso live
 # The person can turn it on: “Resume” stands beside this sentence.
 restore_kind_stays_off = Automations of this kind stay off after a restore onto another computer.
     .help = Resume it if it should run here.
+# A repeating automation came back from a backup, and the times at which it runs are damaged in it. It can’t be resumed.
+restore_schedule_unreadable = This automation’s saved schedule can’t be read, so it stays off.
+    .help = Remove it and set it up again.
 # The approval that the other computer had doesn’t count here. A new one is asked on this computer.
 restore_package_approval_required = This version of the package needs a new approval on this computer before you can resume the automation.
 # The list of restored automations is still being made. It’s ready within a minute.

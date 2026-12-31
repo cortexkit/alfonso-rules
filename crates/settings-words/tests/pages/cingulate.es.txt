@@ -1,0 +1,6 @@
+card_check
+    Verificar tu identidad al aprobar | Verify it's you for approvals
+    - Tocar para aprobar | Tap to approve
+    - Verificar mi identidad para aprobar | Verify it's you to approve
+    balanced, open: Las aprobaciones cotidianas requieren un toque | Everyday approvals need a tap
+    careful, locked: Las aprobaciones cotidianas requieren que verifiques que eres tú | Everyday approvals need you to verify it's you

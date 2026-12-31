@@ -223,6 +223,10 @@ restore_review_not_ready
     all: İncelenecek otomasyonların listesi henüz hazır değil.
         help: Biraz sonra yeniden deneyin.
 
+restore_schedule_unreadable
+    all: Bu otomasyonun kayıtlı zamanlaması okunamıyor. Bu yüzden otomasyon kapalı kalıyor.
+        help: Otomasyonu kaldırıp yeniden kurun.
+
 restore_stage_failed
     all: Yedekten alınan kopya hazırlanamadı. Önceden var olan hiçbir şey değişmedi.
         help: Diskin çalıştığından ve boş yeri olduğundan emin olun, sonra yeniden deneyin.

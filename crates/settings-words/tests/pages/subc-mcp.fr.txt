@@ -1,0 +1,20 @@
+harness
+    Réglages par application | App overlays
+
+prompts
+    Prompts
+
+prompts.default_enabled
+    Afficher les prompts par défaut | Show prompts by default
+
+prompts.overrides
+    Réglages par prompt | Prompt overrides
+
+providers
+    Fournisseurs | Providers
+
+refresh
+    Quand les changements s’appliquent | When changes apply
+
+surface_mode
+    Façon de proposer les outils | Tool exposure

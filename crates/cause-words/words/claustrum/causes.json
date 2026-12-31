@@ -224,6 +224,11 @@
       ]
     },
     {
+      "code": "restore_no_recovery_key",
+      "group": "sign_in",
+      "about": "The backed-up vault never had a recovery key, so nobody can open its copy. The person signs in and saves the keys again."
+    },
+    {
       "code": "restore_not_accepted",
       "group": "other",
       "about": "Portable items the new vault could not accept under its current rules.",
@@ -409,7 +414,7 @@
     {
       "code": "transfer_sender_changed",
       "group": "connection",
-      "about": "The information about the other computer changed during the request. Check Connected Devices in Alfonso before trying again."
+      "about": "The connection to the other computer changed during the request, for example because it restarted. Once it’s connected again, try again. If this happens again, check Connected Devices in Alfonso."
     },
     {
       "code": "transfer_sender_unavailable",

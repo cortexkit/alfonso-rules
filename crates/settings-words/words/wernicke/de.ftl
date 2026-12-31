@@ -1,0 +1,11 @@
+account_service_url = URL des Kontodienstes
+org = Organisation
+service_account = Dienstkonto
+service_signing_key = Signaturschlüssel des Dienstes
+slack_manager = Slack-Verwaltungs-App
+teams_port = Port für Microsoft Teams
+who_can_ask = Wer Chatbots fragen darf
+who_can_ask---choice-members = Jedes verknüpfte Mitglied deiner Organisation
+who_can_ask---choice-owner = Nur das Konto, mit dem dieser Computer angemeldet ist
+who_can_ask---safety-balanced = Chatbots antworten jedem verknüpften Mitglied deiner Organisation.
+who_can_ask---safety-locked = Chatbots antworten nur dem Konto, mit dem dieser Computer angemeldet ist.

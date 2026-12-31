@@ -1,0 +1,71 @@
+groups
+    Routing
+    Anbieter | Providers
+    Speicher | Storage
+    Prompt-Cache | Prompt cache
+    Kontext | Context
+    Chats importieren | Importing chats
+    Datenschutz | Privacy
+
+account_selection
+    Kontoauswahl | Account selection
+
+account_selection.routing_module
+    Routing-Modul, falls mehrere installiert sind | Routing module to use when several are installed
+
+anthropic_fallbacks
+    Umgang mit Ablehnungen von Claude | Claude refusal handling
+
+anthropic_fallbacks.mode
+    Wenn Claude eine Antwort ablehnt („Modellausführung“ versucht es neu / Anthropic versucht es neu / aus) | When Claude refuses a reply (Model Runner retries / Anthropic retries / off)
+
+backup_classes
+    Gesicherte Chats (Fonso-Chats, Hilfsagenten, Sidekicks …) | Chats kept in backups (Fonso chats, workers, sidekicks...)
+
+cache
+    Prompt-Cache | Prompt cache
+
+cache.provider_ttl
+    Cache-Dauer je Anbieter | Cache lifetime by provider
+
+chatgpt_force_https
+    ChatGPT-Anfragen über HTTPS senden (Fehlersuche) | Send ChatGPT requests over HTTPS (troubleshooting)
+
+context_management
+    Kontextverwaltung je Projekt (Magic Context oder keine) | Context management (Magic Context or none), by project
+
+context_management.default
+    Standard für alle Projekte | Default for every project
+
+context_management.projects
+    Abweichungen einzelner Projekte | Project overrides
+
+harness_switch
+    Kompatibilität der Chat-Übertragung | Chat transfer compatibility
+
+import
+    Chat-Import | Chat imports
+
+import.roots
+    Ordner, die Importe lesen dürfen | Folders imports may read
+
+max_same_account_wait
+    Auf Reset des Kontolimits warten (Minuten) | Wait for an account's limit to reset (minutes)
+
+private_content_providers
+    Anbieter, die private Browserinhalte erhalten dürfen | Providers trusted with private browser content
+
+providers
+    Eigene Adressen für Anbieter | Provider address overrides
+
+session_storage
+    Speicherung von Chats | Chat storage
+
+session_storage.encryption
+    Gespeicherte Chats verschlüsseln | Encrypt saved chats
+
+storage_sync
+    Schreiben auf das Laufwerk | Drive writes
+
+storage_sync.full_flush
+    Jedes Speichern ganz auf das Laufwerk (macOS) | Flush the drive's cache on every save (macOS)

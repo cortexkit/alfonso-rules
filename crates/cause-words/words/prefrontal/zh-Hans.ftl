@@ -772,6 +772,7 @@ switch_turn_waits_for_sign_in = 这个 Fonso 的一条回复还没写完，正�
     .help = 请重新登录，或停止那条回复。然后重试。
 switch_turn_waits_for_spending = 这个 Fonso 的一条回复还没写完，正在等待你对支出限额作出决定。
     .help = 请作出决定，或停止那条回复。然后重试。
+task_cost_declined = 你没有批准下一步的开支，因此任务已停止。
 task_goes_on_without_extra_cost = 已达到支出限额，任务正在使用不产生额外费用的模型继续执行。你无需采取任何操作。
 task_waits_for_model = { $waits_for ->
     [missing] 任务正在等待模型。

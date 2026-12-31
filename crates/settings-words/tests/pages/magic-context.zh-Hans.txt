@@ -1,0 +1,484 @@
+caveman_text_compression
+    文本压缩 | Text compression
+
+caveman_text_compression.enabled
+    启用文本压缩 | Enable text compression
+
+caveman_text_compression.min_chars
+    文本最短长度 | Minimum text length
+
+clock_note
+    时间提示的间隔 | Clock note interval
+
+commit_cluster_trigger
+    一组提交后的摘要 | Summaries after commit clusters
+
+commit_cluster_trigger.enabled
+    启用提交后的摘要 | Enable commit cluster summaries
+
+commit_cluster_trigger.min_clusters
+    最少提交组数 | Minimum commit clusters
+
+dreamer
+    后台维护 | Background maintenance
+
+dreamer.enabled
+    启用后台维护 | Enable background maintenance
+
+dreamer.maintenance_default
+    项目的夜间维护 | Nightly maintenance for projects
+    - 所有有聊天的项目 | Every project with chats
+    - 仅已开启的项目 | Only projects switched on
+
+dreamer.max_tokens
+    维护的 token 预算 | Maintenance token budget
+
+dreamer.project_settings
+    项目设置 | Project settings
+
+dreamer.tasks
+    维护任务的定时计划 | Maintenance task schedules
+
+dreamer.tasks.classify-memories
+    记忆分类 | Memory classification
+
+dreamer.tasks.classify-memories.schedule
+    记忆分类的定时计划 | Memory classification schedule
+
+dreamer.tasks.compress-cues
+    记忆线索压缩 | Memory cue compression
+
+dreamer.tasks.compress-cues.schedule
+    记忆线索压缩的定时计划 | Memory cue compression schedule
+
+dreamer.tasks.curate
+    记忆整理 | Memory curation
+
+dreamer.tasks.curate.schedule
+    记忆整理的定时计划 | Memory curation schedule
+
+dreamer.tasks.curate-workspace
+    工作区记忆整理 | Workspace memory curation
+
+dreamer.tasks.curate-workspace.schedule
+    工作区记忆整理的定时计划 | Workspace memory curation schedule
+
+dreamer.tasks.keeper
+    记忆管家 | Memory keeper
+
+dreamer.tasks.keeper.apply
+    记忆管家如何处理更改 | Memory keeper applies changes
+    - 每项更改都先提议 | Propose every change
+    - 非常确定时应用（90 及以上），其余先提议 | Apply when very sure (90 or above), propose the rest
+
+dreamer.tasks.keeper.projects
+    记忆管家的项目 | Memory keeper projects
+
+dreamer.tasks.keeper.schedule
+    记忆管家的定时计划 | Memory keeper schedule
+
+dreamer.tasks.lift-workspace
+    提升为工作区记忆 | Workspace memory promotion
+
+dreamer.tasks.lift-workspace.schedule
+    提升为工作区记忆的定时计划 | Workspace memory promotion schedule
+
+dreamer.tasks.maintain-docs
+    文档维护 | Documentation maintenance
+
+dreamer.tasks.maintain-docs.schedule
+    文档维护的定时计划 | Documentation maintenance schedule
+
+dreamer.tasks.reflect-events
+    重复错误回顾 | Recurring mistake review
+
+dreamer.tasks.reflect-events.schedule
+    重复错误回顾的定时计划 | Recurring mistake review schedule
+
+dreamer.tasks.refresh-primers
+    更新常见问题的答案 | Primer refresh
+
+dreamer.tasks.refresh-primers.schedule
+    定时更新常见问题的答案 | Primer refresh schedule
+
+dreamer.tasks.review-user-memories
+    用户记忆回顾 | User memory review
+
+dreamer.tasks.review-user-memories.schedule
+    用户记忆回顾的定时计划 | User memory review schedule
+
+embedding
+    嵌入 | Embeddings
+
+embedding.api_key
+    嵌入服务的 API 密钥 | Embedding API key
+
+embedding.dimensions
+    嵌入维度 | Embedding dimensions
+
+embedding.document_prefix
+    文档前缀 | Document prefix
+
+embedding.endpoint
+    嵌入端点 | Embedding endpoint
+
+embedding.input_type
+    文档的输入类型 | Document input type
+
+embedding.max_input_tokens
+    输入 token 上限 | Maximum input tokens
+
+embedding.model
+    嵌入模型 | Embedding model
+
+embedding.module
+    嵌入模块 | Embedding module
+
+embedding.provider
+    嵌入提供商 | Embedding provider
+    - 本地 AI 引擎 | Local AI Engine
+    - 兼容 OpenAI 的服务 | OpenAI-compatible service
+    - 关闭 | Off
+
+embedding.query_input_type
+    查询的输入类型 | Query input type
+
+embedding.query_instruction
+    查询指令 | Query instruction
+
+embedding.truncate
+    截断方式 | Truncation mode
+
+execute_threshold_percentage
+    缩减上下文的阈值 | Execute threshold
+
+execute_threshold_tokens
+    缩减上下文的阈值（token） | Execute threshold in tokens
+
+history_budget_percentage
+    历史记录预算 | History budget
+
+keep_reasoning_tokens
+    保留的推理 token | Kept reasoning tokens
+
+keep_subagents
+    保留生成摘要的会话 | Keep summary sessions
+
+language
+    摘要语言 | Summary language
+    - 英语 | English
+    - 阿拉伯语（العربية） | Arabic (العربية)
+    - 孟加拉语（বাংলা） | Bangla (বাংলা)
+    - 中文 | Chinese (中文)
+    - 捷克语（Čeština） | Czech (Čeština)
+    - 丹麦语（dansk） | Danish (dansk)
+    - 荷兰语（Nederlands） | Dutch (Nederlands)
+    - 芬兰语（suomi） | Finnish (suomi)
+    - 法语（français） | French (français)
+    - 德语（Deutsch） | German (Deutsch)
+    - 希腊语（Ελληνικά） | Greek (Ελληνικά)
+    - 希伯来语（עברית） | Hebrew (עברית)
+    - 印地语（हिन्दी） | Hindi (हिन्दी)
+    - 匈牙利语（magyar） | Hungarian (magyar)
+    - 印度尼西亚语（Indonesia） | Indonesian (Indonesia)
+    - 意大利语（Italiano） | Italian (Italiano)
+    - 日语（日本語） | Japanese (日本語)
+    - 韩语（한국어） | Korean (한국어)
+    - 马来语（Melayu） | Malay (Melayu)
+    - 挪威语（norsk） | Norwegian (norsk)
+    - 波斯语（فارسی） | Persian (فارسی)
+    - 波兰语（polski） | Polish (polski)
+    - 葡萄牙语（Português） | Portuguese (Português)
+    - 罗马尼亚语（română） | Romanian (română)
+    - 俄语（Русский） | Russian (Русский)
+    - 西班牙语（Español） | Spanish (Español)
+    - 瑞典语（Svenska） | Swedish (Svenska)
+    - 泰语（ไทย） | Thai (ไทย)
+    - 土耳其语（Türkçe） | Turkish (Türkçe)
+    - 乌克兰语（Українська） | Ukrainian (Українська)
+    - 乌尔都语（اردو） | Urdu (اردو)
+    - 越南语（Tiếng Việt） | Vietnamese (Tiếng Việt)
+    - 阿布哈西亚语 | Abkhazian
+    - 阿法尔语 | Afar
+    - 南非荷兰语 | Afrikaans
+    - 阿肯语 | Akan
+    - 阿尔巴尼亚语（shqip） | Albanian (shqip)
+    - 阿姆哈拉语（አማርኛ） | Amharic (አማርኛ)
+    - 阿拉贡语 | Aragonese
+    - 亚美尼亚语（հայերեն） | Armenian (հայերեն)
+    - 阿萨姆语（অসমীয়া） | Assamese (অসমীয়া)
+    - 阿瓦尔语 | Avaric
+    - 阿维斯塔语 | Avestan
+    - 艾马拉语 | Aymara
+    - 阿塞拜疆语（azərbaycan） | Azerbaijani (azərbaycan)
+    - 班巴拉语（bamanakan） | Bambara (bamanakan)
+    - 巴什基尔语（башҡорт） | Bashkir (башҡорт)
+    - 巴斯克语（euskara） | Basque (euskara)
+    - 白俄罗斯语（беларуская） | Belarusian (беларуская)
+    - 博杰普尔语 | Bhojpuri
+    - 比斯拉马语 | Bislama
+    - 波斯尼亚语（bosanski） | Bosnian (bosanski)
+    - 布列塔尼语（brezhoneg） | Breton (brezhoneg)
+    - 保加利亚语（български） | Bulgarian (български)
+    - 缅甸语（မြန်မာ） | Burmese (မြန်မာ)
+    - 加泰罗尼亚语（català） | Catalan (català)
+    - 查莫罗语 | Chamorro
+    - 车臣语（нохчийн） | Chechen (нохчийн)
+    - 教会斯拉夫语 | Church Slavic
+    - 楚瓦什语（чӑваш чӗлхи） | Chuvash (чӑваш чӗлхи)
+    - 康沃尔语（kernewek） | Cornish (kernewek)
+    - 科西嘉语 | Corsican
+    - 克里语 | Cree
+    - 克罗地亚语（Hrvatski） | Croatian (Hrvatski)
+    - 迪维希语 | Divehi
+    - 宗卡语（རྫོང་ཁ） | Dzongkha (རྫོང་ཁ)
+    - 世界语 | Esperanto
+    - 爱沙尼亚语（eesti） | Estonian (eesti)
+    - 埃维语（eʋegbe） | Ewe (eʋegbe)
+    - 法罗语（føroyskt） | Faroese (føroyskt)
+    - 斐济语 | Fijian
+    - 富拉语（Pulaar） | Fula (Pulaar)
+    - 加利西亚语（galego） | Galician (galego)
+    - 卢干达语（Luganda） | Ganda (Luganda)
+    - 格鲁吉亚语（ქართული） | Georgian (ქართული)
+    - 瓜拉尼语 | Guarani
+    - 古吉拉特语（ગુજરાતી） | Gujarati (ગુજરાતી)
+    - 海地克里奥尔语 | Haitian Creole
+    - 豪萨语 | Hausa
+    - 希伯来语（עברית），旧代码 iw | Hebrew (עברית), old code iw
+    - 赫雷罗语 | Herero
+    - 希里莫图语 | Hiri Motu
+    - 冰岛语（íslenska） | Icelandic (íslenska)
+    - 伊多语 | Ido
+    - 伊博语 | Igbo
+    - 印度尼西亚语（Indonesia），旧代码 in | Indonesian (Indonesia), old code in
+    - 国际语（interlingua） | Interlingua (interlingua)
+    - 西方国际语 | Interlingue
+    - 因纽特语 | Inuktitut
+    - 伊努皮克语 | Inupiaq
+    - 爱尔兰语（Gaeilge） | Irish (Gaeilge)
+    - 爪哇语（Jawa） | Javanese (Jawa)
+    - 爪哇语（Jawa），旧代码 jw | Javanese (Jawa), old code jw
+    - 格陵兰语（kalaallisut） | Kalaallisut (kalaallisut)
+    - 卡纳达语（ಕನ್ನಡ） | Kannada (ಕನ್ನಡ)
+    - 卡努里语 | Kanuri
+    - 克什米尔语（کٲشُر） | Kashmiri (کٲشُر)
+    - 哈萨克语（қазақ тілі） | Kazakh (қазақ тілі)
+    - 高棉语（ខ្មែរ） | Khmer (ខ្មែរ)
+    - 吉库尤语（Gikuyu） | Kikuyu (Gikuyu)
+    - 卢旺达语（Ikinyarwanda） | Kinyarwanda (Ikinyarwanda)
+    - 科米语 | Komi
+    - 刚果语 | Kongo
+    - 宽亚玛语 | Kuanyama
+    - 库尔德语（kurdî (kurmancî)） | Kurdish (kurdî (kurmancî))
+    - 吉尔吉斯语（кыргызча） | Kyrgyz (кыргызча)
+    - 老挝语（ລາວ） | Lao (ລາວ)
+    - 拉丁语 | Latin
+    - 拉脱维亚语（latviešu） | Latvian (latviešu)
+    - 林堡语 | Limburgish
+    - 林加拉语（lingála） | Lingala (lingála)
+    - 立陶宛语（lietuvių） | Lithuanian (lietuvių)
+    - 鲁巴加丹加语（Tshiluba） | Luba-Katanga (Tshiluba)
+    - 卢森堡语（Lëtzebuergesch） | Luxembourgish (Lëtzebuergesch)
+    - 马其顿语（македонски） | Macedonian (македонски)
+    - 马拉加斯语 | Malagasy
+    - 马拉雅拉姆语（മലയാളം） | Malayalam (മലയാളം)
+    - 马耳他语（Malti） | Maltese (Malti)
+    - 马恩语（Gaelg） | Manx (Gaelg)
+    - 马拉地语（मराठी） | Marathi (मराठी)
+    - 马绍尔语 | Marshallese
+    - 蒙古语（монгол） | Mongolian (монгол)
+    - 毛利语 | Māori
+    - 瑙鲁语 | Nauru
+    - 纳瓦霍语 | Navajo
+    - 恩东加语 | Ndonga
+    - 尼泊尔语（नेपाली） | Nepali (नेपाली)
+    - 北恩德贝勒语（isiNdebele） | North Ndebele (isiNdebele)
+    - 北方萨米语（davvisámegiella） | Northern Sami (davvisámegiella)
+    - 书面挪威语（norsk bokmål） | Norwegian Bokmål (norsk bokmål)
+    - 新挪威语（norsk nynorsk） | Norwegian Nynorsk (norsk nynorsk)
+    - 齐切瓦语 | Nyanja
+    - 奥克语（occitan） | Occitan (occitan)
+    - 奥里亚语（ଓଡ଼ିଆ） | Odia (ଓଡ଼ିଆ)
+    - 奥吉布瓦语 | Ojibwa
+    - 奥罗莫语（Oromoo） | Oromo (Oromoo)
+    - 奥塞梯语（ирон） | Ossetic (ирон)
+    - 巴利语 | Pali
+    - 普什图语（پښتو） | Pashto (پښتو)
+    - 旁遮普语（ਪੰਜਾਬੀ） | Punjabi (ਪੰਜਾਬੀ)
+    - 克丘亚语（Runasimi） | Quechua (Runasimi)
+    - 罗马尼亚语（română），旧代码 mo | Romanian (română), old code mo
+    - 罗曼什语（rumantsch） | Romansh (rumantsch)
+    - 隆迪语（Ikirundi） | Rundi (Ikirundi)
+    - 萨摩亚语 | Samoan
+    - 桑戈语（Sängö） | Sango (Sängö)
+    - 梵语（संस्कृत भाषा） | Sanskrit (संस्कृत भाषा)
+    - 萨丁语（sardu） | Sardinian (sardu)
+    - 苏格兰盖尔语（Gàidhlig） | Scottish Gaelic (Gàidhlig)
+    - 塞尔维亚语（српски） | Serbian (српски)
+    - 塞尔维亚-克罗地亚语 | Serbo-Croatian
+    - 绍纳语（chiShona） | Shona (chiShona)
+    - 凉山彝语（ꆈꌠꉙ） | Sichuan Yi (ꆈꌠꉙ)
+    - 信德语（سنڌي） | Sindhi (سنڌي)
+    - 僧伽罗语（සිංහල） | Sinhala (සිංහල)
+    - 斯洛伐克语（Slovenčina） | Slovak (Slovenčina)
+    - 斯洛文尼亚语（slovenščina） | Slovenian (slovenščina)
+    - 索马里语（Soomaali） | Somali (Soomaali)
+    - 南恩德贝勒语 | South Ndebele
+    - 南索托语（Sesotho） | Southern Sotho (Sesotho)
+    - 巽他语（Basa Sunda） | Sundanese (Basa Sunda)
+    - 斯瓦希里语（Kiswahili） | Swahili (Kiswahili)
+    - 斯瓦蒂语 | Swati
+    - 他加禄语 | Tagalog
+    - 塔希提语 | Tahitian
+    - 塔吉克语（тоҷикӣ） | Tajik (тоҷикӣ)
+    - 泰米尔语（தமிழ்） | Tamil (தமிழ்)
+    - 鞑靼语（татар） | Tatar (татар)
+    - 泰卢固语（తెలుగు） | Telugu (తెలుగు)
+    - 藏语（བོད་སྐད་） | Tibetan (བོད་སྐད་)
+    - 提格利尼亚语（ትግርኛ） | Tigrinya (ትግርኛ)
+    - 汤加语（lea fakatonga） | Tongan (lea fakatonga)
+    - 聪加语 | Tsonga
+    - 茨瓦纳语（Setswana） | Tswana (Setswana)
+    - 土库曼语（Türkmen dili） | Turkmen (Türkmen dili)
+    - 契维语 | Twi
+    - 维吾尔语（ئۇيغۇرچە） | Uyghur (ئۇيغۇرچە)
+    - 乌兹别克语（oʻzbek） | Uzbek (o‘zbek)
+    - 文达语 | Venda
+    - 沃拉普克语 | Volapük
+    - 瓦隆语 | Walloon
+    - 威尔士语（Cymraeg） | Welsh (Cymraeg)
+    - 西弗里西亚语（Frysk） | Western Frisian (Frysk)
+    - 沃洛夫语 | Wolof
+    - 科萨语（IsiXhosa） | Xhosa (IsiXhosa)
+    - 意第绪语（ייִדיש） | Yiddish (ייִדיש)
+    - 意第绪语（ייִדיש），旧代码 ji | Yiddish (ייִדיש), old code ji
+    - 约鲁巴语（Èdè Yorùbá） | Yoruba (Èdè Yorùbá)
+    - 壮语（Vahcuengh） | Zhuang (Vahcuengh)
+    - 祖鲁语（isiZulu） | Zulu (isiZulu)
+    - 英语，在提示词中注明 | English, stated in the prompt
+
+memory
+    记忆 | Memory
+
+memory.auto_promote
+    从摘要中保存记忆 | Save memories from summaries
+
+memory.auto_search
+    自动记忆搜索 | Automatic memory search
+
+memory.auto_search.enabled
+    启用自动搜索 | Enable automatic search
+
+memory.auto_search.min_prompt_chars
+    消息最短长度 | Minimum prompt length
+
+memory.auto_search.score_threshold
+    搜索分数阈值 | Search score threshold
+
+memory.enabled
+    启用记忆 | Enable memory
+
+memory.git_commit_indexing
+    提交索引 | Commit indexing
+
+memory.git_commit_indexing.enabled
+    启用提交索引 | Enable commit indexing
+
+memory.git_commit_indexing.max_commits
+    索引的提交数上限 | Maximum indexed commits
+
+memory.git_commit_indexing.since_days
+    提交索引的回溯时长 | Commit indexing lookback
+
+memory.injection_budget_tokens
+    加入上下文的记忆预算 | Memory injection budget
+
+mural
+    记忆图像 | Memory mural
+
+mural.enabled
+    启用记忆图像 | Enable memory mural
+
+project_docs
+    项目文档 | Project documents
+
+project_docs.enabled
+    加入项目文档 | Include project documents
+
+prompt_surface
+    提示词预设 | Prompt presets
+
+prompt_surface.default
+    默认提示词预设 | Default prompt preset
+
+prompt_surface.guidance_override_path
+    替换指引的文件 | Guidance override file
+
+prompt_surface.guidance_override_text
+    替换指引的文本 | Guidance override text
+
+prompt_surface.models
+    各模型的提示词预设 | Model prompt presets
+
+prompt_surface.tool_descriptions
+    自定义工具说明 | Tool description overrides
+
+prompt_surface.tool_descriptions.ctx_expand
+    ctx_expand 的说明 | ctx_expand description
+
+prompt_surface.tool_descriptions.ctx_keep
+    ctx_keep 的说明 | ctx_keep description
+
+prompt_surface.tool_descriptions.ctx_memory
+    ctx_memory 的说明 | ctx_memory description
+
+prompt_surface.tool_descriptions.ctx_note
+    ctx_note 的说明 | ctx_note description
+
+prompt_surface.tool_descriptions.ctx_reduce
+    ctx_reduce 的说明 | ctx_reduce description
+
+prompt_surface.tool_descriptions.ctx_search
+    ctx_search 的说明 | ctx_search description
+
+protected_tokens
+    受保护的 token | Protected tokens
+
+protected_tools
+    受保护的工具 | Protected tools
+
+rerank
+    搜索结果重新排序 | Search reranking
+
+rerank.enabled
+    启用搜索结果重新排序 | Enable search reranking
+
+rerank.provider
+    重新排序（旧设置） | Reranking (older setting)
+
+rerank.timeout_ms
+    重新排序时限 | Reranking timeout
+
+rerank.top_n
+    重新排序的候选数量 | Reranking candidate count
+
+rerank_backend
+    重新排序服务 | Reranker backend
+
+rerank_backend.api_key
+    重新排序的 API 密钥 | Reranker API key
+
+rerank_backend.endpoint
+    重新排序的端点 | Reranker endpoint
+
+rerank_backend.model
+    重新排序模型 | Reranker model
+
+rerank_backend.module
+    重新排序模块 | Reranker module
+
+rerank_backend.provider
+    重新排序提供商 | Reranker provider
+    - 本地 AI 引擎 | Local AI Engine
+    - 远程服务 | Remote service

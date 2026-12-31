@@ -192,6 +192,10 @@ mail_text_left = Bir e-postanın metni, Mail uygulamasında “Alfonso temporary
         [unnamed] O bilgisayarda Mail uygulamasını açın. Alfonso ardından imzayı kaldırır.
        *[other] { $computer } bilgisayarında Mail uygulamasını açın. Alfonso ardından imzayı kaldırır.
     }
+mail_limits_damaged = { -browser-and-computer-use }, Apple Mail erişiminin sınırlarını okuyamıyor. Fonsolar Apple Mail yeteneklerini kullanamıyor.
+    .help = cortexkit.io/support adresinden yardım isteyin.
+mail_limits_newer = Apple Mail erişiminin sınırlarını daha yeni bir sürüm kaydetmiş.
+    .help = { -browser-and-computer-use } bölümünü güncelleyin.
 service_too_old = { -cortexkit }, { -browser-and-computer-use } için çok eski, bu yüzden bazı şeyler çalışmıyor.
     .help = { -cortexkit } yazılımını güncelleyin.
 settings_refused = { -browser-and-computer-use } kendi ayarlarını kullanamıyor, bu yüzden Fonsolarınızın istediği her şeyi reddediyor.
@@ -312,7 +316,8 @@ store_setup_needed = { $store ->
         [contacts] { -browser-and-computer-use } için kişilerinizi okuma izni henüz verilmedi.
         [mail] { -browser-and-computer-use } için e-postalarınızı okuma izni henüz verilmedi.
         [messages] { -browser-and-computer-use } için “Mesajlar” uygulamasındaki sohbetlerinizi okuma izni henüz verilmedi.
-        [reminders] { -browser-and-computer-use } için hatırlatmalarınızı okuma izni henüz verilmedi.
+        [notes] { -browser-and-computer-use } için “Notlar” uygulamasındaki notlarınızı okuma izni henüz verilmedi.
+        [reminders] { -browser-and-computer-use } için anımsatıcılarınızı okuma izni henüz verilmedi.
        *[other] { -browser-and-computer-use } için bu verileri okuma izni henüz verilmedi.
     }
     .help = { $computer ->
@@ -325,7 +330,8 @@ store_setup_declined = { $store ->
         [contacts] { -browser-and-computer-use } bölümünün kişilerinizi okumasına izin verilmedi.
         [mail] { -browser-and-computer-use } bölümünün e-postalarınızı okumasına izin verilmedi.
         [messages] { -browser-and-computer-use } bölümünün “Mesajlar” uygulamasındaki sohbetlerinizi okumasına izin verilmedi.
-        [reminders] { -browser-and-computer-use } bölümünün hatırlatmalarınızı okumasına izin verilmedi.
+        [notes] { -browser-and-computer-use } bölümünün “Notlar” uygulamasındaki notlarınızı okumasına izin verilmedi.
+        [reminders] { -browser-and-computer-use } bölümünün anımsatıcılarınızı okumasına izin verilmedi.
        *[other] { -browser-and-computer-use } bölümünün bu verileri okumasına izin verilmedi.
     }
     .help = { $computer ->
@@ -338,7 +344,8 @@ store_slow = { $store ->
         [contacts] Kişilerinizi okumak çok uzun sürdü.
         [mail] E-postalarınızı okumak çok uzun sürdü.
         [messages] “Mesajlar” uygulamasındaki sohbetlerinizi okumak çok uzun sürdü.
-        [reminders] Hatırlatmalarınızı okumak çok uzun sürdü.
+        [notes] “Notlar” uygulamasındaki notlarınızı okumak çok uzun sürdü.
+        [reminders] Anımsatıcılarınızı okumak çok uzun sürdü.
        *[other] Bu verileri okumak çok uzun sürdü.
     }
     .help = Biraz sonra yeniden deneyin.
@@ -348,7 +355,8 @@ store_unsupported = { $computer ->
             [contacts] Kişileriniz bu bilgisayarın sistemiyle okunamıyor.
             [mail] E-postalarınız bu bilgisayarın sistemiyle okunamıyor.
             [messages] “Mesajlar” uygulamasındaki sohbetleriniz bu bilgisayarın sistemiyle okunamıyor.
-            [reminders] Hatırlatmalarınız bu bilgisayarın sistemiyle okunamıyor.
+            [notes] “Notlar” uygulamasındaki notlarınız bu bilgisayarın sistemiyle okunamıyor.
+            [reminders] Anımsatıcılarınız bu bilgisayarın sistemiyle okunamıyor.
            *[other] Bu veriler bu bilgisayarın sistemiyle okunamıyor.
         }
         [unnamed] { $store ->
@@ -356,7 +364,8 @@ store_unsupported = { $computer ->
             [contacts] Kişileriniz o bilgisayarın sistemiyle okunamıyor.
             [mail] E-postalarınız o bilgisayarın sistemiyle okunamıyor.
             [messages] “Mesajlar” uygulamasındaki sohbetleriniz o bilgisayarın sistemiyle okunamıyor.
-            [reminders] Hatırlatmalarınız o bilgisayarın sistemiyle okunamıyor.
+            [notes] “Notlar” uygulamasındaki notlarınız o bilgisayarın sistemiyle okunamıyor.
+            [reminders] Anımsatıcılarınız o bilgisayarın sistemiyle okunamıyor.
            *[other] Bu veriler o bilgisayarın sistemiyle okunamıyor.
         }
        *[other] { $store ->
@@ -364,7 +373,8 @@ store_unsupported = { $computer ->
             [contacts] Kişileriniz { $computer } bilgisayarının sistemiyle okunamıyor.
             [mail] E-postalarınız { $computer } bilgisayarının sistemiyle okunamıyor.
             [messages] “Mesajlar” uygulamasındaki sohbetleriniz { $computer } bilgisayarının sistemiyle okunamıyor.
-            [reminders] Hatırlatmalarınız { $computer } bilgisayarının sistemiyle okunamıyor.
+            [notes] “Notlar” uygulamasındaki notlarınız { $computer } bilgisayarının sistemiyle okunamıyor.
+            [reminders] Anımsatıcılarınız { $computer } bilgisayarının sistemiyle okunamıyor.
            *[other] Bu veriler { $computer } bilgisayarının sistemiyle okunamıyor.
         }
     }
@@ -374,7 +384,8 @@ store_format_unknown = { $store ->
         [contacts] Kişileriniz okunamıyor, çünkü bu { -browser-and-computer-use } sürümü kişilerinizin nasıl kaydedildiğini bilmiyor.
         [mail] E-postalarınız okunamıyor, çünkü bu { -browser-and-computer-use } sürümü e-postalarınızın nasıl kaydedildiğini bilmiyor.
         [messages] “Mesajlar” uygulamasındaki sohbetleriniz okunamıyor, çünkü bu { -browser-and-computer-use } sürümü bu sohbetlerin nasıl kaydedildiğini bilmiyor.
-        [reminders] Hatırlatmalarınız okunamıyor, çünkü bu { -browser-and-computer-use } sürümü hatırlatmalarınızın nasıl kaydedildiğini bilmiyor.
+        [notes] “Notlar” uygulamasındaki notlarınız okunamıyor, çünkü bu { -browser-and-computer-use } sürümü bu notların nasıl kaydedildiğini bilmiyor.
+        [reminders] Anımsatıcılarınız okunamıyor, çünkü bu { -browser-and-computer-use } sürümü anımsatıcılarınızın nasıl kaydedildiğini bilmiyor.
        *[other] Bu veriler okunamıyor, çünkü bu { -browser-and-computer-use } sürümü bunların nasıl kaydedildiğini bilmiyor.
     }
     .help = { -browser-and-computer-use } bölümünü güncelleyin.
@@ -383,7 +394,8 @@ store_failed = { $store ->
         [contacts] Kişileriniz şu anda okunamıyor.
         [mail] E-postalarınız şu anda okunamıyor.
         [messages] “Mesajlar” uygulamasındaki sohbetleriniz şu anda okunamıyor.
-        [reminders] Hatırlatmalarınız şu anda okunamıyor.
+        [notes] “Notlar” uygulamasındaki notlarınız şu anda okunamıyor.
+        [reminders] Anımsatıcılarınız şu anda okunamıyor.
        *[other] Bu veriler şu anda okunamıyor.
     }
     .help = Biraz sonra yeniden deneyin. Sorun sürerse bu verilerin bulunduğu uygulamanın çalışıp çalışmadığına bakın.
@@ -392,7 +404,8 @@ reader_unverified = { $store ->
         [contacts] Kişileriniz okunamıyor, çünkü { -browser-and-computer-use } bölümünün bir parçası bu sürüme ait değil.
         [mail] E-postalarınız okunamıyor, çünkü { -browser-and-computer-use } bölümünün bir parçası bu sürüme ait değil.
         [messages] “Mesajlar” uygulamasındaki sohbetleriniz okunamıyor, çünkü { -browser-and-computer-use } bölümünün bir parçası bu sürüme ait değil.
-        [reminders] Hatırlatmalarınız okunamıyor, çünkü { -browser-and-computer-use } bölümünün bir parçası bu sürüme ait değil.
+        [notes] “Notlar” uygulamasındaki notlarınız okunamıyor, çünkü { -browser-and-computer-use } bölümünün bir parçası bu sürüme ait değil.
+        [reminders] Anımsatıcılarınız okunamıyor, çünkü { -browser-and-computer-use } bölümünün bir parçası bu sürüme ait değil.
        *[other] Bu veriler okunamıyor, çünkü { -browser-and-computer-use } bölümünün bir parçası bu sürüme ait değil.
     }
     .help = { -browser-and-computer-use } bölümünü güncelleyin veya yeniden yükleyin.
@@ -510,9 +523,9 @@ fonso_browser_moved = { $computer ->
     }
     .help = Fonsolarınızdan birine tarayıcısını kullanmasını söyleyin. Ardından gelen onay kartında klasörün doğru olduğunu belirtebilirsiniz.
 calendar_reader_missing = { $computer ->
-        [here] Bu bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
-        [unnamed] O bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
-       *[other] { $computer } bilgisayarında { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+        [here] Bu bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, anımsatıcılarınızı ve kişilerinizi okuyamıyor.
+        [unnamed] O bilgisayarda { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, anımsatıcılarınızı ve kişilerinizi okuyamıyor.
+       *[other] { $computer } bilgisayarında { -browser-and-computer-use } bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, anımsatıcılarınızı ve kişilerinizi okuyamıyor.
     }
     .help = { -browser-and-computer-use } kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
 mail_reader_missing = { $computer ->
@@ -562,6 +575,42 @@ fonso_chrome_not_checked = { $computer ->
     .help = Sorun sürerse { -browser-and-computer-use } bölümünü yeniden başlatın.
 
 a_browser_on_this_computer = Bu bilgisayardaki bir tarayıcı.
+ability_all_chats = { $ability }: Tüm sohbetler
+ability_with_count = { $ability }: { $noun ->
+    [noun_app] { $count } uygulama
+    [noun_calendar] { $count } takvim
+    [noun_chat] { $count } sohbet
+    [noun_command] { $count } komut
+    [noun_contact_group] { $count } kişi listesi
+    [noun_mail_command] { $count } e-posta komutu
+    [noun_mailbox] { $count } posta kutusu
+    [noun_note_folder] { $count } not klasörü
+    [noun_reminder_list] { $count } anımsatıcı listesi
+   *[noun_site] { $count } web sitesi
+ }
+ability_with_two_counts = { $ability }: { $noun ->
+    [noun_app] { $count } uygulama
+    [noun_calendar] { $count } takvim
+    [noun_chat] { $count } sohbet
+    [noun_command] { $count } komut
+    [noun_contact_group] { $count } kişi listesi
+    [noun_mail_command] { $count } e-posta komutu
+    [noun_mailbox] { $count } posta kutusu
+    [noun_note_folder] { $count } not klasörü
+    [noun_reminder_list] { $count } anımsatıcı listesi
+   *[noun_site] { $count } web sitesi
+ } ve { $second_noun ->
+    [noun_app] { $second_count } uygulama
+    [noun_calendar] { $second_count } takvim
+    [noun_chat] { $second_count } sohbet
+    [noun_command] { $second_count } komut
+    [noun_contact_group] { $second_count } kişi listesi
+    [noun_mail_command] { $second_count } e-posta komutu
+    [noun_mailbox] { $second_count } posta kutusu
+    [noun_note_folder] { $second_count } not klasörü
+    [noun_reminder_list] { $second_count } anımsatıcı listesi
+   *[noun_site] { $second_count } web sitesi
+ }
 access_on_listed_sites = { $access ->
     [browse] Bu kartta adı geçen web sitelerinde: “Gezinmek”
     [edit] Bu kartta adı geçen web sitelerinde: “Düzenlemek”
@@ -590,6 +639,8 @@ account_without_junk = { $account ->
        *[other] { $account } ({ $address }) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
     }
  }
+added_as_a_list_item = Liste öğesi olarak eklenir.
+added_as_an_unticked_item = İşaretlenmemiş öğe olarak eklenir.
 all_chats = Tüm sohbetler
 all_public_websites_in_browser = { $browser ->
     [own] Herkese açık tüm web siteleri, Fonsonun kendi tarayıcısında.
@@ -622,12 +673,39 @@ allow_mouse_in_app = { $app ->
 allow_on_listed_sites_for_a_while = Aşağıda yazan web sitelerinde en fazla { $time } boyunca izin ver
 allow_on_public_sites_for_a_while = Herkese açık tüm web sitelerinde en fazla { $time } boyunca izin ver
 allow_on_sites_for_a_while = En fazla { $time } boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): { $sites }
+allow_once = Bir kez izin ver
 allow_this_call_once = Bir kez izin ver, yalnızca bu tek işlem için
 allow_this_takeover_once = Fare ve klavye kullanımına yalnızca bu işlem için bir kez izin ver
 allow_until_app_closes = Uygulama kapanana kadar izin ver
 always_allow_app = { $app ->
     [missing] Her zaman izin ver: adı okunamayan bir uygulama
    *[other] Her zaman izin ver: { $app }
+ }
+always_allow_change = { $change ->
+    [reminders_complete] Bu listedeki anımsatıcıları tamamlandı olarak işaretlemeye her zaman izin ver
+    [reminders_reopen] Bu listedeki anımsatıcıları tamamlanmadı olarak işaretlemeye her zaman izin ver
+    [reminders_create] Bu listeye anımsatıcı eklemeye her zaman izin ver
+    [reminders_edit] Bu listedeki anımsatıcıları düzenlemeye her zaman izin ver
+    [events_create] Bu takvimde etkinlik oluşturmaya her zaman izin ver
+    [events_edit] Bu takvimdeki etkinlikleri düzenlemeye her zaman izin ver
+    [contacts_create] Bu kartta belirtilen hesapta veya kişi listesinde kişi eklemeye her zaman izin ver
+    [contacts_edit] Bu kartta belirtilen hesapta veya kişi listesinde kişi bilgilerini düzenlemeye her zaman izin ver
+    [notes_create] Bu klasörde not oluşturmaya her zaman izin ver
+    [notes_append] Bu klasördeki notlara metin eklemeye her zaman izin ver
+   *[notes_edit] Bu klasördeki notlarda metni yenisiyle değiştirmeye her zaman izin ver
+ }
+always_allow_change_note = { $change ->
+    [reminders_complete] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlandı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [reminders_reopen] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlanmadı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [reminders_create] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listeye anımsatıcı ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [reminders_edit] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [events_create] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimde etkinlik oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [events_edit] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimdeki etkinlikleri düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [contacts_create] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu kartta belirtilen hesapta veya kişi listesinde kişi ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [contacts_edit] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu kartta belirtilen hesapta veya kişi listesinde kişi bilgilerini düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [notes_create] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasörde not oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    [notes_append] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlara metin ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+   *[notes_edit] “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlarda metni yenisiyle değiştirebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
  }
 always_allow_computer = Terminaller hariç bilgisayarın tamamına her zaman izin ver
 always_allow_emails_to = { $where ->
@@ -723,6 +801,23 @@ ask_for_website_access = { $browser ->
        *[edit] Bu kartta adı geçen web sitelerinde oturum açma ve ödeme formları dahil “Tam site erişimi” ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimi verilsin mi?
      }
  }
+ask_to_change_item = { $change ->
+    [reminders_complete] Bu anımsatıcı tamamlandı olarak işaretlensin mi?
+    [reminders_reopen] Bu anımsatıcı tamamlanmadı olarak işaretlensin mi?
+    [reminders_create] Bu anımsatıcı eklensin mi?
+    [reminders_edit] Bu anımsatıcı düzenlensin mi?
+    [events_create] Bu etkinlik oluşturulsun mu?
+    [events_edit] Bu etkinlik düzenlensin mi?
+    [contacts_create] Bu kişi eklensin mi?
+    [contacts_edit] Bu kişinin bilgileri düzenlensin mi?
+    [notes_create] Bu not oluşturulsun mu?
+    [notes_append] Bu metin nota eklensin mi?
+    [notes_edit] Nottaki bu metin yenisiyle değiştirilsin mi?
+    [reminders_delete] Bu anımsatıcı silinsin mi?
+    [events_delete] Bu etkinlik silinsin mi?
+    [contacts_delete] Bu kişi silinsin mi?
+   *[notes_delete] Bu not silinsin mi?
+ }
 ask_to_clear_the_record = Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
 ask_to_copy_login = { $site } için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
 ask_to_save_login = { $site } için giriş bilginiz { -credential-vault } bölümüne kaydedilsin mi?
@@ -764,13 +859,96 @@ browser_state = { $state ->
 calendars_it_may_read = Okunabilecek takvimler
 can_read = Okuyabilir.
 can_read_and_act = Okuyabilir, düğmelere basabilir, alanları doldurabilir ve yazı yazabilir.
+change = Değişiklik
+change_cannot_be_undone = { $item ->
+    [reminder] Anımsatıcıda burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+    [event] Etkinlikte burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+    [contact] Kişinin burada gösterilmeyen bilgileri olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+   *[note] Notta burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+ }
+change_item = { $change ->
+    [reminders_complete] Bir anımsatıcıyı tamamlandı olarak işaretlemek
+    [reminders_reopen] Bir anımsatıcıyı tamamlanmadı olarak işaretlemek
+    [reminders_create] Anımsatıcı eklemek
+    [reminders_edit] Bir anımsatıcıyı düzenlemek
+    [events_create] Etkinlik oluşturmak
+    [events_edit] Bir etkinliği düzenlemek
+    [contacts_create] Kişi eklemek
+    [contacts_edit] Bir kişinin bilgilerini düzenlemek
+    [notes_create] Not oluşturmak
+    [notes_append] Bir nota metin eklemek
+    [notes_edit] Bir nottaki metni yenisiyle değiştirmek
+    [reminders_delete] Bir anımsatıcıyı silmek
+    [events_delete] Bir etkinliği silmek
+    [contacts_delete] Bir kişiyi silmek
+   *[notes_delete] Bir notu silmek
+ }
+change_permission = { $change ->
+    [reminders_complete] Anımsatıcıları tamamlandı olarak işaretlemek
+    [reminders_reopen] Anımsatıcıları tamamlanmadı olarak işaretlemek
+    [reminders_create] Anımsatıcı eklemek
+    [reminders_edit] Anımsatıcıları düzenlemek
+    [events_create] Etkinlik oluşturmak
+    [events_edit] Etkinlikleri düzenlemek
+    [contacts_create] Kişi eklemek
+    [contacts_edit] Kişi bilgilerini düzenlemek
+    [notes_create] Not oluşturmak
+    [notes_append] Notlara metin eklemek
+    [notes_edit] Notlarda metni yenisiyle değiştirmek
+    [reminders_delete] Anımsatıcıları silmek
+    [events_delete] Etkinlikleri silmek
+   *[contacts_delete] Kişileri silmek
+ }
+change_permission_place = { $kind ->
+    [list] { $place ->
+        [missing] { $account ->
+            [missing] Adsız liste
+           *[other] Adsız liste ({ $account })
+        }
+       *[other] { $account ->
+            [missing] “{ $place }” listesi
+           *[other] “{ $place }” listesi ({ $account })
+        }
+    }
+    [calendar] { $place ->
+        [missing] { $account ->
+            [missing] Adsız takvim
+           *[other] Adsız takvim ({ $account })
+        }
+       *[other] { $account ->
+            [missing] “{ $place }” takvimi
+           *[other] “{ $place }” takvimi ({ $account })
+        }
+    }
+    [contacts] { $place ->
+        [missing] { $account ->
+            [missing] Adsız bir hesap veya listedeki kişiler
+           *[other] Adsız bir hesap veya listedeki kişiler ({ $account })
+        }
+       *[other] { $account ->
+            [missing] “{ $place }” içindeki kişiler
+           *[other] “{ $place }” içindeki kişiler ({ $account })
+        }
+    }
+   *[folder] { $place ->
+        [missing] { $account ->
+            [missing] Adsız klasör
+           *[other] Adsız klasör ({ $account })
+        }
+       *[other] { $account ->
+            [missing] “{ $place }” klasörü
+           *[other] “{ $place }” klasörü ({ $account })
+        }
+    }
+ }
 chats_it_may_read = Okunabilecek sohbetler
 checked = Denetim sonucu
 checks_run_again = Bunların hepsi bir kez daha denetlenir.
 choose_people_in_abilities = Bunun yerine belirli kişileri seçmek için “{ $ability }” yeteneğini “Yetenekler” sayfasında açın.
 clear_it = Unut
 commands = Komutlar
-contact_groups_it_may_read = Okunabilecek kişi grupları
+contact_groups_it_may_read = Okunabilecek kişi listeleri
+contact_leaves_every_group = Kişi, kayıtlı olduğu hesaptan ve bulunduğu tüm kişi listelerinden silinir. Silme işlemi yalnızca bu kartta belirtilen hesapla veya listeyle sınırlı değildir.
 copy_a_login = Giriş bilgisi kopyalamak
 copy_login_from = Giriş bilgimi kopyala: { $browser }
 covers = Kapsam
@@ -799,6 +977,7 @@ in_a_new_empty_window = { $system ->
    *[any] Oturumu yeni ve boş bir tarayıcı penceresinde açarsınız. Kendi tarayıcınıza dokunulmaz.
  }
 in_your_login_store = Bu bilgisayardaki { -credential-vault } içinde.
+invitees_may_be_notified = Davetlilere bildirim gönderilebilir.
 keep_it_locked = Kilitli kalsın
 keeps_profiles = { $count ->
     [1] 1 tarayıcı profili korunur.
@@ -812,6 +991,7 @@ location = Yeni konum
 mail_adds_it_below = Mail bunu yanıtın altına ekler.
 mail_it_may_read = Okunabilecek e-postalar
 mailboxes_it_may_read = Okunabilecek posta kutuları
+map_place_removed = Etkinliğin konumu haritada da işaretli. Bu değişiklik haritadaki işareti kaldırır. Konum için yazılmış bir metin varsa o kalır.
 may_sign_you_out_elsewhere = Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
 may_submit_forms = Fonso şu formları gönderebilir: { WORDS($forms, -cerebellum-forms) }.
 mouse_by_identifier = Farenizi { $app } uygulamasında kullanmak
@@ -828,22 +1008,32 @@ named_access_covers = { $access ->
     [edit] Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
    *[full] Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
  }
+no_alert_for_due_time = Bu anımsatıcı için belirlenen saatte uyarı almazsınız.
 no_cookie_is_read = Fonso daha sonra bu siteyi sizin kimliğinizle kullanabilir. Hiçbir Fonso veya yardımcı ajan çerezlerin kendisini okumaz.
 not_audited = CortexKit tarafından incelenmedi.
 note = Not
+note_folders_it_may_read = Okunabilecek not klasörleri
+notes_keeps_recently_deleted = “Notlar” uygulaması notu en fazla 30 gün “Son Silinenler” klasöründe tutar.
+nothing_would_be_different = { $item ->
+    [reminder] Bu anımsatıcıda hiçbir şey değişmez.
+    [event] Bu etkinlikte hiçbir şey değişmez.
+   *[contact] Bu kişinin bilgilerinde hiçbir şey değişmez.
+ }
 noun_app = uygulama
 noun_calendar = takvim
 noun_chat = sohbet
 noun_command = komut
-noun_contact_group = kişi grubu
+noun_contact_group = kişi listesi
 noun_mail_command = komut
 noun_mailbox = posta kutusu
-noun_reminder_list = hatırlatma listesi
+noun_note_folder = not klasörü
+noun_reminder_list = anımsatıcı listesi
 noun_site = web sitesi
 number_of_profiles = { $count }
 only_fonso_profiles = Yalnızca Fonso tarayıcısının profillerini etkiler, kendi tarayıcılarınızı etkilemez.
 only_over_https = Yalnızca standart bağlantı noktasındaki (443) şifreli bağlantılar (HTTPS) için geçerlidir.
 opened_after_sign_in = Oturum açtıktan sonra açılan sayfa
+organizer_turn_on_read_only = Bu, Fonsoya yalnızca okuma izni verir. Değişiklik yapmak ayrı bir ayardır.
 original_email = Asıl e-posta
 other_browsers = Diğer tarayıcılar
 other_programs_can_change_it = Başka programlar bu uygulamanın dosyalarını değiştirebilir.
@@ -857,7 +1047,7 @@ public_sites_ask_again = Tarayıcının kaydetme, gönderme, paylaşma veya form
 publisher = Yayıncı
 publisher_and_version = { $publisher } · sürüm { $version }
 reading_and_acting_in_app = Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
-reminder_lists_it_may_read = Okunabilecek hatırlatma listeleri
+reminder_lists_it_may_read = Okunabilecek anımsatıcı listeleri
 reply = Yanıtı gönder
 reply_to_this_email = Bu e-posta yanıtlansın mı?
 save_a_login = Giriş bilgisi kaydetmek

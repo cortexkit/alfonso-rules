@@ -1,0 +1,52 @@
+harness_ingest
+    Local app usage
+
+harness_ingest.enabled
+    Read local app usage
+
+harness_ingest.exclude
+    Skip usage sources
+
+spend_limits
+    Spend limits
+
+spend_limits.alfonso
+    Fonso overrides
+
+spend_limits.alfonso_default
+    Default Fonso limits
+
+spend_limits.alfonso_default.day_usd
+    Daily limit
+
+spend_limits.alfonso_default.month_usd
+    Monthly limit
+
+spend_limits.at_limit
+    At a spend limit
+    balanced, careful, open: Refuse spending above the limit.
+    locked: Ask for approval before spending above the limit.
+
+spend_limits.media
+    Fonso media rules
+
+spend_limits.overall
+    Overall limits
+
+spend_limits.overall.day_usd
+    Daily limit
+
+spend_limits.overall.month_usd
+    Monthly limit
+
+spend_limits.project
+    Project limits
+
+spend_limits.sign_in
+    Sign-in limits
+
+spend_limits.time_zone
+    Spend limit time zone
+
+spend_limits.when_unreachable
+    When this computer can't reach the others

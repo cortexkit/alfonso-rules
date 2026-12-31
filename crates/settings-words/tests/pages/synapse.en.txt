@@ -1,0 +1,140 @@
+ane_direct
+    Apple Neural Engine
+
+ane_direct.tight_packing
+    Tight packing
+
+cache_max_bytes
+    Model cache size
+
+certify_observation
+    Certification observations
+
+hf_endpoint
+    Model download address
+
+inline
+    Direct requests
+
+inline.byte_budget
+    In-flight byte budget
+
+inline.deadline_ms
+    Request deadline (ms)
+
+inline.estimated_execution_ms
+    Estimated run time (ms)
+
+inline.max_concurrent_workers
+    Concurrent workers
+
+inline.max_items
+    Items per request
+
+inline.max_queue_ms
+    Queue wait limit (ms)
+
+inline.max_tokens
+    Tokens per request
+
+jobs
+    Background jobs
+
+jobs.bulk_quantum_tokens
+    Bulk scheduling quantum
+
+jobs.execution_ttl_ms
+    Run time limit (ms)
+
+jobs.result_page_bytes
+    Result page size
+
+jobs.result_retention_ttl_ms
+    Result retention (ms)
+
+log
+    Logging
+
+log.perf_interval_secs
+    Performance summary interval (s)
+
+log.worker_forward_lines_per_sec
+    Worker log lines per second
+
+microllm_max_tokens
+    Generation token limit
+
+preload_models
+    Startup models
+
+preload_models.[].artifact_digest
+    Artifact digest
+
+preload_models.[].attention_units
+    Attention units
+
+preload_models.[].backend
+    Backend
+
+preload_models.[].dtype
+    Data type
+
+preload_models.[].engine
+    Engine
+
+preload_models.[].execution
+    Execution mode
+
+preload_models.[].family
+    Architecture family
+
+preload_models.[].format
+    Format
+
+preload_models.[].kernel_revision
+    Kernel revision
+
+preload_models.[].max_tokens
+    Context limit
+
+preload_models.[].minimum_cuda_driver_api
+    Minimum CUDA driver
+
+preload_models.[].minimum_device_cc
+    Minimum CUDA compute capability
+
+preload_models.[].model_id
+    Model ID
+
+preload_models.[].model_path
+    Model path
+
+preload_models.[].normalize
+    Normalize vectors
+
+preload_models.[].pooling
+    Pooling
+
+preload_models.[].profile
+    Profile
+
+preload_models.[].prompt_template
+    Prompt template
+
+preload_models.[].ptx_virtual_arch
+    CUDA PTX architecture
+
+preload_models.[].quant
+    Quantization
+
+preload_models.[].task
+    Task
+
+preload_models.[].tokenizer_path
+    Tokenizer path
+
+preload_models.[].worker_bin
+    Worker executable
+
+preload_models.[].worker_runtime_dir
+    Worker runtime folder

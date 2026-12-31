@@ -2144,9 +2144,9 @@ Explanation: Bilgisayar, herhangi bir şeyi değiştirmeden önce onayı kontrol
 Ended: <at 10000>
 Signed question: CortexKit dosyalarında bir ayar değiştirildi
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Bölümü durdurmadan veya yeniden başlatmadan önce sor
+From: Kapalı
+To: Açık
 Old exact: kapalı
 New exact: açık
 Old source: Varsayılan
@@ -2164,9 +2164,9 @@ State: Başka bir cihazda reddedildi
 Ended: <at 10000>
 Signed question: CortexKit dosyalarında bir ayar değiştirildi
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Bölümü durdurmadan veya yeniden başlatmadan önce sor
+From: Kapalı
+To: Açık
 Old exact: kapalı
 New exact: açık
 Old source: Varsayılan
@@ -2191,9 +2191,9 @@ Option: Değişikliği geri al
 Signed question: CortexKit dosyalarında bir ayar değiştirildi
 Explanation: Siz onaylayana kadar geçerli değil.
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Bölümü durdurmadan veya yeniden başlatmadan önce sor
+From: Kapalı
+To: Açık
 Old exact: kapalı
 New exact: açık
 Old source: Varsayılan
@@ -2213,9 +2213,9 @@ Explanation: Bilgisayar, herhangi bir şeyi değiştirmeden önce onayı kontrol
 Ended: <at 10000>
 Signed question: Bir CortexKit ayarında değişiklik
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Bölümü durdurmadan veya yeniden başlatmadan önce sor
+From: Kapalı
+To: Açık
 Old exact: kapalı
 New exact: açık
 Old source: Varsayılan
@@ -2233,9 +2233,9 @@ State: Başka bir cihazda reddedildi
 Ended: <at 10000>
 Signed question: Bir CortexKit ayarında değişiklik
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Bölümü durdurmadan veya yeniden başlatmadan önce sor
+From: Kapalı
+To: Açık
 Old exact: kapalı
 New exact: açık
 Old source: Varsayılan
@@ -2260,9 +2260,9 @@ Option: Yeni ayarları kullanma
 Signed question: Bir CortexKit ayarında değişiklik
 Explanation: Siz onaylayana kadar geçerli değil.
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Bölümü durdurmadan veya yeniden başlatmadan önce sor
+From: Kapalı
+To: Açık
 Old exact: kapalı
 New exact: açık
 Old source: Varsayılan
@@ -2317,8 +2317,8 @@ Signed question: 2 CortexKit ayarında değişiklik
 Explanation: Siz onaylayana kadar geçerli değiller.
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: Açık
+To: Kapalı
 Old exact: açık
 New exact: kapalı
 Old source: Varsayılan
@@ -2346,8 +2346,8 @@ Ended: <at 10000>
 Signed question: 2 CortexKit ayarında değişiklik
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: Açık
+To: Kapalı
 Old exact: açık
 New exact: kapalı
 Old source: Varsayılan
@@ -2374,8 +2374,8 @@ Signed question: 2 CortexKit ayarında değişiklik
 Explanation: Siz onaylayana kadar geçerli değiller.
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: Açık
+To: Kapalı
 Old exact: açık
 New exact: kapalı
 Old source: Varsayılan
@@ -2439,8 +2439,8 @@ Signed question: 2 CortexKit ayarında değişiklik
 Explanation: Siz onaylayana kadar geçerli değiller.
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: Açık
+To: Kapalı
 Old exact: açık
 New exact: kapalı
 Old source: Varsayılan

@@ -688,16 +688,18 @@ fn recorded_cards_and_answers_match_their_pages() {
     assert_eq!(expected, actual, "stale or missing recorded pages");
 }
 
-fn filed_plugin(pages: &mut Snapshots, filename: &str, filed: &Value) {
+/// What Approvals serves to a phone for a filed card, and the label and the text of its temporary preview.
+fn served<'a>(filed: &'a Value, module: [&str; 2]) -> (Value, Option<(&'a str, &'a str)>) {
     let mut card = json!({
         "elicitationId": "el_1", "state": "pending", "createdAtMs": START,
         "expiresAtMs": START + filed["expires_in_ms"].as_i64().unwrap(),
-        "requesterLabel": "reserved:plexus", "requesterName": "Service Connections",
+        "requesterLabel": format!("reserved:{}", module[0]), "requesterName": module[1],
         "materialDamage": filed["material_damage"], "onExpiry": filed["on_expiry"],
         "lateExecution": filed["late_execution"], "dedupKey": filed["dedup_key"], "argsDigest": filed["args_digest"],
     });
     for name in [
         "default", "facts", "kind", "options", "prompt", "target", "title", "urgency", "preview",
+        "words",
     ] {
         if let Some(value) = filed.get(name) {
             card[name] = value.clone();
@@ -714,6 +716,11 @@ fn filed_plugin(pages: &mut Snapshots, filename: &str, filed: &Value) {
         }
         (label, text)
     });
+    (card, preview)
+}
+
+fn filed_plugin(pages: &mut Snapshots, filename: &str, filed: &Value) {
+    let (card, preview) = served(filed, ["plexus", "Service Connections"]);
     let mut phone = Replay::new(&card);
     let mut words = phone.snapshot();
     if let Some((label, text)) = preview {

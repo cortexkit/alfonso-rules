@@ -223,6 +223,10 @@ restore_review_not_ready
     all: 待检查的自动化列表尚未准备好。
         help: 请稍后再试。
 
+restore_schedule_unreadable
+    all: 无法读取这项自动化已保存的定时计划，因此它仍处于关闭状态。
+        help: 请移除它，然后重新设置。
+
 restore_stage_failed
     all: 无法准备来自备份的副本。原有的内容没有任何变化。
         help: 请确认磁盘工作正常且有可用空间，然后重试。

@@ -84,13 +84,13 @@ calendar_missing
         help: 请安装 GNOME Calendar 或 Evolution，添加一个日历，然后重试。
 
 calendar_reader_missing
-    all: 这台电脑上缺少“浏览器与电脑使用”的一个组件，因此你的 Fonso 无法读取你的日历、提醒和联系人。
+    all: 这台电脑上缺少“浏览器与电脑使用”的一个组件，因此你的 Fonso 无法读取你的日历、提醒事项和联系人。
         help: 请重新设置“浏览器与电脑使用”，这样就能补回缺少的组件。
         command: ck setup cerebellum
-    on studio: studio 上缺少“浏览器与电脑使用”的一个组件，因此你的 Fonso 无法读取你的日历、提醒和联系人。
+    on studio: studio 上缺少“浏览器与电脑使用”的一个组件，因此你的 Fonso 无法读取你的日历、提醒事项和联系人。
         help: 请重新设置“浏览器与电脑使用”，这样就能补回缺少的组件。
         command: ck setup cerebellum
-    on one without a name: 那台电脑上缺少“浏览器与电脑使用”的一个组件，因此你的 Fonso 无法读取你的日历、提醒和联系人。
+    on one without a name: 那台电脑上缺少“浏览器与电脑使用”的一个组件，因此你的 Fonso 无法读取你的日历、提醒事项和联系人。
         help: 请重新设置“浏览器与电脑使用”，这样就能补回缺少的组件。
         command: ck setup cerebellum
 
@@ -287,6 +287,15 @@ fonso_chrome_not_checked
     on one without a name: 无法得知在那台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
         help: 如果一直这样，请重新启动“浏览器与电脑使用”。
 
+mail_limits_damaged
+    all: “浏览器与电脑使用”无法读取对 Apple Mail 的访问限制。Fonso 无法使用 Apple Mail 的能力。
+        help: 请到 cortexkit.io/support 寻求帮助。
+        link: https://cortexkit.io/support
+
+mail_limits_newer
+    all: 更新的版本保存了对 Apple Mail 的访问限制。
+        help: 请更新“浏览器与电脑使用”。
+
 mail_may_still_finish
     all: 你关闭或撤销的内容已不再有效。Apple Mail 最多还会发送一封之前已收到的邮件，或把它存为草稿。
 
@@ -454,7 +463,9 @@ reader_unverified
         help: 请更新“浏览器与电脑使用”，或重新安装它。
     store messages: 无法读取你在“信息”应用中的聊天，因为“浏览器与电脑使用”附带的一个程序与正在运行的版本不配套。
         help: 请更新“浏览器与电脑使用”，或重新安装它。
-    store reminders: 无法读取你的提醒，因为“浏览器与电脑使用”附带的一个程序与正在运行的版本不配套。
+    store notes: 无法读取你在“备忘录”应用中的备忘录，因为“浏览器与电脑使用”附带的一个程序与正在运行的版本不配套。
+        help: 请更新“浏览器与电脑使用”，或重新安装它。
+    store reminders: 无法读取你的提醒事项，因为“浏览器与电脑使用”附带的一个程序与正在运行的版本不配套。
         help: 请更新“浏览器与电脑使用”，或重新安装它。
 
 records_not_moved
@@ -635,7 +646,9 @@ store_failed
         help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
     store messages: 目前无法读取你在“信息”应用中的聊天。
         help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
-    store reminders: 目前无法读取你的提醒。
+    store notes: 目前无法读取你在“备忘录”应用中的备忘录。
+        help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
+    store reminders: 目前无法读取你的提醒事项。
         help: 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
 
 store_format_unknown
@@ -647,7 +660,9 @@ store_format_unknown
         help: 请更新“浏览器与电脑使用”。
     store messages: 无法读取你在“信息”应用中的聊天，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
         help: 请更新“浏览器与电脑使用”。
-    store reminders: 无法读取你的提醒，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
+    store notes: 无法读取你在“备忘录”应用中的备忘录，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
+        help: 请更新“浏览器与电脑使用”。
+    store reminders: 无法读取你的提醒事项，因为当前版本的“浏览器与电脑使用”不认识它们的保存格式。
         help: 请更新“浏览器与电脑使用”。
 
 store_setup_declined
@@ -663,7 +678,9 @@ store_setup_declined
         help: 请在这台电脑的系统设置中允许，然后重试。
     store messages: “浏览器与电脑使用”没有获准访问你在“信息”应用中的聊天。
         help: 请在这台电脑的系统设置中允许，然后重试。
-    store reminders: “浏览器与电脑使用”没有获准访问你的提醒。
+    store notes: “浏览器与电脑使用”没有获准访问你在“备忘录”应用中的备忘录。
+        help: 请在这台电脑的系统设置中允许，然后重试。
+    store reminders: “浏览器与电脑使用”没有获准访问你的提醒事项。
         help: 请在这台电脑的系统设置中允许，然后重试。
 
 store_setup_needed
@@ -679,7 +696,9 @@ store_setup_needed
         help: 请直接在这台电脑上允许，然后重试。
     store messages: “浏览器与电脑使用”还没有获准读取你在“信息”应用中的聊天。
         help: 请直接在这台电脑上允许，然后重试。
-    store reminders: “浏览器与电脑使用”还没有获准读取你的提醒。
+    store notes: “浏览器与电脑使用”还没有获准读取你在“备忘录”应用中的备忘录。
+        help: 请直接在这台电脑上允许，然后重试。
+    store reminders: “浏览器与电脑使用”还没有获准读取你的提醒事项。
         help: 请直接在这台电脑上允许，然后重试。
 
 store_slow
@@ -691,7 +710,9 @@ store_slow
         help: 请稍后重试。
     store messages: 读取你在“信息”应用中的聊天花的时间太长。
         help: 请稍后重试。
-    store reminders: 读取你的提醒花的时间太长。
+    store notes: 读取你在“备忘录”应用中的备忘录花的时间太长。
+        help: 请稍后重试。
+    store reminders: 读取你的提醒事项花的时间太长。
         help: 请稍后重试。
 
 store_unsupported
@@ -707,13 +728,63 @@ store_unsupported
         help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
     store messages: 这台电脑的系统不支持读取你在“信息”应用中的聊天。
         help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
-    store reminders: 这台电脑的系统不支持读取你的提醒。
+    store notes: 这台电脑的系统不支持读取你在“备忘录”应用中的备忘录。
+        help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
+    store reminders: 这台电脑的系统不支持读取你的提醒事项。
         help: 更新系统可能会有帮助。如果没有帮助，请使用另一台电脑。
 
 Phrases
 
 a_browser_on_this_computer (sentence)
     all: 这台电脑上的一个浏览器。
+
+ability_all_chats (label)
+    all: Bike Rides：所有聊天
+
+ability_with_count (label)
+    all: Bike Rides：2 个应用
+    count 0: Bike Rides：0 个应用
+    count 1: Bike Rides：1 个应用
+    count 5: Bike Rides：5 个应用
+    count 1000000: Bike Rides：1000000 个应用
+    noun noun_calendar: Bike Rides：2 个日历
+    noun noun_chat: Bike Rides：2 个聊天
+    noun noun_command: Bike Rides：2 条命令
+    noun noun_contact_group: Bike Rides：2 个联系人列表
+    noun noun_mail_command: Bike Rides：2 条邮件命令
+    noun noun_mailbox: Bike Rides：2 个邮箱
+    noun noun_note_folder: Bike Rides：2 个备忘录文件夹
+    noun noun_reminder_list: Bike Rides：2 个提醒事项列表
+    noun noun_site: Bike Rides：2 个网站
+
+ability_with_two_counts (label)
+    all: Bike Rides：2 个应用和 2 个应用
+    count 0: Bike Rides：0 个应用和 2 个应用
+    count 1: Bike Rides：1 个应用和 2 个应用
+    count 5: Bike Rides：5 个应用和 2 个应用
+    count 1000000: Bike Rides：1000000 个应用和 2 个应用
+    noun noun_calendar: Bike Rides：2 个日历和 2 个应用
+    noun noun_chat: Bike Rides：2 个聊天和 2 个应用
+    noun noun_command: Bike Rides：2 条命令和 2 个应用
+    noun noun_contact_group: Bike Rides：2 个联系人列表和 2 个应用
+    noun noun_mail_command: Bike Rides：2 条邮件命令和 2 个应用
+    noun noun_mailbox: Bike Rides：2 个邮箱和 2 个应用
+    noun noun_note_folder: Bike Rides：2 个备忘录文件夹和 2 个应用
+    noun noun_reminder_list: Bike Rides：2 个提醒事项列表和 2 个应用
+    noun noun_site: Bike Rides：2 个网站和 2 个应用
+    second_count 0: Bike Rides：2 个应用和 0 个应用
+    second_count 1: Bike Rides：2 个应用和 1 个应用
+    second_count 5: Bike Rides：2 个应用和 5 个应用
+    second_count 1000000: Bike Rides：2 个应用和 1000000 个应用
+    second_noun noun_calendar: Bike Rides：2 个应用和 2 个日历
+    second_noun noun_chat: Bike Rides：2 个应用和 2 个聊天
+    second_noun noun_command: Bike Rides：2 个应用和 2 条命令
+    second_noun noun_contact_group: Bike Rides：2 个应用和 2 个联系人列表
+    second_noun noun_mail_command: Bike Rides：2 个应用和 2 条邮件命令
+    second_noun noun_mailbox: Bike Rides：2 个应用和 2 个邮箱
+    second_noun noun_note_folder: Bike Rides：2 个应用和 2 个备忘录文件夹
+    second_noun noun_reminder_list: Bike Rides：2 个应用和 2 个提醒事项列表
+    second_noun noun_site: Bike Rides：2 个应用和 2 个网站
 
 access_on_listed_sites (label)
     all: 此卡片列出的网站：“浏览”
@@ -734,6 +805,12 @@ account (label)
 account_without_junk (label)
     without account: 另一个账户 2（model.json）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
     without number: model.json（model.json）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+
+added_as_a_list_item (sentence)
+    all: 将作为列表项添加。
+
+added_as_an_unticked_item (sentence)
+    all: 将作为未勾选的项目添加。
 
 all_chats (label)
     all: 所有聊天
@@ -792,6 +869,9 @@ allow_on_sites_for_a_while (button)
     sites 2 of 7: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 5 个
     sites 2 of 1000002: 最多允许 1:30，仅限以下网站（不包括子域名）：a.txt、b.txt 以及另外 1000000 个
 
+allow_once (button)
+    all: 允许一次
+
 allow_this_call_once (button)
     all: 允许一次，仅限这一个操作
 
@@ -804,6 +884,32 @@ allow_until_app_closes (button)
 always_allow_app (button)
     all: 始终允许 model.json
     without app: 始终允许一个名称无法读取的应用
+
+always_allow_change (button)
+    all: 始终允许将这个列表中的提醒事项标记为已完成
+    change reminders.reopen: 始终允许将这个列表中的提醒事项标记为未完成
+    change reminders.create: 始终允许在这个列表中创建提醒事项
+    change reminders.edit: 始终允许编辑这个列表中的提醒事项
+    change events.create: 始终允许在这个日历中创建日程
+    change events.edit: 始终允许编辑这个日历中的日程
+    change contacts.create: 始终允许在这张卡片上所示的账户或联系人列表中创建联系人
+    change contacts.edit: 始终允许编辑这张卡片上所示的账户或联系人列表中的联系人
+    change notes.create: 始终允许在这个文件夹中创建备忘录
+    change notes.append: 始终允许向这个文件夹中的备忘录添加文字
+    change notes.edit: 始终允许替换这个文件夹中备忘录的文字
+
+always_allow_change_note (sentence)
+    all: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能将这个列表中的提醒事项标记为已完成，直到你在“权限”页面撤销这项权限。
+    change reminders.reopen: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能将这个列表中的提醒事项标记为未完成，直到你在“权限”页面撤销这项权限。
+    change reminders.create: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这个列表中创建提醒事项，直到你在“权限”页面撤销这项权限。
+    change reminders.edit: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能编辑这个列表中的提醒事项，直到你在“权限”页面撤销这项权限。
+    change events.create: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这个日历中创建日程，直到你在“权限”页面撤销这项权限。
+    change events.edit: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能编辑这个日历中的日程，直到你在“权限”页面撤销这项权限。
+    change contacts.create: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这张卡片上所示的账户或联系人列表中创建联系人，直到你在“权限”页面撤销这项权限。
+    change contacts.edit: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能编辑这张卡片上所示的账户或联系人列表中的联系人，直到你在“权限”页面撤销这项权限。
+    change notes.create: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这个文件夹中创建备忘录，直到你在“权限”页面撤销这项权限。
+    change notes.append: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能向这个文件夹中的备忘录添加文字，直到你在“权限”页面撤销这项权限。
+    change notes.edit: “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能替换这个文件夹中备忘录的文字，直到你在“权限”页面撤销这项权限。
 
 always_allow_computer (button)
     all: 始终允许使用整台电脑，但不包括终端
@@ -887,6 +993,23 @@ ask_for_website_access (sentence)
     public browse: Fonso 自己的浏览器：要在此卡片列出的网站上允许“浏览”，或在所有公开网站上允许“浏览”吗？
     public edit: Fonso 自己的浏览器：要在此卡片列出的网站上允许“浏览”，或在所有公开网站上允许“编辑”吗？
 
+ask_to_change_item (sentence)
+    all: 将这条提醒事项标记为已完成吗？
+    change reminders.reopen: 将这条提醒事项标记为未完成吗？
+    change reminders.create: 创建这条提醒事项吗？
+    change reminders.edit: 编辑这条提醒事项吗？
+    change events.create: 创建这个日程吗？
+    change events.edit: 编辑这个日程吗？
+    change contacts.create: 创建这个联系人吗？
+    change contacts.edit: 编辑这个联系人吗？
+    change notes.create: 创建这条备忘录吗？
+    change notes.append: 将这段文字添加到备忘录吗？
+    change notes.edit: 替换备忘录中的这段文字吗？
+    change reminders.delete: 删除这条提醒事项吗？
+    change events.delete: 删除这个日程吗？
+    change contacts.delete: 删除这个联系人吗？
+    change notes.delete: 删除这条备忘录吗？
+
 ask_to_clear_the_record (sentence)
     all: 忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
 
@@ -964,6 +1087,56 @@ can_read (sentence)
 can_read_and_act (sentence)
     all: 可以读取，也可以按按钮、填写内容和输入文字。
 
+change (label)
+    all: 更改
+
+change_cannot_be_undone (sentence)
+    all: 这条提醒事项可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+    item event: 这个日程可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+    item contact: 这个联系人可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+    item note: 这条备忘录可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+
+change_item (title)
+    all: 将提醒事项标记为已完成
+    change reminders.reopen: 将提醒事项标记为未完成
+    change reminders.create: 创建提醒事项
+    change reminders.edit: 编辑提醒事项
+    change events.create: 创建日程
+    change events.edit: 编辑日程
+    change contacts.create: 创建联系人
+    change contacts.edit: 编辑联系人
+    change notes.create: 创建备忘录
+    change notes.append: 向备忘录添加文字
+    change notes.edit: 替换备忘录中的文字
+    change reminders.delete: 删除提醒事项
+    change events.delete: 删除日程
+    change contacts.delete: 删除联系人
+    change notes.delete: 删除备忘录
+
+change_permission (label)
+    all: 将提醒事项标记为已完成
+    change reminders.reopen: 将提醒事项标记为未完成
+    change reminders.create: 创建提醒事项
+    change reminders.edit: 编辑提醒事项
+    change events.create: 创建日程
+    change events.edit: 编辑日程
+    change contacts.create: 创建联系人
+    change contacts.edit: 编辑联系人
+    change notes.create: 创建备忘录
+    change notes.append: 向备忘录添加文字
+    change notes.edit: 替换备忘录中的文字
+    change reminders.delete: 删除提醒事项
+    change events.delete: 删除日程
+    change contacts.delete: 删除联系人
+
+change_permission_place (label)
+    all: 列表“model.json”（model.json）
+    without account: 列表“model.json”
+    kind calendar: 日历“model.json”（model.json）
+    kind contacts: “model.json”中的联系人（model.json）
+    kind folder: 文件夹“model.json”（model.json）
+    without place: 未命名的列表（model.json）
+
 chats_it_may_read (label)
     all: 可以读取的聊天
 
@@ -983,7 +1156,10 @@ commands (label)
     all: 命令
 
 contact_groups_it_may_read (label)
-    all: 可以读取的联系人群组
+    all: 可以读取的联系人列表
+
+contact_leaves_every_group (sentence)
+    all: 删除后，该联系人会从所属账户及其所在的所有联系人列表中移除，而不只是从这张卡片上所示的账户或列表中移除。
 
 copy_a_login (title)
     all: 复制登录信息
@@ -1066,6 +1242,9 @@ in_a_new_empty_window (sentence)
 in_your_login_store (sentence)
     all: 在这台电脑上的“凭据保险库”里。
 
+invitees_may_be_notified (sentence)
+    all: 受邀人可能会收到通知。
+
 keep_it_locked (button)
     all: 保持锁定
 
@@ -1101,6 +1280,9 @@ mail_it_may_read (label)
 mailboxes_it_may_read (label)
     all: 可以读取的邮箱
 
+map_place_removed (sentence)
+    all: 日程地点还标在地图上。这次更改会移除地图上的标记，只保留地点文字（如果有）。
+
 may_sign_you_out_elsewhere (sentence)
     all: 有些网站同一时间只允许一次登录。在这里登录后，你在其他浏览器中可能会退出这个网站。
 
@@ -1124,6 +1306,9 @@ named_access_covers (sentence)
     access edit: 编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
     access full: 完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
 
+no_alert_for_due_time (sentence)
+    all: 到设定的时间，这条提醒事项不会发出通知。
+
 no_cookie_is_read (sentence)
     all: 此后，Fonso 可以用你的身份使用这个网站。任何 Fonso 或辅助智能体都不会读取 Cookie 本身。
 
@@ -1132,6 +1317,17 @@ not_audited (sentence)
 
 note (label)
     all: 注意
+
+note_folders_it_may_read (label)
+    all: 可以读取的备忘录文件夹
+
+notes_keeps_recently_deleted (sentence)
+    all: “备忘录”应用会将这条备忘录在“最近删除”中最多保留 30 天。
+
+nothing_would_be_different (sentence)
+    all: 这条提醒事项不会有任何变化。
+    item event: 这个日程不会有任何变化。
+    item contact: 这个联系人不会有任何变化。
 
 noun_app (value)
     all: 应用
@@ -1146,7 +1342,7 @@ noun_command (value)
     all: 命令
 
 noun_contact_group (value)
-    all: 联系人群组
+    all: 联系人列表
 
 noun_mail_command (value)
     all: 命令
@@ -1154,8 +1350,11 @@ noun_mail_command (value)
 noun_mailbox (value)
     all: 邮箱
 
+noun_note_folder (value)
+    all: 备忘录文件夹
+
 noun_reminder_list (value)
-    all: 提醒列表
+    all: 提醒事项列表
 
 noun_site (value)
     all: 网站
@@ -1175,6 +1374,9 @@ only_over_https (sentence)
 
 opened_after_sign_in (label)
     all: 登录后打开的页面
+
+organizer_turn_on_read_only (sentence)
+    all: 这只允许 Fonso 读取。进行更改需要另外设置。
 
 original_email (label)
     all: 原邮件
@@ -1216,7 +1418,7 @@ reading_and_acting_in_app (sentence)
     all: 在这个应用中读取和操作。
 
 reminder_lists_it_may_read (label)
-    all: 可以读取的提醒列表
+    all: 可以读取的提醒事项列表
 
 reply (button)
     all: 发送回复

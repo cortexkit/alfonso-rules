@@ -1,0 +1,9 @@
+login_sharing = Oturumları eşleştirilmiş bilgisayarlarla paylaş
+media_keys_for_new_keys = Ses ve medya için yeni anahtarlar
+media_keys_for_new_keys---safety-balanced = Yeni sağlayıcı anahtarlarıyla ses ve medya için ödeme yapılabilir
+media_keys_for_new_keys---safety-locked = Yeni sağlayıcı anahtarlarıyla ses ve medya için ödeme yapmadan önce size sorulur
+secrets_sync = Kayıtlı anahtarları ve gizli bilgileri bilgisayarlarımda eşitle
+terminal_widening = ck auth ile erişimi genişletme onayı
+terminal_widening---safety-balanced = ck auth ile yapılan erişim değişiklikleri hemen geçerli olur
+terminal_widening---safety-careful = ck auth ile yapılan erişim değişiklikleri, siz olduğunuzu doğrulayana kadar bekler
+terminal_widening---safety-locked = ck auth ile yapılan erişim değişiklikleri reddedilir; bunları yalnızca Alfonso uygulaması yapabilir

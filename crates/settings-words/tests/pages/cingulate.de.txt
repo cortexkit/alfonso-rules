@@ -1,0 +1,6 @@
+card_check
+    Identität bei Genehmigungen bestätigen | Verify it's you for approvals
+    - Zum Genehmigen tippen | Tap to approve
+    - Zum Genehmigen Identität bestätigen | Verify it's you to approve
+    balanced, open: Alltägliche Genehmigungen brauchen ein Tippen | Everyday approvals need a tap
+    careful, locked: Bei alltäglichen Genehmigungen musst du bestätigen, dass du es bist | Everyday approvals need you to verify it's you

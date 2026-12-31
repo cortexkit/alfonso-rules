@@ -84,13 +84,13 @@ calendar_missing
         help: GNOME Calendar veya Evolution yükleyip bir takvim ekleyin. Sonra yeniden deneyin.
 
 calendar_reader_missing
-    all: Bu bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+    all: Bu bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, anımsatıcılarınızı ve kişilerinizi okuyamıyor.
         help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
         command: ck setup cerebellum
-    on studio: studio bilgisayarında Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+    on studio: studio bilgisayarında Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, anımsatıcılarınızı ve kişilerinizi okuyamıyor.
         help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
         command: ck setup cerebellum
-    on one without a name: O bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, hatırlatmalarınızı ve kişilerinizi okuyamıyor.
+    on one without a name: O bilgisayarda Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası eksik, bu yüzden Fonsolarınız takvimlerinizi, anımsatıcılarınızı ve kişilerinizi okuyamıyor.
         help: Tarayıcı ve Bilgisayar Kullanımı kurulumunu yeniden çalıştırın. Eksik parça böylece geri gelir.
         command: ck setup cerebellum
 
@@ -287,6 +287,15 @@ fonso_chrome_not_checked
     on one without a name: Bir Fonso için o bilgisayarda açılan bir Chrome penceresinin hâlâ kullanılıp kullanılmadığı öğrenilemedi. Bu, bir sorun olduğu anlamına gelmez.
         help: Sorun sürerse Tarayıcı ve Bilgisayar Kullanımı bölümünü yeniden başlatın.
 
+mail_limits_damaged
+    all: Tarayıcı ve Bilgisayar Kullanımı, Apple Mail erişiminin sınırlarını okuyamıyor. Fonsolar Apple Mail yeteneklerini kullanamıyor.
+        help: cortexkit.io/support adresinden yardım isteyin.
+        link: https://cortexkit.io/support
+
+mail_limits_newer
+    all: Apple Mail erişiminin sınırlarını daha yeni bir sürüm kaydetmiş.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+
 mail_may_still_finish
     all: Kapattığınız veya geri aldığınız şey artık geçerli değil. En fazla, Apple Mail uygulamasının zaten aldığı bir e-posta gönderilir veya taslak olarak kaydedilir.
 
@@ -454,7 +463,9 @@ reader_unverified
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin veya yeniden yükleyin.
     store messages: “Mesajlar” uygulamasındaki sohbetleriniz okunamıyor, çünkü Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası bu sürüme ait değil.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin veya yeniden yükleyin.
-    store reminders: Hatırlatmalarınız okunamıyor, çünkü Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası bu sürüme ait değil.
+    store notes: “Notlar” uygulamasındaki notlarınız okunamıyor, çünkü Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası bu sürüme ait değil.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin veya yeniden yükleyin.
+    store reminders: Anımsatıcılarınız okunamıyor, çünkü Tarayıcı ve Bilgisayar Kullanımı bölümünün bir parçası bu sürüme ait değil.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin veya yeniden yükleyin.
 
 records_not_moved
@@ -635,7 +646,9 @@ store_failed
         help: Biraz sonra yeniden deneyin. Sorun sürerse bu verilerin bulunduğu uygulamanın çalışıp çalışmadığına bakın.
     store messages: “Mesajlar” uygulamasındaki sohbetleriniz şu anda okunamıyor.
         help: Biraz sonra yeniden deneyin. Sorun sürerse bu verilerin bulunduğu uygulamanın çalışıp çalışmadığına bakın.
-    store reminders: Hatırlatmalarınız şu anda okunamıyor.
+    store notes: “Notlar” uygulamasındaki notlarınız şu anda okunamıyor.
+        help: Biraz sonra yeniden deneyin. Sorun sürerse bu verilerin bulunduğu uygulamanın çalışıp çalışmadığına bakın.
+    store reminders: Anımsatıcılarınız şu anda okunamıyor.
         help: Biraz sonra yeniden deneyin. Sorun sürerse bu verilerin bulunduğu uygulamanın çalışıp çalışmadığına bakın.
 
 store_format_unknown
@@ -647,7 +660,9 @@ store_format_unknown
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
     store messages: “Mesajlar” uygulamasındaki sohbetleriniz okunamıyor, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü bu sohbetlerin nasıl kaydedildiğini bilmiyor.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
-    store reminders: Hatırlatmalarınız okunamıyor, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü hatırlatmalarınızın nasıl kaydedildiğini bilmiyor.
+    store notes: “Notlar” uygulamasındaki notlarınız okunamıyor, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü bu notların nasıl kaydedildiğini bilmiyor.
+        help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
+    store reminders: Anımsatıcılarınız okunamıyor, çünkü bu Tarayıcı ve Bilgisayar Kullanımı sürümü anımsatıcılarınızın nasıl kaydedildiğini bilmiyor.
         help: Tarayıcı ve Bilgisayar Kullanımı bölümünü güncelleyin.
 
 store_setup_declined
@@ -663,7 +678,9 @@ store_setup_declined
         help: Bu bilgisayarın sistem ayarlarında izin verin, sonra yeniden deneyin.
     store messages: Tarayıcı ve Bilgisayar Kullanımı bölümünün “Mesajlar” uygulamasındaki sohbetlerinizi okumasına izin verilmedi.
         help: Bu bilgisayarın sistem ayarlarında izin verin, sonra yeniden deneyin.
-    store reminders: Tarayıcı ve Bilgisayar Kullanımı bölümünün hatırlatmalarınızı okumasına izin verilmedi.
+    store notes: Tarayıcı ve Bilgisayar Kullanımı bölümünün “Notlar” uygulamasındaki notlarınızı okumasına izin verilmedi.
+        help: Bu bilgisayarın sistem ayarlarında izin verin, sonra yeniden deneyin.
+    store reminders: Tarayıcı ve Bilgisayar Kullanımı bölümünün anımsatıcılarınızı okumasına izin verilmedi.
         help: Bu bilgisayarın sistem ayarlarında izin verin, sonra yeniden deneyin.
 
 store_setup_needed
@@ -679,7 +696,9 @@ store_setup_needed
         help: Bu bilgisayarda izin verin, sonra yeniden deneyin.
     store messages: Tarayıcı ve Bilgisayar Kullanımı için “Mesajlar” uygulamasındaki sohbetlerinizi okuma izni henüz verilmedi.
         help: Bu bilgisayarda izin verin, sonra yeniden deneyin.
-    store reminders: Tarayıcı ve Bilgisayar Kullanımı için hatırlatmalarınızı okuma izni henüz verilmedi.
+    store notes: Tarayıcı ve Bilgisayar Kullanımı için “Notlar” uygulamasındaki notlarınızı okuma izni henüz verilmedi.
+        help: Bu bilgisayarda izin verin, sonra yeniden deneyin.
+    store reminders: Tarayıcı ve Bilgisayar Kullanımı için anımsatıcılarınızı okuma izni henüz verilmedi.
         help: Bu bilgisayarda izin verin, sonra yeniden deneyin.
 
 store_slow
@@ -691,7 +710,9 @@ store_slow
         help: Biraz sonra yeniden deneyin.
     store messages: “Mesajlar” uygulamasındaki sohbetlerinizi okumak çok uzun sürdü.
         help: Biraz sonra yeniden deneyin.
-    store reminders: Hatırlatmalarınızı okumak çok uzun sürdü.
+    store notes: “Notlar” uygulamasındaki notlarınızı okumak çok uzun sürdü.
+        help: Biraz sonra yeniden deneyin.
+    store reminders: Anımsatıcılarınızı okumak çok uzun sürdü.
         help: Biraz sonra yeniden deneyin.
 
 store_unsupported
@@ -707,13 +728,63 @@ store_unsupported
         help: Sistemi güncellemek işe yarayabilir. Yaramazsa başka bir bilgisayar kullanın.
     store messages: “Mesajlar” uygulamasındaki sohbetleriniz bu bilgisayarın sistemiyle okunamıyor.
         help: Sistemi güncellemek işe yarayabilir. Yaramazsa başka bir bilgisayar kullanın.
-    store reminders: Hatırlatmalarınız bu bilgisayarın sistemiyle okunamıyor.
+    store notes: “Notlar” uygulamasındaki notlarınız bu bilgisayarın sistemiyle okunamıyor.
+        help: Sistemi güncellemek işe yarayabilir. Yaramazsa başka bir bilgisayar kullanın.
+    store reminders: Anımsatıcılarınız bu bilgisayarın sistemiyle okunamıyor.
         help: Sistemi güncellemek işe yarayabilir. Yaramazsa başka bir bilgisayar kullanın.
 
 Phrases
 
 a_browser_on_this_computer (sentence)
     all: Bu bilgisayardaki bir tarayıcı.
+
+ability_all_chats (label)
+    all: Bike Rides: Tüm sohbetler
+
+ability_with_count (label)
+    all: Bike Rides: 2 uygulama
+    count 0: Bike Rides: 0 uygulama
+    count 1: Bike Rides: 1 uygulama
+    count 5: Bike Rides: 5 uygulama
+    count 1000000: Bike Rides: 1000000 uygulama
+    noun noun_calendar: Bike Rides: 2 takvim
+    noun noun_chat: Bike Rides: 2 sohbet
+    noun noun_command: Bike Rides: 2 komut
+    noun noun_contact_group: Bike Rides: 2 kişi listesi
+    noun noun_mail_command: Bike Rides: 2 e-posta komutu
+    noun noun_mailbox: Bike Rides: 2 posta kutusu
+    noun noun_note_folder: Bike Rides: 2 not klasörü
+    noun noun_reminder_list: Bike Rides: 2 anımsatıcı listesi
+    noun noun_site: Bike Rides: 2 web sitesi
+
+ability_with_two_counts (label)
+    all: Bike Rides: 2 uygulama ve 2 uygulama
+    count 0: Bike Rides: 0 uygulama ve 2 uygulama
+    count 1: Bike Rides: 1 uygulama ve 2 uygulama
+    count 5: Bike Rides: 5 uygulama ve 2 uygulama
+    count 1000000: Bike Rides: 1000000 uygulama ve 2 uygulama
+    noun noun_calendar: Bike Rides: 2 takvim ve 2 uygulama
+    noun noun_chat: Bike Rides: 2 sohbet ve 2 uygulama
+    noun noun_command: Bike Rides: 2 komut ve 2 uygulama
+    noun noun_contact_group: Bike Rides: 2 kişi listesi ve 2 uygulama
+    noun noun_mail_command: Bike Rides: 2 e-posta komutu ve 2 uygulama
+    noun noun_mailbox: Bike Rides: 2 posta kutusu ve 2 uygulama
+    noun noun_note_folder: Bike Rides: 2 not klasörü ve 2 uygulama
+    noun noun_reminder_list: Bike Rides: 2 anımsatıcı listesi ve 2 uygulama
+    noun noun_site: Bike Rides: 2 web sitesi ve 2 uygulama
+    second_count 0: Bike Rides: 2 uygulama ve 0 uygulama
+    second_count 1: Bike Rides: 2 uygulama ve 1 uygulama
+    second_count 5: Bike Rides: 2 uygulama ve 5 uygulama
+    second_count 1000000: Bike Rides: 2 uygulama ve 1000000 uygulama
+    second_noun noun_calendar: Bike Rides: 2 uygulama ve 2 takvim
+    second_noun noun_chat: Bike Rides: 2 uygulama ve 2 sohbet
+    second_noun noun_command: Bike Rides: 2 uygulama ve 2 komut
+    second_noun noun_contact_group: Bike Rides: 2 uygulama ve 2 kişi listesi
+    second_noun noun_mail_command: Bike Rides: 2 uygulama ve 2 e-posta komutu
+    second_noun noun_mailbox: Bike Rides: 2 uygulama ve 2 posta kutusu
+    second_noun noun_note_folder: Bike Rides: 2 uygulama ve 2 not klasörü
+    second_noun noun_reminder_list: Bike Rides: 2 uygulama ve 2 anımsatıcı listesi
+    second_noun noun_site: Bike Rides: 2 uygulama ve 2 web sitesi
 
 access_on_listed_sites (label)
     all: Bu kartta adı geçen web sitelerinde: “Gezinmek”
@@ -734,6 +805,12 @@ account (label)
 account_without_junk (label)
     without account: Başka hesap 2 (model.json) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
     without number: model.json (model.json) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+
+added_as_a_list_item (sentence)
+    all: Liste öğesi olarak eklenir.
+
+added_as_an_unticked_item (sentence)
+    all: İşaretlenmemiş öğe olarak eklenir.
 
 all_chats (label)
     all: Tüm sohbetler
@@ -792,6 +869,9 @@ allow_on_sites_for_a_while (button)
     sites 2 of 7: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 5 tane daha
     sites 2 of 1000002: En fazla 1:30 boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): a.txt, b.txt ve 1000000 tane daha
 
+allow_once (button)
+    all: Bir kez izin ver
+
 allow_this_call_once (button)
     all: Bir kez izin ver, yalnızca bu tek işlem için
 
@@ -804,6 +884,32 @@ allow_until_app_closes (button)
 always_allow_app (button)
     all: Her zaman izin ver: model.json
     without app: Her zaman izin ver: adı okunamayan bir uygulama
+
+always_allow_change (button)
+    all: Bu listedeki anımsatıcıları tamamlandı olarak işaretlemeye her zaman izin ver
+    change reminders.reopen: Bu listedeki anımsatıcıları tamamlanmadı olarak işaretlemeye her zaman izin ver
+    change reminders.create: Bu listeye anımsatıcı eklemeye her zaman izin ver
+    change reminders.edit: Bu listedeki anımsatıcıları düzenlemeye her zaman izin ver
+    change events.create: Bu takvimde etkinlik oluşturmaya her zaman izin ver
+    change events.edit: Bu takvimdeki etkinlikleri düzenlemeye her zaman izin ver
+    change contacts.create: Bu kartta belirtilen hesapta veya kişi listesinde kişi eklemeye her zaman izin ver
+    change contacts.edit: Bu kartta belirtilen hesapta veya kişi listesinde kişi bilgilerini düzenlemeye her zaman izin ver
+    change notes.create: Bu klasörde not oluşturmaya her zaman izin ver
+    change notes.append: Bu klasördeki notlara metin eklemeye her zaman izin ver
+    change notes.edit: Bu klasördeki notlarda metni yenisiyle değiştirmeye her zaman izin ver
+
+always_allow_change_note (sentence)
+    all: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlandı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change reminders.reopen: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlanmadı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change reminders.create: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listeye anımsatıcı ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change reminders.edit: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change events.create: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimde etkinlik oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change events.edit: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimdeki etkinlikleri düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change contacts.create: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu kartta belirtilen hesapta veya kişi listesinde kişi ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change contacts.edit: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu kartta belirtilen hesapta veya kişi listesinde kişi bilgilerini düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change notes.create: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasörde not oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change notes.append: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlara metin ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+    change notes.edit: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlarda metni yenisiyle değiştirebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
 
 always_allow_computer (button)
     all: Terminaller hariç bilgisayarın tamamına her zaman izin ver
@@ -887,6 +993,23 @@ ask_for_website_access (sentence)
     public browse: Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Gezinmek” ya da herkese açık tüm web sitelerinde “Gezinmek” erişimine izin verilsin mi?
     public edit: Fonsonun kendi tarayıcısı: Bu kartta adı geçen web sitelerinde “Gezinmek” ya da herkese açık tüm web sitelerinde “Düzenlemek” erişimine izin verilsin mi?
 
+ask_to_change_item (sentence)
+    all: Bu anımsatıcı tamamlandı olarak işaretlensin mi?
+    change reminders.reopen: Bu anımsatıcı tamamlanmadı olarak işaretlensin mi?
+    change reminders.create: Bu anımsatıcı eklensin mi?
+    change reminders.edit: Bu anımsatıcı düzenlensin mi?
+    change events.create: Bu etkinlik oluşturulsun mu?
+    change events.edit: Bu etkinlik düzenlensin mi?
+    change contacts.create: Bu kişi eklensin mi?
+    change contacts.edit: Bu kişinin bilgileri düzenlensin mi?
+    change notes.create: Bu not oluşturulsun mu?
+    change notes.append: Bu metin nota eklensin mi?
+    change notes.edit: Nottaki bu metin yenisiyle değiştirilsin mi?
+    change reminders.delete: Bu anımsatıcı silinsin mi?
+    change events.delete: Bu etkinlik silinsin mi?
+    change contacts.delete: Bu kişi silinsin mi?
+    change notes.delete: Bu not silinsin mi?
+
 ask_to_clear_the_record (sentence)
     all: Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
 
@@ -964,6 +1087,56 @@ can_read (sentence)
 can_read_and_act (sentence)
     all: Okuyabilir, düğmelere basabilir, alanları doldurabilir ve yazı yazabilir.
 
+change (label)
+    all: Değişiklik
+
+change_cannot_be_undone (sentence)
+    all: Anımsatıcıda burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+    item event: Etkinlikte burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+    item contact: Kişinin burada gösterilmeyen bilgileri olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+    item note: Notta burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+
+change_item (title)
+    all: Bir anımsatıcıyı tamamlandı olarak işaretlemek
+    change reminders.reopen: Bir anımsatıcıyı tamamlanmadı olarak işaretlemek
+    change reminders.create: Anımsatıcı eklemek
+    change reminders.edit: Bir anımsatıcıyı düzenlemek
+    change events.create: Etkinlik oluşturmak
+    change events.edit: Bir etkinliği düzenlemek
+    change contacts.create: Kişi eklemek
+    change contacts.edit: Bir kişinin bilgilerini düzenlemek
+    change notes.create: Not oluşturmak
+    change notes.append: Bir nota metin eklemek
+    change notes.edit: Bir nottaki metni yenisiyle değiştirmek
+    change reminders.delete: Bir anımsatıcıyı silmek
+    change events.delete: Bir etkinliği silmek
+    change contacts.delete: Bir kişiyi silmek
+    change notes.delete: Bir notu silmek
+
+change_permission (label)
+    all: Anımsatıcıları tamamlandı olarak işaretlemek
+    change reminders.reopen: Anımsatıcıları tamamlanmadı olarak işaretlemek
+    change reminders.create: Anımsatıcı eklemek
+    change reminders.edit: Anımsatıcıları düzenlemek
+    change events.create: Etkinlik oluşturmak
+    change events.edit: Etkinlikleri düzenlemek
+    change contacts.create: Kişi eklemek
+    change contacts.edit: Kişi bilgilerini düzenlemek
+    change notes.create: Not oluşturmak
+    change notes.append: Notlara metin eklemek
+    change notes.edit: Notlarda metni yenisiyle değiştirmek
+    change reminders.delete: Anımsatıcıları silmek
+    change events.delete: Etkinlikleri silmek
+    change contacts.delete: Kişileri silmek
+
+change_permission_place (label)
+    all: “model.json” listesi (model.json)
+    without account: “model.json” listesi
+    kind calendar: “model.json” takvimi (model.json)
+    kind contacts: “model.json” içindeki kişiler (model.json)
+    kind folder: “model.json” klasörü (model.json)
+    without place: Adsız liste (model.json)
+
 chats_it_may_read (label)
     all: Okunabilecek sohbetler
 
@@ -983,7 +1156,10 @@ commands (label)
     all: Komutlar
 
 contact_groups_it_may_read (label)
-    all: Okunabilecek kişi grupları
+    all: Okunabilecek kişi listeleri
+
+contact_leaves_every_group (sentence)
+    all: Kişi, kayıtlı olduğu hesaptan ve bulunduğu tüm kişi listelerinden silinir. Silme işlemi yalnızca bu kartta belirtilen hesapla veya listeyle sınırlı değildir.
 
 copy_a_login (title)
     all: Giriş bilgisi kopyalamak
@@ -1066,6 +1242,9 @@ in_a_new_empty_window (sentence)
 in_your_login_store (sentence)
     all: Bu bilgisayardaki Kimlik Bilgileri Kasası içinde.
 
+invitees_may_be_notified (sentence)
+    all: Davetlilere bildirim gönderilebilir.
+
 keep_it_locked (button)
     all: Kilitli kalsın
 
@@ -1101,6 +1280,9 @@ mail_it_may_read (label)
 mailboxes_it_may_read (label)
     all: Okunabilecek posta kutuları
 
+map_place_removed (sentence)
+    all: Etkinliğin konumu haritada da işaretli. Bu değişiklik haritadaki işareti kaldırır. Konum için yazılmış bir metin varsa o kalır.
+
 may_sign_you_out_elsewhere (sentence)
     all: Bazı web siteleri aynı anda tek bir oturuma izin verir. Burada oturum açarsanız diğer tarayıcılarınızda bu web sitesindeki oturumunuz kapanabilir.
 
@@ -1124,6 +1306,9 @@ named_access_covers (sentence)
     access edit: Düzenlemek: Sayfaları okumak, sıradan bağlantılara ve düğmelere tıklamak, yazı yazmak ve form alanlarını değiştirmek.
     access full: Tam site erişimi: Okumak, tıklamak, form doldurmak ve kalıcı değişiklikler yapmak. Kaydetme, gönderme ve paylaşma da buna dahildir. Oturum açma formları, ödeme formları ve tarayıcının tam olarak denetleyemediği formlar da gönderilebilir.
 
+no_alert_for_due_time (sentence)
+    all: Bu anımsatıcı için belirlenen saatte uyarı almazsınız.
+
 no_cookie_is_read (sentence)
     all: Fonso daha sonra bu siteyi sizin kimliğinizle kullanabilir. Hiçbir Fonso veya yardımcı ajan çerezlerin kendisini okumaz.
 
@@ -1132,6 +1317,17 @@ not_audited (sentence)
 
 note (label)
     all: Not
+
+note_folders_it_may_read (label)
+    all: Okunabilecek not klasörleri
+
+notes_keeps_recently_deleted (sentence)
+    all: “Notlar” uygulaması notu en fazla 30 gün “Son Silinenler” klasöründe tutar.
+
+nothing_would_be_different (sentence)
+    all: Bu anımsatıcıda hiçbir şey değişmez.
+    item event: Bu etkinlikte hiçbir şey değişmez.
+    item contact: Bu kişinin bilgilerinde hiçbir şey değişmez.
 
 noun_app (value)
     all: uygulama
@@ -1146,7 +1342,7 @@ noun_command (value)
     all: komut
 
 noun_contact_group (value)
-    all: kişi grubu
+    all: kişi listesi
 
 noun_mail_command (value)
     all: komut
@@ -1154,8 +1350,11 @@ noun_mail_command (value)
 noun_mailbox (value)
     all: posta kutusu
 
+noun_note_folder (value)
+    all: not klasörü
+
 noun_reminder_list (value)
-    all: hatırlatma listesi
+    all: anımsatıcı listesi
 
 noun_site (value)
     all: web sitesi
@@ -1175,6 +1374,9 @@ only_over_https (sentence)
 
 opened_after_sign_in (label)
     all: Oturum açtıktan sonra açılan sayfa
+
+organizer_turn_on_read_only (sentence)
+    all: Bu, Fonsoya yalnızca okuma izni verir. Değişiklik yapmak ayrı bir ayardır.
 
 original_email (label)
     all: Asıl e-posta
@@ -1216,7 +1418,7 @@ reading_and_acting_in_app (sentence)
     all: Bu uygulamanın içeriğini okumak ve uygulamada işlem yapmak.
 
 reminder_lists_it_may_read (label)
-    all: Okunabilecek hatırlatma listeleri
+    all: Okunabilecek anımsatıcı listeleri
 
 reply (button)
     all: Yanıtı gönder

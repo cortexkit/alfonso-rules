@@ -1,0 +1,5 @@
+agent_requests
+    Solicitudes de los Fonsos | Fonso requests
+    balanced, careful: Se te pregunta por las solicitudes de proyectos y paquetes de los Fonsos, con «Permitir siempre» | Fonsos' project and package requests ask you, with Always allow
+    locked: Se te pregunta por las solicitudes de proyectos y paquetes de los Fonsos, con la verificación del equipo | Fonsos' project and package requests ask you with the computer's check
+    open: Las solicitudes de proyectos y paquetes de los Fonsos se cumplen sin preguntar | Fonsos' project and package requests go ahead without asking

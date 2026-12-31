@@ -1,0 +1,484 @@
+workspaces: a long list
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  (Listed) 
+    Workspace: Bakery | 1 projet · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projet · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 projet · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projets · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projets · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projets · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projets · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projets · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projets · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projets · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projets · 9 Fonsos | workspace w-studio
+    Workspace: Sans espace de travail | 2 projets · 0 Fonso | no workspace
+  (New) 
+    New: Nouvel espace de travail… | Saisissez le nom | NameWorkspace
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur un autre de vos ordinateurs | AnotherComputer
+
+workspaces: an empty list
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  (New) 
+    New: Nouvel espace de travail… | Saisissez le nom | NameWorkspace
+
+workspaces: a name that is there
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+workspaces: a name that isn’t there
+  [Lighthouse]
+  (New) 
+    New: Créer l’espace de travail « Lighthouse » | Créez ensuite le premier projet de cet espace | make workspace Lighthouse
+
+workspaces: a part of names
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: Créer l’espace de travail « ard » | Créez ensuite le premier projet de cet espace | make workspace ard
+
+workspaces: still reading
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  Chargement des espaces de travail…
+  no rows
+
+workspaces: couldn’t be read
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  Impossible de charger les espaces de travail pour le moment.
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur l’ordinateur « Shed » | AnotherComputer
+
+workspaces: couldn’t be read, with a name
+  [Lighthouse]
+  Impossible de charger les espaces de travail pour le moment.
+  no rows
+
+projects of Studio: a long list
+  [Choisissez un projet ou nommez-en un nouveau]
+  (Listed) Projets
+    Project: Bakery | Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 01
+    Project: Poster 02 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 02
+    Project: Poster 03 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 03
+    Project: Poster 04 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 04
+    Project: Poster 05 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 05
+    Project: Poster 06 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 06
+    Project: Poster 07 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 07
+    Project: Poster 08 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 08
+    Project: Poster 09 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 09
+    Project: Poster 10 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 10
+    Project: Recipes | Le nouveau Fonso rendra compte à Ada | project w-studio/Recipes
+  (New) 
+    New: Nouveau projet à partir d’un dossier… | Ouvre le sélecteur de dossiers | FromFolder
+    New: Nouveau projet sans dossier… | Saisissez le nom | NameProject
+  (WorkspaceHead) Espace de travail
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur un autre de vos ordinateurs | AnotherComputer
+
+projects of Studio: an empty list
+  [Choisissez un projet ou nommez-en un nouveau]
+  (New) Projets
+    New: Nouveau projet à partir d’un dossier… | Ouvre le sélecteur de dossiers | FromFolder
+    New: Nouveau projet sans dossier… | Saisissez le nom | NameProject
+  (WorkspaceHead) Espace de travail
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+
+projects of Studio: a name that is there
+  [bakery]
+  (Listed) Projets
+    Project: Bakery | Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of Studio: a name that isn’t there
+  [Lighthouse]
+  (New) Projets
+    New: Créer le projet « Lighthouse » | Sans dossier : pour les tâches sans code ni fichiers | make project Lighthouse
+
+projects of Studio: a part of names
+  [ake]
+  (Listed) Projets
+    Project: Bakery | Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+  (New) 
+    New: Créer le projet « ake » | Sans dossier : pour les tâches sans code ni fichiers | make project ake
+
+projects of Studio: still reading
+  [Choisissez un projet ou nommez-en un nouveau]
+  Chargement des projets…
+  no rows
+
+projects of Studio: couldn’t be read
+  [Choisissez un projet ou nommez-en un nouveau]
+  Impossible de charger les projets pour le moment.
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur l’ordinateur « Shed » | AnotherComputer
+
+projects of Studio: couldn’t be read, with a name
+  [Lighthouse]
+  Impossible de charger les projets pour le moment.
+  no rows
+
+projects in no workspace: a long list
+  [Choisissez un projet]
+  (Listed) Projets
+    Project: Bakery | Sans responsable : le nouveau Fonso prendra la direction | project none/Bakery
+    Project: Letters | Le nouveau Fonso rendra compte à Ada | project none/Letters
+
+projects in no workspace: an empty list
+  [Choisissez un projet]
+  no rows
+
+projects in no workspace: a name that is there
+  [bakery]
+  (Listed) Projets
+    Project: Bakery | Sans responsable : le nouveau Fonso prendra la direction | project none/Bakery
+
+projects in no workspace: a name that isn’t there
+  [Lighthouse]
+  no rows
+
+projects in no workspace: a part of names
+  [ake]
+  (Listed) Projets
+    Project: Bakery | Sans responsable : le nouveau Fonso prendra la direction | project none/Bakery
+
+projects in no workspace: still reading
+  [Choisissez un projet]
+  Chargement des projets…
+  no rows
+
+projects in no workspace: couldn’t be read
+  [Choisissez un projet]
+  Impossible de charger les projets pour le moment.
+  no rows
+
+projects in no workspace: couldn’t be read, with a name
+  [Lighthouse]
+  Impossible de charger les projets pour le moment.
+  no rows
+
+a workspace for Bakery: a long list
+  Dans quel espace de travail placer Bakery ?
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  (Listed) 
+    Workspace: Bakery | 1 projet · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projet · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 projet · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projets · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projets · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projets · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projets · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projets · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projets · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projets · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projets · 9 Fonsos | workspace w-studio
+  (New) 
+    New: Nouvel espace de travail… | Saisissez le nom | NameWorkspace
+
+a workspace for Bakery: an empty list
+  Dans quel espace de travail placer Bakery ?
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  (New) 
+    New: Nouvel espace de travail… | Saisissez le nom | NameWorkspace
+
+a workspace for Bakery: a name that is there
+  Dans quel espace de travail placer Bakery ?
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+a workspace for Bakery: a name that isn’t there
+  Dans quel espace de travail placer Bakery ?
+  [Lighthouse]
+  (New) 
+    New: Créer l’espace de travail « Lighthouse » | Premier projet : Bakery | make workspace Lighthouse
+
+a workspace for Bakery: a part of names
+  Dans quel espace de travail placer Bakery ?
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: Créer l’espace de travail « ard » | Premier projet : Bakery | make workspace ard
+
+a workspace for Bakery: still reading
+  Dans quel espace de travail placer Bakery ?
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  Chargement des espaces de travail…
+  no rows
+
+a workspace for Bakery: couldn’t be read
+  Dans quel espace de travail placer Bakery ?
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  Impossible de charger les espaces de travail pour le moment.
+  no rows
+
+a workspace for Bakery: couldn’t be read, with a name
+  Dans quel espace de travail placer Bakery ?
+  [Lighthouse]
+  Impossible de charger les espaces de travail pour le moment.
+  no rows
+
+projects of a new workspace
+  [Choisissez un projet ou nommez-en un nouveau]
+  (New) Projets
+    New: Nouveau projet à partir d’un dossier… | Ouvre le sélecteur de dossiers | FromFolder
+    New: Nouveau projet sans dossier… | Saisissez le nom | NameProject
+
+projects of a new workspace: a name
+  [Trees]
+  (New) Projets
+    New: Créer le projet « Trees » | Sans dossier : pour les tâches sans code ni fichiers | make project Trees
+
+projects of Studio: the workspace’s name
+  [Studio]
+  (WorkspaceHead) Espace de travail
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+  (New) Projets
+    New: Créer le projet « Studio » | Sans dossier : pour les tâches sans code ni fichiers | make project Studio
+
+projects of Studio on a phone
+  [Choisissez un projet ou nommez-en un nouveau]
+  (Listed) 14 projets
+    Project: Bakery | Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 01
+    Project: Poster 02 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 02
+    Project: Poster 03 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 03
+    Project: Poster 04 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 04
+    Project: Poster 05 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 05
+    Project: Poster 06 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 06
+    Project: Poster 07 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 07
+    Project: Poster 08 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 08
+    Project: Poster 09 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 09
+    Project: Poster 10 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 10
+    Project: Recipes | Le nouveau Fonso rendra compte à Ada | project w-studio/Recipes
+  (New) 
+    Project: Sans projet | Pour les tâches hors projet | no project in Studio
+    New: Nouveau projet… | Saisissez le nom | NameProject
+  (WorkspaceHead) Espace de travail
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur un autre de vos ordinateurs | AnotherComputer
+
+projects of Studio on a phone: a part of names
+  [pro]
+  (WorkspaceHead) Espace de travail
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+  (New) Projets
+    Project: Sans projet | Pour les tâches hors projet | no project in Studio
+    New: Créer le projet « pro » | Sans dossier : pour les tâches sans code ni fichiers | make project pro
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur un autre de vos ordinateurs | AnotherComputer
+
+projects of Studio on a phone: an empty list
+  [Choisissez un projet ou nommez-en un nouveau]
+  (New) Projets
+    Project: Sans projet | Pour les tâches hors projet | no project in Studio
+    New: Nouveau projet… | Saisissez le nom | NameProject
+  (WorkspaceHead) Espace de travail
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+
+projects of Studio on a phone: still reading
+  [Choisissez un projet ou nommez-en un nouveau]
+  Chargement des projets…
+  (New) 
+    Project: Sans projet | Pour les tâches hors projet | no project in Studio
+
+projects in no workspace on a phone
+  [Choisissez un projet]
+  (Listed) 2 projets
+    Project: Bakery | Sans responsable : le nouveau Fonso prendra la direction | project none/Bakery
+    Project: Letters | Le nouveau Fonso rendra compte à Ada | project none/Letters
+
+workspaces, where nothing can be made
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+workspaces, where nothing can be made: no list
+  [Choisissez un espace de travail]
+  Impossible de charger les espaces de travail pour le moment.
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur l’ordinateur « Shed » | AnotherComputer
+
+projects, where nothing can be made
+  [Choisissez un projet]
+  (WorkspaceHead) Espace de travail
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+
+projects, where nothing can be made: a part of names
+  [ake]
+  (Listed) Projets
+    Project: Bakery | Sans espace de travail · Sans responsable : le nouveau Fonso prendra la direction | project none/Bakery
+    Project: Bakery | Dans Garden · Sans responsable : le nouveau Fonso prendra la direction | project w-garden/Bakery
+    Project: Bakery | Dans Garden shed | project w-shed/Bakery
+    Project: Bakery | Dans Studio · Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of all workspaces
+  [Choisissez un projet ou nommez-en un nouveau]
+  (Listed) Studio
+    Project: Bakery | Dans Studio · Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 01
+    Project: Poster 02 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 02
+    Project: Poster 03 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 03
+    Project: Poster 04 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 04
+    Project: Poster 05 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 05
+    Project: Poster 06 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 06
+    Project: Poster 07 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 07
+    Project: Poster 08 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 08
+    Project: Poster 09 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 09
+    Project: Poster 10 | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Poster 10
+    Project: Recipes | Le nouveau Fonso rendra compte à Ada | project w-studio/Recipes
+  (Listed) Autres projets
+    Project: Bakery | Sans espace de travail · Sans responsable : le nouveau Fonso prendra la direction | project none/Bakery
+    Project: Bakery | Dans Garden · Sans responsable : le nouveau Fonso prendra la direction | project w-garden/Bakery
+    Project: Bakery | Dans Garden shed | project w-shed/Bakery
+    Project: Beds | Sans responsable : le nouveau Fonso prendra la direction | project w-garden/Beds
+    Project: Letters | Sans espace de travail · Le nouveau Fonso rendra compte à Ada | project none/Letters
+    Project: Letters | Dans Garden shed · Le nouveau Fonso rendra compte au responsable en place | project w-shed/Letters
+  (New) 
+    Project: Sans projet | Pour les tâches hors projet | no project in Studio
+    New: Nouveau projet… | Saisissez le nom | NameProject
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur un autre de vos ordinateurs | AnotherComputer
+
+workspaces, with Studio chosen
+  [Choisissez un espace de travail ou nommez-en un nouveau]
+  (Listed) 
+    Workspace: Bakery | 1 projet · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projet · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 projet · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projets · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projets · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projets · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projets · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projets · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projets · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projets · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projets · 9 Fonsos | workspace w-studio
+    Workspace: Sans espace de travail | 2 projets · 0 Fonso | no workspace
+  (WorkspaceHead) 
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+  (New) 
+    New: Nouvel espace de travail… | Saisissez le nom | NameWorkspace
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur un autre de vos ordinateurs | AnotherComputer
+
+workspaces, with Studio chosen, where nothing can be made
+  [Choisissez un espace de travail]
+  (Listed) 
+    Workspace: Bakery | 1 projet · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 projets | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 projet · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 projet · 2 Fonsos | workspace w-2
+    Workspace: Market 3 | 2 projets · 3 Fonsos | workspace w-3
+    Workspace: Market 4 | 3 projets · 4 Fonsos | workspace w-4
+    Workspace: Market 5 | 4 projets · 5 Fonsos | workspace w-5
+    Workspace: Market 6 | 5 projets · 6 Fonsos | workspace w-6
+    Workspace: Market 7 | 6 projets · 7 Fonsos | workspace w-7
+    Workspace: Market 8 | 7 projets · 8 Fonsos | workspace w-8
+    Workspace: Market 9 | 8 projets · 9 Fonsos | workspace w-9
+    Workspace: Studio | 14 projets · 9 Fonsos | workspace w-studio
+    Workspace: Sans espace de travail | 2 projets · 0 Fonso | no workspace
+  (WorkspaceHead) 
+    Workspace: Responsable de l’espace de travail Studio | Dirige tous les projets de l’espace de travail Studio et vous rend compte | WorkspaceHead
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur un autre de vos ordinateurs | AnotherComputer
+
+projects of all workspaces: a workspace’s name
+  [Garden]
+  (Listed) Projets
+    Project: Bakery | Dans Garden · Sans responsable : le nouveau Fonso prendra la direction | project w-garden/Bakery
+    Project: Bakery | Dans Garden shed | project w-shed/Bakery
+    Project: Beds | Sans responsable : le nouveau Fonso prendra la direction | project w-garden/Beds
+    Project: Letters | Dans Garden shed · Le nouveau Fonso rendra compte au responsable en place | project w-shed/Letters
+  (New) 
+    New: Créer le projet « Garden » | Sans dossier : pour les tâches sans code ni fichiers | make project Garden
+
+projects of all workspaces: a name that is there
+  [bakery]
+  (Listed) Projets
+    Project: Bakery | Sans espace de travail · Sans responsable : le nouveau Fonso prendra la direction | project none/Bakery
+    Project: Bakery | Dans Garden · Sans responsable : le nouveau Fonso prendra la direction | project w-garden/Bakery
+    Project: Bakery | Dans Garden shed | project w-shed/Bakery
+    Project: Bakery | Dans Studio · Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of all workspaces: an empty list
+  [Choisissez un projet ou nommez-en un nouveau]
+  (New) Projets
+    Project: Sans projet | Pour les tâches hors projet | no project in Studio
+    New: Nouveau projet… | Saisissez le nom | NameProject
+
+projects of all workspaces: couldn’t be read
+  [Choisissez un projet ou nommez-en un nouveau]
+  Impossible de charger les projets pour le moment.
+  (New) 
+    Project: Sans projet | Pour les tâches hors projet | no project in Studio
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur l’ordinateur « Shed » | AnotherComputer
+
+projects of a new workspace on a phone
+  [Choisissez un projet ou nommez-en un nouveau]
+  (New) Projets
+    Project: Sans projet | Pour les tâches hors projet | no project in Orchard (new)
+    New: Nouveau projet… | Saisissez le nom | NameProject
+
+one other computer
+  [Choisissez un projet ou nommez-en un nouveau]
+  (New) Projets
+    Project: Sans projet | Pour les tâches hors projet | no project in Orchard (new)
+    New: Nouveau projet… | Saisissez le nom | NameProject
+  (AnotherComputer) 
+    New: Sur un autre ordinateur… | Créez d’abord le projet sur l’ordinateur « Shed » | AnotherComputer
+
+an app that can do nothing of it
+  [bakery]
+  (Listed) Projets
+    Project: Bakery | Le nouveau Fonso rendra compte à Clio | project w-studio/Bakery
+    Project: Bakery oven | Sans responsable : le nouveau Fonso prendra la direction | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+a workspace for a project without a name
+  Dans quel espace de travail placer ce projet ?
+  [Lighthouse]
+  (New) 
+    New: Créer l’espace de travail « Lighthouse » | Ce projet sera le premier de cet espace | make workspace Lighthouse
+
+around the lists
+  Nouveau Fonso…
+  Choisissez un espace de travail et un projet avant de recruter le Fonso
+  Créer
+  Nouveau Fonso
+  Choisir le dossier du projet
+  Choisir
+  Retour
+  Orchard (nouveau)
+  Trees (nouveau)

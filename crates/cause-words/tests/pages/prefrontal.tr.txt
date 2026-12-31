@@ -1160,6 +1160,9 @@ task_cost_changed
     all: Bu görevin tutabileceği para onaydan sonra değişti, bu yüzden görev bir sonraki adımdan önce durdu.
         help: Görevi veren Fonso ile konuşup yeniden başlatmasını isteyin. Tutar o zaman yeniden kontrol edilir.
 
+task_cost_declined
+    all: Sonraki adımın maliyetini onaylamadığınız için görev durdu.
+
 task_ended_without_result
     all: Bu görev bir hatayla bitti ve hiçbir sonuç vermedi.
 

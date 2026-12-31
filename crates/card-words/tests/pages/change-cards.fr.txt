@@ -1,0 +1,506 @@
+=== reminders.complete, with the standing approval
+
+Marquer un rappel comme terminé
+
+Marquer ce rappel comme terminé ?
+
+Reminders
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra marquer comme terminés les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à marquer comme terminés les rappels de cette liste ]
+[ Ne pas autoriser ]
+
+
+=== reminders.edit, a new due time with alerts
+
+Modifier un rappel
+
+Modifier ce rappel ?
+
+Reminders
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à modifier les rappels de cette liste ]
+[ Ne pas autoriser ]
+
+
+=== events.create, with the standing approval
+
+Créer un événement
+
+Créer cet événement ?
+
+Calendar
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des événements dans ce calendrier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à créer des événements dans ce calendrier ]
+[ Ne pas autoriser ]
+
+
+=== events.edit, an event with an invitee, once only
+
+Modifier un événement
+
+Modifier cet événement ?
+
+Calendar
+
+
+    Modification
+        Les personnes invitées recevront peut-être une notification.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== events.delete
+
+Supprimer un événement
+
+Supprimer cet événement ?
+
+Calendar
+
+
+    Modification
+        Les personnes invitées recevront peut-être une notification.
+        L’événement contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== contacts.edit, a contact in two groups, one of them shared
+
+Modifier un contact
+
+Modifier ce contact ?
+
+Contacts
+
+
+    Modification
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== reminders.delete, a text near the size limit
+
+Supprimer un rappel
+
+Supprimer ce rappel ?
+
+Reminders
+
+
+    Modification
+        Le rappel contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== notes.create, with the standing approval
+
+Créer une note
+
+Créer cette note ?
+
+Notes
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des notes dans ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à créer des notes dans ce dossier ]
+[ Ne pas autoriser ]
+
+
+=== notes.append, with the standing approval
+
+Ajouter du texte à une note
+
+Ajouter ce texte à la note ?
+
+Notes
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra ajouter du texte aux notes de ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à ajouter du texte aux notes de ce dossier ]
+[ Ne pas autoriser ]
+
+
+=== notes.append, in a shared folder, once only
+
+Ajouter du texte à une note
+
+Ajouter ce texte à la note ?
+
+Notes
+
+
+    Modification
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== notes.edit, with the standing approval
+
+Remplacer du texte dans une note
+
+Remplacer ce texte dans la note ?
+
+Notes
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra remplacer du texte dans les notes de ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à remplacer du texte dans les notes de ce dossier ]
+[ Ne pas autoriser ]
+
+
+=== notes.delete, once only
+
+Supprimer une note
+
+Supprimer cette note ?
+
+Notes
+
+
+    Modification
+        « Notes » conserve la note dans « Suppressions récentes » pendant 30 jours au maximum.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== reminders.complete
+
+Marquer un rappel comme terminé
+
+Marquer ce rappel comme terminé ?
+
+Reminders
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra marquer comme terminés les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à marquer comme terminés les rappels de cette liste ]
+[ Ne pas autoriser ]
+
+
+=== reminders.reopen
+
+Marquer un rappel comme non terminé
+
+Marquer ce rappel comme non terminé ?
+
+Reminders
+
+
+    Modification
+        Rien ne changerait dans ce rappel.
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra marquer comme non terminés les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à marquer comme non terminés les rappels de cette liste ]
+[ Ne pas autoriser ]
+
+
+=== reminders.create
+
+Créer un rappel
+
+Créer ce rappel ?
+
+Reminders
+
+
+    Modification
+        Ce rappel ne vous avertira pas à l’heure prévue.
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des rappels dans cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à créer des rappels dans cette liste ]
+[ Ne pas autoriser ]
+
+
+=== reminders.edit
+
+Modifier un rappel
+
+Modifier ce rappel ?
+
+Reminders
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à modifier les rappels de cette liste ]
+[ Ne pas autoriser ]
+
+
+=== events.create
+
+Créer un événement
+
+Créer cet événement ?
+
+Calendar
+
+
+    Modification
+        Rien ne changerait dans cet événement.
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des événements dans ce calendrier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à créer des événements dans ce calendrier ]
+[ Ne pas autoriser ]
+
+
+=== events.edit
+
+Modifier un événement
+
+Modifier cet événement ?
+
+Calendar
+
+
+    Modification
+        Le lieu de l’événement est aussi marqué sur la carte géographique. Cette modification enlève le repère sur la carte et conserve seulement le texte du lieu, s’il y en a un.
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier les événements de ce calendrier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à modifier les événements de ce calendrier ]
+[ Ne pas autoriser ]
+
+
+=== contacts.create
+
+Créer un contact
+
+Créer ce contact ?
+
+Contacts
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des contacts dans le compte ou la liste de contacts qui figure sur cette carte sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à créer des contacts dans le compte ou la liste de contacts qui figure sur cette carte ]
+[ Ne pas autoriser ]
+
+
+=== contacts.edit
+
+Modifier un contact
+
+Modifier ce contact ?
+
+Contacts
+
+
+    Modification
+        Rien ne changerait dans ce contact.
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier des contacts dans le compte ou la liste de contacts qui figure sur cette carte sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à modifier des contacts dans le compte ou la liste de contacts qui figure sur cette carte ]
+[ Ne pas autoriser ]
+
+
+=== notes.create
+
+Créer une note
+
+Créer cette note ?
+
+Notes
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des notes dans ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à créer des notes dans ce dossier ]
+[ Ne pas autoriser ]
+
+
+=== notes.append
+
+Ajouter du texte à une note
+
+Ajouter ce texte à la note ?
+
+Notes
+
+
+    Modification
+        Ajouté comme élément non coché.
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra ajouter du texte aux notes de ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à ajouter du texte aux notes de ce dossier ]
+[ Ne pas autoriser ]
+
+
+=== notes.edit
+
+Remplacer du texte dans une note
+
+Remplacer ce texte dans la note ?
+
+Notes
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra remplacer du texte dans les notes de ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à remplacer du texte dans les notes de ce dossier ]
+[ Ne pas autoriser ]
+
+
+=== reminders.delete
+
+Supprimer un rappel
+
+Supprimer ce rappel ?
+
+Reminders
+
+
+    Modification
+        Le rappel contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== events.delete
+
+Supprimer un événement
+
+Supprimer cet événement ?
+
+Calendar
+
+
+    Modification
+        Les personnes invitées recevront peut-être une notification.
+        L’événement contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== contacts.delete
+
+Supprimer un contact
+
+Supprimer ce contact ?
+
+Contacts
+
+
+    Modification
+        La suppression retire le contact du compte où il est enregistré et de toutes les listes de contacts auxquelles il appartient, pas seulement du compte ou de la liste qui figure sur cette carte.
+        Le contact contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== notes.delete
+
+Supprimer une note
+
+Supprimer cette note ?
+
+Notes
+
+
+    Modification
+        « Notes » conserve la note dans « Suppressions récentes » pendant 30 jours au maximum.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== notes.append, to a plain list
+
+Ajouter du texte à une note
+
+Ajouter ce texte à la note ?
+
+Notes
+
+
+    Modification
+        Ajouté comme élément de liste.
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra ajouter du texte aux notes de ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à ajouter du texte aux notes de ce dossier ]
+[ Ne pas autoriser ]
+
+
+=== notes.delete, with details not shown
+
+Supprimer une note
+
+Supprimer cette note ?
+
+Notes
+
+
+    Modification
+        La note contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== ability-note-folders
+
+Autoriser Cedar à utiliser la capacité « Notes » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+Le Fonso pourra seulement lire. Les modifications ont un réglage à part.
+
+Notes
+
+
+    Dossiers de notes qui peuvent être lus
+        ( ) Work
+
+[ Autoriser ]
+[ Refuser ]

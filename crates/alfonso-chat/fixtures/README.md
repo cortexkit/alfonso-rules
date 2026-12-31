@@ -9,6 +9,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | `call-card-v1` | Voice and Media; Chat Views | `call-card-v1` (recording version) |
 | `chat-list-account-wait-v1` | Chat Views | `chat-list-account-wait-v1` |
 | `chat-list-asleep-v1-pretag` | Chat Views | `chat-list-asleep-v1` |
+| `chat-list-awaits-record-v1` | Chat Views | An invented chat: a module’s notices before and after their records came, and when none came ([recording commit `4075c057`](https://github.com/cortexkit/occipital/commit/4075c057)) |
 | `chat-list-changed-by-v1` | Chat Views | `chat-list-changed-by-v1` (recording version) |
 | `chat-list-draft-6` | Chat Views | `chat-list-draft-7` |
 | `chat-list-kept-ends-v2` | Chat Views | the same |

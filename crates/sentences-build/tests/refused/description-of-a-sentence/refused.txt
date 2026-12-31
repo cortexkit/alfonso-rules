@@ -1,0 +1,1 @@
+en.ftl:2: only the name of a setting has `.description`

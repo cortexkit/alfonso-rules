@@ -1,0 +1,41 @@
+The page
+  WARTET AUF DICH
+  - Nightly backup check
+  - Processor watch: 5 von 24 fehlgeschlagen
+  - Self-check: 3 automatisch gestoppt
+  AKTIV
+  - Timed reminder: Als Nächstes: heute um 18:00 · 71
+  - Board reminders: Finds forgotten work on a Fonso’s board · 38
+  - Processor watch: Wakes the owner when a program works too hard · 24
+  - Morning note
+  - Nightly backup check
+  [Pausiert · 1]
+  [Entfernt]
+  [Was Fonsos einrichten können]
+  
+  HEUTE
+  - Send the old reminder · 29. Dez.
+  - Email the team · 18:00
+  MORGEN
+  - Order filters · 09:41
+  SPÄTER
+  - Check the report · 4. Jan. 2027
+  - Timed reminder 4 · 9. Jan. 2027
+
+Every sentence
+  headings: WARTET AUF DICH | AKTIV | PAUSIERT | HEUTE | MORGEN | SPÄTER | LÄUFE
+  links: Pausiert | Entfernt | Was Fonsos einrichten können
+  beside a found one: Pausiert
+  nothing: Noch keine Automatisierungen.
+  Approval: 1 wartet auf deine Genehmigung | 3 warten auf deine Genehmigung | 1 von 24 wartet auf deine Genehmigung | 5 von 24 warten auf deine Genehmigung
+  UpdateApproval: 1 wartet auf deine Genehmigung fürs Update | 3 warten auf deine Genehmigung fürs Update | 1 von 24 wartet auf deine Genehmigung fürs Update | 5 von 24 warten auf deine Genehmigung fürs Update
+  Key: 1 wartet auf einen Schlüssel | 3 warten auf einen Schlüssel | 1 von 24 wartet auf einen Schlüssel | 5 von 24 warten auf einen Schlüssel
+  SignIn: 1 wartet auf deine Anmeldung | 3 warten auf deine Anmeldung | 1 von 24 wartet auf deine Anmeldung | 5 von 24 warten auf deine Anmeldung
+  RunFailed: 1 fehlgeschlagen | 3 fehlgeschlagen | 1 von 24 fehlgeschlagen | 5 von 24 fehlgeschlagen
+  Decision: 1 braucht deine Entscheidung | 3 brauchen deine Entscheidung | 1 von 24 braucht deine Entscheidung | 5 von 24 brauchen deine Entscheidung
+  StoppedByComputer: 1 automatisch gestoppt | 3 automatisch gestoppt | 1 von 24 automatisch gestoppt | 5 von 24 automatisch gestoppt
+  StoppedByMove: 1 gestoppt: Fonso verschoben | 3 gestoppt: Fonso verschoben | 1 von 24 gestoppt: Fonso verschoben | 5 von 24 gestoppt: Fonso verschoben
+  next: Als Nächstes: heute um 18:00 | Als Nächstes: morgen um 09:41 | Als Nächstes: am 1. Mai um 09:05 | Als Nächstes: am 4. Jan. 2027 um 09:00
+  runs: Letzter Lauf | Letzte 20 Läufe | Alles in Ordnung
+  failed runs: 1 fehlgeschlagen | 3 fehlgeschlagen
+  no runs: Sie ist noch nicht gelaufen.

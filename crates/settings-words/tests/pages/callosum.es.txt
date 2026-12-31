@@ -1,0 +1,75 @@
+audit
+    Registro de auditoría | Audit
+
+audit.keep_days
+    Días que se guarda la auditoría | Days to keep audit records
+
+audit.max_records
+    Máximo de registros de auditoría | Maximum audit records
+
+cloud
+    Nube | Cloud
+
+cloud.relay_url
+    URL del servidor intermedio | Relay URL
+
+cloud.service_url
+    URL del servicio | Service URL
+
+devices
+    Dispositivos | Devices
+
+devices.access_changes_from
+    Desde dónde se concede acceso a dispositivos | Allow device access changes from
+
+devices.call_time_limit_minutes
+    Límite de tiempo por llamada | Call time limit
+
+devices.calls_at_once
+    Llamadas simultáneas | Concurrent calls
+
+devices.change_records_keep_hours
+    Horas que se guardan los cambios | Hours to keep change records
+
+devices.change_records_max
+    Máximo de registros de cambios | Maximum change records
+
+devices.change_records_max_mb
+    Espacio máximo para los cambios | Maximum change-record storage
+
+devices.confirm_hub_change
+    Verificar tu identidad para cambiar el centro | Verify it's you to change the message hub
+
+devices.confirm_sharing_on
+    Verificar tu identidad para empezar a compartir | Verify it's you to turn on sharing
+
+devices.live_watches
+    Seguimientos en directo | Live watches
+
+devices.max_message_mb
+    Tamaño máximo de mensaje | Maximum message size
+
+devices.quantum_safe_link
+    Conexiones resistentes a ataques cuánticos | Quantum-safe connections
+
+devices.reconnect_grace_seconds
+    Margen para volver a conectarse | Reconnect grace period
+
+network
+    Red | Network
+
+network.announce_on_local_network
+    Anunciarse en la red local | Announce on the local network
+
+network.listen_address
+    Dirección de escucha | Listen address
+
+network.router_port_mapping
+    Redirección de puertos del router (UPnP) | Router port mapping (UPnP)
+
+remote_tools
+    Herramientas remotas | Remote tools
+
+remote_tools.enabled
+    Usar herramientas de otros equipos | Use tools on other computers
+    locked: Tus herramientas de otros equipos están desactivadas | Your tools on other computers are off

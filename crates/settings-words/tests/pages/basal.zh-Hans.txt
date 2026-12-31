@@ -1,0 +1,27 @@
+flow_install
+    自动化审批 | Automation approvals
+
+flow_install.net_hosts
+    无需批准即可访问的网站 | Websites reachable without approval
+    careful, locked: 自动化访问任何网站都需要你的批准。 | Automations need your approval to reach any website.
+
+flow_install.persona
+    角色设定的自动化 | Persona automations
+    - 不询问我 | Don't ask
+    - 先询问我 | Ask me first
+    balanced, careful, open: 角色设定的自动化在一定限度内可以不询问你就启动。 | Persona automations can start without asking you, up to a limit.
+    locked: 角色设定的自动化需要你的批准才能启动。 | Persona automations need your approval to start.
+
+flow_install.self
+    Fonso 自己的自动化 | Own automations
+    - 不询问我 | Don't ask
+    - 先询问我 | Ask me first
+    balanced, careful, open: 只向创建者汇报的自动化可以不询问你就启动。 | Automations that report only to their creator can start without asking you.
+    locked: 只向创建者汇报的自动化需要你的批准才能启动。 | Automations that report only to their creator need your approval to start.
+
+flow_install.workspace
+    工作区的自动化 | Workspace automations
+    - 不询问我 | Don't ask
+    - 先询问我 | Ask me first
+    balanced, open: Fonso 可以不询问你就启动工作区的自动化。 | A Fonso can start workspace automations without asking you.
+    careful, locked: Fonso 启动工作区的自动化之前会询问。 | A Fonso asks before starting a workspace automation.

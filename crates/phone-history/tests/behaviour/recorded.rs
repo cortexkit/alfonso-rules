@@ -721,6 +721,68 @@ fn recorded_delete(set: &str) {
     assert_eq!(rows, [remains]);
 }
 
+/// Browser and Computer Use reports calendars and reminder lists that a person took away from a Fonso. Its reports are recorded, and the
+/// entries that Approvals makes of them are put together here as in its own recordings.
+#[test]
+fn removed_calendars_and_reminder_lists_are_said_with_their_number_in_each_language() {
+    let approvals = |code: &str| json!({"module": "cingulate", "code": code});
+    let fact = |label: Value, value: Value| json!({"label": label, "value": value});
+    let file = folder("ability-removals-v1").join("reports.json");
+    let reports: Value = serde_json::from_slice(&fs::read(file).unwrap()).unwrap();
+    let mut rows = Vec::new();
+    for report in reports.as_array().unwrap() {
+        assert_eq!(report["method"], "permissions.report_removed");
+        assert_eq!(report["params"]["pressed"], "ability_reduced");
+        rows.extend(report["params"]["rows"].as_array().unwrap().iter().cloned());
+    }
+    assert_eq!(rows.len(), 4);
+    let mut page = String::new();
+    for language in sentences::Language::ALL {
+        writeln!(page, "== {}", language.tag()).unwrap();
+        for row in &rows {
+            let what = &row["scope_label"];
+            let mut said = row["words"]["scope_label"].clone();
+            said["module"] = json!("cerebellum");
+            let mut phone = only(json!({
+                "id": "rm_report_cerebellum:1", "kind": "permission_removed", "answeredAtMs": 1_798_700_000_000_i64,
+                "answeredBy": {"kind": "person", "place": "this_computer"}, "was": "allow",
+                "subject": {"agentId": "cedar", "headAgentId": "cedar", "label": "Cedar"},
+                "summary": format!("Revoked · {}", what.as_str().unwrap()),
+                "choice": {"id": "this_computer", "answer": "Revoked", "label": "Revoked", "effect": "remove"},
+                "details": [
+                    fact(json!("Revoked with"), json!("Keeping fewer choices for the ability")),
+                    fact(json!("Permission"), what.clone()),
+                ],
+                "words": {
+                    "summary": {"join": "dots", "of": [approvals("history_revoked"), said]},
+                    "choice": {"answer": approvals("answer_revoked")},
+                    "details": [
+                        fact(approvals("revoked_with"), approvals("by_ability_reduced")),
+                        fact(approvals("permission"), said),
+                    ],
+                },
+            }));
+            phone.history.set_language(language);
+            let row = phone.page().rows[0].clone();
+            let summary = displayed(row.wording.as_ref().unwrap(), "summary").unwrap();
+            assert!(phone.history.open_answer(&row.key));
+            let words = phone.history.answer().unwrap().wording.unwrap();
+            assert_eq!(words.language, language.tag());
+            writeln!(page, "* {summary}").unwrap();
+            for at in 0..2 {
+                let [label, value] = ["label", "value"]
+                    .map(|part| displayed(&words, &format!("details/{at}/{part}")).unwrap());
+                writeln!(page, "    {label} | {value}").unwrap();
+            }
+        }
+    }
+    let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/behaviour/ability-removals.txt");
+    if std::env::var("PHONE_HISTORY_PAGES").is_ok_and(|what| what == "write") {
+        fs::write(&path, &page).expect("it can be written");
+    }
+    assert_eq!(page, fs::read_to_string(&path).unwrap_or_default());
+}
+
 /// A press in a module can take many permissions away at once. That's one entry, with a line for each of them.
 #[test]
 fn what_a_press_in_a_module_took_away_is_one_entry() {

@@ -533,6 +533,20 @@ fn buttons(page: &mut Reads) {
         let its = sheet(what);
         page.button(Some(&words::page(&its, &around).yes.unwrap().button));
     }
+    page.case("Installing · Nothing is signed here, and the app draws a sign for the check");
+    let with_sign = package_words::App {
+        device: Device::AndroidPhone,
+        check: CheckBy::Icon,
+        ..app
+    };
+    let around = words::Around {
+        app: &with_sign,
+        computer: &by_id,
+    };
+    for what in whats() {
+        let its = sheet(what);
+        page.button(Some(&words::page(&its, &around).yes.unwrap().button));
+    }
 }
 
 fn devices(page: &mut Reads) {

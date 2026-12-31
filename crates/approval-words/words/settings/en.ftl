@@ -605,6 +605,9 @@ settings_hidden_same = the same hidden value
 # New value is hidden and the app cannot tell whether it changed.
 settings_hidden_unknown = hidden, can’t tell
 
+# The name of a changed setting with the heading before it under which the setting stands on its page, such as “Search: Enabled”. Both are finished texts.
+settings_in_group = { $group }: { $setting }
+
 # Note by the no-side choice. The edited file stays on disk but the new settings do not take effect.
 # “Approved ones” are the previously approved settings, not the edits in that file.
 settings_keep_note = If you keep the approved ones, the file stays as it is and its new values have no effect.

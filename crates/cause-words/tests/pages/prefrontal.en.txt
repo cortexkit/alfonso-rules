@@ -1160,6 +1160,9 @@ task_cost_changed
     all: What this task can cost has changed since it was approved, so the task stopped before the next step.
         help: Ask its Fonso to start it again. The cost is checked again then.
 
+task_cost_declined
+    all: You didn’t allow what its next step costs, so it stopped.
+
 task_ended_without_result
     all: This task ended with an error and delivered nothing.
 

@@ -73,6 +73,8 @@ key_store_unavailable = { $computer ->
        *[other] { $computer } 的密码存储已锁定或没有响应。
     }
     .help = 请将它解锁，让保险库能够读取自己的密钥。
+restore_no_recovery_key = 这份备份中的保险库从未有过恢复密钥，因此谁也无法打开它的副本。你的其他数据仍然可以恢复。
+    .help = 请在这台电脑上重新登录，并重新保存你的密钥和密码。
 needs_recovery_key = 保险库需要这份备份的恢复密钥。
     .help = 请输入创建这份备份时你持有的恢复密钥。
 needs_sign_in = 有一个已保存的密钥或登录需要处理。

@@ -97,8 +97,6 @@ post_models_changed = Die Liste der KI-Modelle hat sich gerade geändert.
 
 post_models_other = Die Liste der KI-Modelle kann gerade nicht verwendet werden.
 
-post_files = Dateien werden gesendet…
-
 post_storage = { WORDS($device, -this-device-first) } kann gerade nichts speichern
 
 post_storage_text = Die Nachricht kann erst gesendet werden, wenn sie gespeichert ist.

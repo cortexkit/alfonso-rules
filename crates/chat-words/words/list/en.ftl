@@ -223,6 +223,9 @@ watch_matched = Watch matched
 still_running = Still running
 command_ended = Ended
 
+# The second line of a small card in the chat, below the name of the part of CortexKit that sent it, until the card has its details.
+notice_sent = Sent a notice
+
 # At the end of a command notice. $code: the system's numeric exit code; 0 means success.
 command_exit = Exit { $code }
 

@@ -107,7 +107,11 @@ pub struct ChoiceSays {
 /// Words for the question before revoking a permission or lifting a refusal.
 pub fn question(q: &Question, app: &App<'_>) -> QuestionSays {
     let l = app.language;
-    let mut paragraphs = vec![Reading::own(q.subject.as_str())];
+    let read = q.read.as_ref();
+    let mut paragraphs = vec![Reading::filed(
+        read.and_then(|read| read.subject.as_ref()),
+        q.subject.as_str(),
+    )];
     if let Some(held) = &q.held_by {
         paragraphs.push(Reading::own(held.as_str()));
     }
@@ -116,13 +120,19 @@ pub fn question(q: &Question, app: &App<'_>) -> QuestionSays {
         .as_ref()
         .filter(|_| !matches!(q.mail, Some(Mail::Rule(_))))
     {
-        paragraphs.push(Reading::of_a_row(l, sentence.as_str(), q.names_actions));
+        paragraphs.push(match read.and_then(|read| read.scope.as_ref()) {
+            Some(scope) => Reading::filed(Some(scope), sentence.as_str()),
+            None => Reading::of_a_row(l, sentence.as_str(), q.names_actions),
+        });
     }
     if let Some(mail) = &q.mail {
         paragraphs.extend(rows::mail(mail, app, true).into_iter().map(Reading::app));
     }
     if let Some(note) = &q.removal_note {
-        paragraphs.push(Reading::own(note.as_str()));
+        paragraphs.push(Reading::filed(
+            read.and_then(|read| read.removal_note.as_ref()),
+            note.as_str(),
+        ));
     }
     let mut afterwards = Vec::new();
     if q.asks_again {

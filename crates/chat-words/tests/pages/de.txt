@@ -2163,6 +2163,11 @@ list/not_deleted
     Nicht gelöscht: ‹reason›
 
 
+list/notice_sent
+    Sent a notice
+    Hat einen Hinweis gesendet
+
+
 list/older_need_update
     Older messages need a newer version of CortexKit. Update it on this computer to read them.
     Für ältere Nachrichten ist eine neuere Version von CortexKit nötig. Aktualisiere CortexKit auf diesem Computer, um sie zu lesen.
@@ -3250,6 +3255,11 @@ steps/board_changes
     5 Änderungen
 
 
+steps/board_now
+    Working on the board
+    Arbeitet am Board
+
+
 steps/board_read_did
     Read the board 3 times
     Board 3-mal gelesen
@@ -3754,6 +3764,11 @@ steps/note_write_title
     Notiz schreiben
 
 
+steps/notes_now
+    Working with notes
+    Arbeitet mit Notizen
+
+
 steps/notice_send_did
     Sent 3 notices
     3 Hinweise gesendet
@@ -3825,6 +3840,11 @@ steps/panel_list_now
 steps/panel_list_title
     List consults
     Beratungen auflisten
+
+
+steps/panel_now
+    Working with a panel
+    Nutzt die Modellberatung
 
 
 steps/panel_pause_now
@@ -4131,6 +4151,11 @@ steps/research_title
     Recherche
 
 
+steps/review_now
+    Working on a review
+    Arbeitet an einer Durchsicht
+
+
 steps/room_close_now
     Closing a room
     Schließt einen Raum
@@ -4274,6 +4299,11 @@ steps/rooms_manage_did
     Räume verwaltet
 
 
+steps/rooms_now
+    Working with rooms
+    Verwaltet Räume
+
+
 steps/run_command_now
     Running a command
     Führt einen Befehl aus
@@ -4402,6 +4432,96 @@ steps/unknown_tool_now
 steps/unseen_tool_now
     Using ‹tool›
     Verwendet ‹tool›
+
+
+steps/unwritten_automation
+    Automation…
+    Automatisierung…
+
+
+steps/unwritten_board
+    Board…
+    Board…
+
+
+steps/unwritten_browser
+    Browser…
+    Browser…
+
+
+steps/unwritten_command
+    Command…
+    Befehl…
+
+
+steps/unwritten_computer
+    Computer…
+    Computer…
+
+
+steps/unwritten_file
+    File…
+    Datei…
+
+
+steps/unwritten_file_change
+    File change…
+    Dateiänderung…
+
+
+steps/unwritten_memory
+    Memory…
+    Gedächtnis…
+
+
+steps/unwritten_messages
+    Messages…
+    Nachrichten…
+
+
+steps/unwritten_note
+    Note…
+    Notiz…
+
+
+steps/unwritten_panel
+    Panel…
+    Beratung…
+
+
+steps/unwritten_program
+    Program…
+    Programm…
+
+
+steps/unwritten_question
+    Question…
+    Frage…
+
+
+steps/unwritten_research
+    Research…
+    Recherche…
+
+
+steps/unwritten_review
+    Review…
+    Durchsicht…
+
+
+steps/unwritten_room
+    Room…
+    Raum…
+
+
+steps/unwritten_search
+    Search…
+    Suche…
+
+
+steps/unwritten_worker
+    Worker…
+    Hilfsagent…
 
 
 steps/use_browser_did

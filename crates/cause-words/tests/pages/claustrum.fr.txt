@@ -230,6 +230,10 @@ restore_chat_key_conflict
     count 1000000: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 1000000 de leurs clés n’ont pas pu être reprises de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
 
+restore_no_recovery_key
+    all: Le coffre de cette sauvegarde n’a jamais eu de clé de récupération. Personne ne peut donc en ouvrir la copie. Vos autres données peuvent quand même être restaurées.
+        help: Reconnectez-vous sur cet ordinateur, puis enregistrez de nouveau vos clés et vos mots de passe.
+
 restore_not_accepted
     all: Le coffre n’a pas pu reprendre 2 éléments enregistrés de la sauvegarde.
         help: Gardez la sauvegarde. Si un service ne fonctionne plus, vérifiez ses réglages ou demandez de l’aide sur cortexkit.io/support.

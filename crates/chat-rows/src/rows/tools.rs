@@ -31,6 +31,7 @@ use crate::chat_levels::Kind;
 
 mod did;
 mod heads;
+mod unwritten;
 
 pub use did::Did;
 
@@ -347,6 +348,25 @@ impl AskTo {
             _ => None,
         }
     }
+}
+
+/// Whether the input of a call of `tool` decides what kind of thing it does.
+pub fn needs_input(tool: &str) -> bool {
+    unwritten::row(tool, false, Language::English).is_some()
+}
+
+/// The row of a call of `tool` whose input isn't here: it's still being written, or it's too long for the list. It never supposes what the call
+/// does. `is_over`: the call has ended.
+pub fn row_without_input(tool: &str, is_over: bool, ask_to: &AskTo, language: Language) -> Row {
+    unwritten::row(tool, is_over, language).unwrap_or_else(|| {
+        let row = row(tool, &Input::default(), ask_to, &|_| None, language);
+        // Its note counts what nobody has written yet.
+        Row {
+            trailing: None,
+            named_by_tool: true,
+            ..row
+        }
+    })
 }
 
 /// The row of a call of `tool` with `input`, in a chat whose asks go to

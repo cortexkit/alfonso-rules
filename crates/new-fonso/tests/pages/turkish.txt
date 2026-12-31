@@ -1,0 +1,488 @@
+workspaces: a long list
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  (Listed) 
+    Workspace: Bakery | 1 proje · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 proje · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 proje · 2 Fonso | workspace w-2
+    Workspace: Market 3 | 2 proje · 3 Fonso | workspace w-3
+    Workspace: Market 4 | 3 proje · 4 Fonso | workspace w-4
+    Workspace: Market 5 | 4 proje · 5 Fonso | workspace w-5
+    Workspace: Market 6 | 5 proje · 6 Fonso | workspace w-6
+    Workspace: Market 7 | 6 proje · 7 Fonso | workspace w-7
+    Workspace: Market 8 | 7 proje · 8 Fonso | workspace w-8
+    Workspace: Market 9 | 8 proje · 9 Fonso | workspace w-9
+    Workspace: Studio | 14 proje · 9 Fonso | workspace w-studio
+    Workspace: Çalışma alanı dışında | 2 proje · 0 Fonso | no workspace
+  (New) 
+    New: Yeni çalışma alanı… | Adını yazın | NameWorkspace
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+workspaces: an empty list
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  (New) 
+    New: Yeni çalışma alanı… | Adını yazın | NameWorkspace
+
+workspaces: a name that is there
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+workspaces: a name that isn’t there
+  [Lighthouse]
+  (New) 
+    New: “Lighthouse” çalışma alanını oluştur | Sonra ilk projesini oluşturun | make workspace Lighthouse
+
+workspaces: a part of names
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: “ard” çalışma alanını oluştur | Sonra ilk projesini oluşturun | make workspace ard
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+workspaces: still reading
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  Çalışma alanları yükleniyor…
+  no rows
+
+workspaces: couldn’t be read
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  Çalışma alanları şu anda yüklenemiyor.
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi Shed bilgisayarında oluşturun | AnotherComputer
+
+workspaces: couldn’t be read, with a name
+  [Lighthouse]
+  Çalışma alanları şu anda yüklenemiyor.
+  no rows
+
+projects of Studio: a long list
+  [Bir proje seçin veya yenisinin adını yazın]
+  (Listed) Projeler
+    Project: Bakery | Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 01
+    Project: Poster 02 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 02
+    Project: Poster 03 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 03
+    Project: Poster 04 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 04
+    Project: Poster 05 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 05
+    Project: Poster 06 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 06
+    Project: Poster 07 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 07
+    Project: Poster 08 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 08
+    Project: Poster 09 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 09
+    Project: Poster 10 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 10
+    Project: Recipes | Yeni Fonso, Ada adlı Fonsoya bağlı olacak | project w-studio/Recipes
+  (New) 
+    New: Klasörden yeni proje… | Klasör seçme penceresini açar | FromFolder
+    New: Klasörsüz yeni proje… | Adını yazın | NameProject
+  (WorkspaceHead) Çalışma alanı
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+projects of Studio: an empty list
+  [Bir proje seçin veya yenisinin adını yazın]
+  (New) Projeler
+    New: Klasörden yeni proje… | Klasör seçme penceresini açar | FromFolder
+    New: Klasörsüz yeni proje… | Adını yazın | NameProject
+  (WorkspaceHead) Çalışma alanı
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+
+projects of Studio: a name that is there
+  [bakery]
+  (Listed) Projeler
+    Project: Bakery | Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of Studio: a name that isn’t there
+  [Lighthouse]
+  (New) Projeler
+    New: “Lighthouse” projesini oluştur | Klasörsüz: kod veya dosya içermeyen işler için | make project Lighthouse
+
+projects of Studio: a part of names
+  [ake]
+  (Listed) Projeler
+    Project: Bakery | Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+  (New) 
+    New: “ake” projesini oluştur | Klasörsüz: kod veya dosya içermeyen işler için | make project ake
+
+projects of Studio: still reading
+  [Bir proje seçin veya yenisinin adını yazın]
+  Projeler yükleniyor…
+  no rows
+
+projects of Studio: couldn’t be read
+  [Bir proje seçin veya yenisinin adını yazın]
+  Projeler şu anda yüklenemiyor.
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi Shed bilgisayarında oluşturun | AnotherComputer
+
+projects of Studio: couldn’t be read, with a name
+  [Lighthouse]
+  Projeler şu anda yüklenemiyor.
+  no rows
+
+projects in no workspace: a long list
+  [Bir proje seçin]
+  (Listed) Projeler
+    Project: Bakery | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project none/Bakery
+    Project: Letters | Yeni Fonso, Ada adlı Fonsoya bağlı olacak | project none/Letters
+
+projects in no workspace: an empty list
+  [Bir proje seçin]
+  no rows
+
+projects in no workspace: a name that is there
+  [bakery]
+  (Listed) Projeler
+    Project: Bakery | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project none/Bakery
+
+projects in no workspace: a name that isn’t there
+  [Lighthouse]
+  no rows
+
+projects in no workspace: a part of names
+  [ake]
+  (Listed) Projeler
+    Project: Bakery | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project none/Bakery
+
+projects in no workspace: still reading
+  [Bir proje seçin]
+  Projeler yükleniyor…
+  no rows
+
+projects in no workspace: couldn’t be read
+  [Bir proje seçin]
+  Projeler şu anda yüklenemiyor.
+  no rows
+
+projects in no workspace: couldn’t be read, with a name
+  [Lighthouse]
+  Projeler şu anda yüklenemiyor.
+  no rows
+
+a workspace for Bakery: a long list
+  Bakery hangi çalışma alanına eklensin?
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  (Listed) 
+    Workspace: Bakery | 1 proje · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 proje · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 proje · 2 Fonso | workspace w-2
+    Workspace: Market 3 | 2 proje · 3 Fonso | workspace w-3
+    Workspace: Market 4 | 3 proje · 4 Fonso | workspace w-4
+    Workspace: Market 5 | 4 proje · 5 Fonso | workspace w-5
+    Workspace: Market 6 | 5 proje · 6 Fonso | workspace w-6
+    Workspace: Market 7 | 6 proje · 7 Fonso | workspace w-7
+    Workspace: Market 8 | 7 proje · 8 Fonso | workspace w-8
+    Workspace: Market 9 | 8 proje · 9 Fonso | workspace w-9
+    Workspace: Studio | 14 proje · 9 Fonso | workspace w-studio
+  (New) 
+    New: Yeni çalışma alanı… | Adını yazın | NameWorkspace
+
+a workspace for Bakery: an empty list
+  Bakery hangi çalışma alanına eklensin?
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  (New) 
+    New: Yeni çalışma alanı… | Adını yazın | NameWorkspace
+
+a workspace for Bakery: a name that is there
+  Bakery hangi çalışma alanına eklensin?
+  [ garden ]
+  (Listed) 
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+
+a workspace for Bakery: a name that isn’t there
+  Bakery hangi çalışma alanına eklensin?
+  [Lighthouse]
+  (New) 
+    New: “Lighthouse” çalışma alanını oluştur | İlk projesi: Bakery | make workspace Lighthouse
+
+a workspace for Bakery: a part of names
+  Bakery hangi çalışma alanına eklensin?
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (New) 
+    New: “ard” çalışma alanını oluştur | İlk projesi: Bakery | make workspace ard
+
+a workspace for Bakery: still reading
+  Bakery hangi çalışma alanına eklensin?
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  Çalışma alanları yükleniyor…
+  no rows
+
+a workspace for Bakery: couldn’t be read
+  Bakery hangi çalışma alanına eklensin?
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  Çalışma alanları şu anda yüklenemiyor.
+  no rows
+
+a workspace for Bakery: couldn’t be read, with a name
+  Bakery hangi çalışma alanına eklensin?
+  [Lighthouse]
+  Çalışma alanları şu anda yüklenemiyor.
+  no rows
+
+projects of a new workspace
+  [Bir proje seçin veya yenisinin adını yazın]
+  (New) Projeler
+    New: Klasörden yeni proje… | Klasör seçme penceresini açar | FromFolder
+    New: Klasörsüz yeni proje… | Adını yazın | NameProject
+
+projects of a new workspace: a name
+  [Trees]
+  (New) Projeler
+    New: “Trees” projesini oluştur | Klasörsüz: kod veya dosya içermeyen işler için | make project Trees
+
+projects of Studio: the workspace’s name
+  [Studio]
+  (WorkspaceHead) Çalışma alanı
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+  (New) Projeler
+    New: “Studio” projesini oluştur | Klasörsüz: kod veya dosya içermeyen işler için | make project Studio
+
+projects of Studio on a phone
+  [Bir proje seçin veya yenisinin adını yazın]
+  (Listed) 14 proje
+    Project: Bakery | Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 01
+    Project: Poster 02 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 02
+    Project: Poster 03 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 03
+    Project: Poster 04 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 04
+    Project: Poster 05 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 05
+    Project: Poster 06 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 06
+    Project: Poster 07 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 07
+    Project: Poster 08 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 08
+    Project: Poster 09 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 09
+    Project: Poster 10 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 10
+    Project: Recipes | Yeni Fonso, Ada adlı Fonsoya bağlı olacak | project w-studio/Recipes
+  (New) 
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Studio
+    New: Yeni proje… | Adını yazın | NameProject
+  (WorkspaceHead) Çalışma alanı
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+projects of Studio on a phone: a part of names
+  [pro]
+  (WorkspaceHead) Çalışma alanı
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+  (New) Projeler
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Studio
+    New: “pro” projesini oluştur | Klasörsüz: kod veya dosya içermeyen işler için | make project pro
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+projects of Studio on a phone: an empty list
+  [Bir proje seçin veya yenisinin adını yazın]
+  (New) Projeler
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Studio
+    New: Yeni proje… | Adını yazın | NameProject
+  (WorkspaceHead) Çalışma alanı
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+
+projects of Studio on a phone: still reading
+  [Bir proje seçin veya yenisinin adını yazın]
+  Projeler yükleniyor…
+  (New) 
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Studio
+
+projects in no workspace on a phone
+  [Bir proje seçin]
+  (Listed) 2 proje
+    Project: Bakery | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project none/Bakery
+    Project: Letters | Yeni Fonso, Ada adlı Fonsoya bağlı olacak | project none/Letters
+
+workspaces, where nothing can be made
+  [ard]
+  (Listed) 
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+workspaces, where nothing can be made: no list
+  [Bir çalışma alanı seçin]
+  Çalışma alanları şu anda yüklenemiyor.
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi Shed bilgisayarında oluşturun | AnotherComputer
+
+projects, where nothing can be made
+  [Bir proje seçin]
+  (WorkspaceHead) Çalışma alanı
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+
+projects, where nothing can be made: a part of names
+  [ake]
+  (Listed) Projeler
+    Project: Bakery | Çalışma alanı dışında · Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project none/Bakery
+    Project: Bakery | Garden çalışma alanında · Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-garden/Bakery
+    Project: Bakery | Garden shed çalışma alanında | project w-shed/Bakery
+    Project: Bakery | Studio çalışma alanında · Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of all workspaces
+  [Bir proje seçin veya yenisinin adını yazın]
+  (Listed) Studio
+    Project: Bakery | Studio çalışma alanında · Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+    Project: Poster 01 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 01
+    Project: Poster 02 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 02
+    Project: Poster 03 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 03
+    Project: Poster 04 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 04
+    Project: Poster 05 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 05
+    Project: Poster 06 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 06
+    Project: Poster 07 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 07
+    Project: Poster 08 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 08
+    Project: Poster 09 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 09
+    Project: Poster 10 | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Poster 10
+    Project: Recipes | Yeni Fonso, Ada adlı Fonsoya bağlı olacak | project w-studio/Recipes
+  (Listed) Diğer projeler
+    Project: Bakery | Çalışma alanı dışında · Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project none/Bakery
+    Project: Bakery | Garden çalışma alanında · Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-garden/Bakery
+    Project: Bakery | Garden shed çalışma alanında | project w-shed/Bakery
+    Project: Beds | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-garden/Beds
+    Project: Letters | Çalışma alanı dışında · Yeni Fonso, Ada adlı Fonsoya bağlı olacak | project none/Letters
+    Project: Letters | Garden shed çalışma alanında · Yeni Fonso, sorumlu Fonsoya bağlı olacak | project w-shed/Letters
+  (New) 
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Studio
+    New: Yeni proje… | Adını yazın | NameProject
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+workspaces, with Studio chosen
+  [Bir çalışma alanı seçin veya yenisinin adını yazın]
+  (Listed) 
+    Workspace: Bakery | 1 proje · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 proje · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 proje · 2 Fonso | workspace w-2
+    Workspace: Market 3 | 2 proje · 3 Fonso | workspace w-3
+    Workspace: Market 4 | 3 proje · 4 Fonso | workspace w-4
+    Workspace: Market 5 | 4 proje · 5 Fonso | workspace w-5
+    Workspace: Market 6 | 5 proje · 6 Fonso | workspace w-6
+    Workspace: Market 7 | 6 proje · 7 Fonso | workspace w-7
+    Workspace: Market 8 | 7 proje · 8 Fonso | workspace w-8
+    Workspace: Market 9 | 8 proje · 9 Fonso | workspace w-9
+    Workspace: Studio | 14 proje · 9 Fonso | workspace w-studio
+    Workspace: Çalışma alanı dışında | 2 proje · 0 Fonso | no workspace
+  (WorkspaceHead) 
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+  (New) 
+    New: Yeni çalışma alanı… | Adını yazın | NameWorkspace
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+workspaces, with Studio chosen, where nothing can be made
+  [Bir çalışma alanı seçin]
+  (Listed) 
+    Workspace: Bakery | 1 proje · 1 Fonso | workspace w-bakery
+    Workspace: Garden | 3 proje | workspace w-garden
+    Workspace: Garden shed |  | workspace w-shed
+    Workspace: Market 1 | 0 proje · 1 Fonso | workspace w-1
+    Workspace: Market 2 | 1 proje · 2 Fonso | workspace w-2
+    Workspace: Market 3 | 2 proje · 3 Fonso | workspace w-3
+    Workspace: Market 4 | 3 proje · 4 Fonso | workspace w-4
+    Workspace: Market 5 | 4 proje · 5 Fonso | workspace w-5
+    Workspace: Market 6 | 5 proje · 6 Fonso | workspace w-6
+    Workspace: Market 7 | 6 proje · 7 Fonso | workspace w-7
+    Workspace: Market 8 | 7 proje · 8 Fonso | workspace w-8
+    Workspace: Market 9 | 8 proje · 9 Fonso | workspace w-9
+    Workspace: Studio | 14 proje · 9 Fonso | workspace w-studio
+    Workspace: Çalışma alanı dışında | 2 proje · 0 Fonso | no workspace
+  (WorkspaceHead) 
+    Workspace: Studio çalışma alanının sorumlusu | Studio çalışma alanındaki tüm projeleri yönetir ve size bağlıdır | WorkspaceHead
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun | AnotherComputer
+
+projects of all workspaces: a workspace’s name
+  [Garden]
+  (Listed) Projeler
+    Project: Bakery | Garden çalışma alanında · Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-garden/Bakery
+    Project: Bakery | Garden shed çalışma alanında | project w-shed/Bakery
+    Project: Beds | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-garden/Beds
+    Project: Letters | Garden shed çalışma alanında · Yeni Fonso, sorumlu Fonsoya bağlı olacak | project w-shed/Letters
+  (New) 
+    New: “Garden” projesini oluştur | Klasörsüz: kod veya dosya içermeyen işler için | make project Garden
+
+projects of all workspaces: a name that is there
+  [bakery]
+  (Listed) Projeler
+    Project: Bakery | Çalışma alanı dışında · Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project none/Bakery
+    Project: Bakery | Garden çalışma alanında · Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-garden/Bakery
+    Project: Bakery | Garden shed çalışma alanında | project w-shed/Bakery
+    Project: Bakery | Studio çalışma alanında · Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+projects of all workspaces: an empty list
+  [Bir proje seçin veya yenisinin adını yazın]
+  (New) Projeler
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Studio
+    New: Yeni proje… | Adını yazın | NameProject
+
+projects of all workspaces: couldn’t be read
+  [Bir proje seçin veya yenisinin adını yazın]
+  Projeler şu anda yüklenemiyor.
+  (New) 
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Studio
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi Shed bilgisayarında oluşturun | AnotherComputer
+
+projects of a new workspace on a phone
+  [Bir proje seçin veya yenisinin adını yazın]
+  (New) Projeler
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Orchard (new)
+    New: Yeni proje… | Adını yazın | NameProject
+
+one other computer
+  [Bir proje seçin veya yenisinin adını yazın]
+  (New) Projeler
+    Project: Projesiz | Bir projeye ait olmayan işler için | no project in Orchard (new)
+    New: Yeni proje… | Adını yazın | NameProject
+  (AnotherComputer) 
+    New: Başka bir bilgisayarda… | Önce projeyi Shed bilgisayarında oluşturun | AnotherComputer
+
+an app that can do nothing of it
+  [bakery]
+  (Listed) Projeler
+    Project: Bakery | Yeni Fonso, Clio adlı Fonsoya bağlı olacak | project w-studio/Bakery
+    Project: Bakery oven | Henüz sorumlu yok, yönetimi yeni Fonso üstlenecek | project w-studio/Bakery oven
+    Project: Microbakery |  | project w-studio/Microbakery
+
+a workspace for a project without a name
+  Bu proje hangi çalışma alanına eklensin?
+  [Lighthouse]
+  (New) 
+    New: “Lighthouse” çalışma alanını oluştur | Bu, çalışma alanının ilk projesi olacak | make workspace Lighthouse
+
+around the lists
+  Yeni Fonso…
+  Çalışma alanını ve projeyi seçin, ardından Fonsoyu işe alın
+  Oluştur
+  Yeni Fonso
+  Proje klasörünü seçin
+  Seç
+  Geri
+  Orchard (yeni)
+  Trees (yeni)

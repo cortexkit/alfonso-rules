@@ -1,0 +1,41 @@
+The page
+  SİZİ BEKLEYENLER
+  - Nightly backup check
+  - Processor watch: 24 otomasyondan 5 tanesi başarısız oldu
+  - Self-check: 3 otomasyon kendiliğinden durdu
+  ETKİN
+  - Timed reminder: Sonraki: bugün 18:00 · 71
+  - Board reminders: Finds forgotten work on a Fonso’s board · 38
+  - Processor watch: Wakes the owner when a program works too hard · 24
+  - Morning note
+  - Nightly backup check
+  [Duraklatılanlar · 1]
+  [Kaldırılanlar]
+  [Fonsolar neler kurabilir?]
+  
+  BUGÜN
+  - Send the old reminder · 29 Ara
+  - Email the team · 18:00
+  YARIN
+  - Order filters · 09:41
+  DAHA SONRA
+  - Check the report · 4 Oca 2027
+  - Timed reminder 4 · 9 Oca 2027
+
+Every sentence
+  headings: SİZİ BEKLEYENLER | ETKİN | DURAKLATILANLAR | BUGÜN | YARIN | DAHA SONRA | ÇALIŞTIRMA GEÇMİŞİ
+  links: Duraklatılanlar | Kaldırılanlar | Fonsolar neler kurabilir?
+  beside a found one: Duraklatıldı
+  nothing: Henüz otomasyon yok.
+  Approval: 1 otomasyon onayınızı bekliyor | 3 otomasyon onayınızı bekliyor | 24 otomasyondan 1 tanesi onayınızı bekliyor | 24 otomasyondan 5 tanesi onayınızı bekliyor
+  UpdateApproval: 1 otomasyon güncelleme onayınızı bekliyor | 3 otomasyon güncelleme onayınızı bekliyor | 24 otomasyondan 1 tanesi güncelleme onayınızı bekliyor | 24 otomasyondan 5 tanesi güncelleme onayınızı bekliyor
+  Key: 1 otomasyon anahtar eklemenizi bekliyor | 3 otomasyon anahtar eklemenizi bekliyor | 24 otomasyondan 1 tanesi anahtar eklemenizi bekliyor | 24 otomasyondan 5 tanesi anahtar eklemenizi bekliyor
+  SignIn: 1 otomasyon oturum açmanızı bekliyor | 3 otomasyon oturum açmanızı bekliyor | 24 otomasyondan 1 tanesi oturum açmanızı bekliyor | 24 otomasyondan 5 tanesi oturum açmanızı bekliyor
+  RunFailed: 1 otomasyon başarısız oldu | 3 otomasyon başarısız oldu | 24 otomasyondan 1 tanesi başarısız oldu | 24 otomasyondan 5 tanesi başarısız oldu
+  Decision: 1 otomasyon kararınızı bekliyor | 3 otomasyon kararınızı bekliyor | 24 otomasyondan 1 tanesi kararınızı bekliyor | 24 otomasyondan 5 tanesi kararınızı bekliyor
+  StoppedByComputer: 1 otomasyon kendiliğinden durdu | 3 otomasyon kendiliğinden durdu | 24 otomasyondan 1 tanesi kendiliğinden durdu | 24 otomasyondan 5 tanesi kendiliğinden durdu
+  StoppedByMove: 1 otomasyon Fonso taşınınca durdu | 3 otomasyon Fonso taşınınca durdu | 24 otomasyondan 1 tanesi Fonso taşınınca durdu | 24 otomasyondan 5 tanesi Fonso taşınınca durdu
+  next: Sonraki: bugün 18:00 | Sonraki: yarın 09:41 | Sonraki: 1 May 09:05 | Sonraki: 4 Oca 2027 09:00
+  runs: Son çalıştırma | Son 20 çalıştırma | Hepsi sorunsuz
+  failed runs: 1 kez başarısız oldu | 3 kez başarısız oldu
+  no runs: Henüz çalışmadı.

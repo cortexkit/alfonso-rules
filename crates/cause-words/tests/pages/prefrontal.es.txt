@@ -1160,6 +1160,9 @@ task_cost_changed
     all: Lo que puede costar esta tarea ha cambiado desde que se aprobó, así que se detuvo antes del paso siguiente.
         help: Pídele a su Fonso que la vuelva a iniciar. Entonces se volverá a comprobar cuánto puede costar.
 
+task_cost_declined
+    all: No autorizaste el gasto del siguiente paso, así que la tarea se detuvo.
+
 task_ended_without_result
     all: Esta tarea terminó con un error y no entregó nada.
 

@@ -1,0 +1,24 @@
+account_service_url
+    账户服务 URL | Account service URL
+
+org
+    组织 | Organization
+
+service_account
+    服务账户 | Service account
+
+service_signing_key
+    服务的签名密钥 | Service signing key
+
+slack_manager
+    Slack 管理应用 | Slack manager app
+
+teams_port
+    Microsoft Teams 端口 | Microsoft Teams port
+
+who_can_ask
+    谁可以向聊天机器人提问 | Who can ask chat bots
+    - 组织中任何已关联的成员 | Any linked member of your organization
+    - 仅限这台电脑所登录的账户 | Only the account this computer is signed into
+    balanced, careful, open: 聊天机器人会回答你的组织中任何已关联的成员。 | Chat bots answer any linked member of your organization.
+    locked: 聊天机器人只回答这台电脑所登录的账户。 | Chat bots answer only the account this computer is signed into.

@@ -786,6 +786,7 @@ switch_turn_waits_for_sign_in = Bu Fonso bir yanıtın ortasında ve o yanıt, y
     .help = Oturum açın veya o yanıtı durdurun. Sonra yeniden deneyin.
 switch_turn_waits_for_spending = Bu Fonso bir yanıtın ortasında ve o yanıt, bir harcama sınırıyla ilgili kararınızı bekliyor.
     .help = Kararınızı verin veya o yanıtı durdurun. Sonra yeniden deneyin.
+task_cost_declined = Sonraki adımın maliyetini onaylamadığınız için görev durdu.
 task_goes_on_without_extra_cost = Harcama sınırına ulaşıldığı için görev ek ücret gerektirmeyen bir modelle devam ediyor. Bir şey yapmanız gerekmiyor.
 task_waits_for_model = { $waits_for ->
     [missing] Görev bir model bekliyor.

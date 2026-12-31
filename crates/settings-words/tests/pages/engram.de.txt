@@ -1,0 +1,5 @@
+backupHour
+    Bevorzugte Uhrzeit der Sicherung | Preferred backup hour
+
+meteredUploadOptin
+    In getakteten Netzwerken hochladen | Upload on metered networks

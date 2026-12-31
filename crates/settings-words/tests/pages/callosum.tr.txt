@@ -1,0 +1,75 @@
+audit
+    Denetim kayıtları | Audit
+
+audit.keep_days
+    Denetim kayıtlarını saklama süresi (gün) | Days to keep audit records
+
+audit.max_records
+    En fazla denetim kaydı | Maximum audit records
+
+cloud
+    Bulut | Cloud
+
+cloud.relay_url
+    Aktarma sunucusunun URL’si | Relay URL
+
+cloud.service_url
+    Hizmetin URL’si | Service URL
+
+devices
+    Cihazlar | Devices
+
+devices.access_changes_from
+    Cihaz erişimine nereden izin verilir? | Allow device access changes from
+
+devices.call_time_limit_minutes
+    Uzaktan çağrı süre sınırı | Call time limit
+
+devices.calls_at_once
+    Eşzamanlı uzaktan çağrı sınırı | Concurrent calls
+
+devices.change_records_keep_hours
+    Değişiklik kayıtlarını saklama süresi (saat) | Hours to keep change records
+
+devices.change_records_max
+    En fazla değişiklik kaydı | Maximum change records
+
+devices.change_records_max_mb
+    Değişiklik kayıtları için en fazla alan | Maximum change-record storage
+
+devices.confirm_hub_change
+    Merkezi değiştirmeden önce kimlik doğrulaması | Verify it's you to change the message hub
+
+devices.confirm_sharing_on
+    Paylaşımı açmadan önce kimlik doğrulaması | Verify it's you to turn on sharing
+
+devices.live_watches
+    Canlı takipler | Live watches
+
+devices.max_message_mb
+    En büyük mesaj boyutu | Maximum message size
+
+devices.quantum_safe_link
+    Kuantuma dayanıklı bağlantılar | Quantum-safe connections
+
+devices.reconnect_grace_seconds
+    Yeniden bağlanmak için tanınan süre | Reconnect grace period
+
+network
+    Ağ | Network
+
+network.announce_on_local_network
+    Yerel ağda görünür ol | Announce on the local network
+
+network.listen_address
+    Dinleme adresi | Listen address
+
+network.router_port_mapping
+    Yönlendiricide port yönlendirmesi (UPnP) | Router port mapping (UPnP)
+
+remote_tools
+    Uzak araçlar | Remote tools
+
+remote_tools.enabled
+    Diğer bilgisayarlardaki araçları kullan | Use tools on other computers
+    locked: Diğer bilgisayarlardaki araçlarınız kapalı | Your tools on other computers are off

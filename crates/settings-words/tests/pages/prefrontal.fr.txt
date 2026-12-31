@@ -1,0 +1,198 @@
+$schema
+    URI du schéma | Schema URI
+
+artifacts
+    Fichiers des Fonsos | Files from Fonsos
+
+artifacts.max_mb
+    Taille maximale d’un fichier partagé (Mo) | Maximum shared file size (MB)
+
+athena
+    Campagnes de spécification | Spec campaigns
+
+athena.rigor
+    Vérification | Verification
+
+athena.rigor.user_ceiling
+    Niveau maximal de vérification | Maximum verification
+    - Aucun contrôle supplémentaire | No extra checks
+    - Contrôler chaque partie | Check each part
+    - Contrôler chaque partie et le résultat complet | Check each part and the complete result
+
+attachments
+    Envois depuis le téléphone | Phone uploads
+
+attachments.max_mb
+    Envoi maximal depuis le téléphone (Mo) | Maximum phone upload (MB)
+
+autonomy
+    Questions
+
+autonomy.level
+    Si vous ne répondez pas | If you don’t answer
+
+cache
+    Cache du prompt | Prompt cache
+
+cache.hours
+    Planification quotidienne | Daily schedule
+
+cache.hours.from
+    Heure de début | Start time
+
+cache.hours.to
+    Heure de fin | End time
+
+cache.hours.tz
+    Fuseau horaire | Time zone
+
+cache.keep_warm
+    Garder les discussions prêtes entre messages | Keep conversations ready between messages
+    - Automatique | Automatic
+    - Toujours | Always
+    - Aux heures prévues | Scheduled hours
+    - Désactivé | Off
+
+knowhow
+    Recherche de compétences | Skill search
+
+knowhow.api_key
+    Clé d’API | API key
+
+knowhow.endpoint
+    URL des embeddings | Embeddings URL
+
+knowhow.max_input_tokens
+    Entrée maximale par requête (tokens) | Maximum input per request (tokens)
+
+knowhow.model
+    Modèle d’embeddings | Embedding model
+
+knowhow.provider
+    Recherche par le sens | Search by meaning
+    - Moteur d’IA local (Synapse) | Local AI Engine (Synapse)
+    - Point d’accès compatible avec OpenAI | OpenAI-compatible endpoint
+    - Désactivé | Off
+
+knowhow.semantic_ranking
+    Utiliser la recherche par le sens | Use meaning-based search
+
+notices
+    Rappels | Reminders
+
+notices.decision_wait_minutes
+    Rappel des questions en attente (minutes) | Unanswered question reminder (minutes)
+
+notices.quiet_hours
+    Heures de silence | Quiet hours
+
+notices.quiet_hours.end
+    Heure de fin | End time
+
+notices.quiet_hours.start
+    Heure de début | Start time
+
+plans
+    Changements d’outils et de consignes | Tool and instruction changes
+
+plans.apply_at_next_view
+    Appliquer en réduisant le contexte | Apply during context reduction
+
+plans.apply_at_next_view_after_hours
+    Attente avant d’appliquer (heures) | Delay before applying (hours)
+
+release_branches
+    Branches de publication | Release branches
+
+remote_exec
+    Compilations à distance des auxiliaires | Remote builds for workers
+
+remote_exec.default_demand
+    Exigences par défaut pour le serveur | Default server requirements
+
+remote_exec.enabled
+    Autoriser compilations et tests à distance | Allow remote builds and tests
+
+remote_tools
+    Ordinateurs associés | Paired computers
+
+remote_tools.enabled
+    Utiliser les outils des ordinateurs associés | Use tools on paired computers
+
+session_retention
+    Historique des discussions d’auxiliaires | Worker chat history
+
+session_retention.athena
+    Relectures et campagnes de spécification (jours) | Reviews and spec campaigns (days)
+
+session_retention.masons
+    Auxiliaires de programmation (jours) | Coding workers (days)
+
+session_retention.sidekicks
+    Sidekicks (jours) | Sidekicks (days)
+
+workers
+    Agents auxiliaires | Workers
+
+workers.build_jobs
+    Compilations Rust locales simultanées | Local Rust compiler slots
+
+workers.compaction
+    Magic Context pour auxiliaires de programmation | Use Magic Context for coding workers
+
+workers.max_depth
+    Niveaux de délégation | Delegation levels
+
+workers.max_running
+    Auxiliaires simultanés par projet | Concurrent workers per project
+
+workers.stall
+    Avis de progression | Progress notices
+
+workers.stall.no_progress_minutes
+    Sans progression (minutes) | No progress (minutes)
+
+workers.stall.renotify_minutes
+    Répéter après (minutes) | Repeat after (minutes)
+
+workers.stall.tool_call_minutes
+    Appel d’outil long (minutes) | Long tool call (minutes)
+
+workers.test_threads
+    Threads locaux de test Rust par auxiliaire | Local Rust test threads per worker
+
+worktrees
+    Copies de travail des auxiliaires | Worker checkouts
+
+worktrees.cleanup
+    Espace disque | Disk space
+
+worktrees.cleanup.build_output
+    Fichiers générés | Generated files
+
+worktrees.cleanup.build_output.enabled
+    Supprimer les builds des auxiliaires terminés | Delete finished workers’ build output
+
+worktrees.cleanup.inactive_minutes
+    Retirer les copies inactives après (minutes) | Remove inactive checkouts after (minutes)
+
+worktrees.hydrate
+    Dépendances | Dependencies
+
+worktrees.hydrate.enabled
+    Copier les dépendances locales | Copy local dependencies
+
+worktrees.pool
+    Préparation à l’avance | Advance preparation
+
+worktrees.pool.size
+    Copies de travail gardées prêtes | Checkouts to keep ready
+
+worktrees.prepare
+    Commandes de préparation | Setup commands
+
+worktrees.review_grace_hours
+    Garder les copies terminées pour relecture (heures) | Keep finished checkouts for review (hours)
+
+worktrees.root
+    Dossier des copies de travail | Checkout folder

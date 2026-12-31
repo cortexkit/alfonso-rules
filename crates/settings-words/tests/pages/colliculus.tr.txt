@@ -1,0 +1,210 @@
+groups
+    Aramalar | Calls
+    Sınırlar | Limits
+    Sesli mesajlar | Voice messages
+    Gizlilik | Privacy
+
+call_model
+    Arama modeli | Call model
+    - OpenAI GPT-Live 1.2
+    - Google Gemini Live 1
+    - Google Gemini Live Duplex 1
+
+call_voice_gemini
+    Aramalarda kullanılacak ses | Call voice
+    - Fola
+    - Zephyr (parlak) | Zephyr (Bright)
+    - Puck (neşeli) | Puck (Upbeat)
+    - Charon (bilgilendirici) | Charon (Informative)
+    - Kore (kararlı) | Kore (Firm)
+    - Fenrir (coşkulu) | Fenrir (Excitable)
+    - Leda (genç) | Leda (Youthful)
+    - Orus (kararlı) | Orus (Firm)
+    - Aoede (ferah) | Aoede (Breezy)
+    - Callirrhoe (rahat) | Callirrhoe (Easy-going)
+    - Autonoe (parlak) | Autonoe (Bright)
+    - Enceladus (nefesli) | Enceladus (Breathy)
+    - Iapetus (net) | Iapetus (Clear)
+    - Umbriel (rahat) | Umbriel (Easy-going)
+    - Algieba (pürüzsüz) | Algieba (Smooth)
+    - Despina (pürüzsüz) | Despina (Smooth)
+    - Erinome (net) | Erinome (Clear)
+    - Algenib (boğuk) | Algenib (Gravelly)
+    - Rasalgethi (bilgilendirici) | Rasalgethi (Informative)
+    - Laomedeia (neşeli) | Laomedeia (Upbeat)
+    - Achernar (yumuşak) | Achernar (Soft)
+    - Alnilam (kararlı) | Alnilam (Firm)
+    - Schedar (dengeli) | Schedar (Even)
+    - Gacrux (olgun) | Gacrux (Mature)
+    - Pulcherrima (dobra) | Pulcherrima (Forward)
+    - Achird (dostça) | Achird (Friendly)
+    - Zubenelgenubi (gündelik) | Zubenelgenubi (Casual)
+    - Vindemiatrix (nazik) | Vindemiatrix (Gentle)
+    - Sadachbia (canlı) | Sadachbia (Lively)
+    - Sadaltager (bilgili) | Sadaltager (Knowledgeable)
+    - Sulafat (sıcak) | Sulafat (Warm)
+
+call_voice_gemini_duplex
+    Aramalarda kullanılacak ses | Call voice
+    - Fola
+    - Zephyr (parlak) | Zephyr (Bright)
+    - Puck (neşeli) | Puck (Upbeat)
+    - Charon (bilgilendirici) | Charon (Informative)
+    - Kore (kararlı) | Kore (Firm)
+    - Fenrir (coşkulu) | Fenrir (Excitable)
+    - Leda (genç) | Leda (Youthful)
+    - Orus (kararlı) | Orus (Firm)
+    - Aoede (ferah) | Aoede (Breezy)
+    - Callirrhoe (rahat) | Callirrhoe (Easy-going)
+    - Autonoe (parlak) | Autonoe (Bright)
+    - Enceladus (nefesli) | Enceladus (Breathy)
+    - Iapetus (net) | Iapetus (Clear)
+    - Umbriel (rahat) | Umbriel (Easy-going)
+    - Algieba (pürüzsüz) | Algieba (Smooth)
+    - Despina (pürüzsüz) | Despina (Smooth)
+    - Erinome (net) | Erinome (Clear)
+    - Algenib (boğuk) | Algenib (Gravelly)
+    - Rasalgethi (bilgilendirici) | Rasalgethi (Informative)
+    - Laomedeia (neşeli) | Laomedeia (Upbeat)
+    - Achernar (yumuşak) | Achernar (Soft)
+    - Alnilam (kararlı) | Alnilam (Firm)
+    - Schedar (dengeli) | Schedar (Even)
+    - Gacrux (olgun) | Gacrux (Mature)
+    - Pulcherrima (dobra) | Pulcherrima (Forward)
+    - Achird (dostça) | Achird (Friendly)
+    - Zubenelgenubi (gündelik) | Zubenelgenubi (Casual)
+    - Vindemiatrix (nazik) | Vindemiatrix (Gentle)
+    - Sadachbia (canlı) | Sadachbia (Lively)
+    - Sadaltager (bilgili) | Sadaltager (Knowledgeable)
+    - Sulafat (sıcak) | Sulafat (Warm)
+
+call_voice_gpt_live
+    Aramalarda kullanılacak ses | Call voice
+    - Marin
+    - Yomna (Arapça, Mısır) | Yomna (Arabic, Egyptian)
+    - Nader (Arapça, Mısır) | Nader (Arabic, Egyptian)
+    - Pearl (İngilizce, Avustralya) | Pearl (English, Australian)
+    - Quartz (İngilizce, Avustralya) | Quartz (English, Australian)
+    - Ripple (İngilizce, Avustralya) | Ripple (English, Australian)
+    - Halo (İngilizce, Britanya) | Halo (English, British)
+    - Vesper (İngilizce, Britanya) | Vesper (English, British)
+    - Aabha (İngilizce, Hindistan) | Aabha (English, Indian)
+    - Willow (İngilizce, İrlanda) | Willow (English, Irish)
+    - Stone (İngilizce, İrlanda) | Stone (English, Irish)
+    - Gleam (İngilizce, Kuzey Amerika) | Gleam (English, North American)
+    - Meridian (İngilizce, Kuzey Amerika) | Meridian (English, North American)
+    - Bossa (Portekizce, Brezilya) | Bossa (Portuguese, Brazilian)
+    - Tempo (Portekizce, Brezilya) | Tempo (Portuguese, Brazilian)
+    - Beacon (İngilizce, Filipinler) | Beacon (English, Filipino)
+    - Delta (İngilizce, ABD’nin güneyi) | Delta (English, Southern U.S.)
+    - Cinder (İngilizce, ABD’nin güneyi) | Cinder (English, Southern U.S.)
+    - Calandria (İspanyolca, Arjantin) | Calandria (Spanish, Argentine)
+    - Compás (İspanyolca, Arjantin) | Compás (Spanish, Argentine)
+    - Hornero (İspanyolca, Arjantin) | Hornero (Spanish, Argentine)
+    - Luciérnaga (İspanyolca, Meksika) | Luciérnaga (Spanish, Mexican)
+    - Destello (İspanyolca, Meksika) | Destello (Spanish, Mexican)
+    - Senda (İspanyolca, İspanya) | Senda (Spanish, Spain)
+    - Lino (İspanyolca, İspanya) | Lino (Spanish, Spain)
+    - Nuri (Almanca) | Nuri (German)
+    - Juni (Almanca) | Juni (German)
+    - Flitz (Almanca) | Flitz (German)
+    - Brise (Fransızca) | Brise (French)
+    - Sillage (Fransızca) | Sillage (French)
+    - Nira (Hintçe) | Nira (Hindi)
+    - Harema (Japonca) | Harema (Japanese)
+    - Shida (Japonca) | Shida (Japanese)
+    - Noeul (Korece) | Noeul (Korean)
+    - Sandeul (Korece) | Sandeul (Korean)
+    - Bailin (Mandarin Çincesi) | Bailin (Mandarin Chinese)
+    - Tanyang (Mandarin Çincesi) | Tanyang (Mandarin Chinese)
+    - Yaz (Türkçe) | Yaz (Turkish)
+    - Orkun (Türkçe) | Orkun (Turkish)
+
+interactive_max_s
+    Kısa kayıtların süre sınırı | Short recording limit
+
+local_speech_model
+    Bu bilgisayardaki konuşma tanıma modeli | Speech model on this computer
+    - Qwen3-ASR
+    - Parakeet
+
+pack_max_bytes
+    Yazım ipuçlarının boyut sınırı | Spelling hints size limit
+
+privacy
+    Gizlilik | Privacy
+
+privacy.image
+    Resimler | Images
+
+privacy.image.media
+    Resimler | Images
+    - Bulut motorlarına izin ver | Cloud engines allowed
+    - Cihazlarımda kalsın | Keep on my devices
+
+privacy.stream_transcribe
+    Canlı dikte | Live dictation
+
+privacy.stream_transcribe.bias_remote
+    Yazım ipuçlarını gönder | Send spelling hints
+
+privacy.stream_transcribe.media
+    Ses | Audio
+    - Bulut motorlarına izin ver | Cloud engines allowed
+    - Cihazlarımda kalsın | Keep on my devices
+    balanced, careful, open: Canlı dikte, buluttaki konuşma tanıma motorlarını kullanır | Live dictation uses cloud speech engines
+    locked: Canlı dikte cihazlarınızda kalır | Live dictation stays on your devices
+
+privacy.transcribe
+    Sesli mesajlar ve Fonsonun yazıya döktüğü kayıtlar | Voice messages and Fonso transcripts
+
+privacy.transcribe.bias_remote
+    Yazım ipuçlarını gönder | Send spelling hints
+    balanced, careful, open: Fonso adları, doğru yazım için sesli mesajlarla ve Fonsonun yazıya döktüğü kayıtlarla birlikte gönderilir | Fonso names go with voice messages and Fonso transcripts for better spelling
+    locked: Fonso adları sesli mesajlarla veya Fonsonun yazıya döktüğü kayıtlarla birlikte gönderilmez | Fonso names never go with voice messages or Fonso transcripts
+
+privacy.transcribe.media
+    Ses | Audio
+    - Bulut motorlarına izin ver | Cloud engines allowed
+    - Cihazlarımda kalsın | Keep on my devices
+    balanced, careful, open: Sesli mesajlar ve Fonsonun yazıya döktüğü kayıtlar için bulutta konuşma tanıma kullanılabilir | Voice messages and Fonso transcripts can use cloud speech engines
+    locked: Sesli mesajlar ve Fonsonun yazıya döktüğü ses kayıtları cihazlarınızda kalır | Audio for voice messages and Fonso transcripts stays on your devices
+
+provider_rate_per_min
+    Sağlayıcı başına istek sınırı | Provider request caps
+
+queue_depth
+    Kuyruk uzunluğu | Queue size
+
+queue_full_retry_ms
+    Kuyruk doluyken bekleme süresi | Retry wait when queue is full
+
+realtime_concurrency
+    Aynı anda arama ve dikte | Calls and dictation at once
+
+renewal_retry_ms
+    Yenilemeyi yeniden deneme aralığı | Renewal retry wait
+
+transcribe_concurrency
+    Aynı anda yazıya dökülen kayıtlar | Transcriptions at once
+
+vendor_timeout_s
+    Sağlayıcı için süre sınırı | Provider timeout
+
+voice_message_model
+    Sesli mesaj modeli | Voice message model
+    - Otomatik | Automatic
+    - Qwen3-ASR (bu bilgisayarda) | Qwen3-ASR (on this computer)
+    - Parakeet (bu bilgisayarda) | Parakeet (on this computer)
+    - Google Gemini 4 Hydrogen
+    - Google Gemini 3.5 Transcribe
+    - OpenAI GPT Transcribe
+    - Deepgram Nova-3
+    - AssemblyAI STT 3.7
+    - Speechmatics Enhanced
+    - Rev AI Machine Transcription
+
+voice_message_order
+    Sesli mesajlar | Voice messages
+    - Önce bu bilgisayarda | On this computer first
+    - Önce çevrimiçi | Online first

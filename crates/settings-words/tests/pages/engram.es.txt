@@ -1,0 +1,5 @@
+backupHour
+    Hora preferida para la copia | Preferred backup hour
+
+meteredUploadOptin
+    Subir también en redes de uso medido | Upload on metered networks

@@ -1468,6 +1468,9 @@ settings/settings_hidden_same
 settings/settings_hidden_unknown
   verborgen, Änderung nicht feststellbar
 
+settings/settings_in_group
+  $group=Harbour Studio, $setting=Harbour Studio → Harbour Studio: Harbour Studio
+
 settings/settings_keep_note
   Wenn du die bisher genehmigten Einstellungen behältst, bleibt die Datei, wie sie ist, aber ihre neuen Werte gelten nicht.
 

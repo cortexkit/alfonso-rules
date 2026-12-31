@@ -1,0 +1,20 @@
+[package]
+name = "new-fonso"
+description = "Which workspaces and projects a person can pick for a new Fonso, with search and with rows that make new ones"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+sentences.workspace = true
+serde.workspace = true
+# For a search that finds "Zoë" when somebody types "zoe".
+unicode-normalization = "0.1.26"
+
+[build-dependencies]
+sentences-build.workspace = true

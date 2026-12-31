@@ -286,6 +286,27 @@ fn module(module: &str, language: Language) -> String {
             90
         );
     }
+    let browser_and_computer_use = module == "cerebellum";
+    if browser_and_computer_use {
+        // Its versions before 0.5.0 still send these, on the card for a whole reply to an email.
+        let retired = list.phrases.iter().filter(|phrase| phrase.retired);
+        assert_eq!(
+            retired.map(|one| one.code.as_str()).collect::<Vec<_>>(),
+            [
+                "ask_to_send_this_reply",
+                "dont_reply",
+                "email_already_answered",
+                "email_looks_automatic",
+                "email_not_checked",
+                "email_sender_not_proven",
+                "mail_adds_it_below",
+                "note",
+                "original_email",
+                "reply",
+                "reply_to_this_email",
+            ]
+        );
+    }
     let mut page = String::new();
     // Keep checking existing translations even after retirement. The older list-unavailable code never had one.
     for cause in list.causes.iter().filter(|cause| {
@@ -372,7 +393,8 @@ fn module(module: &str, language: Language) -> String {
     if !list.phrases.is_empty() {
         page.push_str("Phrases\n\n");
     }
-    for definition in list.phrases.iter().filter(|phrase| !phrase.retired) {
+    let phrases = list.phrases.iter();
+    for definition in phrases.filter(|phrase| !phrase.retired || browser_and_computer_use) {
         let _ = writeln!(page, "{} ({})", definition.code, definition.r#as.as_str());
         let mut before = BTreeSet::new();
         let questions = (module == "callosum")

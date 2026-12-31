@@ -1,0 +1,41 @@
+The page
+  TE NECESITAN
+  - Nightly backup check
+  - Processor watch: 5 de 24 fallaron
+  - Self-check: 3 detenidas automáticamente
+  ACTIVAS
+  - Timed reminder: Próxima: hoy, 18:00 · 71
+  - Board reminders: Finds forgotten work on a Fonso’s board · 38
+  - Processor watch: Wakes the owner when a program works too hard · 24
+  - Morning note
+  - Nightly backup check
+  [En pausa · 1]
+  [Quitadas]
+  [Qué pueden configurar los Fonsos]
+  
+  HOY
+  - Send the old reminder · 29 dic
+  - Email the team · 18:00
+  MAÑANA
+  - Order filters · 09:41
+  MÁS ADELANTE
+  - Check the report · 4 ene 2027
+  - Timed reminder 4 · 9 ene 2027
+
+Every sentence
+  headings: TE NECESITAN | ACTIVAS | EN PAUSA | HOY | MAÑANA | MÁS ADELANTE | EJECUCIONES
+  links: En pausa | Quitadas | Qué pueden configurar los Fonsos
+  beside a found one: En pausa
+  nothing: Todavía no hay automatizaciones.
+  Approval: 1 espera tu aprobación | 3 esperan tu aprobación | 1 de 24 espera tu aprobación | 5 de 24 esperan tu aprobación
+  UpdateApproval: 1 espera a que apruebes una actualización | 3 esperan a que apruebes una actualización | 1 de 24 espera a que apruebes una actualización | 5 de 24 esperan a que apruebes una actualización
+  Key: 1 espera una clave de API | 3 esperan una clave de API | 1 de 24 espera una clave de API | 5 de 24 esperan una clave de API
+  SignIn: 1 espera a que inicies sesión | 3 esperan a que inicies sesión | 1 de 24 espera a que inicies sesión | 5 de 24 esperan a que inicies sesión
+  RunFailed: 1 falló | 3 fallaron | 1 de 24 falló | 5 de 24 fallaron
+  Decision: 1 necesita tu decisión | 3 necesitan tu decisión | 1 de 24 necesita tu decisión | 5 de 24 necesitan tu decisión
+  StoppedByComputer: 1 detenida automáticamente | 3 detenidas automáticamente | 1 de 24 detenida automáticamente | 5 de 24 detenidas automáticamente
+  StoppedByMove: 1 detenida: Fonso trasladado | 3 detenidas: Fonso trasladado | 1 de 24 detenida: Fonso trasladado | 5 de 24 detenidas: Fonso trasladado
+  next: Próxima: hoy, 18:00 | Próxima: mañana, 09:41 | Próxima: 1 may, 09:05 | Próxima: 4 ene 2027, 09:00
+  runs: Última ejecución | Últimas 20 ejecuciones | Todo bien
+  failed runs: 1 falló | 3 fallaron
+  no runs: Todavía no se ha ejecutado.

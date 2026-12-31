@@ -230,6 +230,10 @@ restore_chat_key_conflict
     count 1000000: 一些较早的聊天可能无法打开，因为有 1000000 个用来打开它们的密钥未能从备份中恢复。
         help: 请保留备份。缺少的密钥可能在别处都找不到。
 
+restore_no_recovery_key
+    all: 这份备份中的保险库从未有过恢复密钥，因此谁也无法打开它的副本。你的其他数据仍然可以恢复。
+        help: 请在这台电脑上重新登录，并重新保存你的密钥和密码。
+
 restore_not_accepted
     all: 保险库未能从备份中恢复 2 项已保存的内容。
         help: 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。

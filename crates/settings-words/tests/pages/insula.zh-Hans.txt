@@ -1,0 +1,50 @@
+claude
+    Claude
+
+claude.auto_use_resets
+    自动使用已存的重置机会 | Automatically use saved resets
+
+claude.saved_resets
+    使用已存的重置机会 | Use saved resets
+    - 仅手动 | Only by hand
+    - 到期之前 | Before it expires
+    - 工作即将停止时，以及到期之前 | When work would stop, and before it expires
+
+codex
+    ChatGPT
+
+codex.auto_use_resets
+    自动使用已存的重置机会 | Automatically use saved resets
+
+codex.redeem_on_account_wall_min_reset_secs
+    在达到限额的账户上使用重置机会 | Use a reset on a limited account
+
+codex.saved_resets
+    使用已存的重置机会 | Use saved resets
+    - 仅手动 | Only by hand
+    - 到期之前 | Before it expires
+    - 工作即将停止时，以及到期之前 | When work would stop, and before it expires
+
+litellm
+    LiteLLM
+
+litellm.base_url
+    代理 URL | Proxy URL
+
+muse
+    Meta Muse
+
+muse.team_id
+    团队 ID | Team ID
+
+saved_resets
+    已存的重置机会 | Saved resets
+
+saved_resets.at_limit_before_expiry_secs
+    达到限额时：即将到期的重置机会 | A reset that ends soon, at the limit
+
+saved_resets.before_expiry_secs
+    重置机会到期前的最后时机 | Last chance before a reset ends
+
+saved_resets.min_wait_secs
+    值得使用重置机会的最短等待 | Shortest wait worth a reset

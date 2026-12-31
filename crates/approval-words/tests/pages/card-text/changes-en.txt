@@ -1,0 +1,89 @@
+=== reminders.complete, with the standing approval ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Mark a reminder as done
+Card question: Mark this reminder as done?
+Target: Reminders
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Change · Shown only here
+Option: Allow once
+Option: Always allow marking reminders as done in this list
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== reminders.edit, a new due time with alerts ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Edit a reminder
+Card question: Edit this reminder?
+Target: Reminders
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Change · Shown only here
+Option: Allow once
+Option: Always allow editing reminders in this list
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== events.create, with the standing approval ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Create an event
+Card question: Create this event?
+Target: Calendar
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Change · Shown only here
+Option: Allow once
+Option: Always allow creating events in this calendar
+Hint: Verify it’s you to approve
+Option: Don't allow
+
+=== events.edit, an event with an invitee, once only ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Edit an event
+Card question: Edit this event?
+Target: Calendar
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Change · Shown only here
+Option: Allow once
+Option: Don't allow
+
+=== events.delete ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Delete an event
+Card question: Delete this event?
+Target: Calendar
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Change · Shown only here
+Option: Allow once
+Option: Don't allow
+
+=== contacts.edit, a contact in two groups, one of them shared ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Edit a contact
+Card question: Edit this contact?
+Target: Contacts
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Change · Shown only here
+Option: Allow once
+Option: Don't allow
+
+=== reminders.delete, a text near the size limit ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Delete a reminder
+Card question: Delete this reminder?
+Target: Reminders
+End: Expires in <left until 5600000>
+Without an answer: If you don’t answer: “Don't allow”
+Read first: Change · Shown only here
+Option: Allow once
+Option: Don't allow

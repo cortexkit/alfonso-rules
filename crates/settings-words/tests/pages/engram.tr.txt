@@ -1,0 +1,5 @@
+backupHour
+    Tercih edilen yedekleme saati | Preferred backup hour
+
+meteredUploadOptin
+    Tarifeli bağlantıda da yükle | Upload on metered networks

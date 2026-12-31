@@ -1,0 +1,210 @@
+groups
+    Calls
+    Limits
+    Voice messages
+    Privacy
+
+call_model
+    Call model
+    - OpenAI GPT-Live 1.2
+    - Google Gemini Live 1
+    - Google Gemini Live Duplex 1
+
+call_voice_gemini
+    Call voice
+    - Fola
+    - Zephyr (Bright)
+    - Puck (Upbeat)
+    - Charon (Informative)
+    - Kore (Firm)
+    - Fenrir (Excitable)
+    - Leda (Youthful)
+    - Orus (Firm)
+    - Aoede (Breezy)
+    - Callirrhoe (Easy-going)
+    - Autonoe (Bright)
+    - Enceladus (Breathy)
+    - Iapetus (Clear)
+    - Umbriel (Easy-going)
+    - Algieba (Smooth)
+    - Despina (Smooth)
+    - Erinome (Clear)
+    - Algenib (Gravelly)
+    - Rasalgethi (Informative)
+    - Laomedeia (Upbeat)
+    - Achernar (Soft)
+    - Alnilam (Firm)
+    - Schedar (Even)
+    - Gacrux (Mature)
+    - Pulcherrima (Forward)
+    - Achird (Friendly)
+    - Zubenelgenubi (Casual)
+    - Vindemiatrix (Gentle)
+    - Sadachbia (Lively)
+    - Sadaltager (Knowledgeable)
+    - Sulafat (Warm)
+
+call_voice_gemini_duplex
+    Call voice
+    - Fola
+    - Zephyr (Bright)
+    - Puck (Upbeat)
+    - Charon (Informative)
+    - Kore (Firm)
+    - Fenrir (Excitable)
+    - Leda (Youthful)
+    - Orus (Firm)
+    - Aoede (Breezy)
+    - Callirrhoe (Easy-going)
+    - Autonoe (Bright)
+    - Enceladus (Breathy)
+    - Iapetus (Clear)
+    - Umbriel (Easy-going)
+    - Algieba (Smooth)
+    - Despina (Smooth)
+    - Erinome (Clear)
+    - Algenib (Gravelly)
+    - Rasalgethi (Informative)
+    - Laomedeia (Upbeat)
+    - Achernar (Soft)
+    - Alnilam (Firm)
+    - Schedar (Even)
+    - Gacrux (Mature)
+    - Pulcherrima (Forward)
+    - Achird (Friendly)
+    - Zubenelgenubi (Casual)
+    - Vindemiatrix (Gentle)
+    - Sadachbia (Lively)
+    - Sadaltager (Knowledgeable)
+    - Sulafat (Warm)
+
+call_voice_gpt_live
+    Call voice
+    - Marin
+    - Yomna (Arabic, Egyptian)
+    - Nader (Arabic, Egyptian)
+    - Pearl (English, Australian)
+    - Quartz (English, Australian)
+    - Ripple (English, Australian)
+    - Halo (English, British)
+    - Vesper (English, British)
+    - Aabha (English, Indian)
+    - Willow (English, Irish)
+    - Stone (English, Irish)
+    - Gleam (English, North American)
+    - Meridian (English, North American)
+    - Bossa (Portuguese, Brazilian)
+    - Tempo (Portuguese, Brazilian)
+    - Beacon (English, Filipino)
+    - Delta (English, Southern U.S.)
+    - Cinder (English, Southern U.S.)
+    - Calandria (Spanish, Argentine)
+    - Compás (Spanish, Argentine)
+    - Hornero (Spanish, Argentine)
+    - Luciérnaga (Spanish, Mexican)
+    - Destello (Spanish, Mexican)
+    - Senda (Spanish, Spain)
+    - Lino (Spanish, Spain)
+    - Nuri (German)
+    - Juni (German)
+    - Flitz (German)
+    - Brise (French)
+    - Sillage (French)
+    - Nira (Hindi)
+    - Harema (Japanese)
+    - Shida (Japanese)
+    - Noeul (Korean)
+    - Sandeul (Korean)
+    - Bailin (Mandarin Chinese)
+    - Tanyang (Mandarin Chinese)
+    - Yaz (Turkish)
+    - Orkun (Turkish)
+
+interactive_max_s
+    Short recording limit
+
+local_speech_model
+    Speech model on this computer
+    - Qwen3-ASR
+    - Parakeet
+
+pack_max_bytes
+    Spelling hints size limit
+
+privacy
+    Privacy
+
+privacy.image
+    Images
+
+privacy.image.media
+    Images
+    - Cloud engines allowed
+    - Keep on my devices
+
+privacy.stream_transcribe
+    Live dictation
+
+privacy.stream_transcribe.bias_remote
+    Send spelling hints
+
+privacy.stream_transcribe.media
+    Audio
+    - Cloud engines allowed
+    - Keep on my devices
+    balanced, careful, open: Live dictation uses cloud speech engines
+    locked: Live dictation stays on your devices
+
+privacy.transcribe
+    Voice messages and Fonso transcripts
+
+privacy.transcribe.bias_remote
+    Send spelling hints
+    balanced, careful, open: Fonso names go with voice messages and Fonso transcripts for better spelling
+    locked: Fonso names never go with voice messages or Fonso transcripts
+
+privacy.transcribe.media
+    Audio
+    - Cloud engines allowed
+    - Keep on my devices
+    balanced, careful, open: Voice messages and Fonso transcripts can use cloud speech engines
+    locked: Audio for voice messages and Fonso transcripts stays on your devices
+
+provider_rate_per_min
+    Provider request caps
+
+queue_depth
+    Queue size
+
+queue_full_retry_ms
+    Retry wait when queue is full
+
+realtime_concurrency
+    Calls and dictation at once
+
+renewal_retry_ms
+    Renewal retry wait
+
+transcribe_concurrency
+    Transcriptions at once
+
+vendor_timeout_s
+    Provider timeout
+
+voice_message_model
+    Voice message model
+    - Automatic
+    - Qwen3-ASR (on this computer)
+    - Parakeet (on this computer)
+    - Google Gemini 4 Hydrogen
+    - Google Gemini 3.5 Transcribe
+    - OpenAI GPT Transcribe
+    - Deepgram Nova-3
+    - AssemblyAI STT 3.7
+    - Speechmatics Enhanced
+    - Rev AI Machine Transcription
+
+voice_message_order
+    Voice messages
+    - On this computer first
+    - Online first

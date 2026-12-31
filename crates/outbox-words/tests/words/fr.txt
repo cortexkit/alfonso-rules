@@ -203,7 +203,7 @@ Waiting: Agreement
     The Lantern se trouve maintenant sur un autre ordinateur | Ce message était destiné à un autre ordinateur. L’envoyer à The Lantern sur cet ordinateur ?
 
 Waiting: Files
-  Envoi des fichiers…
+  —
 
 Waiting: Storage
   Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed

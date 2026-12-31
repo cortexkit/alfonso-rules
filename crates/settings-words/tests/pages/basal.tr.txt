@@ -1,0 +1,27 @@
+flow_install
+    Otomasyon onayları | Automation approvals
+
+flow_install.net_hosts
+    Onay gerektirmeyen web siteleri | Websites reachable without approval
+    careful, locked: Otomasyonların herhangi bir web sitesine ulaşması için onayınız gerekir. | Automations need your approval to reach any website.
+
+flow_install.persona
+    Persona otomasyonları | Persona automations
+    - Bana sorma | Don't ask
+    - Önce bana sor | Ask me first
+    balanced, careful, open: Persona otomasyonları belli bir sınıra kadar size sormadan başlayabilir. | Persona automations can start without asking you, up to a limit.
+    locked: Persona otomasyonlarının başlaması için onayınız gerekir. | Persona automations need your approval to start.
+
+flow_install.self
+    Fonsonun kendi otomasyonları | Own automations
+    - Bana sorma | Don't ask
+    - Önce bana sor | Ask me first
+    balanced, careful, open: Yalnızca kendisini oluşturana bilgi veren otomasyonlar size sormadan başlayabilir. | Automations that report only to their creator can start without asking you.
+    locked: Yalnızca kendisini oluşturana bilgi veren otomasyonların başlaması için onayınız gerekir. | Automations that report only to their creator need your approval to start.
+
+flow_install.workspace
+    Çalışma alanı otomasyonları | Workspace automations
+    - Bana sorma | Don't ask
+    - Önce bana sor | Ask me first
+    balanced, open: Bir Fonso, çalışma alanı otomasyonlarını size sormadan başlatabilir. | A Fonso can start workspace automations without asking you.
+    careful, locked: Bir Fonso, çalışma alanı otomasyonunu başlatmadan önce sorar. | A Fonso asks before starting a workspace automation.

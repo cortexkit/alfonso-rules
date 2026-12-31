@@ -46,7 +46,7 @@ Okuyabilir.
 Contacts
 
 
-    Okunabilecek kişi grupları
+    Okunabilecek kişi listeleri
         ( ) Work
         ( ) Family · iCloud
         ( ) Family · Google
@@ -244,7 +244,7 @@ Okuyabilir.
 Contacts
 
 
-    Okunabilecek kişi grupları
+    Okunabilecek kişi listeleri
         ( ) Work
 
 [ İzin ver ]
@@ -279,7 +279,7 @@ Okuyabilir.
 Reminders
 
 
-    Okunabilecek hatırlatma listeleri
+    Okunabilecek anımsatıcı listeleri
         ( ) Work
 
 [ İzin ver ]
@@ -296,7 +296,7 @@ Okuyabilir.
 Reminders
 
 
-    Okunabilecek hatırlatma listeleri
+    Okunabilecek anımsatıcı listeleri
         ( ) Work
         ( ) Family · iCloud
         ( ) Family · Google

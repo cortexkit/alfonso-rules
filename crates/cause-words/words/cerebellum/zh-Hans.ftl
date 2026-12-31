@@ -192,6 +192,10 @@ mail_text_left = 某封邮件的文字可能还留在“邮件”应用中，也
         [unnamed] 请在那台电脑上打开“邮件”应用，Alfonso 随后会移除这个签名。
        *[other] 请在 { $computer } 上打开“邮件”应用，Alfonso 随后会移除这个签名。
     }
+mail_limits_damaged = “{ -browser-and-computer-use }”无法读取对 Apple Mail 的访问限制。Fonso 无法使用 Apple Mail 的能力。
+    .help = 请到 cortexkit.io/support 寻求帮助。
+mail_limits_newer = 更新的版本保存了对 Apple Mail 的访问限制。
+    .help = 请更新“{ -browser-and-computer-use }”。
 service_too_old = { -cortexkit } 的版本对“{ -browser-and-computer-use }”来说太旧，因此有些功能无法使用。
     .help = 请更新 { -cortexkit }。
 settings_refused = “{ -browser-and-computer-use }”无法使用自己的设置，因此会拒绝你的 Fonso 的所有请求。
@@ -312,7 +316,8 @@ store_setup_needed = { $store ->
         [contacts] “{ -browser-and-computer-use }”还没有获准读取你的联系人。
         [mail] “{ -browser-and-computer-use }”还没有获准读取你的邮件。
         [messages] “{ -browser-and-computer-use }”还没有获准读取你在“信息”应用中的聊天。
-        [reminders] “{ -browser-and-computer-use }”还没有获准读取你的提醒。
+        [notes] “{ -browser-and-computer-use }”还没有获准读取你在“备忘录”应用中的备忘录。
+        [reminders] “{ -browser-and-computer-use }”还没有获准读取你的提醒事项。
        *[other] “{ -browser-and-computer-use }”还没有获准读取这些内容。
     }
     .help = { $computer ->
@@ -325,7 +330,8 @@ store_setup_declined = { $store ->
         [contacts] “{ -browser-and-computer-use }”没有获准访问你的联系人。
         [mail] “{ -browser-and-computer-use }”没有获准访问你的邮件。
         [messages] “{ -browser-and-computer-use }”没有获准访问你在“信息”应用中的聊天。
-        [reminders] “{ -browser-and-computer-use }”没有获准访问你的提醒。
+        [notes] “{ -browser-and-computer-use }”没有获准访问你在“备忘录”应用中的备忘录。
+        [reminders] “{ -browser-and-computer-use }”没有获准访问你的提醒事项。
        *[other] “{ -browser-and-computer-use }”没有获准访问这些内容。
     }
     .help = { $computer ->
@@ -338,7 +344,8 @@ store_slow = { $store ->
         [contacts] 读取你的联系人花的时间太长。
         [mail] 读取你的邮件花的时间太长。
         [messages] 读取你在“信息”应用中的聊天花的时间太长。
-        [reminders] 读取你的提醒花的时间太长。
+        [notes] 读取你在“备忘录”应用中的备忘录花的时间太长。
+        [reminders] 读取你的提醒事项花的时间太长。
        *[other] 读取这些内容花的时间太长。
     }
     .help = 请稍后重试。
@@ -348,7 +355,8 @@ store_unsupported = { $computer ->
             [contacts] 这台电脑的系统不支持读取你的联系人。
             [mail] 这台电脑的系统不支持读取你的邮件。
             [messages] 这台电脑的系统不支持读取你在“信息”应用中的聊天。
-            [reminders] 这台电脑的系统不支持读取你的提醒。
+            [notes] 这台电脑的系统不支持读取你在“备忘录”应用中的备忘录。
+            [reminders] 这台电脑的系统不支持读取你的提醒事项。
            *[other] 这台电脑的系统不支持读取这些内容。
         }
         [unnamed] { $store ->
@@ -356,7 +364,8 @@ store_unsupported = { $computer ->
             [contacts] 那台电脑的系统不支持读取你的联系人。
             [mail] 那台电脑的系统不支持读取你的邮件。
             [messages] 那台电脑的系统不支持读取你在“信息”应用中的聊天。
-            [reminders] 那台电脑的系统不支持读取你的提醒。
+            [notes] 那台电脑的系统不支持读取你在“备忘录”应用中的备忘录。
+            [reminders] 那台电脑的系统不支持读取你的提醒事项。
            *[other] 那台电脑的系统不支持读取这些内容。
         }
        *[other] { $store ->
@@ -364,7 +373,8 @@ store_unsupported = { $computer ->
             [contacts] { $computer } 的系统不支持读取你的联系人。
             [mail] { $computer } 的系统不支持读取你的邮件。
             [messages] { $computer } 的系统不支持读取你在“信息”应用中的聊天。
-            [reminders] { $computer } 的系统不支持读取你的提醒。
+            [notes] { $computer } 的系统不支持读取你在“备忘录”应用中的备忘录。
+            [reminders] { $computer } 的系统不支持读取你的提醒事项。
            *[other] { $computer } 的系统不支持读取这些内容。
         }
     }
@@ -374,7 +384,8 @@ store_format_unknown = { $store ->
         [contacts] 无法读取你的联系人，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
         [mail] 无法读取你的邮件，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
         [messages] 无法读取你在“信息”应用中的聊天，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
-        [reminders] 无法读取你的提醒，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+        [notes] 无法读取你在“备忘录”应用中的备忘录，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
+        [reminders] 无法读取你的提醒事项，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
        *[other] 无法读取这些内容，因为当前版本的“{ -browser-and-computer-use }”不认识它们的保存格式。
     }
     .help = 请更新“{ -browser-and-computer-use }”。
@@ -383,7 +394,8 @@ store_failed = { $store ->
         [contacts] 目前无法读取你的联系人。
         [mail] 目前无法读取你的邮件。
         [messages] 目前无法读取你在“信息”应用中的聊天。
-        [reminders] 目前无法读取你的提醒。
+        [notes] 目前无法读取你在“备忘录”应用中的备忘录。
+        [reminders] 目前无法读取你的提醒事项。
        *[other] 目前无法读取这些内容。
     }
     .help = 请稍后重试。如果一直这样，请检查保存这些内容的应用是否还能正常使用。
@@ -392,7 +404,8 @@ reader_unverified = { $store ->
         [contacts] 无法读取你的联系人，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
         [mail] 无法读取你的邮件，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
         [messages] 无法读取你在“信息”应用中的聊天，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
-        [reminders] 无法读取你的提醒，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
+        [notes] 无法读取你在“备忘录”应用中的备忘录，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
+        [reminders] 无法读取你的提醒事项，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
        *[other] 无法读取这些内容，因为“{ -browser-and-computer-use }”附带的一个程序与正在运行的版本不配套。
     }
     .help = 请更新“{ -browser-and-computer-use }”，或重新安装它。
@@ -510,9 +523,9 @@ fonso_browser_moved = { $computer ->
     }
     .help = 请让一个 Fonso 使用它的浏览器。随后你会收到一张批准卡片，可以在上面确认文件夹是正确的。
 calendar_reader_missing = { $computer ->
-        [here] 这台电脑上缺少“{ -browser-and-computer-use }”的一个组件，因此你的 Fonso 无法读取你的日历、提醒和联系人。
-        [unnamed] 那台电脑上缺少“{ -browser-and-computer-use }”的一个组件，因此你的 Fonso 无法读取你的日历、提醒和联系人。
-       *[other] { $computer } 上缺少“{ -browser-and-computer-use }”的一个组件，因此你的 Fonso 无法读取你的日历、提醒和联系人。
+        [here] 这台电脑上缺少“{ -browser-and-computer-use }”的一个组件，因此你的 Fonso 无法读取你的日历、提醒事项和联系人。
+        [unnamed] 那台电脑上缺少“{ -browser-and-computer-use }”的一个组件，因此你的 Fonso 无法读取你的日历、提醒事项和联系人。
+       *[other] { $computer } 上缺少“{ -browser-and-computer-use }”的一个组件，因此你的 Fonso 无法读取你的日历、提醒事项和联系人。
     }
     .help = 请重新设置“{ -browser-and-computer-use }”，这样就能补回缺少的组件。
 mail_reader_missing = { $computer ->
@@ -562,6 +575,42 @@ fonso_chrome_not_checked = { $computer ->
     .help = 如果一直这样，请重新启动“{ -browser-and-computer-use }”。
 
 a_browser_on_this_computer = 这台电脑上的一个浏览器。
+ability_all_chats = { $ability }：所有聊天
+ability_with_count = { $ability }：{ $noun ->
+    [noun_app] { $count } 个应用
+    [noun_calendar] { $count } 个日历
+    [noun_chat] { $count } 个聊天
+    [noun_command] { $count } 条命令
+    [noun_contact_group] { $count } 个联系人列表
+    [noun_mail_command] { $count } 条邮件命令
+    [noun_mailbox] { $count } 个邮箱
+    [noun_note_folder] { $count } 个备忘录文件夹
+    [noun_reminder_list] { $count } 个提醒事项列表
+   *[noun_site] { $count } 个网站
+ }
+ability_with_two_counts = { $ability }：{ $noun ->
+    [noun_app] { $count } 个应用
+    [noun_calendar] { $count } 个日历
+    [noun_chat] { $count } 个聊天
+    [noun_command] { $count } 条命令
+    [noun_contact_group] { $count } 个联系人列表
+    [noun_mail_command] { $count } 条邮件命令
+    [noun_mailbox] { $count } 个邮箱
+    [noun_note_folder] { $count } 个备忘录文件夹
+    [noun_reminder_list] { $count } 个提醒事项列表
+   *[noun_site] { $count } 个网站
+ }和 { $second_noun ->
+    [noun_app] { $second_count } 个应用
+    [noun_calendar] { $second_count } 个日历
+    [noun_chat] { $second_count } 个聊天
+    [noun_command] { $second_count } 条命令
+    [noun_contact_group] { $second_count } 个联系人列表
+    [noun_mail_command] { $second_count } 条邮件命令
+    [noun_mailbox] { $second_count } 个邮箱
+    [noun_note_folder] { $second_count } 个备忘录文件夹
+    [noun_reminder_list] { $second_count } 个提醒事项列表
+   *[noun_site] { $second_count } 个网站
+ }
 access_on_listed_sites = { $access ->
     [browse] 此卡片列出的网站：“浏览”
     [edit] 此卡片列出的网站：“编辑”
@@ -590,6 +639,8 @@ account_without_junk = { $account ->
        *[other] { $account }（{ $address }）· 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
     }
  }
+added_as_a_list_item = 将作为列表项添加。
+added_as_an_unticked_item = 将作为未勾选的项目添加。
 all_chats = 所有聊天
 all_public_websites_in_browser = { $browser ->
     [own] 所有公开网站，在 Fonso 自己的浏览器中。
@@ -622,12 +673,39 @@ allow_mouse_in_app = { $app ->
 allow_on_listed_sites_for_a_while = 最多允许 { $time }：下方列出的网站
 allow_on_public_sites_for_a_while = 在所有公开网站上最多允许 { $time }
 allow_on_sites_for_a_while = 最多允许 { $time }，仅限以下网站（不包括子域名）：{ $sites }
+allow_once = 允许一次
 allow_this_call_once = 允许一次，仅限这一个操作
 allow_this_takeover_once = 允许控制你的鼠标和键盘一次，仅限这一个操作
 allow_until_app_closes = 在应用关闭之前允许
 always_allow_app = { $app ->
     [missing] 始终允许一个名称无法读取的应用
    *[other] 始终允许 { $app }
+ }
+always_allow_change = { $change ->
+    [reminders_complete] 始终允许将这个列表中的提醒事项标记为已完成
+    [reminders_reopen] 始终允许将这个列表中的提醒事项标记为未完成
+    [reminders_create] 始终允许在这个列表中创建提醒事项
+    [reminders_edit] 始终允许编辑这个列表中的提醒事项
+    [events_create] 始终允许在这个日历中创建日程
+    [events_edit] 始终允许编辑这个日历中的日程
+    [contacts_create] 始终允许在这张卡片上所示的账户或联系人列表中创建联系人
+    [contacts_edit] 始终允许编辑这张卡片上所示的账户或联系人列表中的联系人
+    [notes_create] 始终允许在这个文件夹中创建备忘录
+    [notes_append] 始终允许向这个文件夹中的备忘录添加文字
+   *[notes_edit] 始终允许替换这个文件夹中备忘录的文字
+ }
+always_allow_change_note = { $change ->
+    [reminders_complete] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能将这个列表中的提醒事项标记为已完成，直到你在“权限”页面撤销这项权限。
+    [reminders_reopen] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能将这个列表中的提醒事项标记为未完成，直到你在“权限”页面撤销这项权限。
+    [reminders_create] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这个列表中创建提醒事项，直到你在“权限”页面撤销这项权限。
+    [reminders_edit] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能编辑这个列表中的提醒事项，直到你在“权限”页面撤销这项权限。
+    [events_create] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这个日历中创建日程，直到你在“权限”页面撤销这项权限。
+    [events_edit] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能编辑这个日历中的日程，直到你在“权限”页面撤销这项权限。
+    [contacts_create] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这张卡片上所示的账户或联系人列表中创建联系人，直到你在“权限”页面撤销这项权限。
+    [contacts_edit] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能编辑这张卡片上所示的账户或联系人列表中的联系人，直到你在“权限”页面撤销这项权限。
+    [notes_create] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能在这个文件夹中创建备忘录，直到你在“权限”页面撤销这项权限。
+    [notes_append] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能向这个文件夹中的备忘录添加文字，直到你在“权限”页面撤销这项权限。
+   *[notes_edit] “始终允许”也会批准这次更改。此后，这个 Fonso 无需询问你，就能替换这个文件夹中备忘录的文字，直到你在“权限”页面撤销这项权限。
  }
 always_allow_computer = 始终允许使用整台电脑，但不包括终端
 always_allow_emails_to = { $where ->
@@ -723,6 +801,23 @@ ask_for_website_access = { $browser ->
        *[edit] 要在此卡片列出的网站上允许“完全访问网站”（包括登录和付款表单），或在所有公开网站上允许“编辑”吗？
      }
  }
+ask_to_change_item = { $change ->
+    [reminders_complete] 将这条提醒事项标记为已完成吗？
+    [reminders_reopen] 将这条提醒事项标记为未完成吗？
+    [reminders_create] 创建这条提醒事项吗？
+    [reminders_edit] 编辑这条提醒事项吗？
+    [events_create] 创建这个日程吗？
+    [events_edit] 编辑这个日程吗？
+    [contacts_create] 创建这个联系人吗？
+    [contacts_edit] 编辑这个联系人吗？
+    [notes_create] 创建这条备忘录吗？
+    [notes_append] 将这段文字添加到备忘录吗？
+    [notes_edit] 替换备忘录中的这段文字吗？
+    [reminders_delete] 删除这条提醒事项吗？
+    [events_delete] 删除这个日程吗？
+    [contacts_delete] 删除这个联系人吗？
+   *[notes_delete] 删除这条备忘录吗？
+ }
 ask_to_clear_the_record = 忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
 ask_to_copy_login = 把你在 { $site } 的登录信息复制到 Fonso 的浏览器中吗？
 ask_to_save_login = 把你在 { $site } 的登录信息保存到“{ -credential-vault }”中吗？
@@ -764,13 +859,96 @@ browser_state = { $state ->
 calendars_it_may_read = 可以读取的日历
 can_read = 可以读取。
 can_read_and_act = 可以读取，也可以按按钮、填写内容和输入文字。
+change = 更改
+change_cannot_be_undone = { $item ->
+    [reminder] 这条提醒事项可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+    [event] 这个日程可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+    [contact] 这个联系人可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+   *[note] 这条备忘录可能还有这里没有显示的详细信息。删除后无法在 Alfonso 中撤销。
+ }
+change_item = { $change ->
+    [reminders_complete] 将提醒事项标记为已完成
+    [reminders_reopen] 将提醒事项标记为未完成
+    [reminders_create] 创建提醒事项
+    [reminders_edit] 编辑提醒事项
+    [events_create] 创建日程
+    [events_edit] 编辑日程
+    [contacts_create] 创建联系人
+    [contacts_edit] 编辑联系人
+    [notes_create] 创建备忘录
+    [notes_append] 向备忘录添加文字
+    [notes_edit] 替换备忘录中的文字
+    [reminders_delete] 删除提醒事项
+    [events_delete] 删除日程
+    [contacts_delete] 删除联系人
+   *[notes_delete] 删除备忘录
+ }
+change_permission = { $change ->
+    [reminders_complete] 将提醒事项标记为已完成
+    [reminders_reopen] 将提醒事项标记为未完成
+    [reminders_create] 创建提醒事项
+    [reminders_edit] 编辑提醒事项
+    [events_create] 创建日程
+    [events_edit] 编辑日程
+    [contacts_create] 创建联系人
+    [contacts_edit] 编辑联系人
+    [notes_create] 创建备忘录
+    [notes_append] 向备忘录添加文字
+    [notes_edit] 替换备忘录中的文字
+    [reminders_delete] 删除提醒事项
+    [events_delete] 删除日程
+   *[contacts_delete] 删除联系人
+ }
+change_permission_place = { $kind ->
+    [list] { $place ->
+        [missing] { $account ->
+            [missing] 未命名的列表
+           *[other] 未命名的列表（{ $account }）
+        }
+       *[other] { $account ->
+            [missing] 列表“{ $place }”
+           *[other] 列表“{ $place }”（{ $account }）
+        }
+    }
+    [calendar] { $place ->
+        [missing] { $account ->
+            [missing] 未命名的日历
+           *[other] 未命名的日历（{ $account }）
+        }
+       *[other] { $account ->
+            [missing] 日历“{ $place }”
+           *[other] 日历“{ $place }”（{ $account }）
+        }
+    }
+    [contacts] { $place ->
+        [missing] { $account ->
+            [missing] 未命名账户或联系人列表中的联系人
+           *[other] 未命名账户或联系人列表中的联系人（{ $account }）
+        }
+       *[other] { $account ->
+            [missing] “{ $place }”中的联系人
+           *[other] “{ $place }”中的联系人（{ $account }）
+        }
+    }
+   *[folder] { $place ->
+        [missing] { $account ->
+            [missing] 未命名的文件夹
+           *[other] 未命名的文件夹（{ $account }）
+        }
+       *[other] { $account ->
+            [missing] 文件夹“{ $place }”
+           *[other] 文件夹“{ $place }”（{ $account }）
+        }
+    }
+ }
 chats_it_may_read = 可以读取的聊天
 checked = 检查结果
 checks_run_again = 以上内容会再检查一次。
 choose_people_in_abilities = 如果只想选择特定的人，请改在“能力”页面开启“{ $ability }”。
 clear_it = 忘记它
 commands = 命令
-contact_groups_it_may_read = 可以读取的联系人群组
+contact_groups_it_may_read = 可以读取的联系人列表
+contact_leaves_every_group = 删除后，该联系人会从所属账户及其所在的所有联系人列表中移除，而不只是从这张卡片上所示的账户或列表中移除。
 copy_a_login = 复制登录信息
 copy_login_from = 从 { $browser } 复制我的登录信息
 covers = 适用范围
@@ -799,6 +977,7 @@ in_a_new_empty_window = { $system ->
    *[any] 你会在一个新的空白浏览器窗口中登录。你自己的浏览器不受影响。
  }
 in_your_login_store = 在这台电脑上的“{ -credential-vault }”里。
+invitees_may_be_notified = 受邀人可能会收到通知。
 keep_it_locked = 保持锁定
 keeps_profiles = 保留 { $count } 个浏览器配置文件。
 last_browser_not_confirmed_closed = 重新启动后，CortexKit 无法确认上一个 Fonso 浏览器是否已关闭。
@@ -809,6 +988,7 @@ location = 新位置
 mail_adds_it_below = “邮件”应用会把它加在回复下方。
 mail_it_may_read = 可以读取的邮件
 mailboxes_it_may_read = 可以读取的邮箱
+map_place_removed = 日程地点还标在地图上。这次更改会移除地图上的标记，只保留地点文字（如果有）。
 may_sign_you_out_elsewhere = 有些网站同一时间只允许一次登录。在这里登录后，你在其他浏览器中可能会退出这个网站。
 may_submit_forms = Fonso 可以提交以下表单：{ WORDS($forms, -cerebellum-forms) }。
 mouse_by_identifier = 在应用 { $app } 中使用你的鼠标
@@ -825,22 +1005,32 @@ named_access_covers = { $access ->
     [edit] 编辑：读取页面，点击普通的链接和按钮，输入文字，并更改表单中的内容。
    *[full] 完全访问网站：读取、点击、填写表单，并做出永久更改。这包括保存、发送和发布，以及提交登录表单、付款表单和浏览器无法完全检查的表单。
  }
+no_alert_for_due_time = 到设定的时间，这条提醒事项不会发出通知。
 no_cookie_is_read = 此后，Fonso 可以用你的身份使用这个网站。任何 Fonso 或辅助智能体都不会读取 Cookie 本身。
 not_audited = 未经 CortexKit 审查。
 note = 注意
+note_folders_it_may_read = 可以读取的备忘录文件夹
+notes_keeps_recently_deleted = “备忘录”应用会将这条备忘录在“最近删除”中最多保留 30 天。
+nothing_would_be_different = { $item ->
+    [reminder] 这条提醒事项不会有任何变化。
+    [event] 这个日程不会有任何变化。
+   *[contact] 这个联系人不会有任何变化。
+ }
 noun_app = 应用
 noun_calendar = 日历
 noun_chat = 聊天
 noun_command = 命令
-noun_contact_group = 联系人群组
+noun_contact_group = 联系人列表
 noun_mail_command = 命令
 noun_mailbox = 邮箱
-noun_reminder_list = 提醒列表
+noun_note_folder = 备忘录文件夹
+noun_reminder_list = 提醒事项列表
 noun_site = 网站
 number_of_profiles = { $count }
 only_fonso_profiles = 只影响 Fonso 浏览器的配置文件，不影响你自己的浏览器。
 only_over_https = 仅限通过标准端口（443）的加密连接（HTTPS）。
 opened_after_sign_in = 登录后打开的页面
+organizer_turn_on_read_only = 这只允许 Fonso 读取。进行更改需要另外设置。
 original_email = 原邮件
 other_browsers = 其他浏览器
 other_programs_can_change_it = 其他程序可以更改这个应用的文件。
@@ -854,7 +1044,7 @@ public_sites_ask_again = 对于浏览器识别为保存、发送、发布或提�
 publisher = 发布者
 publisher_and_version = { $publisher } · 版本 { $version }
 reading_and_acting_in_app = 在这个应用中读取和操作。
-reminder_lists_it_may_read = 可以读取的提醒列表
+reminder_lists_it_may_read = 可以读取的提醒事项列表
 reply = 发送回复
 reply_to_this_email = 回复这封邮件吗？
 save_a_login = 保存登录信息

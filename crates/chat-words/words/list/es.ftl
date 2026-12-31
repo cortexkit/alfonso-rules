@@ -89,6 +89,7 @@ command_printed = Mostró «{ $output }»
 watch_matched = Apareció el texto esperado
 still_running = Todavía en curso
 command_ended = Terminó
+notice_sent = Ha enviado un aviso
 command_exit = Código de salida { $code }
 file_size_bytes = { $number } B
 file_size_kilobytes = { $number } KB

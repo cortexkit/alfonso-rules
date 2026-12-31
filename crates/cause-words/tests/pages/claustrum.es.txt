@@ -230,6 +230,10 @@ restore_chat_key_conflict
     count 1000000: Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar 1000000 de sus claves desde la copia de seguridad.
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
 
+restore_no_recovery_key
+    all: La bóveda de esta copia de seguridad nunca tuvo una clave de recuperación, así que nadie puede abrirla. Tus demás datos sí se pueden recuperar.
+        help: Vuelve a iniciar sesión en este equipo y guarda de nuevo tus claves y contraseñas.
+
 restore_not_accepted
     all: La bóveda no pudo recuperar 2 elementos guardados de la copia de seguridad.
         help: Conserva la copia de seguridad. Si un servicio ya no funciona, revisa sus ajustes o pide ayuda en cortexkit.io/support.

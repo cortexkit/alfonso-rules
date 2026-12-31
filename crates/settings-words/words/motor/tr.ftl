@@ -1,0 +1,11 @@
+admit_direct_exec = Yerel programların doğrudan başlattığı işler
+allow_named_ignored_files = Adı verilen, Git’in yok saydığı dosyalar
+cancel_other_checkout_requires_force = İptalden önce çalışma kopyasını denetle
+direct_exec_max_timeout_secs = Doğrudan işler için süre sınırı (saniye)
+linux_jobs_online_by_default = Linux işleri varsayılan olarak çevrimiçi
+linux_jobs_online_by_default---safety-balanced = Linux derleme işleri internete erişebilir
+linux_jobs_online_by_default---safety-careful = Linux derleme işleri internete yalnızca istediklerinde erişir
+memory_sizes = İşlerin bellek boyutları
+network_routing = Linux işleri için internet erişimi
+network_routing---safety-balanced = Linux derleme işleri internet erişimi isteyebilir
+worktree_roots = Görev kopyalarının klasörleri

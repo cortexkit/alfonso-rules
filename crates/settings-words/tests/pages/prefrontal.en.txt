@@ -1,0 +1,198 @@
+$schema
+    Schema URI
+
+artifacts
+    Files from Fonsos
+
+artifacts.max_mb
+    Maximum shared file size (MB)
+
+athena
+    Spec campaigns
+
+athena.rigor
+    Verification
+
+athena.rigor.user_ceiling
+    Maximum verification
+    - No extra checks
+    - Check each part
+    - Check each part and the complete result
+
+attachments
+    Phone uploads
+
+attachments.max_mb
+    Maximum phone upload (MB)
+
+autonomy
+    Questions
+
+autonomy.level
+    If you don’t answer
+
+cache
+    Prompt cache
+
+cache.hours
+    Daily schedule
+
+cache.hours.from
+    Start time
+
+cache.hours.to
+    End time
+
+cache.hours.tz
+    Time zone
+
+cache.keep_warm
+    Keep conversations ready between messages
+    - Automatic
+    - Always
+    - Scheduled hours
+    - Off
+
+knowhow
+    Skill search
+
+knowhow.api_key
+    API key
+
+knowhow.endpoint
+    Embeddings URL
+
+knowhow.max_input_tokens
+    Maximum input per request (tokens)
+
+knowhow.model
+    Embedding model
+
+knowhow.provider
+    Search by meaning
+    - Local AI Engine (Synapse)
+    - OpenAI-compatible endpoint
+    - Off
+
+knowhow.semantic_ranking
+    Use meaning-based search
+
+notices
+    Reminders
+
+notices.decision_wait_minutes
+    Unanswered question reminder (minutes)
+
+notices.quiet_hours
+    Quiet hours
+
+notices.quiet_hours.end
+    End time
+
+notices.quiet_hours.start
+    Start time
+
+plans
+    Tool and instruction changes
+
+plans.apply_at_next_view
+    Apply during context reduction
+
+plans.apply_at_next_view_after_hours
+    Delay before applying (hours)
+
+release_branches
+    Release branches
+
+remote_exec
+    Remote builds for workers
+
+remote_exec.default_demand
+    Default server requirements
+
+remote_exec.enabled
+    Allow remote builds and tests
+
+remote_tools
+    Paired computers
+
+remote_tools.enabled
+    Use tools on paired computers
+
+session_retention
+    Worker chat history
+
+session_retention.athena
+    Reviews and spec campaigns (days)
+
+session_retention.masons
+    Coding workers (days)
+
+session_retention.sidekicks
+    Sidekicks (days)
+
+workers
+    Workers
+
+workers.build_jobs
+    Local Rust compiler slots
+
+workers.compaction
+    Use Magic Context for coding workers
+
+workers.max_depth
+    Delegation levels
+
+workers.max_running
+    Concurrent workers per project
+
+workers.stall
+    Progress notices
+
+workers.stall.no_progress_minutes
+    No progress (minutes)
+
+workers.stall.renotify_minutes
+    Repeat after (minutes)
+
+workers.stall.tool_call_minutes
+    Long tool call (minutes)
+
+workers.test_threads
+    Local Rust test threads per worker
+
+worktrees
+    Worker checkouts
+
+worktrees.cleanup
+    Disk space
+
+worktrees.cleanup.build_output
+    Generated files
+
+worktrees.cleanup.build_output.enabled
+    Delete finished workers’ build output
+
+worktrees.cleanup.inactive_minutes
+    Remove inactive checkouts after (minutes)
+
+worktrees.hydrate
+    Dependencies
+
+worktrees.hydrate.enabled
+    Copy local dependencies
+
+worktrees.pool
+    Advance preparation
+
+worktrees.pool.size
+    Checkouts to keep ready
+
+worktrees.prepare
+    Setup commands
+
+worktrees.review_grace_hours
+    Keep finished checkouts for review (hours)
+
+worktrees.root
+    Checkout folder

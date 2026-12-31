@@ -73,6 +73,8 @@ key_store_unavailable = { $computer ->
        *[other] Le trousseau de mots de passe de { $computer } est verrouillé ou ne répond pas.
     }
     .help = Déverrouillez-le pour que le coffre puisse lire sa clé.
+restore_no_recovery_key = Le coffre de cette sauvegarde n’a jamais eu de clé de récupération. Personne ne peut donc en ouvrir la copie. Vos autres données peuvent quand même être restaurées.
+    .help = Reconnectez-vous sur cet ordinateur, puis enregistrez de nouveau vos clés et vos mots de passe.
 needs_recovery_key = Le coffre a besoin de la clé de récupération de cette sauvegarde.
     .help = Saisissez la clé de récupération que vous aviez quand la sauvegarde a été faite.
 needs_sign_in = Il y a un problème avec une clé ou une session enregistrée.

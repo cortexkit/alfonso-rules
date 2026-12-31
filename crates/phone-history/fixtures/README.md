@@ -39,6 +39,10 @@ themselves.
 them. Only the part `history` of each file is for an app; `reports` is what the module told the service. New about them is only that
 one entry can be about several permissions and several Fonsos.
 
+`ability-removals-v1` has the four reports of Browser and Computer Use 0.5.0, before it was public, about calendars and reminder lists that a person took away from a Fonso. They are what
+the service tells Approvals, so an app never gets them. The test puts the entries together that Approvals makes of them, and `tests/behaviour/ability-removals.txt` has those in every
+language. The files are unchanged, with their own README and `SHA256SUMS`.
+
 `causes-cingulate-v1` has two refusals that say why: a damaged database, and a delete without a check of the person. They are unchanged
 files of the set `causes-cingulate-v1.1` of Approvals (repository `cingulate`), taken from the finished files before Approvals gave them that tag. The SHA-256 of that set's
 own `SHA256SUMS` is `25916c276efaf9cc2ad907871017833f0523a40686dbcb7505c6b33746474937`. The list here names only these two.

@@ -87,6 +87,11 @@ key_store_unavailable = { $computer ->
        *[other] The password store of { $computer } is locked or isn’t responding.
     }
     .help = Unlock the password store so that the vault can read its key.
+
+# A line on the list after a restore. Without a recovery key at the time of the backup, the copy of the vault has no key that opens it, so what was
+# in it is lost. Say plainly that the rest isn’t.
+restore_no_recovery_key = The vault in this backup never had a recovery key, so nobody can open its copy. Your other data can still come back.
+    .help = Sign in again on this computer, and save your keys and passwords again.
 # The vault is being brought back from a backup, here, in recovery_key_wrong and in each restore_…. Those with a $count stay on a list until the
 # person has done something about them or puts them away.
 needs_recovery_key = The vault needs the recovery key for this backup.

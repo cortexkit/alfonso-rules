@@ -73,6 +73,8 @@ key_store_unavailable = { $computer ->
        *[other] El almacén de contraseñas de { $computer } está bloqueado o no responde.
     }
     .help = Desbloquéalo para que la bóveda pueda leer su clave.
+restore_no_recovery_key = La bóveda de esta copia de seguridad nunca tuvo una clave de recuperación, así que nadie puede abrirla. Tus demás datos sí se pueden recuperar.
+    .help = Vuelve a iniciar sesión en este equipo y guarda de nuevo tus claves y contraseñas.
 needs_recovery_key = La bóveda necesita la clave de recuperación de esta copia de seguridad.
     .help = Introduce la clave de recuperación que tenías cuando se hizo la copia de seguridad.
 needs_sign_in = Hay un problema con una clave de API guardada o una sesión.

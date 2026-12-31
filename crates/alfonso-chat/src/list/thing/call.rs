@@ -35,7 +35,7 @@ impl One<'_> {
             if !ended && (self.asks(tool, "") || tool == "peer_send") {
                 return Made::default();
             }
-            return self.work(tool, &Input::default(), false);
+            return self.work(tool, None, false);
         };
         let action = self.action(input);
         if self.setting.ask_cards && tool == "ask" && action == "append" && !failed {
@@ -44,12 +44,12 @@ impl One<'_> {
         if self.asks(tool, action) {
             return self
                 .asked(input)
-                .unwrap_or_else(|| self.work(tool, input, true));
+                .unwrap_or_else(|| self.work(tool, Some(input), true));
         }
         if tool == "peer_send" {
             return self.sent(input);
         }
-        self.work(tool, input, false)
+        self.work(tool, Some(input), false)
     }
 
     /// What the tool was given. None before it has come.
@@ -77,10 +77,18 @@ impl One<'_> {
     pub(super) fn doing(&self) -> Option<String> {
         let tool = unqualified(self.word("tool"));
         let language = self.setting.language;
-        let input = self.given().unwrap_or_default();
+        let input = self.given();
         match tool {
-            "peer_send" => return Some(self.writes_to(&input)),
+            "peer_send" => return Some(self.writes_to(&input.unwrap_or_default())),
             "say" => return Some(text(&steps::write_person_now(language))),
+            _ => {}
+        }
+        // Nothing yet says what it does, neither its input nor its record.
+        if input.is_none() && self.in_record("action").is_empty() && tools::needs_input(tool) {
+            return None;
+        }
+        let input = input.unwrap_or_default();
+        match tool {
             "ask" if matches!(self.action(&input), "" | "create") => {
                 return Some(self.asks_whom(&input));
             }
@@ -245,7 +253,7 @@ impl One<'_> {
         let whole = whole.and_then(|json| serde_json::from_str::<Input>(json).ok());
         let Some(added) = ask_calls::append(tool, whole.as_ref().unwrap_or(input), None, false)
         else {
-            return self.work(tool, input, false);
+            return self.work(tool, Some(input), false);
         };
         let ask = added.id.map(str::to_owned);
         let mut made = Made::from(Item::AskReply(AskReplyCard {
@@ -334,8 +342,8 @@ impl One<'_> {
     }
 
     /// A row of the Fonso's work. `not_filed`: it was to ask the person
-    /// something, and no ask came of it.
-    fn work(&self, tool: &str, input: &Input, not_filed: bool) -> Made {
+    /// something, and no ask came of it. `input` is None while it's being written.
+    fn work(&self, tool: &str, input: Option<&Input>, not_filed: bool) -> Made {
         let message = self.entry.message.as_deref();
         let state = message.and_then(|message| self.outside.mark(message));
         let id = self.entry.content.get("callId").and_then(Value::as_str);
@@ -343,10 +351,19 @@ impl One<'_> {
         let mark: Option<CallMark> = state.and_then(|state| state.call_mark(CallName { part, id }));
         let name_of = |id: &str| self.outside.name(id);
         let language = self.setting.language;
-        let row = tools::row(tool, input, &self.setting.ask_to, &name_of, language);
+        let is_over = !matches!(self.entry.state, State::Writing | State::Running);
+        let ask_to = &self.setting.ask_to;
+        let row = match input {
+            Some(input) => tools::row(tool, input, ask_to, &name_of, language),
+            None => tools::row_without_input(tool, is_over, ask_to, language),
+        };
+        // The view of a tool would take an input that isn't here for an empty one, and say what that does.
+        let has_view = input.is_some() || is_over;
+        let nothing = Input::default();
+        let input = input.unwrap_or(&nothing);
         let sum = tools::sum(tool, input);
         let call_key = self.call_key();
-        let pin = Some(self.word("schemaPin")).filter(|pin| !pin.is_empty());
+        let pin = Some(self.word("schemaPin")).filter(|pin| !pin.is_empty() && has_view);
         let running = self.entry.state == State::Running;
         let failed = self.entry.state == State::Failed;
         let doing = running.then(|| Doing {

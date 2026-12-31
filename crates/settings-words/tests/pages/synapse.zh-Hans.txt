@@ -1,0 +1,140 @@
+ane_direct
+    Apple Neural Engine
+
+ane_direct.tight_packing
+    紧凑打包 | Tight packing
+
+cache_max_bytes
+    模型缓存大小 | Model cache size
+
+certify_observation
+    认证观测数据 | Certification observations
+
+hf_endpoint
+    模型下载地址 | Model download address
+
+inline
+    直接请求 | Direct requests
+
+inline.byte_budget
+    处理中请求的字节预算 | In-flight byte budget
+
+inline.deadline_ms
+    请求时限（毫秒） | Request deadline (ms)
+
+inline.estimated_execution_ms
+    预计运行时间（毫秒） | Estimated run time (ms)
+
+inline.max_concurrent_workers
+    并发工作进程 | Concurrent workers
+
+inline.max_items
+    每次请求的条目数 | Items per request
+
+inline.max_queue_ms
+    排队等待上限（毫秒） | Queue wait limit (ms)
+
+inline.max_tokens
+    每次请求的 token 数 | Tokens per request
+
+jobs
+    后台作业 | Background jobs
+
+jobs.bulk_quantum_tokens
+    批量作业的调度单位 | Bulk scheduling quantum
+
+jobs.execution_ttl_ms
+    运行时限（毫秒） | Run time limit (ms)
+
+jobs.result_page_bytes
+    结果页大小 | Result page size
+
+jobs.result_retention_ttl_ms
+    结果保留时间（毫秒） | Result retention (ms)
+
+log
+    日志 | Logging
+
+log.perf_interval_secs
+    性能摘要间隔（秒） | Performance summary interval (s)
+
+log.worker_forward_lines_per_sec
+    工作进程每秒日志行数 | Worker log lines per second
+
+microllm_max_tokens
+    生成的 token 上限 | Generation token limit
+
+preload_models
+    启动时的模型 | Startup models
+
+preload_models.[].artifact_digest
+    模型文件的校验值 | Artifact digest
+
+preload_models.[].attention_units
+    注意力单元数 | Attention units
+
+preload_models.[].backend
+    后端 | Backend
+
+preload_models.[].dtype
+    数据类型 | Data type
+
+preload_models.[].engine
+    引擎 | Engine
+
+preload_models.[].execution
+    执行模式 | Execution mode
+
+preload_models.[].family
+    架构系列 | Architecture family
+
+preload_models.[].format
+    格式 | Format
+
+preload_models.[].kernel_revision
+    内核修订版 | Kernel revision
+
+preload_models.[].max_tokens
+    上下文上限 | Context limit
+
+preload_models.[].minimum_cuda_driver_api
+    最低 CUDA 驱动版本 | Minimum CUDA driver
+
+preload_models.[].minimum_device_cc
+    最低 CUDA 计算能力 | Minimum CUDA compute capability
+
+preload_models.[].model_id
+    模型 ID | Model ID
+
+preload_models.[].model_path
+    模型路径 | Model path
+
+preload_models.[].normalize
+    归一化向量 | Normalize vectors
+
+preload_models.[].pooling
+    池化 | Pooling
+
+preload_models.[].profile
+    配置 | Profile
+
+preload_models.[].prompt_template
+    提示词模板 | Prompt template
+
+preload_models.[].ptx_virtual_arch
+    CUDA PTX 架构 | CUDA PTX architecture
+
+preload_models.[].quant
+    量化 | Quantization
+
+preload_models.[].task
+    任务 | Task
+
+preload_models.[].tokenizer_path
+    分词器路径 | Tokenizer path
+
+preload_models.[].worker_bin
+    工作进程的程序 | Worker executable
+
+preload_models.[].worker_runtime_dir
+    工作进程的运行时文件夹 | Worker runtime folder

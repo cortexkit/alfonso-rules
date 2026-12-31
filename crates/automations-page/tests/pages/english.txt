@@ -1,0 +1,41 @@
+The page
+  NEEDS YOU
+  - Nightly backup check
+  - Processor watch: 5 of 24 failed
+  - Self-check: 3 stopped
+  RUNNING
+  - Timed reminder: Next: today at 18:00 · 71
+  - Board reminders: Finds forgotten work on a Fonso’s board · 38
+  - Processor watch: Wakes the owner when a program works too hard · 24
+  - Morning note
+  - Nightly backup check
+  [Paused · 1]
+  [Removed]
+  [What Fonsos can set up]
+  
+  TODAY
+  - Send the old reminder · 29 Dec
+  - Email the team · 18:00
+  TOMORROW
+  - Order filters · 09:41
+  LATER
+  - Check the report · 4 Jan 2027
+  - Timed reminder 4 · 9 Jan 2027
+
+Every sentence
+  headings: NEEDS YOU | RUNNING | PAUSED | TODAY | TOMORROW | LATER | RUNS
+  links: Paused | Removed | What Fonsos can set up
+  beside a found one: Paused
+  nothing: No automations yet.
+  Approval: 1 waits for your approval | 3 wait for your approval | 1 of 24 waits for your approval | 5 of 24 wait for your approval
+  UpdateApproval: 1 waits for you to approve an update | 3 wait for you to approve an update | 1 of 24 waits for you to approve an update | 5 of 24 wait for you to approve an update
+  Key: 1 waits for a key | 3 wait for a key | 1 of 24 waits for a key | 5 of 24 wait for a key
+  SignIn: 1 waits for you to sign in | 3 wait for you to sign in | 1 of 24 waits for you to sign in | 5 of 24 wait for you to sign in
+  RunFailed: 1 failed | 3 failed | 1 of 24 failed | 5 of 24 failed
+  Decision: 1 needs your decision | 3 need your decision | 1 of 24 needs your decision | 5 of 24 need your decision
+  StoppedByComputer: 1 stopped | 3 stopped | 1 of 24 stopped | 5 of 24 stopped
+  StoppedByMove: 1 stopped by a move | 3 stopped by a move | 1 of 24 stopped by a move | 5 of 24 stopped by a move
+  next: Next: today at 18:00 | Next: tomorrow at 09:41 | Next: 1 May at 09:05 | Next: 4 Jan 2027 at 09:00
+  runs: Last run | Last 20 runs | All fine
+  failed runs: 1 failed | 3 failed
+  no runs: It hasn’t run yet.

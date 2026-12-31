@@ -17,7 +17,9 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/approval-words/words/terms` | The words that the approval page shares across those folders, such as “Unnamed service” and the different ways of saying “this device” |
 | `crates/card-words/words/folders` | The app’s own words on a card about a file, where the person chooses for which folder a lasting yes counts |
 | `crates/card-words/words/actions` | The names of what a Fonso may do on GitHub or with a saved secret, as they stand on a card that a person signs. The Credential Vault publishes the English, and it's part of what is signed, so it never changes here |
+| `crates/settings-words/words/aft` and its neighbors | What the settings of each part are called, the labels of their choices, the headings of a page, and what a safety level means for a setting. The parts publish the English, so it never changes here |
 | `crates/package-words/words/catalog`, `install` and `project` | The Catalog and its packages, the review before something is installed or updated, and the page of a project |
+| `crates/automations-page/words/page` | The phones’ page with everything that Fonsos have set up to run by itself: its headings, how many of a kind need the person, and when the next one comes |
 | `crates/chat-words/words/steps` | The titles of steps, what they say while running, and what they count as in a folded stretch |
 | `crates/chat-words/words/served` | The phrases for known summaries sent by other parts of CortexKit; `known.json` matches the four original words the service sends to the right phrase |
 | `crates/chat-words/words/rows`, `facts`, `list`, and `times` | Other words of the chat: cards, waits and endings, list messages, and clocks and lengths of time |
@@ -26,6 +28,8 @@ A folder has one file for each language: `en.ftl`, `tr.ftl`, `es.ftl`, `de.ftl`,
 
 - `causes.json` is the list of everything that can go wrong there, with one line about each. The part itself makes this list. Take it unchanged.
 - `steps.json` says what the button beside a sentence does, for example `"vault_locked": "unlock_vault"`.
+
+When a newer version of a part no longer sends a cause or a phrase, its new list doesn't have it any more. Older versions still send it, so keep the entry in our `causes.json`, with `"retired": true`, and keep its sentences in every language. That is the only change to a list.
 
 It can also have `no_retry.json`: the codes for which another try never helps, although nothing was started. They get no "Try again".
 
@@ -62,6 +66,8 @@ two_keys_stored = Two keys are saved for one provider.
 ```
 
 A translation has the same parts as the English. If a form of a cause is missing, all forms of that cause come in English. A missing form of an app sentence stops the build.
+
+**The name of a setting** can have a `.description`, a longer text about what it does. Only the folders of `crates/settings-words` have it. A translation can lack it: then the name is translated and the description comes in English.
 
 **A command for a terminal** stands by itself in `.command`, so that an app can show it as something to copy. `.help` says what the command does and doesn't name it. The app writes "In a terminal on this computer:" above it, or the name of the other computer.
 
@@ -120,6 +126,8 @@ setting = { $setting ->
 ```
 
 **A form for each word of a choice.** The words are in the list. They're for programs, so a sentence never shows them.
+
+Some words have a dot, such as `events.edit`. Fluent allows none in the name of a form, so write an underscore there: `[events_edit]`.
 
 In a phrase, a word can have the name of a value that can be missing, such as `[address]` and `$address`. Then the value is there with this word, and its form shows it without a choice of its own. If a program sends the word without the value all the same, or the value with another word, the phrase isn't said at all, and the card keeps its English.
 
@@ -277,6 +285,8 @@ You get all messages at once, each with its file and line. Only a list that brea
 - quotation marks of another language, words from outside without them, or a mark without its partner (`›` with a space on both sides is no mark: it leads through folders, as in "Pictures › Alfonso")
 - a space at an end, two spaces, a line break or a character that nobody sees
 - a step or a part of CortexKit that doesn't exist
+- a `.description` in another folder than those of the settings, or one that the English doesn't have
+- a published text of a setting without a sentence, a sentence for a setting that isn't published, and English that isn't exactly the published one
 
 A missing translation of a cause doesn't stop the build. `scripts/translations.sh` counts the sentences of each language and names the missing ones. For the app’s own sentences below, once a language has a file it must have every sentence and every form, across all of the app’s folders. The build names everything that’s missing. A language with no files gets English for the whole page.
 
@@ -293,6 +303,21 @@ A missing translation of a cause doesn't stop the build. `scripts/translations.s
 2. Write `en.ftl` and `steps.json` (`{}` if there's no button). The steps are listed in `crates/cause-words/src/listed.rs`.
 3. If its name isn't there yet, add a term in each language and its id in `names.json`. A library that several parts share is no part that a person knows, so its id gets the name `cortexkit`.
 4. Add its id to the test `pages.rs`, so that its sentences can be read.
+
+## The settings, after a release
+
+The names of the settings come from the parts of CortexKit, in the file `crates/settings-words/fixtures/settings-texts.json`. The `README.md` beside it says how to take in the file of a new release. The id of a sentence is made from where the setting stands:
+
+| Id | What it is |
+|---|---|
+| `bash--changed_files` | The title of the setting `bash.changed_files` |
+| `bash--changed_files---choice-list` | The label of its choice `list` |
+| `bash--project_filters---safety-balanced` | What the safety level `balanced` means for it. Other levels with the same English share this sentence |
+| `group---prompt_cache` | The heading “Prompt cache” on the page of the part |
+
+`item` stands for an entry of a list, and `any` for a name that the person chooses.
+
+A title is the name of a row, and a phone has room for about 35 letters in a line. The person has to understand what they decide without the description, and a protection never sounds weaker or smaller than in English. A name of a setting addresses nobody. A choice is what the person wants, in the short form of a button: “Önce bana sor”. If two parts publish the same English, it can still need two translations. `crates/settings-words/tests/pages` has a file for each part and language, with each setting above its choices.
 
 ## Sentences without a list
 

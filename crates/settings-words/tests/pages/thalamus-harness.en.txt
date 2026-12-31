@@ -1,0 +1,68 @@
+antigravity
+    Antigravity
+
+antigravity.enabled
+    Run Antigravity
+
+antigravity.fork_tools
+    Quick-question tools
+
+carry_containment
+    Keep hosts across restarts
+
+claude_code
+    Claude Code
+
+claude_code.enabled
+    Run Claude Code
+
+claude_code.fork_tools
+    Quick-question tools
+
+opencode2
+    OpenCode 2
+
+opencode2.drain_max_minutes
+    Host drain time
+
+opencode2.enabled
+    Run OpenCode 2
+
+opencode2.enabled_providers
+    Enabled providers
+
+opencode2.env
+    Environment variables
+
+opencode2.fork_tools
+    Quick-question tools
+
+opencode2.worker_server
+    Separate server for workers
+
+payer
+    Session billing declarations
+
+payer.declare
+    Declared billing hosts
+
+pi
+    Pi
+
+pi.drain_max_minutes
+    Host drain time
+
+pi.enabled
+    Run Pi
+
+pi.env
+    Environment variables
+
+pi.fork_tools
+    Quick-question tools
+
+pi.idle_stop_minutes
+    Pi idle timeout
+
+pi.sessions_max
+    Concurrent Pi sessions

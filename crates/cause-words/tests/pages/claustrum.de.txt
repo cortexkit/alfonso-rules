@@ -230,6 +230,10 @@ restore_chat_key_conflict
     count 1000000: Einige ältere Chats lassen sich vielleicht nicht öffnen, weil 1000000 ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
         help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
 
+restore_no_recovery_key
+    all: Der Tresor in dieser Sicherung hatte nie einen Wiederherstellungsschlüssel. Deshalb kann niemand die gesicherte Kopie des Tresors öffnen. Deine anderen Daten lassen sich trotzdem wiederherstellen.
+        help: Melde dich auf diesem Computer neu an und speichere deine Schlüssel und Passwörter noch einmal.
+
 restore_not_accepted
     all: Der Tresor konnte 2 gespeicherte Einträge aus der Sicherung nicht übernehmen.
         help: Behalte die Sicherung. Wenn ein Dienst nicht mehr funktioniert, prüf seine Einstellungen oder hol dir Hilfe auf cortexkit.io/support.

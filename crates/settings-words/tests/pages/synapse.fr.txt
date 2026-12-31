@@ -1,0 +1,140 @@
+ane_direct
+    Apple Neural Engine
+
+ane_direct.tight_packing
+    Regroupement serré | Tight packing
+
+cache_max_bytes
+    Taille du cache des modèles | Model cache size
+
+certify_observation
+    Observations de certification | Certification observations
+
+hf_endpoint
+    Adresse de téléchargement des modèles | Model download address
+
+inline
+    Requêtes directes | Direct requests
+
+inline.byte_budget
+    Budget d’octets en cours | In-flight byte budget
+
+inline.deadline_ms
+    Délai maximal par requête (ms) | Request deadline (ms)
+
+inline.estimated_execution_ms
+    Durée d’exécution estimée (ms) | Estimated run time (ms)
+
+inline.max_concurrent_workers
+    Processus de travail simultanés | Concurrent workers
+
+inline.max_items
+    Éléments par requête | Items per request
+
+inline.max_queue_ms
+    Attente maximale dans la file (ms) | Queue wait limit (ms)
+
+inline.max_tokens
+    Tokens par requête | Tokens per request
+
+jobs
+    Tâches en arrière-plan | Background jobs
+
+jobs.bulk_quantum_tokens
+    Unité de planification par lots | Bulk scheduling quantum
+
+jobs.execution_ttl_ms
+    Durée d’exécution maximale (ms) | Run time limit (ms)
+
+jobs.result_page_bytes
+    Taille d’une page de résultats | Result page size
+
+jobs.result_retention_ttl_ms
+    Conservation des résultats (ms) | Result retention (ms)
+
+log
+    Journaux | Logging
+
+log.perf_interval_secs
+    Intervalle du bilan de performances (s) | Performance summary interval (s)
+
+log.worker_forward_lines_per_sec
+    Lignes de journal par seconde et processus | Worker log lines per second
+
+microllm_max_tokens
+    Limite de tokens générés | Generation token limit
+
+preload_models
+    Modèles au démarrage | Startup models
+
+preload_models.[].artifact_digest
+    Somme de contrôle du modèle | Artifact digest
+
+preload_models.[].attention_units
+    Unités d’attention | Attention units
+
+preload_models.[].backend
+    Backend
+
+preload_models.[].dtype
+    Type de données | Data type
+
+preload_models.[].engine
+    Moteur | Engine
+
+preload_models.[].execution
+    Mode d’exécution | Execution mode
+
+preload_models.[].family
+    Famille d’architecture | Architecture family
+
+preload_models.[].format
+    Format
+
+preload_models.[].kernel_revision
+    Révision du kernel | Kernel revision
+
+preload_models.[].max_tokens
+    Limite de contexte | Context limit
+
+preload_models.[].minimum_cuda_driver_api
+    Pilote CUDA minimal | Minimum CUDA driver
+
+preload_models.[].minimum_device_cc
+    Capacité de calcul CUDA minimale | Minimum CUDA compute capability
+
+preload_models.[].model_id
+    ID du modèle | Model ID
+
+preload_models.[].model_path
+    Chemin du modèle | Model path
+
+preload_models.[].normalize
+    Normaliser les vecteurs | Normalize vectors
+
+preload_models.[].pooling
+    Pooling
+
+preload_models.[].profile
+    Profil | Profile
+
+preload_models.[].prompt_template
+    Modèle de prompt | Prompt template
+
+preload_models.[].ptx_virtual_arch
+    Architecture CUDA PTX | CUDA PTX architecture
+
+preload_models.[].quant
+    Quantification | Quantization
+
+preload_models.[].task
+    Tâche | Task
+
+preload_models.[].tokenizer_path
+    Chemin du tokenizer | Tokenizer path
+
+preload_models.[].worker_bin
+    Programme du processus de travail | Worker executable
+
+preload_models.[].worker_runtime_dir
+    Dossier d’exécution du processus | Worker runtime folder

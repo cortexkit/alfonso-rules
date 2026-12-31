@@ -1,0 +1,9 @@
+login_sharing = Partager les sessions entre ordinateurs associés
+media_keys_for_new_keys = Nouvelles clés pour voix et médias
+media_keys_for_new_keys---safety-balanced = Les nouvelles clés de fournisseur peuvent payer la voix et les médias
+media_keys_for_new_keys---safety-locked = Votre accord est demandé avant d’utiliser une nouvelle clé pour payer la voix et les médias
+secrets_sync = Synchroniser clés et secrets entre vos ordinateurs
+terminal_widening = Approbation si ck auth élargit l’accès
+terminal_widening---safety-balanced = Les changements d’accès faits par ck auth s’appliquent aussitôt
+terminal_widening---safety-careful = Les changements d’accès faits par ck auth attendent que vous confirmiez que c’est vous
+terminal_widening---safety-locked = Les changements d’accès faits par ck auth sont refusés ; seule l’application Alfonso peut les faire

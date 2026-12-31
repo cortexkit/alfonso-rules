@@ -94,8 +94,6 @@ post_models_changed = Model listesi az önce değişti.
 
 post_models_other = Model listesi şu anda kullanılamıyor.
 
-post_files = Dosyalar gönderiliyor…
-
 post_storage = { WORDS($device, -this-device-first) } şu anda hiçbir şey kaydedemiyor
 
 post_storage_text = Mesaj kaydedilmeden gönderilemez.

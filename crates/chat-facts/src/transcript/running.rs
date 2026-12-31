@@ -150,6 +150,17 @@ fn own_tool_now(tool: &str, language: Language) -> Option<Sentence> {
         "github" | "github_react" | "github_watch" => steps::github_now,
         "computer_use" => steps::computer_now,
         "browser_use" => steps::browser_now,
+        "work" => steps::work_other_now,
+        "sidekick" => steps::research_now,
+        "board" => steps::board_now,
+        "ctx_memory" => steps::memory_other_now,
+        "ctx_note" => steps::notes_now,
+        "room" => steps::rooms_now,
+        "inbox" => steps::messages_read_now,
+        "codemode" => steps::program_run_now,
+        "flow" => steps::automation_now,
+        "athena" => steps::panel_now,
+        "review" => steps::review_now,
         _ => return None,
     };
     Some(now(language))

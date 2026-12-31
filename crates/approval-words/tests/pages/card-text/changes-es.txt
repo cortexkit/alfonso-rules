@@ -1,0 +1,96 @@
+=== reminders.complete, with the standing approval ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: Marcar un recordatorio como completado
+Card question: ¿Marcar este recordatorio como completado?
+Target: Reminders
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No permitir»
+Read first: Cambio · Solo se muestra aquí
+About the text: «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá marcar como completados los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+Option: Permitir una vez
+Option: Permitir siempre marcar como completados los recordatorios de esta lista
+Hint: Para aprobar, verifica que eres tú
+Option: No permitir
+
+=== reminders.edit, a new due time with alerts ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: Editar un recordatorio
+Card question: ¿Editar este recordatorio?
+Target: Reminders
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No permitir»
+Read first: Cambio · Solo se muestra aquí
+About the text: «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+Option: Permitir una vez
+Option: Permitir siempre editar los recordatorios de esta lista
+Hint: Para aprobar, verifica que eres tú
+Option: No permitir
+
+=== events.create, with the standing approval ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: Crear un evento
+Card question: ¿Crear este evento?
+Target: Calendar
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No permitir»
+Read first: Cambio · Solo se muestra aquí
+About the text: «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear eventos en este calendario sin preguntarte hasta que revoques el permiso en «Permisos».
+Option: Permitir una vez
+Option: Permitir siempre crear eventos en este calendario
+Hint: Para aprobar, verifica que eres tú
+Option: No permitir
+
+=== events.edit, an event with an invitee, once only ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: Editar un evento
+Card question: ¿Editar este evento?
+Target: Calendar
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No permitir»
+Read first: Cambio · Solo se muestra aquí
+About the text: Es posible que las personas invitadas reciban una notificación.
+Option: Permitir una vez
+Option: No permitir
+
+=== events.delete ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: Eliminar un evento
+Card question: ¿Eliminar este evento?
+Target: Calendar
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No permitir»
+Read first: Cambio · Solo se muestra aquí
+About the text: Es posible que las personas invitadas reciban una notificación.
+About the text: Es posible que el evento tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+Option: Permitir una vez
+Option: No permitir
+
+=== contacts.edit, a contact in two groups, one of them shared ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: Editar un contacto
+Card question: ¿Editar este contacto?
+Target: Contacts
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No permitir»
+Read first: Cambio · Solo se muestra aquí
+Option: Permitir una vez
+Option: No permitir
+
+=== reminders.delete, a text near the size limit ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: Eliminar un recordatorio
+Card question: ¿Eliminar este recordatorio?
+Target: Reminders
+End: Caduca en <left until 5600000>
+Without an answer: Si no respondes: «No permitir»
+Read first: Cambio · Solo se muestra aquí
+About the text: Es posible que el recordatorio tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+Option: Permitir una vez
+Option: No permitir

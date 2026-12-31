@@ -1,0 +1,11 @@
+account_service_url = URL del servicio de cuentas
+org = Organización
+service_account = Cuenta de servicio
+service_signing_key = Clave de firma del servicio
+slack_manager = Aplicación de gestión de Slack
+teams_port = Puerto de Microsoft Teams
+who_can_ask = Quién puede preguntar a los bots de chat
+who_can_ask---choice-members = Cualquier miembro vinculado de tu organización
+who_can_ask---choice-owner = Solo la cuenta con sesión iniciada en este equipo
+who_can_ask---safety-balanced = Los bots de chat responden a cualquier miembro vinculado de tu organización.
+who_can_ask---safety-locked = Los bots de chat responden solo a la cuenta con la que este equipo inició sesión.

@@ -1,0 +1,11 @@
+account_service_url = URL du service de comptes
+org = Organisation
+service_account = Compte de service
+service_signing_key = Clé de signature du service
+slack_manager = Application de gestion Slack
+teams_port = Port de Microsoft Teams
+who_can_ask = Qui peut interroger les robots de discussion
+who_can_ask---choice-members = Tout membre associé de votre organisation
+who_can_ask---choice-owner = Uniquement le compte connecté sur cet ordinateur
+who_can_ask---safety-balanced = Les robots de discussion répondent à tout membre associé de votre organisation.
+who_can_ask---safety-locked = Les robots de discussion ne répondent qu’au compte connecté sur cet ordinateur.

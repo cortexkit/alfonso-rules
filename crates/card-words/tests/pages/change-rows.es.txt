@@ -1,0 +1,106 @@
+Editar eventos
+    El calendario «A calendar» (An account)
+
+Marcar recordatorios como completados
+    La lista «Example» (iCloud)
+
+Marcar recordatorios como no completados
+    La lista sin nombre (iCloud)
+
+Crear recordatorios
+    La lista «Example»
+
+Editar recordatorios
+    La lista sin nombre
+
+Crear eventos
+    El calendario «Example» (iCloud)
+
+Editar eventos
+    El calendario sin nombre (iCloud)
+
+Crear contactos
+    Los contactos de «Example»
+
+Editar contactos
+    Los contactos de una cuenta o lista sin nombre
+
+Crear notas
+    La carpeta «Example» (iCloud)
+
+Añadir texto a notas
+    La carpeta sin nombre (iCloud)
+
+Reemplazar texto en notas
+    La carpeta «Example»
+
+Eliminar recordatorios
+    La lista sin nombre
+
+Eliminar eventos
+    El calendario «Example» (iCloud)
+
+Eliminar contactos
+    Los contactos de una cuenta o lista sin nombre (iCloud)
+
+Sample: Todos los chats
+
+Sample: 1 aplicación
+
+Sample: 3 aplicaciones
+
+Sample: 1 aplicación y 2 calendarios
+
+Sample: 1 calendario
+
+Sample: 3 calendarios
+
+Sample: 1 calendario y 2 chats
+
+Sample: 1 chat
+
+Sample: 3 chats
+
+Sample: 1 chat y 2 comandos
+
+Sample: 1 comando
+
+Sample: 3 comandos
+
+Sample: 1 comando y 2 listas de contactos
+
+Sample: 1 lista de contactos
+
+Sample: 3 listas de contactos
+
+Sample: 1 lista de contactos y 2 comandos de correo
+
+Sample: 1 comando de correo
+
+Sample: 3 comandos de correo
+
+Sample: 1 comando de correo y 2 buzones
+
+Sample: 1 buzón
+
+Sample: 3 buzones
+
+Sample: 1 buzón y 2 carpetas de notas
+
+Sample: 1 carpeta de notas
+
+Sample: 3 carpetas de notas
+
+Sample: 1 carpeta de notas y 2 listas de recordatorios
+
+Sample: 1 lista de recordatorios
+
+Sample: 3 listas de recordatorios
+
+Sample: 1 lista de recordatorios y 2 sitios web
+
+Sample: 1 sitio web
+
+Sample: 3 sitios web
+
+Sample: 1 sitio web y 2 aplicaciones

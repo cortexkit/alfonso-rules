@@ -1,0 +1,6 @@
+card_check
+    Confirmation d’identité pour approuver | Verify it's you for approvals
+    - Toucher pour approuver | Tap to approve
+    - Confirmer mon identité pour approuver | Verify it's you to approve
+    balanced, open: Les approbations courantes demandent un toucher | Everyday approvals need a tap
+    careful, locked: Les approbations courantes demandent de confirmer que c’est vous | Everyday approvals need you to verify it's you

@@ -1463,6 +1463,102 @@ fn a_finished_command_is_a_card_with_its_exit_code() {
     assert_eq!(arrived(content).0.text, "Hello");
 }
 
+/// A call is written over several seconds, its tool's name first. What it does isn't known until its input is here.
+#[test]
+fn a_call_supposes_nothing_before_its_input_is_there() {
+    let row = |tool: &str, state: State, input: Option<Value>| {
+        let mut content = json!({"tool": tool, "callKey": "c", "schemaPin": "a"});
+        if let Some(input) = input {
+            content["input"] = input;
+        }
+        let items::Entry::Call(call) = row_of(in_state(entry("c", Kind::Call, 1, content), state))
+        else {
+            panic!("a row of the work")
+        };
+        call
+    };
+    for (tool, title) in [
+        ("bash", "Command…"),
+        ("board", "Board…"),
+        ("work", "Worker…"),
+        ("search", "Search…"),
+        ("edit", "File change…"),
+        ("ctx_memory", "Memory…"),
+        // It only does one thing.
+        ("bash_status", "Check a background command"),
+        ("ctx_reduce", "Stamp old outputs"),
+        ("a_tool_nobody_knows", "a_tool_nobody_knows"),
+    ] {
+        for state in [State::Writing, State::Running] {
+            let row = row(tool, state, None);
+            assert_eq!((row.title.as_str(), row.subtitle.as_str()), (title, ""));
+            assert!(!row.mono);
+            assert!(
+                row.pinned.is_none(),
+                "a view would take it for an empty input"
+            );
+            assert!(!matches!(row.trailing, Some(Trailing::Text(_))), "{tool}");
+        }
+    }
+    // Its input is so long that the list never has it. The view can say what it did.
+    let long = row("bash", State::Settled, None);
+    assert_eq!((long.title.as_str(), long.mono), ("Command", false));
+    assert!(long.pinned.is_some());
+
+    let board = row("board", State::Running, Some(json!({"verb": "show"})));
+    assert_eq!(board.title, "Read the board");
+}
+
+/// The chat may not move when the record comes, a moment or half a minute after the notice.
+#[test]
+fn a_notice_stands_where_its_record_will_stand() {
+    let recorded = fixture!("chat-list-awaits-record-v1/awaits-record.json");
+    let recorded: Value = serde_json::from_str(recorded).unwrap();
+    let card = |entry: &Value| {
+        let one: Entry = serde_json::from_value(entry.clone()).unwrap();
+        let Item::Arrivals(card) = alone(one) else {
+            panic!("a card of its own, not a line of the work")
+        };
+        card
+    };
+    let looks = |entry: &Value| {
+        let card = card(entry);
+        let [row] = card.rows.as_slice() else {
+            panic!("one row")
+        };
+        let lines = (
+            row.subject.is_some(),
+            row.lead.is_some(),
+            row.text.is_empty(),
+        );
+        (
+            card.id.clone(),
+            row.id.clone(),
+            card.delivery.clone(),
+            lines,
+        )
+    };
+    for at in 0..2 {
+        let before = &recorded["notices"][at];
+        let after = &recorded["withTheirRecords"][at];
+        assert_eq!(looks(before), looks(after));
+        let row = &card(before).rows[0];
+        assert_eq!(row.subject.as_deref(), Some("Agent Foundational Toolkit"));
+        assert_eq!(row.text, "Sent a notice");
+
+        // None came: nothing moves, and the notice's own words can be read behind it.
+        let mut never = before.clone();
+        never["content"]["awaitsRecord"] = false.into();
+        assert_eq!(looks(&never), looks(before));
+        let never = &recorded["withoutRecords"][at];
+        assert_eq!(card(never).rows[0].text, row.text);
+        let Some(crate::words::Body::Text(words)) = &card(never).rows[0].reading.body else {
+            panic!("its words")
+        };
+        assert!(words.text.ends_with("command ended."), "{}", words.text);
+    }
+}
+
 #[test]
 fn a_modules_own_line_stands_with_the_call_it_came_with() {
     let content = json!({"notice": {"sender": "magic-context", "deliveredAs": "tool_result"},

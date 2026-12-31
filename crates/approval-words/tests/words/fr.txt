@@ -1479,6 +1479,9 @@ settings/settings_hidden_same
 settings/settings_hidden_unknown
   valeur masquée : impossible de savoir si elle a changé
 
+settings/settings_in_group
+  $group=Harbour Studio, $setting=Harbour Studio → Harbour Studio : Harbour Studio
+
 settings/settings_keep_note
   Si vous gardez les réglages approuvés, le fichier reste tel quel et ses nouvelles valeurs n’ont aucun effet.
 

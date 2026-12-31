@@ -166,14 +166,21 @@ fn each_phrase_about_browsers_and_apps_stands_on_a_card_or_permission_row() {
     {
         walk(&card["words"], &mut codes);
     }
-    let rows: Value = serde_json::from_str(include_str!(
-        "../fixtures/browser-permission-rows-v1/rows.json"
-    ))
-    .unwrap();
-    for row in rows["grants"].as_array().unwrap() {
-        walk(&row["words"], &mut codes);
+    for rows in [
+        include_str!("../fixtures/browser-permission-rows-v1/rows.json"),
+        include_str!("filings/change-rows.json"),
+    ] {
+        let rows: Value = serde_json::from_str(rows).unwrap();
+        for row in rows["grants"].as_array().unwrap() {
+            walk(&row["words"], &mut codes);
+        }
     }
-    assert_eq!(listed.len(), 186);
+    let changes: Value = serde_json::from_str(include_str!("filings/change-cards.json")).unwrap();
+    for one in changes.as_array().unwrap() {
+        walk(&one["card"]["words"], &mut codes);
+    }
+    // Eleven of them come only from versions before 0.5.0. The older recordings have them.
+    assert_eq!(listed.len(), 209);
     assert_eq!(codes, listed);
 }
 

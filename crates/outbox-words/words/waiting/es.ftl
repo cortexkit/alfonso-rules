@@ -94,8 +94,6 @@ post_models_changed = La lista de modelos de IA acaba de cambiar.
 
 post_models_other = La lista de modelos de IA no se puede usar en este momento.
 
-post_files = Enviando los archivos…
-
 post_storage = { WORDS($device, -this-device-first) } no puede guardar nada en este momento
 
 post_storage_text = El mensaje no puede salir hasta que se guarde.

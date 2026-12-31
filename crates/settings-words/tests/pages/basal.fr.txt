@@ -1,0 +1,27 @@
+flow_install
+    Approbation des automatisations | Automation approvals
+
+flow_install.net_hosts
+    Sites web accessibles sans approbation | Websites reachable without approval
+    careful, locked: Les automatisations ont besoin de votre approbation pour accéder à n’importe quel site web. | Automations need your approval to reach any website.
+
+flow_install.persona
+    Automatisations de la persona | Persona automations
+    - Ne pas me demander | Don't ask
+    - Me demander d’abord | Ask me first
+    balanced, careful, open: Les automatisations de la persona peuvent démarrer sans vous demander, jusqu’à une certaine limite. | Persona automations can start without asking you, up to a limit.
+    locked: Les automatisations de la persona ont besoin de votre approbation pour démarrer. | Persona automations need your approval to start.
+
+flow_install.self
+    Automatisations propres au Fonso | Own automations
+    - Ne pas me demander | Don't ask
+    - Me demander d’abord | Ask me first
+    balanced, careful, open: Les automatisations qui n’informent que leur créateur peuvent démarrer sans vous demander. | Automations that report only to their creator can start without asking you.
+    locked: Les automatisations qui n’informent que leur créateur ont besoin de votre approbation pour démarrer. | Automations that report only to their creator need your approval to start.
+
+flow_install.workspace
+    Automatisations de l’espace de travail | Workspace automations
+    - Ne pas me demander | Don't ask
+    - Me demander d’abord | Ask me first
+    balanced, open: Un Fonso peut lancer des automatisations de l’espace de travail sans vous demander. | A Fonso can start workspace automations without asking you.
+    careful, locked: Un Fonso demande avant de lancer une automatisation de l’espace de travail. | A Fonso asks before starting a workspace automation.

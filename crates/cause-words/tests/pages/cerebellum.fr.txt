@@ -287,6 +287,15 @@ fonso_chrome_not_checked
     on one without a name: Il n’a pas été possible de savoir si une fenêtre Chrome ouverte pour un Fonso sur l’ordinateur est encore utilisée. Cela ne veut pas dire qu’il y a un problème.
         help: Si cela continue, redémarrez « Utilisation du navigateur et de l’ordinateur ».
 
+mail_limits_damaged
+    all: « Utilisation du navigateur et de l’ordinateur » ne peut pas lire les limites de l’accès à Apple Mail. Les Fonsos ne peuvent pas utiliser les capacités d’Apple Mail.
+        help: Demandez de l’aide sur cortexkit.io/support.
+        link: https://cortexkit.io/support
+
+mail_limits_newer
+    all: Une version plus récente a enregistré les limites de l’accès à Apple Mail.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+
 mail_may_still_finish
     all: Ce que vous avez désactivé ou révoqué ne compte plus. Tout au plus, un e-mail qu’Apple Mail avait déjà reçu sera encore envoyé ou enregistré comme brouillon.
 
@@ -453,6 +462,8 @@ reader_unverified
     store mail: Vos e-mails ne peuvent pas être lus, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
     store messages: Vos discussions dans « Messages » ne peuvent pas être lues, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
+    store notes: Vos notes dans « Notes » ne peuvent pas être lues, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
     store reminders: Vos rappels ne peuvent pas être lus, car un composant de « Utilisation du navigateur et de l’ordinateur » ne correspond pas à cette version.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour ou installez-le à nouveau.
@@ -635,6 +646,8 @@ store_failed
         help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
     store messages: Vos discussions dans « Messages » ne peuvent pas être lues en ce moment.
         help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
+    store notes: Vos notes dans « Notes » ne peuvent pas être lues en ce moment.
+        help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
     store reminders: Vos rappels ne peuvent pas être lus en ce moment.
         help: Réessayez dans un instant. Si cela continue, vérifiez que l’application qui contient ces données fonctionne encore.
 
@@ -646,6 +659,8 @@ store_format_unknown
     store mail: Vos e-mails ne peuvent pas être lus, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment ils sont enregistrés.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
     store messages: Vos discussions dans « Messages » ne peuvent pas être lues, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment elles sont enregistrées.
+        help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
+    store notes: Vos notes dans « Notes » ne peuvent pas être lues, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment elles sont enregistrées.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
     store reminders: Vos rappels ne peuvent pas être lus, car cette version de « Utilisation du navigateur et de l’ordinateur » ne sait pas comment ils sont enregistrés.
         help: Mettez « Utilisation du navigateur et de l’ordinateur » à jour.
@@ -663,6 +678,8 @@ store_setup_declined
         help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
     store messages: L’accès à vos discussions dans « Messages » n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
         help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
+    store notes: L’accès à vos notes dans « Notes » n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
+        help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
     store reminders: L’accès à vos rappels n’a pas été accordé à « Utilisation du navigateur et de l’ordinateur ».
         help: Accordez cet accès dans les réglages du système de cet ordinateur, puis réessayez.
 
@@ -679,6 +696,8 @@ store_setup_needed
         help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
     store messages: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos discussions dans « Messages ».
         help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
+    store notes: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos notes dans « Notes ».
+        help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
     store reminders: « Utilisation du navigateur et de l’ordinateur » n’a pas encore le droit de lire vos rappels.
         help: Accordez cet accès directement sur cet ordinateur, puis réessayez.
 
@@ -690,6 +709,8 @@ store_slow
     store mail: La lecture de vos e-mails a pris trop de temps.
         help: Réessayez dans un instant.
     store messages: La lecture de vos discussions dans « Messages » a pris trop de temps.
+        help: Réessayez dans un instant.
+    store notes: La lecture de vos notes dans « Notes » a pris trop de temps.
         help: Réessayez dans un instant.
     store reminders: La lecture de vos rappels a pris trop de temps.
         help: Réessayez dans un instant.
@@ -707,6 +728,8 @@ store_unsupported
         help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
     store messages: Vos discussions dans « Messages » ne peuvent pas être lues avec le système de cet ordinateur.
         help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
+    store notes: Vos notes dans « Notes » ne peuvent pas être lues avec le système de cet ordinateur.
+        help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
     store reminders: Vos rappels ne peuvent pas être lus avec le système de cet ordinateur.
         help: Une mise à jour du système aidera peut-être. Sinon, utilisez un autre ordinateur.
 
@@ -714,6 +737,54 @@ Phrases
 
 a_browser_on_this_computer (sentence)
     all: Un navigateur sur cet ordinateur.
+
+ability_all_chats (label)
+    all: Bike Rides : Toutes les discussions
+
+ability_with_count (label)
+    all: Bike Rides : 2 applications
+    count 0: Bike Rides : 0 application
+    count 1: Bike Rides : 1 application
+    count 5: Bike Rides : 5 applications
+    count 1000000: Bike Rides : 1000000 d’applications
+    noun noun_calendar: Bike Rides : 2 calendriers
+    noun noun_chat: Bike Rides : 2 discussions
+    noun noun_command: Bike Rides : 2 commandes
+    noun noun_contact_group: Bike Rides : 2 listes de contacts
+    noun noun_mail_command: Bike Rides : 2 commandes d’e-mail
+    noun noun_mailbox: Bike Rides : 2 boîtes mail
+    noun noun_note_folder: Bike Rides : 2 dossiers de notes
+    noun noun_reminder_list: Bike Rides : 2 listes de rappels
+    noun noun_site: Bike Rides : 2 sites web
+
+ability_with_two_counts (label)
+    all: Bike Rides : 2 applications et 2 applications
+    count 0: Bike Rides : 0 application et 2 applications
+    count 1: Bike Rides : 1 application et 2 applications
+    count 5: Bike Rides : 5 applications et 2 applications
+    count 1000000: Bike Rides : 1000000 d’applications et 2 applications
+    noun noun_calendar: Bike Rides : 2 calendriers et 2 applications
+    noun noun_chat: Bike Rides : 2 discussions et 2 applications
+    noun noun_command: Bike Rides : 2 commandes et 2 applications
+    noun noun_contact_group: Bike Rides : 2 listes de contacts et 2 applications
+    noun noun_mail_command: Bike Rides : 2 commandes d’e-mail et 2 applications
+    noun noun_mailbox: Bike Rides : 2 boîtes mail et 2 applications
+    noun noun_note_folder: Bike Rides : 2 dossiers de notes et 2 applications
+    noun noun_reminder_list: Bike Rides : 2 listes de rappels et 2 applications
+    noun noun_site: Bike Rides : 2 sites web et 2 applications
+    second_count 0: Bike Rides : 2 applications et 0 application
+    second_count 1: Bike Rides : 2 applications et 1 application
+    second_count 5: Bike Rides : 2 applications et 5 applications
+    second_count 1000000: Bike Rides : 2 applications et 1000000 d’applications
+    second_noun noun_calendar: Bike Rides : 2 applications et 2 calendriers
+    second_noun noun_chat: Bike Rides : 2 applications et 2 discussions
+    second_noun noun_command: Bike Rides : 2 applications et 2 commandes
+    second_noun noun_contact_group: Bike Rides : 2 applications et 2 listes de contacts
+    second_noun noun_mail_command: Bike Rides : 2 applications et 2 commandes d’e-mail
+    second_noun noun_mailbox: Bike Rides : 2 applications et 2 boîtes mail
+    second_noun noun_note_folder: Bike Rides : 2 applications et 2 dossiers de notes
+    second_noun noun_reminder_list: Bike Rides : 2 applications et 2 listes de rappels
+    second_noun noun_site: Bike Rides : 2 applications et 2 sites web
 
 access_on_listed_sites (label)
     all: Naviguer sur les sites web indiqués sur cette carte
@@ -734,6 +805,12 @@ account (label)
 account_without_junk (label)
     without account: Autre compte 2 (model.json) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
     without number: model.json (model.json) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+
+added_as_a_list_item (sentence)
+    all: Ajouté comme élément de liste.
+
+added_as_an_unticked_item (sentence)
+    all: Ajouté comme élément non coché.
 
 all_chats (label)
     all: Toutes les discussions
@@ -792,6 +869,9 @@ allow_on_sites_for_a_while (button)
     sites 2 of 7: Autoriser pendant 1:30 au maximum sur ces sites uniquement (sans les sous-domaines) : a.txt, b.txt et 5 autres
     sites 2 of 1000002: Autoriser pendant 1:30 au maximum sur ces sites uniquement (sans les sous-domaines) : a.txt, b.txt et 1000000 d’autres
 
+allow_once (button)
+    all: Autoriser une fois
+
 allow_this_call_once (button)
     all: Autoriser une fois, uniquement pour cette action
 
@@ -804,6 +884,32 @@ allow_until_app_closes (button)
 always_allow_app (button)
     all: Toujours autoriser : model.json
     without app: Toujours autoriser : une application sans nom lisible
+
+always_allow_change (button)
+    all: Toujours autoriser ce Fonso à marquer comme terminés les rappels de cette liste
+    change reminders.reopen: Toujours autoriser ce Fonso à marquer comme non terminés les rappels de cette liste
+    change reminders.create: Toujours autoriser ce Fonso à créer des rappels dans cette liste
+    change reminders.edit: Toujours autoriser ce Fonso à modifier les rappels de cette liste
+    change events.create: Toujours autoriser ce Fonso à créer des événements dans ce calendrier
+    change events.edit: Toujours autoriser ce Fonso à modifier les événements de ce calendrier
+    change contacts.create: Toujours autoriser ce Fonso à créer des contacts dans le compte ou la liste de contacts qui figure sur cette carte
+    change contacts.edit: Toujours autoriser ce Fonso à modifier des contacts dans le compte ou la liste de contacts qui figure sur cette carte
+    change notes.create: Toujours autoriser ce Fonso à créer des notes dans ce dossier
+    change notes.append: Toujours autoriser ce Fonso à ajouter du texte aux notes de ce dossier
+    change notes.edit: Toujours autoriser ce Fonso à remplacer du texte dans les notes de ce dossier
+
+always_allow_change_note (sentence)
+    all: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra marquer comme terminés les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change reminders.reopen: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra marquer comme non terminés les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change reminders.create: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des rappels dans cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change reminders.edit: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change events.create: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des événements dans ce calendrier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change events.edit: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier les événements de ce calendrier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change contacts.create: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des contacts dans le compte ou la liste de contacts qui figure sur cette carte sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change contacts.edit: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier des contacts dans le compte ou la liste de contacts qui figure sur cette carte sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change notes.create: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des notes dans ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change notes.append: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra ajouter du texte aux notes de ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+    change notes.edit: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra remplacer du texte dans les notes de ce dossier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
 
 always_allow_computer (button)
     all: Toujours autoriser tout l’ordinateur, sauf les terminaux
@@ -887,6 +993,23 @@ ask_for_website_access (sentence)
     public browse: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués sur cette carte, ou « Naviguer » sur tous les sites web publics ?
     public edit: Navigateur propre au Fonso : autoriser « Naviguer » sur les sites web indiqués sur cette carte, ou « Modifier » sur tous les sites web publics ?
 
+ask_to_change_item (sentence)
+    all: Marquer ce rappel comme terminé ?
+    change reminders.reopen: Marquer ce rappel comme non terminé ?
+    change reminders.create: Créer ce rappel ?
+    change reminders.edit: Modifier ce rappel ?
+    change events.create: Créer cet événement ?
+    change events.edit: Modifier cet événement ?
+    change contacts.create: Créer ce contact ?
+    change contacts.edit: Modifier ce contact ?
+    change notes.create: Créer cette note ?
+    change notes.append: Ajouter ce texte à la note ?
+    change notes.edit: Remplacer ce texte dans la note ?
+    change reminders.delete: Supprimer ce rappel ?
+    change events.delete: Supprimer cet événement ?
+    change contacts.delete: Supprimer ce contact ?
+    change notes.delete: Supprimer cette note ?
+
 ask_to_clear_the_record (sentence)
     all: Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
 
@@ -964,6 +1087,56 @@ can_read (sentence)
 can_read_and_act (sentence)
     all: Peut lire, appuyer sur des boutons, remplir des champs et saisir du texte.
 
+change (label)
+    all: Modification
+
+change_cannot_be_undone (sentence)
+    all: Le rappel contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+    item event: L’événement contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+    item contact: Le contact contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+    item note: La note contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+
+change_item (title)
+    all: Marquer un rappel comme terminé
+    change reminders.reopen: Marquer un rappel comme non terminé
+    change reminders.create: Créer un rappel
+    change reminders.edit: Modifier un rappel
+    change events.create: Créer un événement
+    change events.edit: Modifier un événement
+    change contacts.create: Créer un contact
+    change contacts.edit: Modifier un contact
+    change notes.create: Créer une note
+    change notes.append: Ajouter du texte à une note
+    change notes.edit: Remplacer du texte dans une note
+    change reminders.delete: Supprimer un rappel
+    change events.delete: Supprimer un événement
+    change contacts.delete: Supprimer un contact
+    change notes.delete: Supprimer une note
+
+change_permission (label)
+    all: Marquer des rappels comme terminés
+    change reminders.reopen: Marquer des rappels comme non terminés
+    change reminders.create: Créer des rappels
+    change reminders.edit: Modifier des rappels
+    change events.create: Créer des événements
+    change events.edit: Modifier des événements
+    change contacts.create: Créer des contacts
+    change contacts.edit: Modifier des contacts
+    change notes.create: Créer des notes
+    change notes.append: Ajouter du texte à des notes
+    change notes.edit: Remplacer du texte dans des notes
+    change reminders.delete: Supprimer des rappels
+    change events.delete: Supprimer des événements
+    change contacts.delete: Supprimer des contacts
+
+change_permission_place (label)
+    all: La liste « model.json » (model.json)
+    without account: La liste « model.json »
+    kind calendar: Le calendrier « model.json » (model.json)
+    kind contacts: Les contacts dans « model.json » (model.json)
+    kind folder: Le dossier « model.json » (model.json)
+    without place: La liste sans nom (model.json)
+
 chats_it_may_read (label)
     all: Discussions qui peuvent être lues
 
@@ -983,7 +1156,10 @@ commands (label)
     all: Commandes
 
 contact_groups_it_may_read (label)
-    all: Groupes de contacts qui peuvent être lus
+    all: Listes de contacts qui peuvent être lues
+
+contact_leaves_every_group (sentence)
+    all: La suppression retire le contact du compte où il est enregistré et de toutes les listes de contacts auxquelles il appartient, pas seulement du compte ou de la liste qui figure sur cette carte.
 
 copy_a_login (title)
     all: Copier un identifiant
@@ -1066,6 +1242,9 @@ in_a_new_empty_window (sentence)
 in_your_login_store (sentence)
     all: Dans « Coffre d’identifiants », sur cet ordinateur.
 
+invitees_may_be_notified (sentence)
+    all: Les personnes invitées recevront peut-être une notification.
+
 keep_it_locked (button)
     all: Le laisser verrouillé
 
@@ -1101,6 +1280,9 @@ mail_it_may_read (label)
 mailboxes_it_may_read (label)
     all: Boîtes mail qui peuvent être lues
 
+map_place_removed (sentence)
+    all: Le lieu de l’événement est aussi marqué sur la carte géographique. Cette modification enlève le repère sur la carte et conserve seulement le texte du lieu, s’il y en a un.
+
 may_sign_you_out_elsewhere (sentence)
     all: Certains sites web n’acceptent qu’une session à la fois. Si vous vous connectez ici, vous serez peut-être déconnecté de ce site web dans vos autres navigateurs.
 
@@ -1124,6 +1306,9 @@ named_access_covers (sentence)
     access edit: Modifier : Lire des pages, cliquer sur des liens et des boutons ordinaires, saisir du texte et modifier des champs de formulaire.
     access full: Accès complet au site : Lire, cliquer, remplir des formulaires et faire des modifications durables. Cela comprend enregistrer, envoyer et publier, ainsi qu’envoyer des formulaires de connexion, des formulaires de paiement et des formulaires que le navigateur ne peut pas vérifier entièrement.
 
+no_alert_for_due_time (sentence)
+    all: Ce rappel ne vous avertira pas à l’heure prévue.
+
 no_cookie_is_read (sentence)
     all: Le Fonso peut alors utiliser ce site comme s’il était vous. Aucun Fonso ni agent auxiliaire ne lit les cookies eux-mêmes.
 
@@ -1132,6 +1317,17 @@ not_audited (sentence)
 
 note (label)
     all: Remarque
+
+note_folders_it_may_read (label)
+    all: Dossiers de notes qui peuvent être lus
+
+notes_keeps_recently_deleted (sentence)
+    all: « Notes » conserve la note dans « Suppressions récentes » pendant 30 jours au maximum.
+
+nothing_would_be_different (sentence)
+    all: Rien ne changerait dans ce rappel.
+    item event: Rien ne changerait dans cet événement.
+    item contact: Rien ne changerait dans ce contact.
 
 noun_app (value)
     all: application
@@ -1146,13 +1342,16 @@ noun_command (value)
     all: commande
 
 noun_contact_group (value)
-    all: groupe de contacts
+    all: liste de contacts
 
 noun_mail_command (value)
     all: commande
 
 noun_mailbox (value)
     all: boîte mail
+
+noun_note_folder (value)
+    all: dossier de notes
 
 noun_reminder_list (value)
     all: liste de rappels
@@ -1175,6 +1374,9 @@ only_over_https (sentence)
 
 opened_after_sign_in (label)
     all: Page ouverte après la connexion
+
+organizer_turn_on_read_only (sentence)
+    all: Le Fonso pourra seulement lire. Les modifications ont un réglage à part.
 
 original_email (label)
     all: E-mail d’origine

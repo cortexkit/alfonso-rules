@@ -786,6 +786,7 @@ switch_turn_waits_for_sign_in = Dieser Fonso steckt mitten in einer Antwort, die
     .help = Melde dich an oder stoppe diese Antwort. Versuch dann erneut, das Programm zu wechseln.
 switch_turn_waits_for_spending = Dieser Fonso steckt mitten in einer Antwort, die auf deine Entscheidung zu einem Ausgabenlimit wartet.
     .help = Entscheide über das Ausgabenlimit oder stoppe diese Antwort. Versuch dann erneut, das Programm zu wechseln.
+task_cost_declined = Die Aufgabe wurde gestoppt, weil du die Kosten für den nächsten Schritt nicht genehmigt hast.
 task_goes_on_without_extra_cost = Ein Ausgabenlimit ist erreicht. Die Aufgabe läuft mit einem Modell weiter, das nichts extra kostet. Du musst nichts tun.
 task_waits_for_model = { $waits_for ->
     [missing] Die Aufgabe wartet auf ein Modell.

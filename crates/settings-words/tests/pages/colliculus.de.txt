@@ -1,0 +1,210 @@
+groups
+    Anrufe | Calls
+    Limits
+    Sprachnachrichten | Voice messages
+    Datenschutz | Privacy
+
+call_model
+    Modell für Anrufe | Call model
+    - OpenAI GPT-Live 1.2
+    - Google Gemini Live 1
+    - Google Gemini Live Duplex 1
+
+call_voice_gemini
+    Stimme für Anrufe | Call voice
+    - Fola
+    - Zephyr (hell) | Zephyr (Bright)
+    - Puck (fröhlich) | Puck (Upbeat)
+    - Charon (informativ) | Charon (Informative)
+    - Kore (bestimmt) | Kore (Firm)
+    - Fenrir (temperamentvoll) | Fenrir (Excitable)
+    - Leda (jugendlich) | Leda (Youthful)
+    - Orus (bestimmt) | Orus (Firm)
+    - Aoede (locker) | Aoede (Breezy)
+    - Callirrhoe (gelassen) | Callirrhoe (Easy-going)
+    - Autonoe (hell) | Autonoe (Bright)
+    - Enceladus (hauchig) | Enceladus (Breathy)
+    - Iapetus (klar) | Iapetus (Clear)
+    - Umbriel (gelassen) | Umbriel (Easy-going)
+    - Algieba (geschmeidig) | Algieba (Smooth)
+    - Despina (geschmeidig) | Despina (Smooth)
+    - Erinome (klar) | Erinome (Clear)
+    - Algenib (rau) | Algenib (Gravelly)
+    - Rasalgethi (informativ) | Rasalgethi (Informative)
+    - Laomedeia (fröhlich) | Laomedeia (Upbeat)
+    - Achernar (weich) | Achernar (Soft)
+    - Alnilam (bestimmt) | Alnilam (Firm)
+    - Schedar (gleichmäßig) | Schedar (Even)
+    - Gacrux (reif) | Gacrux (Mature)
+    - Pulcherrima (direkt) | Pulcherrima (Forward)
+    - Achird (freundlich) | Achird (Friendly)
+    - Zubenelgenubi (lässig) | Zubenelgenubi (Casual)
+    - Vindemiatrix (sanft) | Vindemiatrix (Gentle)
+    - Sadachbia (lebhaft) | Sadachbia (Lively)
+    - Sadaltager (sachkundig) | Sadaltager (Knowledgeable)
+    - Sulafat (warm) | Sulafat (Warm)
+
+call_voice_gemini_duplex
+    Stimme für Anrufe | Call voice
+    - Fola
+    - Zephyr (hell) | Zephyr (Bright)
+    - Puck (fröhlich) | Puck (Upbeat)
+    - Charon (informativ) | Charon (Informative)
+    - Kore (bestimmt) | Kore (Firm)
+    - Fenrir (temperamentvoll) | Fenrir (Excitable)
+    - Leda (jugendlich) | Leda (Youthful)
+    - Orus (bestimmt) | Orus (Firm)
+    - Aoede (locker) | Aoede (Breezy)
+    - Callirrhoe (gelassen) | Callirrhoe (Easy-going)
+    - Autonoe (hell) | Autonoe (Bright)
+    - Enceladus (hauchig) | Enceladus (Breathy)
+    - Iapetus (klar) | Iapetus (Clear)
+    - Umbriel (gelassen) | Umbriel (Easy-going)
+    - Algieba (geschmeidig) | Algieba (Smooth)
+    - Despina (geschmeidig) | Despina (Smooth)
+    - Erinome (klar) | Erinome (Clear)
+    - Algenib (rau) | Algenib (Gravelly)
+    - Rasalgethi (informativ) | Rasalgethi (Informative)
+    - Laomedeia (fröhlich) | Laomedeia (Upbeat)
+    - Achernar (weich) | Achernar (Soft)
+    - Alnilam (bestimmt) | Alnilam (Firm)
+    - Schedar (gleichmäßig) | Schedar (Even)
+    - Gacrux (reif) | Gacrux (Mature)
+    - Pulcherrima (direkt) | Pulcherrima (Forward)
+    - Achird (freundlich) | Achird (Friendly)
+    - Zubenelgenubi (lässig) | Zubenelgenubi (Casual)
+    - Vindemiatrix (sanft) | Vindemiatrix (Gentle)
+    - Sadachbia (lebhaft) | Sadachbia (Lively)
+    - Sadaltager (sachkundig) | Sadaltager (Knowledgeable)
+    - Sulafat (warm) | Sulafat (Warm)
+
+call_voice_gpt_live
+    Stimme für Anrufe | Call voice
+    - Marin
+    - Yomna (Arabisch, Ägypten) | Yomna (Arabic, Egyptian)
+    - Nader (Arabisch, Ägypten) | Nader (Arabic, Egyptian)
+    - Pearl (Englisch, Australien) | Pearl (English, Australian)
+    - Quartz (Englisch, Australien) | Quartz (English, Australian)
+    - Ripple (Englisch, Australien) | Ripple (English, Australian)
+    - Halo (Englisch, Großbritannien) | Halo (English, British)
+    - Vesper (Englisch, Großbritannien) | Vesper (English, British)
+    - Aabha (Englisch, Indien) | Aabha (English, Indian)
+    - Willow (Englisch, Irland) | Willow (English, Irish)
+    - Stone (Englisch, Irland) | Stone (English, Irish)
+    - Gleam (Englisch, Nordamerika) | Gleam (English, North American)
+    - Meridian (Englisch, Nordamerika) | Meridian (English, North American)
+    - Bossa (Portugiesisch, Brasilien) | Bossa (Portuguese, Brazilian)
+    - Tempo (Portugiesisch, Brasilien) | Tempo (Portuguese, Brazilian)
+    - Beacon (Englisch, Philippinen) | Beacon (English, Filipino)
+    - Delta (Englisch, Süden der USA) | Delta (English, Southern U.S.)
+    - Cinder (Englisch, Süden der USA) | Cinder (English, Southern U.S.)
+    - Calandria (Spanisch, Argentinien) | Calandria (Spanish, Argentine)
+    - Compás (Spanisch, Argentinien) | Compás (Spanish, Argentine)
+    - Hornero (Spanisch, Argentinien) | Hornero (Spanish, Argentine)
+    - Luciérnaga (Spanisch, Mexiko) | Luciérnaga (Spanish, Mexican)
+    - Destello (Spanisch, Mexiko) | Destello (Spanish, Mexican)
+    - Senda (Spanisch, Spanien) | Senda (Spanish, Spain)
+    - Lino (Spanisch, Spanien) | Lino (Spanish, Spain)
+    - Nuri (Deutsch) | Nuri (German)
+    - Juni (Deutsch) | Juni (German)
+    - Flitz (Deutsch) | Flitz (German)
+    - Brise (Französisch) | Brise (French)
+    - Sillage (Französisch) | Sillage (French)
+    - Nira (Hindi)
+    - Harema (Japanisch) | Harema (Japanese)
+    - Shida (Japanisch) | Shida (Japanese)
+    - Noeul (Koreanisch) | Noeul (Korean)
+    - Sandeul (Koreanisch) | Sandeul (Korean)
+    - Bailin (Mandarin-Chinesisch) | Bailin (Mandarin Chinese)
+    - Tanyang (Mandarin-Chinesisch) | Tanyang (Mandarin Chinese)
+    - Yaz (Türkisch) | Yaz (Turkish)
+    - Orkun (Türkisch) | Orkun (Turkish)
+
+interactive_max_s
+    Höchstdauer kurzer Aufnahmen | Short recording limit
+
+local_speech_model
+    Spracherkennung auf diesem Computer | Speech model on this computer
+    - Qwen3-ASR
+    - Parakeet
+
+pack_max_bytes
+    Größenlimit für Schreibhinweise | Spelling hints size limit
+
+privacy
+    Datenschutz | Privacy
+
+privacy.image
+    Bilder | Images
+
+privacy.image.media
+    Bilder | Images
+    - Cloud-Engines erlaubt | Cloud engines allowed
+    - Auf meinen Geräten behalten | Keep on my devices
+
+privacy.stream_transcribe
+    Live-Diktat | Live dictation
+
+privacy.stream_transcribe.bias_remote
+    Schreibhinweise senden | Send spelling hints
+
+privacy.stream_transcribe.media
+    Audio
+    - Cloud-Engines erlaubt | Cloud engines allowed
+    - Auf meinen Geräten behalten | Keep on my devices
+    balanced, careful, open: Live-Diktat nutzt Spracherkennung in der Cloud | Live dictation uses cloud speech engines
+    locked: Live-Diktat bleibt auf deinen Geräten | Live dictation stays on your devices
+
+privacy.transcribe
+    Sprachnachrichten und Fonso-Transkripte | Voice messages and Fonso transcripts
+
+privacy.transcribe.bias_remote
+    Schreibhinweise senden | Send spelling hints
+    balanced, careful, open: Fonso-Namen gehen mit Sprachnachrichten und Fonso-Transkripten mit, damit sie richtig geschrieben werden | Fonso names go with voice messages and Fonso transcripts for better spelling
+    locked: Fonso-Namen gehen nie mit Sprachnachrichten oder Fonso-Transkripten mit | Fonso names never go with voice messages or Fonso transcripts
+
+privacy.transcribe.media
+    Audio
+    - Cloud-Engines erlaubt | Cloud engines allowed
+    - Auf meinen Geräten behalten | Keep on my devices
+    balanced, careful, open: Sprachnachrichten und Fonso-Transkripte können Spracherkennung in der Cloud nutzen | Voice messages and Fonso transcripts can use cloud speech engines
+    locked: Audio für Sprachnachrichten und Fonso-Transkripte bleibt auf deinen Geräten | Audio for voice messages and Fonso transcripts stays on your devices
+
+provider_rate_per_min
+    Anfragelimits je Anbieter | Provider request caps
+
+queue_depth
+    Größe der Warteschlange | Queue size
+
+queue_full_retry_ms
+    Wartezeit bei voller Warteschlange | Retry wait when queue is full
+
+realtime_concurrency
+    Gleichzeitige Anrufe und Diktate | Calls and dictation at once
+
+renewal_retry_ms
+    Wartezeit bis zum nächsten Verlängerungsversuch | Renewal retry wait
+
+transcribe_concurrency
+    Gleichzeitige Transkriptionen | Transcriptions at once
+
+vendor_timeout_s
+    Zeitlimit für Anbieter | Provider timeout
+
+voice_message_model
+    Modell für Sprachnachrichten | Voice message model
+    - Automatisch | Automatic
+    - Qwen3-ASR (auf diesem Computer) | Qwen3-ASR (on this computer)
+    - Parakeet (auf diesem Computer) | Parakeet (on this computer)
+    - Google Gemini 4 Hydrogen
+    - Google Gemini 3.5 Transcribe
+    - OpenAI GPT Transcribe
+    - Deepgram Nova-3
+    - AssemblyAI STT 3.7
+    - Speechmatics Enhanced
+    - Rev AI Machine Transcription
+
+voice_message_order
+    Sprachnachrichten | Voice messages
+    - Zuerst auf diesem Computer | On this computer first
+    - Zuerst online | Online first

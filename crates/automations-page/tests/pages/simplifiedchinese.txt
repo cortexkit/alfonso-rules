@@ -1,0 +1,41 @@
+The page
+  需要你处理
+  - Nightly backup check
+  - Processor watch: 24 项中，5 项运行失败
+  - Self-check: 3 项已自动停止
+  已启用
+  - Timed reminder: 下一次：今天 18:00 · 71
+  - Board reminders: Finds forgotten work on a Fonso’s board · 38
+  - Processor watch: Wakes the owner when a program works too hard · 24
+  - Morning note
+  - Nightly backup check
+  [已暂停 · 1]
+  [已移除]
+  [Fonso 可以设置的自动化]
+  
+  今天
+  - Send the old reminder · 12月29日
+  - Email the team · 18:00
+  明天
+  - Order filters · 09:41
+  之后
+  - Check the report · 2027年1月4日
+  - Timed reminder 4 · 2027年1月9日
+
+Every sentence
+  headings: 需要你处理 | 已启用 | 已暂停 | 今天 | 明天 | 之后 | 运行记录
+  links: 已暂停 | 已移除 | Fonso 可以设置的自动化
+  beside a found one: 已暂停
+  nothing: 还没有自动化。
+  Approval: 1 项等你批准 | 3 项等你批准 | 24 项中，1 项等你批准 | 24 项中，5 项等你批准
+  UpdateApproval: 1 项等你批准更新 | 3 项等你批准更新 | 24 项中，1 项等你批准更新 | 24 项中，5 项等你批准更新
+  Key: 1 项等你添加密钥 | 3 项等你添加密钥 | 24 项中，1 项等你添加密钥 | 24 项中，5 项等你添加密钥
+  SignIn: 1 项等你登录 | 3 项等你登录 | 24 项中，1 项等你登录 | 24 项中，5 项等你登录
+  RunFailed: 1 项运行失败 | 3 项运行失败 | 24 项中，1 项运行失败 | 24 项中，5 项运行失败
+  Decision: 1 项需要你决定 | 3 项需要你决定 | 24 项中，1 项需要你决定 | 24 项中，5 项需要你决定
+  StoppedByComputer: 1 项已自动停止 | 3 项已自动停止 | 24 项中，1 项已自动停止 | 24 项中，5 项已自动停止
+  StoppedByMove: 1 项因 Fonso 迁移而停止 | 3 项因 Fonso 迁移而停止 | 24 项中，1 项因 Fonso 迁移而停止 | 24 项中，5 项因 Fonso 迁移而停止
+  next: 下一次：今天 18:00 | 下一次：明天 09:41 | 下一次：5月1日 09:05 | 下一次：2027年1月4日 09:00
+  runs: 最近 1 次运行 | 最近 20 次运行 | 全部正常
+  failed runs: 1 次失败 | 3 次失败
+  no runs: 还没有运行过。

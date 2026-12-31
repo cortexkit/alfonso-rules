@@ -15,7 +15,7 @@ use crate::{
     revoke::{Outcome, Target, not_revoked, read_outcome, refusal},
     rows::{
         ComputerName, Effect, Elsewhere, HolderKey, HolderRow, Mail, Module, Offer, OtherRow,
-        RowKey, Said, SignedState, TheirWords, WhichComputer,
+        PermissionText, RowKey, Said, SignedState, TheirWords, WhichComputer,
     },
     sheet::Sheet,
     signed::{LeftOut, Pressed, Signs},
@@ -119,6 +119,9 @@ pub struct Question {
     pub sentence: Option<TheirWords>,
     /// As in [`OtherRow::names_actions`], for the [`sentence`](Self::sentence).
     pub names_actions: bool,
+    /// The same texts in the language of the app, as the row has them. Show each of them in place of the computer's own text, which stays for the
+    /// others.
+    pub read: Option<PermissionText>,
     /// For a rule about mail, whom it's about.
     pub mail: Option<Mail>,
     /// What the module says about the time afterwards, to be shown word for word.
@@ -902,6 +905,7 @@ impl Permissions {
             subject: subject.clone(),
             sentence: sentence.clone(),
             names_actions: group.first().names_actions,
+            read: self.read_group(group),
             mail: self.mail(group, ids),
             removal_note: removal_note.clone(),
             asks_again: held.is_a_fonso() && self.counts(group) && counts_again.is_empty(),
@@ -913,6 +917,20 @@ impl Permissions {
             elsewhere,
         };
         Next::Asks(Box::new(question), targets, linked)
+    }
+
+    /// An open question goes on in the language that the app has now.
+    pub(crate) fn read_question(&mut self) {
+        let Some(Asking::Ask(question)) = self.asking() else {
+            return;
+        };
+        let row = self.find_group(|group| group.key == question.row);
+        let read = row.and_then(|(_, group)| self.read_group(group));
+        if let Some(press) = &mut self.press
+            && let Asking::Ask(question) = &mut press.asking
+        {
+            question.read = read;
+        }
     }
 
     /// What ends with this row on the computers in `lanes`, for the question and as it stands in their lists. All of these

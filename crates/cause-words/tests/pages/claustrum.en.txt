@@ -230,6 +230,10 @@ restore_chat_key_conflict
     count 1000000: Some older chats may not open, because 1000000 of their keys couldn’t be taken over from the backup.
         help: Keep the backup. What’s missing may be nowhere else.
 
+restore_no_recovery_key
+    all: The vault in this backup never had a recovery key, so nobody can open its copy. Your other data can still come back.
+        help: Sign in again on this computer, and save your keys and passwords again.
+
 restore_not_accepted
     all: The vault couldn’t take over 2 saved items from the backup.
         help: Keep the backup. If a service no longer works, check its settings, or ask for help at cortexkit.io/support.

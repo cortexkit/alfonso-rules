@@ -1,0 +1,88 @@
+approvals
+    Onaylar | Approvals
+
+approvals.device_check
+    Onaylar için kimlik doğrulaması | Verify it's you for approvals
+
+approvals.website_access
+    Onay başına web sitesi erişimi | Website access per approval
+    - Tam site erişimi | Full site access
+    - Düzeye göre bana sor | Ask by level
+    balanced, open: Tek bir onay, adı geçen sitelerde “Tam site erişimi” verir | One approval gives Full site access on named sites
+    careful, locked: Gerektiğinde “Gezinmek”, “Düzenlemek” veya “Tam site erişimi” için onayınız istenir | Approve Browse, Edit or Full site access as needed
+
+browser
+    Fonso tarayıcısı | Fonso browser
+
+browser.browser_exit_observation_deadline_ms
+    Tarayıcı kapanış kontrolünün süre sınırı | Browser exit check time limit
+
+browser.browser_idle_timeout_minutes
+    Kullanılmayan tarayıcının kapanma süresi | Close an unused browser after
+
+browser.browser_idle_timeout_ms
+    Kullanılmayan tarayıcının kapanma süresi (ms) | Close an unused browser after (milliseconds)
+
+browser.executable_path
+    Tarayıcı programı | Browser program
+
+browser.expected_identity
+    Beklenen tarayıcı kimliği | Expected browser identity
+
+browser.launch_handshake_deadline_ms
+    Tarayıcı açılışının süre sınırı | Browser start time limit
+
+browser.mode
+    Fonso tarayıcısı | Fonso browser
+    - Otomatik | Automatic
+    - Kapalı | Off
+
+browser.navigation_settle_deadline_ms
+    Sayfa yüklenmesinin süre sınırı | Page load time limit
+
+browser.termination_grace_period_ms
+    Tarayıcı kapanışının süre sınırı | Browser close time limit
+
+browser.website_approval
+    Web sitesi onayı | Website approval
+    balanced, careful, locked: Her yeni web sitesi size sorulur | Each new website asks you
+    open: Herkese açık tüm sitelerde en fazla “Düzenlemek” izni verilir. “Tam site erişimi” yalnızca adı geçen siteler içindir | All public websites up to Edit; Full site access only on named sites
+
+computer_use
+    Masaüstü kontrolü | Desktop control
+
+computer_use.agent_cursor
+    Fonsonun imlecini göster | Show the Fonso's cursor
+
+computer_use.app_approval
+    Uygulama onayı | App approval
+    balanced, careful, locked: Her yeni uygulama size sorulur | Each new app asks you
+    open: İmzalı uygulamalar için sorulmaz | Signed apps don't ask
+
+computer_use.app_use
+    Uygulamaların nasıl kullanıldığı | How apps are used
+
+computer_use.permission_notices
+    Mac’im izin isteyince bana haber ver | Tell you when your Mac asks for a permission
+
+computer_use.takeover_approval
+    Fareyi kullanma onayı | Takeover approval
+    balanced, careful, open: Tek bir onay, bir uygulamada farenizin 30 dakika kullanılmasına izin verir | One approval allows use of your mouse in an app for 30 minutes
+    locked: Farenizin her kullanımı size sorulur | Each use of your mouse asks you
+
+health
+    Durum kontrolleri | Health checks
+
+health.dispatch_heartbeat_stale_ms
+    Takılan işlemin bildirilme süresi | Report a stuck action after
+
+health.queue_age_stale_ms
+    Bekleyen işlemin bildirilme süresi | Report a waiting action after
+
+user_browser
+    Chrome sekmeleriniz | Your Chrome tabs
+
+user_browser.website_approval
+    Chrome sekmelerinizde web sitesi onayı | Website approval in your Chrome tabs
+    balanced, careful, locked: Chrome tarayıcınızda her yeni web sitesi size sorulur | Each new website in your Chrome asks you
+    open: Chrome tarayıcınızda herkese açık tüm sitelerde en fazla “Düzenlemek” izni verilir. “Tam site erişimi” yalnızca adı geçen siteler içindir | Your Chrome: all public websites up to Edit; Full only on named sites

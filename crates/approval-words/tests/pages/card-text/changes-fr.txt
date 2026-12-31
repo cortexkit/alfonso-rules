@@ -1,0 +1,96 @@
+=== reminders.complete, with the standing approval ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Marquer un rappel comme terminé
+Card question: Marquer ce rappel comme terminé ?
+Target: Reminders
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Read first: Modification · Visible seulement ici
+About the text: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra marquer comme terminés les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+Option: Autoriser une fois
+Option: Toujours autoriser ce Fonso à marquer comme terminés les rappels de cette liste
+Hint: Pour approuver, confirmez que c’est vous
+Option: Ne pas autoriser
+
+=== reminders.edit, a new due time with alerts ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Modifier un rappel
+Card question: Modifier ce rappel ?
+Target: Reminders
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Read first: Modification · Visible seulement ici
+About the text: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra modifier les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+Option: Autoriser une fois
+Option: Toujours autoriser ce Fonso à modifier les rappels de cette liste
+Hint: Pour approuver, confirmez que c’est vous
+Option: Ne pas autoriser
+
+=== events.create, with the standing approval ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Créer un événement
+Card question: Créer cet événement ?
+Target: Calendar
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Read first: Modification · Visible seulement ici
+About the text: « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra créer des événements dans ce calendrier sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+Option: Autoriser une fois
+Option: Toujours autoriser ce Fonso à créer des événements dans ce calendrier
+Hint: Pour approuver, confirmez que c’est vous
+Option: Ne pas autoriser
+
+=== events.edit, an event with an invitee, once only ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Modifier un événement
+Card question: Modifier cet événement ?
+Target: Calendar
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Read first: Modification · Visible seulement ici
+About the text: Les personnes invitées recevront peut-être une notification.
+Option: Autoriser une fois
+Option: Ne pas autoriser
+
+=== events.delete ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Supprimer un événement
+Card question: Supprimer cet événement ?
+Target: Calendar
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Read first: Modification · Visible seulement ici
+About the text: Les personnes invitées recevront peut-être une notification.
+About the text: L’événement contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+Option: Autoriser une fois
+Option: Ne pas autoriser
+
+=== contacts.edit, a contact in two groups, one of them shared ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Modifier un contact
+Card question: Modifier ce contact ?
+Target: Contacts
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Read first: Modification · Visible seulement ici
+Option: Autoriser une fois
+Option: Ne pas autoriser
+
+=== reminders.delete, a text near the size limit ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Supprimer un rappel
+Card question: Supprimer ce rappel ?
+Target: Reminders
+End: Expire dans <left until 5600000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Read first: Modification · Visible seulement ici
+About the text: Le rappel contient peut-être des informations qui ne sont pas affichées ici. La suppression ne peut pas être annulée dans Alfonso.
+Option: Autoriser une fois
+Option: Ne pas autoriser

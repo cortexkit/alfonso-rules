@@ -14,7 +14,7 @@ use phone_signed::Facts;
 use sentences::Language;
 use serde_json::{Value, json, value::to_raw_value};
 
-use super::{APP, Replay, cards, directories, manifest, names, read, snapshot, text};
+use super::{APP, Replay, cards, directories, manifest, names, read, served, snapshot, text};
 
 const SHORTER_CARDS: [(&str, &str, &[&str]); 6] = [
     (
@@ -450,6 +450,45 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
         "without-words.txt",
         &without.into_iter().collect::<String>(),
     );
+}
+
+/// Each recorded card for one change in Calendar, Contacts or Reminders, as it stands on the page before and after its text was opened. The text
+/// itself is English. So each sentence that protects somebody has to stand above it in the person's language.
+#[test]
+fn the_cards_for_one_change_say_everything_around_their_text_in_each_language() {
+    let samples =
+        read(&manifest().join("../card-words/fixtures/ability-changes-v1/change-cards.json"));
+    for language in Language::ALL {
+        let app = App { language, ..APP };
+        let mut body = String::new();
+        for sample in samples.as_array().unwrap() {
+            let case = sample["case"].as_str().unwrap();
+            let filed = &sample["request"]["params"];
+            let (card, preview) = served(filed, ["cerebellum", "Browser and Computer Use"]);
+            let mut replay = Replay::new(&card);
+            let (label, text) = preview.unwrap();
+            replay.reads_text(
+                &json!({"result": {"label": label, "text": text, "challenge": "test-challenge"}}),
+            );
+            let reading = replay.core.reading().unwrap();
+            let shown = page(&reading, &app);
+            let filed_notes = filed["words"]["preview_notes"]
+                .as_array()
+                .map_or(0, Vec::len);
+            let notes = &shown.to_read.as_ref().unwrap().notes;
+            if language == Language::English {
+                assert!(shown.card.is_none() && notes.is_empty(), "{case}");
+            } else {
+                assert_eq!(shown.card.as_ref().unwrap().language, language, "{case}");
+                assert_eq!(notes.len(), filed_notes, "{case}");
+            }
+            assert!(shown.options.iter().all(|one| one.pale.is_none()), "{case}");
+            writeln!(body, "=== {case} ===").unwrap();
+            writeln!(body, "{}", snapshot::write(reading.page(), &shown)).unwrap();
+        }
+        body.pop();
+        check_file(&format!("changes-{}.txt", language.tag()), &body);
+    }
 }
 
 #[test]

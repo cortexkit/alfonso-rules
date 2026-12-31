@@ -1,0 +1,52 @@
+harness_ingest
+    本地应用的用量 | Local app usage
+
+harness_ingest.enabled
+    读取本地应用的用量 | Read local app usage
+
+harness_ingest.exclude
+    跳过用量来源 | Skip usage sources
+
+spend_limits
+    支出限额 | Spend limits
+
+spend_limits.alfonso
+    单个 Fonso 的限额 | Fonso overrides
+
+spend_limits.alfonso_default
+    Fonso 的默认限额 | Default Fonso limits
+
+spend_limits.alfonso_default.day_usd
+    每日限额 | Daily limit
+
+spend_limits.alfonso_default.month_usd
+    每月限额 | Monthly limit
+
+spend_limits.at_limit
+    达到支出限额时 | At a spend limit
+    balanced, careful, open: 超出限额的支出会被拒绝。 | Refuse spending above the limit.
+    locked: 支出超出限额之前会先请求批准。 | Ask for approval before spending above the limit.
+
+spend_limits.media
+    Fonso 的媒体规则 | Fonso media rules
+
+spend_limits.overall
+    总限额 | Overall limits
+
+spend_limits.overall.day_usd
+    每日限额 | Daily limit
+
+spend_limits.overall.month_usd
+    每月限额 | Monthly limit
+
+spend_limits.project
+    项目限额 | Project limits
+
+spend_limits.sign_in
+    每个登录的限额 | Sign-in limits
+
+spend_limits.time_zone
+    支出限额的时区 | Spend limit time zone
+
+spend_limits.when_unreachable
+    无法连接其他电脑时 | When this computer can't reach the others

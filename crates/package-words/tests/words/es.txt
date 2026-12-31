@@ -495,6 +495,11 @@ Installing · Nothing is signed here, so the computer may ask
   [ Actualizar y luego verificar que eres tú ]
   [ Aprobar para studio · a12f y luego verificar que eres tú ]
 
+Installing · Nothing is signed here, and the app draws a sign for the check
+  [ Instalar ]
+  [ Actualizar ]
+  [ Aprobar para studio · a12f ]
+
 Installing · What names the device · AndroidPhone
   No se envió: este teléfono no pudo guardar la solicitud primero. No se instaló nada.
   Este teléfono no tiene permiso para hacer esto en studio · a12f.

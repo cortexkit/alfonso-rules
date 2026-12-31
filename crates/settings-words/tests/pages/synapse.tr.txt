@@ -1,0 +1,140 @@
+ane_direct
+    Apple Neural Engine
+
+ane_direct.tight_packing
+    Sıkı yerleşim | Tight packing
+
+cache_max_bytes
+    Model önbelleğinin boyutu | Model cache size
+
+certify_observation
+    Sertifika testi gözlemleri | Certification observations
+
+hf_endpoint
+    Model indirme adresi | Model download address
+
+inline
+    Doğrudan istekler | Direct requests
+
+inline.byte_budget
+    İşlenen istekler için bayt bütçesi | In-flight byte budget
+
+inline.deadline_ms
+    İstek süre sınırı (ms) | Request deadline (ms)
+
+inline.estimated_execution_ms
+    Tahmini çalışma süresi (ms) | Estimated run time (ms)
+
+inline.max_concurrent_workers
+    Eşzamanlı alt işlemler | Concurrent workers
+
+inline.max_items
+    İstek başına öğe | Items per request
+
+inline.max_queue_ms
+    Kuyrukta bekleme sınırı (ms) | Queue wait limit (ms)
+
+inline.max_tokens
+    İstek başına token | Tokens per request
+
+jobs
+    Arka plan işleri | Background jobs
+
+jobs.bulk_quantum_tokens
+    Toplu işlerin zamanlama birimi | Bulk scheduling quantum
+
+jobs.execution_ttl_ms
+    Çalışma süresi sınırı (ms) | Run time limit (ms)
+
+jobs.result_page_bytes
+    Sonuç sayfasının boyutu | Result page size
+
+jobs.result_retention_ttl_ms
+    Sonuçların saklanma süresi (ms) | Result retention (ms)
+
+log
+    Günlük kayıtları | Logging
+
+log.perf_interval_secs
+    Performans özeti aralığı (saniye) | Performance summary interval (s)
+
+log.worker_forward_lines_per_sec
+    Alt işlemin saniyedeki günlük satırı | Worker log lines per second
+
+microllm_max_tokens
+    Üretilecek token sınırı | Generation token limit
+
+preload_models
+    Başlangıç modelleri | Startup models
+
+preload_models.[].artifact_digest
+    Model dosyasının sağlama değeri | Artifact digest
+
+preload_models.[].attention_units
+    Dikkat birimleri | Attention units
+
+preload_models.[].backend
+    Backend
+
+preload_models.[].dtype
+    Veri türü | Data type
+
+preload_models.[].engine
+    Motor | Engine
+
+preload_models.[].execution
+    Çalıştırma modu | Execution mode
+
+preload_models.[].family
+    Mimari ailesi | Architecture family
+
+preload_models.[].format
+    Biçim | Format
+
+preload_models.[].kernel_revision
+    Kernel sürümü | Kernel revision
+
+preload_models.[].max_tokens
+    Bağlam sınırı | Context limit
+
+preload_models.[].minimum_cuda_driver_api
+    Gereken en eski CUDA sürücüsü | Minimum CUDA driver
+
+preload_models.[].minimum_device_cc
+    En düşük CUDA işlem yeteneği | Minimum CUDA compute capability
+
+preload_models.[].model_id
+    Model kimliği | Model ID
+
+preload_models.[].model_path
+    Modelin yolu | Model path
+
+preload_models.[].normalize
+    Vektörleri normalleştir | Normalize vectors
+
+preload_models.[].pooling
+    Pooling
+
+preload_models.[].profile
+    Profil | Profile
+
+preload_models.[].prompt_template
+    İstem şablonu | Prompt template
+
+preload_models.[].ptx_virtual_arch
+    CUDA PTX mimarisi | CUDA PTX architecture
+
+preload_models.[].quant
+    Kuantizasyon | Quantization
+
+preload_models.[].task
+    Görev | Task
+
+preload_models.[].tokenizer_path
+    Tokenizer yolu | Tokenizer path
+
+preload_models.[].worker_bin
+    Alt işlemin programı | Worker executable
+
+preload_models.[].worker_runtime_dir
+    Alt işlemin çalışma klasörü | Worker runtime folder

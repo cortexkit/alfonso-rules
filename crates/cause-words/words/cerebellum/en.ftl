@@ -225,6 +225,14 @@ mail_text_left = The text of an email may be left in Mail, as the signature “A
         [unnamed] Open Mail on that computer, and Alfonso removes the signature.
        *[other] Open Mail on { $computer }, and Alfonso removes the signature.
     }
+# A person can limit what their Fonsos may read and send with Apple Mail. If these limits can’t be read, nothing with Apple Mail is allowed at all, so
+# nobody reads more than they may. “Abilities” are what the person can switch on for a Fonso.
+mail_limits_damaged = { -browser-and-computer-use } can’t read the limits on Apple Mail access. Fonsos can’t use Apple Mail abilities.
+    .help = Ask for help at cortexkit.io/support.
+    .link = https://cortexkit.io/support
+# An older version was put back after a newer one had saved these limits.
+mail_limits_newer = A newer version saved the limits on Apple Mail access.
+    .help = Update { -browser-and-computer-use }.
 service_too_old = { -cortexkit } is too old for { -browser-and-computer-use }, so some things don’t work.
     .help = Update { -cortexkit }.
 settings_refused = { -browser-and-computer-use } can’t use its settings, so it turns down everything that your Fonsos ask for.
@@ -365,8 +373,8 @@ records_not_moved = { $computer ->
     .help = Check that the disk isn’t full, restart { -browser-and-computer-use } and try again.
     .command = ck module restart cerebellum
 
-# --- Reading what is on the person’s computer. { $store } says what: calendars, contacts, mail, chats of Apple’s app Messages, or reminders.
-# Messages has its own name in each language on a Mac.
+# --- Reading what is on the person’s computer. { $store } says what: calendars, contacts, mail, chats of Apple’s app Messages, notes of Apple’s
+# app Notes, or reminders. Messages and Notes have names of their own in each language on a Mac.
 
 # The system of the computer has to allow it. That works only on the computer, not from a phone.
 store_setup_needed = { $store ->
@@ -374,6 +382,7 @@ store_setup_needed = { $store ->
         [contacts] { -browser-and-computer-use } isn’t allowed to read your contacts yet.
         [mail] { -browser-and-computer-use } isn’t allowed to read your mail yet.
         [messages] { -browser-and-computer-use } isn’t allowed to read your chats in Messages yet.
+        [notes] { -browser-and-computer-use } isn’t allowed to read your notes in Notes yet.
         [reminders] { -browser-and-computer-use } isn’t allowed to read your reminders yet.
        *[other] { -browser-and-computer-use } isn’t allowed to read this yet.
     }
@@ -388,6 +397,7 @@ store_setup_declined = { $store ->
         [contacts] { -browser-and-computer-use } wasn’t given access to your contacts.
         [mail] { -browser-and-computer-use } wasn’t given access to your mail.
         [messages] { -browser-and-computer-use } wasn’t given access to your chats in Messages.
+        [notes] { -browser-and-computer-use } wasn’t given access to your notes in Notes.
         [reminders] { -browser-and-computer-use } wasn’t given access to your reminders.
        *[other] { -browser-and-computer-use } wasn’t given access to this.
     }
@@ -401,6 +411,7 @@ store_slow = { $store ->
         [contacts] It took too long to read your contacts.
         [mail] It took too long to read your mail.
         [messages] It took too long to read your chats in Messages.
+        [notes] It took too long to read your notes in Notes.
         [reminders] It took too long to read your reminders.
        *[other] It took too long to read this.
     }
@@ -411,6 +422,7 @@ store_unsupported = { $computer ->
             [contacts] Your contacts can’t be read with the system of this computer.
             [mail] Your mail can’t be read with the system of this computer.
             [messages] Your chats in Messages can’t be read with the system of this computer.
+            [notes] Your notes in Notes can’t be read with the system of this computer.
             [reminders] Your reminders can’t be read with the system of this computer.
            *[other] This can’t be read with the system of this computer.
         }
@@ -419,6 +431,7 @@ store_unsupported = { $computer ->
             [contacts] Your contacts can’t be read with the system of that computer.
             [mail] Your mail can’t be read with the system of that computer.
             [messages] Your chats in Messages can’t be read with the system of that computer.
+            [notes] Your notes in Notes can’t be read with the system of that computer.
             [reminders] Your reminders can’t be read with the system of that computer.
            *[other] This can’t be read with the system of that computer.
         }
@@ -427,6 +440,7 @@ store_unsupported = { $computer ->
             [contacts] Your contacts can’t be read with the system of { $computer }.
             [mail] Your mail can’t be read with the system of { $computer }.
             [messages] Your chats in Messages can’t be read with the system of { $computer }.
+            [notes] Your notes in Notes can’t be read with the system of { $computer }.
             [reminders] Your reminders can’t be read with the system of { $computer }.
            *[other] This can’t be read with the system of { $computer }.
         }
@@ -438,6 +452,7 @@ store_format_unknown = { $store ->
         [contacts] Your contacts can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
         [mail] Your mail can’t be read, because this version of { -browser-and-computer-use } doesn’t know how it’s saved.
         [messages] Your chats in Messages can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
+        [notes] Your notes in Notes can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
         [reminders] Your reminders can’t be read, because this version of { -browser-and-computer-use } doesn’t know how they’re saved.
        *[other] This can’t be read, because this version of { -browser-and-computer-use } doesn’t know how it’s saved.
     }
@@ -447,6 +462,7 @@ store_failed = { $store ->
         [contacts] Your contacts can’t be read at the moment.
         [mail] Your mail can’t be read at the moment.
         [messages] Your chats in Messages can’t be read at the moment.
+        [notes] Your notes in Notes can’t be read at the moment.
         [reminders] Your reminders can’t be read at the moment.
        *[other] This can’t be read at the moment.
     }
@@ -457,6 +473,7 @@ reader_unverified = { $store ->
         [contacts] Your contacts can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
         [mail] Your mail can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
         [messages] Your chats in Messages can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
+        [notes] Your notes in Notes can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
         [reminders] Your reminders can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
        *[other] This can’t be read, because a part of { -browser-and-computer-use } doesn’t belong to this version.
     }
@@ -665,6 +682,135 @@ fonso_chrome_not_checked = { $computer ->
 # “this_computer” means this one only, although the person has others. “Up to” a time is at most that long.
 
 a_browser_on_this_computer = A browser on this computer.
+# Label in the history of permissions. { $ability } is the name of the ability as the service gives it, such as Messages. Its permission covers every chat, so no number stands there.
+ability_all_chats = { $ability }: All chats
+# Label in the history of permissions: how many things of one kind an ability could use, such as “Calendar: 2 calendars”. Never “calendar(s)”: write a form for each number that the language has.
+ability_with_count = { $ability }: { $noun ->
+    [noun_app] { $count ->
+        [one] { $count } app
+       *[other] { $count } apps
+    }
+    [noun_calendar] { $count ->
+        [one] { $count } calendar
+       *[other] { $count } calendars
+    }
+    [noun_chat] { $count ->
+        [one] { $count } chat
+       *[other] { $count } chats
+    }
+    [noun_command] { $count ->
+        [one] { $count } command
+       *[other] { $count } commands
+    }
+    [noun_contact_group] { $count ->
+        [one] { $count } contact group
+       *[other] { $count } contact groups
+    }
+    [noun_mail_command] { $count ->
+        [one] { $count } mail command
+       *[other] { $count } mail commands
+    }
+    [noun_mailbox] { $count ->
+        [one] { $count } mailbox
+       *[other] { $count } mailboxes
+    }
+    [noun_note_folder] { $count ->
+        [one] { $count } note folder
+       *[other] { $count } note folders
+    }
+    [noun_reminder_list] { $count ->
+        [one] { $count } reminder list
+       *[other] { $count } reminder lists
+    }
+   *[noun_site] { $count ->
+        [one] { $count } site
+       *[other] { $count } sites
+    }
+ }
+# As above, for an ability with two kinds of things, such as “Unified Inbox: 1 calendar and 2 chats”. Each noun follows its own number.
+ability_with_two_counts = { $ability }: { $noun ->
+    [noun_app] { $count ->
+        [one] { $count } app
+       *[other] { $count } apps
+    }
+    [noun_calendar] { $count ->
+        [one] { $count } calendar
+       *[other] { $count } calendars
+    }
+    [noun_chat] { $count ->
+        [one] { $count } chat
+       *[other] { $count } chats
+    }
+    [noun_command] { $count ->
+        [one] { $count } command
+       *[other] { $count } commands
+    }
+    [noun_contact_group] { $count ->
+        [one] { $count } contact group
+       *[other] { $count } contact groups
+    }
+    [noun_mail_command] { $count ->
+        [one] { $count } mail command
+       *[other] { $count } mail commands
+    }
+    [noun_mailbox] { $count ->
+        [one] { $count } mailbox
+       *[other] { $count } mailboxes
+    }
+    [noun_note_folder] { $count ->
+        [one] { $count } note folder
+       *[other] { $count } note folders
+    }
+    [noun_reminder_list] { $count ->
+        [one] { $count } reminder list
+       *[other] { $count } reminder lists
+    }
+   *[noun_site] { $count ->
+        [one] { $count } site
+       *[other] { $count } sites
+    }
+ } and { $second_noun ->
+    [noun_app] { $second_count ->
+        [one] { $second_count } app
+       *[other] { $second_count } apps
+    }
+    [noun_calendar] { $second_count ->
+        [one] { $second_count } calendar
+       *[other] { $second_count } calendars
+    }
+    [noun_chat] { $second_count ->
+        [one] { $second_count } chat
+       *[other] { $second_count } chats
+    }
+    [noun_command] { $second_count ->
+        [one] { $second_count } command
+       *[other] { $second_count } commands
+    }
+    [noun_contact_group] { $second_count ->
+        [one] { $second_count } contact group
+       *[other] { $second_count } contact groups
+    }
+    [noun_mail_command] { $second_count ->
+        [one] { $second_count } mail command
+       *[other] { $second_count } mail commands
+    }
+    [noun_mailbox] { $second_count ->
+        [one] { $second_count } mailbox
+       *[other] { $second_count } mailboxes
+    }
+    [noun_note_folder] { $second_count ->
+        [one] { $second_count } note folder
+       *[other] { $second_count } note folders
+    }
+    [noun_reminder_list] { $second_count ->
+        [one] { $second_count } reminder list
+       *[other] { $second_count } reminder lists
+    }
+   *[noun_site] { $second_count ->
+        [one] { $second_count } site
+       *[other] { $second_count } sites
+    }
+ }
 access_on_listed_sites = { $access ->
     [browse] Browse on the sites named on this card
     [edit] Edit on the sites named on this card
@@ -693,6 +839,10 @@ account_without_junk = { $account ->
        *[other] { $account } ({ $address }) · all mailboxes except Junk, Spam and Trash
     }
  }
+# Sentence. A Fonso wants to add text to a note in Apple’s app Notes, and the text becomes one more item of the list at the end of the note.
+added_as_a_list_item = Added as a list item.
+# As above, for a list whose items can be ticked off. The new item isn’t ticked yet.
+added_as_an_unticked_item = Added as an unticked item.
 all_chats = All chats
 all_public_websites_in_browser = { $browser ->
     [own] All public websites, in the Fonso’s own browser.
@@ -725,12 +875,42 @@ allow_mouse_in_app = { $app ->
 allow_on_listed_sites_for_a_while = Allow for up to { $time } on the sites named below
 allow_on_public_sites_for_a_while = Allow on all public websites for up to { $time }
 allow_on_sites_for_a_while = Allow on { $sites } for up to { $time }, without subdomains
+# Button: the yes to this one change in Calendar, Contacts, Reminders or Notes, and to nothing after it.
+allow_once = Allow once
 allow_this_call_once = Allow once, only for this one action
 allow_this_takeover_once = Allow your mouse and keyboard once, only for this one action
 allow_until_app_closes = Allow until the app closes
 always_allow_app = { $app ->
     [missing] Always allow an app without a readable name
    *[other] Always allow { $app }
+ }
+# Button: the yes to this change and to every later one of the same kind in the same list, calendar, place or folder. A short command. In Turkish no word in it may address the person formally. “This place” is an account or a group of contacts. Each button has to contain the words that the sentence below puts between quotation marks.
+always_allow_change = { $change ->
+    [reminders_complete] Always allow marking reminders as done in this list
+    [reminders_reopen] Always allow marking reminders as not done in this list
+    [reminders_create] Always allow creating reminders in this list
+    [reminders_edit] Always allow editing reminders in this list
+    [events_create] Always allow creating events in this calendar
+    [events_edit] Always allow editing events in this calendar
+    [contacts_create] Always allow creating contacts in this place
+    [contacts_edit] Always allow editing contacts in this place
+    [notes_create] Always allow creating notes in this folder
+    [notes_append] Always allow adding text to notes in this folder
+   *[notes_edit] Always allow replacing text in notes in this folder
+ }
+# Sentence that explains the button above, and the most important one on the card. It says what a tap allows from now on, that nobody is asked any more, how long that lasts, and where it’s taken back. It must not sound smaller than it is. “Permissions” is the name of the page in the apps.
+always_allow_change_note = { $change ->
+    [reminders_complete] “Always allow” also approves this change. This Fonso can then go on marking reminders as done in this list without asking, until you revoke that in Permissions.
+    [reminders_reopen] “Always allow” also approves this change. This Fonso can then go on marking reminders as not done in this list without asking, until you revoke that in Permissions.
+    [reminders_create] “Always allow” also approves this change. This Fonso can then go on creating reminders in this list without asking, until you revoke that in Permissions.
+    [reminders_edit] “Always allow” also approves this change. This Fonso can then go on editing reminders in this list without asking, until you revoke that in Permissions.
+    [events_create] “Always allow” also approves this change. This Fonso can then go on creating events in this calendar without asking, until you revoke that in Permissions.
+    [events_edit] “Always allow” also approves this change. This Fonso can then go on editing events in this calendar without asking, until you revoke that in Permissions.
+    [contacts_create] “Always allow” also approves this change. This Fonso can then go on creating contacts in this place without asking, until you revoke that in Permissions.
+    [contacts_edit] “Always allow” also approves this change. This Fonso can then go on editing contacts in this place without asking, until you revoke that in Permissions.
+    [notes_create] “Always allow” also approves this change. This Fonso can then go on creating notes in this folder without asking, until you revoke that in Permissions.
+    [notes_append] “Always allow” also approves this change. This Fonso can then go on adding text to notes in this folder without asking, until you revoke that in Permissions.
+   *[notes_edit] “Always allow” also approves this change. This Fonso can then go on replacing text in notes in this folder without asking, until you revoke that in Permissions.
  }
 always_allow_computer = Always allow the whole computer, except terminals
 always_allow_emails_to = { $where ->
@@ -834,6 +1014,24 @@ ask_for_website_access = { $browser ->
        *[edit] allow Full site access on the sites named on this card, including sign-in and payment forms, or Edit on all public websites?
      }
  }
+# The question on a card before a Fonso changes one thing in Calendar, Contacts, Reminders or Notes. The change itself stands below it. “Replace” means that other words stand there afterwards.
+ask_to_change_item = { $change ->
+    [reminders_complete] Mark this reminder as done?
+    [reminders_reopen] Mark this reminder as not done?
+    [reminders_create] Create this reminder?
+    [reminders_edit] Edit this reminder?
+    [events_create] Create this event?
+    [events_edit] Edit this event?
+    [contacts_create] Create this contact?
+    [contacts_edit] Edit this contact?
+    [notes_create] Create this note?
+    [notes_append] Add this text to the note?
+    [notes_edit] Replace this text in the note?
+    [reminders_delete] Delete this reminder?
+    [events_delete] Delete this event?
+    [contacts_delete] Delete this contact?
+   *[notes_delete] Delete this note?
+ }
 ask_to_clear_the_record = Forget the last Fonso browser, so that a new one can open?
 ask_to_copy_login = Copy your { $site } login into the Fonso browser?
 ask_to_save_login = Save your { $site } login in the Credential Vault?
@@ -875,6 +1073,93 @@ browser_state = { $state ->
 calendars_it_may_read = Calendars it may read
 can_read = It can read.
 can_read_and_act = It can read, and press, fill and type.
+# Label above the full text of what would change.
+change = Change
+# Sentence that protects somebody: it stands on a card before something is deleted. Alfonso itself has no way back, whatever the app with the item can do.
+change_cannot_be_undone = { $item ->
+    [reminder] The reminder may have details that aren’t shown here. This can’t be undone in Alfonso.
+    [event] The event may have details that aren’t shown here. This can’t be undone in Alfonso.
+    [contact] The contact may have details that aren’t shown here. This can’t be undone in Alfonso.
+   *[note] The note may have details that aren’t shown here. This can’t be undone in Alfonso.
+ }
+# The title of the card, a short name for what the Fonso wants to do. In languages where a title of a card isn’t a command, it isn’t one here either.
+change_item = { $change ->
+    [reminders_complete] Mark a reminder as done
+    [reminders_reopen] Mark a reminder as not done
+    [reminders_create] Create a reminder
+    [reminders_edit] Edit a reminder
+    [events_create] Create an event
+    [events_edit] Edit an event
+    [contacts_create] Create a contact
+    [contacts_edit] Edit a contact
+    [notes_create] Create a note
+    [notes_append] Add to a note
+    [notes_edit] Replace text in a note
+    [reminders_delete] Delete a reminder
+    [events_delete] Delete an event
+    [contacts_delete] Delete a contact
+   *[notes_delete] Delete a note
+ }
+# The name of a row on the Permissions page: what a Fonso may do without asking, always for many things and not for one. Where it may do that stands below it.
+change_permission = { $change ->
+    [reminders_complete] Mark reminders as done
+    [reminders_reopen] Mark reminders as not done
+    [reminders_create] Create reminders
+    [reminders_edit] Edit reminders
+    [events_create] Create events
+    [events_edit] Edit events
+    [contacts_create] Create contacts
+    [contacts_edit] Edit contacts
+    [notes_create] Create notes
+    [notes_append] Add text to notes
+    [notes_edit] Replace text in notes
+    [reminders_delete] Delete reminders
+    [events_delete] Delete events
+   *[contacts_delete] Delete contacts
+ }
+# The line below that name: where it counts. { $account } is the account, such as iCloud. A list, calendar or folder can lack a name. For contacts, { $place } is a group or an account.
+change_permission_place = { $kind ->
+    [list] { $place ->
+        [missing] { $account ->
+            [missing] The list “Untitled”
+           *[other] The list “Untitled” ({ $account })
+        }
+       *[other] { $account ->
+            [missing] The list “{ $place }”
+           *[other] The list “{ $place }” ({ $account })
+        }
+    }
+    [calendar] { $place ->
+        [missing] { $account ->
+            [missing] The calendar “Untitled”
+           *[other] The calendar “Untitled” ({ $account })
+        }
+       *[other] { $account ->
+            [missing] The calendar “{ $place }”
+           *[other] The calendar “{ $place }” ({ $account })
+        }
+    }
+    [contacts] { $place ->
+        [missing] { $account ->
+            [missing] The contacts in “Untitled”
+           *[other] The contacts in “Untitled” ({ $account })
+        }
+       *[other] { $account ->
+            [missing] The contacts in “{ $place }”
+           *[other] The contacts in “{ $place }” ({ $account })
+        }
+    }
+   *[folder] { $place ->
+        [missing] { $account ->
+            [missing] The folder “Untitled”
+           *[other] The folder “Untitled” ({ $account })
+        }
+       *[other] { $account ->
+            [missing] The folder “{ $place }”
+           *[other] The folder “{ $place }” ({ $account })
+        }
+    }
+ }
 chats_it_may_read = Chats it may read
 checked = What the check found
 checks_run_again = These checks run again.
@@ -882,6 +1167,8 @@ choose_people_in_abilities = To choose specific people instead, turn { $ability 
 clear_it = Forget it
 commands = Commands
 contact_groups_it_may_read = Contact groups it may read
+# Sentence that protects somebody: a contact is about to be deleted. The card names one place, but the contact disappears everywhere. An app can show this sentence above the text that names the place, so a translation says “on this card” and not “above”.
+contact_leaves_every_group = This removes the contact from its account and from every group it is in, not only from the place on this card.
 copy_a_login = Copy a login
 copy_login_from = Copy my login from { $browser }
 covers = Covers
@@ -911,6 +1198,8 @@ in_a_new_empty_window = { $system ->
    *[any] You sign in in a new, empty browser window. Your own browser is not touched.
  }
 in_your_login_store = In the Credential Vault on this computer.
+# Sentence that protects somebody: other people were invited to this event, and the calendar may tell them about the change. Nobody knows for certain whether it does.
+invitees_may_be_notified = The invitees may be notified.
 keep_it_locked = Keep it locked
 keeps_profiles = { $count ->
     [1] Keeps 1 browser profile.
@@ -924,6 +1213,8 @@ location = New location
 mail_adds_it_below = Mail adds it below the reply.
 mail_it_may_read = Mail it may read
 mailboxes_it_may_read = Mailboxes it may read
+# Sentence. An event can have its location as text and as a point on a geographical map. Take a word for the map that can’t be read as the card on which this stands.
+map_place_removed = The event’s location is also a place on the map. This change removes that place and leaves only the text of the location, if there is any.
 may_sign_you_out_elsewhere = Some sites allow one sign-in at a time; signing in here may sign you out of this site in your other browsers.
 may_submit_forms = It may submit { WORDS($forms, -cerebellum-forms) }.
 mouse_by_identifier = Using your mouse in the app { $app }
@@ -940,9 +1231,21 @@ named_access_covers = { $access ->
     [edit] Edit: Browse, type and change form fields.
    *[full] Full site access: Read, click, fill in forms and make lasting changes. This includes saving, sending, posting and submitting sign-in forms, payment forms and forms the browser can’t fully check.
  }
+# Sentence. A Fonso wants to create a reminder with a time. The device won’t ring or show anything at that time.
+no_alert_for_due_time = No alert is added for the due time.
 no_cookie_is_read = The Fonso can then use this site as you. No Fonso or worker reads the cookies themselves.
 not_audited = Not audited by CortexKit.
 note = Note
+# Label above the folders of Apple’s app Notes that the person can choose. “It” is the Fonso.
+note_folders_it_may_read = Note folders it may read
+# Sentence below a note that is about to be deleted, and “it” is that note. Notes is Apple’s app, and Recently Deleted is a folder in it. Both have the names that Apple gives them in each language.
+notes_keeps_recently_deleted = Notes keeps the note in Recently Deleted for up to 30 days.
+# Sentence. The Fonso asked for a change, but everything already is as it wants it.
+nothing_would_be_different = { $item ->
+    [reminder] Nothing in this reminder would be different.
+    [event] Nothing in this event would be different.
+   *[contact] Nothing in this contact would be different.
+ }
 noun_app = app
 noun_calendar = calendar
 noun_chat = chat
@@ -951,12 +1254,16 @@ noun_command = command
 noun_contact_group = contact group
 noun_mail_command = command
 noun_mailbox = mailbox
+# One folder in Apple’s app Notes, as it stands in a sentence such as “Choose at least one note folder first”.
+noun_note_folder = note folder
 noun_reminder_list = reminder list
 noun_site = site
 number_of_profiles = { $count }
 only_fonso_profiles = Only Fonso browser profiles are affected.
 only_over_https = Only over HTTPS on the standard port (443).
 opened_after_sign_in = Opened after sign-in
+# On the card that asks whether a Fonso may read a store of the person, such as calendars or reminders. A yes there never allows changes.
+organizer_turn_on_read_only = This gives the Fonso read access only. Making changes is a separate setting.
 original_email = Original email
 other_browsers = Other browsers
 other_programs_can_change_it = Other programs can change this app’s files.

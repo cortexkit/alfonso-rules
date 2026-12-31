@@ -1,0 +1,16 @@
+approvals.ask_first_writes
+    Ask before a change at a service
+    balanced, careful, locked: Fonsos ask you before they change something at a service
+    open: Fonsos change things at services without asking; deleting and emails still ask
+
+approvals.remote_reads
+    Ask before a paired computer reads here
+
+audit_retention_days
+    Keep the history (days)
+
+catalog_dir
+    Folder with the service descriptions
+
+confirm.repeat_choices
+    Verify it's you for a search key that is already saved

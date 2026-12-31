@@ -9,6 +9,7 @@ mod media;
 mod newer;
 mod program;
 mod recorded;
+mod setting_names;
 mod sign;
 mod snapshot;
 mod transfer_reader;

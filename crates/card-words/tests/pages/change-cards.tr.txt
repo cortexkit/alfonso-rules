@@ -1,0 +1,506 @@
+=== reminders.complete, with the standing approval
+
+Bir anımsatıcıyı tamamlandı olarak işaretlemek
+
+Bu anımsatıcı tamamlandı olarak işaretlensin mi?
+
+Reminders
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlandı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu listedeki anımsatıcıları tamamlandı olarak işaretlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== reminders.edit, a new due time with alerts
+
+Bir anımsatıcıyı düzenlemek
+
+Bu anımsatıcı düzenlensin mi?
+
+Reminders
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu listedeki anımsatıcıları düzenlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== events.create, with the standing approval
+
+Etkinlik oluşturmak
+
+Bu etkinlik oluşturulsun mu?
+
+Calendar
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimde etkinlik oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu takvimde etkinlik oluşturmaya her zaman izin ver ]
+[ İzin verme ]
+
+
+=== events.edit, an event with an invitee, once only
+
+Bir etkinliği düzenlemek
+
+Bu etkinlik düzenlensin mi?
+
+Calendar
+
+
+    Değişiklik
+        Davetlilere bildirim gönderilebilir.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== events.delete
+
+Bir etkinliği silmek
+
+Bu etkinlik silinsin mi?
+
+Calendar
+
+
+    Değişiklik
+        Davetlilere bildirim gönderilebilir.
+        Etkinlikte burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== contacts.edit, a contact in two groups, one of them shared
+
+Bir kişinin bilgilerini düzenlemek
+
+Bu kişinin bilgileri düzenlensin mi?
+
+Contacts
+
+
+    Değişiklik
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== reminders.delete, a text near the size limit
+
+Bir anımsatıcıyı silmek
+
+Bu anımsatıcı silinsin mi?
+
+Reminders
+
+
+    Değişiklik
+        Anımsatıcıda burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== notes.create, with the standing approval
+
+Not oluşturmak
+
+Bu not oluşturulsun mu?
+
+Notes
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasörde not oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu klasörde not oluşturmaya her zaman izin ver ]
+[ İzin verme ]
+
+
+=== notes.append, with the standing approval
+
+Bir nota metin eklemek
+
+Bu metin nota eklensin mi?
+
+Notes
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlara metin ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu klasördeki notlara metin eklemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== notes.append, in a shared folder, once only
+
+Bir nota metin eklemek
+
+Bu metin nota eklensin mi?
+
+Notes
+
+
+    Değişiklik
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== notes.edit, with the standing approval
+
+Bir nottaki metni yenisiyle değiştirmek
+
+Nottaki bu metin yenisiyle değiştirilsin mi?
+
+Notes
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlarda metni yenisiyle değiştirebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu klasördeki notlarda metni yenisiyle değiştirmeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== notes.delete, once only
+
+Bir notu silmek
+
+Bu not silinsin mi?
+
+Notes
+
+
+    Değişiklik
+        “Notlar” uygulaması notu en fazla 30 gün “Son Silinenler” klasöründe tutar.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== reminders.complete
+
+Bir anımsatıcıyı tamamlandı olarak işaretlemek
+
+Bu anımsatıcı tamamlandı olarak işaretlensin mi?
+
+Reminders
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlandı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu listedeki anımsatıcıları tamamlandı olarak işaretlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== reminders.reopen
+
+Bir anımsatıcıyı tamamlanmadı olarak işaretlemek
+
+Bu anımsatıcı tamamlanmadı olarak işaretlensin mi?
+
+Reminders
+
+
+    Değişiklik
+        Bu anımsatıcıda hiçbir şey değişmez.
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlanmadı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu listedeki anımsatıcıları tamamlanmadı olarak işaretlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== reminders.create
+
+Anımsatıcı eklemek
+
+Bu anımsatıcı eklensin mi?
+
+Reminders
+
+
+    Değişiklik
+        Bu anımsatıcı için belirlenen saatte uyarı almazsınız.
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listeye anımsatıcı ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu listeye anımsatıcı eklemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== reminders.edit
+
+Bir anımsatıcıyı düzenlemek
+
+Bu anımsatıcı düzenlensin mi?
+
+Reminders
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu listedeki anımsatıcıları düzenlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== events.create
+
+Etkinlik oluşturmak
+
+Bu etkinlik oluşturulsun mu?
+
+Calendar
+
+
+    Değişiklik
+        Bu etkinlikte hiçbir şey değişmez.
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimde etkinlik oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu takvimde etkinlik oluşturmaya her zaman izin ver ]
+[ İzin verme ]
+
+
+=== events.edit
+
+Bir etkinliği düzenlemek
+
+Bu etkinlik düzenlensin mi?
+
+Calendar
+
+
+    Değişiklik
+        Etkinliğin konumu haritada da işaretli. Bu değişiklik haritadaki işareti kaldırır. Konum için yazılmış bir metin varsa o kalır.
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimdeki etkinlikleri düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu takvimdeki etkinlikleri düzenlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== contacts.create
+
+Kişi eklemek
+
+Bu kişi eklensin mi?
+
+Contacts
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu kartta belirtilen hesapta veya kişi listesinde kişi ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu kartta belirtilen hesapta veya kişi listesinde kişi eklemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== contacts.edit
+
+Bir kişinin bilgilerini düzenlemek
+
+Bu kişinin bilgileri düzenlensin mi?
+
+Contacts
+
+
+    Değişiklik
+        Bu kişinin bilgilerinde hiçbir şey değişmez.
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu kartta belirtilen hesapta veya kişi listesinde kişi bilgilerini düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu kartta belirtilen hesapta veya kişi listesinde kişi bilgilerini düzenlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== notes.create
+
+Not oluşturmak
+
+Bu not oluşturulsun mu?
+
+Notes
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasörde not oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu klasörde not oluşturmaya her zaman izin ver ]
+[ İzin verme ]
+
+
+=== notes.append
+
+Bir nota metin eklemek
+
+Bu metin nota eklensin mi?
+
+Notes
+
+
+    Değişiklik
+        İşaretlenmemiş öğe olarak eklenir.
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlara metin ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu klasördeki notlara metin eklemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== notes.edit
+
+Bir nottaki metni yenisiyle değiştirmek
+
+Nottaki bu metin yenisiyle değiştirilsin mi?
+
+Notes
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlarda metni yenisiyle değiştirebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu klasördeki notlarda metni yenisiyle değiştirmeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== reminders.delete
+
+Bir anımsatıcıyı silmek
+
+Bu anımsatıcı silinsin mi?
+
+Reminders
+
+
+    Değişiklik
+        Anımsatıcıda burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== events.delete
+
+Bir etkinliği silmek
+
+Bu etkinlik silinsin mi?
+
+Calendar
+
+
+    Değişiklik
+        Davetlilere bildirim gönderilebilir.
+        Etkinlikte burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== contacts.delete
+
+Bir kişiyi silmek
+
+Bu kişi silinsin mi?
+
+Contacts
+
+
+    Değişiklik
+        Kişi, kayıtlı olduğu hesaptan ve bulunduğu tüm kişi listelerinden silinir. Silme işlemi yalnızca bu kartta belirtilen hesapla veya listeyle sınırlı değildir.
+        Kişinin burada gösterilmeyen bilgileri olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== notes.delete
+
+Bir notu silmek
+
+Bu not silinsin mi?
+
+Notes
+
+
+    Değişiklik
+        “Notlar” uygulaması notu en fazla 30 gün “Son Silinenler” klasöründe tutar.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== notes.append, to a plain list
+
+Bir nota metin eklemek
+
+Bu metin nota eklensin mi?
+
+Notes
+
+
+    Değişiklik
+        Liste öğesi olarak eklenir.
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu klasördeki notlara metin ekleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu klasördeki notlara metin eklemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== notes.delete, with details not shown
+
+Bir notu silmek
+
+Bu not silinsin mi?
+
+Notes
+
+
+    Değişiklik
+        Notta burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== ability-note-folders
+
+Cedar “Notes” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+Bu, Fonsoya yalnızca okuma izni verir. Değişiklik yapmak ayrı bir ayardır.
+
+Notes
+
+
+    Okunabilecek not klasörleri
+        ( ) Work
+
+[ İzin ver ]
+[ Reddet ]

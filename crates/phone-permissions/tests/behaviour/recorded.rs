@@ -94,7 +94,10 @@ fn walk(value: &Value, path: &str, parts: &mut Vec<(String, String)>) {
             if members.contains_key("modules") && members.contains_key("version") {
                 parts.push((path.to_owned(), page(value)));
             }
-            let of_module = answer.filter(|_| members.contains_key("tag"));
+            // An empty list of a module shows nothing.
+            let is_a_list = request.is_some_and(|one| one["method"] == "permissions.list")
+                && answer.is_some_and(|one| one["grants"] != json!([]));
+            let of_module = answer.filter(|_| members.contains_key("tag") || is_a_list);
             let of_module = members.get("result").or(of_module);
             if let Some(rows) = of_module.and_then(|answer| answer["grants"].as_array()) {
                 parts.push((path.to_owned(), page_of_modules(rows)));

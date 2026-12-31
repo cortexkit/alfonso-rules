@@ -1,0 +1,53 @@
+confirm_module_control
+    Vor Neustart oder Stopp von Modulen fragen | Ask before restarting or stopping modules
+    balanced, careful, open: Vor Neustart oder Stopp eines Moduls wirst du nicht gefragt | Restarting or stopping a module doesn't ask
+    locked: Vor Neustart, Stopp oder Neuladen eines Moduls wirst du gefragt | Restarting, stopping or reloading a module asks you
+
+confirm_update_undo
+    Vor dem Zurücknehmen eines Updates fragen | Ask before undoing an update
+    balanced, open: Vor dem Zurücknehmen eines Updates wirst du nicht gefragt | Undoing an update doesn't ask
+    careful, locked: Vor dem Zurücknehmen eines Updates wirst du gefragt | Undoing an update asks you
+
+dangerous_from_terminal
+    Gefährliche Aktionen aus dem Terminal | Dangerous actions from the terminal
+    - Mich fragen | Ask
+    - Ablehnen, nur in der Alfonso-App | Refuse, use the Alfonso app
+    balanced, careful, open: Bei gefährlichen Aktionen wirst du gefragt, ob aus der App oder aus ck | Dangerous actions ask you, from the app or from ck
+    locked: Gefährliche Aktionen gehen nur aus der Alfonso-App | Dangerous actions work only from the Alfonso app
+
+proxy
+    Proxy
+
+proxy.address
+    Proxy-Adresse | Proxy address
+
+proxy.direct
+    Server ohne Proxy | Servers without the proxy
+
+question_details
+    Technische Details in Fragen anzeigen | Show technical details in questions
+
+routine_actions
+    Alltägliche Aktionen | Routine actions
+    - Nicht fragen | Don't ask
+    - In der Alfonso-App nicht fragen | Don't ask in the Alfonso app
+    - Immer fragen | Always ask
+    balanced, careful: Bei alltäglichen Aktionen wie dem Umbenennen eines Fonsos wirst du nur außerhalb der Alfonso-App gefragt | Routine actions like renaming a Fonso ask only outside the Alfonso app
+    locked: Bei alltäglichen Aktionen wie dem Umbenennen eines Fonsos wirst du gefragt, auch in der App | Routine actions like renaming a Fonso ask you, even in the app
+    open: Bei alltäglichen Aktionen wie dem Umbenennen eines Fonsos wirst du nicht gefragt | Routine actions like renaming a Fonso don't ask
+
+screen_reader_actions
+    Aktionen mit dem Screenreader | Screen-reader actions
+    - Eine Prüfung reicht 15 Minuten | Allow one check for 15 minutes
+    - Jede Aktion prüfen | Check each action
+    balanced, careful, open: Aktionen mit dem Screenreader: eine Prüfung pro 15 Min. in der Alfonso-App auf diesem Computer | Screen-reader actions: one check per 15 min in the Alfonso app on this computer
+    locked: Bei jeder Aktion mit dem Screenreader in der Alfonso-App auf diesem Computer wirst du gefragt | Every screen-reader action in the Alfonso app on this computer asks you
+
+settings_changes
+    Änderungen an Einstellungen | Settings changes
+    - Ohne Nachfrage übernehmen | Apply without asking
+    - Fragen, wenn eine Regel gelockert wird | Ask when a change loosens a rule
+    - Immer fragen | Always ask
+    balanced: Bei einer Änderung an Einstellungen, die eine Regel lockert, wirst du gefragt | A settings change that loosens a rule asks you
+    careful, locked: Bei jeder Änderung an Einstellungen wirst du gefragt | Every settings change asks you
+    open: Änderungen an Einstellungen gelten ohne Nachfrage | Settings changes apply without asking

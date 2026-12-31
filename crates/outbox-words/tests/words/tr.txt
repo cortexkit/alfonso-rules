@@ -203,7 +203,7 @@ Waiting: Agreement
     The Lantern artık başka bir bilgisayarda | Bu mesaj başka bir bilgisayara gidecekti. The Lantern için bu bilgisayara gönderilsin mi?
 
 Waiting: Files
-  Dosyalar gönderiliyor…
+  —
 
 Waiting: Storage
   Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed

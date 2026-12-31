@@ -1,0 +1,68 @@
+antigravity
+    Antigravity
+
+antigravity.enabled
+    Ejecutar Antigravity | Run Antigravity
+
+antigravity.fork_tools
+    Herramientas para preguntas rápidas | Quick-question tools
+
+carry_containment
+    Mantener los programas al reiniciar | Keep hosts across restarts
+
+claude_code
+    Claude Code
+
+claude_code.enabled
+    Ejecutar Claude Code | Run Claude Code
+
+claude_code.fork_tools
+    Herramientas para preguntas rápidas | Quick-question tools
+
+opencode2
+    OpenCode 2
+
+opencode2.drain_max_minutes
+    Tiempo para terminar el trabajo en curso | Host drain time
+
+opencode2.enabled
+    Ejecutar OpenCode 2 | Run OpenCode 2
+
+opencode2.enabled_providers
+    Proveedores activados | Enabled providers
+
+opencode2.env
+    Variables de entorno | Environment variables
+
+opencode2.fork_tools
+    Herramientas para preguntas rápidas | Quick-question tools
+
+opencode2.worker_server
+    Servidor aparte para los auxiliares | Separate server for workers
+
+payer
+    Declaraciones de facturación de chats | Session billing declarations
+
+payer.declare
+    Programas que declaran la facturación | Declared billing hosts
+
+pi
+    Pi
+
+pi.drain_max_minutes
+    Tiempo para terminar el trabajo en curso | Host drain time
+
+pi.enabled
+    Ejecutar Pi | Run Pi
+
+pi.env
+    Variables de entorno | Environment variables
+
+pi.fork_tools
+    Herramientas para preguntas rápidas | Quick-question tools
+
+pi.idle_stop_minutes
+    Cierre de Pi por inactividad | Pi idle timeout
+
+pi.sessions_max
+    Chats de Pi simultáneos | Concurrent Pi sessions

@@ -1,0 +1,71 @@
+groups
+    Routage | Routing
+    Fournisseurs | Providers
+    Stockage | Storage
+    Cache du prompt | Prompt cache
+    Contexte | Context
+    Importation de discussions | Importing chats
+    Confidentialité | Privacy
+
+account_selection
+    Choix du compte | Account selection
+
+account_selection.routing_module
+    Module de routage si plusieurs sont installés | Routing module to use when several are installed
+
+anthropic_fallbacks
+    En cas de refus de Claude | Claude refusal handling
+
+anthropic_fallbacks.mode
+    Quand Claude refuse de répondre (nouvel essai par « Exécution des modèles » / par Anthropic / désactivé) | When Claude refuses a reply (Model Runner retries / Anthropic retries / off)
+
+backup_classes
+    Discussions sauvegardées (Fonsos, auxiliaires, Sidekicks…) | Chats kept in backups (Fonso chats, workers, sidekicks...)
+
+cache
+    Cache du prompt | Prompt cache
+
+cache.provider_ttl
+    Durée du cache par fournisseur | Cache lifetime by provider
+
+chatgpt_force_https
+    Envoyer les requêtes ChatGPT en HTTPS (dépannage) | Send ChatGPT requests over HTTPS (troubleshooting)
+
+context_management
+    Gestion du contexte par projet (Magic Context ou aucune) | Context management (Magic Context or none), by project
+
+context_management.default
+    Choix par défaut des projets | Default for every project
+
+context_management.projects
+    Exceptions par projet | Project overrides
+
+harness_switch
+    Compatibilité du transfert de discussions | Chat transfer compatibility
+
+import
+    Importations de discussions | Chat imports
+
+import.roots
+    Dossiers que l’importation peut lire | Folders imports may read
+
+max_same_account_wait
+    Attendre la réinitialisation de la limite (minutes) | Wait for an account's limit to reset (minutes)
+
+private_content_providers
+    Fournisseurs admis au contenu privé du navigateur | Providers trusted with private browser content
+
+providers
+    Adresses personnalisées de fournisseurs | Provider address overrides
+
+session_storage
+    Stockage des discussions | Chat storage
+
+session_storage.encryption
+    Chiffrer les discussions enregistrées | Encrypt saved chats
+
+storage_sync
+    Écriture sur le disque | Drive writes
+
+storage_sync.full_flush
+    Enregistrer chaque fois jusqu’au disque (macOS) | Flush the drive's cache on every save (macOS)

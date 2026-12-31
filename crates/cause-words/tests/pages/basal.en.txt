@@ -223,6 +223,10 @@ restore_review_not_ready
     all: The review isn’t ready yet.
         help: Try again in a moment.
 
+restore_schedule_unreadable
+    all: This automation’s saved schedule can’t be read, so it stays off.
+        help: Remove it and set it up again.
+
 restore_stage_failed
     all: The copy from the backup couldn’t be prepared. Nothing that was there before has changed.
         help: Check that the disk works and has free space, then try again.

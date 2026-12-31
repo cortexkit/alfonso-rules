@@ -1,0 +1,71 @@
+groups
+    Enrutamiento | Routing
+    Proveedores | Providers
+    Almacenamiento | Storage
+    Caché del prompt | Prompt cache
+    Contexto | Context
+    Importación de chats | Importing chats
+    Privacidad | Privacy
+
+account_selection
+    Selección de cuenta | Account selection
+
+account_selection.routing_module
+    Módulo de enrutamiento si hay varios instalados | Routing module to use when several are installed
+
+anthropic_fallbacks
+    Qué hacer si Claude se niega | Claude refusal handling
+
+anthropic_fallbacks.mode
+    Si Claude se niega a responder (reintenta «Ejecutor de modelos» / reintenta Anthropic / desactivado) | When Claude refuses a reply (Model Runner retries / Anthropic retries / off)
+
+backup_classes
+    Chats en las copias de seguridad (Fonsos, auxiliares, Sidekicks…) | Chats kept in backups (Fonso chats, workers, sidekicks...)
+
+cache
+    Caché del prompt | Prompt cache
+
+cache.provider_ttl
+    Duración de la caché por proveedor | Cache lifetime by provider
+
+chatgpt_force_https
+    Enviar solicitudes a ChatGPT por HTTPS (para resolver problemas) | Send ChatGPT requests over HTTPS (troubleshooting)
+
+context_management
+    Gestión del contexto por proyecto (Magic Context o ninguna) | Context management (Magic Context or none), by project
+
+context_management.default
+    Valor predeterminado de los proyectos | Default for every project
+
+context_management.projects
+    Excepciones por proyecto | Project overrides
+
+harness_switch
+    Compatibilidad al trasladar chats | Chat transfer compatibility
+
+import
+    Importaciones de chats | Chat imports
+
+import.roots
+    Carpetas que la importación puede leer | Folders imports may read
+
+max_same_account_wait
+    Esperar a que se restablezca el límite (minutos) | Wait for an account's limit to reset (minutes)
+
+private_content_providers
+    Proveedores con permiso para recibir contenido privado del navegador | Providers trusted with private browser content
+
+providers
+    Direcciones propias de proveedores | Provider address overrides
+
+session_storage
+    Almacenamiento de chats | Chat storage
+
+session_storage.encryption
+    Cifrar los chats guardados | Encrypt saved chats
+
+storage_sync
+    Escritura en el disco | Drive writes
+
+storage_sync.full_flush
+    Escribir del todo en el disco al guardar (macOS) | Flush the drive's cache on every save (macOS)

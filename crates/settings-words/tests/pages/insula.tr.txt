@@ -1,0 +1,50 @@
+claude
+    Claude
+
+claude.auto_use_resets
+    Sıfırlama haklarını otomatik kullan | Automatically use saved resets
+
+claude.saved_resets
+    Sıfırlama haklarını kullan | Use saved resets
+    - Yalnızca elle | Only by hand
+    - Süresi dolmadan önce | Before it expires
+    - İş duracaksa ve ayrıca süresi dolmadan önce | When work would stop, and before it expires
+
+codex
+    ChatGPT
+
+codex.auto_use_resets
+    Sıfırlama haklarını otomatik kullan | Automatically use saved resets
+
+codex.redeem_on_account_wall_min_reset_secs
+    Sınıra gelen hesapta sıfırlama hakkı kullan | Use a reset on a limited account
+
+codex.saved_resets
+    Sıfırlama haklarını kullan | Use saved resets
+    - Yalnızca elle | Only by hand
+    - Süresi dolmadan önce | Before it expires
+    - İş duracaksa ve ayrıca süresi dolmadan önce | When work would stop, and before it expires
+
+litellm
+    LiteLLM
+
+litellm.base_url
+    Proxy’nin URL’si | Proxy URL
+
+muse
+    Meta Muse
+
+muse.team_id
+    Meta ekip kodu (ID) | Team ID
+
+saved_resets
+    Sıfırlama hakları | Saved resets
+
+saved_resets.at_limit_before_expiry_secs
+    Sınırda: süresi yakında dolacak sıfırlama hakkı | A reset that ends soon, at the limit
+
+saved_resets.before_expiry_secs
+    Sıfırlama hakkının süresi dolmadan son fırsat | Last chance before a reset ends
+
+saved_resets.min_wait_secs
+    Sıfırlama hakkına değecek en kısa bekleme süresi | Shortest wait worth a reset

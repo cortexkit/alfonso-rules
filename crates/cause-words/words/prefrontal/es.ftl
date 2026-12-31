@@ -788,6 +788,7 @@ switch_turn_waits_for_sign_in = Este Fonso está en mitad de una respuesta que e
     .help = Inicia sesión o detén esa respuesta. Después, vuelve a intentarlo.
 switch_turn_waits_for_spending = Este Fonso está en mitad de una respuesta que espera tu decisión sobre un límite de gasto.
     .help = Decide o detén esa respuesta. Después, vuelve a intentarlo.
+task_cost_declined = No autorizaste el gasto del siguiente paso, así que la tarea se detuvo.
 task_goes_on_without_extra_cost = Se ha alcanzado un límite de gasto. La tarea continúa con un modelo que no supone ningún coste adicional. No tienes que hacer nada.
 task_waits_for_model = { $waits_for ->
     [missing] La tarea está esperando un modelo.

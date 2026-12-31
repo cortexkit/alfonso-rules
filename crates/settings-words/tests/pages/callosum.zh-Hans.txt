@@ -1,0 +1,75 @@
+audit
+    审计记录 | Audit
+
+audit.keep_days
+    审计记录的保留天数 | Days to keep audit records
+
+audit.max_records
+    审计记录数上限 | Maximum audit records
+
+cloud
+    云端 | Cloud
+
+cloud.relay_url
+    中继 URL | Relay URL
+
+cloud.service_url
+    服务 URL | Service URL
+
+devices
+    设备 | Devices
+
+devices.access_changes_from
+    可从哪里授予设备访问权限 | Allow device access changes from
+
+devices.call_time_limit_minutes
+    调用时限 | Call time limit
+
+devices.calls_at_once
+    同时进行的调用 | Concurrent calls
+
+devices.change_records_keep_hours
+    更改记录的保留小时数 | Hours to keep change records
+
+devices.change_records_max
+    更改记录数上限 | Maximum change records
+
+devices.change_records_max_mb
+    更改记录的存储上限 | Maximum change-record storage
+
+devices.confirm_hub_change
+    更改消息总线中心前验证身份 | Verify it's you to change the message hub
+
+devices.confirm_sharing_on
+    开启共享前验证身份 | Verify it's you to turn on sharing
+
+devices.live_watches
+    实时关注 | Live watches
+
+devices.max_message_mb
+    消息大小上限 | Maximum message size
+
+devices.quantum_safe_link
+    抵御量子计算攻击的连接 | Quantum-safe connections
+
+devices.reconnect_grace_seconds
+    重新连接的宽限时间 | Reconnect grace period
+
+network
+    网络 | Network
+
+network.announce_on_local_network
+    在本地网络中公开 | Announce on the local network
+
+network.listen_address
+    监听地址 | Listen address
+
+network.router_port_mapping
+    路由器端口映射（UPnP） | Router port mapping (UPnP)
+
+remote_tools
+    远程工具 | Remote tools
+
+remote_tools.enabled
+    使用其他电脑上的工具 | Use tools on other computers
+    locked: 你在其他电脑上的工具已关闭 | Your tools on other computers are off

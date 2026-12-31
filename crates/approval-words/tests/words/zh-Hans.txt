@@ -1465,6 +1465,9 @@ settings/settings_hidden_same
 settings/settings_hidden_unknown
   已隐藏，无法判断是否有变化
 
+settings/settings_in_group
+  $group=Harbour Studio, $setting=Harbour Studio → Harbour Studio：Harbour Studio
+
 settings/settings_keep_note
   如果保留已批准的设置，文件会保持原样，其中的新值不会生效。
 

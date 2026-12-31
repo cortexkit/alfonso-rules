@@ -1,0 +1,53 @@
+confirm_module_control
+    重新启动或停止模块前询问 | Ask before restarting or stopping modules
+    balanced, careful, open: 重新启动或停止模块时不询问 | Restarting or stopping a module doesn't ask
+    locked: 重新启动、停止或重新加载模块时会询问你 | Restarting, stopping or reloading a module asks you
+
+confirm_update_undo
+    撤销更新前询问 | Ask before undoing an update
+    balanced, open: 撤销更新时不询问 | Undoing an update doesn't ask
+    careful, locked: 撤销更新时会询问你 | Undoing an update asks you
+
+dangerous_from_terminal
+    来自终端的危险操作 | Dangerous actions from the terminal
+    - 询问我 | Ask
+    - 拒绝，改用 Alfonso 应用 | Refuse, use the Alfonso app
+    balanced, careful, open: 危险操作会询问你，无论来自应用还是 ck | Dangerous actions ask you, from the app or from ck
+    locked: 危险操作只能在 Alfonso 应用中进行 | Dangerous actions work only from the Alfonso app
+
+proxy
+    代理 | Proxy
+
+proxy.address
+    代理地址 | Proxy address
+
+proxy.direct
+    不使用代理的服务器 | Servers without the proxy
+
+question_details
+    询问时显示技术细节 | Show technical details in questions
+
+routine_actions
+    日常操作 | Routine actions
+    - 不询问我 | Don't ask
+    - 在 Alfonso 应用中不询问我 | Don't ask in the Alfonso app
+    - 始终询问我 | Always ask
+    balanced, careful: 重命名 Fonso 等日常操作只在 Alfonso 应用之外询问 | Routine actions like renaming a Fonso ask only outside the Alfonso app
+    locked: 重命名 Fonso 等日常操作会询问你，即使在应用中也是如此 | Routine actions like renaming a Fonso ask you, even in the app
+    open: 重命名 Fonso 等日常操作不询问 | Routine actions like renaming a Fonso don't ask
+
+screen_reader_actions
+    屏幕阅读器操作 | Screen-reader actions
+    - 验证一次，15 分钟内有效 | Allow one check for 15 minutes
+    - 每个操作都验证 | Check each action
+    balanced, careful, open: 屏幕阅读器操作：在这台电脑的 Alfonso 应用中每 15 分钟验证一次 | Screen-reader actions: one check per 15 min in the Alfonso app on this computer
+    locked: 在这台电脑的 Alfonso 应用中，每个屏幕阅读器操作都会询问你 | Every screen-reader action in the Alfonso app on this computer asks you
+
+settings_changes
+    设置更改 | Settings changes
+    - 不询问，直接应用 | Apply without asking
+    - 更改会放宽规则时询问我 | Ask when a change loosens a rule
+    - 始终询问我 | Always ask
+    balanced: 放宽规则的设置更改会询问你 | A settings change that loosens a rule asks you
+    careful, locked: 每次设置更改都会询问你 | Every settings change asks you
+    open: 设置更改无需询问即可生效 | Settings changes apply without asking

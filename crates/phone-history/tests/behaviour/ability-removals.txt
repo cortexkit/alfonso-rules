@@ -1,0 +1,78 @@
+== en
+* Revoked · Calendar: 1 calendar
+    Revoked with | Keeping fewer choices for the ability
+    Permission | Calendar: 1 calendar
+* Revoked · Calendar: 2 calendars
+    Revoked with | Keeping fewer choices for the ability
+    Permission | Calendar: 2 calendars
+* Revoked · Reminders: 1 reminder list
+    Revoked with | Keeping fewer choices for the ability
+    Permission | Reminders: 1 reminder list
+* Revoked · Reminders: 2 reminder lists
+    Revoked with | Keeping fewer choices for the ability
+    Permission | Reminders: 2 reminder lists
+== tr
+* Geri alındı · Calendar: 1 takvim
+    Nasıl geri alındı | Yetenek için daha az seçenek bırakılarak
+    İzin | Calendar: 1 takvim
+* Geri alındı · Calendar: 2 takvim
+    Nasıl geri alındı | Yetenek için daha az seçenek bırakılarak
+    İzin | Calendar: 2 takvim
+* Geri alındı · Reminders: 1 anımsatıcı listesi
+    Nasıl geri alındı | Yetenek için daha az seçenek bırakılarak
+    İzin | Reminders: 1 anımsatıcı listesi
+* Geri alındı · Reminders: 2 anımsatıcı listesi
+    Nasıl geri alındı | Yetenek için daha az seçenek bırakılarak
+    İzin | Reminders: 2 anımsatıcı listesi
+== es
+* Revocado · Calendar: 1 calendario
+    Revocado por | Reducción de las opciones de la capacidad
+    Permiso | Calendar: 1 calendario
+* Revocado · Calendar: 2 calendarios
+    Revocado por | Reducción de las opciones de la capacidad
+    Permiso | Calendar: 2 calendarios
+* Revocado · Reminders: 1 lista de recordatorios
+    Revocado por | Reducción de las opciones de la capacidad
+    Permiso | Reminders: 1 lista de recordatorios
+* Revocado · Reminders: 2 listas de recordatorios
+    Revocado por | Reducción de las opciones de la capacidad
+    Permiso | Reminders: 2 listas de recordatorios
+== de
+* Widerrufen · Calendar: 1 Kalender
+    Widerrufen durch | Verkleinern der Auswahl für die Fähigkeit
+    Berechtigung | Calendar: 1 Kalender
+* Widerrufen · Calendar: 2 Kalender
+    Widerrufen durch | Verkleinern der Auswahl für die Fähigkeit
+    Berechtigung | Calendar: 2 Kalender
+* Widerrufen · Reminders: 1 Erinnerungsliste
+    Widerrufen durch | Verkleinern der Auswahl für die Fähigkeit
+    Berechtigung | Reminders: 1 Erinnerungsliste
+* Widerrufen · Reminders: 2 Erinnerungslisten
+    Widerrufen durch | Verkleinern der Auswahl für die Fähigkeit
+    Berechtigung | Reminders: 2 Erinnerungslisten
+== fr
+* Révoqué · Calendar : 1 calendrier
+    Révoqué par | Réduction des choix de la capacité
+    Autorisation | Calendar : 1 calendrier
+* Révoqué · Calendar : 2 calendriers
+    Révoqué par | Réduction des choix de la capacité
+    Autorisation | Calendar : 2 calendriers
+* Révoqué · Reminders : 1 liste de rappels
+    Révoqué par | Réduction des choix de la capacité
+    Autorisation | Reminders : 1 liste de rappels
+* Révoqué · Reminders : 2 listes de rappels
+    Révoqué par | Réduction des choix de la capacité
+    Autorisation | Reminders : 2 listes de rappels
+== zh-Hans
+* 已撤销 · Calendar：1 个日历
+    撤销方式 | 为该能力保留更少的选项
+    权限 | Calendar：1 个日历
+* 已撤销 · Calendar：2 个日历
+    撤销方式 | 为该能力保留更少的选项
+    权限 | Calendar：2 个日历
+* 已撤销 · Reminders：1 个提醒事项列表
+    撤销方式 | 为该能力保留更少的选项
+    权限 | Reminders：1 个提醒事项列表
+* 已撤销 · Reminders：2 个提醒事项列表
+    撤销方式 | 为该能力保留更少的选项
+    权限 | Reminders：2 个提醒事项列表

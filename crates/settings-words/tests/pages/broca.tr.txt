@@ -1,0 +1,71 @@
+groups
+    Yönlendirme | Routing
+    Sağlayıcılar | Providers
+    Depolama | Storage
+    İstem önbelleği | Prompt cache
+    Bağlam | Context
+    Sohbetlerin içe aktarılması | Importing chats
+    Gizlilik | Privacy
+
+account_selection
+    Hesap seçimi | Account selection
+
+account_selection.routing_module
+    Kullanılacak yönlendirme bölümü | Routing module to use when several are installed
+
+anthropic_fallbacks
+    Claude yanıtlamayı reddederse | Claude refusal handling
+
+anthropic_fallbacks.mode
+    Claude yanıtlamayı reddedince (“Model Çalıştırıcı” yeniden dener / Anthropic yeniden dener / kapalı) | When Claude refuses a reply (Model Runner retries / Anthropic retries / off)
+
+backup_classes
+    Yedeklerde tutulan sohbetler (Fonsolar, yardımcı ajanlar, Sidekick ajanları…) | Chats kept in backups (Fonso chats, workers, sidekicks...)
+
+cache
+    İstem önbelleği | Prompt cache
+
+cache.provider_ttl
+    Sağlayıcıya göre önbellek süresi | Cache lifetime by provider
+
+chatgpt_force_https
+    ChatGPT isteklerini HTTPS ile gönder (sorun giderme) | Send ChatGPT requests over HTTPS (troubleshooting)
+
+context_management
+    Projeye göre bağlam yönetimi (Magic Context veya hiçbiri) | Context management (Magic Context or none), by project
+
+context_management.default
+    Tüm projeler için varsayılan | Default for every project
+
+context_management.projects
+    Projeye özel seçimler | Project overrides
+
+harness_switch
+    Sohbet aktarma uyumluluğu | Chat transfer compatibility
+
+import
+    Sohbet aktarımları | Chat imports
+
+import.roots
+    İçe aktarma için izinli klasörler | Folders imports may read
+
+max_same_account_wait
+    Hesap sınırının sıfırlanmasını bekle (dakika) | Wait for an account's limit to reset (minutes)
+
+private_content_providers
+    Tarayıcıdaki özel içeriği onaysız alabilen sağlayıcılar | Providers trusted with private browser content
+
+providers
+    Sağlayıcılar için özel adresler | Provider address overrides
+
+session_storage
+    Sohbetlerin saklanması | Chat storage
+
+session_storage.encryption
+    Kaydedilen sohbetleri şifrele | Encrypt saved chats
+
+storage_sync
+    Diske yazma şekli | Drive writes
+
+storage_sync.full_flush
+    Her kayıtta diske tam yaz (macOS) | Flush the drive's cache on every save (macOS)

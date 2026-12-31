@@ -98,8 +98,6 @@ post_models_changed = The list of AI models has just changed.
 
 post_models_other = The list of AI models can’t be used right now.
 
-post_files = Sending its files…
-
 post_storage = { WORDS($device, -this-device-first) } can’t save anything right now
 
 post_storage_text = The message can’t leave until it’s saved.

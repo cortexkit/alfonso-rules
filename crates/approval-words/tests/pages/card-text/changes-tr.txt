@@ -1,0 +1,96 @@
+=== reminders.complete, with the standing approval ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bir anımsatıcıyı tamamlandı olarak işaretlemek
+Card question: Bu anımsatıcı tamamlandı olarak işaretlensin mi?
+Target: Reminders
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Read first: Değişiklik · Yalnızca burada gösteriliyor
+About the text: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlandı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+Option: Bir kez izin ver
+Option: Bu listedeki anımsatıcıları tamamlandı olarak işaretlemeye her zaman izin ver
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: İzin verme
+
+=== reminders.edit, a new due time with alerts ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bir anımsatıcıyı düzenlemek
+Card question: Bu anımsatıcı düzenlensin mi?
+Target: Reminders
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Read first: Değişiklik · Yalnızca burada gösteriliyor
+About the text: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları düzenleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+Option: Bir kez izin ver
+Option: Bu listedeki anımsatıcıları düzenlemeye her zaman izin ver
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: İzin verme
+
+=== events.create, with the standing approval ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Etkinlik oluşturmak
+Card question: Bu etkinlik oluşturulsun mu?
+Target: Calendar
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Read first: Değişiklik · Yalnızca burada gösteriliyor
+About the text: “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu takvimde etkinlik oluşturabilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+Option: Bir kez izin ver
+Option: Bu takvimde etkinlik oluşturmaya her zaman izin ver
+Hint: Onaylamak için siz olduğunuzu doğrulayın
+Option: İzin verme
+
+=== events.edit, an event with an invitee, once only ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bir etkinliği düzenlemek
+Card question: Bu etkinlik düzenlensin mi?
+Target: Calendar
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Read first: Değişiklik · Yalnızca burada gösteriliyor
+About the text: Davetlilere bildirim gönderilebilir.
+Option: Bir kez izin ver
+Option: İzin verme
+
+=== events.delete ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bir etkinliği silmek
+Card question: Bu etkinlik silinsin mi?
+Target: Calendar
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Read first: Değişiklik · Yalnızca burada gösteriliyor
+About the text: Davetlilere bildirim gönderilebilir.
+About the text: Etkinlikte burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+Option: Bir kez izin ver
+Option: İzin verme
+
+=== contacts.edit, a contact in two groups, one of them shared ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bir kişinin bilgilerini düzenlemek
+Card question: Bu kişinin bilgileri düzenlensin mi?
+Target: Contacts
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Read first: Değişiklik · Yalnızca burada gösteriliyor
+Option: Bir kez izin ver
+Option: İzin verme
+
+=== reminders.delete, a text near the size limit ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bir anımsatıcıyı silmek
+Card question: Bu anımsatıcı silinsin mi?
+Target: Reminders
+End: Süresi <left until 5600000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Read first: Değişiklik · Yalnızca burada gösteriliyor
+About the text: Anımsatıcıda burada gösterilmeyen ayrıntılar olabilir. Silme işlemi Alfonso uygulamasında geri alınamaz.
+Option: Bir kez izin ver
+Option: İzin verme

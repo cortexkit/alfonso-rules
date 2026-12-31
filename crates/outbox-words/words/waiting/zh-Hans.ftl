@@ -151,8 +151,6 @@ post_models_changed = AI 模型列表刚刚有了变化。
 
 post_models_other = 目前无法使用 AI 模型列表。
 
-post_files = 正在发送文件…
-
 post_storage = { $device ->
      [android_phone] 这部手机目前无法保存任何内容
      [iphone] 这部 iPhone 目前无法保存任何内容

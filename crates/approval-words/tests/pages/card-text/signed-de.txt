@@ -2144,9 +2144,9 @@ Explanation: Der Computer prüft die Genehmigung, bevor er etwas ändert.
 Ended: <at 10000>
 Signed question: In den Dateien von CortexKit wurde eine Einstellung geändert
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Vor Neustart oder Stopp von Modulen fragen
+From: Aus
+To: An
 Old exact: aus
 New exact: an
 Old source: Standard
@@ -2164,9 +2164,9 @@ State: Von einem anderen Gerät aus abgelehnt
 Ended: <at 10000>
 Signed question: In den Dateien von CortexKit wurde eine Einstellung geändert
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Vor Neustart oder Stopp von Modulen fragen
+From: Aus
+To: An
 Old exact: aus
 New exact: an
 Old source: Standard
@@ -2191,9 +2191,9 @@ Option: Änderung zurücknehmen
 Signed question: In den Dateien von CortexKit wurde eine Einstellung geändert
 Explanation: Die Änderung gilt erst, wenn du sie genehmigst.
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Vor Neustart oder Stopp von Modulen fragen
+From: Aus
+To: An
 Old exact: aus
 New exact: an
 Old source: Standard
@@ -2213,9 +2213,9 @@ Explanation: Der Computer prüft die Genehmigung, bevor er etwas ändert.
 Ended: <at 10000>
 Signed question: Änderung an einer Einstellung von CortexKit
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Vor Neustart oder Stopp von Modulen fragen
+From: Aus
+To: An
 Old exact: aus
 New exact: an
 Old source: Standard
@@ -2233,9 +2233,9 @@ State: Von einem anderen Gerät aus abgelehnt
 Ended: <at 10000>
 Signed question: Änderung an einer Einstellung von CortexKit
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Vor Neustart oder Stopp von Modulen fragen
+From: Aus
+To: An
 Old exact: aus
 New exact: an
 Old source: Standard
@@ -2260,9 +2260,9 @@ Option: Neue Einstellungen nicht übernehmen
 Signed question: Änderung an einer Einstellung von CortexKit
 Explanation: Die Änderung gilt erst, wenn du sie genehmigst.
 Module: CortexKit service
-Setting: Ask before restarting or stopping modules
-From: Off
-To: On
+Setting: Vor Neustart oder Stopp von Modulen fragen
+From: Aus
+To: An
 Old exact: aus
 New exact: an
 Old source: Standard
@@ -2317,8 +2317,8 @@ Signed question: Änderungen an 2 Einstellungen von CortexKit
 Explanation: Die Änderungen gelten erst, wenn du sie genehmigst.
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: An
+To: Aus
 Old exact: an
 New exact: aus
 Old source: Standard
@@ -2346,8 +2346,8 @@ Ended: <at 10000>
 Signed question: Änderungen an 2 Einstellungen von CortexKit
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: An
+To: Aus
 Old exact: an
 New exact: aus
 Old source: Standard
@@ -2374,8 +2374,8 @@ Signed question: Änderungen an 2 Einstellungen von CortexKit
 Explanation: Die Änderungen gelten erst, wenn du sie genehmigst.
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: An
+To: Aus
 Old exact: an
 New exact: aus
 Old source: Standard
@@ -2439,8 +2439,8 @@ Signed question: Änderungen an 2 Einstellungen von CortexKit
 Explanation: Die Änderungen gelten erst, wenn du sie genehmigst.
 Module: Example Tools
 Setting: Ask before sending
-From: On
-To: Off
+From: An
+To: Aus
 Old exact: an
 New exact: aus
 Old source: Standard

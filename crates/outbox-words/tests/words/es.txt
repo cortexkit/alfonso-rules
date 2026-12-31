@@ -203,7 +203,7 @@ Waiting: Agreement
     The Lantern está ahora en otro equipo | Este mensaje se escribió para otro equipo. ¿Enviarlo a The Lantern en este equipo?
 
 Waiting: Files
-  Enviando los archivos…
+  —
 
 Waiting: Storage
   Fonso / Android named, Fonso / Android unnamed, chat / Android named, chat / Android unnamed, room / Android named, room / Android unnamed

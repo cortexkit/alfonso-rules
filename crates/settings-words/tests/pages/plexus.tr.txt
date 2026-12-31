@@ -1,0 +1,16 @@
+approvals.ask_first_writes
+    Bir hizmette değişiklikten önce sor | Ask before a change at a service
+    balanced, careful, locked: Fonsolar bir hizmette değişiklik yapmadan önce size sorar | Fonsos ask you before they change something at a service
+    open: Fonsolar hizmetlerde sormadan değişiklik yapar; silmeden ve e-posta göndermeden önce yine sorarlar | Fonsos change things at services without asking; deleting and emails still ask
+
+approvals.remote_reads
+    Eşleştirilmiş bilgisayar buradan veri okumadan önce sor | Ask before a paired computer reads here
+
+audit_retention_days
+    Geçmişi sakla (gün) | Keep the history (days)
+
+catalog_dir
+    Hizmet açıklamalarının klasörü | Folder with the service descriptions
+
+confirm.repeat_choices
+    Zaten kayıtlı bir arama anahtarı için kimlik doğrula | Verify it's you for a search key that is already saved

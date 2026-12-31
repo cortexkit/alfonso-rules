@@ -1,0 +1,26 @@
+admit_direct_exec
+    Trabajos directos de programas locales | Direct runs from local programs
+
+allow_named_ignored_files
+    Archivos indicados que Git ignora | Named Git-ignored files
+
+cancel_other_checkout_requires_force
+    Comprobar la copia de trabajo antes de cancelar | Check the checkout before cancelling a job
+
+direct_exec_max_timeout_secs
+    Límite de los trabajos directos (segundos) | Longest direct-run timeout (seconds)
+
+linux_jobs_online_by_default
+    Trabajos de Linux en línea por defecto | Linux jobs online by default
+    balanced, open: Los trabajos de compilación en Linux pueden acceder a internet | Linux build jobs can reach the internet
+    careful, locked: Los trabajos de compilación en Linux solo acceden a internet si lo piden | Linux build jobs reach the internet only when they ask
+
+memory_sizes
+    Tamaños de memoria de los trabajos | Job memory sizes
+
+network_routing
+    Acceso a internet para trabajos de Linux | Internet access for Linux jobs
+    balanced, careful, locked, open: Los trabajos de compilación en Linux pueden pedir acceso a internet | Linux build jobs may ask for internet access
+
+worktree_roots
+    Carpetas de las copias de trabajo | Task worktree folders

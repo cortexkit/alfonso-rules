@@ -495,6 +495,11 @@ Installing · Nothing is signed here, so the computer may ask
   [ Kimlik doğrulamasıyla güncelle ]
   [ studio · a12f için kimlik doğrulamasıyla onayla ]
 
+Installing · Nothing is signed here, and the app draws a sign for the check
+  [ Yükle ]
+  [ Güncelle ]
+  [ studio · a12f için onayla ]
+
 Installing · What names the device · AndroidPhone
   Gönderilmedi: bu telefon isteği önce kaydedemedi. Hiçbir şey yüklenmedi.
   Bu telefon, studio · a12f bilgisayarında bunu yapma iznine sahip değil.

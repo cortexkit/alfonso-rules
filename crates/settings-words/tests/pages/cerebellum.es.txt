@@ -1,0 +1,88 @@
+approvals
+    Aprobaciones | Approvals
+
+approvals.device_check
+    Verificar tu identidad al aprobar | Verify it's you for approvals
+
+approvals.website_access
+    Acceso al sitio web por aprobación | Website access per approval
+    - Acceso completo al sitio | Full site access
+    - Preguntar por nivel | Ask by level
+    balanced, open: Una aprobación da «Acceso completo al sitio» en los sitios indicados | One approval gives Full site access on named sites
+    careful, locked: «Navegar», «Editar» o «Acceso completo al sitio» se aprueba según haga falta | Approve Browse, Edit or Full site access as needed
+
+browser
+    Navegador del Fonso | Fonso browser
+
+browser.browser_exit_observation_deadline_ms
+    Límite para comprobar el cierre del navegador | Browser exit check time limit
+
+browser.browser_idle_timeout_minutes
+    Cerrar el navegador sin uso tras | Close an unused browser after
+
+browser.browser_idle_timeout_ms
+    Cerrar el navegador sin uso tras (ms) | Close an unused browser after (milliseconds)
+
+browser.executable_path
+    Programa del navegador | Browser program
+
+browser.expected_identity
+    Identidad esperada del navegador | Expected browser identity
+
+browser.launch_handshake_deadline_ms
+    Límite para abrir el navegador | Browser start time limit
+
+browser.mode
+    Navegador del Fonso | Fonso browser
+    - Automático | Automatic
+    - Desactivado | Off
+
+browser.navigation_settle_deadline_ms
+    Límite para cargar una página | Page load time limit
+
+browser.termination_grace_period_ms
+    Límite para cerrar el navegador | Browser close time limit
+
+browser.website_approval
+    Aprobación de sitios web | Website approval
+    balanced, careful, locked: Se te pregunta por cada sitio web nuevo | Each new website asks you
+    open: Todos los sitios web públicos hasta «Editar»; «Acceso completo al sitio» solo en los sitios indicados | All public websites up to Edit; Full site access only on named sites
+
+computer_use
+    Control del escritorio | Desktop control
+
+computer_use.agent_cursor
+    Mostrar el cursor del Fonso | Show the Fonso's cursor
+
+computer_use.app_approval
+    Aprobación de aplicaciones | App approval
+    balanced, careful, locked: Se te pregunta por cada aplicación nueva | Each new app asks you
+    open: No se te pregunta por las aplicaciones firmadas | Signed apps don't ask
+
+computer_use.app_use
+    Cómo se usan las aplicaciones | How apps are used
+
+computer_use.permission_notices
+    Avisarme cuando el Mac pida un permiso | Tell you when your Mac asks for a permission
+
+computer_use.takeover_approval
+    Aprobación para usar el ratón | Takeover approval
+    balanced, careful, open: Una aprobación permite usar tu ratón en una aplicación durante 30 minutos | One approval allows use of your mouse in an app for 30 minutes
+    locked: Se te pregunta cada vez que se vaya a usar tu ratón | Each use of your mouse asks you
+
+health
+    Comprobaciones de estado | Health checks
+
+health.dispatch_heartbeat_stale_ms
+    Avisar de una acción bloqueada tras | Report a stuck action after
+
+health.queue_age_stale_ms
+    Avisar de una acción en espera tras | Report a waiting action after
+
+user_browser
+    Tus pestañas de Chrome | Your Chrome tabs
+
+user_browser.website_approval
+    Aprobación de sitios en tus pestañas de Chrome | Website approval in your Chrome tabs
+    balanced, careful, locked: En tu Chrome se te pregunta por cada sitio web nuevo | Each new website in your Chrome asks you
+    open: Tu Chrome: todos los sitios web públicos hasta «Editar»; acceso completo solo en los sitios indicados | Your Chrome: all public websites up to Edit; Full only on named sites

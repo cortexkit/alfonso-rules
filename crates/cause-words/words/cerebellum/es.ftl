@@ -192,6 +192,10 @@ mail_text_left = Es posible que el texto de un correo siga en Mail, como la firm
         [unnamed] Abre Mail en ese equipo y Alfonso quitará la firma.
        *[other] Abre Mail en { $computer } y Alfonso quitará la firma.
     }
+mail_limits_damaged = «{ -browser-and-computer-use }» no puede leer los límites del acceso a Apple Mail. Los Fonsos no pueden usar las capacidades de Apple Mail.
+    .help = Pide ayuda en cortexkit.io/support.
+mail_limits_newer = Una versión más reciente guardó los límites del acceso a Apple Mail.
+    .help = Actualiza «{ -browser-and-computer-use }».
 service_too_old = { -cortexkit } es demasiado antiguo para «{ -browser-and-computer-use }», así que algunas cosas no funcionan.
     .help = Actualiza { -cortexkit }.
 settings_refused = «{ -browser-and-computer-use }» no puede usar sus ajustes, así que rechaza todo lo que piden tus Fonsos.
@@ -312,6 +316,7 @@ store_setup_needed = { $store ->
         [contacts] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus contactos.
         [mail] «{ -browser-and-computer-use }» aún no tiene permiso para leer tu correo.
         [messages] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus chats de «Mensajes».
+        [notes] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus notas de «Notas».
         [reminders] «{ -browser-and-computer-use }» aún no tiene permiso para leer tus recordatorios.
        *[other] «{ -browser-and-computer-use }» aún no tiene permiso para leer esto.
     }
@@ -325,6 +330,7 @@ store_setup_declined = { $store ->
         [contacts] No se permitió que «{ -browser-and-computer-use }» accediera a tus contactos.
         [mail] No se permitió que «{ -browser-and-computer-use }» accediera a tu correo.
         [messages] No se permitió que «{ -browser-and-computer-use }» accediera a tus chats de «Mensajes».
+        [notes] No se permitió que «{ -browser-and-computer-use }» accediera a tus notas de «Notas».
         [reminders] No se permitió que «{ -browser-and-computer-use }» accediera a tus recordatorios.
        *[other] No se permitió que «{ -browser-and-computer-use }» accediera a esto.
     }
@@ -338,6 +344,7 @@ store_slow = { $store ->
         [contacts] Se tardó demasiado en leer tus contactos.
         [mail] Se tardó demasiado en leer tu correo.
         [messages] Se tardó demasiado en leer tus chats de «Mensajes».
+        [notes] Se tardó demasiado en leer tus notas de «Notas».
         [reminders] Se tardó demasiado en leer tus recordatorios.
        *[other] Se tardó demasiado en leer esto.
     }
@@ -348,6 +355,7 @@ store_unsupported = { $computer ->
             [contacts] Con el sistema de este equipo no se pueden leer tus contactos.
             [mail] Con el sistema de este equipo no se puede leer tu correo.
             [messages] Con el sistema de este equipo no se pueden leer tus chats de «Mensajes».
+            [notes] Con el sistema de este equipo no se pueden leer tus notas de «Notas».
             [reminders] Con el sistema de este equipo no se pueden leer tus recordatorios.
            *[other] Con el sistema de este equipo no se puede leer esto.
         }
@@ -356,6 +364,7 @@ store_unsupported = { $computer ->
             [contacts] Con el sistema de ese equipo no se pueden leer tus contactos.
             [mail] Con el sistema de ese equipo no se puede leer tu correo.
             [messages] Con el sistema de ese equipo no se pueden leer tus chats de «Mensajes».
+            [notes] Con el sistema de ese equipo no se pueden leer tus notas de «Notas».
             [reminders] Con el sistema de ese equipo no se pueden leer tus recordatorios.
            *[other] Con el sistema de ese equipo no se puede leer esto.
         }
@@ -364,6 +373,7 @@ store_unsupported = { $computer ->
             [contacts] Con el sistema de { $computer } no se pueden leer tus contactos.
             [mail] Con el sistema de { $computer } no se puede leer tu correo.
             [messages] Con el sistema de { $computer } no se pueden leer tus chats de «Mensajes».
+            [notes] Con el sistema de { $computer } no se pueden leer tus notas de «Notas».
             [reminders] Con el sistema de { $computer } no se pueden leer tus recordatorios.
            *[other] Con el sistema de { $computer } no se puede leer esto.
         }
@@ -374,6 +384,7 @@ store_format_unknown = { $store ->
         [contacts] No se pueden leer tus contactos, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardados.
         [mail] No se puede leer tu correo, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo está guardado.
         [messages] No se pueden leer tus chats de «Mensajes», porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardados.
+        [notes] No se pueden leer tus notas de «Notas», porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardadas.
         [reminders] No se pueden leer tus recordatorios, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo están guardados.
        *[other] No se puede leer esto, porque la versión en uso de «{ -browser-and-computer-use }» no sabe cómo está guardado.
     }
@@ -383,6 +394,7 @@ store_failed = { $store ->
         [contacts] No se pueden leer tus contactos en este momento.
         [mail] No se puede leer tu correo en este momento.
         [messages] No se pueden leer tus chats de «Mensajes» en este momento.
+        [notes] No se pueden leer tus notas de «Notas» en este momento.
         [reminders] No se pueden leer tus recordatorios en este momento.
        *[other] No se puede leer esto en este momento.
     }
@@ -392,6 +404,7 @@ reader_unverified = { $store ->
         [contacts] No se pueden leer tus contactos, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
         [mail] No se puede leer tu correo, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
         [messages] No se pueden leer tus chats de «Mensajes», porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
+        [notes] No se pueden leer tus notas de «Notas», porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
         [reminders] No se pueden leer tus recordatorios, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
        *[other] No se puede leer esto, porque uno de los programas de «{ -browser-and-computer-use }» no corresponde a la versión en uso.
     }
@@ -562,6 +575,162 @@ fonso_chrome_not_checked = { $computer ->
     .help = Si sigue así, reinicia «{ -browser-and-computer-use }».
 
 a_browser_on_this_computer = Un navegador de este equipo.
+ability_all_chats = { $ability }: Todos los chats
+ability_with_count = { $ability }: { $noun ->
+    [noun_app] { $count ->
+        [one] { $count } aplicación
+        [many] { $count } de aplicaciones
+       *[other] { $count } aplicaciones
+    }
+    [noun_calendar] { $count ->
+        [one] { $count } calendario
+        [many] { $count } de calendarios
+       *[other] { $count } calendarios
+    }
+    [noun_chat] { $count ->
+        [one] { $count } chat
+        [many] { $count } de chats
+       *[other] { $count } chats
+    }
+    [noun_command] { $count ->
+        [one] { $count } comando
+        [many] { $count } de comandos
+       *[other] { $count } comandos
+    }
+    [noun_contact_group] { $count ->
+        [one] { $count } lista de contactos
+        [many] { $count } de listas de contactos
+       *[other] { $count } listas de contactos
+    }
+    [noun_mail_command] { $count ->
+        [one] { $count } comando de correo
+        [many] { $count } de comandos de correo
+       *[other] { $count } comandos de correo
+    }
+    [noun_mailbox] { $count ->
+        [one] { $count } buzón
+        [many] { $count } de buzones
+       *[other] { $count } buzones
+    }
+    [noun_note_folder] { $count ->
+        [one] { $count } carpeta de notas
+        [many] { $count } de carpetas de notas
+       *[other] { $count } carpetas de notas
+    }
+    [noun_reminder_list] { $count ->
+        [one] { $count } lista de recordatorios
+        [many] { $count } de listas de recordatorios
+       *[other] { $count } listas de recordatorios
+    }
+   *[noun_site] { $count ->
+        [one] { $count } sitio web
+        [many] { $count } de sitios web
+       *[other] { $count } sitios web
+    }
+ }
+ability_with_two_counts = { $ability }: { $noun ->
+    [noun_app] { $count ->
+        [one] { $count } aplicación
+        [many] { $count } de aplicaciones
+       *[other] { $count } aplicaciones
+    }
+    [noun_calendar] { $count ->
+        [one] { $count } calendario
+        [many] { $count } de calendarios
+       *[other] { $count } calendarios
+    }
+    [noun_chat] { $count ->
+        [one] { $count } chat
+        [many] { $count } de chats
+       *[other] { $count } chats
+    }
+    [noun_command] { $count ->
+        [one] { $count } comando
+        [many] { $count } de comandos
+       *[other] { $count } comandos
+    }
+    [noun_contact_group] { $count ->
+        [one] { $count } lista de contactos
+        [many] { $count } de listas de contactos
+       *[other] { $count } listas de contactos
+    }
+    [noun_mail_command] { $count ->
+        [one] { $count } comando de correo
+        [many] { $count } de comandos de correo
+       *[other] { $count } comandos de correo
+    }
+    [noun_mailbox] { $count ->
+        [one] { $count } buzón
+        [many] { $count } de buzones
+       *[other] { $count } buzones
+    }
+    [noun_note_folder] { $count ->
+        [one] { $count } carpeta de notas
+        [many] { $count } de carpetas de notas
+       *[other] { $count } carpetas de notas
+    }
+    [noun_reminder_list] { $count ->
+        [one] { $count } lista de recordatorios
+        [many] { $count } de listas de recordatorios
+       *[other] { $count } listas de recordatorios
+    }
+   *[noun_site] { $count ->
+        [one] { $count } sitio web
+        [many] { $count } de sitios web
+       *[other] { $count } sitios web
+    }
+ } y { $second_noun ->
+    [noun_app] { $second_count ->
+        [one] { $second_count } aplicación
+        [many] { $second_count } de aplicaciones
+       *[other] { $second_count } aplicaciones
+    }
+    [noun_calendar] { $second_count ->
+        [one] { $second_count } calendario
+        [many] { $second_count } de calendarios
+       *[other] { $second_count } calendarios
+    }
+    [noun_chat] { $second_count ->
+        [one] { $second_count } chat
+        [many] { $second_count } de chats
+       *[other] { $second_count } chats
+    }
+    [noun_command] { $second_count ->
+        [one] { $second_count } comando
+        [many] { $second_count } de comandos
+       *[other] { $second_count } comandos
+    }
+    [noun_contact_group] { $second_count ->
+        [one] { $second_count } lista de contactos
+        [many] { $second_count } de listas de contactos
+       *[other] { $second_count } listas de contactos
+    }
+    [noun_mail_command] { $second_count ->
+        [one] { $second_count } comando de correo
+        [many] { $second_count } de comandos de correo
+       *[other] { $second_count } comandos de correo
+    }
+    [noun_mailbox] { $second_count ->
+        [one] { $second_count } buzón
+        [many] { $second_count } de buzones
+       *[other] { $second_count } buzones
+    }
+    [noun_note_folder] { $second_count ->
+        [one] { $second_count } carpeta de notas
+        [many] { $second_count } de carpetas de notas
+       *[other] { $second_count } carpetas de notas
+    }
+    [noun_reminder_list] { $second_count ->
+        [one] { $second_count } lista de recordatorios
+        [many] { $second_count } de listas de recordatorios
+       *[other] { $second_count } listas de recordatorios
+    }
+   *[noun_site] { $second_count ->
+        [one] { $second_count } sitio web
+        [many] { $second_count } de sitios web
+       *[other] { $second_count } sitios web
+    }
+ }
 access_on_listed_sites = { $access ->
     [browse] Navegar en los sitios web indicados en esta tarjeta
     [edit] Editar en los sitios web indicados en esta tarjeta
@@ -590,6 +759,8 @@ account_without_junk = { $account ->
        *[other] { $account } ({ $address }) · todos los buzones excepto Correo no deseado, Spam y Papelera
     }
  }
+added_as_a_list_item = Se añade como elemento de una lista.
+added_as_an_unticked_item = Se añade como elemento sin marcar.
 all_chats = Todos los chats
 all_public_websites_in_browser = { $browser ->
     [own] Todos los sitios web públicos, en el navegador del Fonso.
@@ -622,12 +793,39 @@ allow_mouse_in_app = { $app ->
 allow_on_listed_sites_for_a_while = Permitir durante { $time } como máximo en los sitios web que figuran abajo
 allow_on_public_sites_for_a_while = Permitir en todos los sitios web públicos durante { $time } como máximo
 allow_on_sites_for_a_while = Permitir durante { $time } como máximo solo en estos sitios (sin subdominios): { $sites }
+allow_once = Permitir una vez
 allow_this_call_once = Permitir una vez, solo para esta acción
 allow_this_takeover_once = Permitir una vez el control de tu ratón y tu teclado, solo para esta acción
 allow_until_app_closes = Permitir hasta que se cierre la aplicación
 always_allow_app = { $app ->
     [missing] Permitir siempre una aplicación sin nombre legible
    *[other] Permitir siempre { $app }
+ }
+always_allow_change = { $change ->
+    [reminders_complete] Permitir siempre marcar como completados los recordatorios de esta lista
+    [reminders_reopen] Permitir siempre marcar como no completados los recordatorios de esta lista
+    [reminders_create] Permitir siempre crear recordatorios en esta lista
+    [reminders_edit] Permitir siempre editar los recordatorios de esta lista
+    [events_create] Permitir siempre crear eventos en este calendario
+    [events_edit] Permitir siempre editar los eventos de este calendario
+    [contacts_create] Permitir siempre crear contactos en la cuenta o lista de contactos indicada
+    [contacts_edit] Permitir siempre editar contactos en la cuenta o lista de contactos indicada
+    [notes_create] Permitir siempre crear notas en esta carpeta
+    [notes_append] Permitir siempre añadir texto a las notas de esta carpeta
+   *[notes_edit] Permitir siempre reemplazar texto en las notas de esta carpeta
+ }
+always_allow_change_note = { $change ->
+    [reminders_complete] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá marcar como completados los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+    [reminders_reopen] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá marcar como no completados los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+    [reminders_create] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear recordatorios en esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+    [reminders_edit] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+    [events_create] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear eventos en este calendario sin preguntarte hasta que revoques el permiso en «Permisos».
+    [events_edit] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar los eventos de este calendario sin preguntarte hasta que revoques el permiso en «Permisos».
+    [contacts_create] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear contactos en la cuenta o lista de contactos indicada sin preguntarte hasta que revoques el permiso en «Permisos».
+    [contacts_edit] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar contactos en la cuenta o lista de contactos indicada sin preguntarte hasta que revoques el permiso en «Permisos».
+    [notes_create] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear notas en esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+    [notes_append] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá añadir texto a las notas de esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+   *[notes_edit] «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá reemplazar texto en las notas de esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
  }
 always_allow_computer = Permitir siempre todo el equipo, excepto los terminales
 always_allow_emails_to = { $where ->
@@ -723,6 +921,23 @@ ask_for_website_access = { $browser ->
        *[edit] ¿permitir «Acceso completo al sitio» en los sitios web indicados en esta tarjeta, incluidos los formularios de inicio de sesión y de pago, o «Editar» en todos los sitios web públicos?
      }
  }
+ask_to_change_item = { $change ->
+    [reminders_complete] ¿Marcar este recordatorio como completado?
+    [reminders_reopen] ¿Marcar este recordatorio como no completado?
+    [reminders_create] ¿Crear este recordatorio?
+    [reminders_edit] ¿Editar este recordatorio?
+    [events_create] ¿Crear este evento?
+    [events_edit] ¿Editar este evento?
+    [contacts_create] ¿Crear este contacto?
+    [contacts_edit] ¿Editar este contacto?
+    [notes_create] ¿Crear esta nota?
+    [notes_append] ¿Añadir este texto a la nota?
+    [notes_edit] ¿Reemplazar este texto en la nota?
+    [reminders_delete] ¿Eliminar este recordatorio?
+    [events_delete] ¿Eliminar este evento?
+    [contacts_delete] ¿Eliminar este contacto?
+   *[notes_delete] ¿Eliminar esta nota?
+ }
 ask_to_clear_the_record = ¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 ask_to_copy_login = ¿Copiar tu acceso de { $site } en el navegador del Fonso?
 ask_to_save_login = ¿Guardar tu acceso de { $site } en «{ -credential-vault }»?
@@ -764,13 +979,96 @@ browser_state = { $state ->
 calendars_it_may_read = Calendarios que se pueden leer
 can_read = Puede leer.
 can_read_and_act = Puede leer, pulsar botones, rellenar campos y escribir.
+change = Cambio
+change_cannot_be_undone = { $item ->
+    [reminder] Es posible que el recordatorio tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+    [event] Es posible que el evento tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+    [contact] Es posible que el contacto tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+   *[note] Es posible que la nota tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+ }
+change_item = { $change ->
+    [reminders_complete] Marcar un recordatorio como completado
+    [reminders_reopen] Marcar un recordatorio como no completado
+    [reminders_create] Crear un recordatorio
+    [reminders_edit] Editar un recordatorio
+    [events_create] Crear un evento
+    [events_edit] Editar un evento
+    [contacts_create] Crear un contacto
+    [contacts_edit] Editar un contacto
+    [notes_create] Crear una nota
+    [notes_append] Añadir texto a una nota
+    [notes_edit] Reemplazar texto en una nota
+    [reminders_delete] Eliminar un recordatorio
+    [events_delete] Eliminar un evento
+    [contacts_delete] Eliminar un contacto
+   *[notes_delete] Eliminar una nota
+ }
+change_permission = { $change ->
+    [reminders_complete] Marcar recordatorios como completados
+    [reminders_reopen] Marcar recordatorios como no completados
+    [reminders_create] Crear recordatorios
+    [reminders_edit] Editar recordatorios
+    [events_create] Crear eventos
+    [events_edit] Editar eventos
+    [contacts_create] Crear contactos
+    [contacts_edit] Editar contactos
+    [notes_create] Crear notas
+    [notes_append] Añadir texto a notas
+    [notes_edit] Reemplazar texto en notas
+    [reminders_delete] Eliminar recordatorios
+    [events_delete] Eliminar eventos
+   *[contacts_delete] Eliminar contactos
+ }
+change_permission_place = { $kind ->
+    [list] { $place ->
+        [missing] { $account ->
+            [missing] La lista sin nombre
+           *[other] La lista sin nombre ({ $account })
+        }
+       *[other] { $account ->
+            [missing] La lista «{ $place }»
+           *[other] La lista «{ $place }» ({ $account })
+        }
+    }
+    [calendar] { $place ->
+        [missing] { $account ->
+            [missing] El calendario sin nombre
+           *[other] El calendario sin nombre ({ $account })
+        }
+       *[other] { $account ->
+            [missing] El calendario «{ $place }»
+           *[other] El calendario «{ $place }» ({ $account })
+        }
+    }
+    [contacts] { $place ->
+        [missing] { $account ->
+            [missing] Los contactos de una cuenta o lista sin nombre
+           *[other] Los contactos de una cuenta o lista sin nombre ({ $account })
+        }
+       *[other] { $account ->
+            [missing] Los contactos de «{ $place }»
+           *[other] Los contactos de «{ $place }» ({ $account })
+        }
+    }
+   *[folder] { $place ->
+        [missing] { $account ->
+            [missing] La carpeta sin nombre
+           *[other] La carpeta sin nombre ({ $account })
+        }
+       *[other] { $account ->
+            [missing] La carpeta «{ $place }»
+           *[other] La carpeta «{ $place }» ({ $account })
+        }
+    }
+ }
 chats_it_may_read = Chats que se pueden leer
 checked = Resultado de la comprobación
 checks_run_again = Todo esto se vuelve a comprobar.
 choose_people_in_abilities = Si prefieres elegir personas concretas, activa «{ $ability }» en «Capacidades».
 clear_it = Olvidarlo
 commands = Comandos
-contact_groups_it_may_read = Grupos de contactos que se pueden leer
+contact_groups_it_may_read = Listas de contactos que se pueden leer
+contact_leaves_every_group = El contacto se elimina de su cuenta y de todas las listas de contactos a las que pertenece, no solo de la cuenta o lista indicada en esta tarjeta.
 copy_a_login = Copiar un acceso
 copy_login_from = Copiar mi acceso desde { $browser }
 covers = Se aplica a
@@ -799,6 +1097,7 @@ in_a_new_empty_window = { $system ->
    *[any] Inicias sesión en una ventana nueva y vacía del navegador. Tu propio navegador no se toca.
  }
 in_your_login_store = En «{ -credential-vault }», en este equipo.
+invitees_may_be_notified = Es posible que las personas invitadas reciban una notificación.
 keep_it_locked = Dejarlo bloqueado
 keeps_profiles = { $count ->
     [1] Se conserva 1 perfil del navegador.
@@ -813,6 +1112,7 @@ location = Nueva ubicación
 mail_adds_it_below = Mail lo añade debajo de la respuesta.
 mail_it_may_read = Correo que se puede leer
 mailboxes_it_may_read = Buzones que se pueden leer
+map_place_removed = La ubicación del evento tiene un punto en el mapa. Este cambio elimina ese punto, pero conserva el texto de la ubicación, si lo hay.
 may_sign_you_out_elsewhere = Algunos sitios web solo permiten una sesión a la vez. Si inicias sesión aquí, es posible que se cierre tu sesión de este sitio web en tus otros navegadores.
 may_submit_forms = Puede enviar { WORDS($forms, -cerebellum-forms) }.
 mouse_by_identifier = Usar tu ratón en la aplicación { $app }
@@ -829,22 +1129,32 @@ named_access_covers = { $access ->
     [edit] Editar: Leer páginas, hacer clic en enlaces y botones corrientes, escribir y modificar campos de formularios.
    *[full] Acceso completo al sitio: Leer, hacer clic, rellenar formularios y hacer cambios permanentes. Esto incluye guardar, enviar y publicar, así como enviar formularios de inicio de sesión, formularios de pago y formularios que el navegador no puede comprobar del todo.
  }
+no_alert_for_due_time = El recordatorio no te avisará a la hora indicada.
 no_cookie_is_read = El Fonso podrá usar este sitio como si fueras tú. Ningún Fonso ni agente auxiliar lee las cookies en sí.
 not_audited = CortexKit no la ha revisado.
 note = Nota
+note_folders_it_may_read = Carpetas de notas que se pueden leer
+notes_keeps_recently_deleted = «Notas» conserva la nota en «Recién eliminado» durante un máximo de 30 días.
+nothing_would_be_different = { $item ->
+    [reminder] No cambiaría nada en este recordatorio.
+    [event] No cambiaría nada en este evento.
+   *[contact] No cambiaría nada en este contacto.
+ }
 noun_app = aplicación
 noun_calendar = calendario
 noun_chat = chat
 noun_command = comando
-noun_contact_group = grupo de contactos
+noun_contact_group = lista de contactos
 noun_mail_command = comando
 noun_mailbox = buzón
+noun_note_folder = carpeta de notas
 noun_reminder_list = lista de recordatorios
 noun_site = sitio web
 number_of_profiles = { $count }
 only_fonso_profiles = Solo afecta a los perfiles del navegador de los Fonsos, no a tus propios navegadores.
 only_over_https = Solo con conexiones cifradas (HTTPS) en el puerto estándar (443).
 opened_after_sign_in = Se abre después de iniciar sesión
+organizer_turn_on_read_only = Esto solo permite al Fonso leer. Hacer cambios es un ajuste aparte.
 original_email = Correo original
 other_browsers = Otros navegadores
 other_programs_can_change_it = Otros programas pueden modificar los archivos de esta aplicación.

@@ -1,0 +1,68 @@
+antigravity
+    Antigravity
+
+antigravity.enabled
+    Antigravity çalışsın | Run Antigravity
+
+antigravity.fork_tools
+    Hızlı sorular için araçlar | Quick-question tools
+
+carry_containment
+    Yeniden başlatmada programlar açık kalsın | Keep hosts across restarts
+
+claude_code
+    Claude Code
+
+claude_code.enabled
+    Claude Code çalışsın | Run Claude Code
+
+claude_code.fork_tools
+    Hızlı sorular için araçlar | Quick-question tools
+
+opencode2
+    OpenCode 2
+
+opencode2.drain_max_minutes
+    Programa işini bitirmesi için verilen süre | Host drain time
+
+opencode2.enabled
+    OpenCode 2 çalışsın | Run OpenCode 2
+
+opencode2.enabled_providers
+    Etkin sağlayıcılar | Enabled providers
+
+opencode2.env
+    Ortam değişkenleri | Environment variables
+
+opencode2.fork_tools
+    Hızlı sorular için araçlar | Quick-question tools
+
+opencode2.worker_server
+    Yardımcı ajanlar için ayrı sunucu | Separate server for workers
+
+payer
+    Sohbetlerin faturalama bildirimleri | Session billing declarations
+
+payer.declare
+    Faturalama bilgisi bildiren programlar | Declared billing hosts
+
+pi
+    Pi
+
+pi.drain_max_minutes
+    Programa işini bitirmesi için verilen süre | Host drain time
+
+pi.enabled
+    Pi çalışsın | Run Pi
+
+pi.env
+    Ortam değişkenleri | Environment variables
+
+pi.fork_tools
+    Hızlı sorular için araçlar | Quick-question tools
+
+pi.idle_stop_minutes
+    Boştaki Pi programının kapanma süresi | Pi idle timeout
+
+pi.sessions_max
+    Eşzamanlı Pi sohbetleri | Concurrent Pi sessions

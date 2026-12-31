@@ -1,0 +1,198 @@
+$schema
+    Şema URI’si | Schema URI
+
+artifacts
+    Fonsolardan gelen dosyalar | Files from Fonsos
+
+artifacts.max_mb
+    Paylaşılan dosya için üst sınır (MB) | Maximum shared file size (MB)
+
+athena
+    Şartname kampanyaları | Spec campaigns
+
+athena.rigor
+    Kontrol | Verification
+
+athena.rigor.user_ceiling
+    Kontrol düzeyi üst sınırı | Maximum verification
+    - Ek kontrol yapma | No extra checks
+    - Her parçayı kontrol et | Check each part
+    - Her parçayı ve sonucun tamamını kontrol et | Check each part and the complete result
+
+attachments
+    Telefondan gönderilen dosyalar | Phone uploads
+
+attachments.max_mb
+    Telefondan en büyük dosya (MB) | Maximum phone upload (MB)
+
+autonomy
+    Sorular | Questions
+
+autonomy.level
+    Cevap vermezseniz | If you don’t answer
+
+cache
+    İstem önbelleği | Prompt cache
+
+cache.hours
+    Günlük saat aralığı | Daily schedule
+
+cache.hours.from
+    Başlangıç saati | Start time
+
+cache.hours.to
+    Bitiş saati | End time
+
+cache.hours.tz
+    Saat dilimi | Time zone
+
+cache.keep_warm
+    Sohbetleri mesajlar arasında hazır tut | Keep conversations ready between messages
+    - Otomatik | Automatic
+    - Her zaman | Always
+    - Belirlenen saatlerde | Scheduled hours
+    - Kapalı | Off
+
+knowhow
+    Beceri araması | Skill search
+
+knowhow.api_key
+    API anahtarı | API key
+
+knowhow.endpoint
+    Embedding hizmetinin URL’si | Embeddings URL
+
+knowhow.max_input_tokens
+    İstek başına en fazla girdi (token) | Maximum input per request (tokens)
+
+knowhow.model
+    Embedding modeli | Embedding model
+
+knowhow.provider
+    Anlama göre arama | Search by meaning
+    - Yerel Yapay Zekâ Motoru (Synapse) | Local AI Engine (Synapse)
+    - OpenAI uyumlu uç nokta | OpenAI-compatible endpoint
+    - Kapalı | Off
+
+knowhow.semantic_ranking
+    Anlama göre aramayı kullan | Use meaning-based search
+
+notices
+    Hatırlatmalar | Reminders
+
+notices.decision_wait_minutes
+    Cevapsız soru hatırlatması (dakika) | Unanswered question reminder (minutes)
+
+notices.quiet_hours
+    Sessiz saatler | Quiet hours
+
+notices.quiet_hours.end
+    Bitiş saati | End time
+
+notices.quiet_hours.start
+    Başlangıç saati | Start time
+
+plans
+    Araç ve talimat değişiklikleri | Tool and instruction changes
+
+plans.apply_at_next_view
+    Bağlam küçültülürken uygula | Apply during context reduction
+
+plans.apply_at_next_view_after_hours
+    Uygulanmadan önceki bekleme süresi (saat) | Delay before applying (hours)
+
+release_branches
+    Yayın dalları | Release branches
+
+remote_exec
+    Yardımcı ajanlar için uzak derlemeler | Remote builds for workers
+
+remote_exec.default_demand
+    Sunucudan istenen varsayılan özellikler | Default server requirements
+
+remote_exec.enabled
+    Uzak derlemelere ve testlere izin ver | Allow remote builds and tests
+
+remote_tools
+    Eşleştirilmiş bilgisayarlar | Paired computers
+
+remote_tools.enabled
+    Eşleştirilmiş bilgisayarlardaki araçları kullan | Use tools on paired computers
+
+session_retention
+    Yardımcı ajanların sohbet geçmişi | Worker chat history
+
+session_retention.athena
+    İncelemeler ve şartname kampanyaları (gün) | Reviews and spec campaigns (days)
+
+session_retention.masons
+    Kod yazan yardımcı ajanlar (gün) | Coding workers (days)
+
+session_retention.sidekicks
+    Sidekick ajanları (gün) | Sidekicks (days)
+
+workers
+    Yardımcı ajanlar | Workers
+
+workers.build_jobs
+    Aynı anda yerel Rust derlemesi | Local Rust compiler slots
+
+workers.compaction
+    Kod yazan yardımcılarda Magic Context kullan | Use Magic Context for coding workers
+
+workers.max_depth
+    Görev devretme düzeyi | Delegation levels
+
+workers.max_running
+    Eşzamanlı yardımcı ajan sınırı (proje başına) | Concurrent workers per project
+
+workers.stall
+    İlerleme duyuruları | Progress notices
+
+workers.stall.no_progress_minutes
+    İlerleme yok (dakika) | No progress (minutes)
+
+workers.stall.renotify_minutes
+    Tekrar aralığı (dakika) | Repeat after (minutes)
+
+workers.stall.tool_call_minutes
+    Uzun süren araç çağrısı (dakika) | Long tool call (minutes)
+
+workers.test_threads
+    Yardımcı ajan başına yerel Rust test iş parçacığı | Local Rust test threads per worker
+
+worktrees
+    Yardımcı ajanların çalışma kopyaları | Worker checkouts
+
+worktrees.cleanup
+    Disk alanı | Disk space
+
+worktrees.cleanup.build_output
+    Üretilen dosyalar | Generated files
+
+worktrees.cleanup.build_output.enabled
+    İşi biten yardımcı ajanların derleme çıktısını sil | Delete finished workers’ build output
+
+worktrees.cleanup.inactive_minutes
+    Boştaki kopyaların kaldırılması (dakika) | Remove inactive checkouts after (minutes)
+
+worktrees.hydrate
+    Bağımlılıklar | Dependencies
+
+worktrees.hydrate.enabled
+    Yerel bağımlılıkları kopyala | Copy local dependencies
+
+worktrees.pool
+    Önceden hazırlık | Advance preparation
+
+worktrees.pool.size
+    Hazır tutulan çalışma kopyası sayısı | Checkouts to keep ready
+
+worktrees.prepare
+    Hazırlık komutları | Setup commands
+
+worktrees.review_grace_hours
+    Biten kopyaları inceleme için sakla (saat) | Keep finished checkouts for review (hours)
+
+worktrees.root
+    Çalışma kopyalarının klasörü | Checkout folder

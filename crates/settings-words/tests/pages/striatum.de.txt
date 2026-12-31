@@ -1,0 +1,317 @@
+accounts
+    Standardeinstellungen für Konten | Default account settings
+
+accounts.floors
+    Mindestreserve je Nutzungslimit | Minimum quotas by pool
+
+accounts.floors.[].model
+    Modell, für das dieses Minimum gilt | Model covered by this minimum
+
+accounts.floors.[].pool
+    Name des Nutzungslimits | Quota pool
+
+accounts.floors.[].remaining_percent
+    Mindestreserve vom Limit (%) | Minimum remaining quota (%)
+
+accounts.floors.[].window_minutes
+    Zeitraum des Limits (Minuten) | Quota window (minutes)
+
+accounts.hold_when_reset_within
+    Max. Wartezeit bis zum Limit-Reset | Longest time to wait for a quota reset
+
+accounts.max_hold
+    Maximale Wartezeit auf ein Konto | Maximum wait for an account
+
+accounts.order
+    Bevorzugte Reihenfolge der Konten | Preferred account order
+
+accounts.ordered
+    Zuerst Haupt- oder Ersatzkonten | Main or fallback accounts first
+    - Hauptkonten zuerst | Main accounts first
+    - Ersatzkonten zuerst | Fallback accounts first
+
+accounts.paid_credits
+    Bezahltes Guthaben erlauben | Allow paid credits
+
+accounts.soft_quota_remaining_percent
+    Bevorzugte Reserve vom Limit (%) | Preferred remaining quota (%)
+
+accounts.strategy
+    Kontoauswahl | Account selection
+    - Chats auf ihrem Konto lassen | Keep conversations on their account
+    - Chats lassen, neue verteilen | Keep conversations, spread new ones
+    - Jeden Lauf verteilen | Spread every run
+    - Feste Reihenfolge | Fixed order
+
+accounts.unknown_reset_retry
+    Wartezeit bei unbekannter Reset-Zeit (nicht mehr verwendet) | Retry delay when reset time is unknown (no longer used)
+
+accounts.weekly_reserve_percent
+    Wochenlimit: Reserve, nicht für neue Chats (%) | Weekly quota kept from new conversations (%)
+
+catalog
+    Aktualisierung des Modellkatalogs | Model catalog refresh
+
+catalog.poll_ms
+    Aktualisierungsintervall (ms) | Refresh interval (milliseconds)
+
+concurrency
+    Limits für gleichzeitige Anfragen | Concurrent request limits
+
+concurrency.accounts
+    Limits je Konto | Limits by account
+
+concurrency.enforcement_enabled
+    Anfragelimits durchsetzen | Enforce request limits
+
+concurrency.models
+    Limits je Modell | Limits by model
+
+concurrency.plans
+    Limits je Tarif | Limits by plan
+
+concurrency.providers
+    Limits je Anbieter | Limits by provider
+
+consecutive_terminal_failure_threshold
+    Fehler, bis eine Route gemieden wird | Failures before a route is avoided
+
+consumer_priorities
+    Wer bei Modellanfragen Vorrang hat | Consumer priorities
+
+consumers
+    Wer Modelle anfragt | Consumers
+
+delegated_providers
+    Anbieter für delegierte Arbeit | Providers for delegated work
+
+demand_exponent
+    Wie schnell das Denkziel steigt | How quickly the reasoning target rises
+
+head_agents
+    Agenten mit Zugriff auf die Nutzungsreserve | Agents allowed to use reserved quota
+
+min_best_effort_adequacy
+    Mindesteignung eines Ersatzmodells | Minimum fit for a fallback model
+
+model_limits
+    Token-Limits der Modelle | Model token limits
+
+model_limits.alfonsos
+    Eigene Limits je Alfonso | Alfonso overrides
+
+models
+    Eigene Einstellungen je Modell | Model overrides
+
+overqualification
+    Fiktiver Aufschlag für stärkere Modelle | Penalty for using stronger models
+
+overqualification.base
+    Anfangsaufschlag | Starting penalty
+
+overqualification.doubling
+    Zusatzpunkte, die den Aufschlag verdoppeln | Extra reasoning score to double the penalty
+
+overqualification.mode
+    Art des Aufschlags | Penalty method
+
+overqualification.threshold
+    Zusatzpunkte ohne Aufschlag | Extra reasoning score allowed without penalty
+
+paid_keys
+    Wann Schlüssel mit Kosten pro Nutzung dran sind | When to use pay-per-use keys
+
+panels
+    Modellauswahl für Gruppen | Model selection for panels
+
+panels.audit
+    Modellgruppe für Audits | Audit panel
+
+panels.audit.by
+    Rangfolge der führenden Modelle | Ranking for leading models
+
+panels.audit.extra
+    Anzahl zusätzlicher Modelle | Number of additional models
+
+panels.audit.extra_by
+    Auswahl zusätzlicher Modelle | Selection of additional models
+
+panels.audit.floor
+    Mindestqualität je Modell | Minimum panel quality score
+
+panels.audit.top_k
+    Anzahl führender Modelle | Number of leading models
+
+panels.design_review
+    Modellgruppe für Designprüfungen | Design review panel
+
+panels.design_review.by
+    Rangfolge der führenden Modelle | Ranking for leading models
+
+panels.design_review.extra
+    Anzahl zusätzlicher Modelle | Number of additional models
+
+panels.design_review.extra_by
+    Auswahl zusätzlicher Modelle | Selection of additional models
+
+panels.design_review.floor
+    Mindestqualität je Modell | Minimum panel quality score
+
+panels.design_review.top_k
+    Anzahl führender Modelle | Number of leading models
+
+panels.diagnose
+    Modellgruppe für Diagnosen | Diagnosis panel
+
+panels.diagnose.by
+    Rangfolge der führenden Modelle | Ranking for leading models
+
+panels.diagnose.extra
+    Anzahl zusätzlicher Modelle | Number of additional models
+
+panels.diagnose.extra_by
+    Auswahl zusätzlicher Modelle | Selection of additional models
+
+panels.diagnose.floor
+    Mindestqualität je Modell | Minimum panel quality score
+
+panels.diagnose.top_k
+    Anzahl führender Modelle | Number of leading models
+
+panels.evaluate
+    Modellgruppe für Bewertungen | Evaluation panel
+
+panels.evaluate.by
+    Rangfolge der führenden Modelle | Ranking for leading models
+
+panels.evaluate.extra
+    Anzahl zusätzlicher Modelle | Number of additional models
+
+panels.evaluate.extra_by
+    Auswahl zusätzlicher Modelle | Selection of additional models
+
+panels.evaluate.floor
+    Mindestqualität je Modell | Minimum panel quality score
+
+panels.evaluate.top_k
+    Anzahl führender Modelle | Number of leading models
+
+panels.explain
+    Modellgruppe für Erklärungen | Explanation panel
+
+panels.explain.by
+    Rangfolge der führenden Modelle | Ranking for leading models
+
+panels.explain.extra
+    Anzahl zusätzlicher Modelle | Number of additional models
+
+panels.explain.extra_by
+    Auswahl zusätzlicher Modelle | Selection of additional models
+
+panels.explain.floor
+    Mindestqualität je Modell | Minimum panel quality score
+
+panels.explain.top_k
+    Anzahl führender Modelle | Number of leading models
+
+panels.lab
+    Modellgruppe fürs Labor | Lab panel
+
+panels.lab.by
+    Rangfolge der führenden Modelle | Ranking for leading models
+
+panels.lab.extra
+    Anzahl zusätzlicher Modelle | Number of additional models
+
+panels.lab.extra_by
+    Auswahl zusätzlicher Modelle | Selection of additional models
+
+panels.lab.floor
+    Mindestqualität je Modell | Minimum panel quality score
+
+panels.lab.top_k
+    Anzahl führender Modelle | Number of leading models
+
+panels.spec
+    Modellgruppe für Spezifikationen | Specification panel
+
+panels.spec.by
+    Rangfolge der führenden Modelle | Ranking for leading models
+
+panels.spec.extra
+    Anzahl zusätzlicher Modelle | Number of additional models
+
+panels.spec.extra_by
+    Auswahl zusätzlicher Modelle | Selection of additional models
+
+panels.spec.floor
+    Mindestqualität je Modell | Minimum panel quality score
+
+panels.spec.top_k
+    Anzahl führender Modelle | Number of leading models
+
+personal_models
+    Persönliche Modellreihenfolgen | Personal model orders
+
+pin_origin_callers
+    Wer eine Wahl als deine kennzeichnen darf | Callers allowed to mark user choices
+
+providers
+    Anbieter | Providers
+
+purchased_credit_for
+    Aufgaben für gekauftes API-Guthaben | Tasks allowed to spend bought API credit
+
+quality_at_100
+    Qualitätswert für Schwierigkeit 100 | Quality score for difficulty 100
+
+quota_model_pools
+    Zusätzliche Nutzungslimits für Modelle | Additional model quota pools
+
+quota_model_pools.[].model_prefix
+    Präfix des Modellnamens | Model name prefix
+
+quota_model_pools.[].pool
+    Zusätzliches Nutzungslimit | Additional quota pool
+
+retention
+    Aufbewahrung des Routing-Verlaufs | Routing history retention
+
+retention.account_observation_days
+    Berichte der Runner (Tage) | Runner reports (days)
+
+retention.account_selection_days
+    Kontoauswahlen (Tage) | Account selections (days)
+
+retention.model_route_decisions_days
+    Übersichten der Routing-Entscheidungen (Tage) | Routing decision summaries (days)
+
+retention.model_route_decisions_full_detail_days
+    Alle Details der Routing-Entscheidungen (Tage) | Full routing decision details (days)
+
+retention.model_route_decisions_full_detail_sample_one_in
+    Langzeit-Stichprobe der Details (eine von N) | Long-term detail sampling (one in N)
+
+retention.model_route_usage_days
+    Nutzungsdaten der Anfragen (Tage) | Request usage records (days)
+
+runners
+    Runner, die das Routing nutzen darf | Runners routing may use
+
+runners.[].harness
+    Agentenprogramm | Harness
+
+runners.[].module
+    Runner-Modul | Runner module
+
+runners.[].routes
+    Erlaubte Routen | Allowed routes
+
+runners.[].tool_capabilities
+    Verfügbare Werkzeugfunktionen | Available tool capabilities
+
+runners.[].via_vault
+    Zugangsdaten eines Kontos verlangen | Require an account credential
+
+subscription_multipliers
+    Teiler für Abo-Kosten | Subscription cost divisors

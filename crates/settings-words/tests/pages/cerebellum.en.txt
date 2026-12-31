@@ -1,0 +1,88 @@
+approvals
+    Approvals
+
+approvals.device_check
+    Verify it's you for approvals
+
+approvals.website_access
+    Website access per approval
+    - Full site access
+    - Ask by level
+    balanced, open: One approval gives Full site access on named sites
+    careful, locked: Approve Browse, Edit or Full site access as needed
+
+browser
+    Fonso browser
+
+browser.browser_exit_observation_deadline_ms
+    Browser exit check time limit
+
+browser.browser_idle_timeout_minutes
+    Close an unused browser after
+
+browser.browser_idle_timeout_ms
+    Close an unused browser after (milliseconds)
+
+browser.executable_path
+    Browser program
+
+browser.expected_identity
+    Expected browser identity
+
+browser.launch_handshake_deadline_ms
+    Browser start time limit
+
+browser.mode
+    Fonso browser
+    - Automatic
+    - Off
+
+browser.navigation_settle_deadline_ms
+    Page load time limit
+
+browser.termination_grace_period_ms
+    Browser close time limit
+
+browser.website_approval
+    Website approval
+    balanced, careful, locked: Each new website asks you
+    open: All public websites up to Edit; Full site access only on named sites
+
+computer_use
+    Desktop control
+
+computer_use.agent_cursor
+    Show the Fonso's cursor
+
+computer_use.app_approval
+    App approval
+    balanced, careful, locked: Each new app asks you
+    open: Signed apps don't ask
+
+computer_use.app_use
+    How apps are used
+
+computer_use.permission_notices
+    Tell you when your Mac asks for a permission
+
+computer_use.takeover_approval
+    Takeover approval
+    balanced, careful, open: One approval allows use of your mouse in an app for 30 minutes
+    locked: Each use of your mouse asks you
+
+health
+    Health checks
+
+health.dispatch_heartbeat_stale_ms
+    Report a stuck action after
+
+health.queue_age_stale_ms
+    Report a waiting action after
+
+user_browser
+    Your Chrome tabs
+
+user_browser.website_approval
+    Website approval in your Chrome tabs
+    balanced, careful, locked: Each new website in your Chrome asks you
+    open: Your Chrome: all public websites up to Edit; Full only on named sites

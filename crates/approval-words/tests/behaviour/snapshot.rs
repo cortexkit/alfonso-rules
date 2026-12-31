@@ -163,6 +163,9 @@ pub(super) fn write_in(source: &Page, shown: &Shown, language: Option<Language>)
     if let Some(read) = &shown.to_read {
         out.say("Read first", &read.label);
         out.maybe("Reading", &read.status);
+        for note in &read.notes {
+            out.say("About the text", note);
+        }
     }
     if let (Some(programs), Some(data)) = (&shown.programs, &source.programs) {
         out.say("Programs section", &programs.title);
@@ -685,9 +688,16 @@ impl View<'_> {
                         .collect::<String>()
                 };
                 self.raw("Module", &line(&raw.module));
-                self.raw("Setting", &line(&raw.title));
-                self.raw("From", &line(&raw.from));
-                self.raw("To", &line(&raw.to));
+                for (label, own, raw) in [
+                    ("Setting", &one.title, &raw.title),
+                    ("From", &one.from, &raw.from),
+                    ("To", &one.to, &raw.to),
+                ] {
+                    match own {
+                        Some(own) => self.say(label, own),
+                        None => self.raw(label, &line(raw)),
+                    }
+                }
             }
             if let Some((before, after)) = &one.values {
                 self.value("Old exact", before);

@@ -2163,6 +2163,11 @@ list/not_deleted
     Silinmedi: ‹reason›
 
 
+list/notice_sent
+    Sent a notice
+    Bir duyuru gönderdi
+
+
 list/older_need_update
     Older messages need a newer version of CortexKit. Update it on this computer to read them.
     Eski mesajları okumak için CortexKit yazılımının daha yeni bir sürümü gerekiyor. Yazılımı bu bilgisayarda güncelleyin.
@@ -3250,6 +3255,11 @@ steps/board_changes
     5 değişiklik
 
 
+steps/board_now
+    Working on the board
+    Panoda çalışıyor
+
+
 steps/board_read_did
     Read the board 3 times
     Panoyu 3 kez okudu
@@ -3754,6 +3764,11 @@ steps/note_write_title
     Not yazma
 
 
+steps/notes_now
+    Working with notes
+    Notlarla ilgileniyor
+
+
 steps/notice_send_did
     Sent 3 notices
     3 duyuru gönderdi
@@ -3825,6 +3840,11 @@ steps/panel_list_now
 steps/panel_list_title
     List consults
     Danışmaları listeleme
+
+
+steps/panel_now
+    Working with a panel
+    Danışma kurulunu kullanıyor
 
 
 steps/panel_pause_now
@@ -4131,6 +4151,11 @@ steps/research_title
     Araştırma
 
 
+steps/review_now
+    Working on a review
+    İncelemeyle ilgileniyor
+
+
 steps/room_close_now
     Closing a room
     Odayı kapatıyor
@@ -4274,6 +4299,11 @@ steps/rooms_manage_did
     Odaları yönetti
 
 
+steps/rooms_now
+    Working with rooms
+    Odalarda işlem yapıyor
+
+
 steps/run_command_now
     Running a command
     Komut çalıştırıyor
@@ -4402,6 +4432,96 @@ steps/unknown_tool_now
 steps/unseen_tool_now
     Using ‹tool›
     ‹tool› aracını kullanıyor
+
+
+steps/unwritten_automation
+    Automation…
+    Otomasyon…
+
+
+steps/unwritten_board
+    Board…
+    Pano…
+
+
+steps/unwritten_browser
+    Browser…
+    Tarayıcı…
+
+
+steps/unwritten_command
+    Command…
+    Komut…
+
+
+steps/unwritten_computer
+    Computer…
+    Bilgisayar…
+
+
+steps/unwritten_file
+    File…
+    Dosya…
+
+
+steps/unwritten_file_change
+    File change…
+    Dosya değişikliği…
+
+
+steps/unwritten_memory
+    Memory…
+    Bellek…
+
+
+steps/unwritten_messages
+    Messages…
+    Mesajlar…
+
+
+steps/unwritten_note
+    Note…
+    Not…
+
+
+steps/unwritten_panel
+    Panel…
+    Danışma kurulu…
+
+
+steps/unwritten_program
+    Program…
+    Program…
+
+
+steps/unwritten_question
+    Question…
+    Soru…
+
+
+steps/unwritten_research
+    Research…
+    Araştırma…
+
+
+steps/unwritten_review
+    Review…
+    İnceleme…
+
+
+steps/unwritten_room
+    Room…
+    Oda…
+
+
+steps/unwritten_search
+    Search…
+    Arama…
+
+
+steps/unwritten_worker
+    Worker…
+    Yardımcı ajan…
 
 
 steps/use_browser_did

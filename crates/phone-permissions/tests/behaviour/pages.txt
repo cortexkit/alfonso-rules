@@ -1,3 +1,10 @@
+== ability-changes-v1/permissions.json
+-- /0
+Fonso("settings-agent") None: 1
+  * Edit events | The calendar “A calendar” (An account)
+    Revoke by cerebellum
+    on studio:  Allowed
+
 == causes-cingulate-v1/database_damaged.json
 
 == causes-cingulate-v1/module-list-unread.json

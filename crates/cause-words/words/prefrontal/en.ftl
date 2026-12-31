@@ -1249,6 +1249,9 @@ switch_turn_waits_for_sign_in = This Fonso is in the middle of an answer that wa
 switch_turn_waits_for_spending = This Fonso is in the middle of an answer that waits for you to decide about a spending limit.
     .help = Decide, or stop that answer. Then try again.
 
+# The person answered the card about a task’s next cost with “Don’t allow”. The task ended. Nothing asks again by itself.
+task_cost_declined = You didn’t allow what its next step costs, so it stopped.
+
 # A running task has already switched models. No payment decision is needed.
 task_goes_on_without_extra_cost = Goes on with a model that costs nothing extra, because a spending limit was reached. You don’t have to do anything.
 

@@ -1,0 +1,16 @@
+login_sharing
+    Anmeldungen mit gekoppelten Computern teilen | Share logins with paired computers
+
+media_keys_for_new_keys
+    Neue Schlüssel für Sprache und Medien | Voice and media keys
+    balanced, careful, open: Neue Anbieterschlüssel können für Sprache und Medien bezahlen | New provider keys can pay for voice and media
+    locked: Bevor ein neuer Anbieterschlüssel für Sprache und Medien genutzt wird, wirst du gefragt | Each new provider key asks before it pays for voice and media
+
+secrets_sync
+    Schlüssel und Geheimnisse zwischen Computern synchronisieren | Sync saved keys and secrets between your computers
+
+terminal_widening
+    Genehmigung, wenn ck auth Zugriff erweitert | Approval for ck auth changes that widen access
+    balanced, open: Zugriffsänderungen durch ck auth gelten sofort | Access changes from ck auth apply at once
+    careful: Zugriffsänderungen durch ck auth warten, bis du bestätigst, dass du es bist | Access changes from ck auth wait until you verify it's you
+    locked: Zugriffsänderungen durch ck auth werden abgelehnt; nur die Alfonso-App kann sie vornehmen | Access changes from ck auth are refused; only the Alfonso app can make them

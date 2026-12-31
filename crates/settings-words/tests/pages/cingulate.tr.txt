@@ -1,0 +1,6 @@
+card_check
+    Onaylar için kimlik doğrulaması | Verify it's you for approvals
+    - Dokunarak onayla | Tap to approve
+    - Kimliğimi doğrulayıp onayla | Verify it's you to approve
+    balanced, open: Gündelik onaylar için bir dokunuş gerekir | Everyday approvals need a tap
+    careful, locked: Gündelik onaylar için siz olduğunuzu doğrulamanız gerekir | Everyday approvals need you to verify it's you

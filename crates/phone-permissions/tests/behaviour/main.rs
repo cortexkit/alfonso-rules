@@ -1,6 +1,7 @@
 //! What the page of permissions shows, seen from outside: the bytes of answers go in, and rows come out.
 
 mod broken;
+mod change_rules;
 mod confirming;
 mod costs;
 mod disk;

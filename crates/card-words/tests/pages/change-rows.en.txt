@@ -1,0 +1,106 @@
+Edit events
+    The calendar “A calendar” (An account)
+
+Mark reminders as done
+    The list “Example” (iCloud)
+
+Mark reminders as not done
+    The list “Untitled” (iCloud)
+
+Create reminders
+    The list “Example”
+
+Edit reminders
+    The list “Untitled”
+
+Create events
+    The calendar “Example” (iCloud)
+
+Edit events
+    The calendar “Untitled” (iCloud)
+
+Create contacts
+    The contacts in “Example”
+
+Edit contacts
+    The contacts in “Untitled”
+
+Create notes
+    The folder “Example” (iCloud)
+
+Add text to notes
+    The folder “Untitled” (iCloud)
+
+Replace text in notes
+    The folder “Example”
+
+Delete reminders
+    The list “Untitled”
+
+Delete events
+    The calendar “Example” (iCloud)
+
+Delete contacts
+    The contacts in “Untitled” (iCloud)
+
+Sample: All chats
+
+Sample: 1 app
+
+Sample: 3 apps
+
+Sample: 1 app and 2 calendars
+
+Sample: 1 calendar
+
+Sample: 3 calendars
+
+Sample: 1 calendar and 2 chats
+
+Sample: 1 chat
+
+Sample: 3 chats
+
+Sample: 1 chat and 2 commands
+
+Sample: 1 command
+
+Sample: 3 commands
+
+Sample: 1 command and 2 contact groups
+
+Sample: 1 contact group
+
+Sample: 3 contact groups
+
+Sample: 1 contact group and 2 mail commands
+
+Sample: 1 mail command
+
+Sample: 3 mail commands
+
+Sample: 1 mail command and 2 mailboxes
+
+Sample: 1 mailbox
+
+Sample: 3 mailboxes
+
+Sample: 1 mailbox and 2 note folders
+
+Sample: 1 note folder
+
+Sample: 3 note folders
+
+Sample: 1 note folder and 2 reminder lists
+
+Sample: 1 reminder list
+
+Sample: 3 reminder lists
+
+Sample: 1 reminder list and 2 sites
+
+Sample: 1 site
+
+Sample: 3 sites
+
+Sample: 1 site and 2 apps

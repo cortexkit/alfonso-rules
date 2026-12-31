@@ -20,6 +20,8 @@ use serde_json::json;
 pub(super) struct Came {
     pub wake: Option<WakeRecord>,
     record: Option<NoticeRecord>,
+    /// Its sender promises a record for each notice, and this one's isn't here: still on its way or, after a while, never to come.
+    is_without_its_record: bool,
     marks: Marks,
     /// The module that sent it. Empty when nothing says so.
     module: String,
@@ -77,10 +79,15 @@ impl One<'_> {
             let at = Location::Message(self.message());
             !has_mail && card_belongs_to_row(at, &module, wake.as_ref(), record)
         });
+        // Several things in one delivery have a row each, with or without a record.
+        let is_alone = wake.as_ref().is_none_or(|wake| wake.items.len() <= 1);
+        let is_without_its_record =
+            record.is_none() && !has_mail && is_alone && read("awaitsRecord").is_boolean();
         let words = unwrapped(self.word("text"));
         Came {
             wake,
             record,
+            is_without_its_record,
             marks,
             module,
             delivered_as: delivered_as.unwrap_or_default(),
@@ -105,6 +112,10 @@ impl One<'_> {
         let came = self.came();
         if let Some(record) = &came.record {
             let row = self.recorded(record, &came);
+            return self.together(self.key.clone(), vec![row], &came);
+        }
+        if came.is_without_its_record {
+            let row = self.unrecorded(&came);
             return self.together(self.key.clone(), vec![row], &came);
         }
         if let Some(wake) = came.wake.as_ref().filter(|wake| !wake.items.is_empty()) {
@@ -377,6 +388,25 @@ impl One<'_> {
             }
             WakeRefs::Mail(_) | WakeRefs::Unknown { .. } => {}
         }
+        row
+    }
+
+    /// A module's notice before its record is here. It stands where the record's card will stand, under the same id and with as many lines, so
+    /// that nothing in the chat moves when the record comes. If none comes, it stays like this.
+    fn unrecorded(&self, came: &Came) -> Arrival {
+        let name = sender(&came.module, self.setting.language);
+        let words = came
+            .words
+            .clone()
+            .map(|words| Body::Text(Words::whole(words)));
+        let mut row = self.row(
+            format!("{}:0", self.key),
+            Party::Mark(Mark::Notice, None),
+            words,
+        );
+        Arc::make_mut(&mut row.reading).title = Some(name.clone());
+        row.subject = Some(name);
+        row.text = text(&list::notice_sent(self.setting.language));
         row
     }
 

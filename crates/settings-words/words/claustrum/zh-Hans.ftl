@@ -1,0 +1,9 @@
+login_sharing = 与已配对的电脑共享登录
+media_keys_for_new_keys = 语音和媒体使用的新密钥
+media_keys_for_new_keys---safety-balanced = 新的提供商密钥可以为语音和媒体付费
+media_keys_for_new_keys---safety-locked = 使用新的提供商密钥为语音和媒体付费前会先征求你的同意
+secrets_sync = 在你的电脑之间同步密钥和机密信息
+terminal_widening = ck auth 扩大访问权限时需要批准
+terminal_widening---safety-balanced = ck auth 对访问权限的更改立即生效
+terminal_widening---safety-careful = ck auth 对访问权限的更改会等到你验证身份后才生效
+terminal_widening---safety-locked = ck auth 对访问权限的更改会被拒绝；只有 Alfonso 应用可以进行这些更改

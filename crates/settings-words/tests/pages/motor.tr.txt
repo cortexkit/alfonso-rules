@@ -1,0 +1,26 @@
+admit_direct_exec
+    Yerel programların doğrudan başlattığı işler | Direct runs from local programs
+
+allow_named_ignored_files
+    Adı verilen, Git’in yok saydığı dosyalar | Named Git-ignored files
+
+cancel_other_checkout_requires_force
+    İptalden önce çalışma kopyasını denetle | Check the checkout before cancelling a job
+
+direct_exec_max_timeout_secs
+    Doğrudan işler için süre sınırı (saniye) | Longest direct-run timeout (seconds)
+
+linux_jobs_online_by_default
+    Linux işleri varsayılan olarak çevrimiçi | Linux jobs online by default
+    balanced, open: Linux derleme işleri internete erişebilir | Linux build jobs can reach the internet
+    careful, locked: Linux derleme işleri internete yalnızca istediklerinde erişir | Linux build jobs reach the internet only when they ask
+
+memory_sizes
+    İşlerin bellek boyutları | Job memory sizes
+
+network_routing
+    Linux işleri için internet erişimi | Internet access for Linux jobs
+    balanced, careful, locked, open: Linux derleme işleri internet erişimi isteyebilir | Linux build jobs may ask for internet access
+
+worktree_roots
+    Görev kopyalarının klasörleri | Task worktree folders

@@ -1,0 +1,484 @@
+caveman_text_compression
+    Metin sıkıştırması | Text compression
+
+caveman_text_compression.enabled
+    Metin sıkıştırmasını aç | Enable text compression
+
+caveman_text_compression.min_chars
+    En az metin uzunluğu | Minimum text length
+
+clock_note
+    Saat notu aralığı | Clock note interval
+
+commit_cluster_trigger
+    Commit gruplarından sonra özet | Summaries after commit clusters
+
+commit_cluster_trigger.enabled
+    Commit grubu özetlerini aç | Enable commit cluster summaries
+
+commit_cluster_trigger.min_clusters
+    En az commit grubu | Minimum commit clusters
+
+dreamer
+    Arka plan bakımı | Background maintenance
+
+dreamer.enabled
+    Arka plan bakımını aç | Enable background maintenance
+
+dreamer.maintenance_default
+    Projeler için gece bakımı | Nightly maintenance for projects
+    - Sohbeti olan her proje | Every project with chats
+    - Yalnızca bakımın açık olduğu projeler | Only projects switched on
+
+dreamer.max_tokens
+    Bakım için token bütçesi | Maintenance token budget
+
+dreamer.project_settings
+    Proje ayarları | Project settings
+
+dreamer.tasks
+    Bakım görevlerinin zamanlaması | Maintenance task schedules
+
+dreamer.tasks.classify-memories
+    Bellek kayıtlarının sınıflandırılması | Memory classification
+
+dreamer.tasks.classify-memories.schedule
+    Bellek sınıflandırmasının zamanlaması | Memory classification schedule
+
+dreamer.tasks.compress-cues
+    Bellek ipuçlarının sıkıştırılması | Memory cue compression
+
+dreamer.tasks.compress-cues.schedule
+    Bellek ipucu sıkıştırmasının zamanlaması | Memory cue compression schedule
+
+dreamer.tasks.curate
+    Bellek kayıtlarının ayıklanması | Memory curation
+
+dreamer.tasks.curate.schedule
+    Bellek ayıklamasının zamanlaması | Memory curation schedule
+
+dreamer.tasks.curate-workspace
+    Çalışma alanı belleğinin ayıklanması | Workspace memory curation
+
+dreamer.tasks.curate-workspace.schedule
+    Çalışma alanı belleği ayıklamasının zamanlaması | Workspace memory curation schedule
+
+dreamer.tasks.keeper
+    Bellek denetçisi | Memory keeper
+
+dreamer.tasks.keeper.apply
+    Bellek denetçisi değişiklikleri nasıl uygulasın? | Memory keeper applies changes
+    - Her değişikliği öner | Propose every change
+    - Çok eminse uygula (90 ve üstü), kalanını öner | Apply when very sure (90 or above), propose the rest
+
+dreamer.tasks.keeper.projects
+    Bellek denetçisinin projeleri | Memory keeper projects
+
+dreamer.tasks.keeper.schedule
+    Bellek denetçisinin zamanlaması | Memory keeper schedule
+
+dreamer.tasks.lift-workspace
+    Kayıtların çalışma alanı belleğine alınması | Workspace memory promotion
+
+dreamer.tasks.lift-workspace.schedule
+    Çalışma alanı belleğine almanın zamanlaması | Workspace memory promotion schedule
+
+dreamer.tasks.maintain-docs
+    Belgelerin bakımı | Documentation maintenance
+
+dreamer.tasks.maintain-docs.schedule
+    Belge bakımının zamanlaması | Documentation maintenance schedule
+
+dreamer.tasks.reflect-events
+    Yinelenen hataların incelenmesi | Recurring mistake review
+
+dreamer.tasks.reflect-events.schedule
+    Hata incelemesinin zamanlaması | Recurring mistake review schedule
+
+dreamer.tasks.refresh-primers
+    Sık sorulanların güncellenmesi | Primer refresh
+
+dreamer.tasks.refresh-primers.schedule
+    Sık sorulanları güncelleme zamanı | Primer refresh schedule
+
+dreamer.tasks.review-user-memories
+    Kullanıcı belleğinin incelenmesi | User memory review
+
+dreamer.tasks.review-user-memories.schedule
+    Kullanıcı belleği incelemesinin zamanlaması | User memory review schedule
+
+embedding
+    Embedding | Embeddings
+
+embedding.api_key
+    Embedding API anahtarı | Embedding API key
+
+embedding.dimensions
+    Embedding boyutu | Embedding dimensions
+
+embedding.document_prefix
+    Belge ön eki | Document prefix
+
+embedding.endpoint
+    Embedding uç noktası | Embedding endpoint
+
+embedding.input_type
+    Belgelerin girdi türü | Document input type
+
+embedding.max_input_tokens
+    En fazla girdi token’ı | Maximum input tokens
+
+embedding.model
+    Embedding modeli | Embedding model
+
+embedding.module
+    Embedding bölümü | Embedding module
+
+embedding.provider
+    Embedding sağlayıcısı | Embedding provider
+    - Yerel Yapay Zekâ Motoru | Local AI Engine
+    - OpenAI uyumlu hizmet | OpenAI-compatible service
+    - Kapalı | Off
+
+embedding.query_input_type
+    Aramaların girdi türü | Query input type
+
+embedding.query_instruction
+    Arama talimatı | Query instruction
+
+embedding.truncate
+    Kısaltma yöntemi | Truncation mode
+
+execute_threshold_percentage
+    Bağlam küçültme eşiği | Execute threshold
+
+execute_threshold_tokens
+    Bağlam küçültme eşiği (token) | Execute threshold in tokens
+
+history_budget_percentage
+    Geçmiş için bütçe | History budget
+
+keep_reasoning_tokens
+    Saklanan düşünme token’ları | Kept reasoning tokens
+
+keep_subagents
+    Özetleme sohbetlerini sakla | Keep summary sessions
+
+language
+    Özet dili | Summary language
+    - İngilizce | English
+    - Arapça (العربية) | Arabic (العربية)
+    - Bengalce (বাংলা) | Bangla (বাংলা)
+    - Çince (中文) | Chinese (中文)
+    - Çekçe (Čeština) | Czech (Čeština)
+    - Danca (dansk) | Danish (dansk)
+    - Felemenkçe (Nederlands) | Dutch (Nederlands)
+    - Fince (suomi) | Finnish (suomi)
+    - Fransızca (français) | French (français)
+    - Almanca (Deutsch) | German (Deutsch)
+    - Yunanca (Ελληνικά) | Greek (Ελληνικά)
+    - İbranice (עברית) | Hebrew (עברית)
+    - Hintçe (हिन्दी) | Hindi (हिन्दी)
+    - Macarca (magyar) | Hungarian (magyar)
+    - Endonezce (Indonesia) | Indonesian (Indonesia)
+    - İtalyanca (Italiano) | Italian (Italiano)
+    - Japonca (日本語) | Japanese (日本語)
+    - Korece (한국어) | Korean (한국어)
+    - Malayca (Melayu) | Malay (Melayu)
+    - Norveççe (norsk) | Norwegian (norsk)
+    - Farsça (فارسی) | Persian (فارسی)
+    - Lehçe (polski) | Polish (polski)
+    - Portekizce (Português) | Portuguese (Português)
+    - Rumence (română) | Romanian (română)
+    - Rusça (Русский) | Russian (Русский)
+    - İspanyolca (Español) | Spanish (Español)
+    - İsveççe (Svenska) | Swedish (Svenska)
+    - Tayca (ไทย) | Thai (ไทย)
+    - Türkçe | Turkish (Türkçe)
+    - Ukraynaca (Українська) | Ukrainian (Українська)
+    - Urduca (اردو) | Urdu (اردو)
+    - Vietnamca (Tiếng Việt) | Vietnamese (Tiếng Việt)
+    - Abhazca | Abkhazian
+    - Afar
+    - Afrikaanca | Afrikaans
+    - Akan
+    - Arnavutça (shqip) | Albanian (shqip)
+    - Amharca (አማርኛ) | Amharic (አማርኛ)
+    - Aragonca | Aragonese
+    - Ermenice (հայերեն) | Armenian (հայերեն)
+    - Assamca (অসমীয়া) | Assamese (অসমীয়া)
+    - Avar dili | Avaric
+    - Avestçe | Avestan
+    - Aymara
+    - Azerbaycan dili (azərbaycan) | Azerbaijani (azərbaycan)
+    - Bambara (bamanakan)
+    - Başkırtça (башҡорт) | Bashkir (башҡорт)
+    - Baskça (euskara) | Basque (euskara)
+    - Belarusça (беларуская) | Belarusian (беларуская)
+    - Bhojpuri dili | Bhojpuri
+    - Bislama
+    - Boşnakça (bosanski) | Bosnian (bosanski)
+    - Bretonca (brezhoneg) | Breton (brezhoneg)
+    - Bulgarca (български) | Bulgarian (български)
+    - Birman dili (မြန်မာ) | Burmese (မြန်မာ)
+    - Katalanca (català) | Catalan (català)
+    - Çamorro dili | Chamorro
+    - Çeçence (нохчийн) | Chechen (нохчийн)
+    - Kilise Slavcası | Church Slavic
+    - Çuvaşça (чӑваш чӗлхи) | Chuvash (чӑваш чӗлхи)
+    - Kernevekçe (kernewek) | Cornish (kernewek)
+    - Korsikaca | Corsican
+    - Krice | Cree
+    - Hırvatça (Hrvatski) | Croatian (Hrvatski)
+    - Divehi dili | Divehi
+    - Dzongkha (རྫོང་ཁ)
+    - Esperanto
+    - Estonca (eesti) | Estonian (eesti)
+    - Ewe (eʋegbe)
+    - Faroe dili (føroyskt) | Faroese (føroyskt)
+    - Fiji dili | Fijian
+    - Fula dili (Pulaar) | Fula (Pulaar)
+    - Galiçyaca (galego) | Galician (galego)
+    - Ganda (Luganda)
+    - Gürcüce (ქართული) | Georgian (ქართული)
+    - Guarani dili | Guarani
+    - Güceratça (ગુજરાતી) | Gujarati (ગુજરાતી)
+    - Haiti Kreyolu | Haitian Creole
+    - Hausa dili | Hausa
+    - İbranice (עברית), eski kod iw | Hebrew (עברית), old code iw
+    - Herero dili | Herero
+    - Hiri Motu
+    - İzlandaca (íslenska) | Icelandic (íslenska)
+    - Ido
+    - İbo dili | Igbo
+    - Endonezce (Indonesia), eski kod in | Indonesian (Indonesia), old code in
+    - İnterlingua (interlingua) | Interlingua (interlingua)
+    - Interlingue
+    - İnuktitut dili | Inuktitut
+    - İnyupikçe | Inupiaq
+    - İrlandaca (Gaeilge) | Irish (Gaeilge)
+    - Cava dili (Jawa) | Javanese (Jawa)
+    - Cava dili (Jawa), eski kod jw | Javanese (Jawa), old code jw
+    - Grönland dili (kalaallisut) | Kalaallisut (kalaallisut)
+    - Kannada dili (ಕನ್ನಡ) | Kannada (ಕನ್ನಡ)
+    - Kanuri dili | Kanuri
+    - Keşmir dili (کٲشُر) | Kashmiri (کٲشُر)
+    - Kazakça (қазақ тілі) | Kazakh (қазақ тілі)
+    - Khmer dili (ខ្មែរ) | Khmer (ខ្មែរ)
+    - Kikuyu (Gikuyu)
+    - Kinyarwanda (Ikinyarwanda)
+    - Komi
+    - Kongo dili | Kongo
+    - Kuanyama
+    - Kürtçe (kurdî (kurmancî)) | Kurdish (kurdî (kurmancî))
+    - Kırgızca (кыргызча) | Kyrgyz (кыргызча)
+    - Laoca (ລາວ) | Lao (ລາວ)
+    - Latince | Latin
+    - Letonca (latviešu) | Latvian (latviešu)
+    - Limburgca | Limburgish
+    - Lingala (lingála)
+    - Litvanca (lietuvių) | Lithuanian (lietuvių)
+    - Luba-Katanga (Tshiluba)
+    - Lüksemburgca (Lëtzebuergesch) | Luxembourgish (Lëtzebuergesch)
+    - Makedonca (македонски) | Macedonian (македонски)
+    - Malgaşça | Malagasy
+    - Malayalam dili (മലയാളം) | Malayalam (മലയാളം)
+    - Maltaca (Malti) | Maltese (Malti)
+    - Man dili (Gaelg) | Manx (Gaelg)
+    - Marathi dili (मराठी) | Marathi (मराठी)
+    - Marshall Adaları dili | Marshallese
+    - Moğolca (монгол) | Mongolian (монгол)
+    - Maori dili | Māori
+    - Nauru dili | Nauru
+    - Navaho dili | Navajo
+    - Ndonga
+    - Nepalce (नेपाली) | Nepali (नेपाली)
+    - Kuzey Ndebele (isiNdebele) | North Ndebele (isiNdebele)
+    - Kuzey Laponcası (davvisámegiella) | Northern Sami (davvisámegiella)
+    - Norveççe Bokmål (norsk bokmål) | Norwegian Bokmål (norsk bokmål)
+    - Norveççe Nynorsk (norsk nynorsk) | Norwegian Nynorsk (norsk nynorsk)
+    - Nyanja
+    - Oksitan dili (occitan) | Occitan (occitan)
+    - Oriya dili (ଓଡ଼ିଆ) | Odia (ଓଡ଼ିଆ)
+    - Ojibva dili | Ojibwa
+    - Oromo dili (Oromoo) | Oromo (Oromoo)
+    - Osetçe (ирон) | Ossetic (ирон)
+    - Pali
+    - Peştuca (پښتو) | Pashto (پښتو)
+    - Pencapça (ਪੰਜਾਬੀ) | Punjabi (ਪੰਜਾਬੀ)
+    - Keçuva dili (Runasimi) | Quechua (Runasimi)
+    - Rumence (română), eski kod mo | Romanian (română), old code mo
+    - Romanşça (rumantsch) | Romansh (rumantsch)
+    - Kirundi (Ikirundi) | Rundi (Ikirundi)
+    - Samoa dili | Samoan
+    - Sango (Sängö)
+    - Sanskrit (संस्कृत भाषा)
+    - Sardunya dili (sardu) | Sardinian (sardu)
+    - İskoç Gaelcesi (Gàidhlig) | Scottish Gaelic (Gàidhlig)
+    - Sırpça (српски) | Serbian (српски)
+    - Sırp-Hırvatça | Serbo-Croatian
+    - Şona dili (chiShona) | Shona (chiShona)
+    - Sichuan Yi (ꆈꌠꉙ)
+    - Sindhi dili (سنڌي) | Sindhi (سنڌي)
+    - Sinhali dili (සිංහල) | Sinhala (සිංහල)
+    - Slovakça (Slovenčina) | Slovak (Slovenčina)
+    - Slovence (slovenščina) | Slovenian (slovenščina)
+    - Somalice (Soomaali) | Somali (Soomaali)
+    - Güney Ndebele | South Ndebele
+    - Güney Sotho dili (Sesotho) | Southern Sotho (Sesotho)
+    - Sunda dili (Basa Sunda) | Sundanese (Basa Sunda)
+    - Svahili dili (Kiswahili) | Swahili (Kiswahili)
+    - Sisvati | Swati
+    - Tagalogca | Tagalog
+    - Tahiti dili | Tahitian
+    - Tacikçe (тоҷикӣ) | Tajik (тоҷикӣ)
+    - Tamilce (தமிழ்) | Tamil (தமிழ்)
+    - Tatarca (татар) | Tatar (татар)
+    - Telugu dili (తెలుగు) | Telugu (తెలుగు)
+    - Tibetçe (བོད་སྐད་) | Tibetan (བོད་སྐད་)
+    - Tigrinya dili (ትግርኛ) | Tigrinya (ትግርኛ)
+    - Tonga dili (lea fakatonga) | Tongan (lea fakatonga)
+    - Tsonga
+    - Setsvana (Setswana) | Tswana (Setswana)
+    - Türkmence (Türkmen dili) | Turkmen (Türkmen dili)
+    - Twi
+    - Uygurca (ئۇيغۇرچە) | Uyghur (ئۇيغۇرچە)
+    - Özbekçe (oʻzbek) | Uzbek (o‘zbek)
+    - Venda dili | Venda
+    - Volapük
+    - Valonca | Walloon
+    - Galce (Cymraeg) | Welsh (Cymraeg)
+    - Batı Frizcesi (Frysk) | Western Frisian (Frysk)
+    - Volofça | Wolof
+    - Xhosa dili (IsiXhosa) | Xhosa (IsiXhosa)
+    - Yidiş (ייִדיש) | Yiddish (ייִדיש)
+    - Yidiş (ייִדיש), eski kod ji | Yiddish (ייִדיש), old code ji
+    - Yorubaca (Èdè Yorùbá) | Yoruba (Èdè Yorùbá)
+    - Zhuangca (Vahcuengh) | Zhuang (Vahcuengh)
+    - Zuluca (isiZulu) | Zulu (isiZulu)
+    - İngilizce, istemde belirtilir | English, stated in the prompt
+
+memory
+    Bellek | Memory
+
+memory.auto_promote
+    Özetlerden belleğe kaydet | Save memories from summaries
+
+memory.auto_search
+    Otomatik bellek araması | Automatic memory search
+
+memory.auto_search.enabled
+    Otomatik aramayı aç | Enable automatic search
+
+memory.auto_search.min_prompt_chars
+    En az mesaj uzunluğu | Minimum prompt length
+
+memory.auto_search.score_threshold
+    Arama puanı eşiği | Search score threshold
+
+memory.enabled
+    Belleği aç | Enable memory
+
+memory.git_commit_indexing
+    Commit dizini | Commit indexing
+
+memory.git_commit_indexing.enabled
+    Commit dizinini aç | Enable commit indexing
+
+memory.git_commit_indexing.max_commits
+    Dizinde en fazla commit | Maximum indexed commits
+
+memory.git_commit_indexing.since_days
+    Dizindeki commit geçmişi | Commit indexing lookback
+
+memory.injection_budget_tokens
+    Bağlama eklenen bellek bütçesi | Memory injection budget
+
+mural
+    Bellek görseli | Memory mural
+
+mural.enabled
+    Bellek görselini kullan | Enable memory mural
+
+project_docs
+    Proje belgeleri | Project documents
+
+project_docs.enabled
+    Proje belgelerini ekle | Include project documents
+
+prompt_surface
+    Hazır istemler | Prompt presets
+
+prompt_surface.default
+    Varsayılan hazır istem | Default prompt preset
+
+prompt_surface.guidance_override_path
+    Yönergenin yerine geçen dosya | Guidance override file
+
+prompt_surface.guidance_override_text
+    Yönergenin yerine geçen metin | Guidance override text
+
+prompt_surface.models
+    Modele göre hazır istem | Model prompt presets
+
+prompt_surface.tool_descriptions
+    Özel araç açıklamaları | Tool description overrides
+
+prompt_surface.tool_descriptions.ctx_expand
+    ctx_expand açıklaması | ctx_expand description
+
+prompt_surface.tool_descriptions.ctx_keep
+    ctx_keep açıklaması | ctx_keep description
+
+prompt_surface.tool_descriptions.ctx_memory
+    ctx_memory açıklaması | ctx_memory description
+
+prompt_surface.tool_descriptions.ctx_note
+    ctx_note açıklaması | ctx_note description
+
+prompt_surface.tool_descriptions.ctx_reduce
+    ctx_reduce açıklaması | ctx_reduce description
+
+prompt_surface.tool_descriptions.ctx_search
+    ctx_search açıklaması | ctx_search description
+
+protected_tokens
+    Korunan token’lar | Protected tokens
+
+protected_tools
+    Korunan araçlar | Protected tools
+
+rerank
+    Arama sonuçlarının yeniden sıralanması | Search reranking
+
+rerank.enabled
+    Yeniden sıralamayı aç | Enable search reranking
+
+rerank.provider
+    Yeniden sıralama ayarı (eski) | Reranking (older setting)
+
+rerank.timeout_ms
+    Yeniden sıralama için süre sınırı | Reranking timeout
+
+rerank.top_n
+    Yeniden sıralanacak aday sayısı | Reranking candidate count
+
+rerank_backend
+    Yeniden sıralama hizmeti | Reranker backend
+
+rerank_backend.api_key
+    Sıralama hizmetinin API anahtarı | Reranker API key
+
+rerank_backend.endpoint
+    Sıralama hizmetinin uç noktası | Reranker endpoint
+
+rerank_backend.model
+    Yeniden sıralama modeli | Reranker model
+
+rerank_backend.module
+    Yeniden sıralama bölümü | Reranker module
+
+rerank_backend.provider
+    Yeniden sıralama sağlayıcısı | Reranker provider
+    - Yerel Yapay Zekâ Motoru | Local AI Engine
+    - Uzak hizmet | Remote service

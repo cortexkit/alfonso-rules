@@ -495,6 +495,11 @@ Installing · Nothing is signed here, so the computer may ask
   [ Update, then verify it’s you ]
   [ Approve for studio · a12f, then verify it’s you ]
 
+Installing · Nothing is signed here, and the app draws a sign for the check
+  [ Install ]
+  [ Update ]
+  [ Approve for studio · a12f ]
+
 Installing · What names the device · AndroidPhone
   Not sent: this phone couldn’t write it down first. Nothing has been installed.
   This phone isn’t allowed to do this on studio · a12f.

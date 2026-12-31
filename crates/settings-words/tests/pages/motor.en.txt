@@ -1,0 +1,26 @@
+admit_direct_exec
+    Direct runs from local programs
+
+allow_named_ignored_files
+    Named Git-ignored files
+
+cancel_other_checkout_requires_force
+    Check the checkout before cancelling a job
+
+direct_exec_max_timeout_secs
+    Longest direct-run timeout (seconds)
+
+linux_jobs_online_by_default
+    Linux jobs online by default
+    balanced, open: Linux build jobs can reach the internet
+    careful, locked: Linux build jobs reach the internet only when they ask
+
+memory_sizes
+    Job memory sizes
+
+network_routing
+    Internet access for Linux jobs
+    balanced, careful, locked, open: Linux build jobs may ask for internet access
+
+worktree_roots
+    Task worktree folders

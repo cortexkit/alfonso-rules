@@ -1,0 +1,16 @@
+approvals.ask_first_writes
+    Preguntar antes de cambiar algo en un servicio | Ask before a change at a service
+    balanced, careful, locked: Los Fonsos te preguntan antes de cambiar algo en un servicio | Fonsos ask you before they change something at a service
+    open: Los Fonsos cambian cosas en los servicios sin preguntar; antes de eliminar algo y de enviar correos siguen preguntando | Fonsos change things at services without asking; deleting and emails still ask
+
+approvals.remote_reads
+    Preguntar antes de que un equipo vinculado lea aquí | Ask before a paired computer reads here
+
+audit_retention_days
+    Conservar el historial (días) | Keep the history (days)
+
+catalog_dir
+    Carpeta de las descripciones de servicios | Folder with the service descriptions
+
+confirm.repeat_choices
+    Verificar tu identidad si la clave de búsqueda ya existe | Verify it's you for a search key that is already saved

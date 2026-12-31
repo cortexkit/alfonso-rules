@@ -1,0 +1,527 @@
+groups
+    Edits
+    Tools
+
+$schema
+    Editor schema address
+
+approvals
+    Approvals
+
+approvals.card_check
+    Verify it's you for approvals
+    - Tap to approve
+    - Verify it's you to approve
+
+auto_update
+    Automatic updates
+
+backup
+    Undo backups
+
+backup.enabled
+    Local history
+
+backup.max_depth
+    Undo steps per file
+
+backup.max_file_size
+    Maximum file size (bytes)
+
+bash
+    Shell commands
+
+bash.background
+    Allow background commands
+
+bash.changed_files
+    Report changed files
+    - Off
+    - List of files
+    - Changes
+
+bash.compress
+    Shorten command output
+
+bash.db_schema_hints
+    Database schema hints
+
+bash.detach_on_user_message
+    Stop waiting on new message
+
+bash.disclaim_privacy
+    Withhold macOS privacy access
+
+bash.enabled
+    Allow shell commands
+
+bash.env
+    Environment variables
+
+bash.foreground_wait_window_ms
+    Move to background after (milliseconds)
+
+bash.host_fallback
+    Fall back to host shell
+
+bash.linux_scope
+    Linux command scopes
+
+bash.linux_scope_max_runtime_secs
+    Command scope time limit (seconds)
+
+bash.long_running_reminder_enabled
+    Running command reminders
+
+bash.long_running_reminder_interval_ms
+    Reminder interval (milliseconds)
+
+bash.match_unreadable_text
+    Check unreadable commands by text
+
+bash.memory_limit_mib
+    Command memory limit (MiB)
+
+bash.powershell_tool
+    Pi PowerShell tool
+
+bash.priority
+    Priority of commands and indexing
+    - Give way to your apps
+    - Normal
+
+bash.project_filters
+    Project output filters
+    - Always
+    - Trusted projects only
+    balanced, careful, locked: A project's output filters run after you trust it
+    open: A project's output filters run without asking
+
+bash.rewrite
+    Rewrite common commands
+
+bash.runon_env
+    Variables sent to remote runs
+
+bash.subagent_background
+    Subagent background commands
+
+bash.watch_sync_max_ms
+    Maximum watch wait (milliseconds)
+
+bash.worker_wait_max_ms
+    Maximum subagent wait (milliseconds)
+
+bridge
+    Plugin connection
+
+bridge.request_timeout_ms
+    Request time limit (milliseconds)
+
+checker
+    Type checker per language
+
+configure_warnings_delivery
+    Missing tool warnings
+    - Pop-up notice
+    - Log file only
+    - Message in the chat
+
+dev
+    Benchmark development settings
+
+dev.text_overrides
+    Tool catalog text overrides
+
+disabled_tools
+    Disabled tools
+
+durability
+    Disk write safety
+
+durability.macos_full_sync
+    Full macOS disk flush
+
+edit_mode
+    Edit style
+    - Find and replace
+    - Tagged lines
+
+experimental
+    Experimental features
+
+experimental.lsp_ty
+    Run ty alongside Pyright
+
+file_access
+    File access
+
+file_access.outside_project
+    Access outside the project
+    - Allow
+    - Ask before a change
+    - Ask before reading too
+    - Refuse
+    balanced: File tools read outside the project without asking, and ask before a change
+    careful: File tools ask before leaving the project
+    locked: File tools stay inside the project
+    open: File tools reach any folder without asking
+
+format_on_edit
+    Format after edits
+
+formatter
+    Formatter per language
+
+formatter_timeout_secs
+    Formatter time limit (seconds)
+
+gh_shim
+    Managed gh program
+
+gh_shim.binary_path
+    Program path
+
+git
+    Git
+
+git.co_author
+    Co-author credit
+
+github
+    GitHub
+
+github.read
+    Read issues and pull requests
+
+github.shim
+    GitHub bots
+
+github.write
+    Post and edit comments
+
+harnesses
+    Per-agent overrides
+
+idle
+    Idle cleanup
+
+idle.checkout_hours
+    Idle checkout cleanup (hours)
+
+idle.root_ttl_minutes
+    Idle folder cleanup (minutes)
+
+index
+    Always-indexed folders
+
+index.roots
+    Folders
+
+index.roots.[].indexes
+    Indexes
+
+index.roots.[].path
+    Folder
+
+indexes
+    Background indexes
+
+indexes.callgraph
+    Call graph index
+
+indexes.semantic
+    Meaning search index
+
+indexes.trigram
+    Text index
+
+inspect
+    Code health
+
+inspect.categories
+    Checks to run
+
+inspect.categories.complexity
+    Complex code
+
+inspect.categories.cycles
+    Dependency cycles
+
+inspect.categories.dead_code
+    Unused code
+
+inspect.categories.diagnostics
+    Errors and warnings
+
+inspect.categories.duplicates
+    Duplicate code
+
+inspect.categories.todos
+    To-do comments
+
+inspect.categories.unused_exports
+    Unused exports
+
+inspect.diagnostics_timeout_ms
+    Error check time limit (milliseconds)
+
+inspect.duplicates
+    Duplicate code options
+
+inspect.duplicates.expected_mirrors
+    Expected mirrored files
+
+inspect.duplicates.expected_mirrors.[].mirror
+    Mirror pattern
+
+inspect.duplicates.expected_mirrors.[].source
+    Source pattern
+
+inspect.enabled
+    Allow code health checks
+
+inspect.tier2_pass_timeout_ms
+    Deep scan time limit (milliseconds)
+
+lsp
+    Language servers
+
+lsp.auto_install
+    Install servers automatically
+
+lsp.diagnostics_on_edit
+    Wait for errors after edits
+
+lsp.disabled
+    Disabled built-in servers
+
+lsp.grace_days
+    Minimum release age (days)
+
+lsp.idle_minutes
+    Idle shutdown (minutes)
+
+lsp.idle_shutdown
+    Shut down idle servers
+
+lsp.max_servers
+    Maximum running servers
+
+lsp.python
+    Python language server
+    - Pyright
+    - ty
+    - Automatic
+
+lsp.servers
+    Custom language servers
+
+lsp.versions
+    Pinned versions
+
+lsp.worker_rust_analyzers
+    Maximum worker rust-analyzers
+
+memory
+    Memory profile
+    - Lean
+    - Balanced
+
+pi
+    Pi and OMP
+
+pi.external_access_ask
+    Ask before outside access
+
+pi.tool_presentation
+    OMP tool placement
+
+remote_exec
+    Remote runs
+
+remote_exec.default_demand
+    Default runner
+
+remote_exec.enabled
+    Allow remote runs
+
+restrict_to_project_root
+    Keep edits inside project
+
+revision_reads
+    Read past file versions
+
+sandbox
+    Command sandbox
+
+sandbox.close_cortexkit_data
+    Keep file tools out of the CortexKit data folder
+
+sandbox.escape
+    Sandbox escape
+    - Allow
+    - Ask me
+    balanced, careful, locked: A command that leaves the sandbox asks you
+    open: Commands leave the sandbox without asking
+
+sandbox.profile
+    Sandbox levels
+
+sandbox.profile.head
+    Main agent sandbox level
+    - Off
+    - Credentials only
+    - Standard
+    - Strict
+    balanced, careful: Main agents' commands can't read passwords or keys
+    locked: Main agents' commands write only in the project and other allowed locations
+    open: Main agents' commands run without a sandbox
+
+sandbox.profile.worker
+    Worker sandbox level
+    - Off
+    - Credentials only
+    - Standard
+    - Strict
+    balanced, careful: Workers' commands also can't touch CortexKit's data or start-up files
+    locked: Workers' commands write only in the project and other allowed locations
+    open: Workers' commands can't read passwords or keys
+
+sandbox.programs
+    Programs that ask before they start
+
+sandbox.read_deny
+    Extra blocked paths
+
+sandbox.worker_escape_route
+    Worker requests to run outside the sandbox
+    - Ask you
+    - Ask the worker's Fonso
+
+sandbox.write_allow
+    Extra writable folders
+
+sandbox.write_deny
+    Extra protected folders
+
+search
+    Search
+
+search.rerank
+    Result reranking
+
+search.rerank.api_key
+    API key credential
+
+search.rerank.backend
+    Provider
+    - Off
+    - Local ONNX model
+    - Remote server
+    - Local AI Engine
+
+search.rerank.endpoint
+    Server address
+
+search.rerank.model
+    Model
+
+search.rerank.timeout_ms
+    Reranking time limit (milliseconds)
+
+search.rerank.top_n
+    Results to rerank
+
+secrets
+    Sign-ins
+
+secrets.local
+    Sign-in cards
+
+secrets.local.enabled
+    Ask before a Fonso's command uses your sign-ins
+
+semantic
+    Meaning search
+
+semantic.api_key
+    API key credential
+
+semantic.backend
+    Provider
+    - FastEmbed
+    - OpenAI-compatible
+    - Ollama
+    - Local AI Engine
+
+semantic.base_url
+    Server address
+
+semantic.max_batch_size
+    Maximum batch size
+
+semantic.max_files
+    Maximum files
+
+semantic.max_input_tokens
+    Maximum input size (tokens)
+
+semantic.model
+    Model
+
+semantic.query_instruction
+    Search instruction
+
+semantic.query_timeout_ms
+    Search time limit (milliseconds)
+
+semantic.timeout_ms
+    Indexing request time limit (milliseconds)
+
+shell
+    Shell environment
+
+shell.env_provider
+    Project environment loader
+
+shell.env_provider.command
+    Loader command
+
+shell.env_provider.kind
+    Loader type
+    - mise
+    - direnv
+    - Your own command
+
+shell.env_provider.timeout_ms
+    Loader time limit (milliseconds)
+
+shell.env_provider.watch
+    Reload trigger files
+
+storage
+    Storage
+
+storage.cache_dir
+    Cache folder
+
+subc
+    Daemon connection
+
+subc.client_reaper
+    Forget deleted checkouts
+
+subc.connection_file
+    Connection file
+
+type_checker_timeout_secs
+    Type checker time limit (seconds)
+
+url_fetch_allow_private
+    Fetch from private networks
+
+validate_on_edit
+    Validation after edits
+    - Syntax only
+    - Syntax and types

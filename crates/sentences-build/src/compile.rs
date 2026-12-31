@@ -17,6 +17,8 @@ pub(crate) struct Compiled {
     pub(crate) help: Option<Vec<Node>>,
     /// Only a text for a window of the system has it.
     pub(crate) alone: Option<Vec<Node>>,
+    /// Only the name of something, such as a setting, has it. A translation without it is still whole.
+    pub(crate) description: Option<Vec<Node>>,
     /// Only English has it, because a command is the same in every language.
     pub(crate) command: Option<String>,
     /// The address of a web page, which only English has, too.
@@ -119,6 +121,7 @@ pub(crate) fn compile(
             "short" => compiled.short = Some(nodes),
             "help" => compiled.help = Some(nodes),
             "alone" => compiled.alone = Some(nodes),
+            "description" => compiled.description = Some(nodes),
             _ => writer.report(
                 name,
                 format!(
@@ -504,8 +507,8 @@ impl Writer<'_> {
                     continue;
                 }
             };
-            if let Some(options) = closed_choice {
-                if variant.default && !options.iter().any(|option| option == key) {
+            if closed_choice.is_some() {
+                if variant.default && !matches!(branch, Branch::Word(_)) {
                     self.report(
                         key,
                         if self.phrase {
@@ -551,6 +554,7 @@ impl Writer<'_> {
                     .iter()
                     .any(|(branch, _)| matches!(branch, Branch::Word(word) if word == option))
                 {
+                    let option = key_of(option);
                     self.report(
                         name,
                         if self.phrase { format!("the phrase’s choice `${name}` needs a form for `[{option}]`") } else { format!("the shared choice `${name}` needs a form for `[{option}]` or `*[other]`") },
@@ -627,9 +631,13 @@ impl Writer<'_> {
         match (name, &value.kind) {
             // Before `missing` and `other`, because a list may have these words for something else.
             (name, Kind::Choice(options))
-                if (self.phrase || name != "other") && options.iter().any(|one| one == name) =>
+                if (self.phrase || name != "other")
+                    && options.iter().any(|one| one == name || key_of(one) == name) =>
             {
-                Ok(Branch::Word(name.to_owned()))
+                // A word that is spelled like the key itself comes first. Then the other one has no form, and the build says so.
+                let word = (options.iter().find(|one| *one == name))
+                    .or_else(|| options.iter().find(|one| key_of(one) == name));
+                Ok(Branch::Word(word.map_or(name, String::as_str).to_owned()))
             }
             ("other", Kind::Choice(_)) if self.phrase => {
                 Err(format!("`${}` has no word `other`", value.name))
@@ -653,11 +661,17 @@ impl Writer<'_> {
             (_, Kind::Choice(options)) => Err(format!(
                 "`${}` has no word `{name}`; it has {}",
                 value.name,
-                options.join(", ")
+                (options.iter().map(|one| key_of(one)).collect::<Vec<_>>()).join(", ")
             )),
             _ => Err(format!("`${}` has no `[{name}]`", value.name)),
         }
     }
+}
+
+/// How the form for a word of a list is called in a file of sentences. A service can send `events.edit`, but Fluent allows no dot in the name
+/// of a form, so the file writes `[events_edit]`.
+fn key_of(option: &str) -> String {
+    option.replace('.', "_")
 }
 
 /// Whether it's an address with `https://`, a site and perhaps a page. In front of the site or right behind it nothing else can stand,

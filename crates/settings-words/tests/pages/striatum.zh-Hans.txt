@@ -1,0 +1,317 @@
+accounts
+    默认账户设置 | Default account settings
+
+accounts.floors
+    各配额池的最低余量 | Minimum quotas by pool
+
+accounts.floors.[].model
+    适用此最低值的模型 | Model covered by this minimum
+
+accounts.floors.[].pool
+    配额池 | Quota pool
+
+accounts.floors.[].remaining_percent
+    最低剩余配额（%） | Minimum remaining quota (%)
+
+accounts.floors.[].window_minutes
+    配额周期（分钟） | Quota window (minutes)
+
+accounts.hold_when_reset_within
+    等待配额重置的最长时间 | Longest time to wait for a quota reset
+
+accounts.max_hold
+    等待账户的最长时间 | Maximum wait for an account
+
+accounts.order
+    首选账户顺序 | Preferred account order
+
+accounts.ordered
+    先用主账户还是备用账户 | Main or fallback accounts first
+    - 先用主账户 | Main accounts first
+    - 先用备用账户 | Fallback accounts first
+
+accounts.paid_credits
+    允许使用付费余额 | Allow paid credits
+
+accounts.soft_quota_remaining_percent
+    首选剩余配额（%） | Preferred remaining quota (%)
+
+accounts.strategy
+    账户选择 | Account selection
+    - 让聊天留在原账户 | Keep conversations on their account
+    - 保留现有聊天，分散新聊天 | Keep conversations, spread new ones
+    - 分散每次运行 | Spread every run
+    - 固定顺序 | Fixed order
+
+accounts.unknown_reset_retry
+    重置时间未知时的重试等待（已不再使用） | Retry delay when reset time is unknown (no longer used)
+
+accounts.weekly_reserve_percent
+    新聊天不可使用的每周配额（%） | Weekly quota kept from new conversations (%)
+
+catalog
+    模型目录刷新 | Model catalog refresh
+
+catalog.poll_ms
+    刷新间隔（毫秒） | Refresh interval (milliseconds)
+
+concurrency
+    并发请求限制 | Concurrent request limits
+
+concurrency.accounts
+    按账户的限制 | Limits by account
+
+concurrency.enforcement_enabled
+    强制执行请求限制 | Enforce request limits
+
+concurrency.models
+    按模型的限制 | Limits by model
+
+concurrency.plans
+    按套餐的限制 | Limits by plan
+
+concurrency.providers
+    按提供商的限制 | Limits by provider
+
+consecutive_terminal_failure_threshold
+    避开一条线路前的失败次数 | Failures before a route is avoided
+
+consumer_priorities
+    使用方的优先级 | Consumer priorities
+
+consumers
+    使用方 | Consumers
+
+delegated_providers
+    委派工作可用的提供商 | Providers for delegated work
+
+demand_exponent
+    推理目标的上升速度 | How quickly the reasoning target rises
+
+head_agents
+    可使用预留配额的智能体 | Agents allowed to use reserved quota
+
+min_best_effort_adequacy
+    备用模型的最低适合度 | Minimum fit for a fallback model
+
+model_limits
+    模型的 token 限制 | Model token limits
+
+model_limits.alfonsos
+    单个 Alfonso 的限制 | Alfonso overrides
+
+models
+    单个模型的设置 | Model overrides
+
+overqualification
+    更强模型的估算成本加成 | Penalty for using stronger models
+
+overqualification.base
+    初始成本加成 | Starting penalty
+
+overqualification.doubling
+    使成本加成翻倍的额外推理分 | Extra reasoning score to double the penalty
+
+overqualification.mode
+    成本加成方式 | Penalty method
+
+overqualification.threshold
+    不增加估算成本的额外推理分 | Extra reasoning score allowed without penalty
+
+paid_keys
+    何时使用按用量付费的密钥 | When to use pay-per-use keys
+
+panels
+    顾问组的模型选择 | Model selection for panels
+
+panels.audit
+    审计顾问组 | Audit panel
+
+panels.audit.by
+    主要模型的排名依据 | Ranking for leading models
+
+panels.audit.extra
+    额外模型的数量 | Number of additional models
+
+panels.audit.extra_by
+    额外模型的选择方式 | Selection of additional models
+
+panels.audit.floor
+    顾问组的最低质量分 | Minimum panel quality score
+
+panels.audit.top_k
+    主要模型的数量 | Number of leading models
+
+panels.design_review
+    设计审查顾问组 | Design review panel
+
+panels.design_review.by
+    主要模型的排名依据 | Ranking for leading models
+
+panels.design_review.extra
+    额外模型的数量 | Number of additional models
+
+panels.design_review.extra_by
+    额外模型的选择方式 | Selection of additional models
+
+panels.design_review.floor
+    顾问组的最低质量分 | Minimum panel quality score
+
+panels.design_review.top_k
+    主要模型的数量 | Number of leading models
+
+panels.diagnose
+    诊断顾问组 | Diagnosis panel
+
+panels.diagnose.by
+    主要模型的排名依据 | Ranking for leading models
+
+panels.diagnose.extra
+    额外模型的数量 | Number of additional models
+
+panels.diagnose.extra_by
+    额外模型的选择方式 | Selection of additional models
+
+panels.diagnose.floor
+    顾问组的最低质量分 | Minimum panel quality score
+
+panels.diagnose.top_k
+    主要模型的数量 | Number of leading models
+
+panels.evaluate
+    评估顾问组 | Evaluation panel
+
+panels.evaluate.by
+    主要模型的排名依据 | Ranking for leading models
+
+panels.evaluate.extra
+    额外模型的数量 | Number of additional models
+
+panels.evaluate.extra_by
+    额外模型的选择方式 | Selection of additional models
+
+panels.evaluate.floor
+    顾问组的最低质量分 | Minimum panel quality score
+
+panels.evaluate.top_k
+    主要模型的数量 | Number of leading models
+
+panels.explain
+    解释顾问组 | Explanation panel
+
+panels.explain.by
+    主要模型的排名依据 | Ranking for leading models
+
+panels.explain.extra
+    额外模型的数量 | Number of additional models
+
+panels.explain.extra_by
+    额外模型的选择方式 | Selection of additional models
+
+panels.explain.floor
+    顾问组的最低质量分 | Minimum panel quality score
+
+panels.explain.top_k
+    主要模型的数量 | Number of leading models
+
+panels.lab
+    实验顾问组 | Lab panel
+
+panels.lab.by
+    主要模型的排名依据 | Ranking for leading models
+
+panels.lab.extra
+    额外模型的数量 | Number of additional models
+
+panels.lab.extra_by
+    额外模型的选择方式 | Selection of additional models
+
+panels.lab.floor
+    顾问组的最低质量分 | Minimum panel quality score
+
+panels.lab.top_k
+    主要模型的数量 | Number of leading models
+
+panels.spec
+    规范顾问组 | Specification panel
+
+panels.spec.by
+    主要模型的排名依据 | Ranking for leading models
+
+panels.spec.extra
+    额外模型的数量 | Number of additional models
+
+panels.spec.extra_by
+    额外模型的选择方式 | Selection of additional models
+
+panels.spec.floor
+    顾问组的最低质量分 | Minimum panel quality score
+
+panels.spec.top_k
+    主要模型的数量 | Number of leading models
+
+personal_models
+    个人的模型顺序 | Personal model orders
+
+pin_origin_callers
+    可标记“用户所选”的调用方 | Callers allowed to mark user choices
+
+providers
+    提供商 | Providers
+
+purchased_credit_for
+    可以花费已购 API 余额的任务 | Tasks allowed to spend bought API credit
+
+quality_at_100
+    难度 100 对应的质量分 | Quality score for difficulty 100
+
+quota_model_pools
+    模型的额外配额池 | Additional model quota pools
+
+quota_model_pools.[].model_prefix
+    模型名称前缀 | Model name prefix
+
+quota_model_pools.[].pool
+    额外配额池 | Additional quota pool
+
+retention
+    路由历史记录的保留 | Routing history retention
+
+retention.account_observation_days
+    运行器报告（天） | Runner reports (days)
+
+retention.account_selection_days
+    账户选择记录（天） | Account selections (days)
+
+retention.model_route_decisions_days
+    路由决策摘要（天） | Routing decision summaries (days)
+
+retention.model_route_decisions_full_detail_days
+    路由决策的完整详情（天） | Full routing decision details (days)
+
+retention.model_route_decisions_full_detail_sample_one_in
+    长期保留的详情抽样（每 N 个取一） | Long-term detail sampling (one in N)
+
+retention.model_route_usage_days
+    请求用量记录（天） | Request usage records (days)
+
+runners
+    路由可以使用的运行器 | Runners routing may use
+
+runners.[].harness
+    智能体程序 | Harness
+
+runners.[].module
+    运行器模块 | Runner module
+
+runners.[].routes
+    允许的线路 | Allowed routes
+
+runners.[].tool_capabilities
+    可用的工具能力 | Available tool capabilities
+
+runners.[].via_vault
+    要求有账户凭据 | Require an account credential
+
+subscription_multipliers
+    订阅成本的除数 | Subscription cost divisors

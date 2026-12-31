@@ -1,0 +1,106 @@
+Etkinlikleri düzenlemek
+    “A calendar” takvimi (An account)
+
+Anımsatıcıları tamamlandı olarak işaretlemek
+    “Example” listesi (iCloud)
+
+Anımsatıcıları tamamlanmadı olarak işaretlemek
+    Adsız liste (iCloud)
+
+Anımsatıcı eklemek
+    “Example” listesi
+
+Anımsatıcıları düzenlemek
+    Adsız liste
+
+Etkinlik oluşturmak
+    “Example” takvimi (iCloud)
+
+Etkinlikleri düzenlemek
+    Adsız takvim (iCloud)
+
+Kişi eklemek
+    “Example” içindeki kişiler
+
+Kişi bilgilerini düzenlemek
+    Adsız bir hesap veya listedeki kişiler
+
+Not oluşturmak
+    “Example” klasörü (iCloud)
+
+Notlara metin eklemek
+    Adsız klasör (iCloud)
+
+Notlarda metni yenisiyle değiştirmek
+    “Example” klasörü
+
+Anımsatıcıları silmek
+    Adsız liste
+
+Etkinlikleri silmek
+    “Example” takvimi (iCloud)
+
+Kişileri silmek
+    Adsız bir hesap veya listedeki kişiler (iCloud)
+
+Sample: Tüm sohbetler
+
+Sample: 1 uygulama
+
+Sample: 3 uygulama
+
+Sample: 1 uygulama ve 2 takvim
+
+Sample: 1 takvim
+
+Sample: 3 takvim
+
+Sample: 1 takvim ve 2 sohbet
+
+Sample: 1 sohbet
+
+Sample: 3 sohbet
+
+Sample: 1 sohbet ve 2 komut
+
+Sample: 1 komut
+
+Sample: 3 komut
+
+Sample: 1 komut ve 2 kişi listesi
+
+Sample: 1 kişi listesi
+
+Sample: 3 kişi listesi
+
+Sample: 1 kişi listesi ve 2 e-posta komutu
+
+Sample: 1 e-posta komutu
+
+Sample: 3 e-posta komutu
+
+Sample: 1 e-posta komutu ve 2 posta kutusu
+
+Sample: 1 posta kutusu
+
+Sample: 3 posta kutusu
+
+Sample: 1 posta kutusu ve 2 not klasörü
+
+Sample: 1 not klasörü
+
+Sample: 3 not klasörü
+
+Sample: 1 not klasörü ve 2 anımsatıcı listesi
+
+Sample: 1 anımsatıcı listesi
+
+Sample: 3 anımsatıcı listesi
+
+Sample: 1 anımsatıcı listesi ve 2 web sitesi
+
+Sample: 1 web sitesi
+
+Sample: 3 web sitesi
+
+Sample: 1 web sitesi ve 2 uygulama

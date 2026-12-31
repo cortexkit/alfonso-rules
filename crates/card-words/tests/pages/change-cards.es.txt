@@ -1,0 +1,506 @@
+=== reminders.complete, with the standing approval
+
+Marcar un recordatorio como completado
+
+¿Marcar este recordatorio como completado?
+
+Reminders
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá marcar como completados los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre marcar como completados los recordatorios de esta lista ]
+[ No permitir ]
+
+
+=== reminders.edit, a new due time with alerts
+
+Editar un recordatorio
+
+¿Editar este recordatorio?
+
+Reminders
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre editar los recordatorios de esta lista ]
+[ No permitir ]
+
+
+=== events.create, with the standing approval
+
+Crear un evento
+
+¿Crear este evento?
+
+Calendar
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear eventos en este calendario sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre crear eventos en este calendario ]
+[ No permitir ]
+
+
+=== events.edit, an event with an invitee, once only
+
+Editar un evento
+
+¿Editar este evento?
+
+Calendar
+
+
+    Cambio
+        Es posible que las personas invitadas reciban una notificación.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== events.delete
+
+Eliminar un evento
+
+¿Eliminar este evento?
+
+Calendar
+
+
+    Cambio
+        Es posible que las personas invitadas reciban una notificación.
+        Es posible que el evento tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== contacts.edit, a contact in two groups, one of them shared
+
+Editar un contacto
+
+¿Editar este contacto?
+
+Contacts
+
+
+    Cambio
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== reminders.delete, a text near the size limit
+
+Eliminar un recordatorio
+
+¿Eliminar este recordatorio?
+
+Reminders
+
+
+    Cambio
+        Es posible que el recordatorio tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== notes.create, with the standing approval
+
+Crear una nota
+
+¿Crear esta nota?
+
+Notes
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear notas en esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre crear notas en esta carpeta ]
+[ No permitir ]
+
+
+=== notes.append, with the standing approval
+
+Añadir texto a una nota
+
+¿Añadir este texto a la nota?
+
+Notes
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá añadir texto a las notas de esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre añadir texto a las notas de esta carpeta ]
+[ No permitir ]
+
+
+=== notes.append, in a shared folder, once only
+
+Añadir texto a una nota
+
+¿Añadir este texto a la nota?
+
+Notes
+
+
+    Cambio
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== notes.edit, with the standing approval
+
+Reemplazar texto en una nota
+
+¿Reemplazar este texto en la nota?
+
+Notes
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá reemplazar texto en las notas de esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre reemplazar texto en las notas de esta carpeta ]
+[ No permitir ]
+
+
+=== notes.delete, once only
+
+Eliminar una nota
+
+¿Eliminar esta nota?
+
+Notes
+
+
+    Cambio
+        «Notas» conserva la nota en «Recién eliminado» durante un máximo de 30 días.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== reminders.complete
+
+Marcar un recordatorio como completado
+
+¿Marcar este recordatorio como completado?
+
+Reminders
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá marcar como completados los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre marcar como completados los recordatorios de esta lista ]
+[ No permitir ]
+
+
+=== reminders.reopen
+
+Marcar un recordatorio como no completado
+
+¿Marcar este recordatorio como no completado?
+
+Reminders
+
+
+    Cambio
+        No cambiaría nada en este recordatorio.
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá marcar como no completados los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre marcar como no completados los recordatorios de esta lista ]
+[ No permitir ]
+
+
+=== reminders.create
+
+Crear un recordatorio
+
+¿Crear este recordatorio?
+
+Reminders
+
+
+    Cambio
+        El recordatorio no te avisará a la hora indicada.
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear recordatorios en esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre crear recordatorios en esta lista ]
+[ No permitir ]
+
+
+=== reminders.edit
+
+Editar un recordatorio
+
+¿Editar este recordatorio?
+
+Reminders
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre editar los recordatorios de esta lista ]
+[ No permitir ]
+
+
+=== events.create
+
+Crear un evento
+
+¿Crear este evento?
+
+Calendar
+
+
+    Cambio
+        No cambiaría nada en este evento.
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear eventos en este calendario sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre crear eventos en este calendario ]
+[ No permitir ]
+
+
+=== events.edit
+
+Editar un evento
+
+¿Editar este evento?
+
+Calendar
+
+
+    Cambio
+        La ubicación del evento tiene un punto en el mapa. Este cambio elimina ese punto, pero conserva el texto de la ubicación, si lo hay.
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar los eventos de este calendario sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre editar los eventos de este calendario ]
+[ No permitir ]
+
+
+=== contacts.create
+
+Crear un contacto
+
+¿Crear este contacto?
+
+Contacts
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear contactos en la cuenta o lista de contactos indicada sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre crear contactos en la cuenta o lista de contactos indicada ]
+[ No permitir ]
+
+
+=== contacts.edit
+
+Editar un contacto
+
+¿Editar este contacto?
+
+Contacts
+
+
+    Cambio
+        No cambiaría nada en este contacto.
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá editar contactos en la cuenta o lista de contactos indicada sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre editar contactos en la cuenta o lista de contactos indicada ]
+[ No permitir ]
+
+
+=== notes.create
+
+Crear una nota
+
+¿Crear esta nota?
+
+Notes
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá crear notas en esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre crear notas en esta carpeta ]
+[ No permitir ]
+
+
+=== notes.append
+
+Añadir texto a una nota
+
+¿Añadir este texto a la nota?
+
+Notes
+
+
+    Cambio
+        Se añade como elemento sin marcar.
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá añadir texto a las notas de esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre añadir texto a las notas de esta carpeta ]
+[ No permitir ]
+
+
+=== notes.edit
+
+Reemplazar texto en una nota
+
+¿Reemplazar este texto en la nota?
+
+Notes
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá reemplazar texto en las notas de esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre reemplazar texto en las notas de esta carpeta ]
+[ No permitir ]
+
+
+=== reminders.delete
+
+Eliminar un recordatorio
+
+¿Eliminar este recordatorio?
+
+Reminders
+
+
+    Cambio
+        Es posible que el recordatorio tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== events.delete
+
+Eliminar un evento
+
+¿Eliminar este evento?
+
+Calendar
+
+
+    Cambio
+        Es posible que las personas invitadas reciban una notificación.
+        Es posible que el evento tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== contacts.delete
+
+Eliminar un contacto
+
+¿Eliminar este contacto?
+
+Contacts
+
+
+    Cambio
+        El contacto se elimina de su cuenta y de todas las listas de contactos a las que pertenece, no solo de la cuenta o lista indicada en esta tarjeta.
+        Es posible que el contacto tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== notes.delete
+
+Eliminar una nota
+
+¿Eliminar esta nota?
+
+Notes
+
+
+    Cambio
+        «Notas» conserva la nota en «Recién eliminado» durante un máximo de 30 días.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== notes.append, to a plain list
+
+Añadir texto a una nota
+
+¿Añadir este texto a la nota?
+
+Notes
+
+
+    Cambio
+        Se añade como elemento de una lista.
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá añadir texto a las notas de esta carpeta sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre añadir texto a las notas de esta carpeta ]
+[ No permitir ]
+
+
+=== notes.delete, with details not shown
+
+Eliminar una nota
+
+¿Eliminar esta nota?
+
+Notes
+
+
+    Cambio
+        Es posible que la nota tenga detalles que no se muestran aquí. La eliminación no se puede deshacer en Alfonso.
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== ability-note-folders
+
+¿Permitir que Cedar use la capacidad «Notes»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+Esto solo permite al Fonso leer. Hacer cambios es un ajuste aparte.
+
+Notes
+
+
+    Carpetas de notas que se pueden leer
+        ( ) Work
+
+[ Permitir ]
+[ Rechazar ]

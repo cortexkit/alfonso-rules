@@ -16,6 +16,8 @@ pub struct CardSays {
     /// What language a screen reader should use for the card's sentences.
     pub language: Language,
     texts: BTreeMap<Arc<str>, Text>,
+    /// What the filer says about the text that the person opens, each as one sentence.
+    pub(crate) notes: Vec<Sentence>,
 }
 
 impl CardSays {
@@ -53,6 +55,7 @@ impl card_words::ReaderNames for App<'_> {
 fn read<'a>(
     served: Option<&phone_approval::Served>,
     texts: impl IntoIterator<Item = &'a CardText>,
+    has_text_to_open: bool,
     lang: Language,
     app: &App<'_>,
 ) -> Option<CardSays> {
@@ -76,9 +79,14 @@ fn read<'a>(
             }
         }
     }
+    let notes = (0..)
+        .map_while(|at| words.preview_note(at).filter(|_| has_text_to_open))
+        .filter_map(|note| joined(words.language, note));
+    let notes = notes.collect();
     (!shown.is_empty()).then_some(CardSays {
         language: words.language,
         texts: shown,
+        notes,
     })
 }
 
@@ -147,7 +155,8 @@ pub(crate) fn for_page(
         texts.extend(&option.detail);
     }
     texts.extend(page.text.iter().map(|text| &text.label));
-    read(reading.served(), texts, lang, app).or_else(|| everything_in_english(reading, app))
+    read(reading.served(), texts, page.text.is_some(), lang, app)
+        .or_else(|| everything_in_english(reading, app))
 }
 
 /// English normally uses the filed words. For a wildcard only the typed Everything phrase can stand in for the pattern,
@@ -191,6 +200,7 @@ fn everything_in_english(reading: &PageReading<'_>, app: &App<'_>) -> Option<Car
     Some(CardSays {
         language,
         texts: paths.map(|path| (path.clone(), text.clone())).collect(),
+        notes: Vec::new(),
     })
 }
 
@@ -231,7 +241,7 @@ pub(crate) fn for_glance(
     else {
         return None;
     };
-    read(reading.served(), [text], lang, app)
+    read(reading.served(), [text], false, lang, app)
 }
 
 /// What stands on the system's window for this check. Only if the page still shows the card that was tapped: the window is about that one.
@@ -255,7 +265,7 @@ pub(crate) fn for_check(
         let mut labels = page.options.iter().map(|option| &option.label);
         texts.push(labels.find(|label| **label == check.option)?);
     }
-    read(reading.served(), texts, lang, app)
+    read(reading.served(), texts, false, lang, app)
 }
 
 /// A card label sometimes also fills a place in a sentence of the app. Keep the translated pieces, including their names and values.
@@ -266,7 +276,11 @@ pub(crate) fn translated(card: Option<&CardSays>, text: &CardText) -> Option<Fil
 /// A text of the card as one sentence, for a place that has room for no more.
 pub(crate) fn sentence(card: Option<&CardSays>, text: &CardText) -> Option<Sentence> {
     let card = card?;
-    let Text::Ours(paragraphs) = card.for_text(text)? else {
+    joined(card.language, card.for_text(text)?)
+}
+
+fn joined(language: Language, text: &Text) -> Option<Sentence> {
+    let Text::Ours(paragraphs) = text else {
         return None;
     };
     let mut pieces = Vec::new();
@@ -278,10 +292,7 @@ pub(crate) fn sentence(card: Option<&CardSays>, text: &CardText) -> Option<Sente
             pieces.extend(line.pieces.iter().cloned());
         }
     }
-    Some(Sentence {
-        language: card.language,
-        pieces,
-    })
+    Some(Sentence { language, pieces })
 }
 
 pub(crate) fn quoted(card: Option<&CardSays>, text: &CardText, lang: Language) -> Option<Filling> {

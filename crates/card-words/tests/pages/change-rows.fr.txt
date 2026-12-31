@@ -1,0 +1,106 @@
+Modifier des événements
+    Le calendrier « A calendar » (An account)
+
+Marquer des rappels comme terminés
+    La liste « Example » (iCloud)
+
+Marquer des rappels comme non terminés
+    La liste sans nom (iCloud)
+
+Créer des rappels
+    La liste « Example »
+
+Modifier des rappels
+    La liste sans nom
+
+Créer des événements
+    Le calendrier « Example » (iCloud)
+
+Modifier des événements
+    Le calendrier sans nom (iCloud)
+
+Créer des contacts
+    Les contacts dans « Example »
+
+Modifier des contacts
+    Les contacts d’un compte ou d’une liste sans nom
+
+Créer des notes
+    Le dossier « Example » (iCloud)
+
+Ajouter du texte à des notes
+    Le dossier sans nom (iCloud)
+
+Remplacer du texte dans des notes
+    Le dossier « Example »
+
+Supprimer des rappels
+    La liste sans nom
+
+Supprimer des événements
+    Le calendrier « Example » (iCloud)
+
+Supprimer des contacts
+    Les contacts d’un compte ou d’une liste sans nom (iCloud)
+
+Sample : Toutes les discussions
+
+Sample : 1 application
+
+Sample : 3 applications
+
+Sample : 1 application et 2 calendriers
+
+Sample : 1 calendrier
+
+Sample : 3 calendriers
+
+Sample : 1 calendrier et 2 discussions
+
+Sample : 1 discussion
+
+Sample : 3 discussions
+
+Sample : 1 discussion et 2 commandes
+
+Sample : 1 commande
+
+Sample : 3 commandes
+
+Sample : 1 commande et 2 listes de contacts
+
+Sample : 1 liste de contacts
+
+Sample : 3 listes de contacts
+
+Sample : 1 liste de contacts et 2 commandes d’e-mail
+
+Sample : 1 commande d’e-mail
+
+Sample : 3 commandes d’e-mail
+
+Sample : 1 commande d’e-mail et 2 boîtes mail
+
+Sample : 1 boîte mail
+
+Sample : 3 boîtes mail
+
+Sample : 1 boîte mail et 2 dossiers de notes
+
+Sample : 1 dossier de notes
+
+Sample : 3 dossiers de notes
+
+Sample : 1 dossier de notes et 2 listes de rappels
+
+Sample : 1 liste de rappels
+
+Sample : 3 listes de rappels
+
+Sample : 1 liste de rappels et 2 sites web
+
+Sample : 1 site web
+
+Sample : 3 sites web
+
+Sample : 1 site web et 2 applications

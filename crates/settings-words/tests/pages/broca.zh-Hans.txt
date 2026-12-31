@@ -1,0 +1,71 @@
+groups
+    路由 | Routing
+    提供商 | Providers
+    存储空间 | Storage
+    提示词缓存 | Prompt cache
+    上下文 | Context
+    导入聊天 | Importing chats
+    隐私 | Privacy
+
+account_selection
+    账户选择 | Account selection
+
+account_selection.routing_module
+    安装了多个路由模块时使用哪一个 | Routing module to use when several are installed
+
+anthropic_fallbacks
+    Claude 拒绝时的处理 | Claude refusal handling
+
+anthropic_fallbacks.mode
+    Claude 拒绝回复时（“模型运行器”重试 / Anthropic 重试 / 关闭） | When Claude refuses a reply (Model Runner retries / Anthropic retries / off)
+
+backup_classes
+    备份中保留的聊天（Fonso 聊天、辅助智能体、Sidekick 等） | Chats kept in backups (Fonso chats, workers, sidekicks...)
+
+cache
+    提示词缓存 | Prompt cache
+
+cache.provider_ttl
+    各提供商的缓存时长 | Cache lifetime by provider
+
+chatgpt_force_https
+    通过 HTTPS 发送 ChatGPT 请求（故障排查） | Send ChatGPT requests over HTTPS (troubleshooting)
+
+context_management
+    各项目的上下文管理（Magic Context 或无） | Context management (Magic Context or none), by project
+
+context_management.default
+    所有项目的默认设置 | Default for every project
+
+context_management.projects
+    单个项目的例外 | Project overrides
+
+harness_switch
+    聊天转移兼容性 | Chat transfer compatibility
+
+import
+    聊天导入 | Chat imports
+
+import.roots
+    导入可以读取的文件夹 | Folders imports may read
+
+max_same_account_wait
+    等待账户限额重置（分钟） | Wait for an account's limit to reset (minutes)
+
+private_content_providers
+    可接收浏览器私密内容的提供商 | Providers trusted with private browser content
+
+providers
+    提供商的自定义地址 | Provider address overrides
+
+session_storage
+    聊天的存储 | Chat storage
+
+session_storage.encryption
+    加密保存的聊天 | Encrypt saved chats
+
+storage_sync
+    写入磁盘 | Drive writes
+
+storage_sync.full_flush
+    每次保存都完整写入磁盘（macOS） | Flush the drive's cache on every save (macOS)

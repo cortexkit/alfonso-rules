@@ -1,0 +1,484 @@
+caveman_text_compression
+    Compression du texte | Text compression
+
+caveman_text_compression.enabled
+    Activer la compression du texte | Enable text compression
+
+caveman_text_compression.min_chars
+    Longueur minimale du texte | Minimum text length
+
+clock_note
+    Intervalle du rappel de l’heure | Clock note interval
+
+commit_cluster_trigger
+    Résumés après des groupes de commits | Summaries after commit clusters
+
+commit_cluster_trigger.enabled
+    Activer les résumés après des commits | Enable commit cluster summaries
+
+commit_cluster_trigger.min_clusters
+    Nombre minimal de groupes de commits | Minimum commit clusters
+
+dreamer
+    Entretien en arrière-plan | Background maintenance
+
+dreamer.enabled
+    Activer l’entretien en arrière-plan | Enable background maintenance
+
+dreamer.maintenance_default
+    Entretien nocturne des projets | Nightly maintenance for projects
+    - Tous les projets avec des discussions | Every project with chats
+    - Uniquement les projets activés | Only projects switched on
+
+dreamer.max_tokens
+    Budget de tokens de l’entretien | Maintenance token budget
+
+dreamer.project_settings
+    Réglages des projets | Project settings
+
+dreamer.tasks
+    Planification de l’entretien | Maintenance task schedules
+
+dreamer.tasks.classify-memories
+    Classement de la mémoire | Memory classification
+
+dreamer.tasks.classify-memories.schedule
+    Planification : classement de la mémoire | Memory classification schedule
+
+dreamer.tasks.compress-cues
+    Compression des repères de mémoire | Memory cue compression
+
+dreamer.tasks.compress-cues.schedule
+    Planification : repères de mémoire | Memory cue compression schedule
+
+dreamer.tasks.curate
+    Tri de la mémoire | Memory curation
+
+dreamer.tasks.curate.schedule
+    Planification : tri de la mémoire | Memory curation schedule
+
+dreamer.tasks.curate-workspace
+    Tri de la mémoire de l’espace de travail | Workspace memory curation
+
+dreamer.tasks.curate-workspace.schedule
+    Planification : tri de la mémoire de l’espace | Workspace memory curation schedule
+
+dreamer.tasks.keeper
+    Gardien de la mémoire | Memory keeper
+
+dreamer.tasks.keeper.apply
+    Comment le gardien de la mémoire applique les changements | Memory keeper applies changes
+    - Proposer chaque modification | Propose every change
+    - Appliquer si très sûr (90 ou plus), proposer le reste | Apply when very sure (90 or above), propose the rest
+
+dreamer.tasks.keeper.projects
+    Projets du gardien de la mémoire | Memory keeper projects
+
+dreamer.tasks.keeper.schedule
+    Planification du gardien de la mémoire | Memory keeper schedule
+
+dreamer.tasks.lift-workspace
+    Passage à la mémoire de l’espace de travail | Workspace memory promotion
+
+dreamer.tasks.lift-workspace.schedule
+    Planification : passage à la mémoire de l’espace | Workspace memory promotion schedule
+
+dreamer.tasks.maintain-docs
+    Entretien de la documentation | Documentation maintenance
+
+dreamer.tasks.maintain-docs.schedule
+    Planification : entretien de la documentation | Documentation maintenance schedule
+
+dreamer.tasks.reflect-events
+    Examen des erreurs répétées | Recurring mistake review
+
+dreamer.tasks.reflect-events.schedule
+    Planification : examen des erreurs | Recurring mistake review schedule
+
+dreamer.tasks.refresh-primers
+    Mise à jour des réponses fréquentes | Primer refresh
+
+dreamer.tasks.refresh-primers.schedule
+    Planification : mise à jour des réponses | Primer refresh schedule
+
+dreamer.tasks.review-user-memories
+    Examen de la mémoire sur l’utilisateur | User memory review
+
+dreamer.tasks.review-user-memories.schedule
+    Planification : mémoire sur l’utilisateur | User memory review schedule
+
+embedding
+    Embeddings
+
+embedding.api_key
+    Clé d’API des embeddings | Embedding API key
+
+embedding.dimensions
+    Dimensions des embeddings | Embedding dimensions
+
+embedding.document_prefix
+    Préfixe des documents | Document prefix
+
+embedding.endpoint
+    Point d’accès des embeddings | Embedding endpoint
+
+embedding.input_type
+    Type d’entrée des documents | Document input type
+
+embedding.max_input_tokens
+    Nombre maximal de tokens en entrée | Maximum input tokens
+
+embedding.model
+    Modèle d’embeddings | Embedding model
+
+embedding.module
+    Module d’embeddings | Embedding module
+
+embedding.provider
+    Fournisseur d’embeddings | Embedding provider
+    - Moteur d’IA local | Local AI Engine
+    - Service compatible avec OpenAI | OpenAI-compatible service
+    - Désactivé | Off
+
+embedding.query_input_type
+    Type d’entrée des recherches | Query input type
+
+embedding.query_instruction
+    Instruction de recherche | Query instruction
+
+embedding.truncate
+    Mode de troncature | Truncation mode
+
+execute_threshold_percentage
+    Seuil de réduction du contexte | Execute threshold
+
+execute_threshold_tokens
+    Seuil de réduction (tokens) | Execute threshold in tokens
+
+history_budget_percentage
+    Budget de l’historique | History budget
+
+keep_reasoning_tokens
+    Tokens de raisonnement conservés | Kept reasoning tokens
+
+keep_subagents
+    Garder les discussions de résumé | Keep summary sessions
+
+language
+    Langue des résumés | Summary language
+    - Anglais | English
+    - Arabe (العربية) | Arabic (العربية)
+    - Bengali (বাংলা) | Bangla (বাংলা)
+    - Chinois (中文) | Chinese (中文)
+    - Tchèque (Čeština) | Czech (Čeština)
+    - Danois (dansk) | Danish (dansk)
+    - Néerlandais (Nederlands) | Dutch (Nederlands)
+    - Finnois (suomi) | Finnish (suomi)
+    - Français | French (français)
+    - Allemand (Deutsch) | German (Deutsch)
+    - Grec (Ελληνικά) | Greek (Ελληνικά)
+    - Hébreu (עברית) | Hebrew (עברית)
+    - Hindi (हिन्दी)
+    - Hongrois (magyar) | Hungarian (magyar)
+    - Indonésien (Indonesia) | Indonesian (Indonesia)
+    - Italien (Italiano) | Italian (Italiano)
+    - Japonais (日本語) | Japanese (日本語)
+    - Coréen (한국어) | Korean (한국어)
+    - Malais (Melayu) | Malay (Melayu)
+    - Norvégien (norsk) | Norwegian (norsk)
+    - Persan (فارسی) | Persian (فارسی)
+    - Polonais (polski) | Polish (polski)
+    - Portugais (Português) | Portuguese (Português)
+    - Roumain (română) | Romanian (română)
+    - Russe (Русский) | Russian (Русский)
+    - Espagnol (Español) | Spanish (Español)
+    - Suédois (Svenska) | Swedish (Svenska)
+    - Thaï (ไทย) | Thai (ไทย)
+    - Turc (Türkçe) | Turkish (Türkçe)
+    - Ukrainien (Українська) | Ukrainian (Українська)
+    - Ourdou (اردو) | Urdu (اردو)
+    - Vietnamien (Tiếng Việt) | Vietnamese (Tiếng Việt)
+    - Abkhaze | Abkhazian
+    - Afar
+    - Afrikaans
+    - Akan
+    - Albanais (shqip) | Albanian (shqip)
+    - Amharique (አማርኛ) | Amharic (አማርኛ)
+    - Aragonais | Aragonese
+    - Arménien (հայերեն) | Armenian (հայերեն)
+    - Assamais (অসমীয়া) | Assamese (অসমীয়া)
+    - Avar | Avaric
+    - Avestique | Avestan
+    - Aymara
+    - Azerbaïdjanais (azərbaycan) | Azerbaijani (azərbaycan)
+    - Bambara (bamanakan)
+    - Bachkir (башҡорт) | Bashkir (башҡорт)
+    - Basque (euskara)
+    - Biélorusse (беларуская) | Belarusian (беларуская)
+    - Bhodjpouri | Bhojpuri
+    - Bichelamar | Bislama
+    - Bosniaque (bosanski) | Bosnian (bosanski)
+    - Breton (brezhoneg)
+    - Bulgare (български) | Bulgarian (български)
+    - Birman (မြန်မာ) | Burmese (မြန်မာ)
+    - Catalan (català)
+    - Chamorro
+    - Tchétchène (нохчийн) | Chechen (нохчийн)
+    - Slavon d’église | Church Slavic
+    - Tchouvache (чӑваш чӗлхи) | Chuvash (чӑваш чӗлхи)
+    - Cornique (kernewek) | Cornish (kernewek)
+    - Corse | Corsican
+    - Cree
+    - Croate (Hrvatski) | Croatian (Hrvatski)
+    - Maldivien | Divehi
+    - Dzongkha (རྫོང་ཁ)
+    - Espéranto | Esperanto
+    - Estonien (eesti) | Estonian (eesti)
+    - Éwé (eʋegbe) | Ewe (eʋegbe)
+    - Féroïen (føroyskt) | Faroese (føroyskt)
+    - Fidjien | Fijian
+    - Peul (Pulaar) | Fula (Pulaar)
+    - Galicien (galego) | Galician (galego)
+    - Ganda (Luganda)
+    - Géorgien (ქართული) | Georgian (ქართული)
+    - Guarani
+    - Goudjarati (ગુજરાતી) | Gujarati (ગુજરાતી)
+    - Créole haïtien | Haitian Creole
+    - Haoussa | Hausa
+    - Hébreu (עברית), ancien code iw | Hebrew (עברית), old code iw
+    - Héréro | Herero
+    - Hiri motu | Hiri Motu
+    - Islandais (íslenska) | Icelandic (íslenska)
+    - Ido
+    - Igbo
+    - Indonésien (Indonesia), ancien code in | Indonesian (Indonesia), old code in
+    - Interlingua | Interlingua (interlingua)
+    - Interlingue
+    - Inuktitut
+    - Inupiaq
+    - Irlandais (Gaeilge) | Irish (Gaeilge)
+    - Javanais (Jawa) | Javanese (Jawa)
+    - Javanais (Jawa), ancien code jw | Javanese (Jawa), old code jw
+    - Groenlandais (kalaallisut) | Kalaallisut (kalaallisut)
+    - Kannada (ಕನ್ನಡ)
+    - Kanouri | Kanuri
+    - Cachemiri (کٲشُر) | Kashmiri (کٲشُر)
+    - Kazakh (қазақ тілі)
+    - Khmer (ខ្មែរ)
+    - Kikuyu (Gikuyu)
+    - Kinyarwanda (Ikinyarwanda)
+    - Komi
+    - Kikongo | Kongo
+    - Kuanyama
+    - Kurde (kurdî (kurmancî)) | Kurdish (kurdî (kurmancî))
+    - Kirghize (кыргызча) | Kyrgyz (кыргызча)
+    - Lao (ລາວ)
+    - Latin
+    - Letton (latviešu) | Latvian (latviešu)
+    - Limbourgeois | Limburgish
+    - Lingala (lingála)
+    - Lituanien (lietuvių) | Lithuanian (lietuvių)
+    - Luba-katanga (Tshiluba) | Luba-Katanga (Tshiluba)
+    - Luxembourgeois (Lëtzebuergesch) | Luxembourgish (Lëtzebuergesch)
+    - Macédonien (македонски) | Macedonian (македонски)
+    - Malgache | Malagasy
+    - Malayalam (മലയാളം)
+    - Maltais (Malti) | Maltese (Malti)
+    - Mannois (Gaelg) | Manx (Gaelg)
+    - Marathi (मराठी)
+    - Marshallais | Marshallese
+    - Mongol (монгол) | Mongolian (монгол)
+    - Maori | Māori
+    - Nauruan | Nauru
+    - Navajo
+    - Ndonga
+    - Népalais (नेपाली) | Nepali (नेपाली)
+    - Ndébélé du Nord (isiNdebele) | North Ndebele (isiNdebele)
+    - Same du Nord (davvisámegiella) | Northern Sami (davvisámegiella)
+    - Norvégien bokmål (norsk bokmål) | Norwegian Bokmål (norsk bokmål)
+    - Norvégien nynorsk (norsk nynorsk) | Norwegian Nynorsk (norsk nynorsk)
+    - Nyanja
+    - Occitan | Occitan (occitan)
+    - Odia (ଓଡ଼ିଆ)
+    - Ojibwa
+    - Oromo (Oromoo)
+    - Ossète (ирон) | Ossetic (ирон)
+    - Pali
+    - Pachto (پښتو) | Pashto (پښتو)
+    - Pendjabi (ਪੰਜਾਬੀ) | Punjabi (ਪੰਜਾਬੀ)
+    - Quechua (Runasimi)
+    - Roumain (română), ancien code mo | Romanian (română), old code mo
+    - Romanche (rumantsch) | Romansh (rumantsch)
+    - Roundi (Ikirundi) | Rundi (Ikirundi)
+    - Samoan
+    - Sango (Sängö)
+    - Sanskrit (संस्कृत भाषा)
+    - Sarde (sardu) | Sardinian (sardu)
+    - Gaélique écossais (Gàidhlig) | Scottish Gaelic (Gàidhlig)
+    - Serbe (српски) | Serbian (српски)
+    - Serbo-croate | Serbo-Croatian
+    - Shona (chiShona)
+    - Yi du Sichuan (ꆈꌠꉙ) | Sichuan Yi (ꆈꌠꉙ)
+    - Sindhi (سنڌي)
+    - Cingalais (සිංහල) | Sinhala (සිංහල)
+    - Slovaque (Slovenčina) | Slovak (Slovenčina)
+    - Slovène (slovenščina) | Slovenian (slovenščina)
+    - Somali (Soomaali)
+    - Ndébélé du Sud | South Ndebele
+    - Sotho du Sud (Sesotho) | Southern Sotho (Sesotho)
+    - Soundanais (Basa Sunda) | Sundanese (Basa Sunda)
+    - Swahili (Kiswahili)
+    - Swati
+    - Tagalog
+    - Tahitien | Tahitian
+    - Tadjik (тоҷикӣ) | Tajik (тоҷикӣ)
+    - Tamoul (தமிழ்) | Tamil (தமிழ்)
+    - Tatar (татар)
+    - Télougou (తెలుగు) | Telugu (తెలుగు)
+    - Tibétain (བོད་སྐད་) | Tibetan (བོད་སྐད་)
+    - Tigrigna (ትግርኛ) | Tigrinya (ትግርኛ)
+    - Tongien (lea fakatonga) | Tongan (lea fakatonga)
+    - Tsonga
+    - Tswana (Setswana)
+    - Turkmène (Türkmen dili) | Turkmen (Türkmen dili)
+    - Twi
+    - Ouïghour (ئۇيغۇرچە) | Uyghur (ئۇيغۇرچە)
+    - Ouzbek (oʻzbek) | Uzbek (o‘zbek)
+    - Venda
+    - Volapük
+    - Wallon | Walloon
+    - Gallois (Cymraeg) | Welsh (Cymraeg)
+    - Frison occidental (Frysk) | Western Frisian (Frysk)
+    - Wolof
+    - Xhosa (IsiXhosa)
+    - Yiddish (ייִדיש)
+    - Yiddish (ייִדיש), ancien code ji | Yiddish (ייִדיש), old code ji
+    - Yoruba (Èdè Yorùbá)
+    - Zhuang (Vahcuengh)
+    - Zoulou (isiZulu) | Zulu (isiZulu)
+    - Anglais, indiqué dans le prompt | English, stated in the prompt
+
+memory
+    Mémoire | Memory
+
+memory.auto_promote
+    Enregistrer en mémoire depuis les résumés | Save memories from summaries
+
+memory.auto_search
+    Recherche automatique en mémoire | Automatic memory search
+
+memory.auto_search.enabled
+    Activer la recherche automatique | Enable automatic search
+
+memory.auto_search.min_prompt_chars
+    Longueur minimale du message | Minimum prompt length
+
+memory.auto_search.score_threshold
+    Score minimal de recherche | Search score threshold
+
+memory.enabled
+    Activer la mémoire | Enable memory
+
+memory.git_commit_indexing
+    Indexation des commits | Commit indexing
+
+memory.git_commit_indexing.enabled
+    Activer l’indexation des commits | Enable commit indexing
+
+memory.git_commit_indexing.max_commits
+    Nombre maximal de commits indexés | Maximum indexed commits
+
+memory.git_commit_indexing.since_days
+    Ancienneté des commits indexés | Commit indexing lookback
+
+memory.injection_budget_tokens
+    Budget de mémoire dans le contexte | Memory injection budget
+
+mural
+    Image de la mémoire | Memory mural
+
+mural.enabled
+    Activer l’image de la mémoire | Enable memory mural
+
+project_docs
+    Documents du projet | Project documents
+
+project_docs.enabled
+    Inclure les documents du projet | Include project documents
+
+prompt_surface
+    Prompts prédéfinis | Prompt presets
+
+prompt_surface.default
+    Prompt prédéfini par défaut | Default prompt preset
+
+prompt_surface.guidance_override_path
+    Fichier qui remplace les consignes | Guidance override file
+
+prompt_surface.guidance_override_text
+    Texte qui remplace les consignes | Guidance override text
+
+prompt_surface.models
+    Prompts prédéfinis par modèle | Model prompt presets
+
+prompt_surface.tool_descriptions
+    Descriptions d’outils personnalisées | Tool description overrides
+
+prompt_surface.tool_descriptions.ctx_expand
+    Description de ctx_expand | ctx_expand description
+
+prompt_surface.tool_descriptions.ctx_keep
+    Description de ctx_keep | ctx_keep description
+
+prompt_surface.tool_descriptions.ctx_memory
+    Description de ctx_memory | ctx_memory description
+
+prompt_surface.tool_descriptions.ctx_note
+    Description de ctx_note | ctx_note description
+
+prompt_surface.tool_descriptions.ctx_reduce
+    Description de ctx_reduce | ctx_reduce description
+
+prompt_surface.tool_descriptions.ctx_search
+    Description de ctx_search | ctx_search description
+
+protected_tokens
+    Tokens protégés | Protected tokens
+
+protected_tools
+    Outils protégés | Protected tools
+
+rerank
+    Reclassement des résultats | Search reranking
+
+rerank.enabled
+    Activer le reclassement | Enable search reranking
+
+rerank.provider
+    Reclassement (ancien réglage) | Reranking (older setting)
+
+rerank.timeout_ms
+    Délai maximal du reclassement | Reranking timeout
+
+rerank.top_n
+    Nombre de candidats à reclasser | Reranking candidate count
+
+rerank_backend
+    Service de reclassement | Reranker backend
+
+rerank_backend.api_key
+    Clé d’API du reclassement | Reranker API key
+
+rerank_backend.endpoint
+    Point d’accès du reclassement | Reranker endpoint
+
+rerank_backend.model
+    Modèle de reclassement | Reranker model
+
+rerank_backend.module
+    Module de reclassement | Reranker module
+
+rerank_backend.provider
+    Fournisseur du reclassement | Reranker provider
+    - Moteur d’IA local | Local AI Engine
+    - Service distant | Remote service

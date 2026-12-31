@@ -1,0 +1,506 @@
+=== reminders.complete, with the standing approval
+
+Mark a reminder as done
+
+Mark this reminder as done?
+
+Reminders
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on marking reminders as done in this list without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow marking reminders as done in this list ]
+[ Don’t allow ]
+
+
+=== reminders.edit, a new due time with alerts
+
+Edit a reminder
+
+Edit this reminder?
+
+Reminders
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on editing reminders in this list without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow editing reminders in this list ]
+[ Don’t allow ]
+
+
+=== events.create, with the standing approval
+
+Create an event
+
+Create this event?
+
+Calendar
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on creating events in this calendar without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow creating events in this calendar ]
+[ Don’t allow ]
+
+
+=== events.edit, an event with an invitee, once only
+
+Edit an event
+
+Edit this event?
+
+Calendar
+
+
+    Change
+        The invitees may be notified.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== events.delete
+
+Delete an event
+
+Delete this event?
+
+Calendar
+
+
+    Change
+        The invitees may be notified.
+        The event may have details that aren’t shown here. This can’t be undone in Alfonso.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== contacts.edit, a contact in two groups, one of them shared
+
+Edit a contact
+
+Edit this contact?
+
+Contacts
+
+
+    Change
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== reminders.delete, a text near the size limit
+
+Delete a reminder
+
+Delete this reminder?
+
+Reminders
+
+
+    Change
+        The reminder may have details that aren’t shown here. This can’t be undone in Alfonso.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== notes.create, with the standing approval
+
+Create a note
+
+Create this note?
+
+Notes
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on creating notes in this folder without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow creating notes in this folder ]
+[ Don’t allow ]
+
+
+=== notes.append, with the standing approval
+
+Add to a note
+
+Add this text to the note?
+
+Notes
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on adding text to notes in this folder without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow adding text to notes in this folder ]
+[ Don’t allow ]
+
+
+=== notes.append, in a shared folder, once only
+
+Add to a note
+
+Add this text to the note?
+
+Notes
+
+
+    Change
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== notes.edit, with the standing approval
+
+Replace text in a note
+
+Replace this text in the note?
+
+Notes
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on replacing text in notes in this folder without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow replacing text in notes in this folder ]
+[ Don’t allow ]
+
+
+=== notes.delete, once only
+
+Delete a note
+
+Delete this note?
+
+Notes
+
+
+    Change
+        Notes keeps the note in Recently Deleted for up to 30 days.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== reminders.complete
+
+Mark a reminder as done
+
+Mark this reminder as done?
+
+Reminders
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on marking reminders as done in this list without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow marking reminders as done in this list ]
+[ Don’t allow ]
+
+
+=== reminders.reopen
+
+Mark a reminder as not done
+
+Mark this reminder as not done?
+
+Reminders
+
+
+    Change
+        Nothing in this reminder would be different.
+        “Always allow” also approves this change. This Fonso can then go on marking reminders as not done in this list without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow marking reminders as not done in this list ]
+[ Don’t allow ]
+
+
+=== reminders.create
+
+Create a reminder
+
+Create this reminder?
+
+Reminders
+
+
+    Change
+        No alert is added for the due time.
+        “Always allow” also approves this change. This Fonso can then go on creating reminders in this list without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow creating reminders in this list ]
+[ Don’t allow ]
+
+
+=== reminders.edit
+
+Edit a reminder
+
+Edit this reminder?
+
+Reminders
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on editing reminders in this list without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow editing reminders in this list ]
+[ Don’t allow ]
+
+
+=== events.create
+
+Create an event
+
+Create this event?
+
+Calendar
+
+
+    Change
+        Nothing in this event would be different.
+        “Always allow” also approves this change. This Fonso can then go on creating events in this calendar without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow creating events in this calendar ]
+[ Don’t allow ]
+
+
+=== events.edit
+
+Edit an event
+
+Edit this event?
+
+Calendar
+
+
+    Change
+        The event’s location is also a place on the map. This change removes that place and leaves only the text of the location, if there is any.
+        “Always allow” also approves this change. This Fonso can then go on editing events in this calendar without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow editing events in this calendar ]
+[ Don’t allow ]
+
+
+=== contacts.create
+
+Create a contact
+
+Create this contact?
+
+Contacts
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on creating contacts in this place without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow creating contacts in this place ]
+[ Don’t allow ]
+
+
+=== contacts.edit
+
+Edit a contact
+
+Edit this contact?
+
+Contacts
+
+
+    Change
+        Nothing in this contact would be different.
+        “Always allow” also approves this change. This Fonso can then go on editing contacts in this place without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow editing contacts in this place ]
+[ Don’t allow ]
+
+
+=== notes.create
+
+Create a note
+
+Create this note?
+
+Notes
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on creating notes in this folder without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow creating notes in this folder ]
+[ Don’t allow ]
+
+
+=== notes.append
+
+Add to a note
+
+Add this text to the note?
+
+Notes
+
+
+    Change
+        Added as an unticked item.
+        “Always allow” also approves this change. This Fonso can then go on adding text to notes in this folder without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow adding text to notes in this folder ]
+[ Don’t allow ]
+
+
+=== notes.edit
+
+Replace text in a note
+
+Replace this text in the note?
+
+Notes
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on replacing text in notes in this folder without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow replacing text in notes in this folder ]
+[ Don’t allow ]
+
+
+=== reminders.delete
+
+Delete a reminder
+
+Delete this reminder?
+
+Reminders
+
+
+    Change
+        The reminder may have details that aren’t shown here. This can’t be undone in Alfonso.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== events.delete
+
+Delete an event
+
+Delete this event?
+
+Calendar
+
+
+    Change
+        The invitees may be notified.
+        The event may have details that aren’t shown here. This can’t be undone in Alfonso.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== contacts.delete
+
+Delete a contact
+
+Delete this contact?
+
+Contacts
+
+
+    Change
+        This removes the contact from its account and from every group it is in, not only from the place on this card.
+        The contact may have details that aren’t shown here. This can’t be undone in Alfonso.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== notes.delete
+
+Delete a note
+
+Delete this note?
+
+Notes
+
+
+    Change
+        Notes keeps the note in Recently Deleted for up to 30 days.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== notes.append, to a plain list
+
+Add to a note
+
+Add this text to the note?
+
+Notes
+
+
+    Change
+        Added as a list item.
+        “Always allow” also approves this change. This Fonso can then go on adding text to notes in this folder without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow adding text to notes in this folder ]
+[ Don’t allow ]
+
+
+=== notes.delete, with details not shown
+
+Delete a note
+
+Delete this note?
+
+Notes
+
+
+    Change
+        The note may have details that aren’t shown here. This can’t be undone in Alfonso.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== ability-note-folders
+
+Let Cedar use Notes?
+
+@cortexkit · version 1.0.0
+It can read.
+This gives the Fonso read access only. Making changes is a separate setting.
+
+Notes
+
+
+    Note folders it may read
+        ( ) Work
+
+[ Allow ]
+[ Decline ]

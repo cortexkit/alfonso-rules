@@ -73,6 +73,8 @@ key_store_unavailable = { $computer ->
        *[other] Der Passwortspeicher von { $computer } ist gesperrt oder antwortet nicht.
     }
     .help = Entsperre den Passwortspeicher, damit der Tresor seinen Schlüssel lesen kann.
+restore_no_recovery_key = Der Tresor in dieser Sicherung hatte nie einen Wiederherstellungsschlüssel. Deshalb kann niemand die gesicherte Kopie des Tresors öffnen. Deine anderen Daten lassen sich trotzdem wiederherstellen.
+    .help = Melde dich auf diesem Computer neu an und speichere deine Schlüssel und Passwörter noch einmal.
 needs_recovery_key = Der Tresor braucht den Wiederherstellungsschlüssel für diese Sicherung.
     .help = Gib den Wiederherstellungsschlüssel ein, den du hattest, als die Sicherung gemacht wurde.
 needs_sign_in = Um einen gespeicherten Schlüssel oder eine Anmeldung musst du dich kümmern.

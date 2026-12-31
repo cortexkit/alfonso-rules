@@ -1160,6 +1160,9 @@ task_cost_changed
     all: 这个任务可能的费用在批准之后有了变化，因此任务在下一步之前停止了。
         help: 请让给出这个任务的 Fonso 重新开始它。届时会重新检查费用。
 
+task_cost_declined
+    all: 你没有批准下一步的开支，因此任务已停止。
+
 task_ended_without_result
     all: 这个任务因出错而结束，没有交付任何结果。
 

@@ -1,0 +1,106 @@
+编辑日程
+    日历“A calendar”（An account）
+
+将提醒事项标记为已完成
+    列表“Example”（iCloud）
+
+将提醒事项标记为未完成
+    未命名的列表（iCloud）
+
+创建提醒事项
+    列表“Example”
+
+编辑提醒事项
+    未命名的列表
+
+创建日程
+    日历“Example”（iCloud）
+
+编辑日程
+    未命名的日历（iCloud）
+
+创建联系人
+    “Example”中的联系人
+
+编辑联系人
+    未命名账户或联系人列表中的联系人
+
+创建备忘录
+    文件夹“Example”（iCloud）
+
+向备忘录添加文字
+    未命名的文件夹（iCloud）
+
+替换备忘录中的文字
+    文件夹“Example”
+
+删除提醒事项
+    未命名的列表
+
+删除日程
+    日历“Example”（iCloud）
+
+删除联系人
+    未命名账户或联系人列表中的联系人（iCloud）
+
+Sample：所有聊天
+
+Sample：1 个应用
+
+Sample：3 个应用
+
+Sample：1 个应用和 2 个日历
+
+Sample：1 个日历
+
+Sample：3 个日历
+
+Sample：1 个日历和 2 个聊天
+
+Sample：1 个聊天
+
+Sample：3 个聊天
+
+Sample：1 个聊天和 2 条命令
+
+Sample：1 条命令
+
+Sample：3 条命令
+
+Sample：1 条命令和 2 个联系人列表
+
+Sample：1 个联系人列表
+
+Sample：3 个联系人列表
+
+Sample：1 个联系人列表和 2 条邮件命令
+
+Sample：1 条邮件命令
+
+Sample：3 条邮件命令
+
+Sample：1 条邮件命令和 2 个邮箱
+
+Sample：1 个邮箱
+
+Sample：3 个邮箱
+
+Sample：1 个邮箱和 2 个备忘录文件夹
+
+Sample：1 个备忘录文件夹
+
+Sample：3 个备忘录文件夹
+
+Sample：1 个备忘录文件夹和 2 个提醒事项列表
+
+Sample：1 个提醒事项列表
+
+Sample：3 个提醒事项列表
+
+Sample：1 个提醒事项列表和 2 个网站
+
+Sample：1 个网站
+
+Sample：3 个网站
+
+Sample：1 个网站和 2 个应用

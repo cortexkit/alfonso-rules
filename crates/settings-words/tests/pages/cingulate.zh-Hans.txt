@@ -1,0 +1,6 @@
+card_check
+    批准时验证身份 | Verify it's you for approvals
+    - 轻点即可批准 | Tap to approve
+    - 验证身份后才能批准 | Verify it's you to approve
+    balanced, open: 日常批准需要轻点一下 | Everyday approvals need a tap
+    careful, locked: 日常批准需要你验证身份 | Everyday approvals need you to verify it's you

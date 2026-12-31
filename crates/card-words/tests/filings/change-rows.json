@@ -1,0 +1,892 @@
+{
+ "grants": [
+  {
+   "id": "reminders.complete",
+   "subject_label": "Mark reminders as done",
+   "scope_label": "The list “Example” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "reminders.complete"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "list",
+      "place": "Example",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "reminders.reopen",
+   "subject_label": "Mark reminders as not done",
+   "scope_label": "The list “Untitled” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "reminders.reopen"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "list",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "reminders.create",
+   "subject_label": "Create reminders",
+   "scope_label": "The list “Example”",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "reminders.create"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "list",
+      "place": "Example"
+     }
+    }
+   }
+  },
+  {
+   "id": "reminders.edit",
+   "subject_label": "Edit reminders",
+   "scope_label": "The list “Untitled”",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "reminders.edit"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "list"
+     }
+    }
+   }
+  },
+  {
+   "id": "events.create",
+   "subject_label": "Create events",
+   "scope_label": "The calendar “Example” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "events.create"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "calendar",
+      "place": "Example",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "events.edit",
+   "subject_label": "Edit events",
+   "scope_label": "The calendar “Untitled” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "events.edit"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "calendar",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "contacts.create",
+   "subject_label": "Create contacts",
+   "scope_label": "The contacts in “Example”",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "contacts.create"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "contacts",
+      "place": "Example"
+     }
+    }
+   }
+  },
+  {
+   "id": "contacts.edit",
+   "subject_label": "Edit contacts",
+   "scope_label": "The contacts in “Untitled”",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "contacts.edit"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "contacts"
+     }
+    }
+   }
+  },
+  {
+   "id": "notes.create",
+   "subject_label": "Create notes",
+   "scope_label": "The folder “Example” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "notes.create"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "folder",
+      "place": "Example",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "notes.append",
+   "subject_label": "Add text to notes",
+   "scope_label": "The folder “Untitled” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "notes.append"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "folder",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "notes.edit",
+   "subject_label": "Replace text in notes",
+   "scope_label": "The folder “Example”",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "notes.edit"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "folder",
+      "place": "Example"
+     }
+    }
+   }
+  },
+  {
+   "id": "reminders.delete",
+   "subject_label": "Delete reminders",
+   "scope_label": "The list “Untitled”",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "reminders.delete"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "list"
+     }
+    }
+   }
+  },
+  {
+   "id": "events.delete",
+   "subject_label": "Delete events",
+   "scope_label": "The calendar “Example” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "events.delete"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "calendar",
+      "place": "Example",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "contacts.delete",
+   "subject_label": "Delete contacts",
+   "scope_label": "The contacts in “Untitled” (iCloud)",
+   "words": {
+    "subject_label": {
+     "code": "change_permission",
+     "values": {
+      "change": "contacts.delete"
+     }
+    },
+    "scope_label": {
+     "code": "change_permission_place",
+     "values": {
+      "kind": "contacts",
+      "account": "iCloud"
+     }
+    }
+   }
+  },
+  {
+   "id": "all-chats",
+   "subject_label": "History",
+   "scope_label": "Sample: All chats",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_all_chats",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "one-app",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 app",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_app"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-app",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 apps",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_app"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-app",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 app and 2 calendars",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_app",
+      "second_count": 2,
+      "second_noun": "noun_calendar"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-calendar",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 calendar",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_calendar"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-calendar",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 calendars",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_calendar"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-calendar",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 calendar and 2 chats",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_calendar",
+      "second_count": 2,
+      "second_noun": "noun_chat"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-chat",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 chat",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_chat"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-chat",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 chats",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_chat"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-chat",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 chat and 2 commands",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_chat",
+      "second_count": 2,
+      "second_noun": "noun_command"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-command",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 command",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_command"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-command",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 commands",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_command"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-command",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 command and 2 contact groups",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_command",
+      "second_count": 2,
+      "second_noun": "noun_contact_group"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-contact_group",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 contact group",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_contact_group"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-contact_group",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 contact groups",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_contact_group"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-contact_group",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 contact group and 2 mail commands",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_contact_group",
+      "second_count": 2,
+      "second_noun": "noun_mail_command"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-mail_command",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 mail command",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_mail_command"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-mail_command",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 mail commands",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_mail_command"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-mail_command",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 mail command and 2 mailboxes",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_mail_command",
+      "second_count": 2,
+      "second_noun": "noun_mailbox"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-mailbox",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 mailbox",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_mailbox"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-mailbox",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 mailboxes",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_mailbox"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-mailbox",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 mailbox and 2 note folders",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_mailbox",
+      "second_count": 2,
+      "second_noun": "noun_note_folder"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-note_folder",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 note folder",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_note_folder"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-note_folder",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 note folders",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_note_folder"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-note_folder",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 note folder and 2 reminder lists",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_note_folder",
+      "second_count": 2,
+      "second_noun": "noun_reminder_list"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-reminder_list",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 reminder list",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_reminder_list"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-reminder_list",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 reminder lists",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_reminder_list"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-reminder_list",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 reminder list and 2 sites",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_reminder_list",
+      "second_count": 2,
+      "second_noun": "noun_site"
+     }
+    }
+   }
+  },
+  {
+   "id": "one-site",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 site",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_site"
+     }
+    }
+   }
+  },
+  {
+   "id": "three-site",
+   "subject_label": "History",
+   "scope_label": "Sample: 3 sites",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_count",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 3,
+      "noun": "noun_site"
+     }
+    }
+   }
+  },
+  {
+   "id": "two-counts-site",
+   "subject_label": "History",
+   "scope_label": "Sample: 1 site and 2 apps",
+   "words": {
+    "subject_label": "as_written",
+    "scope_label": {
+     "code": "ability_with_two_counts",
+     "values": {
+      "ability": {
+       "id": "@cortexkit/ability-sample",
+       "name": "Sample"
+      },
+      "count": 1,
+      "noun": "noun_site",
+      "second_count": 2,
+      "second_noun": "noun_app"
+     }
+    }
+   }
+  }
+ ]
+}

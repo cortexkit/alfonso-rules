@@ -1,0 +1,26 @@
+admit_direct_exec
+    本地程序直接运行作业 | Direct runs from local programs
+
+allow_named_ignored_files
+    明确指定的 Git 忽略文件 | Named Git-ignored files
+
+cancel_other_checkout_requires_force
+    取消作业前检查工作树 | Check the checkout before cancelling a job
+
+direct_exec_max_timeout_secs
+    直接运行的最长时限（秒） | Longest direct-run timeout (seconds)
+
+linux_jobs_online_by_default
+    Linux 作业默认联网 | Linux jobs online by default
+    balanced, open: Linux 构建作业可以访问互联网 | Linux build jobs can reach the internet
+    careful, locked: Linux 构建作业只有在提出请求时才能访问互联网 | Linux build jobs reach the internet only when they ask
+
+memory_sizes
+    作业的内存大小 | Job memory sizes
+
+network_routing
+    Linux 作业的互联网访问权限 | Internet access for Linux jobs
+    balanced, careful, locked, open: Linux 构建作业可以请求访问互联网 | Linux build jobs may ask for internet access
+
+worktree_roots
+    任务工作树的文件夹 | Task worktree folders

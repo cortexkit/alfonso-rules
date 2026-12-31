@@ -1,0 +1,16 @@
+login_sharing
+    Oturumları eşleştirilmiş bilgisayarlarla paylaş | Share logins with paired computers
+
+media_keys_for_new_keys
+    Ses ve medya için yeni anahtarlar | Voice and media keys
+    balanced, careful, open: Yeni sağlayıcı anahtarlarıyla ses ve medya için ödeme yapılabilir | New provider keys can pay for voice and media
+    locked: Yeni sağlayıcı anahtarlarıyla ses ve medya için ödeme yapmadan önce size sorulur | Each new provider key asks before it pays for voice and media
+
+secrets_sync
+    Kayıtlı anahtarları ve gizli bilgileri bilgisayarlarımda eşitle | Sync saved keys and secrets between your computers
+
+terminal_widening
+    ck auth ile erişimi genişletme onayı | Approval for ck auth changes that widen access
+    balanced, open: ck auth ile yapılan erişim değişiklikleri hemen geçerli olur | Access changes from ck auth apply at once
+    careful: ck auth ile yapılan erişim değişiklikleri, siz olduğunuzu doğrulayana kadar bekler | Access changes from ck auth wait until you verify it's you
+    locked: ck auth ile yapılan erişim değişiklikleri reddedilir; bunları yalnızca Alfonso uygulaması yapabilir | Access changes from ck auth are refused; only the Alfonso app can make them

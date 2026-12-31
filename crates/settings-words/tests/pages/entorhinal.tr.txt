@@ -1,0 +1,5 @@
+agent_requests
+    Fonsoların istekleri | Fonso requests
+    balanced, careful: Fonsoların proje ve paket istekleri, “Her zaman izin ver” seçeneğiyle size sorulur | Fonsos' project and package requests ask you, with Always allow
+    locked: Fonsoların proje ve paket istekleri, bilgisayarın kimlik doğrulamasıyla size sorulur | Fonsos' project and package requests ask you with the computer's check
+    open: Fonsoların proje ve paket istekleri sormadan yerine getirilir | Fonsos' project and package requests go ahead without asking

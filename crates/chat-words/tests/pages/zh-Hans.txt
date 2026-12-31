@@ -2163,6 +2163,11 @@ list/not_deleted
     未删除：‹reason›
 
 
+list/notice_sent
+    Sent a notice
+    发送了一条提示
+
+
 list/older_need_update
     Older messages need a newer version of CortexKit. Update it on this computer to read them.
     要读取较早的消息，需要较新版本的 CortexKit。请更新这台电脑上的 CortexKit。
@@ -3250,6 +3255,11 @@ steps/board_changes
     5 处更改
 
 
+steps/board_now
+    Working on the board
+    正在处理看板
+
+
 steps/board_read_did
     Read the board 3 times
     读取了 3 次看板
@@ -3754,6 +3764,11 @@ steps/note_write_title
     写笔记
 
 
+steps/notes_now
+    Working with notes
+    正在处理笔记
+
+
 steps/notice_send_did
     Sent 3 notices
     发送了 3 条提示
@@ -3825,6 +3840,11 @@ steps/panel_list_now
 steps/panel_list_title
     List consults
     列出咨询记录
+
+
+steps/panel_now
+    Working with a panel
+    正在处理顾问组咨询
 
 
 steps/panel_pause_now
@@ -4131,6 +4151,11 @@ steps/research_title
     查找资料
 
 
+steps/review_now
+    Working on a review
+    正在处理审阅事项
+
+
 steps/room_close_now
     Closing a room
     正在关闭聊天室
@@ -4274,6 +4299,11 @@ steps/rooms_manage_did
     管理了聊天室
 
 
+steps/rooms_now
+    Working with rooms
+    正在处理聊天室事务
+
+
 steps/run_command_now
     Running a command
     正在运行命令
@@ -4402,6 +4432,96 @@ steps/unknown_tool_now
 steps/unseen_tool_now
     Using ‹tool›
     正在使用 ‹tool›
+
+
+steps/unwritten_automation
+    Automation…
+    自动化…
+
+
+steps/unwritten_board
+    Board…
+    看板…
+
+
+steps/unwritten_browser
+    Browser…
+    浏览器…
+
+
+steps/unwritten_command
+    Command…
+    命令…
+
+
+steps/unwritten_computer
+    Computer…
+    电脑…
+
+
+steps/unwritten_file
+    File…
+    文件…
+
+
+steps/unwritten_file_change
+    File change…
+    文件更改…
+
+
+steps/unwritten_memory
+    Memory…
+    记忆…
+
+
+steps/unwritten_messages
+    Messages…
+    消息…
+
+
+steps/unwritten_note
+    Note…
+    笔记…
+
+
+steps/unwritten_panel
+    Panel…
+    顾问组…
+
+
+steps/unwritten_program
+    Program…
+    程序…
+
+
+steps/unwritten_question
+    Question…
+    问题…
+
+
+steps/unwritten_research
+    Research…
+    资料检索…
+
+
+steps/unwritten_review
+    Review…
+    审阅…
+
+
+steps/unwritten_room
+    Room…
+    聊天室…
+
+
+steps/unwritten_search
+    Search…
+    搜索…
+
+
+steps/unwritten_worker
+    Worker…
+    辅助智能体…
 
 
 steps/use_browser_did

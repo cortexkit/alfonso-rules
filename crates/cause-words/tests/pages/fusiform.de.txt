@@ -103,6 +103,9 @@ own_entries_not_backed_up
     all: Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment vielleicht nicht gesichert.
         help: Prüfe, ob noch Speicherplatz frei ist und ob dein Benutzerkonto die Dateien von „Modellkatalog“ ändern darf. Starte dann „Modellkatalog“ neu.
 
+price_history_delayed
+    all: Die aktuellen Modelle und Preise sind da, der Preisverlauf fehlt aber noch. „Modellkatalog“ versucht es automatisch weiter.
+
 proxy_unreachable
     all: „Modellkatalog“ kommt nicht durch den Proxy dieses Netzwerks.
         help: Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk kann dir die IT-Abteilung helfen.
@@ -139,4 +142,4 @@ vault_locked
 
 vault_not_answering
     all: „Modellkatalog“ wartet auf „Zugangsdaten-Tresor“. Bis der Tresor antwortet, bietet der Katalog keine Modelle an.
-        help: Falls das so bleibt, starte den Computer neu.
+        help: Falls das so bleibt, starte den „Zugangsdaten-Tresor“ oder den Computer neu.

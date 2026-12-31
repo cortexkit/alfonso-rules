@@ -103,6 +103,9 @@ own_entries_not_backed_up
     all: Kendi puanlarınız, işaretleriniz ve düzeltmeleriniz şu anda yedeklenmiyor olabilir.
         help: Diskte boş yer olduğunu ve kullanıcı hesabınızın Model Kataloğu dosyalarını değiştirebildiğini kontrol edin. Ardından Model Kataloğu bölümünü yeniden başlatın.
 
+price_history_delayed
+    all: Güncel modeller ve fiyatlar burada, ancak fiyat geçmişi henüz gelmedi. Model Kataloğu otomatik olarak denemeye devam ediyor.
+
 proxy_unreachable
     all: Model Kataloğu bu ağın proxy sunucusundan geçemiyor.
         help: Ayarlardaki proxy adresini kontrol edin. Şirket ağındaysanız bilgi işlem ekibiniz yardımcı olabilir.
@@ -139,4 +142,4 @@ vault_locked
 
 vault_not_answering
     all: Model Kataloğu, Kimlik Bilgileri Kasası bölümünü bekliyor. Kasa yanıt verene kadar hiçbir model sunmuyor.
-        help: Sorun sürerse bilgisayarı yeniden başlatın.
+        help: Sorun sürerse Kimlik Bilgileri Kasası bölümünü veya bilgisayarı yeniden başlatın.

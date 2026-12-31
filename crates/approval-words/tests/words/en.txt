@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   Declined on another device
 
+approval/approval_person_stopped
+  You stopped this
+
 approval/approval_recorded
   Approval recorded
 

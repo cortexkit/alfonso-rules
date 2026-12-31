@@ -1,0 +1,10 @@
+=== cases.json/file_question/desktop_get/reply/result ===
+Who: Lark asks
+Place: On studio
+Filed by: From Agent Foundational Toolkit
+State: You stopped this
+Ended: <at 10000>
+Card title: Fonso permission
+Card question: A Fonso wants to change inventory.txt
+Folder: /Users/alice/Work/orchard
+Reason: Update the orchard inventory.

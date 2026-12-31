@@ -146,6 +146,11 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.50.0
+
+- **`phone_approval::Ending` has one more end, `PersonStopped`:** the person has stopped the one who asked, and the card was taken back. `approval-words` has its sentence. Show it like `Withdrawn`, without a
+  button. An app that matches every end by name has one more to give.
+
 ### Moving to 0.49.0
 
 - **An app that draws the card for a saved password that goes to a program** says so with `phone_approval::Draws { program_input: true, .. }`, in `Approval::with_draws` and in

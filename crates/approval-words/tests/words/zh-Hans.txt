@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   已在另一台设备上拒绝
 
+approval/approval_person_stopped
+  你在回答前按了“停止”
+
 approval/approval_recorded
   批准已记录
 

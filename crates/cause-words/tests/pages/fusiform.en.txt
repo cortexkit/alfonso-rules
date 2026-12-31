@@ -103,6 +103,9 @@ own_entries_not_backed_up
     all: Your own grades, marks and corrections may not be backed up at the moment.
         help: Check that the disk has free space and that your account may change the files of Model Catalog. Then restart Model Catalog.
 
+price_history_delayed
+    all: The current models and prices are here, but the price history hasn’t arrived yet. Model Catalog keeps trying by itself.
+
 proxy_unreachable
     all: Model Catalog can’t get through this network’s proxy.
         help: Check the proxy address in the settings. On a company network, your IT department can help.
@@ -139,4 +142,4 @@ vault_locked
 
 vault_not_answering
     all: Model Catalog is waiting for the Credential Vault. Until the vault answers, it offers no models.
-        help: If this lasts, restart the computer.
+        help: If this lasts, restart the Credential Vault or the computer.

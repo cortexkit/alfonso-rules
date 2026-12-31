@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   Se rechazó desde otro dispositivo
 
+approval/approval_person_stopped
+  Lo detuviste tú
+
 approval/approval_recorded
   Aprobación registrada
 

@@ -1186,6 +1186,26 @@ Option: Bir kez çalıştır
 Hint: Onaylamak için siz olduğunuzu doğrulayın
 Option: Çalıştırma
 
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/later_answer/reply/result/elicitation ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/paired_app_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/phone_get/reply/result ===
+Card texts: tr
+Who: Lark onay istiyor
+Place: studio bilgisayarında
+State: Bunu siz durdurdunuz
+Ended: <at 10000>
+Question: Bir komut korumalı alanın dışında çalıştırılsın mı?
+Explanation: Korumalı alanın dışında, kimlik bilgilerinize ve dosyalarınıza tam erişimle çalışır.
+Target: Kabuk komutu
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: İzin verirseniz arka planda çalışmaya devam eder.
+Whose reason: Lark nedenini şöyle açıklıyor
+Reason: Show the inventory report in the example folder.
+
 === phone-approval/folder-choice-v1/answers.json/missing-feature/reply/result/elicitation ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/get/reply/result ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/list/reply/result/records/0 ===

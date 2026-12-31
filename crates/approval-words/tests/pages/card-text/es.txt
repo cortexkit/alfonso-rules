@@ -1186,6 +1186,26 @@ Option: Ejecutar una vez
 Hint: Para aprobar, verifica que eres tú
 Option: No ejecutar
 
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/later_answer/reply/result/elicitation ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/paired_app_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/phone_get/reply/result ===
+Card texts: es
+Who: Lark pregunta
+Place: En studio
+State: Lo detuviste tú
+Ended: <at 10000>
+Question: ¿Ejecutar un comando fuera del entorno aislado?
+Explanation: Se ejecuta fuera del entorno aislado, con acceso completo a tus credenciales y archivos.
+Target: Comando de shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si lo permites, seguirá ejecutándose en segundo plano.
+Whose reason: Por qué, en palabras de Lark
+Reason: Show the inventory report in the example folder.
+
 === phone-approval/folder-choice-v1/answers.json/missing-feature/reply/result/elicitation ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/get/reply/result ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/list/reply/result/records/0 ===

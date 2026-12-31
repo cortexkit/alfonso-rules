@@ -219,6 +219,7 @@ fn endings_and_outcomes_do_not_confuse_allowed_and_done() {
         (Ending::Expired, "Expired without an answer"),
         (Ending::Withdrawn, "Withdrawn before you answered"),
         (Ending::AccessAdded, "Access added"),
+        (Ending::PersonStopped, "You stopped this"),
     ] {
         let state = State::Settled(settled(ending, Some(Outcome::Done)));
         let heading = page(&phone_approval::Page { state, ..blank() }, &APP)

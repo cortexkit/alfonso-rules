@@ -363,6 +363,7 @@ impl OpenCard {
             // A Fonso that has passed a request on can still decline it. For the person it's over either way.
             _ if by == By::Fonso => Ending::Declined(None),
             _ if card.answer.access_was_added => Ending::AccessAdded,
+            _ if card.answer.person_stopped => Ending::PersonStopped,
             _ => Ending::Withdrawn,
         };
         let has_outcome = matches!(how, Ending::Allowed(_) | Ending::Unclear(_));

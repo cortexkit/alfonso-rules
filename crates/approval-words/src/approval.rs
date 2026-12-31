@@ -743,6 +743,7 @@ fn ending(lang: Language, settled: &Settled, kind: Option<&Kind>) -> Sentence {
         Ending::Expired => w::approval::approval_expired_unanswered(lang),
         Ending::Withdrawn => w::approval::approval_withdrawn(lang),
         Ending::AccessAdded => w::approval::approval_access_added(lang),
+        Ending::PersonStopped => w::approval::approval_person_stopped(lang),
     }
 }
 
@@ -771,7 +772,8 @@ fn outcome(
         | Ending::Unclear(_)
         | Ending::Expired
         | Ending::Withdrawn
-        | Ending::AccessAdded => return None,
+        | Ending::AccessAdded
+        | Ending::PersonStopped => return None,
     }
     // Settings and vault access have no Fonso acting on the result. Replace only the waiting
     // sentence there; when the computer reports a concrete outcome, its sentence still stands.

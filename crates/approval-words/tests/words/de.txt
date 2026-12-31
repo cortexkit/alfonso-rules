@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   Von einem anderen Gerät aus abgelehnt
 
+approval/approval_person_stopped
+  Du hast das gestoppt
+
 approval/approval_recorded
   Genehmigung erfasst
 

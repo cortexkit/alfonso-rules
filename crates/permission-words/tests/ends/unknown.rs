@@ -286,7 +286,7 @@ fn a_history_that_was_not_deleted_is_said_to_be_there_on_its_computer() {
     );
     assert_eq!(
         english(refused()),
-        "loft refused it, so the history there wasn’t deleted."
+        "loft refused, so the history there wasn’t deleted."
     );
     for state in [
         h::Deleting::Verifying,

@@ -322,6 +322,7 @@ fn an_ended_request_no_longer_sends_anybody_to_the_button_on_the_computer() {
         settled(Ending::Allowed(None)),
         settled(Ending::Declined(None)),
         settled(Ending::AccessAdded),
+        settled(Ending::PersonStopped),
         State::Over,
         State::Gone(phone_approval::Gone::NotThere),
     ] {

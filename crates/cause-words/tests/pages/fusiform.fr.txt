@@ -103,6 +103,9 @@ own_entries_not_backed_up
     all: Vos évaluations, vos marques et vos corrections ne sont peut-être pas sauvegardées en ce moment.
         help: Vérifiez qu’il reste de la place sur le disque et que votre compte utilisateur peut modifier les fichiers de « Catalogue de modèles ». Redémarrez ensuite « Catalogue de modèles ».
 
+price_history_delayed
+    all: Les modèles et les prix actuels sont là, mais l’historique des prix n’est pas encore arrivé. « Catalogue de modèles » continue automatiquement d’essayer de le télécharger.
+
 proxy_unreachable
     all: « Catalogue de modèles » n’arrive pas à passer par le proxy de ce réseau.
         help: Vérifiez l’adresse du proxy dans les réglages. Sur un réseau d’entreprise, votre service informatique peut vous aider.
@@ -139,4 +142,4 @@ vault_locked
 
 vault_not_answering
     all: « Catalogue de modèles » attend « Coffre d’identifiants ». Tant que le coffre ne répond pas, le catalogue ne propose aucun modèle.
-        help: Si cela continue, redémarrez l’ordinateur.
+        help: Si cela continue, redémarrez « Coffre d’identifiants » ou l’ordinateur.

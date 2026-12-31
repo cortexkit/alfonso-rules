@@ -227,10 +227,15 @@ pub(crate) struct Answer {
     pub execution_reason: Option<String>,
     /// It was withdrawn because what it asked for is there now.
     pub access_was_added: bool,
+    /// It was withdrawn because the person stopped the Fonso that had asked.
+    pub person_stopped: bool,
 }
 
 /// The reason with which a card about a sign-in is withdrawn when somebody has signed in.
 const ACCESS_ADDED: &str = "access_added";
+
+/// The reason with which a card of any kind is withdrawn when the person has stopped the one who asked.
+const PERSON_STOPPED: &str = "person_stopped";
 
 /// The option with which a change of settings is allowed.
 const SETTINGS_YES: &str = "approve";
@@ -758,6 +763,9 @@ impl Card {
                 // Nothing beside what is signed counts on a signed card.
                 access_was_added: !is_signed
                     && card.glance::<String>("withdrawnReason").as_deref() == Some(ACCESS_ADDED),
+                // On a signed card, too: it only says why the card is closed, and nothing can be allowed on it any more.
+                person_stopped: card.glance::<String>("withdrawnReason").as_deref()
+                    == Some(PERSON_STOPPED),
             },
             unknown,
         })

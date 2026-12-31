@@ -103,6 +103,9 @@ own_entries_not_backed_up
     all: Es posible que en este momento no se haga copia de seguridad de tus propias valoraciones, marcas y correcciones.
         help: Comprueba que quede espacio en el disco y que tu cuenta de usuario pueda modificar los archivos de «Catálogo de modelos». Después, reinicia «Catálogo de modelos».
 
+price_history_delayed
+    all: Los modelos y precios actuales ya están aquí, pero falta el historial de precios. «Catálogo de modelos» lo sigue intentando automáticamente.
+
 proxy_unreachable
     all: «Catálogo de modelos» no puede pasar por el proxy de esta red.
         help: Revisa la dirección del proxy en los ajustes. En la red de una empresa, el departamento de informática puede ayudarte.
@@ -139,4 +142,4 @@ vault_locked
 
 vault_not_answering
     all: «Catálogo de modelos» espera a la «Bóveda de credenciales». Hasta que la bóveda responda, el catálogo no ofrece ningún modelo.
-        help: Si sigue así, reinicia el equipo.
+        help: Si sigue así, reinicia «Bóveda de credenciales» o el equipo.

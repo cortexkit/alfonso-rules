@@ -296,6 +296,21 @@ Above: Approval needed
 Card's line: Allow interaction with this app?
 Place: On studio
 
+=== consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
+Above: Lark asks
+Line: Run one command outside the sandbox?
+Place: On studio
+
+=== consent-person-stopped-v1-pretag/cases.json/file_question/desktop_get/reply/result ===
+Above: Lark asks
+Card's line: A Fonso wants to change inventory.txt
+Place: On studio
+
+=== consent-person-stopped-v1-pretag/cases.json/ordinary_card/desktop_get/reply/result ===
+Above: ALF asks
+Card's line: Allow interaction with this app?
+Place: On studio
+
 === consent-phone-settled-v1/answer-acknowledged-conflict.json/result/elicitation ===
 Above: Agent Coordination asks
 Card's line: Nudge this agent when its session goes quiet.

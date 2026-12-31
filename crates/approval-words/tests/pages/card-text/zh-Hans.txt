@@ -1186,6 +1186,26 @@ Option: 运行一次
 Hint: 需要验证身份才能批准
 Option: 不运行
 
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/later_answer/reply/result/elicitation ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/paired_app_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/phone_get/reply/result ===
+Card texts: zh-Hans
+Who: Lark 有事询问
+Place: 在 studio 上
+State: 你在回答前按了“停止”
+Ended: <at 10000>
+Question: 要在沙盒之外运行一条命令吗？
+Explanation: 在沙盒之外运行，可以完全访问你的凭据和文件。
+Target: Shell 命令
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: 如果允许，它会在后台继续运行。
+Whose reason: 原因（Lark 的原话）
+Reason: Show the inventory report in the example folder.
+
 === phone-approval/folder-choice-v1/answers.json/missing-feature/reply/result/elicitation ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/get/reply/result ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/list/reply/result/records/0 ===

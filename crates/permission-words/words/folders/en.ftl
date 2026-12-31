@@ -49,7 +49,7 @@ folders_projects = Projects
 
 folders_reading = Reading folders…
 
-folders_refused = { $computer } refused it, so the folder wasn’t approved there.
+folders_refused = { $computer } refused, so the folder wasn’t approved there.
 
 folders_title = Folder approvals
 

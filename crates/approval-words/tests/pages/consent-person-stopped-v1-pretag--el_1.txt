@@ -1,0 +1,9 @@
+=== cases.json/ordinary_card/desktop_get/reply/result ===
+Who: ALF asks
+Place: On studio
+Filed by: From Browser and Computer Use
+State: You stopped this
+Ended: <at 10000>
+Card title: Allow app access
+Card question: Allow interaction with this app?
+Target: TextEdit

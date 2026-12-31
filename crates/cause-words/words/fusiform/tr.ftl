@@ -52,6 +52,7 @@ first_catalog_loading = Katalog ilk kez yükleniyor. Modeller genellikle bir dak
 news_delayed = Modeller ve fiyatlarla ilgili yenilikler şu anda diğer CortexKit bölümlerine biraz geç ulaşabilir.
 own_entries_not_backed_up = Kendi puanlarınız, işaretleriniz ve düzeltmeleriniz şu anda yedeklenmiyor olabilir.
     .help = Diskte boş yer olduğunu ve kullanıcı hesabınızın { -model-catalog } dosyalarını değiştirebildiğini kontrol edin. Ardından { -model-catalog } bölümünü yeniden başlatın.
+price_history_delayed = Güncel modeller ve fiyatlar burada, ancak fiyat geçmişi henüz gelmedi. { -model-catalog } otomatik olarak denemeye devam ediyor.
 proxy_unreachable = { -model-catalog } bu ağın proxy sunucusundan geçemiyor.
     .help = Ayarlardaki proxy adresini kontrol edin. Şirket ağındaysanız bilgi işlem ekibiniz yardımcı olabilir.
 restore_needs_update = Yedekteki veriler daha yeni bir { -model-catalog } sürümünden geliyor, bu sürüm onları kullanamıyor. Önceki verileriniz geri getiriliyor.
@@ -71,4 +72,4 @@ vault_locked = { -credential-vault } kilitli, bu yüzden { -model-catalog } kata
        *[other] { $computer } bilgisayarında oturum açın veya kasanın kilidini açın. Modeller ardından kendiliğinden geri gelir.
     }
 vault_not_answering = { -model-catalog }, { -credential-vault } bölümünü bekliyor. Kasa yanıt verene kadar hiçbir model sunmuyor.
-    .help = Sorun sürerse bilgisayarı yeniden başlatın.
+    .help = Sorun sürerse { -credential-vault } bölümünü veya bilgisayarı yeniden başlatın.

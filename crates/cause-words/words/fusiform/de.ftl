@@ -52,6 +52,7 @@ first_catalog_loading = „{ -model-catalog }“ lädt zum ersten Mal den Katalo
 news_delayed = Neuigkeiten zu Modellen und Preisen kommen in anderen Teilen von CortexKit im Moment vielleicht etwas später an.
 own_entries_not_backed_up = Deine eigenen Bewertungen, Markierungen und Korrekturen werden im Moment vielleicht nicht gesichert.
     .help = Prüfe, ob noch Speicherplatz frei ist und ob dein Benutzerkonto die Dateien von „{ -model-catalog }“ ändern darf. Starte dann „{ -model-catalog }“ neu.
+price_history_delayed = Die aktuellen Modelle und Preise sind da, der Preisverlauf fehlt aber noch. „{ -model-catalog }“ versucht es automatisch weiter.
 proxy_unreachable = „{ -model-catalog }“ kommt nicht durch den Proxy dieses Netzwerks.
     .help = Prüfe die Proxy-Adresse in den Einstellungen. In einem Firmennetzwerk kann dir die IT-Abteilung helfen.
 restore_needs_update = Die Daten aus der Sicherung stammen von einer neueren Version von „{ -model-catalog }“. Die laufende Version kann sie nicht verwenden. { -cortexkit } holt gerade deine bisherigen Daten zurück.
@@ -71,4 +72,4 @@ vault_locked = „{ -credential-vault }“ ist gesperrt, deshalb kann „{ -mode
        *[other] Melde dich an { $computer } an oder entsperre den Tresor. Die Modelle kommen dann von selbst zurück.
     }
 vault_not_answering = „{ -model-catalog }“ wartet auf „{ -credential-vault }“. Bis der Tresor antwortet, bietet der Katalog keine Modelle an.
-    .help = Falls das so bleibt, starte den Computer neu.
+    .help = Falls das so bleibt, starte den „{ -credential-vault }“ oder den Computer neu.

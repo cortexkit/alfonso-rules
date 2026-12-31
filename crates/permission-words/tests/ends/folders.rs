@@ -66,7 +66,7 @@ fn a_refused_approval_says_that_the_folder_was_not_approved() {
         ),
         (
             "a_code_of_tomorrow",
-            "loft refused it, so the folder wasn’t approved there.",
+            "loft refused, so the folder wasn’t approved there.",
         ),
     ] {
         let mut phone = ended(End::Refused(code, None));

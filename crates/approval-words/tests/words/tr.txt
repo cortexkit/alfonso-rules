@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   Başka bir cihazda reddedildi
 
+approval/approval_person_stopped
+  Bunu siz durdurdunuz
+
 approval/approval_recorded
   Onay kaydedildi
 

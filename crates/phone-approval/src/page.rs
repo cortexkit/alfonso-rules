@@ -274,6 +274,8 @@ pub enum Ending {
     Withdrawn,
     /// The one who asked has taken it back, because somebody has signed in at the service and it has what it needs.
     AccessAdded,
+    /// It was taken back, because the person has stopped the Fonso that asked.
+    PersonStopped,
 }
 
 /// Who has ended a request.

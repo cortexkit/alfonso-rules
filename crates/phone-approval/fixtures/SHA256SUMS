@@ -393,3 +393,6 @@ b33df64f36918450b0ba0cf74658b5131636b094e9122346d2ed7f860b816ef7  windows-paths-
 55358839729a8e0fc47e8b96fa77f268a4fd1a56132572d9097fb0bc80ac189e  windows-paths-v1-0.98.0/tool-read.json
 03385e799f45067144c1a4216c9f1d351a1b8ba2a5ae0b53a1cbe23c34545ecd  windows-paths-v1-0.98.0/tool-write.json
 b5a473732eccc771e0a29d02c9a150e0bc67bcd8a9a284600e2fa752368966c0  automation-cards-v1-0.99.0/cards.json
+774d533ffb2ffedf57c6077f23c8089e44a3d4ea4e2b2d65640d6276846c592e  consent-person-stopped-v1-pretag/README.md
+dfe0557126ec5df179cfaa0cdcfc72b77074f45bd678f3052bf347ababc8f6a0  consent-person-stopped-v1-pretag/SHA256SUMS
+b148fc6237468dec32df8f5a333d028fef2f6a717c0d5308b9983e9f8c06a941  consent-person-stopped-v1-pretag/cases.json

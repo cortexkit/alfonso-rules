@@ -55,9 +55,9 @@ folders/folders_on_computer
   $computer=marked → Approve it on a computer · a12.
 
 folders/folders_refused
-  $computer=named → studio refused it, so the folder wasn’t approved there.
-  $computer=unnamed → The computer refused it, so the folder wasn’t approved there.
-  $computer=marked → a computer · a12 refused it, so the folder wasn’t approved there.
+  $computer=named → studio refused, so the folder wasn’t approved there.
+  $computer=unnamed → The computer refused, so the folder wasn’t approved there.
+  $computer=marked → a computer · a12 refused, so the folder wasn’t approved there.
 
 folders/folders_too_old
   $computer=named → studio can’t show its folders here yet. Update CortexKit there.
@@ -191,9 +191,9 @@ history/history_permissions
   $fonso=unnamed → A Fonso’s permissions
 
 history/history_refused
-  $computer=named → studio refused it, so the history there wasn’t deleted.
-  $computer=unnamed → The computer refused it, so the history there wasn’t deleted.
-  $computer=marked → a computer · a12 refused it, so the history there wasn’t deleted.
+  $computer=named → studio refused, so the history there wasn’t deleted.
+  $computer=unnamed → The computer refused, so the history there wasn’t deleted.
+  $computer=marked → a computer · a12 refused, so the history there wasn’t deleted.
 
 history/history_still_reading
   $computer=named → Still reading studio’s answers…

@@ -1,0 +1,15 @@
+=== cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
+Who: Lark asks
+Place: On studio
+State: You stopped this
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.

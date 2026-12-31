@@ -8,7 +8,7 @@ use phone_approval::{Ending, Line, State, Who};
 use phone_approval_fakes::sample;
 use serde_json::{Value, json};
 
-use crate::support::{Phone, SECOND, answer_of, ended, with};
+use crate::support::{Phone, SECOND, answer_of, ended, no, with};
 
 const OPEN: State = State::Open { without: None };
 
@@ -128,6 +128,58 @@ fn it_ends_when_somebody_has_signed_in() {
         card["withdrawnReason"] = json!("access_added");
     }));
     assert_eq!(how(&phone), Ending::Withdrawn);
+}
+
+/// Any kind of card, signed or not, closes when the person stops the one who asked. It is no answer of the person.
+#[test]
+fn it_ends_when_the_person_stops_the_one_who_asked() {
+    let signed = crate::signed_support::uses(&[crate::signed_support::request(1)]);
+    for open in [filed(), crate::support::card(), signed] {
+        for (state, expected) in [
+            ("withdrawn", Ending::PersonStopped),
+            ("expired", Ending::Expired),
+        ] {
+            let mut phone = Phone::with(&open);
+            phone.hears(&with(ended(&open, state), |card| {
+                card["withdrawnReason"] = json!("person_stopped");
+            }));
+            assert_eq!(how(&phone), expected);
+            let State::Settled(settled) = phone.state() else {
+                panic!("a closed card");
+            };
+            assert_eq!(settled.by, phone_approval::By::Nobody);
+            assert!(phone.offered().is_empty());
+        }
+    }
+}
+
+/// The recorded cards of three kinds. A yes that comes too late is refused with the closed card, and that says the same.
+#[test]
+fn recorded_cards_say_that_the_person_stopped() {
+    let cases = sample("consent-person-stopped-v1-pretag/cases.json");
+    let cases = cases.as_object().unwrap();
+    assert_eq!(cases.len(), 4);
+    for (name, case) in cases {
+        let closed = &case["phone_get"]["reply"]["result"];
+        let open = with(closed.clone(), |card| {
+            card["state"] = json!("pending");
+            let card = card.as_object_mut().unwrap();
+            card.remove("answeredAtMs");
+            card.remove("withdrawnReason");
+        });
+        let mut phone = Phone::with(&open);
+        assert_eq!(phone.state(), OPEN, "{name}");
+        phone.hears(closed);
+        assert_eq!(how(&phone), Ending::PersonStopped, "{name}");
+
+        let mut phone = Phone::with(&open);
+        phone.waits(SECOND);
+        let yes = phone.offered()[0].to_owned();
+        let (number, _) = answer_of(&phone.taps(&yes)).expect(name);
+        let late = &case["later_answer"]["reply"]["result"];
+        phone.is_answered(number, no("conflict", Some(&late["elicitation"])));
+        assert_eq!(how(&phone), Ending::PersonStopped, "{name}");
+    }
 }
 
 /// Their button names no address, because the vault knows it already. Nothing else is different.

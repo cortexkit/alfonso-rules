@@ -128,6 +128,9 @@ approval_other_device_allowed = Allowed on another device
 # Same settled heading for another device’s no, when the chosen label cannot be shown.
 approval_other_device_declined = Declined on another device
 
+# Settled heading when the person pressed Stop for the Fonso (or other AI program) that had asked, before they answered. "This" is what the card asked about: it won’t happen.
+approval_person_stopped = You stopped this
+
 # Settled heading for a matching signed recovery approval. It does not say that the key arrived.
 approval_recorded = Approval recorded
 

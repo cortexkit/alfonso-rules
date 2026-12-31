@@ -116,7 +116,7 @@ history_pull = Pull down to try again.
 
 history_reading = Reading history…
 
-history_refused = { $computer } refused it, so the history there wasn’t deleted.
+history_refused = { $computer } refused, so the history there wasn’t deleted.
 
 history_removed = Removed
 

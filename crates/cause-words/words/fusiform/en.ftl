@@ -57,6 +57,8 @@ first_catalog_loading = { -model-catalog } is loading its first catalog. The mod
 news_delayed = News about models and prices can reach other parts of CortexKit a little later at the moment.
 own_entries_not_backed_up = Your own grades, marks and corrections may not be backed up at the moment.
     .help = Check that the disk has free space and that your account may change the files of { -model-catalog }. Then restart { -model-catalog }.
+# On a new computer. Everything that is needed for choosing a model works; only what prices were earlier is missing. Nothing for the person to do.
+price_history_delayed = The current models and prices are here, but the price history hasn’t arrived yet. { -model-catalog } keeps trying by itself.
 # A proxy is a computer through which a network sends everything to the internet.
 proxy_unreachable = { -model-catalog } can’t get through this network’s proxy.
     .help = Check the proxy address in the settings. On a company network, your IT department can help.
@@ -79,4 +81,4 @@ vault_locked = The { -credential-vault } is locked, so { -model-catalog } can’
     }
 # Only at a start: the vault hasn’t answered yet. A module that runs already goes on without it.
 vault_not_answering = { -model-catalog } is waiting for the { -credential-vault }. Until the vault answers, it offers no models.
-    .help = If this lasts, restart the computer.
+    .help = If this lasts, restart the { -credential-vault } or the computer.

@@ -47,6 +47,7 @@ approval_opening = Ouverture de la demande
 approval_other_device = Réponse donnée sur un autre appareil : « { $choice } »
 approval_other_device_allowed = Autorisé sur un autre appareil
 approval_other_device_declined = Refusé sur un autre appareil
+approval_person_stopped = Vous avez appuyé sur Arrêter avant de répondre
 approval_recorded = Approbation enregistrée
 approval_replaced = Cette demande a été remplacée par une plus récente
 approval_sending = Envoi de votre réponse…

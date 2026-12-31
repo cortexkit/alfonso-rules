@@ -1876,7 +1876,7 @@ We don't know if it was deleted
   It isn’t known whether a computer · a12 has deleted it. Check when it’s back.
 
 The deletion was refused
-  a computer · a12 refused it, so the history there wasn’t deleted.
+  a computer · a12 refused, so the history there wasn’t deleted.
 
 History delete · verification unavailable · NoScreenLock
   This iPhone can’t check that it’s you right now. Nothing was deleted.
@@ -1980,7 +1980,7 @@ Folder disappeared from the list · No identity check
 Folder disappeared from the list · Refused on the computer
   Workspace folder
   Garden · /example/garden
-  The computer refused it, so the folder wasn’t approved there.
+  The computer refused, so the folder wasn’t approved there.
 
 Folder disappeared from the list · Didn't reach the computer
   Workspace folder

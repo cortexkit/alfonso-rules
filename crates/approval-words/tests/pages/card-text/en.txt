@@ -1188,6 +1188,26 @@ Option: Run once
 Hint: Verify it’s you to approve
 Option: Don't run
 
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/later_answer/reply/result/elicitation ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/paired_app_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/phone_get/reply/result ===
+Card texts: English
+Who: Lark asks
+Place: On studio
+State: You stopped this
+Ended: <at 10000>
+Question: Run one command outside the sandbox?
+Explanation: Runs outside the sandbox, with full access to your logins and files.
+Target: Shell command
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: If allowed, it keeps running in the background.
+Whose reason: Why, in Lark’s words
+Reason: Show the inventory report in the example folder.
+
 === phone-approval/folder-choice-v1/answers.json/missing-feature/reply/result/elicitation ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/get/reply/result ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/list/reply/result/records/0 ===

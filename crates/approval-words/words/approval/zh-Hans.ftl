@@ -47,6 +47,7 @@ approval_opening = 正在打开批准请求
 approval_other_device = 已在另一台设备上回答：“{ $choice }”
 approval_other_device_allowed = 已在另一台设备上允许
 approval_other_device_declined = 已在另一台设备上拒绝
+approval_person_stopped = 你在回答前按了“停止”
 approval_recorded = 批准已记录
 approval_replaced = 这个请求已被较新的请求取代
 approval_sending = 正在发送你的回答…

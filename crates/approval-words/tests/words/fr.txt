@@ -111,6 +111,9 @@ approval/approval_other_device_allowed
 approval/approval_other_device_declined
   Refusé sur un autre appareil
 
+approval/approval_person_stopped
+  Vous avez appuyé sur Arrêter avant de répondre
+
 approval/approval_recorded
   Approbation enregistrée
 

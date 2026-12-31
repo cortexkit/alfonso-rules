@@ -1186,6 +1186,26 @@ Option: Exécuter une fois
 Hint: Pour approuver, confirmez que c’est vous
 Option: Ne pas exécuter
 
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/desktop_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/later_answer/reply/result/elicitation ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/paired_app_get/reply/result ===
+=== phone-approval/consent-person-stopped-v1-pretag/cases.json/command_outside_the_sandbox/phone_get/reply/result ===
+Card texts: fr
+Who: Demande présentée par Lark
+Place: Sur studio
+State: Vous avez appuyé sur Arrêter avant de répondre
+Ended: <at 10000>
+Question: Exécuter une commande hors du bac à sable ?
+Explanation: S’exécute hors du bac à sable, avec un accès complet à vos identifiants et à vos fichiers.
+Target: Commande shell
+Command:   printf '%s\n' 'Garden inventory'
+	printf '%s\n' 'End of example'␣␣
+Folder: /example/orchard
+Shell: /example/bin/sh
+Continues: Si vous l’autorisez, elle continue de s’exécuter en arrière-plan.
+Whose reason: Pourquoi, selon Lark
+Reason: Show the inventory report in the example folder.
+
 === phone-approval/folder-choice-v1/answers.json/missing-feature/reply/result/elicitation ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/get/reply/result ===
 === phone-approval/folder-choice-v1/cards.json/desktop-without/list/reply/result/records/0 ===

@@ -47,6 +47,7 @@ approval_opening = Onay isteği açılıyor
 approval_other_device = Başka bir cihazda cevaplandı: “{ $choice }”
 approval_other_device_allowed = Başka bir cihazda izin verildi
 approval_other_device_declined = Başka bir cihazda reddedildi
+approval_person_stopped = Bunu siz durdurdunuz
 approval_recorded = Onay kaydedildi
 approval_replaced = Bu isteğin yerini daha yeni bir istek aldı
 approval_sending = Cevabınız gönderiliyor…

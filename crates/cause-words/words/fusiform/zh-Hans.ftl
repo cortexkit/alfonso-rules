@@ -52,6 +52,7 @@ first_catalog_loading = “{ -model-catalog }”正在首次加载目录。模�
 news_delayed = 目前，模型和价格的变动可能会稍晚才传到 CortexKit 的其他部分。
 own_entries_not_backed_up = 你自己的评分、标记和更正目前可能没有备份。
     .help = 请检查磁盘是否还有空间，以及你的用户账户能否修改“{ -model-catalog }”的文件，然后重新启动“{ -model-catalog }”。
+price_history_delayed = 当前的模型和价格已就绪，但价格历史尚未下载完成。“{ -model-catalog }”会继续自动重试。
 proxy_unreachable = “{ -model-catalog }”无法通过这个网络的代理服务器。
     .help = 请检查设置中的代理地址。如果是公司网络，可以找 IT 部门帮忙。
 restore_needs_update = 备份中的数据来自更新版本的“{ -model-catalog }”，当前运行的版本无法使用。正在换回你之前的数据。
@@ -71,4 +72,4 @@ vault_locked = “{ -credential-vault }”已锁定，因此“{ -model-catalog 
        *[other] 请登录 { $computer }，或解锁保险库。之后模型会自动恢复。
     }
 vault_not_answering = “{ -model-catalog }”正在等待“{ -credential-vault }”。在保险库回应之前，目录不会提供任何模型。
-    .help = 如果一直这样，请重新启动电脑。
+    .help = 如果一直这样，请重新启动“{ -credential-vault }”或电脑。

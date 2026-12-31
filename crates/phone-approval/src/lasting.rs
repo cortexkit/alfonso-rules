@@ -31,7 +31,7 @@ use std::fmt;
 use std::sync::Arc;
 
 use phone_signed::{
-    CantSign, Choice as Length, ChoiceGrant, Clock, Facts, Introduction, Lasts, MAX_PICKED, OnlyNo,
+    CantSign, Choice as Length, ChoiceGrant, Clock, Facts, Introduction, Lasts, MAX_THINGS, OnlyNo,
     Permission, PermissionLine, PublicKey, Reach, SectionGrant, SignsAs, TimeState, ToSign,
     choice_timing, section_grants, sign_by_tap, sign_choice,
 };
@@ -669,7 +669,7 @@ impl OpenCard {
             let records = &its.permission().records;
             records.first().map(|record| record.fleet.clone())
         };
-        if all.len() > MAX_PICKED {
+        if all.len() > MAX_THINGS {
             return Some(Pale::CannotBeSigned(OnlyNo::TooManyThings(all.len())));
         }
         if let Some((first, rest)) = all.split_first()

@@ -169,6 +169,7 @@ fn recovery_transfer_reader_replays_phone_get_watch_and_list_without_enabling_ac
             "grant-card-alternatives",
             "secret-rule-port",
             "grant-card-batch",
+            "grant-card-batch-64",
             "config-plan",
             "config-plan-files",
             "secret-use-approval",

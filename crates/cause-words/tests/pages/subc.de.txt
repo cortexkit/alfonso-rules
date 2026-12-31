@@ -258,12 +258,12 @@ ask_change_level (system_reason)
         alone: Sicherheitsstufe von „Vorsichtig“ auf „Offen“ ändern? 2 Einstellungen ändern sich. Achtung: unbekanntes Programm.
 
 ask_control_parts (system_reason)
-    all: max. 30 min erlauben: CortexKit-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden. Anfrage von Alfonso
-        alone: Max. 30 min erlauben: CortexKit-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden? Anfrage von Alfonso.
-    who program: max. 30 min erlauben: CortexKit-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden. Programm: „~/bin/alfonso-helper“
-        alone: Max. 30 min erlauben: CortexKit-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden? Programm: „~/bin/alfonso-helper“.
-    who unknown: max. 30 min erlauben: CortexKit-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden. Programm unbekannt!
-        alone: Max. 30 min erlauben: CortexKit-Teile stoppen, starten, ersetzen, geänderte Einstellungen anwenden? Programm unbekannt!
+    all: bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen und Einstellungen anwenden. Anfrage von Alfonso
+        alone: Bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen und Einstellungen anwenden? Anfrage von Alfonso.
+    who program: bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen und Einstellungen anwenden. Programm: „~/bin/alfonso-helper“
+        alone: Bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen und Einstellungen anwenden? Programm: „~/bin/alfonso-helper“.
+    who unknown: bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen und Einstellungen anwenden. Programm unbekannt!
+        alone: Bis zu 30 min erlauben: Teile von CortexKit stoppen, starten, ersetzen und Einstellungen anwenden? Programm unbekannt!
 
 ask_delete_account (system_reason)
     all: dein CortexKit-Konto löschen. Sobald die Löschung beginnt, lässt sie sich nicht mehr rückgängig machen

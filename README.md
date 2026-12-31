@@ -146,6 +146,14 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.51.0
+
+- **Cards with up to 64 permissions:** "Keep these permissions?" could carry more than 32 only to be declined. Now one signature is over
+  as many as everywhere else, and the phone says so with a new feature, `grant-card-batch-64`, in `CLIENT_FEATURES`. There's nothing to
+  do for it. `phone_signed::MAX_PICKED` is gone; `MAX_THINGS` is the one limit.
+- **An app whose client library reads the account's replies itself:** `remove_computer::Refusal::of(status, code)` turns its refusal into
+  the one that the page words. `Preview` and `Decision` can be compared and copied.
+
 ### Moving to 0.50.0
 
 - **`phone_approval::Ending` has one more end, `PersonStopped`:** the person has stopped the one who asked, and the card was taken back. `approval-words` has its sentence. Show it like `Withdrawn`, without a

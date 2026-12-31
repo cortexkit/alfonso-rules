@@ -43,6 +43,7 @@ fn what_this_version_declares() {
         "grant-card-alternatives",
         "secret-rule-port",
         "grant-card-batch",
+        "grant-card-batch-64",
         "config-plan",
         "config-plan-files",
         "secret-use-approval",

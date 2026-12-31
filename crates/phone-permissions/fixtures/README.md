@@ -67,7 +67,7 @@ including an unchanged reply that still says the list is incomplete. `tests/beha
 | `secret-sign-in-release-v1` | The vault's `permissions.list` scope labels for signing in and for only filling a login |
 | `permission-identity-plexus-0.1.14` | Three direct `permissions.list` recordings copied byte for byte from Service Connections 0.1.14: `permission-words-v1.2/list.json` for GitHub, Catalog plugins, and rows without either; `shared-always-allow-v1/permissions-list.json` and `shared-dont-allow-v1/permissions-list.json` for plugins on shared allowances and refusals. The latter files match their source manifests (SHA-256 of the manifests: `0f67d588522efbdfef85733cd0c18ea046bb05f9a39e3fedfe60ab76307f4218` and `214f407ca6385d3494279c52ce7b3ed9e0f6093a0325b6da4e76cadadd78ccc7`). The identity tests wrap the module replies as Approvals lists and check the typed identity directly; they aren't part of the text snapshots. |
 | `permissions-deny-revoke-plexus-v1` | Service Connections (`plexus`), 0.1.12 preview: refusals and removals, including mail |
-| `person-action-rules-v1` | Service Connections (`plexus`), tag `person-action-rules-v1.15`, with the whole-plugin rule from the 0.1.12 preview: rules as permission rows and their matching connection-page IDs |
+| `person-action-rules-v1` | Service Connections (`plexus`), tag `person-action-rules-v1.17`: rules as permission rows and their matching connection-page IDs |
 | `rules-prepare-v1` | The list of permissions from Service Connections (`plexus`), tag `rules-prepare-v1.1` |
 | `module-hooks-permission-v1` | `prefrontal`, tag `module-hooks-permission-v1` (`ad7e0ca293506ed418803b1e40f4cda92b46473d`): the two lists of what a module may do in chats, including when it has a problem |
 

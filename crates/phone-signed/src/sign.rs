@@ -10,7 +10,7 @@ use serde_json::{Map, Value, json};
 
 use crate::{
     card::{SignedCard, What},
-    checks::{Check, MAX_PICKED, MAX_THINGS, Thing, digest, signer},
+    checks::{Check, Thing, digest, signer},
     choice::ChoiceGrant,
     entry::Entry,
     json::MAX_INTEGER,
@@ -298,7 +298,7 @@ impl SignedCard {
         };
         Ok(ToSign {
             key: key.clone(),
-            check: Check::over(things, MAX_THINGS, key)?,
+            check: Check::over(things, key)?,
             answer,
             form,
             vault,
@@ -355,7 +355,7 @@ pub fn sign_choice(grants: &[&ChoiceGrant], by: SignsAs<'_>, now: Now) -> Result
         .collect();
     Ok(ToSign {
         key: by.key.clone(),
-        check: Check::over(things, MAX_PICKED, by.key)?,
+        check: Check::over(things, by.key)?,
         answer: Map::new(),
         form,
         vault: None,

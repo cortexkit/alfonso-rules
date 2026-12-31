@@ -892,7 +892,13 @@ fn a_run_the_host_interrupted_reads_as_an_interruption() {
         run.ending(0, crate::clock::Zone::Local, crate::Language::English)
             .map(|ending| (ending.tone, ending.words))
     };
-    for reason in ["host_interrupted", "host_exited", "something_new"] {
+    for reason in [
+        "host_interrupted",
+        "host_exited",
+        // The turn was running when the backup was made that the chat came back from.
+        "restored_from_backup",
+        "something_new",
+    ] {
         assert_eq!(
             ending(reason),
             Some((

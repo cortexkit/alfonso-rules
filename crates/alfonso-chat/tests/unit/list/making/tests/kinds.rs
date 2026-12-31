@@ -1197,8 +1197,8 @@ fn ada() -> Recipient {
 #[test]
 fn a_question_to_another_fonso_says_who_has_it() {
     let record = |text| -> Value { serde_json::from_str(text).unwrap() };
-    let open = record(fixture!("ask-recipient-v1-pretag/record-open.json"));
-    let done = record(fixture!("ask-recipient-v1-pretag/record-completed.json"));
+    let open = record(fixture!("ask-recipient-v1/record-open.json"));
+    let done = record(fixture!("ask-recipient-v1/record-completed.json"));
     let input = json!({"question": "Should I continue?", "options": ["Continue", "Wait"]});
     let asks = with_record(call("c", 1, "ask", input), open);
     let mut bench = Bench::of(vec![asks.clone()]);

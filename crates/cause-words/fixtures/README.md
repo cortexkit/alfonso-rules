@@ -2,8 +2,8 @@
 
 `browser-permission-hold` is a Browser and Computer Use refusal while this computer checks for changes to shared permissions. The reply does not say whether revocation started.
 
-Unchanged copies from [`cortexkit/commons`](https://github.com/cortexkit/commons), commit `6bb4328d32709eda9470f3f8cbff757437b09e4f` (the tag
-`cortexkit-causes-v0.1.0`), folder `test-vectors/causes-v1`. A README there says what each file is about, and it has checksums of its
+Unchanged copies from [`cortexkit/commons`](https://github.com/cortexkit/commons), commit `fec0e6d4f21069a14607eedc568fef8272faa6bb`,
+folder `test-vectors/causes-v1`. A README there says what each file is about, and it has checksums of its
 own. All names and ids in them are invented.
 
 `quota-wire-v7`: what Usage Limits (`insula`) answers with causes, recorded by its own tests with invented accounts. The list of its causes

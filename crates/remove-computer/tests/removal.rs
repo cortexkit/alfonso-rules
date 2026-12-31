@@ -804,3 +804,22 @@ fn only_a_device_of_the_account_can_be_asked_about() {
         assert!(Removal::new(id, 0).is_none(), "{id}");
     }
 }
+
+/// An app whose client library reads the replies itself has only the status and the code left.
+#[test]
+fn a_refusal_read_by_a_client_library_is_the_same_one() {
+    for (status, code, expected) in [
+        (404, "target_not_found", Refusal::Gone),
+        (409, "removal_changed", Refusal::Changed),
+        (409, "challenge_expired", Refusal::TooLate),
+        (403, "target_not_allowed", Refusal::NotAllowed),
+        (429, "challenge_limit", Refusal::TooMany),
+        (403, "action_key_required", Refusal::NoKey),
+        (401, "approver_removed", Refusal::PhoneRemoved),
+        (404, "removal_not_found", Refusal::Other),
+        // A code counts only with its own status.
+        (500, "target_not_found", Refusal::Other),
+    ] {
+        assert_eq!(Refusal::of(status, code), expected, "{status} {code}");
+    }
+}

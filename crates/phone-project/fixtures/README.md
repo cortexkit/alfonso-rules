@@ -9,7 +9,7 @@ service has made them with its real handlers, and all names, paths and ids in th
 | `memory-pack-v1` | `memory-pack-v1.9` | choosing a pack and taking it back, what a change means, refusals |
 | `project-kinds-v1` | `project-kinds-v1.1` | the kinds to choose from, and the kind of a project |
 | `project-pack-v1` | `project-pack-v1.3` | the same changes from a paired phone, and what another kind means |
-| `projects-place-v1` | `projects-place-v1.15` | the list of projects with their folders, changing the kind, reused keys |
+| `projects-place-v1` | `0116a63edf67f2af25a53b59c5b0b572c0b16ef3` | the list of projects with their folders, changing the kind, reused keys |
 
 Only the files with calls that this page makes are here. The rest of each folder is about other pages: adding folders, renaming,
 approving. What `context.session` and `context.project` say is said to this page by `project.get_pack` and `project.get_domain`.

@@ -14,7 +14,7 @@ use std::fmt;
 use std::sync::Arc;
 
 use phone_approval::phone_signed::{
-    ChoiceGrant, Clock, MAX_PICKED, Now as Moment, OnlyNo, Place, PublicKey, RecordsToSign,
+    ChoiceGrant, Clock, MAX_THINGS, Now as Moment, OnlyNo, Place, PublicKey, RecordsToSign,
     ReviewGrants, ReviewTicks, containers_size, review_grants,
 };
 use phone_approval::{
@@ -134,7 +134,7 @@ impl Ticks {
         let at = (self.ticked).map_or(now, |at| at.saturating_add(phone_approval::TICKS_REST_FOR));
         self.is = match of {
             // One signature isn't over so many, whatever the computer says.
-            Some(_) if count > MAX_PICKED => Behind::CannotBeSigned(OnlyNo::TooManyThings(count)),
+            Some(_) if count > MAX_THINGS => Behind::CannotBeSigned(OnlyNo::TooManyThings(count)),
             Some(_) => Behind::Waits(at),
             None => Behind::Nothing,
         };

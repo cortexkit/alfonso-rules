@@ -16,9 +16,19 @@ fn name(name: &str, source: &str) -> Name {
     }
 }
 
+/// The longest card came later than the others, in a folder of its own.
+fn recorded(file: &str) -> Value {
+    let folder = if file == "card-most" {
+        "keep-permissions-64-pretag"
+    } else {
+        "keep-permissions-v1"
+    };
+    sample(&format!("{folder}/{file}.json"))
+}
+
 /// What Approvals makes of a request: each permission with its picture, all of them under one signature.
 fn card(file: &str) -> Value {
-    let filed = &sample(&format!("keep-permissions-v1/{file}.json"))["request"]["params"]["grant"];
+    let filed = &recorded(file)["request"]["params"]["grant"];
     let subjects = filed["subject_names"].as_object().unwrap();
     let names = Names {
         agents: BTreeMap::from([
@@ -74,8 +84,10 @@ fn each_recorded_card_can_be_allowed_and_names_every_permission() {
         ("card-after-one-ended", 2),
         ("card-after-update", 1),
         ("move-card", 3),
+        // As many as one signature can be over.
+        ("card-most", phone_signed::MAX_THINGS),
     ] {
-        let lines = &sample(&format!("keep-permissions-v1/{file}.json"))["lines"];
+        let lines = &recorded(file)["lines"];
         let all = permissions(&card(file));
         assert_eq!(
             (all.len(), lines.as_array().unwrap().len()),

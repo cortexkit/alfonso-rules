@@ -5,7 +5,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 
 | Set | Service | Tag or recording version |
 |---|---|---|
-| `ask-recipient-v1-pretag` | Agent Coordination | `ask-recipient-v1` (before tagging) |
+| `ask-recipient-v1` | Agent Coordination | `ask-recipient-v1` (`d5250a7831ea9d65243ca4e7301c47f41027a4b3`), `record-open.json` and `record-completed.json` only |
 | `call-card-v1` | Voice and Media; Chat Views | `call-card-v1` (recording version) |
 | `chat-list-account-wait-v1` | Chat Views | `chat-list-account-wait-v1` |
 | `chat-list-asleep-v1-pretag` | Chat Views | `chat-list-asleep-v1` |

@@ -200,7 +200,7 @@ ask_change_level = { $from ->
            *[other] Demandé par le programme « { $program } ».
         }
     }
-ask_control_parts = autoriser ½ h max : arrêter/lancer/remplacer des parties { -cortexkit }, appliquer les réglages changés. { $who ->
+ask_control_parts = autoriser jusqu’à 30 min : arrêter ou remplacer des parties de { -cortexkit } et appliquer des réglages. { $who ->
         [alfonso] Demande d’Alfonso
         [unknown] Programme inconnu !
        *[program] { $program ->
@@ -208,7 +208,7 @@ ask_control_parts = autoriser ½ h max : arrêter/lancer/remplacer des parties 
            *[other] Programme : « { $program } »
         }
     }
-    .alone = Autoriser ½ h max : arrêter/lancer/remplacer des parties { -cortexkit }, appliquer les réglages changés ? { $who ->
+    .alone = Autoriser jusqu’à 30 min : arrêter ou remplacer des parties de { -cortexkit } et appliquer des réglages ? { $who ->
         [alfonso] Demande d’Alfonso.
         [unknown] Programme inconnu !
        *[program] { $program ->

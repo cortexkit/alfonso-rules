@@ -11,7 +11,7 @@ use serde_json::json;
 
 use crate::{
     card::OnlyNo,
-    checks::{Check, MAX_THINGS, Thing, digest},
+    checks::{Check, Thing, digest},
     hidden::hides,
     json::{Json, MAX_INTEGER},
     keys::{ApprovalKey, PublicKey, is_hex},
@@ -258,7 +258,7 @@ impl DeleteStatement {
         };
         Ok(DeleteToSign {
             key: by.key.clone(),
-            check: Check::over(vec![thing], MAX_THINGS, by.key)?,
+            check: Check::over(vec![thing], by.key)?,
         })
     }
 }

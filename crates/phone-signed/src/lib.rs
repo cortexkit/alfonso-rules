@@ -209,7 +209,7 @@ pub use card::{
     Choice, Facts, Lasts, Needs, NotHere, NothingOn, OnlyNo, OwnFonso, OwnName, Place, Reach,
     Reading, SignedCard, ThisComputer, VaultFirst, read,
 };
-pub use checks::{MAX_PICKED, MAX_THINGS};
+pub use checks::MAX_THINGS;
 pub use choice::{ChoiceGrant, PermissionLine, SectionGrant, choice_grants, section_grants};
 pub use delete::{DeleteStatement, DeleteToSign, SyncedVersion};
 pub use hidden::is_hidden;

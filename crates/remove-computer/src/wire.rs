@@ -131,6 +131,22 @@ pub enum Refusal {
     Other,
 }
 
+impl Refusal {
+    /// The refusal in the words of a client library that has read the reply itself: its HTTP status and the service's code.
+    pub fn of(status: u16, code: &str) -> Self {
+        match (status, code) {
+            (404, "target_not_found") => Self::Gone,
+            (409, "removal_changed") => Self::Changed,
+            (409, "challenge_expired") => Self::TooLate,
+            (403, "target_not_allowed") => Self::NotAllowed,
+            (429, _) => Self::TooMany,
+            (403, "action_key_required") => Self::NoKey,
+            (401, "approver_removed") => Self::PhoneRemoved,
+            _ => Self::Other,
+        }
+    }
+}
+
 /// What the person's decision led to.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub(crate) struct Removed {
@@ -256,14 +272,5 @@ pub(crate) fn refusal(status: u16, body: &[u8]) -> Refusal {
         error: String,
     }
     let code = serde_json::from_slice::<Problem>(body).map(|problem| problem.error);
-    match (status, code.as_deref().unwrap_or("")) {
-        (404, "target_not_found") => Refusal::Gone,
-        (409, "removal_changed") => Refusal::Changed,
-        (409, "challenge_expired") => Refusal::TooLate,
-        (403, "target_not_allowed") => Refusal::NotAllowed,
-        (429, _) => Refusal::TooMany,
-        (403, "action_key_required") => Refusal::NoKey,
-        (401, "approver_removed") => Refusal::PhoneRemoved,
-        _ => Refusal::Other,
-    }
+    Refusal::of(status, code.as_deref().unwrap_or(""))
 }

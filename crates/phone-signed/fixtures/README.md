@@ -17,11 +17,12 @@ and devices in them are invented.
 | `connect-flow-v2.1` | `cingulate`, there below `crates/cingulate-vectors/tests/inputs/`, made by the vault | the same |
 | `vault-wire-contract-v1` | `claustrum` | see below |
 | `grant-card-batch-v2` | `cingulate` | the tag `grant-card-batch-v2.3`, including `plugins.json`; `both-forms.json` has what Approvals from 0.82.0 on answers to an app that signs each permission by itself |
+| `keep-permissions-64-pretag` | `plexus` | taken **before its tag**: the longest of these cards, with 64 permissions, from the handler of Service Connections 0.1.24. Its answer isn't here |
 | `keep-permissions-v1` | `plexus` | taken **before its tag**: the cards of Service Connections, made at `ad8715dc5` or shortly before it, without the answers and the lists |
 | `flow-install-grants-v2` | `cingulate` | the tag `flow-install-grants-v2.3`, the same |
 | `secret-approve-digests-v1` | `claustrum` | taken **before its tag**. Its own `SHA256SUMS` begins with `88aab5a4` |
 | `secret-card-day-v1` | `claustrum` | taken **before its tag**, whole. Its own `SHA256SUMS` has a SHA-256 that begins with `28523321` |
-| `secret-delete-elsewhere-v1` | `claustrum` | taken **before its tag**, whole. Its own `SHA256SUMS` has a SHA-256 that begins with `7823446d` |
+| `secret-delete-elsewhere-v1` | `claustrum` | tag `secret-delete-elsewhere-v1`, from `crates/credentials-module/tests/fixtures`, whole. Its own `SHA256SUMS` has a SHA-256 that begins with `6220d2e3` |
 | `option-grant-v1` | `cingulate` | `20c59d5babc4f2f2eb3ccdc9e07652d890853299`, with the stories of a tap. Its own `SHA256SUMS` has a SHA-256 that begins with `d9f99f20` |
 | `secret-rule-port-v1` | `cingulate` | the tag of the same name. Its own `SHA256SUMS` has a SHA-256 that begins with `4fd447fc` |
 | `secret-hour-v1`, `secret-sign-in-v1` | `cingulate` | the tags of the same names, whole |

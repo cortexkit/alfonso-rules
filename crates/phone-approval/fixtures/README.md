@@ -13,9 +13,8 @@ command says whether it needs the person's check. Only the files that a phone ha
 `sandbox-escape-v1/partly-read.json` is younger, from `sandbox-escape-v1.4` **before its tag**: a command of which something couldn't be
 read.
 
-`consent-sign-in-v1` is younger, too: the tag of the same name, commit `7b2da66d`. It has a README and checksums of its own.
-
-`consent-sign-in-v2` is the tag of the same name; its `SHA256SUMS` begins with `db4a45cf`. It has a README and checksums of its own.
+`consent-sign-in-v1` and `consent-sign-in-v2` come from Approvals commit `a19a6f359b6bf63bcc56ba73c93c93ac775e7fa6`.
+Each has a README and checksums of its own.
 
 `consent-person-stopped-v1-pretag` is from before its tag; its `SHA256SUMS` begins with `dfe05571`. It has a README and checksums of its own.
 

@@ -3,7 +3,7 @@
 use std::collections::{BTreeMap, BTreeSet};
 use std::sync::Arc;
 
-use phone_approval::phone_signed::{Clock, MAX_PICKED};
+use phone_approval::phone_signed::{Clock, MAX_THINGS};
 
 use crate::choices::{ChoiceKind, Chosen};
 use crate::differences;
@@ -262,7 +262,7 @@ impl Held {
         });
         (!review.promises.is_empty()).then(|| Permissions {
             ticked: counts.sum(),
-            most: MAX_PICKED,
+            most: MAX_THINGS,
             size: self.ticks.size(),
             room,
         })

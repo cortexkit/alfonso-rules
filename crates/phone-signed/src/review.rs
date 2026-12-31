@@ -12,7 +12,7 @@ use serde_json::value::RawValue;
 
 use crate::{
     card::{OnlyNo, Place},
-    checks::MAX_PICKED,
+    checks::MAX_THINGS,
     choice::{ChoiceGrant, SectionGrant, behind_ticks, with_sections},
     entry::Entry,
     json::Json,
@@ -81,7 +81,7 @@ impl Promise {
         all.map(String::as_str)
     }
 
-    /// How many permissions these ticks lead to. One signature is over at most [`MAX_PICKED`](crate::MAX_PICKED), so this can be said
+    /// How many permissions these ticks lead to. One signature is over at most [`MAX_THINGS`](crate::MAX_THINGS), so this can be said
     /// before the computer is asked. With none the ticks need no signature.
     pub fn permissions(&self, ticked: &[String]) -> usize {
         self.with(ticked).len()
@@ -174,7 +174,7 @@ pub fn review_grants(
     if entries.len() != number {
         return Err(OnlyNo::Contradiction("grants"));
     }
-    if entries.len() > MAX_PICKED {
+    if entries.len() > MAX_THINGS {
         return Err(OnlyNo::TooManyThings(entries.len()));
     }
     Ok(ReviewGrants {

@@ -3,8 +3,8 @@ settings_waits = { $home ->
    *[other] { $home } vous interrogera une fois sur { WORDS($device, -this-device) }
 }
 settings_waits_then = { $home ->
-    [unnamed] Répondez ici, puis autorisez { WORDS($device, -this-device) } à approuver sur l’ordinateur. Votre réponse compte alors.
-   *[other] Répondez ici, puis autorisez { WORDS($device, -this-device) } à approuver sur { $home }. Votre réponse compte alors.
+    [unnamed] Répondez ici, puis autorisez { WORDS($device, -this-device) } à approuver sur l’ordinateur. Votre réponse ne comptera qu’ensuite.
+   *[other] Répondez ici, puis autorisez { WORDS($device, -this-device) } à approuver sur { $home }. Votre réponse ne comptera qu’ensuite.
 }
 settings_not_listed = { $home ->
     [unnamed] { WORDS($device, -this-device-first) } ne permet pas d’approuver sur l’ordinateur

@@ -5,7 +5,7 @@ use std::{fs, path::Path};
 use cause_words::{Asked, Causes, Group, Reader, Step, Told, Where, tell};
 use cortexkit_causes::CauseList;
 use sentences::{Kind, Language, Of, text};
-use serde_json::Value;
+use serde_json::{Value, json};
 
 use crate::refused::listed::wants;
 
@@ -142,10 +142,12 @@ fn every_type_of_a_list_is_a_kind_of_filling() {
             .collect::<Vec<_>>()
     };
     let options = ["expired", "revoked"].map(str::to_owned).to_vec();
+    let choices = ["see_calendar", "send_email", "read_contacts"].map(str::to_owned);
     assert_eq!(
         kinds("all_kinds"),
         [
             Kind::Choice(options),
+            Kind::Choices(choices.to_vec()),
             Kind::Count,
             Kind::Duration,
             Kind::Money,
@@ -160,6 +162,52 @@ fn every_type_of_a_list_is_a_kind_of_filling() {
     );
     // A kind of thing that nobody knows here is shown like a name.
     assert_eq!(kinds("thing_unknown_of")[0], Kind::Thing(Of::Other));
+}
+
+#[test]
+fn recorded_choices_keep_the_words_and_the_full_count() {
+    let values = sample("values.json");
+    let causes = Causes::from_object(&json!({"causes": [values["entries"]["every_value_type"]]}))
+        .unwrap()
+        .to_vec();
+    assert_eq!(
+        causes[0].values.get("choices"),
+        Some(&cause_words::Value::Choices {
+            choices: ["see_calendar", "send_email"].map(str::to_owned).to_vec(),
+            total: 3,
+        })
+    );
+
+    let list = CauseList::parse(sample("list.json").to_string()).unwrap();
+    let permission = list
+        .causes
+        .iter()
+        .find(|entry| entry.code == "permissions_missing")
+        .unwrap();
+    assert_eq!(
+        wants(&permission.values)[0].kind,
+        Kind::Choices(
+            ["see_calendar", "send_email", "read_contacts"]
+                .map(str::to_owned)
+                .to_vec()
+        )
+    );
+}
+
+#[test]
+fn recorded_lists_reject_malformed_choice_declarations() {
+    let refused = sample("refused-lists.json");
+    let cases = refused["cases"].as_array().unwrap();
+    for (name, reason) in [
+        ("choices_without_options", "missing_choice_options"),
+        ("choices_empty_options", "missing_choice_options"),
+        ("choices_bad_option", "invalid_choice_option"),
+        ("choices_duplicate_option", "duplicate_choice_option"),
+    ] {
+        let case = cases.iter().find(|case| case["name"] == name).unwrap();
+        let error = CauseList::parse(case["list"].to_string()).unwrap_err();
+        assert_eq!(error.kind(), reason, "{name}");
+    }
 }
 
 /// The first answers with causes that a part of CortexKit gives. Each has a sentence of its own in every language.

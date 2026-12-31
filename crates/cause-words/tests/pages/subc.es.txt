@@ -258,12 +258,12 @@ ask_change_level (system_reason)
         alone: ¿Cambiar el nivel de seguridad de «Prudente» a «Abierto»? Cambian 2 ajustes. Atención: programa desconocido.
 
 ask_control_parts (system_reason)
-    all: permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados. Lo pide Alfonso
-        alone: ¿Permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados? Lo pide Alfonso.
-    who program: permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados. Programa: «~/bin/alfonso-helper»
-        alone: ¿Permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados? Programa: «~/bin/alfonso-helper».
-    who unknown: permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados. ¡Programa desconocido!
-        alone: ¿Permitir 30 min máx.: parar, iniciar, sustituir partes de CortexKit, aplicar ajustes cambiados? ¡Programa desconocido!
+    all: permitir hasta 30 min: parar, iniciar y sustituir partes de CortexKit y aplicar nuevos ajustes. Lo pide Alfonso
+        alone: ¿Permitir hasta 30 min: parar, iniciar y sustituir partes de CortexKit y aplicar nuevos ajustes? Lo pide Alfonso.
+    who program: permitir hasta 30 min: parar, iniciar y sustituir partes de CortexKit y aplicar nuevos ajustes. Programa: «~/bin/alfonso-helper»
+        alone: ¿Permitir hasta 30 min: parar, iniciar y sustituir partes de CortexKit y aplicar nuevos ajustes? Programa: «~/bin/alfonso-helper».
+    who unknown: permitir hasta 30 min: parar, iniciar y sustituir partes de CortexKit y aplicar nuevos ajustes. ¡Programa desconocido!
+        alone: ¿Permitir hasta 30 min: parar, iniciar y sustituir partes de CortexKit y aplicar nuevos ajustes? ¡Programa desconocido!
 
 ask_delete_account (system_reason)
     all: eliminar tu cuenta de CortexKit. Una vez que empiece la eliminación, no se podrá deshacer

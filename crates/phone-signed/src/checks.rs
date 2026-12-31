@@ -19,14 +19,10 @@ use crate::{
     sign::{CantSign, NoAnswer},
 };
 
-/// The most things on one card that a signature can be over, when the card itself says what they are. A card with more can only be
-/// declined.
-pub const MAX_THINGS: usize = 32;
-
-/// The most permissions that a signature can be over when the person has put them together: by ticks on a card or in the review of an
-/// installation, and by "Confirm…". Whoever checks such a signature does it with `cortexkit-fleet-records`, so the limit is the one of
-/// that library. A card that says itself what it allows has fewer, see [`MAX_THINGS`].
-pub const MAX_PICKED: usize = cortexkit_fleet_records::MAX_DIGESTS;
+/// The most things that one signature can be over: those on a card that says itself what it allows, and those that the person has put
+/// together by ticks or by "Confirm…". A card with more can only be declined. Whoever checks such a signature does it with
+/// `cortexkit-fleet-records`, so the limit is the one of that library.
+pub const MAX_THINGS: usize = cortexkit_fleet_records::MAX_DIGESTS;
 
 /// One thing on a card that a yes signs: a permission's record, an envelope, or a statement about settings.
 pub(crate) struct Thing {
@@ -51,8 +47,7 @@ pub(crate) struct Check {
 }
 
 impl Check {
-    /// `most` is the limit for what is signed here: [`MAX_THINGS`] or [`MAX_PICKED`].
-    pub fn over(mut things: Vec<Thing>, most: usize, key: &ApprovalKey) -> Result<Self, CantSign> {
+    pub fn over(mut things: Vec<Thing>, key: &ApprovalKey) -> Result<Self, CantSign> {
         if things.len() == 1
             && let Some(only) = things.pop()
         {
@@ -65,7 +60,7 @@ impl Check {
         digests.sort_unstable();
         let is_twice = has_twice(&digests);
         // The page already offers no yes on such a card. This holds if somebody asks for one all the same.
-        if !(2..=most).contains(&digests.len()) || is_twice {
+        if !(2..=MAX_THINGS).contains(&digests.len()) || is_twice {
             return Err(CantSign::Form);
         }
         Ok(Self {
@@ -148,7 +143,7 @@ mod tests {
     use cingulate_statements::{Device, Duration, Envelope, StatementSet};
     use serde_json::{Map, Value};
 
-    use super::{Check, MAX_THINGS, Thing, digest};
+    use super::{Check, Thing, digest};
     use crate::keys::PublicKey;
 
     fn decode(text: &Value) -> Vec<u8> {
@@ -210,7 +205,7 @@ mod tests {
             };
             let mut things = vec![thing(digest(envelope.bytes()))];
             things.extend(beside.into_iter().cloned().map(thing));
-            let check = Check::over(things, MAX_THINGS, key.fingerprint()).unwrap();
+            let check = Check::over(things, key.fingerprint()).unwrap();
             let text = std::str::from_utf8(check.bytes()).unwrap();
             assert_eq!(text, case["signed_text"], "{name}");
             assert!(

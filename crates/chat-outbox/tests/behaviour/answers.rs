@@ -209,7 +209,8 @@ fn lists() -> Lines {
         ("phone-reader-send-host-refused-v1/02-newest-page.json", vec![("c-unsent", Stops(Why::HostRefused(unreadable), No))]),
         ("phone-reader-send-not-delivered-v1/02-newest-page.json", vec![("c-unsent", unsent("handover_failed"))]),
         // The rooms.
-        ("desktop-operator-v1/rooms-posts-watch-pending.json", vec![("refused-post", Stops(not_delivered("rate_limited"), NewId))]),
+        ("desktop-operator-v1-33d0b7c7/rooms-posts-watch-pending.json", vec![("refused-post", Stops(not_delivered("rate_limited"), NewId))]),
+        ("desktop-operator-v1/rooms-posts-watch-pending.json", vec![("refused-post", Stops(not_delivered("invalid_request"), NewId))]),
         ("rooms-operator-hub-v1/healthy-read.json", vec![("hub-state-post", Taken)]),
         ("rooms-operator-hub-v1/moving-read-watch.json", vec![("hub-state-post", TakenAwaits("moving"))]),
         ("rooms-operator-hub-v1/moving-read.json", vec![("hub-state-post", TakenAwaits("moving"))]),

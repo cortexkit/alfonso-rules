@@ -258,12 +258,12 @@ ask_change_level (system_reason)
         alone: Passer le niveau de sécurité de « Prudent » à « Ouvert » ? 2 réglages changent. Attention : programme inconnu.
 
 ask_control_parts (system_reason)
-    all: autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés. Demande d’Alfonso
-        alone: Autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés ? Demande d’Alfonso.
-    who program: autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés. Programme : « ~/bin/alfonso-helper »
-        alone: Autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés ? Programme : « ~/bin/alfonso-helper ».
-    who unknown: autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés. Programme inconnu !
-        alone: Autoriser ½ h max : arrêter/lancer/remplacer des parties CortexKit, appliquer les réglages changés ? Programme inconnu !
+    all: autoriser jusqu’à 30 min : arrêter ou remplacer des parties de CortexKit et appliquer des réglages. Demande d’Alfonso
+        alone: Autoriser jusqu’à 30 min : arrêter ou remplacer des parties de CortexKit et appliquer des réglages ? Demande d’Alfonso.
+    who program: autoriser jusqu’à 30 min : arrêter ou remplacer des parties de CortexKit et appliquer des réglages. Programme : « ~/bin/alfonso-helper »
+        alone: Autoriser jusqu’à 30 min : arrêter ou remplacer des parties de CortexKit et appliquer des réglages ? Programme : « ~/bin/alfonso-helper ».
+    who unknown: autoriser jusqu’à 30 min : arrêter ou remplacer des parties de CortexKit et appliquer des réglages. Programme inconnu !
+        alone: Autoriser jusqu’à 30 min : arrêter ou remplacer des parties de CortexKit et appliquer des réglages ? Programme inconnu !
 
 ask_delete_account (system_reason)
     all: supprimer votre compte CortexKit. Une fois commencée, la suppression ne peut plus être annulée

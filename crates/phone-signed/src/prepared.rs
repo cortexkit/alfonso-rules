@@ -28,7 +28,7 @@ use serde_json::value::{RawValue, to_raw_value};
 
 use crate::{
     card::{OnlyNo, Place},
-    checks::{Check, MAX_PICKED, Thing, digest, signer},
+    checks::{Check, Thing, digest, signer},
     choice::{ChoiceGrant, PermissionLine, entry, finished, left_out},
     entry::{
         Called, Entry, LONGEST_DELIVERY_MS, Served, computers, hear, ids_left_out, in_a_sentence,
@@ -133,7 +133,7 @@ impl Lift {
         };
         Ok(RecordsToSign {
             key: key.clone(),
-            check: Check::over(vec![thing], MAX_PICKED, key)?,
+            check: Check::over(vec![thing], key)?,
             records: vec![Signed {
                 record: self.record.clone(),
                 digest: self.digest.clone(),
@@ -648,7 +648,7 @@ pub fn sign_confirmations(
         .map(|grant| grant.entry.facts.deliver_until_ms);
     Ok(RecordsToSign {
         key: key.clone(),
-        check: Check::over(things.collect(), MAX_PICKED, key)?,
+        check: Check::over(things.collect(), key)?,
         records: records.collect(),
         // There's at least one.
         deliver_until_ms: ends.min().unwrap_or_default(),

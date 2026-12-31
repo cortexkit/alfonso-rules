@@ -2661,14 +2661,14 @@ standing/settings_waits
   $device=iphone, $home=studio → studio vous interrogera une fois sur cet iPhone
 
 standing/settings_waits_then
-  $device=android_phone, $home=[unnamed] → Répondez ici, puis autorisez ce téléphone à approuver sur l’ordinateur. Votre réponse compte alors.
-  $device=android_phone, $home=studio → Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse compte alors.
-  $device=computer, $home=[unnamed] → Répondez ici, puis autorisez cet ordinateur à approuver sur l’ordinateur. Votre réponse compte alors.
-  $device=computer, $home=studio → Répondez ici, puis autorisez cet ordinateur à approuver sur studio. Votre réponse compte alors.
-  $device=ipad, $home=[unnamed] → Répondez ici, puis autorisez cet iPad à approuver sur l’ordinateur. Votre réponse compte alors.
-  $device=ipad, $home=studio → Répondez ici, puis autorisez cet iPad à approuver sur studio. Votre réponse compte alors.
-  $device=iphone, $home=[unnamed] → Répondez ici, puis autorisez cet iPhone à approuver sur l’ordinateur. Votre réponse compte alors.
-  $device=iphone, $home=studio → Répondez ici, puis autorisez cet iPhone à approuver sur studio. Votre réponse compte alors.
+  $device=android_phone, $home=[unnamed] → Répondez ici, puis autorisez ce téléphone à approuver sur l’ordinateur. Votre réponse ne comptera qu’ensuite.
+  $device=android_phone, $home=studio → Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse ne comptera qu’ensuite.
+  $device=computer, $home=[unnamed] → Répondez ici, puis autorisez cet ordinateur à approuver sur l’ordinateur. Votre réponse ne comptera qu’ensuite.
+  $device=computer, $home=studio → Répondez ici, puis autorisez cet ordinateur à approuver sur studio. Votre réponse ne comptera qu’ensuite.
+  $device=ipad, $home=[unnamed] → Répondez ici, puis autorisez cet iPad à approuver sur l’ordinateur. Votre réponse ne comptera qu’ensuite.
+  $device=ipad, $home=studio → Répondez ici, puis autorisez cet iPad à approuver sur studio. Votre réponse ne comptera qu’ensuite.
+  $device=iphone, $home=[unnamed] → Répondez ici, puis autorisez cet iPhone à approuver sur l’ordinateur. Votre réponse ne comptera qu’ensuite.
+  $device=iphone, $home=studio → Répondez ici, puis autorisez cet iPhone à approuver sur studio. Votre réponse ne comptera qu’ensuite.
 
 standing/settings_not_listed
   $device=android_phone, $home=[unnamed] → Ce téléphone ne permet pas d’approuver sur l’ordinateur

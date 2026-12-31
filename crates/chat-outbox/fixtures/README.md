@@ -25,10 +25,11 @@ The ordinary send replies are covered by `tests/behaviour/answers.rs`.
 | `chat-restore-waiters-v1.2` | — | — | `thal-waiters-v1.2-468628ae.json`: full and simple pages after restoring and undoing a restore for chats with held or queued messages |
 | `chat-list-spending-placement-v1` | `occipital` | `2cbb56f63a7035ac24c2dc5f01ed0efbfb3c6d93` | the same |
 | `phone-chat-take-back-v1` | `occipital` | `b2745111bf275a133cabfe422c646ef86e6a2cd0` | the same |
-| `desktop-operator-v1` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/desktop-operator-v1` |
-| `rooms-operator-v1`, `rooms-operator-hub-v1` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/<folder>` |
+| `desktop-operator-v1` | `prefrontal` | `d6735e8abb234815c97058490159ba0a51fb3b1e` | `test-vectors/desktop-operator-v1` |
+| `desktop-operator-v1-33d0b7c7` | `prefrontal` | `33d0b7c77afe5455d72416996e06467e50ae1a9d` | `test-vectors/desktop-operator-v1/rooms-posts-watch-pending.json`, the rate-limit rejection |
+| `rooms-operator-v1`, `rooms-operator-hub-v1` | `prefrontal` | `d6735e8abb234815c97058490159ba0a51fb3b1e` | `test-vectors/<folder>` |
 
-Occipital's folders and `rooms-operator-hub-v1` are whole. The other two have only the files that say something about
+Occipital's folders and `rooms-operator-hub-v1` are whole. The other operator sets have only the files that say something about
 posts. Many files are answers that this crate never gets, such as those about uploads. `answers.rs` leaves them out by a
 rule.
 

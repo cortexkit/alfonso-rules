@@ -6,6 +6,7 @@ use super::{Entry, Facts, HOLDS_MS, Note, Question, Refusal, Removal, Removed, S
 use crate::{Page, Say};
 
 /// A checked challenge and the exact facts read from it. `prepared` is single-use.
+#[derive(Clone, PartialEq, Eq)]
 pub struct Preview<P> {
     /// The client library's opaque prepared decision.
     pub prepared: P,
@@ -18,6 +19,7 @@ pub struct Preview<P> {
 }
 
 /// Outcome from the same client and account. A dropped future after signing is `Unknown(None)`.
+#[derive(Clone, PartialEq, Eq)]
 pub enum Decision<R> {
     /// Only after the client has matched the removal id and all signed facts.
     Confirmed {

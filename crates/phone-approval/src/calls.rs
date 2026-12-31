@@ -17,7 +17,7 @@ use crate::text::Challenge;
 /// These are the features of the default page. Some, such as `grant-card` and `secret-use-approval`, can bring cards whose yes is a
 /// signature. Their yes requires the caller to send [`Event::Signing`](crate::Event::Signing). Until then the card shows its facts,
 /// "Preparing" and only the no.
-pub const CLIENT_FEATURES: [&str; 27] = [
+pub const CLIENT_FEATURES: [&str; 28] = [
     "option-group",
     "sandbox-escape-approval",
     "sandbox-escape-always",
@@ -39,6 +39,8 @@ pub const CLIENT_FEATURES: [&str; 27] = [
     // Keys for another port than 443 or for an address of digits. The vault takes such a key only when no app of the person lacks this.
     "secret-rule-port",
     "grant-card-batch",
+    // The same with up to 64 permissions instead of 32. Whoever files such a card sees first that no app of the person lacks this.
+    "grant-card-batch-64",
     // Settings.
     "config-plan",
     "config-plan-files",

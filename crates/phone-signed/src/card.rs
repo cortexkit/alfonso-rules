@@ -61,8 +61,7 @@ pub enum OnlyNo {
     Choices,
     /// A yes needs something besides a signature, for example choosing from a list.
     NeedsMore,
-    /// So many things need a signature, more than one can be over: [`MAX_THINGS`] on a card, [`MAX_PICKED`](crate::MAX_PICKED) behind
-    /// ticks.
+    /// So many things need a signature, more than one can be over, which is [`MAX_THINGS`].
     TooManyThings(usize),
     /// The automation runs on another computer than the one that asks.
     OtherComputer,

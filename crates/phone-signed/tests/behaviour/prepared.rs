@@ -8,7 +8,7 @@ use cingulate_grant::{
 };
 use cortexkit_fleet_records::{Computers, Record};
 use phone_signed::{
-    CantSign, ChoiceGrant, Holder, Lift, MAX_PICKED, NoAnswer, OnlyNo, OwnFonso, OwnName, Place,
+    CantSign, ChoiceGrant, Holder, Lift, MAX_THINGS, NoAnswer, OnlyNo, OwnFonso, OwnName, Place,
     PressedRecord, PublicKey, RecordsToSign, SubjectKind, ThisComputer, TimeState, confirmations,
     history_names, lift, sign_confirmations,
 };
@@ -533,16 +533,16 @@ fn a_confirmation_is_signed_only_while_a_computer_would_take_it() {
 #[test]
 fn as_many_are_confirmed_at_once_as_every_computer_takes() {
     let phone = Phone::new(7);
-    let (reply, pressed) = prepared_many(MAX_PICKED);
+    let (reply, pressed) = prepared_many(MAX_THINGS);
     let grants = confirms(&reply, &pressed).unwrap();
     let to_sign = sign_confirmations(&grants, &phone.key(), at(10_000)).unwrap();
     let list: Value = serde_json::from_slice(to_sign.bytes()).unwrap();
-    assert_eq!(list["digests"].as_array().unwrap().len(), MAX_PICKED);
+    assert_eq!(list["digests"].as_array().unwrap().len(), MAX_THINGS);
     let signature = phone.sign(to_sign.bytes());
     let published = to_sign.publish(&signature, &phone.public(), None).unwrap();
-    assert_eq!(published.ids.len(), MAX_PICKED);
+    assert_eq!(published.ids.len(), MAX_THINGS);
 
-    let (reply, pressed) = prepared_many(MAX_PICKED + 1);
+    let (reply, pressed) = prepared_many(MAX_THINGS + 1);
     let grants = confirms(&reply, &pressed).unwrap();
     assert_eq!(
         sign_confirmations(&grants, &phone.key(), at(10_000)).err(),

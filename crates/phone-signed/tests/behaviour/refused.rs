@@ -260,12 +260,9 @@ fn everything_that_a_card_can_have_goes_under_one_signature() {
         panic!("an install")
     };
     assert_eq!(facts.permissions.len(), 16);
-    // Nobody serves an automation with more parts, so such a card isn't believed at all. One signature could be over 32.
+    // Nobody serves an automation with more parts, so such a card isn't believed at all. One signature could be over 64.
     assert_eq!(only_no(&install(17)), [OnlyNo::Unreadable("secrets")]);
-    assert_eq!(
-        (phone_signed::MAX_THINGS, phone_signed::MAX_PICKED),
-        (32, 64)
-    );
+    assert_eq!(phone_signed::MAX_THINGS, 64);
 
     // An envelope beside them is one more in the same list.
     let statements = sample("vault-statements-v1.1/statements.json");

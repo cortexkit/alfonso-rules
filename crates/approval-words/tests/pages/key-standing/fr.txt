@@ -24,7 +24,7 @@ Projects: Projets
 If not: Si vous gardez les réglages approuvés, le fichier reste tel quel et ses nouvelles valeurs n’ont aucun effet.
 Yes: Utiliser les nouveaux réglages (avec votre empreinte)
 About this device: studio vous interrogera une fois sur ce téléphone
-Explanation: Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse compte alors.
+Explanation: Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse ne comptera qu’ensuite.
 
 === changed settings, not_listed ===
 Who: Approbation nécessaire
@@ -54,7 +54,7 @@ Computer's page: Ce téléphone sur studio
 
 === every sentence ===
 Settings, waits: studio vous interrogera une fois sur ce téléphone
-Below: Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse compte alors.
+Below: Répondez ici, puis autorisez ce téléphone à approuver sur studio. Votre réponse ne comptera qu’ensuite.
 Settings, not listed: Ce téléphone ne permet pas d’approuver sur studio
 Below: studio n’accepte pas les réponses de ce téléphone. Approuvez ou annulez cette modification directement sur studio.
 Verify, waits: Confirmez cela sur studio
@@ -70,7 +70,7 @@ End unknown: On ne sait pas si cela a réussi.
 
 === a computer without a name ===
 Settings, waits: L’ordinateur vous interrogera une fois sur ce téléphone
-Below: Répondez ici, puis autorisez ce téléphone à approuver sur l’ordinateur. Votre réponse compte alors.
+Below: Répondez ici, puis autorisez ce téléphone à approuver sur l’ordinateur. Votre réponse ne comptera qu’ensuite.
 Settings, not listed: Ce téléphone ne permet pas d’approuver sur l’ordinateur
 Below: L’ordinateur n’accepte pas les réponses de ce téléphone. Approuvez ou annulez cette modification directement sur l’ordinateur.
 Verify, waits: Confirmez cela sur l’ordinateur

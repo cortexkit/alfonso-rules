@@ -43,7 +43,7 @@ fonso_not_made_here = { $computer ->
         [unnamed] Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
        *[other] Şu anda { $computer } bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
     }
-    .help = Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+    .help = Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
 summary_without_model = Şu anda hiçbir yapay zekâ modeli bu sohbeti özetleyemiyor.
 summary_approval_changed = Harcama sınırınız kontrol edildikten sonra bu sohbetin özeti için geçerli olan fiyat veya hesap değişti.
     .help = Sınır, bir sonraki özet için yeniden kontrol edilir.

@@ -608,6 +608,10 @@ pkg_wrong_newer = Aquí hay algo más reciente que esta versión de Alfonso.
 pkg_wrong_unreadable = No se puede leer una parte de la revisión.
 
 pkg_yes_approve = { $check_by ->
+    [icon] { $computer ->
+        [unnamed] Aprobar para el equipo
+       *[other] Aprobar para { $computer }
+    }
     [then_verify] { $computer ->
         [unnamed] Aprobar para el equipo y luego verificar que eres tú
        *[other] Aprobar para { $computer } y luego verificar que eres tú
@@ -619,11 +623,13 @@ pkg_yes_approve = { $check_by ->
 }
 
 pkg_yes_install = { $check_by ->
+    [icon] Instalar
     [then_verify] Instalar y luego verificar que eres tú
    *[other] Instalar con { WORDS($check_by, -check-method) }
 }
 
 pkg_yes_update = { $check_by ->
+    [icon] Actualizar
     [then_verify] Actualizar y luego verificar que eres tú
    *[other] Actualizar con { WORDS($check_by, -check-method) }
 }

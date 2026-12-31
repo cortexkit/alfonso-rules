@@ -64,6 +64,7 @@ history_delete_what = { $computer ->
 }
 
 history_delete_yes = { $check_by ->
+    [icon] Eliminar
     [then_verify] Eliminar y luego verificar que eres tú
    *[other] Eliminar con { WORDS($check_by, -check-method) }
 }

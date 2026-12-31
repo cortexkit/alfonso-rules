@@ -477,6 +477,7 @@ perm_sheet_older = 如果那里有针对此项的旧权限，{ $fonso } 无需�
 perm_sheet_older_unknown = 如果那里有针对此项的旧权限，它会在不询问你的情况下重新生效。
 
 perm_sheet_again_yes = { $check_by ->
+    [icon] 再次允许
     [then_verify] 再次允许，然后验证身份
    *[other] 再次允许，{ WORDS($check_by, -check-method) }
 }
@@ -486,6 +487,7 @@ perm_sheet_confirm_title = { $count ->
 }
 
 perm_sheet_confirm_yes = { $check_by ->
+    [icon] 确认
     [then_verify] 确认，然后验证身份
    *[other] 确认，{ WORDS($check_by, -check-method) }
 }

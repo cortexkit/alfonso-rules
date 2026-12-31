@@ -449,6 +449,7 @@ Version · Two at once, one from GitHub, one that came by itself
   Utilisable
 
 Installing · The yes, with each way to check who is there
+  [ Installer ]
   [ Installer avec votre empreinte ]
   [ Installer avec votre visage ]
   [ Installer avec le verrouillage de l’écran ]
@@ -458,6 +459,7 @@ Installing · The yes, with each way to check who is there
   [ Installer avec votre mot de passe ]
   [ Installer, puis confirmer que c’est vous ]
   studio · a12f vous demande ensuite une nouvelle confirmation, car tout ne vient pas de CortexKit.
+  [ Mettre à jour ]
   [ Mettre à jour avec votre empreinte ]
   [ Mettre à jour avec votre visage ]
   [ Mettre à jour avec le verrouillage de l’écran ]
@@ -467,6 +469,7 @@ Installing · The yes, with each way to check who is there
   [ Mettre à jour avec votre mot de passe ]
   [ Mettre à jour, puis confirmer que c’est vous ]
   studio · a12f vous demande ensuite une nouvelle confirmation, car tout ne vient pas de CortexKit.
+  [ Approuver pour studio · a12f ]
   [ Approuver pour studio · a12f avec votre empreinte ]
   [ Approuver pour studio · a12f avec votre visage ]
   [ Approuver pour studio · a12f avec le verrouillage de l’écran ]
@@ -476,6 +479,7 @@ Installing · The yes, with each way to check who is there
   [ Approuver pour studio · a12f avec votre mot de passe ]
   [ Approuver pour studio · a12f, puis confirmer que c’est vous ]
   studio · a12f vous demande ensuite une nouvelle confirmation, car tout ne vient pas de CortexKit.
+  [ Approuver pour l’ordinateur ]
   [ Approuver pour l’ordinateur avec votre empreinte ]
   [ Approuver pour l’ordinateur avec votre visage ]
   [ Approuver pour l’ordinateur avec le verrouillage de l’écran ]

@@ -34,7 +34,7 @@ holder_with_workers_unknown = Bilinmeyen Fonso ve yardımcı ajanları
 
 one_worker = { $fonso ->
     [unnamed] Bir Fonsonun yardımcı ajanlarından biri
-   *[other] { $fonso } adlı Fonso’nun yardımcı ajanlarından biri
+   *[other] { $fonso } adlı Fonsonun yardımcı ajanlarından biri
 }
 
 perm_a_project = Bir projedeki herkes
@@ -436,7 +436,8 @@ perm_sheet_older = Orada bunun için daha eski bir izin varsa { $fonso } onu sor
 perm_sheet_older_unknown = Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
 
 perm_sheet_again_yes = { $check_by ->
-    [then_verify] Yeniden izin ver ve ardından kimliği doğrula
+    [icon] Yeniden izin ver
+    [then_verify] Kimlik doğrulamasıyla yeniden izin ver
    *[other] { WORDS($check_by, -check-method-first) } yeniden izin ver
 }
 
@@ -446,7 +447,8 @@ perm_sheet_confirm_title = { $count ->
 }
 
 perm_sheet_confirm_yes = { $check_by ->
-    [then_verify] Onayla ve ardından kimliği doğrula
+    [icon] Onayla
+    [then_verify] Kimlik doğrulamasıyla onayla
    *[other] { WORDS($check_by, -check-method-first) } onayla
 }
 
@@ -558,8 +560,8 @@ perm_went_back_dismiss = Kapat
 perm_yes_again_all = Tüm bilgisayarlarda yeniden izin ver
 
 perm_yes_again_on = { $computer ->
-    [unnamed] O bilgisayarda yeniden izin ver
-   *[other] { $computer } bilgisayarında yeniden izin ver
+    [unnamed] O bilgisayar için yeniden izin ver
+   *[other] { $computer } için yeniden izin ver
 }
 
 perm_yes_again_these = Bu bilgisayarlarda yeniden izin ver

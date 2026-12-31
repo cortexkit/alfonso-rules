@@ -589,6 +589,10 @@ pkg_wrong_newer = 其中有些内容需要更新版本的 Alfonso 才能显示�
 pkg_wrong_unreadable = 审核中的部分内容无法读取。
 
 pkg_yes_approve = { $check_by ->
+    [icon] { $computer ->
+        [unnamed] 批准那台电脑使用
+       *[other] 批准 { $computer } 使用
+    }
     [then_verify] { $computer ->
         [unnamed] 批准那台电脑使用，随后请验证身份
        *[other] 批准 { $computer } 使用，随后请验证身份
@@ -600,11 +604,13 @@ pkg_yes_approve = { $check_by ->
 }
 
 pkg_yes_install = { $check_by ->
+    [icon] 安装
     [then_verify] 安装，随后请验证身份
    *[other] 安装，{ WORDS($check_by, -check-method) }
 }
 
 pkg_yes_update = { $check_by ->
+    [icon] 更新
     [then_verify] 更新，随后请验证身份
    *[other] 更新，{ WORDS($check_by, -check-method) }
 }

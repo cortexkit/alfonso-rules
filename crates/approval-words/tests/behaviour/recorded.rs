@@ -461,6 +461,42 @@ fn add_to_list(pages: &mut Snapshots, set: &str, at: &str, card: &Value, vault: 
     }
 }
 
+/// "On" and "Off" can be said in every language. A value that a person or a module has written stays as it is, also when it looks like one of them.
+#[test]
+fn a_changed_setting_says_on_and_off_in_the_persons_language() {
+    let file =
+        manifest().join("../phone-approval/fixtures/config-plan-filed-v1/service-settings.json");
+    let sample = read(&file);
+    let mut found = Vec::new();
+    cards(&sample, "", &mut found);
+    let (_, card) = found.first().expect("a recorded card");
+    let said = |from: &str, to: &str| {
+        let written = card
+            .to_string()
+            .replace(r#""from":"Off""#, &format!(r#""from":"{from}""#))
+            .replace(r#""to":"On""#, &format!(r#""to":"{to}""#));
+        let raw = serde_json::value::RawValue::from_string(written).unwrap();
+        let read = changed_settings(&raw, &names(None).computers).expect("changed settings");
+        let own = settings_card(&read, Some("studio"), sentences::Language::Turkish);
+        let labels = own.settings.before_and_after.clone().unwrap();
+        assert_eq!(
+            (text(&labels.0), text(&labels.1)),
+            ("Önce".into(), "Sonra".into())
+        );
+        let one = own.settings.changes.into_iter().next().unwrap();
+        (one.from.map(|one| text(&one)), one.to.map(|one| text(&one)))
+    };
+    assert_eq!(
+        said("Off", "On"),
+        (Some("Kapalı".into()), Some("Açık".into()))
+    );
+    assert_eq!(
+        said("not set", "no entries"),
+        (Some("ayarlanmamış".into()), Some("öğe yok".into()))
+    );
+    assert_eq!(said("off", "On the hour"), (None, None));
+}
+
 /// An app with a page of its own for such a card says the same as the page of an approval: the title, the line below it, every change, and what
 /// happens to the file after a no.
 #[test]

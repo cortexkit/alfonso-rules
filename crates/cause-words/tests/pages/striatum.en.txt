@@ -378,6 +378,9 @@ spending_check_refused
     all: The spending check didn’t allow this request.
         help: Check the spending settings.
 
+spending_declined
+    all: You didn’t allow the cost of this request.
+
 spending_limit
     all: A spending limit prevents this request. The next period begins at 09:00.
         help: Check the limit or wait for the next spending period.

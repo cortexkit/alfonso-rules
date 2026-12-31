@@ -379,9 +379,19 @@
       "about": "The new storage limit is below the amount already in use."
     },
     {
+      "code": "recovery_key_none",
+      "group": "not_found",
+      "about": "This computer has no recovery key. If it's lost, its sign-ins and saved keys can't come back from the backup. Get your recovery key from another computer, or enter it here."
+    },
+    {
       "code": "recovery_key_wrong",
       "group": "input",
       "about": "The recovery key didn’t open this backup. Check that the key belongs to this backup."
+    },
+    {
+      "code": "recovery_lock_wrong",
+      "group": "other",
+      "about": "Your cloud backup names your recovery key with a lock that isn't yours. Somebody may control one of your computers. Check the computers in your backup and remove any that you don't know."
     },
     {
       "code": "restore_database_check_problem",

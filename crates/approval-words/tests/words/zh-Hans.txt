@@ -1486,6 +1486,21 @@ settings/settings_programs
 settings/settings_safety
   安全级别
 
+settings/settings_value_after
+  之后
+
+settings/settings_value_before
+  之前
+
+settings/settings_value_no_entries
+  没有条目
+
+settings/settings_value_off
+  关闭
+
+settings/settings_value_on
+  开启
+
 settings/settings_when
   何时生效
 
@@ -2411,6 +2426,7 @@ signed/confirm_action
   $action=allow, $check_by=face → 允许，用面容验证
   $action=allow, $check_by=face_id → 允许，用 Face ID 验证
   $action=allow, $check_by=fingerprint → 允许，用指纹验证
+  $action=allow, $check_by=icon → 允许
   $action=allow, $check_by=password → 允许，用密码验证
   $action=allow, $check_by=screen_lock → 允许，用锁屏密码验证
   $action=allow, $check_by=then_verify → 允许，然后验证身份
@@ -2428,6 +2444,10 @@ signed/confirm_action
   $action=allow_all, $check_by=fingerprint, $total=1 → 允许全部 1 项，用指纹验证
   $action=allow_all, $check_by=fingerprint, $total=2 → 允许全部 2 项，用指纹验证
   $action=allow_all, $check_by=fingerprint, $total=5 → 允许全部 5 项，用指纹验证
+  $action=allow_all, $check_by=icon, $total=0 → 允许全部 0 项
+  $action=allow_all, $check_by=icon, $total=1 → 允许全部 1 项
+  $action=allow_all, $check_by=icon, $total=2 → 允许全部 2 项
+  $action=allow_all, $check_by=icon, $total=5 → 允许全部 5 项
   $action=allow_all, $check_by=password, $total=0 → 允许全部 0 项，用密码验证
   $action=allow_all, $check_by=password, $total=1 → 允许全部 1 项，用密码验证
   $action=allow_all, $check_by=password, $total=2 → 允许全部 2 项，用密码验证
@@ -2451,6 +2471,7 @@ signed/confirm_action
   $action=allow_both, $check_by=face → 允许这两项，用面容验证
   $action=allow_both, $check_by=face_id → 允许这两项，用 Face ID 验证
   $action=allow_both, $check_by=fingerprint → 允许这两项，用指纹验证
+  $action=allow_both, $check_by=icon → 允许这两项
   $action=allow_both, $check_by=password → 允许这两项，用密码验证
   $action=allow_both, $check_by=screen_lock → 允许这两项，用锁屏密码验证
   $action=allow_both, $check_by=then_verify → 允许这两项，然后验证身份
@@ -2459,6 +2480,7 @@ signed/confirm_action
   $action=allow_once, $check_by=face → 允许一次，用面容验证
   $action=allow_once, $check_by=face_id → 允许一次，用 Face ID 验证
   $action=allow_once, $check_by=fingerprint → 允许一次，用指纹验证
+  $action=allow_once, $check_by=icon → 允许一次
   $action=allow_once, $check_by=password → 允许一次，用密码验证
   $action=allow_once, $check_by=screen_lock → 允许一次，用锁屏密码验证
   $action=allow_once, $check_by=then_verify → 允许一次，然后验证身份
@@ -2512,6 +2534,22 @@ signed/confirm_action
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → 允许 5 项（共 1 项），用指纹验证
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → 允许 5 项（共 2 项），用指纹验证
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → 允许 5 项（共 5 项），用指纹验证
+  $action=allow_some, $check_by=icon, $selected=0, $total=0 → 允许 0 项（共 0 项）
+  $action=allow_some, $check_by=icon, $selected=0, $total=1 → 允许 0 项（共 1 项）
+  $action=allow_some, $check_by=icon, $selected=0, $total=2 → 允许 0 项（共 2 项）
+  $action=allow_some, $check_by=icon, $selected=0, $total=5 → 允许 0 项（共 5 项）
+  $action=allow_some, $check_by=icon, $selected=1, $total=0 → 允许 1 项（共 0 项）
+  $action=allow_some, $check_by=icon, $selected=1, $total=1 → 允许 1 项（共 1 项）
+  $action=allow_some, $check_by=icon, $selected=1, $total=2 → 允许 1 项（共 2 项）
+  $action=allow_some, $check_by=icon, $selected=1, $total=5 → 允许 1 项（共 5 项）
+  $action=allow_some, $check_by=icon, $selected=2, $total=0 → 允许 2 项（共 0 项）
+  $action=allow_some, $check_by=icon, $selected=2, $total=1 → 允许 2 项（共 1 项）
+  $action=allow_some, $check_by=icon, $selected=2, $total=2 → 允许 2 项（共 2 项）
+  $action=allow_some, $check_by=icon, $selected=2, $total=5 → 允许 2 项（共 5 项）
+  $action=allow_some, $check_by=icon, $selected=5, $total=0 → 允许 5 项（共 0 项）
+  $action=allow_some, $check_by=icon, $selected=5, $total=1 → 允许 5 项（共 1 项）
+  $action=allow_some, $check_by=icon, $selected=5, $total=2 → 允许 5 项（共 2 项）
+  $action=allow_some, $check_by=icon, $selected=5, $total=5 → 允许 5 项（共 5 项）
   $action=allow_some, $check_by=password, $selected=0, $total=0 → 允许 0 项（共 0 项），用密码验证
   $action=allow_some, $check_by=password, $selected=0, $total=1 → 允许 0 项（共 1 项），用密码验证
   $action=allow_some, $check_by=password, $selected=0, $total=2 → 允许 0 项（共 2 项），用密码验证
@@ -2595,6 +2633,7 @@ signed/confirm_action
   $action=approve, $check_by=face → 批准，用面容验证
   $action=approve, $check_by=face_id → 批准，用 Face ID 验证
   $action=approve, $check_by=fingerprint → 批准，用指纹验证
+  $action=approve, $check_by=icon → 批准
   $action=approve, $check_by=password → 批准，用密码验证
   $action=approve, $check_by=screen_lock → 批准，用锁屏密码验证
   $action=approve, $check_by=then_verify → 批准，然后验证身份
@@ -2603,6 +2642,7 @@ signed/confirm_action
   $action=use_new, $check_by=face → 采用新设置，用面容验证
   $action=use_new, $check_by=face_id → 采用新设置，用 Face ID 验证
   $action=use_new, $check_by=fingerprint → 采用新设置，用指纹验证
+  $action=use_new, $check_by=icon → 采用新设置
   $action=use_new, $check_by=password → 采用新设置，用密码验证
   $action=use_new, $check_by=screen_lock → 采用新设置，用锁屏密码验证
   $action=use_new, $check_by=then_verify → 采用新设置，然后验证身份
@@ -2733,3 +2773,6 @@ standing/ask_again_refused
 
 standing/ask_again_unknown
   不清楚操作是否成功。
+
+Terms not reached by a message
+  -check-method[icon] → 然后验证身份

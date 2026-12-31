@@ -142,6 +142,9 @@ rate_paused
     all: Esta automatización está en pausa porque alcanzó su límite varias veces.
         help: Seguirá en pausa hasta que vuelvas a activarla.
 
+reminder_missed_by_restore
+    all: Este recordatorio debía enviarse antes de que pudieran iniciarse las automatizaciones restauradas. Es posible que ya se enviara, así que no se volvió a enviar.
+
 reminder_skipped_by_undo
     all: Este recordatorio debía enviarse mientras se usaban los datos restaurados. Es posible que ya se enviara, así que no se volvió a enviar.
 
@@ -168,8 +171,18 @@ restore_changed
 restore_folder_needed
     all: Vuelve a elegir la carpeta del proyecto en el equipo restaurado.
 
+restore_home_unconfirmed
+    all: «Automatizaciones» no puede confirmar que los datos y los chats de este Fonso se guarden en este equipo. Por eso esta automatización sigue desactivada.
+
+restore_kind_stays_off
+    all: Las automatizaciones de este tipo quedan desactivadas tras una restauración en otro equipo.
+        help: Reanúdala si debe ejecutarse aquí.
+
 restore_not_verified
     all: El equipo restaurado no ha podido verificar esta automatización.
+
+restore_package_approval_required
+    all: Esta versión del paquete necesita una nueva aprobación en este equipo antes de que puedas reanudar la automatización.
 
 restore_package_unconfirmed
     all: El equipo restaurado no ha podido confirmar que tenga el mismo paquete.
@@ -204,6 +217,10 @@ restore_reminders_unfinished
     count 1000000: Según la copia de seguridad, 1000000 de recordatorios se iniciaron, pero no consta si terminaron. Es posible que nunca te llegaran.
         help: Comprueba cuáles te llegaron antes de volver a pedir alguno.
 
+restore_review_not_ready
+    all: La lista de automatizaciones para revisar aún no está lista.
+        help: Vuelve a intentarlo dentro de un momento.
+
 restore_stage_failed
     all: No se pudo preparar la copia recuperada. Lo que ya había no ha cambiado.
         help: Comprueba que el disco funciona y tiene espacio libre, y vuelve a intentarlo.
@@ -216,7 +233,12 @@ restore_time_ended
     all: Ya ha pasado la fecha de finalización de esta automatización.
 
 restore_undo_pending
-    all: No se puede iniciar otra restauración hasta que se termine de deshacer la anterior.
+    all: Aún no se ha terminado de deshacer la restauración.
+        help: Vuelve a deshacer la misma restauración.
+
+returned_without_data
+    all: Este Fonso estaba en otro equipo y ha vuelto sin los datos más recientes. Es posible que esta automatización ya se ejecutara allí.
+        help: Reanúdala si debe ejecutarse aquí.
 
 run_cancelled
     all: La ejecución se canceló. Es posible que algunos pasos ya se hayan completado.

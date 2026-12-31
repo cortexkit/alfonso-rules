@@ -22,7 +22,7 @@ Written: Yardımcı ajan şunu yazdı: “Raise the wait for the long build”
 Others: Bunu bir kişi veya başka bir program da değiştirdi.
 Projects: Projeler
 If not: Onaylı ayarları korursanız dosya olduğu gibi kalır, içindeki yeni değerler ise geçerli olmaz.
-Yes: Yeni ayarları parmak izinizle kullan
+Yes: Yeni ayarları parmak iziyle kullan
 About this device: studio bilgisayarı bu telefon hakkında bir kez soru soracak
 Explanation: Burada cevaplayın, sonra studio bilgisayarında bu telefona onay verme izni verin. Cevabınız ancak o zaman geçerli olur.
 

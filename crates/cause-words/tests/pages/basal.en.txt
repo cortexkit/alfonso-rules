@@ -144,6 +144,9 @@ rate_paused
     all: Automations paused this automation because it repeatedly reached its limit.
         help: It stays paused until you turn it back on.
 
+reminder_missed_by_restore
+    all: This reminder came due before the restored automations could start. It may already have been sent, so it wasn’t sent again.
+
 reminder_skipped_by_undo
     all: This reminder came due while the restored data was in use. It may already have been sent, so it wasn’t sent again.
 
@@ -170,8 +173,18 @@ restore_changed
 restore_folder_needed
     all: Choose the project folder again on the restored computer.
 
+restore_home_unconfirmed
+    all: Automations can’t confirm that this Fonso lives on this computer, so this automation stays off.
+
+restore_kind_stays_off
+    all: Automations of this kind stay off after a restore onto another computer.
+        help: Resume it if it should run here.
+
 restore_not_verified
     all: The restored computer couldn’t verify this automation.
+
+restore_package_approval_required
+    all: This version of the package needs a new approval on this computer before you can resume the automation.
 
 restore_package_unconfirmed
     all: The restored computer couldn’t confirm that it has the same package.
@@ -206,6 +219,10 @@ restore_reminders_unfinished
     count 1000000: The backup shows that 1000000 reminders were started, but not whether they were finished. They may never have come.
         help: Check which of them you got before you ask for one again.
 
+restore_review_not_ready
+    all: The review isn’t ready yet.
+        help: Try again in a moment.
+
 restore_stage_failed
     all: The copy from the backup couldn’t be prepared. Nothing that was there before has changed.
         help: Check that the disk works and has free space, then try again.
@@ -218,7 +235,12 @@ restore_time_ended
     all: The end date of this automation has passed.
 
 restore_undo_pending
-    all: An earlier Undo must finish before another restore can start.
+    all: Undo isn’t finished.
+        help: Undo the same restore again.
+
+returned_without_data
+    all: This Fonso was on another computer and came back without the newer data. This automation may already have run there.
+        help: Resume it if it should run here.
 
 run_cancelled
     all: The run was cancelled. Some steps may have finished.

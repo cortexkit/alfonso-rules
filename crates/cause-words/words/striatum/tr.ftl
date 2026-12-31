@@ -252,6 +252,7 @@ spending_approval_pending = Bu istek için daha fazla harcama yapma izni gerekiy
     .help = Onay isteğinin hâlâ cevabınızı bekleyip beklemediğine bakın.
 spending_check_refused = Harcama denetimi bu isteğe izin vermedi.
     .help = Harcama ayarlarını kontrol edin.
+spending_declined = Bu istek için harcama yapılmasına izin vermediniz.
 spending_limit = { $until ->
         [missing] Bir harcama sınırı bu isteği engelliyor.
        *[other] Bir harcama sınırı bu isteği engelliyor. Sonraki dönemin başlangıcı: { $until }.

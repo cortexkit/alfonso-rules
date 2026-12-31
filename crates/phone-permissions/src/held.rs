@@ -16,6 +16,12 @@ use crate::{
     words::{self, folded, has_address, readable},
 };
 
+/// The Credential Vault, which publishes the names of the actions that a permission allows.
+const VAULT: &str = "claustrum";
+/// The scope of its rows about a signed permission. Only these have the names of the actions as their sentence. Its other rows have sentences of
+/// their own, in which such a word could mean something else.
+const SIGNED_ACTIONS: &str = "fleet-grant";
+
 /// The module for apps and websites.
 pub(crate) const SERVICES: &str = "plexus";
 
@@ -31,6 +37,9 @@ pub(crate) struct Held {
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub ambiguous: bool,
     pub text: Text,
+    /// Its sentence is made of the names of what a signed permission of the vault allows, such as "Read, Send".
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub names_actions: bool,
     /// The name that the computer gives a Fonso, or that an installed module claims to have. It isn't a part of what is read
     /// on the row: for a Fonso the phone's own name is better, and for a module all its rows decide together.
     pub label: Option<Arc<str>>,
@@ -271,6 +280,7 @@ fn held(row: &Members<'_>, module: &str, id: Arc<str>) -> Option<Held> {
     let mut held = Held {
         id,
         ends_with_row: None,
+        names_actions: module == VAULT && scope == SIGNED_ACTIONS && sentence.is_some(),
         text: Text {
             holder,
             held_by: held_by.map(TheirWords),

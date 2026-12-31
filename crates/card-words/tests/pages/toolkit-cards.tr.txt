@@ -101,7 +101,7 @@ studio
     Klasör | /example/orchard
     Fonso şöyle açıklıyor | Stop the old press before the update.
     Fonso ne olmasını bekliyor? | The press stops and can be started again.
-    Fonso’ya göre bu işlem geri alınabilir mi? | Evet
+    Fonsoya göre bu işlem geri alınabilir mi? | Evet
     studio bilgisayarındaki willow kullanıcısının parolası | ________
 
 [ Gönder ]
@@ -120,7 +120,7 @@ studio
     Klasör | /example/orchard
     Fonso şöyle açıklıyor | Free the space of the old press.
     Fonso ne olmasını bekliyor? | The folder of the old press is gone.
-    Fonso’ya göre bu işlem geri alınabilir mi? | Hayır
+    Fonsoya göre bu işlem geri alınabilir mi? | Hayır
     studio bilgisayarındaki willow kullanıcısının parolası | ________
 
 [ Gönder ]
@@ -139,7 +139,7 @@ fake-computer
     Klasör | /work/project
     Fonso şöyle açıklıyor | Inspect the fake deployment
     Fonso ne olmasını bekliyor? | The fake change succeeds
-    Fonso’ya göre bu işlem geri alınabilir mi? | Fonso bilmiyor
+    Fonsoya göre bu işlem geri alınabilir mi? | Fonso bilmiyor
     fake-computer bilgisayarındaki alice kullanıcısının parolası | ________
 
 [ Gönder ]

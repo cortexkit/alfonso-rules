@@ -304,6 +304,27 @@ fn a_call_that_failed_or_was_declined_keeps_its_words() {
     }
 }
 
+/// An answer can begin before the message that it answers has its number. Until then both stand below everything stored, and a number
+/// sorts above that.
+#[test]
+fn a_step_that_gets_its_number_later_doesnt_hide_the_next_one() {
+    let (first, second) = (reads(2, "fold.rs"), reads(5, "tally.rs"));
+    let mut early = call(2, "r1", "running", &first);
+    early["place"] = json!("~001798698153037.00000");
+    // Older than each notice of the watch.
+    early["rev"] = json!(1);
+    let older = row(1, "passage", "r0", "settled", json!({"text": "Done."}));
+    let mut chat = Watch::open(&works_in("r1", Some(&first)), &[older, early]);
+    chat.says("Reading fold.rs");
+
+    let over = call(2, "r1", "settled", &first);
+    chat.notice(Some(&works_in("r1", None)), vec![over]);
+    chat.says("Reading fold.rs");
+    let next = call(5, "r1", "settled", &second);
+    chat.notice(None, vec![next]);
+    chat.says("Reading tally.rs");
+}
+
 /// The chat names the lowest one that runs.
 #[test]
 fn of_several_calls_at_once_the_one_named_last_stays() {

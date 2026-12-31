@@ -862,25 +862,34 @@ wants_sudo_as = { $asker ->
 
 # Button that starts the system identity check before sending. The answer has not been sent on the first tap.
 # $action: use new settings, approve, allow some, both, all, once or allow. $check_by: e.g. Face ID or then_verify when unknown.
+# With icon, the app draws the sign of its check beside these words, such as a fingerprint, so they say only what the button does.
 # $selected and $total: chosen and offered items, e.g. 2 of 5; show them only in the matching count forms.
 confirm_action = { $action ->
     [use_new] { $check_by ->
+        [icon] Use the new settings
         [then_verify] Use the new settings, then verify it’s you
        *[other] Use the new settings with { WORDS($check_by, -check-method) }
     }
     [approve] { $check_by ->
+        [icon] Approve
         [then_verify] Approve, then verify it’s you
        *[other] Approve with { WORDS($check_by, -check-method) }
     }
     [allow_some] { $check_by ->
+        [icon] Allow { NUMBER($selected) } of { NUMBER($total) }
         [then_verify] Allow { NUMBER($selected) } of { NUMBER($total) }, then verify it’s you
        *[other] Allow { $selected } of { $total } with { WORDS($check_by, -check-method) }
     }
     [allow_both] { $check_by ->
+        [icon] Allow both
         [then_verify] Allow both, then verify it’s you
        *[other] Allow both with { WORDS($check_by, -check-method) }
     }
     [allow_all] { $check_by ->
+        [icon] { $total ->
+            [1] Allow
+           *[other] Allow all { $total }
+        }
         [then_verify] { $total ->
             [1] Allow, then verify it’s you
            *[other] Allow all { $total }, then verify it’s you
@@ -891,10 +900,12 @@ confirm_action = { $action ->
         }
     }
     [allow_once] { $check_by ->
+        [icon] Allow once
         [then_verify] Allow once, then verify it’s you
        *[other] Allow once with { WORDS($check_by, -check-method) }
     }
    *[allow] { $check_by ->
+        [icon] Allow
         [then_verify] Allow, then verify it’s you
        *[other] Allow with { WORDS($check_by, -check-method) }
     }

@@ -449,6 +449,7 @@ Version · Two at once, one from GitHub, one that came by itself
   Listo para usar
 
 Installing · The yes, with each way to check who is there
+  [ Instalar ]
   [ Instalar con tu huella ]
   [ Instalar con tu rostro ]
   [ Instalar con tu bloqueo de pantalla ]
@@ -458,6 +459,7 @@ Installing · The yes, with each way to check who is there
   [ Instalar con tu contraseña ]
   [ Instalar y luego verificar que eres tú ]
   Después, studio · a12f te pide confirmarlo una vez más, porque no todo esto es de CortexKit.
+  [ Actualizar ]
   [ Actualizar con tu huella ]
   [ Actualizar con tu rostro ]
   [ Actualizar con tu bloqueo de pantalla ]
@@ -467,6 +469,7 @@ Installing · The yes, with each way to check who is there
   [ Actualizar con tu contraseña ]
   [ Actualizar y luego verificar que eres tú ]
   Después, studio · a12f te pide confirmarlo una vez más, porque no todo esto es de CortexKit.
+  [ Aprobar para studio · a12f ]
   [ Aprobar para studio · a12f con tu huella ]
   [ Aprobar para studio · a12f con tu rostro ]
   [ Aprobar para studio · a12f con tu bloqueo de pantalla ]
@@ -476,6 +479,7 @@ Installing · The yes, with each way to check who is there
   [ Aprobar para studio · a12f con tu contraseña ]
   [ Aprobar para studio · a12f y luego verificar que eres tú ]
   Después, studio · a12f te pide confirmarlo una vez más, porque no todo esto es de CortexKit.
+  [ Aprobar para el equipo ]
   [ Aprobar para el equipo con tu huella ]
   [ Aprobar para el equipo con tu rostro ]
   [ Aprobar para el equipo con tu bloqueo de pantalla ]

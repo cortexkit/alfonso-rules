@@ -338,12 +338,16 @@ spend_voice_limit = Pas de transcription : une limite de dépenses a été atte
 spend_voice_card = Pas de transcription : une limite de dépenses a été atteinte. Donnez votre accord sur la carte d’approbation, puis réessayez.
 spend_voice_offline = Pas de transcription : les dépenses de vos autres ordinateurs ne peuvent pas être vérifiées pour le moment.
 spend_voice_unknown = Pas de transcription : une limite de dépenses la bloque pour le moment.
+spend_voice_declined = Pas de transcription : vous n’avez pas autorisé cette dépense.
 spend_voice_key = Pas de transcription : la clé qui servirait à la payer a atteint sa limite de dépenses.
 spend_dictation_limit = Dictée arrêtée : une limite de dépenses a été atteinte.
 spend_dictation_offline = Dictée arrêtée : les dépenses de vos autres ordinateurs ne peuvent pas être vérifiées pour le moment.
 spend_dictation_unknown = Dictée arrêtée : une limite de dépenses la bloque pour le moment.
+spend_dictation_declined = Dictée arrêtée : vous n’avez pas autorisé cette dépense.
 spend_send_changed = La vérification des dépenses portait sur une autre clé ou un autre coût. Renvoyez le message pour vérifier le coût actuel.
+spend_send_declined = Vous n’avez pas autorisé la dépense liée à ce message. Il n’a donc pas été envoyé.
 spend_run_changed = Pas de réponse : la vérification des dépenses portait sur une autre clé ou un autre coût. Envoyez un nouveau message pour vérifier le coût actuel.
+spend_run_declined = Vous n’avez pas autorisé la dépense liée à l’étape suivante. La réponse s’est donc arrêtée ici.
 account_limit = { $window ->
     [five_hour] Pas de réponse : le compte du Fonso a atteint sa limite de 5 heures.
     [seven_day] Pas de réponse : le compte du Fonso a atteint sa limite hebdomadaire.

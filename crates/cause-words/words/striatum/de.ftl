@@ -252,6 +252,7 @@ spending_approval_pending = Für diese Anfrage war die Berechtigung nötig, mehr
     .help = Sieh nach, ob die Genehmigung noch auf deine Antwort wartet.
 spending_check_refused = Die Prüfung der Ausgaben hat diese Anfrage nicht zugelassen.
     .help = Prüfe die Einstellungen für Ausgaben.
+spending_declined = Du hast der Ausgabe für diese Anfrage nicht zugestimmt.
 spending_limit = { $until ->
         [missing] Ein Ausgabenlimit verhindert diese Anfrage.
        *[other] Ein Ausgabenlimit verhindert diese Anfrage. Beginn des nächsten Zeitraums: { $until }.

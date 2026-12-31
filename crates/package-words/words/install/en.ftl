@@ -613,6 +613,10 @@ pkg_wrong_newer = Something here is newer than this version of Alfonso.
 pkg_wrong_unreadable = Part of the review can’t be read.
 
 pkg_yes_approve = { $check_by ->
+    [icon] { $computer ->
+        [unnamed] Approve for the computer
+       *[other] Approve for { $computer }
+    }
     [then_verify] { $computer ->
         [unnamed] Approve for the computer, then verify it’s you
        *[other] Approve for { $computer }, then verify it’s you
@@ -624,11 +628,13 @@ pkg_yes_approve = { $check_by ->
 }
 
 pkg_yes_install = { $check_by ->
+    [icon] Install
     [then_verify] Install, then verify it’s you
    *[other] Install with { WORDS($check_by, -check-method) }
 }
 
 pkg_yes_update = { $check_by ->
+    [icon] Update
     [then_verify] Update, then verify it’s you
    *[other] Update with { WORDS($check_by, -check-method) }
 }

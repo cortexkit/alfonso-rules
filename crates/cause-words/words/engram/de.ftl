@@ -340,6 +340,12 @@ quota_above_account_limit = { $maximum ->
 
 quota_below_used = Das neue Speicherlimit liegt unter dem bereits belegten Speicherplatz.
 
+recovery_lock_wrong = Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer.
+    .help = Prüfe die Computer in deiner Sicherung und entferne jeden, den du nicht kennst.
+
+recovery_key_none = Dieser Computer hat keinen Wiederherstellungsschlüssel. Geht der Computer verloren, lassen sich seine Anmeldungen und gespeicherten Schlüssel nicht aus der Sicherung wiederherstellen.
+    .help = Hol dir deinen Wiederherstellungsschlüssel von einem anderen Computer oder gib ihn hier ein.
+
 recovery_key_wrong = Der Wiederherstellungsschlüssel konnte diese Sicherung nicht öffnen.
     .help = Prüfe, ob der Schlüssel zu dieser Sicherung gehört.
 

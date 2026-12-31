@@ -525,7 +525,7 @@ Apple Mail
     E-posta
 
 [ Gönder ]
-[ Gönder ve bu Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver ]
+[ Gönder ve bu Fonsonun anna@example.com adresine e-posta göndermesine her zaman izin ver ]
 [ Gönderme ]
 
 
@@ -541,8 +541,8 @@ Apple Mail
     E-posta
 
 [ Gönder ]
-[ Gönder ve bu Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver ]
-    Gönder ve bu Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
+[ Gönder ve bu Fonsonun anna@example.com adresine e-posta göndermesine her zaman izin ver ]
+    Gönder ve bu Fonsonun anna@example.com adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
 [ Gönderme ]
 
 
@@ -558,7 +558,7 @@ Apple Mail
     E-posta
 
 [ Gönder ]
-[ Gönder ve bu Fonso’nun anna@example.com adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda) ]
+[ Gönder ve bu Fonsonun anna@example.com adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda) ]
 [ Gönderme ]
 
 
@@ -699,7 +699,7 @@ Fareniz ve klavyeniz
     Kapsam | Ekrandaki her uygulamada: uygulamaları öne getirmek, içlerine yazı yazmak ve gerçek fare imlecinizi hareket ettirmek.
     Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
 
-[ Farenizin ve klavyenizin kullanımına bir kez izin ver, yalnızca bu tek işlem için ]
+[ Fare ve klavye kullanımına yalnızca bu işlem için bir kez izin ver ]
 [ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
     Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Bu Fonso bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
 [ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
@@ -718,7 +718,7 @@ Fareniz ve klavyeniz
     Kapsam | Ekrandaki her uygulamada: uygulamaları öne getirmek, içlerine yazı yazmak ve gerçek fare imlecinizi hareket ettirmek.
     Durdurmak için | Farenizi hareket ettirin veya bir tuşa basın.
 
-[ Farenizin ve klavyenizin kullanımına bir kez izin ver, yalnızca bu tek işlem için ]
+[ Fare ve klavye kullanımına yalnızca bu işlem için bir kez izin ver ]
 [ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
     Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir. Cedar bir terminalde her komutu sizin yetkilerinizle çalıştırabilir.
 [ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]

@@ -38,6 +38,7 @@
 }
 
 -check-method = { $word ->
+    [icon] la vérification du système
     [fingerprint] votre empreinte
     [face] votre visage
     [screen_lock] le verrouillage de l’écran

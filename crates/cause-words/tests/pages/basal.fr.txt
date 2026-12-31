@@ -144,6 +144,9 @@ rate_paused
     all: Cette automatisation est en pause, car elle a atteint sa limite plusieurs fois.
         help: Elle reste en pause jusqu’à ce que vous la réactiviez.
 
+reminder_missed_by_restore
+    all: L’heure d’envoi de ce rappel est arrivée avant que les automatisations restaurées puissent démarrer. Comme il a peut-être déjà été envoyé, il n’a pas été renvoyé.
+
 reminder_skipped_by_undo
     all: Ce rappel était prévu à un moment où les données restaurées étaient utilisées. Il a peut-être déjà été envoyé, donc il ne l’a pas été de nouveau.
 
@@ -170,8 +173,18 @@ restore_changed
 restore_folder_needed
     all: Sélectionnez à nouveau le dossier du projet sur l’ordinateur restauré.
 
+restore_home_unconfirmed
+    all: « Automatisations » ne peut pas confirmer que les données et les discussions de ce Fonso sont conservées sur cet ordinateur. Cette automatisation reste donc désactivée.
+
+restore_kind_stays_off
+    all: Les automatisations de ce type restent désactivées après une restauration sur un autre ordinateur.
+        help: Reprenez-la si elle doit s’exécuter ici.
+
 restore_not_verified
     all: L’ordinateur restauré n’a pas pu vérifier cette automatisation.
+
+restore_package_approval_required
+    all: Cette version du paquet nécessite une nouvelle approbation sur cet ordinateur avant que vous puissiez reprendre l’automatisation.
 
 restore_package_unconfirmed
     all: L’ordinateur restauré n’a pas pu confirmer qu’il disposait du même paquet.
@@ -206,6 +219,10 @@ restore_reminders_unfinished
     count 1000000: D’après la sauvegarde, 1000000 de rappels ont démarré, mais elle ne dit pas s’ils se sont terminés. Ils ne vous sont peut-être jamais parvenus.
         help: Vérifiez lesquels vous avez reçus avant d’en redemander un.
 
+restore_review_not_ready
+    all: La liste des automatisations à vérifier n’est pas encore prête.
+        help: Réessayez dans un instant.
+
 restore_stage_failed
     all: La copie venant de la sauvegarde n’a pas pu être préparée. Ce qui était là avant n’a pas changé.
         help: Vérifiez que le disque fonctionne et qu’il reste de l’espace libre, puis réessayez.
@@ -218,7 +235,12 @@ restore_time_ended
     all: La date de fin de cette automatisation est passée.
 
 restore_undo_pending
-    all: L’annulation d’une restauration précédente doit se terminer avant qu’une nouvelle restauration puisse commencer.
+    all: L’annulation n’est pas terminée.
+        help: Annulez de nouveau la même restauration.
+
+returned_without_data
+    all: Ce Fonso était sur un autre ordinateur et il est revenu sans les données plus récentes. Cette automatisation s’y est peut-être déjà exécutée.
+        help: Reprenez-la si elle doit s’exécuter ici.
 
 run_cancelled
     all: L’exécution a été annulée. Certaines étapes sont peut-être déjà terminées.

@@ -123,7 +123,7 @@ impl Permissions {
                 .collect();
             let rows = holder.groups.iter().filter_map(|group| {
                 self.work.count(|work| work.searched += 1);
-                let shown = group.copies.iter().any(|copy| copy.row.phrases.is_some())
+                let shown = group.copies.iter().any(|copy| copy.row.phrases.is_some() || copy.row.names_actions)
                     .then(|| self.localized_search(group));
                 let misses = || left.iter().copied().filter(|word| {
                     !(shown.as_ref().map_or_else(|| group.first().search.contains(word), |shows| shows.contains(word))
@@ -399,21 +399,33 @@ impl Permissions {
             Some(copy) => self.read_copy(copy).as_ref().and_then(read_line),
             None => None,
         };
-        if words.is_none() && line.is_none() {
+        let scope = (words.as_ref())
+            .and_then(|words| filed::paragraphs(words.scope()?))
+            .or_else(|| self.read_actions(group));
+        if words.is_none() && line.is_none() && scope.is_none() {
             return None;
         }
         Some(PermissionText {
             subject: words
                 .as_ref()
                 .and_then(|words| filed::paragraphs(words.subject()?)),
-            scope: words
-                .as_ref()
-                .and_then(|words| filed::paragraphs(words.scope()?)),
+            scope,
             removal_note: words
                 .as_ref()
                 .and_then(|words| filed::paragraphs(words.removal_note()?)),
             line,
         })
+    }
+
+    /// The names of the actions in a row of the vault, which sends no phrases for them. In English the row says them itself.
+    fn read_actions(&self, group: &Group) -> Option<filed::Paragraphs> {
+        let first = group.first();
+        if self.language == sentences::Language::English || !first.names_actions {
+            return None;
+        }
+        let names = first.text.sentence.as_ref()?;
+        let line = card_words::actions_by_label(self.language, names.as_str())?;
+        Some(vec![filed::Paragraph { lines: vec![line] }])
     }
 
     fn localized_search(&self, group: &Group) -> String {
@@ -475,6 +487,7 @@ impl Permissions {
             words: (line(group).or(text.sentence.as_ref()))
                 .unwrap_or(&text.subject)
                 .clone(),
+            names_actions: line(group).is_none() && group.first().names_actions,
             mail: self.mail(group, ids),
         }
     }

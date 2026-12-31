@@ -56,7 +56,7 @@ pub fn linked_ends(
                     }]),
                     as_written: None,
                 },
-                None => Reading::own(end.row.words.as_str()),
+                None => Reading::of_a_row(lang, end.row.words.as_str(), end.row.names_actions),
             };
             let places = if around.several_computers && !covers_all(&end) {
                 names::listed(
@@ -116,7 +116,7 @@ pub fn question(q: &Question, app: &App<'_>) -> QuestionSays {
         .as_ref()
         .filter(|_| !matches!(q.mail, Some(Mail::Rule(_))))
     {
-        paragraphs.push(Reading::own(sentence.as_str()));
+        paragraphs.push(Reading::of_a_row(l, sentence.as_str(), q.names_actions));
     }
     if let Some(mail) = &q.mail {
         paragraphs.extend(rows::mail(mail, app, true).into_iter().map(Reading::app));
@@ -367,7 +367,7 @@ fn left(one: &LeftOut, app: &App<'_>) -> LeftOutSays {
     let l = app.language;
     LeftOutSays {
         row: one.row.row.clone(),
-        subject: Reading::own(one.row.words.as_str()),
+        subject: Reading::of_a_row(l, one.row.words.as_str(), one.row.names_actions),
         scope: one
             .row
             .mail

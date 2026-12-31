@@ -412,7 +412,7 @@ fn a_restart_keeps_no_identity_or_raw_evidence_and_needs_a_full_read() {
     let mut kept_without_identity: Value =
         serde_json::from_slice(&baseline.to_keep(&key(0)).unwrap()).unwrap();
     assert_eq!(kept_without_identity["version"], "v1");
-    assert_eq!(kept_without_identity["reader"], 6);
+    assert_eq!(kept_without_identity["reader"], 7);
     kept_without_identity["version"] = Value::Null;
     assert_eq!(
         serde_json::from_slice::<Value>(&disk).unwrap(),

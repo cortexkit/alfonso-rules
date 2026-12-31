@@ -201,7 +201,7 @@ four keys
       - OpenAI: API anahtarı
       - Google: Oturum
       - sudo: Studio bilgisayarındaki parola
-      - build-key: Fonso’lar için API anahtarı
+      - build-key: Fonsolar için API anahtarı
       ?  Bu liste eksik olabilir. Diğer bilgisayarlarınıza da bakın.
   keys   Listeyi aç
   close  Bitti
@@ -235,7 +235,7 @@ the list
          Studio bilgisayarındaki parola
          Henüz değiştirilmedi
       -  build-key
-         Fonso’lar için API anahtarı
+         Fonsolar için API anahtarı
          Henüz değiştirilmedi
       -  shop.example.com
          Web sitesi giriş bilgisi
@@ -263,7 +263,7 @@ the list
          Studio bilgisayarındaki parola
          Henüz değiştirilmedi
       -  build-key
-         Fonso’lar için API anahtarı
+         Fonsolar için API anahtarı
          Henüz değiştirilmedi
       -  shop.example.com
          Web sitesi giriş bilgisi
@@ -291,7 +291,7 @@ the list
          Studio bilgisayarındaki parola
          Değiştirildi
       x  build-key
-         Fonso’lar için API anahtarı
+         Fonsolar için API anahtarı
          Değiştirildi
       x  shop.example.com
          Web sitesi giriş bilgisi
@@ -307,6 +307,6 @@ the list
          Laptop bilgisayarındaydı.
 
 Text: Kaybettiniz mi, sattınız mı ya da başkasına mı verdiniz? O zaman hesabınızdan da kaldırın. Böylece diğer cihazlarınızla bağlantısı kesilir.
-Button: Hesabınızdan kaldır…
+Button: Hesaptan kaldır…
 Unpaired: Bu bilgisayar artık sizde değil mi?
-UnpairedLink: Hesabınızdan kaldır…
+UnpairedLink: Hesaptan kaldır…

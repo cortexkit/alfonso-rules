@@ -338,12 +338,16 @@ spend_voice_limit = No se convirtió en texto: se alcanzó un límite de gasto.
 spend_voice_card = No se convirtió en texto: se alcanzó un límite de gasto. Da tu aprobación en la tarjeta y vuelve a intentarlo.
 spend_voice_offline = No se convirtió en texto: en este momento no se puede comprobar lo que han gastado tus otros equipos.
 spend_voice_unknown = No se convirtió en texto: un límite de gasto lo impide por ahora.
+spend_voice_declined = No se convirtió en texto: no autorizaste el gasto.
 spend_voice_key = No se convirtió en texto: la clave de API con la que se pagaría ha alcanzado su límite de gasto.
 spend_dictation_limit = El dictado se detuvo: se alcanzó un límite de gasto.
 spend_dictation_offline = El dictado se detuvo: en este momento no se puede comprobar lo que han gastado tus otros equipos.
 spend_dictation_unknown = El dictado se detuvo: un límite de gasto lo impide por ahora.
+spend_dictation_declined = El dictado se detuvo: no autorizaste el gasto.
 spend_send_changed = La comprobación del gasto era para otra clave de API u otro coste. Envía el mensaje de nuevo para comprobar el coste actual.
+spend_send_declined = No autorizaste el gasto de este mensaje, así que no se envió.
 spend_run_changed = Sin respuesta: la comprobación del gasto era para otra clave de API u otro coste. Envía un mensaje nuevo para comprobar el coste actual.
+spend_run_declined = No autorizaste el gasto del siguiente paso, así que la respuesta se detuvo aquí.
 account_limit = { $window ->
     [five_hour] Sin respuesta: la cuenta del Fonso ha alcanzado su límite de 5 horas.
     [seven_day] Sin respuesta: la cuenta del Fonso ha alcanzado su límite semanal.

@@ -2032,6 +2032,9 @@ Stopped: Spending changed
 Stopped: Spend check unavailable
   无法发送 | 无法检查你的支出，因此没有发送。
 
+Stopped: Cost declined
+  无法发送 | 你没有同意支付发送这条消息的费用，因此消息未发送。
+
 Stopped: Program missing
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
     无法发送 | Den 未安装 Claude Code。请先安装，然后再次发送。 [InstallProgram("claude-code")]

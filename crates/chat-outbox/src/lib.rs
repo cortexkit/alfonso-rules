@@ -111,7 +111,7 @@
 //! | `MayHaveArrived` with the code `outcome_unknown`: the runner itself doesn't know, so nothing changes it but its arrival | no | no | yes |
 //! | `Refused`, `NoAccount`, `NoFolder`, `NotRestored`, `WasMoving` or `NotDelivered` by the chat's list or a `terminal` answer | with a new id, for an account after its pause | yes | yes |
 //! | `NotChecked` | only after a direct final refusal with no earlier uncertainty, under the same id | yes | yes |
-//! | `SpendingPlacementChanged` | with a new id | yes | yes |
+//! | `SpendingPlacementChanged`, `CostDeclined` | with a new id | yes | yes |
 //! | `ModelGone` | with a new id: the computer has refused it for good. The page also leads to the list of models | yes | yes |
 //! | `NotDelivered`, because the computer has never seen it | under the same id | yes | yes |
 //! | `SpendCheckUnavailable` | with a new id if the chat kept the refusal, otherwise under the same id | yes | yes |

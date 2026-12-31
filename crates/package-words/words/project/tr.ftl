@@ -187,10 +187,10 @@ project_waiting = { $computer ->
    *[other] { $computer } bilgisayarının yanıtı bekleniyor…
 }
 
-project_yes_clear = Türü kaldır, sonra siz olduğunuzu doğrulayın
+project_yes_clear = Kimlik doğrulamasıyla türü kaldır
 
-project_yes_default = Varsayılanı kullan, sonra siz olduğunuzu doğrulayın
+project_yes_default = Kimlik doğrulamasıyla varsayılanı kullan
 
-project_yes_kind = Türü değiştir, sonra siz olduğunuzu doğrulayın
+project_yes_kind = Kimlik doğrulamasıyla türü değiştir
 
-project_yes_pack = “{ $pack }” paketini kullan, sonra siz olduğunuzu doğrulayın
+project_yes_pack = “{ $pack }” paketini kimlik doğrulamasıyla kullan

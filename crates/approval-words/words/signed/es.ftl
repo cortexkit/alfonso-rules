@@ -470,22 +470,30 @@ wants_sudo_as = { $asker ->
 }
 confirm_action = { $action ->
     [use_new] { $check_by ->
+        [icon] Usar los ajustes nuevos
         [then_verify] Usar los ajustes nuevos y verificar que eres tú
        *[other] Usar los ajustes nuevos con { WORDS($check_by, -check-method) }
     }
     [approve] { $check_by ->
+        [icon] Aprobar
         [then_verify] Aprobar y verificar que eres tú
        *[other] Aprobar con { WORDS($check_by, -check-method) }
     }
     [allow_some] { $check_by ->
+        [icon] Permitir { NUMBER($selected) } de { NUMBER($total) }
         [then_verify] Permitir { NUMBER($selected) } de { NUMBER($total) } y verificar que eres tú
        *[other] Permitir { NUMBER($selected) } de { NUMBER($total) } con { WORDS($check_by, -check-method) }
     }
     [allow_both] { $check_by ->
+        [icon] Permitir las 2 solicitudes
         [then_verify] Permitir las 2 solicitudes y verificar que eres tú
        *[other] Permitir las 2 solicitudes con { WORDS($check_by, -check-method) }
     }
     [allow_all] { $check_by ->
+        [icon] { $total ->
+            [1] Permitir la solicitud
+           *[other] Permitir las { $total } solicitudes
+        }
         [then_verify] { $total ->
             [1] Permitir la solicitud y verificar que eres tú
            *[other] Permitir las { $total } solicitudes y verificar que eres tú
@@ -496,10 +504,12 @@ confirm_action = { $action ->
         }
     }
     [allow_once] { $check_by ->
+        [icon] Permitir una vez
         [then_verify] Permitir una vez y verificar que eres tú
        *[other] Permitir una vez con { WORDS($check_by, -check-method) }
     }
    *[allow] { $check_by ->
+        [icon] Permitir
         [then_verify] Permitir y verificar que eres tú
        *[other] Permitir con { WORDS($check_by, -check-method) }
     }

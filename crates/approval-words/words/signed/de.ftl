@@ -470,22 +470,30 @@ wants_sudo_as = { $asker ->
 }
 confirm_action = { $action ->
     [use_new] { $check_by ->
+        [icon] Neue Einstellungen übernehmen
         [then_verify] Neue Einstellungen übernehmen, dann bestätigen, dass du es bist
        *[other] Neue Einstellungen mit { WORDS($check_by, -check-method) } übernehmen
     }
     [approve] { $check_by ->
+        [icon] Genehmigen
         [then_verify] Genehmigen, dann bestätigen, dass du es bist
        *[other] Mit { WORDS($check_by, -check-method) } genehmigen
     }
     [allow_some] { $check_by ->
+        [icon] { NUMBER($selected) } von { NUMBER($total) } erlauben
         [then_verify] { NUMBER($selected) } von { NUMBER($total) } erlauben, dann bestätigen, dass du es bist
        *[other] { $selected } von { $total } mit { WORDS($check_by, -check-method) } erlauben
     }
     [allow_both] { $check_by ->
+        [icon] Beide erlauben
         [then_verify] Beide erlauben, dann bestätigen, dass du es bist
        *[other] Beide mit { WORDS($check_by, -check-method) } erlauben
     }
     [allow_all] { $check_by ->
+        [icon] { $total ->
+            [1] Erlauben
+           *[other] Alle { $total } erlauben
+        }
         [then_verify] { $total ->
             [1] Erlauben, dann bestätigen, dass du es bist
            *[other] Alle { $total } erlauben, dann bestätigen, dass du es bist
@@ -496,10 +504,12 @@ confirm_action = { $action ->
         }
     }
     [allow_once] { $check_by ->
+        [icon] Einmal erlauben
         [then_verify] Einmal erlauben, dann bestätigen, dass du es bist
        *[other] Einmal erlauben mit { WORDS($check_by, -check-method) }
     }
    *[allow] { $check_by ->
+        [icon] Erlauben
         [then_verify] Erlauben, dann bestätigen, dass du es bist
        *[other] Mit { WORDS($check_by, -check-method) } erlauben
     }

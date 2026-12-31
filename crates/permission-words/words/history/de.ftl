@@ -67,6 +67,7 @@ history_delete_what = { $computer ->
 }
 
 history_delete_yes = { $check_by ->
+    [icon] Löschen
     [then_verify] Löschen und danach deine Identität prüfen
    *[other] Mit { WORDS($check_by, -check-method) } löschen
 }

@@ -502,6 +502,17 @@ settings_not_set = sin definir
 settings_not_shown = Partes que esta aplicación no puede mostrar
 settings_programs = Programas que se ejecutarán
 settings_safety = Nivel de seguridad
+
+settings_value_after = Después
+
+settings_value_before = Antes
+
+settings_value_no_entries = sin entradas
+
+settings_value_off = Desactivado
+
+settings_value_on = Activado
+
 settings_when = Cuándo se aplica
 settings_yes = activado
 source = Código fuente

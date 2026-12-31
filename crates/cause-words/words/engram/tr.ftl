@@ -342,6 +342,12 @@ quota_above_account_limit = { $maximum ->
 
 quota_below_used = Yeni depolama sınırı, hâlihazırda kullanılan alanın altında.
 
+recovery_lock_wrong = Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir.
+    .help = Yedeğinizdeki bilgisayarlara bakın ve tanımadıklarınızı kaldırın.
+
+recovery_key_none = Bu bilgisayarda kurtarma anahtarı yok. Bilgisayar kaybolursa oturumları ve kayıtlı anahtarları yedekten geri getirilemez.
+    .help = Kurtarma anahtarınızı başka bir bilgisayardan alın veya buraya girin.
+
 recovery_key_wrong = Kurtarma anahtarı bu yedeği açmadı.
     .help = Anahtarın bu yedeğe ait olduğunu kontrol edin.
 

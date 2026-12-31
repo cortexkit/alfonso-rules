@@ -1,6 +1,6 @@
 //! Words beside the signed settings facts. The computer's prose remains separate and can never stand in for the plan itself.
 
-use phone_approval::{Author, ChangeRow, ChangedBy, ChangedSettings, NoDoes, Who};
+use phone_approval::{Author, ChangeRow, ChangedBy, ChangedSettings, NoDoes, Part, Who};
 use phone_signed::{
     Applies, Change, Compared, Entry, FileOperation, FileScope, Launch, ModuleEffect, Policy,
     ProgramFile, SafetyLevel, Settings, Source, Transition, Value,
@@ -16,6 +16,9 @@ use sentences::{Language, Of, Sentence};
 /// Words around the changes and their effects, in the order of the page and the settings facts.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct SettingsWords {
+    /// Two small labels, above the value before and above the one afterwards. The two values are what the page is about. `None` only in an empty value of
+    /// this type.
+    pub before_and_after: Option<(Sentence, Sentence)>,
     /// What to say beside the exact values, in the same order as `Signed::changes`.
     pub changes: Vec<ChangeWords>,
     /// The button to see the exact values, if the computer has also explained them.
@@ -55,6 +58,11 @@ pub struct SettingsWords {
 pub struct ChangeWords {
     /// The app's name for the module when the computer hasn't provided one.
     pub module: Option<Sentence>,
+    /// The value before in the person's language, where the computer's word for it is one that every setting can have, such as "On". It stands in
+    /// the place of [`from`](phone_approval::ChangeWords::from). `None` for every other value: then the computer's words stand there.
+    pub from: Option<Sentence>,
+    /// The same for the value afterwards, in the place of [`to`](phone_approval::ChangeWords::to).
+    pub to: Option<Sentence>,
     /// The signed values, when shown in their exact form.
     pub values: Option<(SettingValue, SettingValue)>,
     /// Where the before and after values come from.
@@ -265,6 +273,10 @@ pub(crate) fn show(
         (w::settings::settings_safety(lang), value)
     });
     let mut result = SettingsWords {
+        before_and_after: Some((
+            w::settings::settings_value_before(lang),
+            w::settings::settings_value_after(lang),
+        )),
         changes: rows
             .iter()
             .map(|row| change(lang, row, settings, home))
@@ -371,6 +383,8 @@ fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&st
             .words
             .is_none()
             .then(|| heading(lang, change.map_or("", |one| &one.module_id))),
+        from: row.words.as_ref().and_then(|one| common(lang, &one.from)),
+        to: row.words.as_ref().and_then(|one| common(lang, &one.to)),
         values: change.map(|one| {
             (
                 value(lang, &one.old),
@@ -382,6 +396,20 @@ fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&st
         loosens: row.loosens.then(|| w::settings::settings_loosens(lang)),
         changed_by: row.changed_by.as_ref().map(|value| changed_by(value, lang)),
     }
+}
+
+/// A value that every setting can have. The computer writes it in English, and nothing else can be meant by exactly these letters.
+fn common(lang: Language, value: &[Part]) -> Option<Sentence> {
+    let [Part::Words(text)] = value else {
+        return None;
+    };
+    Some(match text.as_str() {
+        "On" => w::settings::settings_value_on(lang),
+        "Off" => w::settings::settings_value_off(lang),
+        "not set" => w::settings::settings_not_set(lang),
+        "no entries" => w::settings::settings_value_no_entries(lang),
+        _ => return None,
+    })
 }
 
 /// When the change counts. One that its module holds back counts only when that happens, and the part about the module on the

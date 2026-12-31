@@ -8,10 +8,22 @@ use chat_words::{Filling, Held, Language, Of, facts, name, text};
 use crate::clock::Zone;
 use crate::money;
 use serde::Deserialize;
+use service_answers::{COST_DECLINED, SPEND_LIMIT_REACHED};
 
 /// A final account refusal, not a pause. A new request needs its own
 /// spending check; neither a quota reset nor another sign-in clears this one.
 pub const PLACEMENT_CHANGED: &str = "spending_placement_changed";
+/// A message that never went, because the person didn't allow what it costs. A
+/// new request has a card of its own, so it can be sent again.
+pub fn declined_before_sending(language: Language) -> String {
+    text(&facts::spend_send_declined(language))
+}
+
+/// A reply that ended because the person didn't allow its next step's cost.
+pub fn declined_on_the_way(language: Language) -> String {
+    text(&facts::spend_run_declined(language))
+}
+
 /// A message lost its previous spending check before it could be sent.
 pub fn different_cost(language: Language) -> String {
     text(&facts::spend_send_changed(language))
@@ -49,6 +61,9 @@ enum Stop {
     /// What the person's other computers spent can't be read, and the person
     /// chose that paid work stops then. The limit may not be reached at all.
     TotalsUnseen,
+    /// The person answered no to the card of this very request. The limit may
+    /// have room, and nothing goes on by itself.
+    Declined,
     /// A reason this app doesn't know, so it claims nothing about the limit.
     Unknown,
 }
@@ -57,6 +72,7 @@ fn stop(reason: Option<&str>) -> Stop {
     match reason {
         None | Some("limit_reached") => Stop::Limit,
         Some("totals_unsynced") => Stop::TotalsUnseen,
+        Some(COST_DECLINED) => Stop::Declined,
         Some(_) => Stop::Unknown,
     }
 }
@@ -87,6 +103,7 @@ pub fn voice_message_held(reason: Option<&str>, language: Language) -> Option<St
     Some(text(&match stop(reason) {
         Stop::Limit => return None,
         Stop::TotalsUnseen => facts::spend_voice_offline(language),
+        Stop::Declined => facts::spend_voice_declined(language),
         Stop::Unknown => facts::spend_voice_unknown(language),
     }))
 }
@@ -117,9 +134,10 @@ pub fn dictation(language: Language) -> String {
 /// spending limit. An ending without a reason comes from a Voice and Media
 /// that leaves it out, so it doesn't say that the limit was reached.
 pub fn dictation_ended(code: &str, reason: Option<&str>, language: Language) -> Option<String> {
-    (code == "spend_limit_reached").then(|| match reason.map(|reason| stop(Some(reason))) {
+    (code == SPEND_LIMIT_REACHED).then(|| match reason.map(|reason| stop(Some(reason))) {
         Some(Stop::Limit) => dictation(language),
         Some(Stop::TotalsUnseen) => text(&facts::spend_dictation_offline(language)),
+        Some(Stop::Declined) => text(&facts::spend_dictation_declined(language)),
         Some(Stop::Unknown) | None => text(&facts::spend_dictation_unknown(language)),
     })
 }
@@ -279,6 +297,8 @@ pub fn paused_named(
                 SpendPauseOfflineCard::Other
             },
         )),
+        // The run ends on a no. A pause that still names it is about to.
+        Stop::Declined => Some(facts::spend_run_declined(language)),
         Stop::Unknown => Some(facts::spend_pause_unknown(
             language,
             if card {

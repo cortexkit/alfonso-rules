@@ -252,6 +252,7 @@ spending_approval_pending = Esta solicitud necesitaba permiso para gastar más.
     .help = Comprueba si la aprobación sigue esperando tu respuesta.
 spending_check_refused = La comprobación de gastos no permitió esta solicitud.
     .help = Revisa los ajustes de gasto.
+spending_declined = No autorizaste el gasto de esta solicitud.
 spending_limit = { $until ->
         [missing] Un límite de gasto impide esta solicitud.
        *[other] Un límite de gasto impide esta solicitud. Inicio del siguiente periodo: { $until }.

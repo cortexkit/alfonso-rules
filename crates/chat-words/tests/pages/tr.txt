@@ -1412,6 +1412,11 @@ facts/spend_counted_today_reserved
     Bugün hesaba katılan tutar: ‹total›. Bunun ‹reserved› kadarı süren işler için ayrıldı.
 
 
+facts/spend_dictation_declined
+    Dictation stopped: you didn’t allow what it costs.
+    Dikte için harcama yapılmasına izin vermediğinizden dikte durdu.
+
+
 facts/spend_dictation_limit
     Dictation stopped: a spending limit was reached.
     Dikte durdu: bir harcama sınırına ulaşıldı.
@@ -1611,9 +1616,19 @@ facts/spend_run_changed
     Yanıt gelmedi: harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için yeni bir mesaj gönderin.
 
 
+facts/spend_run_declined
+    You didn’t allow the next step’s cost, so it stopped here.
+    Sonraki adım için harcama yapılmasına izin vermediğinizden yanıt burada durdu.
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     Harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için mesajı yeniden gönderin.
+
+
+facts/spend_send_declined
+    You didn’t allow what this message costs, so it wasn’t sent.
+    Bu mesajı göndermek için harcama yapılmasına izin vermediğinizden mesaj gönderilmedi.
 
 
 facts/spend_sign_in_daily_reached
@@ -1639,6 +1654,11 @@ facts/spend_sign_in_monthly_short
 facts/spend_voice_card
     Not turned into text: a spending limit was reached. Approve the card, then try again.
     Kayıt metne dönüştürülemedi: bir harcama sınırına ulaşıldı. Kartı onaylayın, sonra yeniden deneyin.
+
+
+facts/spend_voice_declined
+    Not turned into text: you didn’t allow what it costs.
+    Metne dönüştürme ücretini onaylamadığınız için kayıt metne dönüştürülmedi.
 
 
 facts/spend_voice_key

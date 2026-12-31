@@ -146,6 +146,30 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.53.0
+
+**What a signed permission allows is said in the person's language.** Until now “Post a comment” or “Sign in with this login” stood in English on
+every page, because these names are part of what is signed. The English is still what is signed. Only what you draw changes.
+
+- **On a signed card:** `approval_words::PermissionRow` has `abilities` beside `effects`, in the same order. Draw `Some(words)` in place of
+  `phone_signed::Ability::label`. For `None` draw the label as before, with English for the screen reader. It's `None` when the vault has published
+  a name that this version doesn't know, or when the label isn't exactly the published one.
+- **An app that draws `Ability::label` anywhere else** gets the same words from `card_words::action(language, &ability.id, &ability.label)`.
+- **On the pages of the permissions and of the history** there's nothing to do. A row, a question and an entry come with the translated names where
+  all of them are known. If one isn't, all of that text stays English.
+- **An app that builds a `phone_permissions::Question` or `OtherRow` itself,** for example for a preview, has one more member to give:
+  `names_actions`. `false` is always safe.
+
+**A changed setting shows its value before and the one after more clearly.** `approval_words::SettingsWords::before_and_after` has two small labels, “Before” and “After”, to stand above
+the two values. `ChangeWords::from` and `to` have a value in the person's language where every setting can have it, such as “Off”. Draw `Some(words)` in place of the computer's
+own word, and the computer's word for `None`.
+
+**A button that starts a check can leave the check to its sign.** `CheckBy::Icon` is for an app that draws a fingerprint, a face or a lock on the button: “Approve” in place of
+“Approve with your fingerprint”. The sign then needs a description for the screen reader. An app that matches every `CheckBy` by name has one more to give.
+
+**A message whose cost the person didn't allow is never sent again by the app itself.** `chat-outbox` stops it for good, also when the computer calls the refusal passing, and the
+chat says why. A `match` over `chat_outbox::Why` has one more end to name, `CostDeclined`. The person can press “Send again”: that is a new request with a card of its own.
+
 ### Moving to 0.52.0
 
 These sentences and types changed, so a `match` over them doesn't compile until it names the new ones.

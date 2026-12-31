@@ -1,6 +1,6 @@
 === six folders, and the project is suggested
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     ~
     [Work]
         Work içindeki her şey için geçerli.
@@ -23,7 +23,7 @@
 
 === reading, and the folder of the file is suggested
 
-Şu klasörde okumaya her zaman izin ver
+Şu klasördeki her şeyi okumaya her zaman izin ver
     ~
     [Documents]
         Documents içindeki her şey için geçerli.
@@ -34,7 +34,7 @@
 
 === a wider folder is suggested, and nobody says what it is
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     ~
     Work
     Projects
@@ -51,7 +51,7 @@
 
 === two files, and the project is suggested
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     ~
     Work
     Projects
@@ -67,7 +67,7 @@
 
 === the narrowest folder is not the one of the file
 
-Şu klasörde okumaya her zaman izin ver
+Şu klasördeki her şeyi okumaya her zaman izin ver
     ~
     Work
     Projects
@@ -83,7 +83,7 @@
 
 === outside of the home folder
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     /
     Volumes
     [Archive]
@@ -98,7 +98,7 @@
 
 === a drive of Windows
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     C:\
     Users
     [zoe]
@@ -113,7 +113,7 @@
 
 === a server
 
-Şu klasörde okumaya her zaman izin ver
+Şu klasördeki her şeyi okumaya her zaman izin ver
   * [\\attic\photos]
         \\attic\photos içindeki her şey için geçerli (önerilen).
         [ \\attic\photos klasöründe her zaman izin ver ]
@@ -126,7 +126,7 @@
 
 === a name with letters from right to left
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     ~
     [Documents]
         Documents içindeki her şey için geçerli.
@@ -140,7 +140,7 @@
 
 === names that aren't plain to see
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     ~
   * [a�b]
         a�b içindeki her şey için geçerli (önerilen).
@@ -154,7 +154,7 @@
 
 === recorded: phone-with
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     ~
     [Work]
         Work içindeki her şey için geçerli.
@@ -177,7 +177,7 @@
 
 === recorded: rtl-folder
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     ~
     Work
     [⁨מסמכים⁩]
@@ -189,7 +189,7 @@
 
 === recorded: windows-drive
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     C:\
     Users
     zoe
@@ -202,7 +202,7 @@
 
 === recorded: windows-share
 
-Şu klasörde değiştirmeye her zaman izin ver
+Şu klasördeki değişikliklere her zaman izin ver
     \\server\share
     [garden]
         garden içindeki her şey için geçerli.

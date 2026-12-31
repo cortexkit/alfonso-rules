@@ -469,9 +469,17 @@ quota_above_account_limit
 quota_below_used
     here: Yeni depolama sınırı, hâlihazırda kullanılan alanın altında.
 
+recovery_key_none
+    here: Bu bilgisayarda kurtarma anahtarı yok. Bilgisayar kaybolursa oturumları ve kayıtlı anahtarları yedekten geri getirilemez.
+        help: Kurtarma anahtarınızı başka bir bilgisayardan alın veya buraya girin.
+
 recovery_key_wrong
     here: Kurtarma anahtarı bu yedeği açmadı.
         help: Anahtarın bu yedeğe ait olduğunu kontrol edin.
+
+recovery_lock_wrong
+    here: Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir.
+        help: Yedeğinizdeki bilgisayarlara bakın ve tanımadıklarınızı kaldırın.
 
 restore_database_check_problem
     here: Bir veri tabanı hasarlıydı veya kontrol edilemedi.

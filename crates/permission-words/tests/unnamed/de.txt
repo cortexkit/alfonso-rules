@@ -1082,6 +1082,31 @@ Allow again while another computer is still starting, for long
   Mit deinem Fingerabdruck wieder erlauben
   Scrolle nach unten, um es wieder zu erlauben
 
+Signed change · Confirm · Icon
+  Diese Berechtigung bestätigen?
+  Für: ein Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes bestätigt werden.
+  Bestätigen
+  Zum Bestätigen bis ans Ende scrollen
+
+Signed change · AllowAgain · Icon
+  Darf ein Fonso wieder fragen?
+  Für: ein Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Auf allen Computern
+  Bis <at 1800000010000>
+  Das gehört zusammen und kann nur als Ganzes wieder erlaubt werden.
+  Dieses „Nein“ gilt dann auf allen deinen Computern nicht mehr.
+  Für wen das gilt, der fragt dich beim nächsten Mal.
+  Was du vorher erlaubt hast, gilt dann wieder, außer es fällt unter ein anderes „Nicht erlauben“.
+  Wieder erlauben
+  Scrolle nach unten, um es wieder zu erlauben
+
 Signed change · Confirm · FaceId
   Diese Berechtigung bestätigen?
   Für: ein Fonso

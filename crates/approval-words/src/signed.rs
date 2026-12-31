@@ -135,6 +135,9 @@ pub struct PermissionRow {
     pub resource: Option<Sentence>,
     /// The app's word for each ability.
     pub effects: Vec<Sentence>,
+    /// What each ability is, in the order of [`effects`](Self::effects). Show it in place of the ability's `label`, which is signed in English.
+    /// `None` where the words here wouldn't be sure to say the same: then show the `label` as it came.
+    pub abilities: Vec<Option<Sentence>>,
     /// The limit on the HTTP methods, if one is named.
     pub methods: Option<Sentence>,
     /// Where a saved item may go, if given.
@@ -1079,6 +1082,7 @@ fn yes(lang: Language, yes: &Yes, signed: &Signed, check: CheckBy) -> Sentence {
         w::Action::Allow
     };
     let check_by = match check {
+        CheckBy::Icon => w::CheckBy::Icon,
         CheckBy::Fingerprint => w::CheckBy::Fingerprint,
         CheckBy::Face => w::CheckBy::Face,
         CheckBy::ScreenLock => w::CheckBy::ScreenLock,
@@ -1218,6 +1222,11 @@ fn row(lang: Language, row: &Row, device: Device) -> PermissionRow {
                     },
                 )
             })
+            .collect(),
+        abilities: row
+            .abilities
+            .iter()
+            .map(|ability| card_words::action(lang, &ability.id, &ability.label))
             .collect(),
         methods: methods(lang, &row.methods),
         destination: row

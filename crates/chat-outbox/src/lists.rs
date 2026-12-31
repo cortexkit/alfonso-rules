@@ -116,6 +116,8 @@ pub struct Unsent {
     pub account_reset_at_ms: Option<Millis>,
     /// What the computer has given as the reasons.
     pub causes: Option<Causes>,
+    /// The person has answered no to the card about its cost.
+    pub cost_declined: bool,
 }
 
 /// What an answer of a computer shows of a room.
@@ -201,6 +203,10 @@ impl Shows {
                     retry_after: number(content, "retryAfterMs"),
                     ended_at: number(content, "endedAtMs"),
                     account_reset_at_ms: refused_account_reset(content),
+                    cost_declined: service_answers::cost_was_declined(
+                        ["reason", "runnerCode"].map(|key| content.get(key)?.as_str()),
+                        content.get("detail"),
+                    ),
                 })
             }
             "unknown" | "refused" => Self::Unknown,

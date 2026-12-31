@@ -1,6 +1,6 @@
 //! What the answer to a request means. Every code that this version knows has its line here.
 
-use serde_json::{Map, Value};
+use serde_json::{Map, Value, json};
 
 use crate::causes::Causes;
 use crate::events::{Millis, NotRun, Outcome};
@@ -179,6 +179,11 @@ fn chat_receipt(receipt: &Map<String, Value>) -> Verdict {
         {
             (Why::Refused { by, until: None }, Again::No)
         }
+        ("not_delivered", reason)
+            if service_answers::cost_was_declined([reason, runner], receipt.get("detail")) =>
+        {
+            (Why::CostDeclined, NEW_ID)
+        }
         ("not_delivered", reason) if [reason, runner].into_iter().any(is_spending_unchecked) => {
             (Why::SpendCheckUnavailable, NEW_ID)
         }
@@ -310,6 +315,17 @@ fn refusal(code: &str, detail: &Map<String, Value>, door: &Door) -> Verdict {
         .find(|code| is_spending_unchecked(Some(code)))
     {
         return Verdict::Refused(Passing::new(ForNow::SpendCheck, code.into(), named));
+    }
+    // Looked at before the class: whatever the runner calls it, the same request would ask the person again.
+    let limit = json!({ "limit": detail.get("limit") });
+    if !is_room
+        && service_answers::cost_was_declined([Some(code), runner_code.as_deref()], Some(&limit))
+    {
+        return stop(
+            Why::CostDeclined,
+            Some(service_answers::SPEND_LIMIT_REACHED),
+            NEW_ID,
+        );
     }
     if !is_room && let Some(verdict) = chat_is_closed(code, detail, named) {
         return verdict;
@@ -580,6 +596,8 @@ pub(crate) fn unsent(unsent: &Unsent) -> Stop {
         // A chat entry or repeated receipt can describe a turn that started and failed.
         // Only the direct refusal of the original request proves it never started.
         (Why::NotChecked, Again::No)
+    } else if unsent.cost_declined {
+        (Why::CostDeclined, NEW_ID)
     } else if [runner_code, unsent.reason.as_deref()]
         .into_iter()
         .any(is_spending_unchecked)

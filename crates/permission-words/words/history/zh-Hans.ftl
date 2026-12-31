@@ -64,6 +64,7 @@ history_delete_what = { $computer ->
 }
 
 history_delete_yes = { $check_by ->
+    [icon] 删除
     [then_verify] 删除，然后验证身份
    *[other] 删除，{ WORDS($check_by, -check-method) }
 }

@@ -1501,6 +1501,21 @@ settings/settings_programs
 settings/settings_safety
   Nivel de seguridad
 
+settings/settings_value_after
+  Después
+
+settings/settings_value_before
+  Antes
+
+settings/settings_value_no_entries
+  sin entradas
+
+settings/settings_value_off
+  Desactivado
+
+settings/settings_value_on
+  Activado
+
 settings/settings_when
   Cuándo se aplica
 
@@ -2432,6 +2447,7 @@ signed/confirm_action
   $action=allow, $check_by=face → Permitir con tu rostro
   $action=allow, $check_by=face_id → Permitir con Face ID
   $action=allow, $check_by=fingerprint → Permitir con tu huella
+  $action=allow, $check_by=icon → Permitir
   $action=allow, $check_by=password → Permitir con tu contraseña
   $action=allow, $check_by=screen_lock → Permitir con tu bloqueo de pantalla
   $action=allow, $check_by=then_verify → Permitir y verificar que eres tú
@@ -2449,6 +2465,10 @@ signed/confirm_action
   $action=allow_all, $check_by=fingerprint, $total=1 → Permitir la solicitud con tu huella
   $action=allow_all, $check_by=fingerprint, $total=2 → Permitir las 2 solicitudes con tu huella
   $action=allow_all, $check_by=fingerprint, $total=5 → Permitir las 5 solicitudes con tu huella
+  $action=allow_all, $check_by=icon, $total=0 → Permitir las 0 solicitudes
+  $action=allow_all, $check_by=icon, $total=1 → Permitir la solicitud
+  $action=allow_all, $check_by=icon, $total=2 → Permitir las 2 solicitudes
+  $action=allow_all, $check_by=icon, $total=5 → Permitir las 5 solicitudes
   $action=allow_all, $check_by=password, $total=0 → Permitir las 0 solicitudes con tu contraseña
   $action=allow_all, $check_by=password, $total=1 → Permitir la solicitud con tu contraseña
   $action=allow_all, $check_by=password, $total=2 → Permitir las 2 solicitudes con tu contraseña
@@ -2472,6 +2492,7 @@ signed/confirm_action
   $action=allow_both, $check_by=face → Permitir las 2 solicitudes con tu rostro
   $action=allow_both, $check_by=face_id → Permitir las 2 solicitudes con Face ID
   $action=allow_both, $check_by=fingerprint → Permitir las 2 solicitudes con tu huella
+  $action=allow_both, $check_by=icon → Permitir las 2 solicitudes
   $action=allow_both, $check_by=password → Permitir las 2 solicitudes con tu contraseña
   $action=allow_both, $check_by=screen_lock → Permitir las 2 solicitudes con tu bloqueo de pantalla
   $action=allow_both, $check_by=then_verify → Permitir las 2 solicitudes y verificar que eres tú
@@ -2480,6 +2501,7 @@ signed/confirm_action
   $action=allow_once, $check_by=face → Permitir una vez con tu rostro
   $action=allow_once, $check_by=face_id → Permitir una vez con Face ID
   $action=allow_once, $check_by=fingerprint → Permitir una vez con tu huella
+  $action=allow_once, $check_by=icon → Permitir una vez
   $action=allow_once, $check_by=password → Permitir una vez con tu contraseña
   $action=allow_once, $check_by=screen_lock → Permitir una vez con tu bloqueo de pantalla
   $action=allow_once, $check_by=then_verify → Permitir una vez y verificar que eres tú
@@ -2533,6 +2555,22 @@ signed/confirm_action
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → Permitir 5 de 1 con tu huella
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → Permitir 5 de 2 con tu huella
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → Permitir 5 de 5 con tu huella
+  $action=allow_some, $check_by=icon, $selected=0, $total=0 → Permitir 0 de 0
+  $action=allow_some, $check_by=icon, $selected=0, $total=1 → Permitir 0 de 1
+  $action=allow_some, $check_by=icon, $selected=0, $total=2 → Permitir 0 de 2
+  $action=allow_some, $check_by=icon, $selected=0, $total=5 → Permitir 0 de 5
+  $action=allow_some, $check_by=icon, $selected=1, $total=0 → Permitir 1 de 0
+  $action=allow_some, $check_by=icon, $selected=1, $total=1 → Permitir 1 de 1
+  $action=allow_some, $check_by=icon, $selected=1, $total=2 → Permitir 1 de 2
+  $action=allow_some, $check_by=icon, $selected=1, $total=5 → Permitir 1 de 5
+  $action=allow_some, $check_by=icon, $selected=2, $total=0 → Permitir 2 de 0
+  $action=allow_some, $check_by=icon, $selected=2, $total=1 → Permitir 2 de 1
+  $action=allow_some, $check_by=icon, $selected=2, $total=2 → Permitir 2 de 2
+  $action=allow_some, $check_by=icon, $selected=2, $total=5 → Permitir 2 de 5
+  $action=allow_some, $check_by=icon, $selected=5, $total=0 → Permitir 5 de 0
+  $action=allow_some, $check_by=icon, $selected=5, $total=1 → Permitir 5 de 1
+  $action=allow_some, $check_by=icon, $selected=5, $total=2 → Permitir 5 de 2
+  $action=allow_some, $check_by=icon, $selected=5, $total=5 → Permitir 5 de 5
   $action=allow_some, $check_by=password, $selected=0, $total=0 → Permitir 0 de 0 con tu contraseña
   $action=allow_some, $check_by=password, $selected=0, $total=1 → Permitir 0 de 1 con tu contraseña
   $action=allow_some, $check_by=password, $selected=0, $total=2 → Permitir 0 de 2 con tu contraseña
@@ -2616,6 +2654,7 @@ signed/confirm_action
   $action=approve, $check_by=face → Aprobar con tu rostro
   $action=approve, $check_by=face_id → Aprobar con Face ID
   $action=approve, $check_by=fingerprint → Aprobar con tu huella
+  $action=approve, $check_by=icon → Aprobar
   $action=approve, $check_by=password → Aprobar con tu contraseña
   $action=approve, $check_by=screen_lock → Aprobar con tu bloqueo de pantalla
   $action=approve, $check_by=then_verify → Aprobar y verificar que eres tú
@@ -2624,6 +2663,7 @@ signed/confirm_action
   $action=use_new, $check_by=face → Usar los ajustes nuevos con tu rostro
   $action=use_new, $check_by=face_id → Usar los ajustes nuevos con Face ID
   $action=use_new, $check_by=fingerprint → Usar los ajustes nuevos con tu huella
+  $action=use_new, $check_by=icon → Usar los ajustes nuevos
   $action=use_new, $check_by=password → Usar los ajustes nuevos con tu contraseña
   $action=use_new, $check_by=screen_lock → Usar los ajustes nuevos con tu bloqueo de pantalla
   $action=use_new, $check_by=then_verify → Usar los ajustes nuevos y verificar que eres tú
@@ -2756,4 +2796,5 @@ standing/ask_again_unknown
   No se sabe si funcionó.
 
 Terms not reached by a message
+  -check-method[icon] → la verificación del sistema
   -check-method[then_verify] → la verificación del sistema

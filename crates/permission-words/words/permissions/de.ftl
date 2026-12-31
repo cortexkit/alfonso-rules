@@ -436,6 +436,7 @@ perm_sheet_older = Falls es dort eine ältere Berechtigung dafür gibt, kann { $
 perm_sheet_older_unknown = Falls es dort eine ältere Berechtigung dafür gibt, gilt sie dort wieder ohne Nachfrage.
 
 perm_sheet_again_yes = { $check_by ->
+    [icon] Wieder erlauben
     [then_verify] Wieder erlauben und danach deine Identität prüfen
    *[other] Mit { WORDS($check_by, -check-method) } wieder erlauben
 }
@@ -446,6 +447,7 @@ perm_sheet_confirm_title = { $count ->
 }
 
 perm_sheet_confirm_yes = { $check_by ->
+    [icon] Bestätigen
     [then_verify] Bestätigen und danach deine Identität prüfen
    *[other] Mit { WORDS($check_by, -check-method) } bestätigen
 }

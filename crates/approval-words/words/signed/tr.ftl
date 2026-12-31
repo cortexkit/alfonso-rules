@@ -39,7 +39,7 @@ access_list_one = Şu gizli bilginin var olduğunu, içeriğini okumadan görmek
 access_nothing = Hiçbir erişim istemiyor. Daha sonra erişim verebilirsiniz.
 access_read_all = Şu gruptaki tüm gizli bilgileri okumak: “{ $name }”
 access_read_one = Şu gizli bilgiyi okumak: “{ $name }”
-act_allow_revoked = Siz geri alana kadar izin ver
+act_allow_revoked = Geri alınana kadar izin ver
 another_computer = başka bir bilgisayar
 asked_from = { $home ->
     [unnamed] İstek başka bir bilgisayardan geldi
@@ -428,30 +428,37 @@ wants_sudo_as = { $asker ->
 }
 confirm_action = { $action ->
     [use_new] { $check_by ->
+        [icon] Yeni ayarları kullan
         [then_verify] Yeni ayarları kimlik doğrulamasıyla kullan
        *[other] Yeni ayarları { WORDS($check_by, -check-method) } kullan
     }
     [approve] { $check_by ->
+        [icon] Onayla
         [then_verify] Kimlik doğrulamasıyla onayla
        *[other] { WORDS($check_by, -check-method-first) } onayla
     }
     [allow_some] { $check_by ->
+        [icon] { NUMBER($total) } istekten { NUMBER($selected) } tanesine izin ver
         [then_verify] { NUMBER($total) } istekten { NUMBER($selected) } tanesine kimlik doğrulamasıyla izin ver
        *[other] { $total } istekten { $selected } tanesine { WORDS($check_by, -check-method) } izin ver
     }
     [allow_both] { $check_by ->
+        [icon] İkisine de izin ver
         [then_verify] İkisine de kimlik doğrulamasıyla izin ver
        *[other] İkisine de { WORDS($check_by, -check-method) } izin ver
     }
     [allow_all] { $check_by ->
+        [icon] { $total } isteğin tümüne izin ver
         [then_verify] { $total } isteğin tümüne kimlik doğrulamasıyla izin ver
        *[other] { $total } isteğin tümüne { WORDS($check_by, -check-method) } izin ver
     }
     [allow_once] { $check_by ->
+        [icon] Bir kez izin ver
         [then_verify] Kimlik doğrulamasıyla bir kez izin ver
        *[other] { WORDS($check_by, -check-method-first) } bir kez izin ver
     }
    *[allow] { $check_by ->
+        [icon] İzin ver
         [then_verify] Kimlik doğrulamasıyla izin ver
        *[other] { WORDS($check_by, -check-method-first) } izin ver
     }

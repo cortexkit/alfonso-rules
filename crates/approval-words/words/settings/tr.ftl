@@ -502,6 +502,17 @@ settings_not_set = ayarlanmamış
 settings_not_shown = Bu uygulamanın gösteremediği bölümler
 settings_programs = Çalışacak programlar
 settings_safety = Güvenlik düzeyi
+
+settings_value_after = Sonra
+
+settings_value_before = Önce
+
+settings_value_no_entries = öğe yok
+
+settings_value_off = Kapalı
+
+settings_value_on = Açık
+
 settings_when = Ne zaman geçerli olur
 settings_yes = açık
 source = Kaynak kod

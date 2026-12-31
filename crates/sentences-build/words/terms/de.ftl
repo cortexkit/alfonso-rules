@@ -38,6 +38,7 @@
 }
 
 -check-method = { $word ->
+    [icon] der Prüfung des Systems
     [fingerprint] deinem Fingerabdruck
     [face] deinem Gesicht
     [screen_lock] deiner Bildschirmsperre

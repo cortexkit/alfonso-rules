@@ -1082,6 +1082,31 @@ Allow again while another computer is still starting, for long
   再次允许，用指纹验证
   向下滚动到底部才能再次允许
 
+Signed change · Confirm · Icon
+  确认这 1 项权限吗？
+  适用对象：一个 Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起确认。
+  确认
+  向下滚动到底部才能确认
+
+Signed change · AllowAgain · Icon
+  允许一个 Fonso 再次请求吗？
+  适用对象：一个 Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  在所有电脑上
+  直到 <at 1800000010000>
+  这些内容是一个整体，只能一起再次允许。
+  这条禁止规则会从你的所有电脑上移除。
+  这条规则适用的一方下次会询问你。
+  你之前允许的内容会重新生效，除非另一条“不允许”规则也适用于它。
+  再次允许
+  向下滚动到底部才能再次允许
+
 Signed change · Confirm · FaceId
   确认这 1 项权限吗？
   适用对象：一个 Fonso

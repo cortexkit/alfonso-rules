@@ -133,6 +133,9 @@ fn language(wanted: Language) -> Language {
 /// What the system uses to check the person.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum CheckBy {
+    /// The app draws a sign of its check on the button, such as a fingerprint, so the words say only what the button does. For somebody who
+    /// can't see it, the sign needs a description of its own.
+    Icon,
     /// A fingerprint.
     Fingerprint,
     /// A face scan.

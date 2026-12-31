@@ -346,12 +346,16 @@ spend_voice_limit = Nicht in Text umgewandelt: Ein Ausgabenlimit wurde erreicht.
 spend_voice_card = Nicht in Text umgewandelt: Ein Ausgabenlimit wurde erreicht. Genehmige die Anfrage auf der Karte und versuch es dann noch einmal.
 spend_voice_offline = Nicht in Text umgewandelt: Was deine anderen Computer ausgegeben haben, kann gerade nicht geprüft werden.
 spend_voice_unknown = Nicht in Text umgewandelt: Wegen eines Ausgabenlimits ist die Umwandlung gerade nicht möglich.
+spend_voice_declined = Nicht in Text umgewandelt: Du hast der Ausgabe dafür nicht zugestimmt.
 spend_voice_key = Nicht in Text umgewandelt: Der Schlüssel, über den das bezahlt würde, hat sein Ausgabenlimit erreicht.
 spend_dictation_limit = Diktat abgebrochen: Ein Ausgabenlimit wurde erreicht.
 spend_dictation_offline = Diktat abgebrochen: Was deine anderen Computer ausgegeben haben, kann gerade nicht geprüft werden.
 spend_dictation_unknown = Diktat abgebrochen: Wegen eines Ausgabenlimits ist weiteres Diktieren gerade nicht möglich.
+spend_dictation_declined = Diktat abgebrochen: Du hast der Ausgabe dafür nicht zugestimmt.
 spend_send_changed = Die Prüfung der Kosten galt für einen anderen Schlüssel oder Betrag. Sende die Nachricht noch einmal, um die aktuellen Kosten zu prüfen.
+spend_send_declined = Du hast der Ausgabe für diese Nachricht nicht zugestimmt. Deshalb wurde sie nicht gesendet.
 spend_run_changed = Keine Antwort: Die Prüfung der Kosten galt für einen anderen Schlüssel oder Betrag. Sende eine neue Nachricht, um die aktuellen Kosten zu prüfen.
+spend_run_declined = Du hast der Ausgabe für den nächsten Schritt nicht zugestimmt. Deshalb hört die Antwort hier auf.
 
 account_limit = { $window ->
     [five_hour] Keine Antwort: Das Konto des Fonsos hat sein 5-Stunden-Limit erreicht.

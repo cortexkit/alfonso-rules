@@ -1255,12 +1255,22 @@ pub struct RunError {
     /// be used and with what ([`EffortUnavailable`]). Most failures have none.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub detail: Option<Value>,
+    /// No request of this run to a model left the computer. A run without a
+    /// finished step can still have written something, and only the runner knows
+    /// the difference, so absent means that it isn't said.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub nothing_ran: bool,
 }
 
 impl RunError {
     /// The run ended because its model can't answer any more.
     pub fn model_gone(&self) -> Option<ModelGone> {
         ModelGone::of(self.provider_code.as_deref(), self.detail.as_ref())
+    }
+
+    /// The run ended because the person didn't allow its next step's cost.
+    pub fn cost_was_declined(&self) -> bool {
+        service_answers::cost_was_declined([self.provider_code.as_deref()], self.detail.as_ref())
     }
 
     /// The run ended because its program couldn't use the chosen effort.

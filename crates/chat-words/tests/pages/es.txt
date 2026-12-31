@@ -1412,6 +1412,11 @@ facts/spend_counted_today_reserved
     Contabilizado hoy: ‹total›. Incluye una reserva de ‹reserved›.
 
 
+facts/spend_dictation_declined
+    Dictation stopped: you didn’t allow what it costs.
+    El dictado se detuvo: no autorizaste el gasto.
+
+
 facts/spend_dictation_limit
     Dictation stopped: a spending limit was reached.
     El dictado se detuvo: se alcanzó un límite de gasto.
@@ -1611,9 +1616,19 @@ facts/spend_run_changed
     Sin respuesta: la comprobación del gasto era para otra clave de API u otro coste. Envía un mensaje nuevo para comprobar el coste actual.
 
 
+facts/spend_run_declined
+    You didn’t allow the next step’s cost, so it stopped here.
+    No autorizaste el gasto del siguiente paso, así que la respuesta se detuvo aquí.
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     La comprobación del gasto era para otra clave de API u otro coste. Envía el mensaje de nuevo para comprobar el coste actual.
+
+
+facts/spend_send_declined
+    You didn’t allow what this message costs, so it wasn’t sent.
+    No autorizaste el gasto de este mensaje, así que no se envió.
 
 
 facts/spend_sign_in_daily_reached
@@ -1639,6 +1654,11 @@ facts/spend_sign_in_monthly_short
 facts/spend_voice_card
     Not turned into text: a spending limit was reached. Approve the card, then try again.
     No se convirtió en texto: se alcanzó un límite de gasto. Da tu aprobación en la tarjeta y vuelve a intentarlo.
+
+
+facts/spend_voice_declined
+    Not turned into text: you didn’t allow what it costs.
+    No se convirtió en texto: no autorizaste el gasto.
 
 
 facts/spend_voice_key

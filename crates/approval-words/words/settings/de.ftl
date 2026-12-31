@@ -502,6 +502,17 @@ settings_not_set = nicht festgelegt
 settings_not_shown = Teile, die diese App nicht anzeigen kann
 settings_programs = Programme, die dann laufen
 settings_safety = Sicherheitsstufe
+
+settings_value_after = Nachher
+
+settings_value_before = Vorher
+
+settings_value_no_entries = keine Einträge
+
+settings_value_off = Aus
+
+settings_value_on = An
+
 settings_when = Ab wann es gilt
 settings_yes = an
 source = Quellcode

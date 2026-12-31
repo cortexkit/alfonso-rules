@@ -233,6 +233,7 @@ pub fn states(computer: &ComputerId) -> Vec<(String, State, bool)> {
         ("No account", Why::NoAccount),
         ("Spending changed", Why::SpendingPlacementChanged),
         ("Spend check unavailable", Why::SpendCheckUnavailable),
+        ("Cost declined", Why::CostDeclined),
         (
             "Program missing",
             Why::NoProgram {

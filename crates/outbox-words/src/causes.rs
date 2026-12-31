@@ -73,6 +73,7 @@ impl Room {
             | Why::NotPaired
             | Why::Paused
             | Why::SpendingPlacementChanged
+            | Why::CostDeclined
             | Why::NoProgram { .. }
             | Why::ProgramSwitchedOff { .. }
             | Why::NoFolder { .. }

@@ -4,7 +4,7 @@ use cortexkit_causes::Text as Filed;
 use sentences::{JoinMark, Language, Piece, Sentence, is_visible, outside};
 use serde_json::Value;
 
-use crate::{Paragraph, Reader, Text, Unreadable, Where, Why, below, failure};
+use crate::{Paragraph, Reader, Text, Unreadable, Where, Why, actions_by_label, below, failure};
 
 /// Who filed a text, on which computer if that is known, and who reads it.
 #[derive(Clone, Copy)]
@@ -142,6 +142,47 @@ fn phrase(word: &Value, from: Source<'_>, path: &str) -> Result<Paragraphs, Unre
         return Err(bad());
     };
     cause_words::phrase(&phrase, from.filed_by, from.on, from.reader)
-        .map(Paragraphs::line)
+        .map(|line| Paragraphs::line(with_its_actions(line, word, from)))
         .map_err(|why| failure(path, Why::Phrase(why)))
+}
+
+/// The service whose phrases tell what a signed permission allows.
+const APPROVALS: &str = "cingulate";
+
+/// Whether this is one of these phrases of Approvals.
+fn is_of_approvals(word: &Value, from: Source<'_>, codes: [&str; 3]) -> bool {
+    let part = |name| word.get(name).and_then(Value::as_str);
+    part("module").unwrap_or(from.filed_by) == APPROVALS
+        && part("code").is_some_and(|code| codes.contains(&code))
+}
+
+/// "Can send: Use this secret" has the English names of the actions as a value, because Approvals has no other words for them. Where all of them
+/// are known here, they stand in the person's language, too.
+fn with_its_actions(mut line: Sentence, word: &Value, from: Source<'_>) -> Sentence {
+    if !is_of_approvals(word, from, ["can_read", "can_change", "can_send"]) {
+        return line;
+    }
+    let names = word.pointer("/values/what").and_then(Value::as_str);
+    let Some((names, said)) =
+        names.and_then(|names| Some((names, actions_by_label(from.reader.language, names)?)))
+    else {
+        return line;
+    };
+    line.pieces = (line.pieces.into_iter())
+        .flat_map(|piece| match piece {
+            Piece::Name { text, .. } if text == names => said.pieces.clone(),
+            piece => vec![piece],
+        })
+        .collect();
+    line
+}
+
+/// The same for a fact whose label is "Can send" and whose value is the names alone.
+pub(crate) fn actions_below(label: &Value, names: &str, from: Source<'_>) -> Option<Text> {
+    let codes = ["can_read_label", "can_change_label", "can_send_label"];
+    if !is_of_approvals(label, from, codes) {
+        return None;
+    }
+    let said = actions_by_label(from.reader.language, names)?;
+    Some(Text::Ours(Paragraphs::line(said).0))
 }

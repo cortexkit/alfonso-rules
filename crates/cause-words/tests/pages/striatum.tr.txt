@@ -378,6 +378,9 @@ spending_check_refused
     all: Harcama denetimi bu isteğe izin vermedi.
         help: Harcama ayarlarını kontrol edin.
 
+spending_declined
+    all: Bu istek için harcama yapılmasına izin vermediniz.
+
 spending_limit
     all: Bir harcama sınırı bu isteği engelliyor. Sonraki dönemin başlangıcı: 09:00.
         help: Sınıra bakın veya sonraki harcama dönemini bekleyin.

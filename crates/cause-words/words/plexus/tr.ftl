@@ -662,28 +662,28 @@ row_paired_never_search_code = Herkese açık kodlarda hiçbir zaman arama yapam
 row_paired_never_read = { $plugin } verilerini hiçbir zaman okuyamaz
 row_paired_never_change = { $plugin } içinde hiçbir zaman değişiklik yapamaz
 row_bot_speak_heading = { $bot } olarak yazmak
-row_bot_speak = { $bot }, “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir. Şu anda hiçbir deposu yok.
+row_bot_speak = { $bot }, issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir. Şu anda hiçbir deposu yok.
 row_bot_speak_on_heading = { $repositories ->
         [one] { $repositories } deposunda { $bot } olarak yazmak
        *[other] Şu depolarda { $bot } olarak yazmak: { $repositories }
     }
 row_bot_speak_on = { $repositories ->
-        [one] { $bot }, { $repositories } deposundaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir.
-       *[other] { $bot }, şu depolardaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir: { $repositories }.
+        [one] { $bot }, { $repositories } deposundaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir.
+       *[other] { $bot }, şu depolardaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir: { $repositories }.
     }
-row_bot_issues_heading = { $bot } olarak “issue” oluşturmak
-row_bot_issues = { $bot } yeni “issue” kayıtları açabilir. Şu anda hiçbir deposu yok.
+row_bot_issues_heading = { $bot } olarak issue açmak
+row_bot_issues = { $bot } yeni issue kayıtları açabilir. Şu anda hiçbir deposu yok.
 row_bot_issues_on = { $repositories ->
-        [one] { $bot }, { $repositories } deposunda yeni “issue” kayıtları açabilir.
-       *[other] { $bot } şu depolarda yeni “issue” kayıtları açabilir: { $repositories }.
+        [one] { $bot }, { $repositories } deposunda yeni issue kayıtları açabilir.
+       *[other] { $bot } şu depolarda yeni issue kayıtları açabilir: { $repositories }.
     }
-row_bot_pull_requests_heading = { $bot } olarak “pull request” oluşturmak
-row_bot_pull_requests = { $bot } yeni “pull request” kayıtları açabilir. Şu anda hiçbir deposu yok.
+row_bot_pull_requests_heading = { $bot } olarak pull request açmak
+row_bot_pull_requests = { $bot } yeni pull request kayıtları açabilir. Şu anda hiçbir deposu yok.
 row_bot_pull_requests_on = { $repositories ->
-        [one] { $bot }, { $repositories } deposunda yeni “pull request” kayıtları açabilir.
-       *[other] { $bot } şu depolarda yeni “pull request” kayıtları açabilir: { $repositories }.
+        [one] { $bot }, { $repositories } deposunda yeni pull request kayıtları açabilir.
+       *[other] { $bot } şu depolarda yeni pull request kayıtları açabilir: { $repositories }.
     }
-row_bot_default = { $bot } olarak “issue” kayıtlarını ve yorumları okuyabilir, tepki ekleyebilir
+row_bot_default = { $bot } olarak issue kayıtlarını ve yorumları okuyabilir, tepki ekleyebilir
 row_catching_up = { $computer ->
         [here] Henüz geçerli değil: Bu bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor. Bu tamamlanana kadar size sorulur.
         [unnamed] Henüz geçerli değil: O bilgisayar, diğer bilgisayarlarınızdaki izinleri hâlâ alıyor. Bu tamamlanana kadar size sorulur.
@@ -694,8 +694,8 @@ fonso_not_made_here = { $computer ->
         [unnamed] Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
        *[other] Şu anda { $computer } bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
     }
-    .help = Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
-mail_limits_unknown = { -service-connections } yeni başladı ve bu Fonso’nun hangi e-postaları kullanabileceğini henüz bilmiyor.
+    .help = Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
+mail_limits_unknown = { -service-connections } yeni başladı ve bu Fonsonun hangi e-postaları kullanabileceğini henüz bilmiyor.
     .help = Biraz sonra yeniden deneyin.
 
 ask_let_use_plugin = { $fonso } için { $plugin } eklentisini kullanma izni vermek

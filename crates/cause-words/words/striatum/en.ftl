@@ -306,6 +306,11 @@ spending_approval_pending = This request needed permission to spend more.
     .help = See whether the approval still waits for your answer.
 spending_check_refused = The spending check didn’t allow this request.
     .help = Check the spending settings.
+
+# The person answered “Don’t allow” on the card that asked about the cost of this one request. Nothing ends by waiting. They can ask
+# again, and get a new card then.
+spending_declined = You didn’t allow the cost of this request.
+
 spending_limit = { $until ->
         [missing] A spending limit prevents this request.
        *[other] A spending limit prevents this request. The next period begins at { $until }.

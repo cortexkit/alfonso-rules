@@ -3,7 +3,8 @@
 use chat_words::{Filling, Language, Of, facts, text, times};
 
 use super::{
-    Awaits, LastRun, Naming, PersonAction, RunSpendLimit, Said, Whose, Zone, is_spending_unchecked,
+    Awaits, LastRun, Naming, PersonAction, RunError, RunSpendLimit, Said, Whose, Zone,
+    is_spending_unchecked,
 };
 
 /// What a chat says of a reply that the person stopped.
@@ -423,6 +424,21 @@ impl LastRun {
                             tone: Tone::Failed,
                             said: None,
                             words: show(facts::run_no_vault),
+                        });
+                    }
+                    Some(service_answers::SPEND_LIMIT_REACHED)
+                        if error.is_some_and(RunError::cost_was_declined) =>
+                    {
+                        let nothing_ran = error.is_some_and(|error| error.nothing_ran);
+                        return Some(Ending {
+                            cancelled: false,
+                            tone: Tone::Stopped,
+                            said: None,
+                            words: if nothing_ran {
+                                crate::spend_pause::declined_before_sending(language)
+                            } else {
+                                crate::spend_pause::declined_on_the_way(language)
+                            },
                         });
                     }
                     Some("account_selection_final") => {

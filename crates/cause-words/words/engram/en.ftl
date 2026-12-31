@@ -416,6 +416,17 @@ quota_above_account_limit = { $maximum ->
 # The proposed limit is lower than the amount already used. This does not say that the limit was applied or any data was removed.
 quota_below_used = The new storage limit is below the amount already in use.
 
+# A warning on the backup page. Each recovery key has a signed entry in the account’s backup, and this computer found one that the person’s own
+# key didn’t sign. So somebody else may have put it there from one of the computers. It protects the person: keep it plain, and don’t make it sound
+# harmless.
+recovery_lock_wrong = The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers.
+    .help = Check the computers in your backup, and remove any that you don’t know.
+
+# A notice on the backup page: the backup itself works. Without the recovery key on this computer, the part of the backup that holds the
+# sign-ins and saved keys can’t be opened by anybody later. “Here” is this computer.
+recovery_key_none = This computer has no recovery key. If the computer is lost, its sign-ins and saved keys can’t come back from the backup.
+    .help = Get your recovery key from another computer, or enter it here.
+
 # The recovery key used did not open this backup. The person should check which backup the key belongs to, not delete the backup or assume
 # damage.
 recovery_key_wrong = The recovery key didn’t open this backup.

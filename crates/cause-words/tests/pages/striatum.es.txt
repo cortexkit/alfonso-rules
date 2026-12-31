@@ -378,6 +378,9 @@ spending_check_refused
     all: La comprobación de gastos no permitió esta solicitud.
         help: Revisa los ajustes de gasto.
 
+spending_declined
+    all: No autorizaste el gasto de esta solicitud.
+
 spending_limit
     all: Un límite de gasto impide esta solicitud. Inicio del siguiente periodo: 09:00.
         help: Revisa el límite o espera al siguiente periodo de gasto.

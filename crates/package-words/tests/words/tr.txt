@@ -449,47 +449,51 @@ Version · Two at once, one from GitHub, one that came by itself
   Kullanıma hazır
 
 Installing · The yes, with each way to check who is there
-  [ Parmak izinizle yükle ]
-  [ Yüzünüzle yükle ]
-  [ Ekran kilidinizle yükle ]
+  [ Yükle ]
+  [ Parmak iziyle yükle ]
+  [ Yüz tanımayla yükle ]
+  [ Ekran kilidiyle yükle ]
   [ Face ID ile yükle ]
   [ Touch ID ile yükle ]
   [ Windows Hello ile yükle ]
-  [ Parolanızla yükle ]
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Parolayla yükle ]
+  [ Kimlik doğrulamasıyla yükle ]
   Paketlerin hepsi CortexKit kaynaklı değil. Bu yüzden studio · a12f kimliğinizi yeniden doğrulamanızı ister.
-  [ Parmak izinizle güncelle ]
-  [ Yüzünüzle güncelle ]
-  [ Ekran kilidinizle güncelle ]
+  [ Güncelle ]
+  [ Parmak iziyle güncelle ]
+  [ Yüz tanımayla güncelle ]
+  [ Ekran kilidiyle güncelle ]
   [ Face ID ile güncelle ]
   [ Touch ID ile güncelle ]
   [ Windows Hello ile güncelle ]
-  [ Parolanızla güncelle ]
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Parolayla güncelle ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Paketlerin hepsi CortexKit kaynaklı değil. Bu yüzden studio · a12f kimliğinizi yeniden doğrulamanızı ister.
-  [ studio · a12f için parmak izinizle onayla ]
-  [ studio · a12f için yüzünüzle onayla ]
-  [ studio · a12f için ekran kilidinizle onayla ]
+  [ studio · a12f için onayla ]
+  [ studio · a12f için parmak iziyle onayla ]
+  [ studio · a12f için yüz tanımayla onayla ]
+  [ studio · a12f için ekran kilidiyle onayla ]
   [ studio · a12f için Face ID ile onayla ]
   [ studio · a12f için Touch ID ile onayla ]
   [ studio · a12f için Windows Hello ile onayla ]
-  [ studio · a12f için parolanızla onayla ]
-  [ studio · a12f için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ studio · a12f için parolayla onayla ]
+  [ studio · a12f için kimlik doğrulamasıyla onayla ]
   Paketlerin hepsi CortexKit kaynaklı değil. Bu yüzden studio · a12f kimliğinizi yeniden doğrulamanızı ister.
-  [ Bilgisayar için parmak izinizle onayla ]
-  [ Bilgisayar için yüzünüzle onayla ]
-  [ Bilgisayar için ekran kilidinizle onayla ]
+  [ Bilgisayar için onayla ]
+  [ Bilgisayar için parmak iziyle onayla ]
+  [ Bilgisayar için yüz tanımayla onayla ]
+  [ Bilgisayar için ekran kilidiyle onayla ]
   [ Bilgisayar için Face ID ile onayla ]
   [ Bilgisayar için Touch ID ile onayla ]
   [ Bilgisayar için Windows Hello ile onayla ]
-  [ Bilgisayar için parolanızla onayla ]
-  [ Bilgisayar için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ Bilgisayar için parolayla onayla ]
+  [ Bilgisayar için kimlik doğrulamasıyla onayla ]
   Paketlerin hepsi CortexKit kaynaklı değil. Bu yüzden o bilgisayar kimliğinizi yeniden doğrulamanızı ister.
 
 Installing · Nothing is signed here, so the computer may ask
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
-  [ studio · a12f için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
+  [ Kimlik doğrulamasıyla güncelle ]
+  [ studio · a12f için kimlik doğrulamasıyla onayla ]
 
 Installing · What names the device · AndroidPhone
   Gönderilmedi: bu telefon isteği önce kaydedemedi. Hiçbir şey yüklenmedi.
@@ -1367,7 +1371,7 @@ Installing · The review changed
   Kullananlar
   Kontroller
   Başlık ve özet
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -1538,7 +1542,7 @@ Installing · What an automation could do after an update
   Artık “/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep f…” adresine DELETE isteği gönderebilir
     ‹/example/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/deep folder/another›
   ☐ “Tend the orchard” otomasyonuna ek erişim izni ver
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Önce yukarıdaki ek erişime izin verin.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -2196,7 +2200,7 @@ Project · The memory pack that is in use
 Project · The question before a change to no kind
   Proje türü kaldırılsın mı?
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
-  [ Türü kaldır, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla türü kaldır ]
   [ Vazgeç ]
   Bellek paketi aynı kalır.
   Bellek paketi aynı kalır. studio · a12f bilgisayarında kullanılamıyor
@@ -2222,7 +2226,7 @@ Project · The question before a change to no kind
 Project · The question before a change to another kind
   Tür “Gardening” olarak değiştirilsin mi?
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
-  [ Türü değiştir, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla türü değiştir ]
   [ Vazgeç ]
   Bellek paketi aynı kalır.
   Bellek paketi aynı kalır. studio · a12f bilgisayarında kullanılamıyor
@@ -2248,7 +2252,7 @@ Project · The question before a change to another kind
 Project · The question before a change to a kind without a title
   Tür “gardening” olarak değiştirilsin mi?
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
-  [ Türü değiştir, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla türü değiştir ]
   [ Vazgeç ]
   Bellek paketi aynı kalır.
   Bellek paketi aynı kalır. studio · a12f bilgisayarında kullanılamıyor
@@ -2278,7 +2282,7 @@ Project · The question before a change to another memory pack
   Sürüm 1.4.0
   ‹@example/memory-trees›
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
-  [ “Trees” paketini kullan, sonra siz olduğunuzu doğrulayın ]
+  [ “Trees” paketini kimlik doğrulamasıyla kullan ]
   [ Vazgeç ]
   Bellek paketi aynı kalır.
   Bellek paketi aynı kalır. studio · a12f bilgisayarında kullanılamıyor
@@ -2308,7 +2312,7 @@ Project · The question before a change to a pack without a title
   Sürüm 1.4.0
   ‹@example/memory-trees›
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
-  [ “@example/memory-trees” paketini kullan, sonra siz olduğunuzu doğrulayın ]
+  [ “@example/memory-trees” paketini kimlik doğrulamasıyla kullan ]
   [ Vazgeç ]
   Bellek paketi aynı kalır.
   Bellek paketi aynı kalır. studio · a12f bilgisayarında kullanılamıyor
@@ -2334,7 +2338,7 @@ Project · The question before a change to a pack without a title
 Project · The question before a change to the default
   Varsayılan bellek paketi kullanılsın mı?
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
-  [ Varsayılanı kullan, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla varsayılanı kullan ]
   [ Vazgeç ]
   Bellek paketi aynı kalır.
   Bellek paketi aynı kalır. studio · a12f bilgisayarında kullanılamıyor
@@ -2413,7 +2417,7 @@ Project · The sheet and the page while a change isn't over
   Sürüm 1.4.0
   ‹@example/memory-trees›
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
-  [ “Trees” paketini kullan, sonra siz olduğunuzu doğrulayın ]
+  [ “Trees” paketini kimlik doğrulamasıyla kullan ]
   [ Vazgeç ]
   Bu bellek paketi kullanılsın mı?
   Bellek paketi: ‹Trees›
@@ -2435,7 +2439,7 @@ Project · The sheet and the page while a change isn't over
   ‹@example/memory-trees›
   Projenin yeni bellek kayıtları eklemeye devam edip etmeyeceğini kontrol edemedik.
   studio · a12f bilgisayarının yanıtı bekleniyor…
-  [ “Trees” paketini kullan, sonra siz olduğunuzu doğrulayın ]
+  [ “Trees” paketini kimlik doğrulamasıyla kullan ]
   [ Kapat ]
   Bilgisayarın bir değişikliği kontrol etmesi bekleniyor.
   Bu bellek paketi kullanılsın mı?
@@ -6720,7 +6724,7 @@ Recorded review · catalog-review-v2.20/agent-plugin-present-dependency.json · 
   Yüklemeyi incele
   ‹@cortexkit/skill-issue-workflow›
   ‹@cortexkit/skill-issue-workflow›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6752,7 +6756,7 @@ Recorded review · catalog-review-v2.20/agent-plugin-server.json · agent-plugin
   Yüklemeyi incele
   ‹Linear›
   ‹@cortexkit/plugin-linear›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6781,7 +6785,7 @@ Recorded review · catalog-review-v2.20/agent-plugin-skills-only.json · agent-p
   Yüklemeyi incele
   ‹Meeting Notes›
   ‹@cortexkit/plugin-meeting-notes›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6802,7 +6806,7 @@ Recorded review · catalog-review-v2.20/agent-plugin-third-party-dependency.json
   Yüklemeyi incele
   ‹@cortexkit/skill-issue-workflow›
   ‹@cortexkit/skill-issue-workflow›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6845,7 +6849,7 @@ Recorded review · catalog-review-v2.20/agent-plugin-third-party.json · agent-p
   Yüklemeyi incele
   ‹Linear›
   ‹@example/plugin-linear›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6876,7 +6880,7 @@ Recorded review · catalog-review-v2.20/approve-here.json · phone-prepare
   Onay isteğini incele
   ‹@example/persona-cto›
   ‹@example/persona-cto›
-  [ studio için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ studio için kimlik doğrulamasıyla onayla ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6915,7 +6919,7 @@ Recorded review · catalog-review-v2.20/approve-here.json · prepare-second-appr
   Onay isteğini incele
   ‹@example/persona-second-root›
   ‹@example/persona-second-root›
-  [ studio için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ studio için kimlik doğrulamasıyla onayla ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6954,7 +6958,7 @@ Recorded review · catalog-review-v2.20/approve-here.json · remote-desktop-prep
   Onay isteğini incele
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  [ studio için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ studio için kimlik doğrulamasıyla onayla ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -6976,7 +6980,7 @@ Recorded review · catalog-review-v2.20/approve-here.json · prepare-dependency-
   Onay isteğini incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ studio için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ studio için kimlik doğrulamasıyla onayla ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7007,7 +7011,7 @@ Recorded review · catalog-review-v2.20/compare.json · prepare-update
   Güncellemeyi incele
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7035,7 +7039,7 @@ Recorded review · catalog-review-v2.20/cto-pair.json · prepare-cto
   Yüklemeyi incele
   ‹@example/persona-cto›
   ‹@example/persona-cto›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7093,7 +7097,7 @@ Recorded review · catalog-review-v2.20/dependency-flow-update.json · prepare-f
   Güncellemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   studio, bu güncellemeyle nelerin mümkün olacağını karşılaştıramadı. Bunu bir bilgisayardaki Alfonso uygulamasında onaylayın.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7132,7 +7136,7 @@ Recorded review · catalog-review-v2.20/flow-growth-text.json · prepare-with-gr
   Yeni bir işlem kullanabilir: “Calendar: List calendar events.”
     ‹calendar.list›
   ☐ “Catalog fixture” otomasyonuna ek erişim izni ver
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Önce yukarıdaki ek erişime izin verin.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7169,7 +7173,7 @@ Recorded review · catalog-review-v2.20/flow-growth-text.json · get-without-gro
   Yeni bir işlem kullanabilir: calendar.list
     ‹calendar.list›
   ☐ “Catalog fixture” otomasyonuna ek erişim izni ver
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Önce yukarıdaki ek erişime izin verin.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7202,7 +7206,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-calendar-first-insta
   Yüklemeyi incele
   ‹Google Calendar›
   ‹@cortexkit/plugin-google-calendar›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7238,7 +7242,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-chat-first-install.j
   Yüklemeyi incele
   ‹Google Chat›
   ‹@cortexkit/plugin-google-chat›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7277,7 +7281,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-docs-first-install.j
   Yüklemeyi incele
   ‹Google Docs›
   ‹@cortexkit/plugin-google-docs›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7312,7 +7316,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-drive-first-install.
   Yüklemeyi incele
   ‹Google Drive›
   ‹@cortexkit/plugin-google-drive›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7348,7 +7352,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-gmail-first-install.
   Yüklemeyi incele
   ‹Gmail›
   ‹@cortexkit/plugin-google-gmail›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7385,7 +7389,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-gmail-scope-update.j
   Güncellemeyi incele
   ‹Gmail›
   ‹@cortexkit/plugin-google-gmail›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7428,7 +7432,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-sheets-first-install
   Yüklemeyi incele
   ‹Google Sheets›
   ‹@cortexkit/plugin-google-sheets›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7463,7 +7467,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-slides-first-install
   Yüklemeyi incele
   ‹Google Slides›
   ‹@cortexkit/plugin-google-slides›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7498,7 +7502,7 @@ Recorded review · catalog-review-v2.20/google-slack-google-tasks-first-install.
   Yüklemeyi incele
   ‹Google Tasks›
   ‹@cortexkit/plugin-google-tasks›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7534,7 +7538,7 @@ Recorded review · catalog-review-v2.20/google-slack-slack-first-install.json ·
   Yüklemeyi incele
   ‹Slack›
   ‹@cortexkit/plugin-slack›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7602,7 +7606,7 @@ Recorded review · catalog-review-v2.20/google-slack-slack-scope-update.json · 
   Güncellemeyi incele
   ‹Slack›
   ‹@cortexkit/plugin-slack›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -7676,7 +7680,7 @@ Recorded review · catalog-review-v2.20/hire-github-skills.json · fonso-hire-pr
   Yüklemeyi incele
   ‹@example/persona-software-head›
   ‹@example/persona-software-head›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7726,7 +7730,7 @@ Recorded review · catalog-review-v2.20/hire-github-skills.json · person-hire-p
   Yüklemeyi incele
   ‹@example/persona-software-head›
   ‹@example/persona-software-head›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7775,7 +7779,7 @@ Recorded review · catalog-review-v2.20/hire-github-skills.json · person-hire-r
   Yüklemeyi incele
   ‹@example/persona-software-head›
   ‹@example/persona-software-head›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7823,7 +7827,7 @@ Recorded review · catalog-review-v2.20/hire.json · hire-prepare
   Yüklemeyi incele
   ‹@example/persona-cto›
   ‹@example/persona-cto›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7885,7 +7889,7 @@ Recorded review · catalog-review-v2.20/in-use.json · app-prepare-two-users
   Güncellemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   studio, bu güncellemeyle nelerin mümkün olacağını karşılaştıramadı. Bunu bir bilgisayardaki Alfonso uygulamasında onaylayın.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -7920,7 +7924,7 @@ Recorded review · catalog-review-v2.20/in-use.json · app-prepare-clipped-users
   Güncellemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   studio, bu güncellemeyle nelerin mümkün olacağını karşılaştıramadı. Bunu bir bilgisayardaki Alfonso uygulamasında onaylayın.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8210,7 +8214,7 @@ Recorded review · catalog-review-v2.20/incomplete.json · prepare-capability-mi
   Yüklemeyi incele
   ‹@example/persona-cron›
   ‹@example/persona-cron›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   studio her şeyi kontrol edemedi: 1 paket eksik.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8247,7 +8251,7 @@ Recorded review · catalog-review-v2.20/incomplete.json · prepare-consumer-unav
   Yüklemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   studio her şeyi kontrol edemedi: 1 paket eksik.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8271,7 +8275,7 @@ Recorded review · catalog-review-v2.20/incomplete.json · prepare-catalog-unava
   Yüklemeyi incele
   ‹@example/persona-cto›
   ‹@example/persona-cto›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   studio her şeyi kontrol edemedi: 3 paket eksik.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8322,7 +8326,7 @@ Recorded review · catalog-review-v2.20/lifted-dependency.json · hire-prepare-l
   Bir siteye daha bağlanabilir: new.example
   Artık new.example adresine POST isteği gönderebilir
   ☐ “Remind at” otomasyonuna ek erişim izni ver
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Bu inceleme bir öneriye ait.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8377,7 +8381,7 @@ Recorded review · catalog-review-v2.20/lifted-dependency.json · review-prepare
   Bir siteye daha bağlanabilir: new.example
   Artık new.example adresine POST isteği gönderebilir
   ☐ “Remind at” otomasyonuna ek erişim izni ver
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Önce yukarıdaki ek erişime izin verin.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8427,7 +8431,7 @@ Recorded review · catalog-review-v2.20/multi-update-direct.json · prepare
   Yüklemeyi incele
   ‹@example/persona-session›
   ‹@example/persona-session›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8498,7 +8502,7 @@ Recorded review · catalog-review-v2.20/multi-update-flows.json · prepare
   Bir siteye daha bağlanabilir: new.example
   Artık new.example adresine POST isteği gönderebilir
   ☐ “Remind at” otomasyonuna ek erişim izni ver
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8548,7 +8552,7 @@ Recorded review · catalog-review-v2.20/outside-publisher.json · prepare
   Yüklemeyi incele
   ‹@cortexkit/alpha-skill›
   ‹@cortexkit/alpha-skill›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8582,7 +8586,7 @@ Recorded review · catalog-review-v2.20/phone-checked.json · phone-install
   Yüklemeyi incele
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8606,7 +8610,7 @@ Recorded review · catalog-review-v2.20/phone-checked.json · phone-prepare-remo
   Yüklemeyi incele
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8626,7 +8630,7 @@ Recorded review · catalog-review-v2.20/phone-checked.json · phone-approve-here
   Onay isteğini incele
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  [ studio için onayla, sonra siz olduğunuzu doğrulayın ]
+  [ studio için kimlik doğrulamasıyla onayla ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8648,7 +8652,7 @@ Recorded review · catalog-review-v2.20/phone-key-provider.json · phone-prepare
   Yüklemeyi incele
   ‹@cortexkit/plugin-api-key›
   ‹@cortexkit/plugin-api-key›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8677,7 +8681,7 @@ Recorded review · catalog-review-v2.20/phone-key-provider.json · phone-prepare
   Yüklemeyi incele
   ‹@example/flow-watch›
   ‹@example/flow-watch›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8710,7 +8714,7 @@ Recorded review · catalog-review-v2.20/phone-key-provider.json · phone-prepare
   Yüklemeyi incele
   ‹@example/persona-keyed-flows›
   ‹@example/persona-keyed-flows›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8779,7 +8783,7 @@ Recorded review · catalog-review-v2.20/phone.json · phone-prepare-board-tidy-u
   Güncellemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   studio, bu güncellemeyle nelerin mümkün olacağını karşılaştıramadı. Bunu bir bilgisayardaki Alfonso uygulamasında onaylayın.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -8814,7 +8818,7 @@ Recorded review · catalog-review-v2.20/plugin-connectorless.json · phone-conne
   Yüklemeyi incele
   ‹@cortexkit/plugin-skills-only›
   ‹@cortexkit/plugin-skills-only›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8834,7 +8838,7 @@ Recorded review · catalog-review-v2.20/plugin-install-scopes-google.json · pho
   Yüklemeyi incele
   ‹@cortexkit/plugin-google-mail›
   ‹@cortexkit/plugin-google-mail›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8866,7 +8870,7 @@ Recorded review · catalog-review-v2.20/plugin-install-slack.json · phone-plugi
   Yüklemeyi incele
   ‹@cortexkit/plugin-slack›
   ‹@cortexkit/plugin-slack›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8930,7 +8934,7 @@ Recorded review · catalog-review-v2.20/plugin-picks-empty.json · phone-picks-e
   Yüklemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -8962,7 +8966,7 @@ Recorded review · catalog-review-v2.20/plugin-picks-packages.json · phone-thre
   Yüklemeyi incele
   ‹@example/skill-plugin-set›
   ‹@example/skill-plugin-set›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9039,7 +9043,7 @@ Recorded review · catalog-review-v2.20/plugin-picks-packages.json · phone-two-
   ‹@example/skill-plugin-set›
   ‹@example/skill-plugin-set›
   ‹alfonsos agent_0000000000000002› Yalnızca studio bilgisayarında
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9117,7 +9121,7 @@ Recorded review · catalog-review-v2.20/plugin-picks-packages.json · phone-shar
   ‹@example/skill-plugin-set›
   ‹alfonsos-2 agent_0000000000000001› Yalnızca studio bilgisayarında
   ‹alfonsos-2 agent_0000000000000002› Yalnızca studio bilgisayarında
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9206,7 +9210,7 @@ Recorded review · catalog-review-v2.20/plugin-picks-packages.json · phone-thre
   Yüklemeyi incele
   ‹@example/skill-plugin-set›
   ‹@example/skill-plugin-set›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9287,7 +9291,7 @@ Recorded review · catalog-review-v2.20/plugin-picks.json · linear-with-picks-p
   Yüklemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9319,7 +9323,7 @@ Recorded review · catalog-review-v2.20/plugin-update-action-rows-keeps-access.j
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9353,7 +9357,7 @@ Recorded review · catalog-review-v2.20/plugin-update-action-rows.json · phone-
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9393,7 +9397,7 @@ Recorded review · catalog-review-v2.20/plugin-update-connector-added.json · ph
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9434,7 +9438,7 @@ Recorded review · catalog-review-v2.20/plugin-update-connector-dropped.json · 
   Güncellemeyi incele
   ‹@cortexkit/plugin-google-mail›
   ‹@cortexkit/plugin-google-mail›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9468,7 +9472,7 @@ Recorded review · catalog-review-v2.20/plugin-update-keeps-access.json · phone
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9501,7 +9505,7 @@ Recorded review · catalog-review-v2.20/plugin-update-picks-note.json · phone-p
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9538,7 +9542,7 @@ Recorded review · catalog-review-v2.20/plugin-update-picks-preselected.json · 
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
   ‹alfonsos agent_0000000000000002› Yalnızca studio bilgisayarında
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9579,7 +9583,7 @@ Recorded review · catalog-review-v2.20/plugin-update-picks-preselected.json · 
   ‹alfonsos agent_0000000000000002› Yalnızca studio bilgisayarında
   ‹alfonsos agent_0000000000000001› Yalnızca studio bilgisayarında
   ‹alfonsos agent_0000000000000003› Yalnızca studio bilgisayarında
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9617,7 +9621,7 @@ Recorded review · catalog-review-v2.20/plugin-update-picks-preselected.json · 
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9655,7 +9659,7 @@ Recorded review · catalog-review-v2.20/plugin-update-sign-in-added.json · phon
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9692,7 +9696,7 @@ Recorded review · catalog-review-v2.20/plugin-update-sign-in-changed.json · ph
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9730,7 +9734,7 @@ Recorded review · catalog-review-v2.20/plugin-update-tools-changed.json · phon
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9777,7 +9781,7 @@ Recorded review · catalog-review-v2.20/plugin-update-url.json · phone-plugin-u
   Güncellemeyi incele
   ‹@cortexkit/plugin-linear›
   ‹@cortexkit/plugin-linear›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9810,7 +9814,7 @@ Recorded review · catalog-review-v2.20/refusals.json · prepare-flow
   Yüklemeyi incele
   ‹@example/flow-remind-at›
   ‹@example/flow-remind-at›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9838,7 +9842,7 @@ Recorded review · catalog-review-v2.20/refusals.json · prepare-first
   Yüklemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9866,7 +9870,7 @@ Recorded review · catalog-review-v2.20/removal.json · prepare-remove-retained-
   Yüklemeyi incele
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -9887,7 +9891,7 @@ Recorded review · catalog-review-v2.20/removal.json · prepare-remove-last-root
   Yüklemeyi incele
   ‹@cortexkit/alpha-skill›
   ‹@cortexkit/alpha-skill›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   İnceleme, seçilen paket sürümleriyle eşleşmiyor.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -9915,7 +9919,7 @@ Recorded review · catalog-review-v2.20/review-changelog.json · prepare-update-
   Güncellemeyi incele
   ‹@example/skill-notes›
   ‹@example/skill-notes›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -9963,7 +9967,7 @@ Recorded review · catalog-review-v2.20/review-changelog.json · get-without-cha
   Güncellemeyi incele
   ‹@example/skill-notes›
   ‹@example/skill-notes›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10003,7 +10007,7 @@ Recorded review · catalog-review-v2.20/review-changelog.json · prepare-install
   Yüklemeyi incele
   ‹@example/skill-fresh›
   ‹@example/skill-fresh›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10030,7 +10034,7 @@ Recorded review · catalog-review-v2.20/review-changelog.json · prepare-update-
   Güncellemeyi incele
   ‹@example/skill-notes›
   ‹@example/skill-notes›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10058,7 +10062,7 @@ Recorded review · catalog-review-v2.20/review-changelog.json · prepare-update-
   Güncellemeyi incele
   ‹@example/persona-legacy›
   ‹@example/persona-legacy›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10086,7 +10090,7 @@ Recorded review · catalog-review-v2.20/sections.json · app-plugin-reviewed-zer
   Yüklemeyi incele
   ‹@cortexkit/plugin-reviewed-zero›
   ‹@cortexkit/plugin-reviewed-zero›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10110,7 +10114,7 @@ Recorded review · catalog-review-v2.20/sections.json · app-plugin-from-server
   Yüklemeyi incele
   ‹@cortexkit/plugin-server-listed›
   ‹@cortexkit/plugin-server-listed›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10138,7 +10142,7 @@ Recorded review · catalog-review-v2.20/sections.json · app-ability
   Yüklemeyi incele
   ‹@cortexkit/ability-install-check›
   ‹@cortexkit/ability-install-check›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10160,7 +10164,7 @@ Recorded review · catalog-review-v2.20/sections.json · app-memory-pack
   Yüklemeyi incele
   ‹@example/memory-project-pack›
   ‹@example/memory-project-pack›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10184,7 +10188,7 @@ Recorded review · catalog-review-v2.20/sections.json · app-install-with-picks
   Yüklemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   “Calendars this pack may read” bölümünde en az 1 tane seçin
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -10222,7 +10226,7 @@ Recorded review · catalog-review-v2.20/sections.json · app-update-with-picks
   Güncellemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   studio, bu güncellemeyle nelerin mümkün olacağını karşılaştıramadı. Bunu bir bilgisayardaki Alfonso uygulamasında onaylayın.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -10265,7 +10269,7 @@ Recorded review · catalog-review-v2.20/states.json · prepare-without-flow-cons
   Yüklemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   studio her şeyi kontrol edemedi: 1 paket eksik.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -10289,7 +10293,7 @@ Recorded review · catalog-review-v2.20/states.json · prepare-update
   Güncellemeyi incele
   ‹@example/flow-board-tidy›
   ‹@example/flow-board-tidy›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   studio, bu güncellemeyle nelerin mümkün olacağını karşılaştıramadı. Bunu bir bilgisayardaki Alfonso uygulamasında onaylayın.
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
@@ -10323,7 +10327,7 @@ Recorded review · catalog-review-v2.20/subject-titles.json · titled
   Yüklemeyi incele
   ‹Alpha›
   ‹@cortexkit/alpha-skill›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10345,7 +10349,7 @@ Recorded review · catalog-review-v2.20/subject-titles.json · untitled
   Yüklemeyi incele
   ‹@example/hello-skill›
   ‹@example/hello-skill›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10369,7 +10373,7 @@ Recorded review · catalog-review-v2.20/subject-titles.json · third-party-title
   Yüklemeyi incele
   ‹Engineering lead›
   ‹@example/persona-cto›
-  [ Yükle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla yükle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10411,7 +10415,7 @@ Recorded review · catalog-review-v2.20/update-removed-and-github.json · phone-
   Güncellemeyi incele
   ‹@example/persona-cto›
   ‹@example/persona-cto›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10463,7 +10467,7 @@ Recorded review · catalog-review-v2.20/update-removed-and-github.json · phone-
   Güncellemeyi incele
   ‹@example/persona-software-head›
   ‹@example/persona-software-head›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]
@@ -10508,7 +10512,7 @@ Recorded review · catalog-review-v2.20/update-removed-and-github.json · phone-
   Güncellemeyi incele
   ‹github:cortexkit/skills#board-usage›
   ‹github:cortexkit/skills#board-usage›
-  [ Güncelle, sonra siz olduğunuzu doğrulayın ]
+  [ Kimlik doğrulamasıyla güncelle ]
   Süresi <left until 600000> sonra doluyor
   [ Yeniden kontrol et ]
   [ Vazgeç ]

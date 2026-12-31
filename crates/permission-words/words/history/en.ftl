@@ -46,6 +46,7 @@ history_delete_reason = Delete the history of your answers on { $computer }
 history_delete_what = Deletes the list of your answers that { $computer } keeps.
 
 history_delete_yes = { $check_by ->
+    [icon] Delete
     [then_verify] Delete, then verify it’s you
    *[other] Delete with { WORDS($check_by, -check-method) }
 }

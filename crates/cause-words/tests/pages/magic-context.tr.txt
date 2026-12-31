@@ -27,11 +27,11 @@ chats_unreadable
 
 fonso_not_made_here
     all: Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
-        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
     on studio: Şu anda studio bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
-        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
     on one without a name: Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
-        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
 
 function_unknown
     all: Bu Bağlam ve Bellek Yöneticisi sürümü bunu henüz yapamıyor.

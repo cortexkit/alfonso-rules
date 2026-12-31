@@ -10,6 +10,7 @@ use std::{
 use approval_words::{App, CardWording, CheckTitle, Headline, LeftOut, check, glance, page};
 use card_words::said::{self, Allowed, Text};
 use phone_approval::{At, CardText, Check, CheckAbout, CheckId, Place, Who};
+use phone_signed::Facts;
 use sentences::Language;
 use serde_json::{Value, json, value::to_raw_value};
 
@@ -250,6 +251,101 @@ fn check_file(name: &str, body: &str) {
     );
 }
 
+/// Each different page once, below the names of all cards that have it.
+fn once_each(pages: BTreeMap<String, Vec<String>>) -> String {
+    let mut output = String::new();
+    let mut groups = pages
+        .into_iter()
+        .map(|(body, at)| (at, body))
+        .collect::<Vec<_>>();
+    groups.sort();
+    for (at, body) in groups {
+        for place in at {
+            writeln!(output, "=== {place} ===").unwrap();
+        }
+        writeln!(output, "{body}").unwrap();
+    }
+    output.pop();
+    output
+}
+
+/// A signed card has no words of a service, so all that isn't a name, an id or an address has to be the app's own. Whatever is still in English
+/// here is what a person signs without being able to read it.
+#[test]
+fn every_recorded_signed_card_is_drawn_in_turkish_and_german() {
+    let vocabularies = manifest().join("../card-words/fixtures");
+    let github = read(&vocabularies.join("github-vocabulary-v1.7/github-vocabulary.json"));
+    let secrets = read(&vocabularies.join("secret-vocabulary-v1.1/secret-vocabulary.json"));
+    let published: BTreeSet<String> = [&github["actions"], &github["groups"], &secrets["actions"]]
+        .into_iter()
+        .flat_map(|list| list.as_array().unwrap())
+        .map(|one| one["id"].as_str().unwrap().to_owned())
+        .collect();
+    for language in [Language::Turkish, Language::German] {
+        let mut pages = BTreeMap::<_, Vec<_>>::new();
+        let (mut translated, mut left) = (BTreeSet::new(), BTreeSet::new());
+        for which in ["phone-approval", "phone-signed"] {
+            let root = manifest().join("..").join(which).join("fixtures");
+            for file in files(&root) {
+                let sample = read(&file);
+                let name = file.strip_prefix(&root).unwrap().to_string_lossy();
+                let mut found = Vec::new();
+                cards(&sample, &name, &mut found);
+                for (at, card) in found {
+                    let replay = Replay::new(card);
+                    let reading = replay.core.reading().unwrap();
+                    let Some(facts) =
+                        (reading.page().signed.as_ref()).and_then(|signed| signed.facts.as_deref())
+                    else {
+                        continue;
+                    };
+                    let shown = page(&reading, &App { language, ..APP });
+                    let words = &shown.signed.as_ref().unwrap().permissions;
+                    let permissions: Vec<_> = match facts {
+                        Facts::Permission(one) => vec![one],
+                        Facts::Permissions(all) => all.iter().collect(),
+                        Facts::Install(install) => install
+                            .permissions
+                            .iter()
+                            .map(|one| &one.permission)
+                            .collect(),
+                        _ => Vec::new(),
+                    };
+                    assert_eq!(words.len(), permissions.len(), "{at}");
+                    let rows = words.iter().flat_map(|one| &one.rows);
+                    let facts = permissions.iter().flat_map(|one| &one.rows);
+                    for (words, facts) in rows.zip(facts) {
+                        for (said, ability) in words.abilities.iter().zip(&facts.abilities) {
+                            match said {
+                                Some(said) => {
+                                    assert_eq!(said.language, language);
+                                    translated.insert(ability.label.clone());
+                                }
+                                None => {
+                                    left.insert(ability.id.clone());
+                                }
+                            }
+                        }
+                    }
+                    let body = snapshot::write_in(reading.page(), &shown, Some(language));
+                    pages.entry(body).or_default().push(format!("{which}/{at}"));
+                }
+            }
+        }
+        for label in [
+            "Use this secret",
+            "Sign in with this login",
+            "Start test runs and releases",
+        ] {
+            assert!(translated.contains(label), "no card has {label}");
+        }
+        // Other services have actions with names of their own, such as "Always use" one tool. Only what the vault has published is known here.
+        let missing: Vec<_> = left.intersection(&published).collect();
+        assert!(missing.is_empty(), "{language:?}: {missing:?}");
+        check_file(&format!("signed-{}.txt", language.tag()), &once_each(pages));
+    }
+}
+
 #[test]
 fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
     let app = |language| App { language, ..APP };
@@ -348,20 +444,7 @@ fn every_recorded_card_has_its_words_on_the_page_or_stays_english() {
         without.len()
     );
     for (lang, pages) in pages {
-        let mut output = String::new();
-        let mut groups = pages
-            .into_iter()
-            .map(|(body, at)| (at, body))
-            .collect::<Vec<_>>();
-        groups.sort();
-        for (at, body) in groups {
-            for place in at {
-                writeln!(output, "=== {place} ===").unwrap();
-            }
-            writeln!(output, "{body}").unwrap();
-        }
-        output.pop();
-        check_file(&format!("{lang}.txt"), &output);
+        check_file(&format!("{lang}.txt"), &once_each(pages));
     }
     check_file(
         "without-words.txt",

@@ -25,7 +25,7 @@ const FORMAT: u32 = 3;
 const KEPT: usize = 2 * limits::ANSWER;
 
 /// Which reader has made the rows. Raise it whenever the same answer gives other rows than before.
-const READER: u32 = 6;
+const READER: u32 = 7;
 
 #[derive(Serialize, Deserialize)]
 struct Kept<'a> {

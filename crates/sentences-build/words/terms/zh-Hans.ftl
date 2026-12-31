@@ -38,6 +38,7 @@
 }
 
 -check-method = { $word ->
+    [icon] 然后验证身份
     [fingerprint] 用指纹验证
     [face] 用面容验证
     [screen_lock] 用锁屏密码验证

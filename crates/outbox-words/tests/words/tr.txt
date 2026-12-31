@@ -2032,6 +2032,9 @@ Stopped: Spending changed
 Stopped: Spend check unavailable
   Gönderilemedi | Harcamalarınız kontrol edilemediği için bu mesaj gönderilmedi.
 
+Stopped: Cost declined
+  Gönderilemedi | Bu mesajı göndermek için harcama yapılmasına izin vermediğinizden mesaj gönderilmedi.
+
 Stopped: Program missing
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
     Gönderilemedi | Claude Code, Den bilgisayarında kurulu değil. Programı kurun, sonra mesajı yeniden gönderin. [InstallProgram("claude-code")]

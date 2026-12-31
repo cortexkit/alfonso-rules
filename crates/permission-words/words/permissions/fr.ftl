@@ -455,6 +455,7 @@ perm_sheet_older = S’il y existe une autorisation plus ancienne pour cela, { $
 perm_sheet_older_unknown = S’il y existe une autorisation plus ancienne pour cela, elle s’y applique à nouveau sans vous poser la question.
 
 perm_sheet_again_yes = { $check_by ->
+    [icon] Autoriser à nouveau
     [then_verify] Autoriser à nouveau, puis vérifier que c’est vous
    *[other] Autoriser à nouveau avec { WORDS($check_by, -check-method) }
 }
@@ -466,6 +467,7 @@ perm_sheet_confirm_title = { $count ->
 }
 
 perm_sheet_confirm_yes = { $check_by ->
+    [icon] Confirmer
     [then_verify] Confirmer, puis vérifier que c’est vous
    *[other] Confirmer avec { WORDS($check_by, -check-method) }
 }

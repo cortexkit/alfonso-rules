@@ -2032,6 +2032,9 @@ Stopped: Spending changed
 Stopped: Spend check unavailable
   Konnte nicht gesendet werden | Deine Ausgaben konnten nicht geprüft werden, deshalb wurde die Nachricht nicht gesendet.
 
+Stopped: Cost declined
+  Konnte nicht gesendet werden | Du hast der Ausgabe für diese Nachricht nicht zugestimmt. Deshalb wurde sie nicht gesendet.
+
 Stopped: Program missing
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
     Konnte nicht gesendet werden | Auf Den fehlt Claude Code. Installiere es und sende die Nachricht dann noch einmal. [InstallProgram("claude-code")]

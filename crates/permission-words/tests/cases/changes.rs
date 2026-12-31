@@ -18,6 +18,7 @@ pub(crate) fn changes(page: &mut Page) {
         row: "row-other".into(),
         holder: p::HolderKey::AnyFonso,
         words: subject.clone(),
+        names_actions: false,
         mail: None,
     };
     let kinds = [
@@ -36,6 +37,7 @@ pub(crate) fn changes(page: &mut Page) {
         held_by: None,
         subject: subject.clone(),
         sentence: p::TheirWords::of("Cedar can send this mail.", 100),
+        names_actions: false,
         mail: None,
         removal_note: None,
         asks_again: true,
@@ -303,6 +305,7 @@ pub(crate) fn changes(page: &mut Page) {
     page.case("Confirm several permissions on a phone");
     draw_sheet(page, words::sheet(&sheet, None, &app));
     let all = [
+        (Device::AndroidPhone, CheckBy::Icon),
         (Device::IPhone, CheckBy::FaceId),
         (Device::IPad, CheckBy::TouchId),
         (Device::Computer, CheckBy::WindowsHello),

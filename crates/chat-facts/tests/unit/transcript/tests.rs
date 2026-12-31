@@ -752,6 +752,62 @@ fn a_run_that_ended_on_the_models_accounts_waits_rather_than_fails() {
     );
 }
 
+/// A no to the card about the cost ends the turn. The limit may have room, so nothing is said about it, and nothing goes on by itself.
+#[test]
+fn a_reply_whose_cost_wasnt_allowed_says_so() {
+    let end = |reason: &str, more: Value| {
+        let mut run = serde_json::json!({"runId": "r", "state": "error", "error": {
+            "class": "permanent", "providerCode": "spend_limit_reached",
+            "detail": {"limit": {
+                "scope": "overall", "period": "day", "limit_nanos": 5, "spent_nanos": 1,
+                "resets_at_ms": 9, "reason": reason,
+            }},
+        }});
+        let error = run["error"].as_object_mut().unwrap();
+        error.extend(more.as_object().unwrap().clone());
+        {
+            let run: LastRun = serde_json::from_value(run).unwrap();
+            run.ending(0, Zone::Utc, Language::English).unwrap()
+        }
+    };
+    let first = end("declined", serde_json::json!({"nothingRan": true}));
+    assert_eq!(first.tone, Tone::Stopped);
+    assert_eq!(
+        first.words,
+        "You didn\u{2019}t allow what this message costs, so it wasn\u{2019}t sent."
+    );
+    let later = end("declined", serde_json::json!({}));
+    assert_eq!(later.tone, Tone::Stopped);
+    assert_eq!(
+        later.words,
+        "You didn\u{2019}t allow the next step\u{2019}s cost, so it stopped here."
+    );
+    // The same as Chat Views sends them.
+    for (sent, words) in [
+        (
+            include_str!("../../../fixtures/chat-list-declined-v1/declined-first.json"),
+            &first.words,
+        ),
+        (
+            include_str!("../../../fixtures/chat-list-declined-v1/declined-later.json"),
+            &later.words,
+        ),
+    ] {
+        let run: LastRun = serde_json::from_str(sent).unwrap();
+        assert_eq!(
+            &run.ending(0, Zone::Utc, Language::English).unwrap().words,
+            words
+        );
+    }
+    for other in ["limit_reached", "a_reason_newer_than_this_app"] {
+        assert!(
+            !end(other, serde_json::json!({"nothingRan": true}))
+                .words
+                .contains("allow")
+        );
+    }
+}
+
 #[test]
 fn a_failed_opencode_reply_carries_the_error_its_host_stored() {
     // Prefrontal's newest page with one failed reply per OpenCode 1 error

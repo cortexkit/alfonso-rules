@@ -286,3 +286,175 @@ fn search_finds_title_and_lines_but_does_not_index_buttons() {
         assert!(also.get() > 0);
     }
 }
+
+/// A recorded question of the vault, with the names of what a bot may do on GitHub. The same words stand in it as on the row.
+#[test]
+fn a_question_about_a_signed_permission_says_its_actions_in_the_persons_language() {
+    let cases = read(&fixtures("phone-permissions").join("permissions-github-links-v1/cases.json"));
+    let case = (cases.as_array().unwrap().iter()).find(|one| one["case"] == "before-main");
+    let grants = case.unwrap()["reply"]["result"]["grants"]
+        .as_array()
+        .unwrap();
+    let list = p::answer("v1", &[p::module("claustrum", grants)]);
+    let own = |readings: Vec<permission_words::Reading>| -> Vec<String> {
+        let mut page = Page {
+            language: Language::Turkish,
+            text: String::new(),
+        };
+        readings.into_iter().for_each(|one| page.reading(one));
+        page.text
+            .lines()
+            .map(|line| line.trim().to_owned())
+            .collect()
+    };
+    for (language, access, extras) in [
+        (
+            Language::English,
+            "[As written] Read, Change, Send, Cancel and repeat test runs",
+            [
+                "[As written] Delete harmful comments from strangers",
+                "[As written] Set labels on other people's issues",
+                "[As written] Start test runs and releases",
+            ],
+        ),
+        (
+            Language::Turkish,
+            "Okumak, Değiştirmek, Göndermek, Test çalıştırmalarını iptal etmek ve tekrarlamak",
+            [
+                "Depoda yetkisi olmayan kişilerin zararlı yorumlarını silmek",
+                "Başkalarının issue kayıtlarına etiket eklemek veya bu kayıtlardan etiket kaldırmak",
+                "Testleri başlatmak ve sürümleri yayımlamak",
+            ],
+        ),
+    ] {
+        let app = app(language, Device::IPhone, CheckBy::FaceId);
+        let around = permissions::Around {
+            app: &app,
+            several_computers: false,
+            now: NOW,
+        };
+        let mut rules = p::paired(1);
+        rules.set_language(language);
+        p::hears(&mut rules, 0, &list, NOW);
+        let rows = p::all_rows(&rules);
+        let on_the_row = permissions::row(&rows[0], &around).lines;
+        assert!(
+            own(on_the_row.into_iter().map(|line| line.says).collect())
+                .contains(&access.to_owned())
+        );
+
+        for ask in rules.press(&rows[0].key) {
+            let _ = rules.heard(ask.id, p::Came::Answer(&list), NOW);
+        }
+        let asked = p::question(&rules);
+        let says = own(permissions::question(&asked, &app).paragraphs);
+        assert_eq!(says[1], access, "{language:?}");
+        let ends = permissions::linked_ends(&asked, &asked.choices[0], &around);
+        assert_eq!(own(ends.into_iter().map(|end| end.words).collect()), extras);
+    }
+}
+
+/// A recorded history, in which a person has allowed the use of saved secrets. The names of what was allowed stand in it beside "Can send".
+#[test]
+fn an_answer_in_the_history_says_what_was_allowed_in_the_persons_language() {
+    let samples = [
+        fixtures("phone-history").join("answer-history-v1-0.92.0/members.json"),
+        fixtures("phone-signed").join("grant-hour-v1/login-card-in-its-last-hour.json"),
+    ]
+    .map(|path| read(&path));
+    let mut replies = Vec::new();
+    for sample in &samples {
+        replies_with(sample, "entries", &mut replies);
+    }
+    for (language, can_send, names) in [
+        (
+            Language::Turkish,
+            "Gönderebilir",
+            [
+                "Bu gizli bilgiyi kullanmak",
+                "Bu giriş bilgisiyle oturum açmak",
+            ],
+        ),
+        (
+            Language::German,
+            "Kann senden",
+            ["Dieses Geheimnis verwenden", "Mit diesem Login anmelden"],
+        ),
+    ] {
+        let app = app(language, Device::IPhone, CheckBy::FaceId);
+        let mut page = Page {
+            language,
+            text: String::new(),
+        };
+        for reply in &replies {
+            let mut phone = h::Phone::opened(1);
+            phone.history.set_language(language);
+            let ask = phone.asks().pop().unwrap();
+            phone.hears(&ask, reply);
+            for row in phone.page().rows.iter() {
+                assert!(phone.history.open_answer(&row.key));
+                let says = history::answer(&phone.history.answer().unwrap(), &app);
+                for one in says.facts.into_iter().chain(says.details) {
+                    one.label.into_iter().for_each(|one| page.reading(one));
+                    one.reading.into_iter().for_each(|one| page.reading(one));
+                    for paragraph in &one.filed {
+                        page.text.push_str(&format!("  [As filed] {paragraph:?}\n"));
+                    }
+                }
+            }
+        }
+        for name in names {
+            assert!(
+                page.text.contains(&format!("{can_send}: {name} · ")),
+                "{}",
+                page.text
+            );
+        }
+        assert!(
+            page.text
+                .contains(&format!("  {can_send}\n  {}\n", names[0])),
+            "{}",
+            page.text
+        );
+        for english in ["Use this secret", "Sign in with this login"] {
+            assert!(
+                !page.text.contains(english),
+                "{language:?}: {english}\n{}",
+                page.text
+            );
+        }
+    }
+}
+
+/// The refusal that stops a permission is quoted in the sentence about it.
+#[test]
+fn a_quoted_name_of_an_action_is_in_the_language_of_its_sentence() {
+    let app = app(Language::German, Device::IPhone, CheckBy::FaceId);
+    let around = permissions::Around {
+        app: &app,
+        several_computers: false,
+        now: NOW,
+    };
+    let line = |words: &str, names_actions| {
+        let mut row = super::plain(
+            phone_permissions::Effect::Allowed,
+            vec![super::place(2, phone_permissions::PlaceState::Allowed)],
+        );
+        row.places[0].stopped_by = Some(phone_permissions::StoppedBy::Refusal(
+            phone_permissions::OtherRow {
+                row: "other".into(),
+                holder: phone_permissions::HolderKey::AnyFonso,
+                words: phone_permissions::TheirWords::of(words, 100).unwrap(),
+                names_actions,
+                mail: None,
+            },
+        ));
+        let says = permissions::row(&row, &around);
+        super::app_lines(&says)
+            .map(sentences::text)
+            .collect::<String>()
+    };
+    assert!(line("Read, Send", true).contains("„Lesen, Senden“"));
+    assert!(line("Read, Send", false).contains("„Read, Send“"));
+    assert!(line("Read, Merge everything", true).contains("„Read, Merge everything“"));
+}

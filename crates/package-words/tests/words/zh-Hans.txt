@@ -449,6 +449,7 @@ Version · Two at once, one from GitHub, one that came by itself
   可以使用
 
 Installing · The yes, with each way to check who is there
+  [ 安装 ]
   [ 安装，用指纹验证 ]
   [ 安装，用面容验证 ]
   [ 安装，用锁屏密码验证 ]
@@ -458,6 +459,7 @@ Installing · The yes, with each way to check who is there
   [ 安装，用密码验证 ]
   [ 安装，随后请验证身份 ]
   部分软件包并非来自 CortexKit，studio · a12f 之后还会请你再次验证身份。
+  [ 更新 ]
   [ 更新，用指纹验证 ]
   [ 更新，用面容验证 ]
   [ 更新，用锁屏密码验证 ]
@@ -467,6 +469,7 @@ Installing · The yes, with each way to check who is there
   [ 更新，用密码验证 ]
   [ 更新，随后请验证身份 ]
   部分软件包并非来自 CortexKit，studio · a12f 之后还会请你再次验证身份。
+  [ 批准 studio · a12f 使用 ]
   [ 批准 studio · a12f 使用，用指纹验证 ]
   [ 批准 studio · a12f 使用，用面容验证 ]
   [ 批准 studio · a12f 使用，用锁屏密码验证 ]
@@ -476,6 +479,7 @@ Installing · The yes, with each way to check who is there
   [ 批准 studio · a12f 使用，用密码验证 ]
   [ 批准 studio · a12f 使用，随后请验证身份 ]
   部分软件包并非来自 CortexKit，studio · a12f 之后还会请你再次验证身份。
+  [ 批准那台电脑使用 ]
   [ 批准那台电脑使用，用指纹验证 ]
   [ 批准那台电脑使用，用面容验证 ]
   [ 批准那台电脑使用，用锁屏密码验证 ]

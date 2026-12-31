@@ -850,6 +850,7 @@ fn verification_method_matches_the_action_on_the_button() {
         ..blank()
     };
     for (method, wording) in [
+        (CheckBy::Icon, "Allow once"),
         (CheckBy::Fingerprint, "Allow once with your fingerprint"),
         (CheckBy::Face, "Allow once with your face"),
         (CheckBy::ScreenLock, "Allow once with your screen lock"),

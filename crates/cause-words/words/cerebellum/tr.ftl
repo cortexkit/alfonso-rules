@@ -592,7 +592,7 @@ account_without_junk = { $account ->
  }
 all_chats = Tüm sohbetler
 all_public_websites_in_browser = { $browser ->
-    [own] Herkese açık tüm web siteleri, Fonso’nun kendi tarayıcısında.
+    [own] Herkese açık tüm web siteleri, Fonsonun kendi tarayıcısında.
    *[yours] Herkese açık tüm web siteleri, sizin Chrome tarayıcınızda.
  }
 all_public_websites_permission = Herkese açık tüm web siteleri: { $access ->
@@ -623,7 +623,7 @@ allow_on_listed_sites_for_a_while = Aşağıda yazan web sitelerinde en fazla { 
 allow_on_public_sites_for_a_while = Herkese açık tüm web sitelerinde en fazla { $time } boyunca izin ver
 allow_on_sites_for_a_while = En fazla { $time } boyunca izin ver, yalnızca şu sitelerde (alt alan adları hariç): { $sites }
 allow_this_call_once = Bir kez izin ver, yalnızca bu tek işlem için
-allow_this_takeover_once = Farenizin ve klavyenizin kullanımına bir kez izin ver, yalnızca bu tek işlem için
+allow_this_takeover_once = Fare ve klavye kullanımına yalnızca bu işlem için bir kez izin ver
 allow_until_app_closes = Uygulama kapanana kadar izin ver
 always_allow_app = { $app ->
     [missing] Her zaman izin ver: adı okunamayan bir uygulama
@@ -632,12 +632,12 @@ always_allow_app = { $app ->
 always_allow_computer = Terminaller hariç bilgisayarın tamamına her zaman izin ver
 always_allow_emails_to = { $where ->
     [this_computer] { $fonso ->
-        [missing] Gönder ve bu Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
-       *[other] Gönder ve { $fonso } adlı Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
+        [missing] Gönder ve bu Fonsonun { $address } adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
+       *[other] Gönder ve { $fonso } adlı Fonsonun { $address } adresine e-posta göndermesine her zaman izin ver (yalnızca bu bilgisayarda)
     }
    *[unsaid] { $fonso ->
-        [missing] Gönder ve bu Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver
-       *[other] Gönder ve { $fonso } adlı Fonso’nun { $address } adresine e-posta göndermesine her zaman izin ver
+        [missing] Gönder ve bu Fonsonun { $address } adresine e-posta göndermesine her zaman izin ver
+       *[other] Gönder ve { $fonso } adlı Fonsonun { $address } adresine e-posta göndermesine her zaman izin ver
     }
  }
 always_allow_on_listed_sites = { $where ->
@@ -876,11 +876,11 @@ signature_has_changed = Bu uygulamanın dijital imzası, siz izin verdikten sonr
 site = Web sitesi
 site_can_save_by_itself = Bir web sitesi, Fonso tıkladığında veya yazdığında değişiklikleri kaydedebilir. Buradaki sınırlar Fonsonun yaptıkları için geçerlidir, web sitesinin buna nasıl karşılık verdiği için değil.
 site_with_subdomains_in_browser = { $browser ->
-    [own] { $site } ve alt alan adları, Fonso’nun kendi tarayıcısında.
+    [own] { $site } ve alt alan adları, Fonsonun kendi tarayıcısında.
    *[yours] { $site } ve alt alan adları, sizin Chrome tarayıcınızda.
  }
 site_without_subdomains_in_browser = { $browser ->
-    [own] { $site } (alt alan adları hariç), Fonso’nun kendi tarayıcısında.
+    [own] { $site } (alt alan adları hariç), Fonsonun kendi tarayıcısında.
    *[yours] { $site } (alt alan adları hariç), sizin Chrome tarayıcınızda.
  }
 sites_are = Alt alan adları hariç web siteleri: { $sites }

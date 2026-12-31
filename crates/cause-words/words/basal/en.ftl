@@ -132,7 +132,21 @@ restore_package_unconfirmed = The restored computer couldn’t confirm that it h
 restore_permission_needed = This automation needs permission on the restored computer.
 restore_reminder_missed = This reminder is on the list to check. It won’t run again.
 restore_time_ended = The end date of this automation has passed.
-restore_undo_pending = An earlier Undo must finish before another restore can start.
+restore_undo_pending = Undo isn’t finished.
+    .help = Undo the same restore again.
+# Automations waits for the word that this Fonso’s home is this computer. “Lives” means that its data and its chats are kept here. Resume isn’t offered.
+restore_home_unconfirmed = { -automations } can’t confirm that this Fonso lives on this computer, so this automation stays off.
+# The person can turn it on: “Resume” stands beside this sentence.
+restore_kind_stays_off = Automations of this kind stay off after a restore onto another computer.
+    .help = Resume it if it should run here.
+# The approval that the other computer had doesn’t count here. A new one is asked on this computer.
+restore_package_approval_required = This version of the package needs a new approval on this computer before you can resume the automation.
+# The list of restored automations is still being made. It’s ready within a minute.
+restore_review_not_ready = The review isn’t ready yet.
+    .help = Try again in a moment.
+# The Fonso went to another computer, ran there, and that computer is gone. “Resume” stands beside this sentence.
+returned_without_data = This Fonso was on another computer and came back without the newer data. This automation may already have run there.
+    .help = Resume it if it should run here.
 restore_stage_failed = The copy from the backup couldn’t be prepared. Nothing that was there before has changed.
     .help = Check that the disk works and has free space, then try again.
 restore_swap_failed = { -automations } couldn’t finish moving the restored data.
@@ -168,3 +182,5 @@ worker_start_failed = { -automations } couldn’t start the program that runs yo
 automation_skipped_by_undo = This automation came due while the restored data was in use. It may already have run, so it wasn’t run again.
 # The same for a reminder.
 reminder_skipped_by_undo = This reminder came due while the restored data was in use. It may already have been sent, so it wasn’t sent again.
+# Nobody knows whether the other computer sent it before it was replaced. A reminder that comes twice is worse than one that is on the list.
+reminder_missed_by_restore = This reminder came due before the restored automations could start. It may already have been sent, so it wasn’t sent again.

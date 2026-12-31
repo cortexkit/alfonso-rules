@@ -608,6 +608,10 @@ pkg_wrong_newer = Un élément est plus récent que cette version d’Alfonso.
 pkg_wrong_unreadable = Une partie du récapitulatif est illisible.
 
 pkg_yes_approve = { $check_by ->
+    [icon] { $computer ->
+        [unnamed] Approuver pour l’ordinateur
+       *[other] Approuver pour { $computer }
+    }
     [then_verify] { $computer ->
         [unnamed] Approuver pour l’ordinateur, puis confirmer que c’est vous
        *[other] Approuver pour { $computer }, puis confirmer que c’est vous
@@ -619,11 +623,13 @@ pkg_yes_approve = { $check_by ->
 }
 
 pkg_yes_install = { $check_by ->
+    [icon] Installer
     [then_verify] Installer, puis confirmer que c’est vous
    *[other] Installer avec { WORDS($check_by, -check-method) }
 }
 
 pkg_yes_update = { $check_by ->
+    [icon] Mettre à jour
     [then_verify] Mettre à jour, puis confirmer que c’est vous
    *[other] Mettre à jour avec { WORDS($check_by, -check-method) }
 }

@@ -364,7 +364,7 @@ undo_history_exists
     all: Geri alma geçmişinin kopyalanacağı sohbetin zaten kendi geçmişi var.
 
 undo_history_of_another_fonso
-    all: Geri alma geçmişi bir Fonso’dan başka bir Fonso’ya kopyalanamaz.
+    all: Geri alma geçmişi bir Fonsodan başka bir Fonsoya kopyalanamaz.
 
 undo_history_unconfirmed
     all: Temel Ajan Araçları geri alma geçmişinin kopyalandığını doğrulayamadı.
@@ -476,7 +476,7 @@ local_secret_sudo_title (title)
     all: model.json bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
 
 local_secret_undoable (label)
-    all: Fonso’ya göre bu işlem geri alınabilir mi?
+    all: Fonsoya göre bu işlem geri alınabilir mi?
 
 local_secret_undoable_no (value)
     all: Hayır

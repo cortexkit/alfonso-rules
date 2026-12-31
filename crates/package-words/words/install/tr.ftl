@@ -598,9 +598,13 @@ pkg_wrong_newer = Buradaki bir şey Alfonso’nun bu sürümünden daha yeni.
 pkg_wrong_unreadable = İncelemenin bir bölümü okunamıyor.
 
 pkg_yes_approve = { $check_by ->
+    [icon] { $computer ->
+        [unnamed] Bilgisayar için onayla
+       *[other] { $computer } için onayla
+    }
     [then_verify] { $computer ->
-        [unnamed] Bilgisayar için onayla, sonra siz olduğunuzu doğrulayın
-       *[other] { $computer } için onayla, sonra siz olduğunuzu doğrulayın
+        [unnamed] Bilgisayar için kimlik doğrulamasıyla onayla
+       *[other] { $computer } için kimlik doğrulamasıyla onayla
     }
    *[other] { $computer ->
         [unnamed] Bilgisayar için { WORDS($check_by, -check-method) } onayla
@@ -609,12 +613,14 @@ pkg_yes_approve = { $check_by ->
 }
 
 pkg_yes_install = { $check_by ->
-    [then_verify] Yükle, sonra siz olduğunuzu doğrulayın
+    [icon] Yükle
+    [then_verify] Kimlik doğrulamasıyla yükle
    *[other] { WORDS($check_by, -check-method-first) } yükle
 }
 
 pkg_yes_update = { $check_by ->
-    [then_verify] Güncelle, sonra siz olduğunuzu doğrulayın
+    [icon] Güncelle
+    [then_verify] Kimlik doğrulamasıyla güncelle
    *[other] { WORDS($check_by, -check-method-first) } güncelle
 }
 

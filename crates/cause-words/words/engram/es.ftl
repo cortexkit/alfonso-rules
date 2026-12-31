@@ -347,6 +347,12 @@ quota_above_account_limit = { $maximum ->
 
 quota_below_used = El nuevo límite de almacenamiento es inferior al espacio que ya está en uso.
 
+recovery_lock_wrong = La entrada de tu clave de recuperación en la copia de seguridad en la nube no es tuya. Es posible que alguien controle uno de tus equipos.
+    .help = Revisa los equipos de tu copia de seguridad y quita los que no conozcas.
+
+recovery_key_none = Este equipo no tiene clave de recuperación. Si pierdes el equipo, no podrás recuperar sus sesiones ni sus claves guardadas de la copia de seguridad.
+    .help = Obtén tu clave de recuperación de otro equipo o introdúcela aquí.
+
 recovery_key_wrong = La clave de recuperación no ha abierto esta copia de seguridad.
     .help = Comprueba que la clave corresponda a esta copia de seguridad.
 

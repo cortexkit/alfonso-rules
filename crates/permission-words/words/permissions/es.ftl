@@ -452,6 +452,7 @@ perm_sheet_older = Si allí hay un permiso anterior para esto, { $fonso } puede 
 perm_sheet_older_unknown = Si allí hay un permiso anterior para esto, volverá a aplicarse allí sin que se te pregunte.
 
 perm_sheet_again_yes = { $check_by ->
+    [icon] Volver a permitir
     [then_verify] Volver a permitir y luego verificar que eres tú
    *[other] Volver a permitir con { WORDS($check_by, -check-method) }
 }
@@ -463,6 +464,7 @@ perm_sheet_confirm_title = { $count ->
 }
 
 perm_sheet_confirm_yes = { $check_by ->
+    [icon] Confirmar
     [then_verify] Confirmar y luego verificar que eres tú
    *[other] Confirmar con { WORDS($check_by, -check-method) }
 }

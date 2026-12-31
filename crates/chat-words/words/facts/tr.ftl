@@ -334,12 +334,16 @@ spend_voice_limit = Kayıt metne dönüştürülemedi: bir harcama sınırına u
 spend_voice_card = Kayıt metne dönüştürülemedi: bir harcama sınırına ulaşıldı. Kartı onaylayın, sonra yeniden deneyin.
 spend_voice_offline = Kayıt metne dönüştürülemedi: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
 spend_voice_unknown = Kayıt metne dönüştürülemedi: bir harcama sınırı şimdilik buna izin vermiyor.
+spend_voice_declined = Metne dönüştürme ücretini onaylamadığınız için kayıt metne dönüştürülmedi.
 spend_voice_key = Kayıt metne dönüştürülemedi: bunun ücretini karşılayacak anahtar harcama sınırına ulaştı.
 spend_dictation_limit = Dikte durdu: bir harcama sınırına ulaşıldı.
 spend_dictation_offline = Dikte durdu: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
 spend_dictation_unknown = Dikte durdu: bir harcama sınırı şimdilik buna izin vermiyor.
+spend_dictation_declined = Dikte için harcama yapılmasına izin vermediğinizden dikte durdu.
 spend_send_changed = Harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için mesajı yeniden gönderin.
+spend_send_declined = Bu mesajı göndermek için harcama yapılmasına izin vermediğinizden mesaj gönderilmedi.
 spend_run_changed = Yanıt gelmedi: harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için yeni bir mesaj gönderin.
+spend_run_declined = Sonraki adım için harcama yapılmasına izin vermediğinizden yanıt burada durdu.
 account_limit = { $window ->
     [five_hour] Yanıt gelmedi: Fonsonun kullandığı hesap 5 saatlik sınırına ulaştı.
     [seven_day] Yanıt gelmedi: Fonsonun kullandığı hesap haftalık sınırına ulaştı.

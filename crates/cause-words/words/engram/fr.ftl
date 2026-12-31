@@ -347,6 +347,12 @@ quota_above_account_limit = { $maximum ->
 
 quota_below_used = La nouvelle limite de stockage est inférieure à l’espace déjà utilisé.
 
+recovery_lock_wrong = L’entrée de votre clé de récupération dans la sauvegarde dans le cloud n’est pas la vôtre. Quelqu’un contrôle peut-être l’un de vos ordinateurs.
+    .help = Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
+
+recovery_key_none = Cet ordinateur n’a pas de clé de récupération. S’il est perdu, ses sessions et ses clés enregistrées ne pourront pas être récupérées depuis la sauvegarde.
+    .help = Récupérez votre clé de récupération depuis un autre ordinateur ou saisissez-la ici.
+
 recovery_key_wrong = La clé de récupération n’a pas ouvert cette sauvegarde.
     .help = Vérifiez que la clé correspond à cette sauvegarde.
 

@@ -1,7 +1,10 @@
 use card_words::filed;
 use sentences::Language;
 
-use crate::support::*;
+use crate::{
+    links::{ACCESS, EXTRAS, github_list},
+    support::*,
+};
 
 fn aft() -> Vec<Value> {
     let response: Value =
@@ -175,4 +178,72 @@ fn an_address_only_inside_permission_words_keeps_the_whole_row_off_disk() {
     let mut restarted = paired(1);
     assert!(restarted.restore(&key(0), &kept));
     assert!(all_rows(&restarted).is_empty());
+}
+
+const GERMAN_ACCESS: &str = "Lesen, Ändern, Senden, Testläufe abbrechen und wiederholen";
+const GERMAN_EXTRAS: [&str; 3] = [
+    "Schädliche Kommentare von Personen ohne Berechtigungen im Repository löschen",
+    "Labels an Issues anderer Personen hinzufügen und entfernen",
+    "Testläufe starten und Versionen veröffentlichen",
+];
+
+#[test]
+fn the_vaults_names_of_actions_are_read_in_the_persons_language() {
+    let mut all = paired(1);
+    hears(&mut all, 0, &github_list("before-main"), NOW);
+    // In English the row itself says it.
+    let english = all_rows(&all);
+    assert!(english.iter().all(|row| row.read.is_none()));
+
+    all.set_language(Language::German);
+    let german = all_rows(&all);
+    let scopes: Vec<_> = german.iter().map(scope).collect();
+    assert_eq!(scopes[0], GERMAN_ACCESS);
+    assert_eq!(scopes[1..], GERMAN_EXTRAS);
+    for (before, after) in english.iter().zip(&german) {
+        assert_eq!(before.key, after.key);
+        assert_eq!(before.sentence, after.sentence);
+    }
+    assert!(!all.search("abbrechen wiederholen", NOW).is_empty());
+
+    // The question before a revoke speaks about the same rows.
+    for ask in all.press(&german[0].key) {
+        let _ = all.heard(ask.id, Came::Answer(&github_list("before-main")), NOW);
+    }
+    let asked = question(&all);
+    assert_eq!(asked.sentence.as_ref().unwrap().as_str(), ACCESS);
+    assert!(asked.names_actions);
+    let ends: Vec<_> = (asked.also_ends.iter())
+        .map(|end| (end.row.words.as_str(), end.row.names_actions))
+        .collect();
+    assert_eq!(ends, EXTRAS.map(|words| (words, true)));
+}
+
+/// Half a translation would say that nothing else is allowed.
+#[test]
+fn one_unknown_name_keeps_the_whole_row_in_english() {
+    let row = |names: &str| {
+        with(
+            row("bot"),
+            json!({"scope": "fleet-grant", "scope_label": names}),
+        )
+    };
+    let read = |module_id: &str, row: Value| {
+        let mut all = paired(1);
+        let row = with(row, json!({"module": module_id}));
+        hears(
+            &mut all,
+            0,
+            &answer("v1", &[module(module_id, &[row])]),
+            NOW,
+        );
+        all.set_language(Language::German);
+        only(&all).read
+    };
+    assert!(read("claustrum", row("Read, Send")).is_some());
+    assert_eq!(read("claustrum", row("Read, Merge everything, Send")), None);
+    // Another service, or another kind of row of the vault, can mean something else by the same word.
+    assert_eq!(read("plexus", row("Read, Send")), None);
+    let other = with(row("Read, Send"), json!({"scope": "api_key"}));
+    assert_eq!(read("claustrum", other), None);
 }

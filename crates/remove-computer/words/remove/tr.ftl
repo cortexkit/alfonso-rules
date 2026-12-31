@@ -72,12 +72,12 @@ left_from = { $count ->
 
 kind_api_key = API anahtarı
 kind_sign_in = Oturum
-kind_fonso_key = Fonso’lar için API anahtarı
+kind_fonso_key = Fonsolar için API anahtarı
 kind_login = Web sitesi giriş bilgisi
 kind_password_on = { $name } bilgisayarındaki parola
 kind_password = Bir bilgisayardaki parola
 
 offer = Kaybettiniz mi, sattınız mı ya da başkasına mı verdiniz? O zaman hesabınızdan da kaldırın. Böylece diğer cihazlarınızla bağlantısı kesilir.
-offer_button = Hesabınızdan kaldır…
+offer_button = Hesaptan kaldır…
 offer_unpaired = Bu bilgisayar artık sizde değil mi?
-offer_unpaired_link = Hesabınızdan kaldır…
+offer_unpaired_link = Hesaptan kaldır…

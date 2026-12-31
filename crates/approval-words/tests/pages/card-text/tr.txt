@@ -1548,7 +1548,7 @@ Komut: /usr/bin/sudo -S -k -- id
 Klasör: /work/project
 Fonso şöyle açıklıyor: Inspect the fake deployment
 Fonso ne olmasını bekliyor?: The fake change succeeds
-Fonso’ya göre bu işlem geri alınabilir mi?: Fonso bilmiyor
+Fonsoya göre bu işlem geri alınabilir mi?: Fonso bilmiyor
 Field: fake-computer bilgisayarındaki alice kullanıcısının parolası
 In the field: Buraya yazın
 Sealed: Yazdıklarınız bu telefonda şifrelenir. Onları yalnızca studio bilgisayarındaki Agent Foundational Toolkit açabilir.

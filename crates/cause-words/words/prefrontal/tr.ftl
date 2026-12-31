@@ -372,18 +372,18 @@ model_not_offered = { $computer ->
     }
     .help = Başka bir model seçin.
 move_part_missing = { $problem ->
-        [switched_off] { $module }, Fonso’nun taşınacağı bilgisayarda kapalı ve Fonso’nun ona ihtiyacı var.
-        [too_old] { $module }, Fonso’nun taşınacağı bilgisayarda çok eski ve Fonso’nun ona ihtiyacı var.
-        [not_running] { $module }, Fonso’nun taşınacağı bilgisayarda çalışmıyor ve Fonso’nun ona ihtiyacı var.
-        [not_installed] { $module }, Fonso’nun taşınacağı bilgisayarda yüklü değil ve Fonso’nun ona ihtiyacı var.
-       *[other] { $module }, Fonso’nun taşınacağı bilgisayarda kullanılamıyor ve Fonso’nun ona ihtiyacı var.
+        [switched_off] { $module }, Fonsonun taşınacağı bilgisayarda kapalı ve Fonsonun ona ihtiyacı var.
+        [too_old] { $module }, Fonsonun taşınacağı bilgisayarda çok eski ve Fonsonun ona ihtiyacı var.
+        [not_running] { $module }, Fonsonun taşınacağı bilgisayarda çalışmıyor ve Fonsonun ona ihtiyacı var.
+        [not_installed] { $module }, Fonsonun taşınacağı bilgisayarda yüklü değil ve Fonsonun ona ihtiyacı var.
+       *[other] { $module }, Fonsonun taşınacağı bilgisayarda kullanılamıyor ve Fonsonun ona ihtiyacı var.
     }
     .help = { $problem ->
-        [switched_off] Orada açın, sonra Fonso’yu yeniden taşıyın.
-        [too_old] Orada güncelleyin, sonra Fonso’yu yeniden taşıyın.
-        [not_running] Orada başlatın, sonra Fonso’yu yeniden taşıyın.
-        [not_installed] Orada yükleyin, sonra Fonso’yu yeniden taşıyın.
-       *[other] Orada kontrol edin, sonra Fonso’yu yeniden taşıyın.
+        [switched_off] Orada açın, sonra Fonsoyu yeniden taşıyın.
+        [too_old] Orada güncelleyin, sonra Fonsoyu yeniden taşıyın.
+        [not_running] Orada başlatın, sonra Fonsoyu yeniden taşıyın.
+        [not_installed] Orada yükleyin, sonra Fonsoyu yeniden taşıyın.
+       *[other] Orada kontrol edin, sonra Fonsoyu yeniden taşıyın.
     }
 needed_by_persona = Bu Fonso için seçilen personanın buna ihtiyacı var, bu yüzden açık kalıyor.
 no_account_usable = Bu görevin modelleri için kullanılabilecek bir hesap yok.
@@ -629,8 +629,8 @@ fonso_not_made_here = { $fonsos ->
             }
     }
     .help = { $fonsos ->
-        [missing] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
-        [one] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        [missing] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
+        [one] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
        *[other] Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoları başka bir bilgisayara taşıyın.
     }
 review_gone = Bu inceleme artık yok.

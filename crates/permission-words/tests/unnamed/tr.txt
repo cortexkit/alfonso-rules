@@ -809,13 +809,13 @@ Allow mail to a domain again
   Bu bilgisayarlarda yeniden izin ver
   Yalnızca a12 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
-  a12 (adsız) bilgisayarında yeniden izin ver
+  a12 (adsız) için yeniden izin ver
   Yalnızca b34 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
-  b34 (adsız) bilgisayarında yeniden izin ver
+  b34 (adsız) için yeniden izin ver
   Yalnızca o bilgisayar üzerinde
   a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
-  O bilgisayarda yeniden izin ver
+  O bilgisayar için yeniden izin ver
 
 Revoke a rule for any recipient
   Bu izin geri alınsın mı?
@@ -863,13 +863,13 @@ Allow replies again
   Bu bilgisayarlarda yeniden izin ver
   Yalnızca a12 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
-  a12 (adsız) bilgisayarında yeniden izin ver
+  a12 (adsız) için yeniden izin ver
   Yalnızca b34 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
-  b34 (adsız) bilgisayarında yeniden izin ver
+  b34 (adsız) için yeniden izin ver
   Yalnızca o bilgisayar üzerinde
   a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
-  O bilgisayarda yeniden izin ver
+  O bilgisayar için yeniden izin ver
 
 What the question can't read about an email rule
   Buna yeniden izin verilsin mi?
@@ -889,13 +889,13 @@ What the question can't read about an email rule
   Bu bilgisayarlarda yeniden izin ver
   Yalnızca a12 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
-  a12 (adsız) bilgisayarında yeniden izin ver
+  a12 (adsız) için yeniden izin ver
   Yalnızca b34 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
-  b34 (adsız) bilgisayarında yeniden izin ver
+  b34 (adsız) için yeniden izin ver
   Yalnızca o bilgisayar üzerinde
   a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
-  O bilgisayarda yeniden izin ver
+  O bilgisayar için yeniden izin ver
 
 Everyone who has this permission can be reached
   Bu izin geri alınsın mı?
@@ -935,13 +935,13 @@ Everyone holding this refusal can be reached
   Tüm bilgisayarlarda yeniden izin ver
   Yalnızca a12 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: b34 (adsız) ve bir bilgisayar.
-  a12 (adsız) bilgisayarında yeniden izin ver
+  a12 (adsız) için yeniden izin ver
   Yalnızca b34 (adsız) üzerinde
   Orada hâlâ izin verilmiyor: a12 (adsız) ve bir bilgisayar.
-  b34 (adsız) bilgisayarında yeniden izin ver
+  b34 (adsız) için yeniden izin ver
   Yalnızca o bilgisayar üzerinde
   a12 (adsız) ve b34 (adsız) üzerinde hâlâ izin verilmiyor.
-  O bilgisayarda yeniden izin ver
+  O bilgisayar için yeniden izin ver
 
 Reading the question
   İzinler okunuyor…
@@ -1005,7 +1005,7 @@ Confirm several permissions on a phone
   Bu yasak henüz kaldırılamıyor. Yasağı koyan cihazın saati yanlış.
   [As written] Sending email to the press list
   Alfonso uygulamasının bu sürümü bunu onaylayamıyor. Bir bilgisayarda onaylayın.
-  Parmak izinizle onayla
+  Parmak iziyle onayla
   Onaylamak için aşağı kaydırın
 
 Allow again on some computers
@@ -1019,7 +1019,7 @@ Allow again on some computers
   Bu yasak şu bilgisayarlarda kalkar: başka bir bilgisayar, başka bir bilgisayar · fed7 ve başka bir bilgisayar · fed7.
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again while another computer does not answer
@@ -1034,7 +1034,7 @@ Allow again while another computer does not answer
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   b34 (adsız) bilgisayarı yanıt vermiyor
   Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again for an unnamed Fonso while another computer does not answer
@@ -1049,7 +1049,7 @@ Allow again for an unnamed Fonso while another computer does not answer
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   b34 (adsız) bilgisayarı yanıt vermiyor
   Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again while another computer is still starting
@@ -1064,7 +1064,7 @@ Allow again while another computer is still starting
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   b34 (adsız) hâlâ başlatılıyor, bu yüzden bazı izinleri burada eksik olabilir.
   Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Allow again while another computer is still starting, for long
@@ -1079,7 +1079,32 @@ Allow again while another computer is still starting, for long
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   b34 (adsız) henüz her şeyi başlatmadı, bu yüzden bazı izinleri burada eksik olabilir.
   Orada bunun için daha eski bir izin varsa size sorulmadan yeniden geçerli olur.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
+  Yeniden izin vermek için sona kadar kaydırın
+
+Signed change · Confirm · Icon
+  Bu izin onaylansın mı?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
+  Onayla
+  Onaylamak için aşağı kaydırın
+
+Signed change · AllowAgain · Icon
+  Bir Fonso yeniden sorabilsin mi?
+  Kimin için: bir Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Tüm bilgisayarlarda
+  Şu zamana kadar: <at 1800000010000>
+  Bunlar birbirine bağlı, yalnızca hepsine birlikte yeniden izin verilebilir.
+  Bu yasak tüm bilgisayarlarınızda kalkar.
+  Bu kimin içinse, bir dahaki sefere size soracak.
+  Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
+  Yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · FaceId
@@ -1165,7 +1190,7 @@ Signed change · Confirm · Password
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Parolanızla onayla
+  Parolayla onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · Password
@@ -1179,7 +1204,7 @@ Signed change · AllowAgain · Password
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Parolanızla yeniden izin ver
+  Parolayla yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · ScreenLock
@@ -1190,7 +1215,7 @@ Signed change · Confirm · ScreenLock
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Ekran kilidinizle onayla
+  Ekran kilidiyle onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · ScreenLock
@@ -1204,7 +1229,7 @@ Signed change · AllowAgain · ScreenLock
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Ekran kilidinizle yeniden izin ver
+  Ekran kilidiyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · Face
@@ -1215,7 +1240,7 @@ Signed change · Confirm · Face
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Yüzünüzle onayla
+  Yüz tanımayla onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · Face
@@ -1229,7 +1254,7 @@ Signed change · AllowAgain · Face
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Yüzünüzle yeniden izin ver
+  Yüz tanımayla yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · Fingerprint
@@ -1240,7 +1265,7 @@ Signed change · Confirm · Fingerprint
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Parmak izinizle onayla
+  Parmak iziyle onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · Fingerprint
@@ -1254,7 +1279,7 @@ Signed change · AllowAgain · Fingerprint
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Signed change · Confirm · ThenVerify
@@ -1265,7 +1290,7 @@ Signed change · Confirm · ThenVerify
   Tüm bilgisayarlarda
   Şu zamana kadar: <at 1800000010000>
   Bunlar birbirine bağlı, yalnızca hepsi birlikte onaylanabilir.
-  Onayla ve ardından kimliği doğrula
+  Kimlik doğrulamasıyla onayla
   Onaylamak için aşağı kaydırın
 
 Signed change · AllowAgain · ThenVerify
@@ -1279,7 +1304,7 @@ Signed change · AllowAgain · ThenVerify
   Bu yasak tüm bilgisayarlarınızda kalkar.
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
-  Yeniden izin ver ve ardından kimliği doğrula
+  Kimlik doğrulamasıyla yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Checking the person
@@ -1307,7 +1332,7 @@ Identity not verified
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Hiçbir şey değiştirilmedi. Siz olduğunuzu doğrulama işlemi tamamlanmadı.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Could not sign
@@ -1322,7 +1347,7 @@ Could not sign
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu telefon imzalayamadığı için hiçbir şey değişmedi. Tekrar deneyin.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Clock needs attention
@@ -1337,7 +1362,7 @@ Clock needs attention
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu telefonun tarih ve saatini kontrol edin.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Time to answer has passed
@@ -1352,7 +1377,7 @@ Time to answer has passed
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu isteğin süresi doldu. Fonsonun yeniden istemesi gerekiyor.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Permission expired
@@ -1367,7 +1392,7 @@ Permission expired
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Bu iznin süresi doldu.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Time to deliver passed
@@ -1382,7 +1407,7 @@ Time to deliver passed
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   Onayın bilgisayara ulaşması için tanınan süre geçti.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 Nothing was answered
@@ -1397,7 +1422,7 @@ Nothing was answered
   Bu kimin içinse, bir dahaki sefere size soracak.
   Başka bir izin vermeme kararı engellemiyorsa daha önce izin verdikleriniz yeniden geçerli olur.
   İstek cevaplanmadı. Yeniden deneyin.
-  Parmak izinizle yeniden izin ver
+  Parmak iziyle yeniden izin ver
   Yeniden izin vermek için sona kadar kaydırın
 
 This device isn't accepted

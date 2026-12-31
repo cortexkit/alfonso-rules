@@ -26,6 +26,8 @@ pub use answer::Unexpected;
 pub use pool_reset::proved_reset;
 mod retry;
 pub use retry::allows_listed_retry;
+mod spending;
+pub use spending::{COST_DECLINED, SPEND_LIMIT_REACHED, cost_was_declined};
 pub use vault::{
     ACCESS_APPROVE, RefusalClass, RequestResult, SECRET_APPROVE, VaultRefusal, VaultReply,
     read_access_approval, read_secret_approval, read_vault_reply, vault_sentence,

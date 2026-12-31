@@ -38,8 +38,9 @@
 }
 
 # Value after “with” on buttons such as “Allow all 3 with Face ID”. $word: the identity check expected after the tap.
-# The then_verify choice has a full separate button form (“… then verify it’s you”); its term is only a fallback.
+# The icon and then_verify choices have full separate button forms (“… then verify it’s you”); their terms are only a fallback.
 -check-method = { $word ->
+    [icon] the system check
     [fingerprint] your fingerprint
     [face] your face
     [screen_lock] your screen lock

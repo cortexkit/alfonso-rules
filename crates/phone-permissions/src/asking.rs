@@ -117,6 +117,8 @@ pub struct Question {
     pub subject: TheirWords,
     /// The computer's own sentence about it.
     pub sentence: Option<TheirWords>,
+    /// As in [`OtherRow::names_actions`], for the [`sentence`](Self::sentence).
+    pub names_actions: bool,
     /// For a rule about mail, whom it's about.
     pub mail: Option<Mail>,
     /// What the module says about the time afterwards, to be shown word for word.
@@ -899,6 +901,7 @@ impl Permissions {
             held_by: held_by.clone(),
             subject: subject.clone(),
             sentence: sentence.clone(),
+            names_actions: group.first().names_actions,
             mail: self.mail(group, ids),
             removal_note: removal_note.clone(),
             asks_again: held.is_a_fonso() && self.counts(group) && counts_again.is_empty(),

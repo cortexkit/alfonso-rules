@@ -6,7 +6,7 @@ Card question: Juniper şunu değiştirmek istiyor: plan.md
 Klasör: ~/Work/orchard/plans
 Without an answer: Cevaplamazsanız: “İzin verme”
 Option: Bir kez izin ver
-Folder choice: Şu klasörde değiştirmeye her zaman izin ver
+Folder choice: Şu klasördeki değişikliklere her zaman izin ver
 Path part: ~ (/home/ada)
 Offered folder: Work (/home/ada/Work)
 Chosen folder: orchard (/home/ada/Work/orchard)
@@ -23,7 +23,7 @@ Card question: Juniper şunu değiştirmek istiyor: plan.md
 Klasör: ~/Work/orchard/plans
 Without an answer: Cevaplamazsanız: “İzin verme”
 Option: Bir kez izin ver
-Folder choice: Şu klasörde değiştirmeye her zaman izin ver
+Folder choice: Şu klasördeki değişikliklere her zaman izin ver
 Path part: ~ (/home/ada)
 Offered folder: Work (/home/ada/Work)
 Offered folder: orchard (/home/ada/Work/orchard)
@@ -40,7 +40,7 @@ Card question: Juniper şunu değiştirmek istiyor: plan.md
 Klasör: ~/Work/orchard/plans
 Without an answer: Cevaplamazsanız: “İzin verme”
 Option: Bir kez izin ver
-Folder choice: Şu klasörde değiştirmeye her zaman izin ver
+Folder choice: Şu klasördeki değişikliklere her zaman izin ver
 Path part: ~ (/home/ada)
 Chosen folder: Work (/home/ada/Work)
 Offered folder: orchard (/home/ada/Work/orchard)

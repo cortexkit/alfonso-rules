@@ -61,7 +61,8 @@ history_delete_what = { $computer ->
 }
 
 history_delete_yes = { $check_by ->
-    [then_verify] Sil ve ardından kimliği doğrula
+    [icon] Sil
+    [then_verify] Kimlik doğrulamasıyla sil
    *[other] { WORDS($check_by, -check-method-first) } sil
 }
 
@@ -96,8 +97,8 @@ history_for_worker_on = { $fonso ->
        *[other] { $computer } bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
     }
    *[other] { $computer ->
-        [unnamed] O bilgisayarda, { $fonso } adlı Fonso’nun yardımcı ajanlarından biri için
-       *[other] { $computer } bilgisayarında, { $fonso } adlı Fonso’nun yardımcı ajanlarından biri için
+        [unnamed] O bilgisayarda, { $fonso } adlı Fonsonun yardımcı ajanlarından biri için
+       *[other] { $computer } bilgisayarında, { $fonso } adlı Fonsonun yardımcı ajanlarından biri için
     }
 }
 
@@ -259,8 +260,8 @@ history_worker_asked_on = { $fonso ->
        *[other] Bir Fonsonun yardımcı ajanlarından biri { $computer } bilgisayarında sordu
     }
    *[other] { $computer ->
-        [unnamed] { $fonso } adlı Fonso’nun yardımcı ajanlarından biri o bilgisayarda sordu
-       *[other] { $fonso } adlı Fonso’nun yardımcı ajanlarından biri { $computer } bilgisayarında sordu
+        [unnamed] { $fonso } adlı Fonsonun yardımcı ajanlarından biri o bilgisayarda sordu
+       *[other] { $fonso } adlı Fonsonun yardımcı ajanlarından biri { $computer } bilgisayarında sordu
     }
 }
 

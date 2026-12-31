@@ -283,7 +283,7 @@ fn module(module: &str, language: Language) -> String {
         );
         assert_eq!(
             list.causes.iter().filter(|cause| !cause.retired).count(),
-            88
+            90
         );
     }
     let mut page = String::new();

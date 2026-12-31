@@ -16,6 +16,7 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/approval-words/words/standing` | What a phone says before the person answers, when a computer doesn't count its approvals yet or not at all |
 | `crates/approval-words/words/terms` | The words that the approval page shares across those folders, such as “Unnamed service” and the different ways of saying “this device” |
 | `crates/card-words/words/folders` | The app’s own words on a card about a file, where the person chooses for which folder a lasting yes counts |
+| `crates/card-words/words/actions` | The names of what a Fonso may do on GitHub or with a saved secret, as they stand on a card that a person signs. The Credential Vault publishes the English, and it's part of what is signed, so it never changes here |
 | `crates/package-words/words/catalog`, `install` and `project` | The Catalog and its packages, the review before something is installed or updated, and the page of a project |
 | `crates/chat-words/words/steps` | The titles of steps, what they say while running, and what they count as in a folded stretch |
 | `crates/chat-words/words/served` | The phrases for known summaries sent by other parts of CortexKit; `known.json` matches the four original words the service sends to the right phrase |

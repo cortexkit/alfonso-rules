@@ -3,7 +3,8 @@
 //! [`read`] takes a card, [`read_notice`] a notice, [`read_row`] a row on the page of the permissions and [`read_beside`] a single text such as
 //! a question, by the same rules. Where one gives `None`, show the English as it came, with its own screen reader language. This crate neither checks nor answers an approval. A button's effect is still decided by the card.
 //!
-//! [`folders`] is for a card on which the person can choose for which folder a lasting yes counts.
+//! [`folders`] is for a card on which the person can choose for which folder a lasting yes counts. [`action`] says the name of one action of a signed
+//! permission.
 
 #![cfg_attr(
     not(test),
@@ -18,12 +19,17 @@
     )
 )]
 
+mod actions;
 pub mod filed;
 pub mod folders;
 pub mod said;
 mod shape;
 mod text;
+mod words {
+    include!(concat!(env!("OUT_DIR"), "/words.rs"));
+}
 
+pub use actions::{action, actions_by_label};
 pub use cause_words::Names as ReaderNames;
 use cause_words::PhraseProblem;
 pub use cause_words::{Reader, Where, on_computer, system_question, system_reason};

@@ -13,6 +13,13 @@ impl FillSentence for Sentence {
     }
 }
 
+/// The names of what a signed permission allows, in the person's language. In English the computer's own words say it.
+pub(crate) fn actions(lang: Language, words: &str, names_actions: bool) -> Option<Sentence> {
+    (names_actions && lang != Language::English)
+        .then(|| card_words::actions_by_label(lang, words))
+        .flatten()
+}
+
 /// A name or a list of names on a line of its own.
 pub(crate) fn alone(lang: Language, value: Filling) -> Sentence {
     w::alone(lang, value)

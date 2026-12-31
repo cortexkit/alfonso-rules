@@ -449,6 +449,7 @@ Version · Two at once, one from GitHub, one that came by itself
   Ready to use
 
 Installing · The yes, with each way to check who is there
+  [ Install ]
   [ Install with your fingerprint ]
   [ Install with your face ]
   [ Install with your screen lock ]
@@ -458,6 +459,7 @@ Installing · The yes, with each way to check who is there
   [ Install with your password ]
   [ Install, then verify it’s you ]
   studio · a12f then asks once more, because not all of this comes from CortexKit.
+  [ Update ]
   [ Update with your fingerprint ]
   [ Update with your face ]
   [ Update with your screen lock ]
@@ -467,6 +469,7 @@ Installing · The yes, with each way to check who is there
   [ Update with your password ]
   [ Update, then verify it’s you ]
   studio · a12f then asks once more, because not all of this comes from CortexKit.
+  [ Approve for studio · a12f ]
   [ Approve for studio · a12f with your fingerprint ]
   [ Approve for studio · a12f with your face ]
   [ Approve for studio · a12f with your screen lock ]
@@ -476,6 +479,7 @@ Installing · The yes, with each way to check who is there
   [ Approve for studio · a12f with your password ]
   [ Approve for studio · a12f, then verify it’s you ]
   studio · a12f then asks once more, because not all of this comes from CortexKit.
+  [ Approve for the computer ]
   [ Approve for the computer with your fingerprint ]
   [ Approve for the computer with your face ]
   [ Approve for the computer with your screen lock ]

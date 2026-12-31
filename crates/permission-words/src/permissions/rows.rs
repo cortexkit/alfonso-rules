@@ -477,10 +477,15 @@ fn place_words(
 
 fn stopped(by: &StoppedBy, lang: Language) -> Sentence {
     match by {
-        StoppedBy::Refusal(other) => Filling::quote(lang, other.words.as_str(), None).map_or_else(
-            || w::perm_stopped_by_other(lang),
-            |quote| w::perm_stopped_by(lang, quote),
-        ),
+        StoppedBy::Refusal(other) => {
+            let words = other.words.as_str();
+            let said = names::actions(lang, words, other.names_actions)
+                .map_or_else(|| words.to_owned(), |said| sentences::text(&said));
+            Filling::quote(lang, &said, None).map_or_else(
+                || w::perm_stopped_by_other(lang),
+                |quote| w::perm_stopped_by(lang, quote),
+            )
+        }
         StoppedBy::Another => w::perm_stopped_by_other(lang),
     }
 }

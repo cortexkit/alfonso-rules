@@ -11,7 +11,7 @@ fn main() -> Result<(), Box<dyn Error>> {
     println!("cargo::rerun-if-changed={}", shared.display());
     let table = build(&Sources {
         terms: vec![shared],
-        folders: ["folders"]
+        folders: ["actions", "folders"]
             .into_iter()
             .map(|name| Folder {
                 path: words.join(name),

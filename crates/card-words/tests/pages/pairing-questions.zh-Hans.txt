@@ -1,88 +1,88 @@
-Pair this computer with "Studio" (key ab12 cd34) and end the pairing with "Studio before"? Only if both computers show the code 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) and end the pairing with "Studio before"? "Studio" is then also paired with your other computer. Only if both computers show the code 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) and end the pairing with "Studio before"? "Studio" is then also paired with your 3 other computers. Only if both computers show the code 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) instead of "Studio before"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. Only if both show 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) instead of "Studio before"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. "Studio" is then also paired with your other computer. Only if both show 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) instead of "Studio before"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. "Studio" is then also paired with your 3 other computers. Only if both show 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) and end the pairing with "Studio before"? It may then add other computers here. They share like one you pair by hand. Only if both show 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在 Workshop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) and end the pairing with "Studio before"? It may then add other computers here. They share like one you pair by hand. "Studio" is then also paired with your other computer. Only if both show 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在 Workshop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer with "Studio" (key ab12 cd34) and end the pairing with "Studio before"? It may then add other computers here. They share like one you pair by hand. "Studio" is then also paired with your 3 other computers. Only if both show 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在 Workshop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer and Alfonso with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can then use it. Only if both computers show the code 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer and Alfonso with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can then use it. "Studio" is then also paired with your other computer. Only if both computers show the code 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer and Alfonso with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can then use it. "Studio" is then also paired with your 3 other computers. Only if both computers show the code 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer and Alfonso with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can then use it and answer its confirmations. Only if both computers show the code 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer and Alfonso with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can then use it and answer its confirmations. "Studio" is then also paired with your other computer. Only if both computers show the code 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair this computer and Alfonso with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can then use it and answer its confirmations. "Studio" is then also paired with your 3 other computers. Only if both computers show the code 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair with "Studio" (key ab12 cd34) instead of "Studio before"? It may add computers sharing like it, and phones and Alfonso to use sign-ins and keys and confirm here. Only if both show 482 913.
-    要把这台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加其他电脑，这些电脑的共享方式与“Studio”相同。“Studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加其他电脑，这些电脑的共享方式与“Studio”相同。“Studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，“Studio”可以添加其他电脑，这些电脑的共享方式与“Studio”相同。“Studio”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 482 913 时确认。
-Pair with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can use it. It may add computers here sharing like it. Only if both show 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在这里添加其他电脑，这些电脑的共享方式与“Studio”相同。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio”相同。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio”相同。请仅在两台电脑都显示代码 482 913 时确认。
-Pair with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can use it. It may add computers here sharing like it. "Studio" is then also paired with your other computer. Only if both show 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在这里添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can use it. It may add computers here sharing like it. "Studio" is then also paired with your 3 other computers. Only if both show 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在这里添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”。“Studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. Only if both show 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在这里添加其他电脑，这些电脑的共享方式与“Studio”相同。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio”相同。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio”相同。请仅在两台电脑都显示代码 482 913 时确认。
-Pair with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. "Studio" is then also paired with your other computer. Only if both show 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在这里添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-Pair with "Studio" (key ab12 cd34) instead of "Studio before"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. "Studio" is then also paired with your 3 other computers. Only if both show 482 913.
-    要把这台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在这里添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把 Workshop 和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
-    要把你的一台电脑和 Alfonso 与“Studio”（密钥 ab12 cd34）配对，并结束与“Studio before”的配对吗？之后，Alfonso 可以使用“Studio”，并回答来自“Studio”的确认请求。“Studio”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio”相同。这样，“Studio”也会与你的另外 3 台电脑配对。请仅在两台电脑都显示代码 482 913 时确认。
+Pair this computer with "Studio with the long name we gave it whe…" (key ab12 cd34) and end the pairing with "Studio with the long name we gave it when…"? Only if both computers show the code 012 345.
+    要把这台电脑与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Studio with the long name we gave it whe…" (key ab12 cd34) and end the pairing with "Studio with the long name we gave it when…"? Only if both computers show the code 012 345.
+    要把这台电脑与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Studio with the long name we gave it whe…" (key ab12 cd34) and end the pairing with "Studio with the long name we gave it when…"? Only if both computers show the code 012 345.
+    要把这台电脑与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Studio with the long name we gave it whe…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave it when…”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Studio with…" (key ab12 cd34) instead of "Studio with …"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. Only if both show 012 345.
+    要把这台电脑与“Studio with…”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with…”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Studio with…”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with…”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Studio with…”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with…”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Studio with …" (key ab12 cd34) instead of "Studio with …"? It may add computers sharing like it, and phones and Alfonso to use sign-ins and keys and confirm here. Only if both show 012 345.
+    要把这台电脑与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以添加其他电脑，这些电脑的共享方式与“Studio with …”相同。“Studio with …”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以添加其他电脑，这些电脑的共享方式与“Studio with …”相同。“Studio with …”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以添加其他电脑，这些电脑的共享方式与“Studio with …”相同。“Studio with …”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Studio with …" (key ab12 cd34) instead of "Studio with …"? It may add computers sharing like it, and phones and Alfonso to use sign-ins and keys and confirm here. Only if both show 012 345.
+    要把这台电脑与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以添加其他电脑，这些电脑的共享方式与“Studio with …”相同。“Studio with …”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以添加其他电脑，这些电脑的共享方式与“Studio with …”相同。“Studio with …”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以添加其他电脑，这些电脑的共享方式与“Studio with …”相同。“Studio with …”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Studio with …" (key ab12 cd34) and end the pairing with "Studio with …"? It may then add other computers here. They share like one you pair by hand. Only if both show 012 345.
+    要把这台电脑与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以在 Workshop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Studio with …”（密钥 ab12 cd34）配对，并结束与“Studio with …”的配对吗？之后，“Studio with …”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer and Alfonso with "Studio with the long name we …" (key ab12 cd34) instead of "Studio with the long name we …"? Alfonso can then use it. Only if both computers show the code 012 345.
+    要把这台电脑和 Alfonso 与“Studio with the long name we …”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we …”的配对吗？之后，Alfonso 可以使用“Studio with the long name we …”。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Studio with the long name we …”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we …”的配对吗？之后，Alfonso 可以使用“Studio with the long name we …”。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Studio with the long name we …”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we …”的配对吗？之后，Alfonso 可以使用“Studio with the long name we …”。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer and Alfonso with "Studio with th…" (key ab12 cd34) instead of "Studio with the…"? Alfonso can then use it and answer its confirmations. Only if both computers show the code 012 345.
+    要把这台电脑和 Alfonso 与“Studio with th…”（密钥 ab12 cd34）配对，并结束与“Studio with the…”的配对吗？之后，Alfonso 可以使用“Studio with th…”，并回答来自“Studio with th…”的确认请求。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Studio with th…”（密钥 ab12 cd34）配对，并结束与“Studio with the…”的配对吗？之后，Alfonso 可以使用“Studio with th…”，并回答来自“Studio with th…”的确认请求。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Studio with th…”（密钥 ab12 cd34）配对，并结束与“Studio with the…”的配对吗？之后，Alfonso 可以使用“Studio with th…”，并回答来自“Studio with th…”的确认请求。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Studio with the long name we gav…" (key ab12 cd34) instead of "Studio with the long name we gave…"? Alfonso can use it. It may add computers here sharing like it. Only if both show 012 345.
+    要把这台电脑和 Alfonso 与“Studio with the long name we gav…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave…”的配对吗？之后，Alfonso 可以使用“Studio with the long name we gav…”。“Studio with the long name we gav…”可以在这里添加其他电脑，这些电脑的共享方式与“Studio with the long name we gav…”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Studio with the long name we gav…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave…”的配对吗？之后，Alfonso 可以使用“Studio with the long name we gav…”。“Studio with the long name we gav…”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio with the long name we gav…”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Studio with the long name we gav…”（密钥 ab12 cd34）配对，并结束与“Studio with the long name we gave…”的配对吗？之后，Alfonso 可以使用“Studio with the long name we gav…”。“Studio with the long name we gav…”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio with the long name we gav…”相同。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Studio with the lo…" (key ab12 cd34) instead of "Studio with the lo…"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. Only if both show 012 345.
+    要把这台电脑和 Alfonso 与“Studio with the lo…”（密钥 ab12 cd34）配对，并结束与“Studio with the lo…”的配对吗？之后，Alfonso 可以使用“Studio with the lo…”，并回答来自“Studio with the lo…”的确认请求。“Studio with the lo…”可以在这里添加其他电脑，这些电脑的共享方式与“Studio with the lo…”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Studio with the lo…”（密钥 ab12 cd34）配对，并结束与“Studio with the lo…”的配对吗？之后，Alfonso 可以使用“Studio with the lo…”，并回答来自“Studio with the lo…”的确认请求。“Studio with the lo…”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Studio with the lo…”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Studio with the lo…”（密钥 ab12 cd34）配对，并结束与“Studio with the lo…”的配对吗？之后，Alfonso 可以使用“Studio with the lo…”，并回答来自“Studio with the lo…”的确认请求。“Studio with the lo…”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Studio with the lo…”相同。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Garden shed" (key ab12 cd34) and end the pairing with "Garden shed"? Only if both computers show the code 012 345.
+    要把这台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Garden shed" (key ab12 cd34) and end the pairing with "Garden shed"? "Garden shed" is then also paired with your other computer. Only if both computers show the code 012 345.
+    要把这台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？这样，“Garden shed”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？这样，“Garden shed”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？这样，“Garden shed”也会与你的另一台电脑配对。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Garden shed" (key ab12 cd34) and end the pairing with "Garden shed"? Only if both computers show the code 012 345.
+    要把这台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Garden shed" (key ab12 cd34) instead of "Garden shed"? It may then add your phones and Alfonso, to use sign-ins and keys and confirm things here. Only if both show 012 345.
+    要把这台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Garden shed" (key ab12 cd34) instead of "Garden shed"? It may add computers sharing like it, and phones and Alfonso to use sign-ins and keys and confirm here. Only if both show 012 345.
+    要把这台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加其他电脑，这些电脑的共享方式与“Garden shed”相同。“Garden shed”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加其他电脑，这些电脑的共享方式与“Garden shed”相同。“Garden shed”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加其他电脑，这些电脑的共享方式与“Garden shed”相同。“Garden shed”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Garden shed" (key ab12 cd34) instead of "Garden shed"? It may add computers sharing like it, and phones and Alfonso to use sign-ins and keys and confirm here. Only if both show 012 345.
+    要把这台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加其他电脑，这些电脑的共享方式与“Garden shed”相同。“Garden shed”还可以添加手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加其他电脑，这些电脑的共享方式与“Garden shed”相同。“Garden shed”还可以添加手机和 Alfonso。手机和 Alfonso 可以在 Workshop 上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以添加其他电脑，这些电脑的共享方式与“Garden shed”相同。“Garden shed”还可以添加手机和 Alfonso。手机和 Alfonso 可以在那台电脑上使用登录凭据和密钥，并进行确认。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer with "Garden shed" (key ab12 cd34) and end the pairing with "Garden shed"? It may then add other computers here. They share like one you pair by hand. Only if both show 012 345.
+    要把这台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以在这里添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以在 Workshop 上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，“Garden shed”可以在那台电脑上添加其他电脑。所添加电脑的共享方式与你手动配对的电脑相同。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer and Alfonso with "Garden shed" (key ab12 cd34) instead of "Garden shed"? Alfonso can then use it. Only if both computers show the code 012 345.
+    要把这台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”。请仅在两台电脑都显示代码 012 345 时确认。
+Pair this computer and Alfonso with "Garden shed" (key ab12 cd34) instead of "Garden shed"? Alfonso can then use it and answer its confirmations. Only if both computers show the code 012 345.
+    要把这台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”，并回答来自“Garden shed”的确认请求。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”，并回答来自“Garden shed”的确认请求。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”，并回答来自“Garden shed”的确认请求。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Garden shed" (key ab12 cd34) instead of "Garden shed"? Alfonso can use it. It may add computers here sharing like it. Only if both show 012 345.
+    要把这台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”。“Garden shed”可以在这里添加其他电脑，这些电脑的共享方式与“Garden shed”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”。“Garden shed”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Garden shed”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”。“Garden shed”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Garden shed”相同。请仅在两台电脑都显示代码 012 345 时确认。
+Pair with "Garden shed" (key ab12 cd34) instead of "Garden shed"? Alfonso can use it and answer its confirmations. It may add computers here sharing like it. Only if both show 012 345.
+    要把这台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”，并回答来自“Garden shed”的确认请求。“Garden shed”可以在这里添加其他电脑，这些电脑的共享方式与“Garden shed”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把 Workshop 和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”，并回答来自“Garden shed”的确认请求。“Garden shed”可以在 Workshop 上添加其他电脑，这些电脑的共享方式与“Garden shed”相同。请仅在两台电脑都显示代码 012 345 时确认。
+    要把你的一台电脑和 Alfonso 与“Garden shed”（密钥 ab12 cd34）配对，并结束与“Garden shed”的配对吗？之后，Alfonso 可以使用“Garden shed”，并回答来自“Garden shed”的确认请求。“Garden shed”可以在那台电脑上添加其他电脑，这些电脑的共享方式与“Garden shed”相同。请仅在两台电脑都显示代码 012 345 时确认。

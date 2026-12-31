@@ -145,11 +145,11 @@ history/history_for_on
   $computer=marked $name=unnamed → a12 (adsız) bilgisayarında, bir Fonso için
 
 history/history_for_worker_on
-  $computer=named $fonso=named → studio bilgisayarında, Cedar adlı Fonso’nun yardımcı ajanlarından biri için
+  $computer=named $fonso=named → studio bilgisayarında, Cedar adlı Fonsonun yardımcı ajanlarından biri için
   $computer=named $fonso=unnamed → studio bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
-  $computer=unnamed $fonso=named → O bilgisayarda, Cedar adlı Fonso’nun yardımcı ajanlarından biri için
+  $computer=unnamed $fonso=named → O bilgisayarda, Cedar adlı Fonsonun yardımcı ajanlarından biri için
   $computer=unnamed $fonso=unnamed → O bilgisayarda, bir Fonsonun yardımcı ajanlarından biri için
-  $computer=marked $fonso=named → a12 (adsız) bilgisayarında, Cedar adlı Fonso’nun yardımcı ajanlarından biri için
+  $computer=marked $fonso=named → a12 (adsız) bilgisayarında, Cedar adlı Fonsonun yardımcı ajanlarından biri için
   $computer=marked $fonso=unnamed → a12 (adsız) bilgisayarında, bir Fonsonun yardımcı ajanlarından biri için
 
 history/history_its_answer
@@ -222,18 +222,18 @@ history/history_worker
   $fonso=unnamed → Bilinmeyen bir Fonsonun yardımcı ajanı
 
 history/history_worker_asked_on
-  $computer=named $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri studio bilgisayarında sordu
+  $computer=named $fonso=named → Cedar adlı Fonsonun yardımcı ajanlarından biri studio bilgisayarında sordu
   $computer=named $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri studio bilgisayarında sordu
-  $computer=unnamed $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri o bilgisayarda sordu
+  $computer=unnamed $fonso=named → Cedar adlı Fonsonun yardımcı ajanlarından biri o bilgisayarda sordu
   $computer=unnamed $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri o bilgisayarda sordu
-  $computer=marked $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri a12 (adsız) bilgisayarında sordu
+  $computer=marked $fonso=named → Cedar adlı Fonsonun yardımcı ajanlarından biri a12 (adsız) bilgisayarında sordu
   $computer=marked $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri a12 (adsız) bilgisayarında sordu
 
 permissions/holder_with_workers
   $name=named → Cedar ve yardımcı ajanları
 
 permissions/one_worker
-  $fonso=named → Cedar adlı Fonso’nun yardımcı ajanlarından biri
+  $fonso=named → Cedar adlı Fonsonun yardımcı ajanlarından biri
   $fonso=unnamed → Bir Fonsonun yardımcı ajanlarından biri
 
 permissions/perm_again_not_reached
@@ -564,9 +564,9 @@ permissions/perm_went_back
   $computer=marked → a12 (adsız) bilgisayarındaki izinler <day of 0> tarihli yedekten geri yüklendi. O zamandan beri geri aldığınız izinlerden bazıları yeniden geçerli olabilir.
 
 permissions/perm_yes_again_on
-  $computer=named → studio bilgisayarında yeniden izin ver
-  $computer=unnamed → O bilgisayarda yeniden izin ver
-  $computer=marked → a12 (adsız) bilgisayarında yeniden izin ver
+  $computer=named → studio için yeniden izin ver
+  $computer=unnamed → O bilgisayar için yeniden izin ver
+  $computer=marked → a12 (adsız) için yeniden izin ver
 
 permissions/perm_yes_on
   $computer=named → studio bilgisayarında geri al

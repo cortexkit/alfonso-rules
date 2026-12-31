@@ -352,6 +352,7 @@ perm_sheet_older = If it has an older permission for this, { $fonso } can use it
 perm_sheet_older_unknown = If it has an older permission for this, that permission counts there again without a question.
 
 perm_sheet_again_yes = { $check_by ->
+    [icon] Allow again
     [then_verify] Allow again, then verify it’s you
    *[other] Allow again with { WORDS($check_by, -check-method) }
 }
@@ -362,6 +363,7 @@ perm_sheet_confirm_title = { $count ->
 }
 
 perm_sheet_confirm_yes = { $check_by ->
+    [icon] Confirm
     [then_verify] Confirm, then verify it’s you
    *[other] Confirm with { WORDS($check_by, -check-method) }
 }

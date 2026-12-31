@@ -627,6 +627,21 @@ settings_programs = Programs that will run
 # Label beside the safety-level value or before-and-after arrow on the settings card.
 settings_safety = Safety level
 
+# Small label above the value that a setting gets if the person approves, or got.
+settings_value_after = After
+
+# Small label above the value of a setting as it was. Its counterpart is “After”; both stand above short values, side by side.
+settings_value_before = Before
+
+# The value of a setting that is a list with nothing in it. It stands alone, below “Before” or “After”.
+settings_value_no_entries = no entries
+
+# The value of a setting that can be on or off, such as “Keep edits inside project”. It stands alone.
+settings_value_off = Off
+
+# The same when it's on.
+settings_value_on = On
+
 # Heading above the effects of a yes and when they occur, not when the request itself expires.
 settings_when = When it takes effect
 

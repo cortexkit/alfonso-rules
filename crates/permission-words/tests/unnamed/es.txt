@@ -1082,6 +1082,31 @@ Allow again while another computer is still starting, for long
   Volver a permitir con tu huella
   Desplázate hasta el final para volver a permitirlo
 
+Signed change · Confirm · Icon
+  ¿Confirmar este permiso?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden confirmar todos a la vez.
+  Confirmar
+  Desplázate hasta el final para confirmar
+
+Signed change · AllowAgain · Icon
+  ¿Dejar que un Fonso vuelva a pedirlo?
+  Para: un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  En todos los equipos
+  Hasta: <at 1800000010000>
+  Estos permisos van juntos y solo se pueden volver a permitir todos a la vez.
+  Este «no» deja de aplicarse en todos tus equipos.
+  La próxima vez, te preguntará quien esté sujeto a esta regla.
+  Lo que permitiste antes vuelve a ser válido, salvo si lo impide otra regla de «No permitir».
+  Volver a permitir
+  Desplázate hasta el final para volver a permitirlo
+
 Signed change · Confirm · FaceId
   ¿Confirmar este permiso?
   Para: un Fonso

@@ -449,6 +449,7 @@ Version · Two at once, one from GitHub, one that came by itself
   Einsatzbereit
 
 Installing · The yes, with each way to check who is there
+  [ Installieren ]
   [ Mit deinem Fingerabdruck installieren ]
   [ Mit deinem Gesicht installieren ]
   [ Mit deiner Bildschirmsperre installieren ]
@@ -458,6 +459,7 @@ Installing · The yes, with each way to check who is there
   [ Mit deinem Passwort installieren ]
   [ Installieren, dann bestätigen, dass du es bist ]
   studio · a12f fragt danach noch einmal nach, weil hier nicht alles von CortexKit stammt.
+  [ Aktualisieren ]
   [ Mit deinem Fingerabdruck aktualisieren ]
   [ Mit deinem Gesicht aktualisieren ]
   [ Mit deiner Bildschirmsperre aktualisieren ]
@@ -467,6 +469,7 @@ Installing · The yes, with each way to check who is there
   [ Mit deinem Passwort aktualisieren ]
   [ Aktualisieren, dann bestätigen, dass du es bist ]
   studio · a12f fragt danach noch einmal nach, weil hier nicht alles von CortexKit stammt.
+  [ Für studio · a12f genehmigen ]
   [ Mit deinem Fingerabdruck für studio · a12f genehmigen ]
   [ Mit deinem Gesicht für studio · a12f genehmigen ]
   [ Mit deiner Bildschirmsperre für studio · a12f genehmigen ]
@@ -476,6 +479,7 @@ Installing · The yes, with each way to check who is there
   [ Mit deinem Passwort für studio · a12f genehmigen ]
   [ Für studio · a12f genehmigen, dann bestätigen, dass du es bist ]
   studio · a12f fragt danach noch einmal nach, weil hier nicht alles von CortexKit stammt.
+  [ Für den Computer genehmigen ]
   [ Mit deinem Fingerabdruck für den Computer genehmigen ]
   [ Mit deinem Gesicht für den Computer genehmigen ]
   [ Mit deiner Bildschirmsperre für den Computer genehmigen ]

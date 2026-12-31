@@ -1412,6 +1412,11 @@ facts/spend_counted_today_reserved
     Heute ‹total› angerechnet, davon ‹reserved› reserviert.
 
 
+facts/spend_dictation_declined
+    Dictation stopped: you didn’t allow what it costs.
+    Diktat abgebrochen: Du hast der Ausgabe dafür nicht zugestimmt.
+
+
 facts/spend_dictation_limit
     Dictation stopped: a spending limit was reached.
     Diktat abgebrochen: Ein Ausgabenlimit wurde erreicht.
@@ -1611,9 +1616,19 @@ facts/spend_run_changed
     Keine Antwort: Die Prüfung der Kosten galt für einen anderen Schlüssel oder Betrag. Sende eine neue Nachricht, um die aktuellen Kosten zu prüfen.
 
 
+facts/spend_run_declined
+    You didn’t allow the next step’s cost, so it stopped here.
+    Du hast der Ausgabe für den nächsten Schritt nicht zugestimmt. Deshalb hört die Antwort hier auf.
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     Die Prüfung der Kosten galt für einen anderen Schlüssel oder Betrag. Sende die Nachricht noch einmal, um die aktuellen Kosten zu prüfen.
+
+
+facts/spend_send_declined
+    You didn’t allow what this message costs, so it wasn’t sent.
+    Du hast der Ausgabe für diese Nachricht nicht zugestimmt. Deshalb wurde sie nicht gesendet.
 
 
 facts/spend_sign_in_daily_reached
@@ -1639,6 +1654,11 @@ facts/spend_sign_in_monthly_short
 facts/spend_voice_card
     Not turned into text: a spending limit was reached. Approve the card, then try again.
     Nicht in Text umgewandelt: Ein Ausgabenlimit wurde erreicht. Genehmige die Anfrage auf der Karte und versuch es dann noch einmal.
+
+
+facts/spend_voice_declined
+    Not turned into text: you didn’t allow what it costs.
+    Nicht in Text umgewandelt: Du hast der Ausgabe dafür nicht zugestimmt.
 
 
 facts/spend_voice_key

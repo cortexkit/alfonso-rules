@@ -1082,6 +1082,31 @@ Allow again while another computer is still starting, for long
   Allow again with your fingerprint
   Scroll down to allow again
 
+Signed change · Confirm · Icon
+  Confirm this permission?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be confirmed as a whole.
+  Confirm
+  Scroll down to confirm
+
+Signed change · AllowAgain · Icon
+  Let a Fonso ask again?
+  For: a Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  On all computers
+  Until <at 1800000010000>
+  This belongs together and can only be allowed again as a whole.
+  This “no” goes away on all your computers.
+  Whoever it’s for will ask you the next time.
+  What you allowed before counts again, unless another “Don’t allow” covers it.
+  Allow again
+  Scroll down to allow again
+
 Signed change · Confirm · FaceId
   Confirm this permission?
   For: a Fonso

@@ -469,9 +469,17 @@ quota_above_account_limit
 quota_below_used
     here: The new storage limit is below the amount already in use.
 
+recovery_key_none
+    here: This computer has no recovery key. If the computer is lost, its sign-ins and saved keys can’t come back from the backup.
+        help: Get your recovery key from another computer, or enter it here.
+
 recovery_key_wrong
     here: The recovery key didn’t open this backup.
         help: Check that the key belongs to this backup.
+
+recovery_lock_wrong
+    here: The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers.
+        help: Check the computers in your backup, and remove any that you don’t know.
 
 restore_database_check_problem
     here: A database was damaged or couldn’t be checked.

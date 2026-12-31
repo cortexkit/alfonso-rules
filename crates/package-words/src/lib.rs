@@ -86,6 +86,7 @@ impl From<Device> for words::Device {
 impl From<CheckBy> for words::CheckBy {
     fn from(check: CheckBy) -> Self {
         match check {
+            CheckBy::Icon => Self::Icon,
             CheckBy::Fingerprint => Self::Fingerprint,
             CheckBy::Face => Self::Face,
             CheckBy::ScreenLock => Self::ScreenLock,

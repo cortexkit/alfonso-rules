@@ -55,6 +55,11 @@ impl Reading {
         }
     }
 
+    /// A computer's own words. Where they're only the names of actions, they get the person's language, if all of them are known.
+    fn of_a_row(lang: Language, words: &str, names_actions: bool) -> Self {
+        names::actions(lang, words, names_actions).map_or_else(|| Self::own(words), Self::app)
+    }
+
     fn filed(paragraphs: Option<&card_words::filed::Paragraphs>, text: &str) -> Self {
         match paragraphs {
             Some(paragraphs) => Self {
@@ -179,6 +184,7 @@ impl From<Device> for words::Device {
 impl From<CheckBy> for words::CheckBy {
     fn from(check: CheckBy) -> Self {
         match check {
+            CheckBy::Icon => Self::Icon,
             CheckBy::Fingerprint => Self::Fingerprint,
             CheckBy::Face => Self::Face,
             CheckBy::ScreenLock => Self::ScreenLock,

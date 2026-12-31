@@ -570,8 +570,16 @@ impl View<'_> {
                     self.raw("Exact resource", &input.key);
                 }
             }
-            for (effect, ability) in row.effects.iter().zip(&input.abilities) {
-                self.raw(&text(effect), &ability.label);
+            assert_eq!(row.effects.len(), input.abilities.len());
+            assert_eq!(row.abilities.len(), input.abilities.len());
+            for ((effect, said), ability) in
+                (row.effects.iter().zip(&row.abilities)).zip(&input.abilities)
+            {
+                // Without words the page shows the name that is signed, in English.
+                match said {
+                    Some(said) => self.say(&text(effect), said),
+                    None => self.raw(&text(effect), &ability.label),
+                }
             }
             self.maybe("Methods", &row.methods);
             if let (Some(destination), Some(input)) = (&row.destination, &input.subject.destination)

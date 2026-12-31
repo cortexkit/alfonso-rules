@@ -214,10 +214,32 @@ struct Last {
     /// The chat itself said that this is the last one (`lastCall`), and nothing
     /// of it was seen here before. Then the chat can also name a newer one.
     is_told: bool,
-    /// The place of the lowest call that had begun by then. Only one below it is
-    /// a newer step: of several calls at once, the one that was named last
+    /// The lowest call that had begun by then, if there was one. Only one below
+    /// it is a newer step: of several calls at once, the one that was named last
     /// stays, wherever it stands among them.
-    lowest: String,
+    lowest: Option<Lowest>,
+}
+
+/// A call of the list, with its place at that time. A call that begins before the
+/// person's message is stored gets another place together with it.
+#[derive(Clone, Debug)]
+struct Lowest {
+    id: String,
+    place: String,
+}
+
+impl Lowest {
+    fn of(row: &Entry) -> Self {
+        Self {
+            id: row.id.clone(),
+            place: row.place.clone(),
+        }
+    }
+
+    fn is_above(&self, row: &Entry, held: &Held) -> bool {
+        let now = held.entry(&self.id).map_or(&self.place, |it| &it.place);
+        row.place > *now
+    }
 }
 
 /// Up to where the list's calls were looked at. That is nothing of how the chat
@@ -364,16 +386,16 @@ impl Now {
         let has_rows = held.resume(View::Full).is_some();
         let run = open.as_deref().filter(|_| has_rows);
         let newest = run.and_then(|run| newest_call(runs, run));
-        let place = newest.map(|row| row.place.clone());
+        let lowest_now = newest.map(Lowest::of);
         self.last = if let Some(step) = runs_now.filter(|_| !self.call_ended) {
             let same = last.as_ref().filter(|last| step.is_same_call(&last.step));
             let run = same.map_or(open, |last| last.run.clone());
-            let lowest = place.or(last.map(|last| last.lowest));
+            let lowest = lowest_now.or(last.and_then(|last| last.lowest));
             Some(Last {
                 run,
                 step,
                 is_told: false,
-                lowest: lowest.unwrap_or_default(),
+                lowest,
             })
         } else if let Some(step) = told_last.clone().filter(|step| {
             let other = last.as_ref();
@@ -383,18 +405,19 @@ impl Now {
                 run: open,
                 step,
                 is_told: true,
-                lowest: place.unwrap_or_default(),
+                lowest: lowest_now,
             })
         } else {
-            let is_newer = |row: &&Entry| last.as_ref().is_none_or(|it| row.place > it.lowest);
+            let lowest = last.as_ref().and_then(|last| last.lowest.as_ref());
+            let is_newer = |row: &&Entry| lowest.is_none_or(|it| it.is_above(row, held));
             let begun = newest.filter(is_newer);
-            let begun = begun.and_then(|row| Some((Step::of_row(row)?, row.place.clone())));
+            let begun = begun.and_then(|row| Some((Step::of_row(row)?, Lowest::of(row))));
             match begun {
                 Some((step, lowest)) => Some(Last {
                     run: open,
                     step: Arc::new(step),
                     is_told: false,
-                    lowest,
+                    lowest: Some(lowest),
                 }),
                 None => last,
             }

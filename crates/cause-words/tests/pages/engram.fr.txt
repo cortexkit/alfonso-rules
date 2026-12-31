@@ -469,9 +469,17 @@ quota_above_account_limit
 quota_below_used
     here: La nouvelle limite de stockage est inférieure à l’espace déjà utilisé.
 
+recovery_key_none
+    here: Cet ordinateur n’a pas de clé de récupération. S’il est perdu, ses sessions et ses clés enregistrées ne pourront pas être récupérées depuis la sauvegarde.
+        help: Récupérez votre clé de récupération depuis un autre ordinateur ou saisissez-la ici.
+
 recovery_key_wrong
     here: La clé de récupération n’a pas ouvert cette sauvegarde.
         help: Vérifiez que la clé correspond à cette sauvegarde.
+
+recovery_lock_wrong
+    here: L’entrée de votre clé de récupération dans la sauvegarde dans le cloud n’est pas la vôtre. Quelqu’un contrôle peut-être l’un de vos ordinateurs.
+        help: Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
 
 restore_database_check_problem
     here: Une base de données était endommagée ou n’a pas pu être vérifiée.

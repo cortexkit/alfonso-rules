@@ -70,6 +70,7 @@ impl Page<'_> {
             }
             Why::SpendingPlacementChanged => usual(w::stop_spending_placement_changed(l)),
             Why::SpendCheckUnavailable => usual(w::stop_spend_check_unavailable(l)),
+            Why::CostDeclined => usual(facts::spend_send_declined(l)),
             Why::NoProgram { harness, is_broken } => {
                 let id = self.program_id(harness.as_deref());
                 let program = self.known(Of::Program, id);

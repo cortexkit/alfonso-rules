@@ -378,6 +378,9 @@ spending_check_refused
     all: Le contrôle des dépenses n’a pas autorisé cette demande.
         help: Vérifiez les réglages de dépenses.
 
+spending_declined
+    all: Vous n’avez pas autorisé la dépense liée à cette demande.
+
 spending_limit
     all: Une limite de dépenses empêche cette demande. Début de la prochaine période : 09:00.
         help: Vérifiez la limite ou attendez la prochaine période de dépenses.

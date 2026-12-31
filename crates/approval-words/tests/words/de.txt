@@ -1489,6 +1489,21 @@ settings/settings_programs
 settings/settings_safety
   Sicherheitsstufe
 
+settings/settings_value_after
+  Nachher
+
+settings/settings_value_before
+  Vorher
+
+settings/settings_value_no_entries
+  keine Einträge
+
+settings/settings_value_off
+  Aus
+
+settings/settings_value_on
+  An
+
 settings/settings_when
   Ab wann es gilt
 
@@ -2417,6 +2432,7 @@ signed/confirm_action
   $action=allow, $check_by=face → Mit deinem Gesicht erlauben
   $action=allow, $check_by=face_id → Mit Face ID erlauben
   $action=allow, $check_by=fingerprint → Mit deinem Fingerabdruck erlauben
+  $action=allow, $check_by=icon → Erlauben
   $action=allow, $check_by=password → Mit deinem Passwort erlauben
   $action=allow, $check_by=screen_lock → Mit deiner Bildschirmsperre erlauben
   $action=allow, $check_by=then_verify → Erlauben, dann bestätigen, dass du es bist
@@ -2434,6 +2450,10 @@ signed/confirm_action
   $action=allow_all, $check_by=fingerprint, $total=1 → Mit deinem Fingerabdruck erlauben
   $action=allow_all, $check_by=fingerprint, $total=2 → Alle 2 mit deinem Fingerabdruck erlauben
   $action=allow_all, $check_by=fingerprint, $total=5 → Alle 5 mit deinem Fingerabdruck erlauben
+  $action=allow_all, $check_by=icon, $total=0 → Alle 0 erlauben
+  $action=allow_all, $check_by=icon, $total=1 → Erlauben
+  $action=allow_all, $check_by=icon, $total=2 → Alle 2 erlauben
+  $action=allow_all, $check_by=icon, $total=5 → Alle 5 erlauben
   $action=allow_all, $check_by=password, $total=0 → Alle 0 mit deinem Passwort erlauben
   $action=allow_all, $check_by=password, $total=1 → Mit deinem Passwort erlauben
   $action=allow_all, $check_by=password, $total=2 → Alle 2 mit deinem Passwort erlauben
@@ -2457,6 +2477,7 @@ signed/confirm_action
   $action=allow_both, $check_by=face → Beide mit deinem Gesicht erlauben
   $action=allow_both, $check_by=face_id → Beide mit Face ID erlauben
   $action=allow_both, $check_by=fingerprint → Beide mit deinem Fingerabdruck erlauben
+  $action=allow_both, $check_by=icon → Beide erlauben
   $action=allow_both, $check_by=password → Beide mit deinem Passwort erlauben
   $action=allow_both, $check_by=screen_lock → Beide mit deiner Bildschirmsperre erlauben
   $action=allow_both, $check_by=then_verify → Beide erlauben, dann bestätigen, dass du es bist
@@ -2465,6 +2486,7 @@ signed/confirm_action
   $action=allow_once, $check_by=face → Einmal erlauben mit deinem Gesicht
   $action=allow_once, $check_by=face_id → Einmal erlauben mit Face ID
   $action=allow_once, $check_by=fingerprint → Einmal erlauben mit deinem Fingerabdruck
+  $action=allow_once, $check_by=icon → Einmal erlauben
   $action=allow_once, $check_by=password → Einmal erlauben mit deinem Passwort
   $action=allow_once, $check_by=screen_lock → Einmal erlauben mit deiner Bildschirmsperre
   $action=allow_once, $check_by=then_verify → Einmal erlauben, dann bestätigen, dass du es bist
@@ -2518,6 +2540,22 @@ signed/confirm_action
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → 5 von 1 mit deinem Fingerabdruck erlauben
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → 5 von 2 mit deinem Fingerabdruck erlauben
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → 5 von 5 mit deinem Fingerabdruck erlauben
+  $action=allow_some, $check_by=icon, $selected=0, $total=0 → 0 von 0 erlauben
+  $action=allow_some, $check_by=icon, $selected=0, $total=1 → 0 von 1 erlauben
+  $action=allow_some, $check_by=icon, $selected=0, $total=2 → 0 von 2 erlauben
+  $action=allow_some, $check_by=icon, $selected=0, $total=5 → 0 von 5 erlauben
+  $action=allow_some, $check_by=icon, $selected=1, $total=0 → 1 von 0 erlauben
+  $action=allow_some, $check_by=icon, $selected=1, $total=1 → 1 von 1 erlauben
+  $action=allow_some, $check_by=icon, $selected=1, $total=2 → 1 von 2 erlauben
+  $action=allow_some, $check_by=icon, $selected=1, $total=5 → 1 von 5 erlauben
+  $action=allow_some, $check_by=icon, $selected=2, $total=0 → 2 von 0 erlauben
+  $action=allow_some, $check_by=icon, $selected=2, $total=1 → 2 von 1 erlauben
+  $action=allow_some, $check_by=icon, $selected=2, $total=2 → 2 von 2 erlauben
+  $action=allow_some, $check_by=icon, $selected=2, $total=5 → 2 von 5 erlauben
+  $action=allow_some, $check_by=icon, $selected=5, $total=0 → 5 von 0 erlauben
+  $action=allow_some, $check_by=icon, $selected=5, $total=1 → 5 von 1 erlauben
+  $action=allow_some, $check_by=icon, $selected=5, $total=2 → 5 von 2 erlauben
+  $action=allow_some, $check_by=icon, $selected=5, $total=5 → 5 von 5 erlauben
   $action=allow_some, $check_by=password, $selected=0, $total=0 → 0 von 0 mit deinem Passwort erlauben
   $action=allow_some, $check_by=password, $selected=0, $total=1 → 0 von 1 mit deinem Passwort erlauben
   $action=allow_some, $check_by=password, $selected=0, $total=2 → 0 von 2 mit deinem Passwort erlauben
@@ -2601,6 +2639,7 @@ signed/confirm_action
   $action=approve, $check_by=face → Mit deinem Gesicht genehmigen
   $action=approve, $check_by=face_id → Mit Face ID genehmigen
   $action=approve, $check_by=fingerprint → Mit deinem Fingerabdruck genehmigen
+  $action=approve, $check_by=icon → Genehmigen
   $action=approve, $check_by=password → Mit deinem Passwort genehmigen
   $action=approve, $check_by=screen_lock → Mit deiner Bildschirmsperre genehmigen
   $action=approve, $check_by=then_verify → Genehmigen, dann bestätigen, dass du es bist
@@ -2609,6 +2648,7 @@ signed/confirm_action
   $action=use_new, $check_by=face → Neue Einstellungen mit deinem Gesicht übernehmen
   $action=use_new, $check_by=face_id → Neue Einstellungen mit Face ID übernehmen
   $action=use_new, $check_by=fingerprint → Neue Einstellungen mit deinem Fingerabdruck übernehmen
+  $action=use_new, $check_by=icon → Neue Einstellungen übernehmen
   $action=use_new, $check_by=password → Neue Einstellungen mit deinem Passwort übernehmen
   $action=use_new, $check_by=screen_lock → Neue Einstellungen mit deiner Bildschirmsperre übernehmen
   $action=use_new, $check_by=then_verify → Neue Einstellungen übernehmen, dann bestätigen, dass du es bist
@@ -2741,4 +2781,5 @@ standing/ask_again_unknown
   Ob es geklappt hat, ist nicht bekannt.
 
 Terms not reached by a message
+  -check-method[icon] → der Prüfung des Systems
   -check-method[then_verify] → der Prüfung des Systems

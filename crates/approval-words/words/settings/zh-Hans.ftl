@@ -502,6 +502,17 @@ settings_not_set = 未设置
 settings_not_shown = 这个应用无法显示的部分
 settings_programs = 批准后将运行的程序
 settings_safety = 安全级别
+
+settings_value_after = 之后
+
+settings_value_before = 之前
+
+settings_value_no_entries = 没有条目
+
+settings_value_off = 关闭
+
+settings_value_on = 开启
+
 settings_when = 何时生效
 settings_yes = 开启
 source = 源代码

@@ -226,7 +226,7 @@ pub(crate) fn entry(
     from: Source<'_>,
     keep_filed: bool,
 ) -> Result<Words, Unreadable> {
-    let words = read(
+    let mut words = read(
         entry,
         ENTRY,
         "summary",
@@ -235,10 +235,34 @@ pub(crate) fn entry(
         from,
         keep_filed,
     )?;
+    name_the_actions(&mut words, entry, from);
     // Without it nobody could say in the person's language how the entry ended.
     match words.answer() {
         Some(_) => Ok(words),
         None => Err(failure("choice/answer", Why::MissingText)),
+    }
+}
+
+/// The value of a fact such as "Can send" is only the English names of actions, and Approvals says that it stays as written. Where all of them are
+/// known here, they get the person's language.
+fn name_the_actions(words: &mut Words, entry: &Value, from: Source<'_>) {
+    let labels = entry.pointer("/words/facts").and_then(Value::as_array);
+    let facts = entry.get("facts").and_then(Value::as_array);
+    for (at, (label, fact)) in (labels.into_iter().flatten())
+        .zip(facts.into_iter().flatten())
+        .enumerate()
+    {
+        let path = format!("facts/{at}/value");
+        if let Some(value) = words.texts.iter_mut().find(|one| one.path == path)
+            && value.text == Text::AsWritten
+            && let (Some(label), Some(names)) = (
+                label.get("label"),
+                fact.get("value").and_then(Value::as_str),
+            )
+            && let Some(said) = text::actions_below(label, names, from)
+        {
+            value.text = said;
+        }
     }
 }
 

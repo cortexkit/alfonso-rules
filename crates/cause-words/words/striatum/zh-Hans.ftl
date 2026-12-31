@@ -252,6 +252,7 @@ spending_approval_pending = 这个请求需要获得更多支出的批准。
     .help = 请查看批准请求是否仍在等待你的回答。
 spending_check_refused = 支出检查没有允许这个请求。
     .help = 请检查支出设置。
+spending_declined = 你没有同意支付这项请求的费用。
 spending_limit = { $until ->
         [missing] 支出限额阻止了这个请求。
        *[other] 支出限额阻止了这个请求。下一个周期开始于 { $until }。

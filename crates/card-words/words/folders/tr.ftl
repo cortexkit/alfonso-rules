@@ -5,5 +5,5 @@ covers_file_folder = Yalnızca bu dosyanın bulunduğu klasör için geçerli.
 covers_file_folder_suggested = Yalnızca bu dosyanın bulunduğu klasör için geçerli (önerilen).
 covers_project_folder = Projenin bu klasörü için geçerli.
 covers_project_suggested = Bu proje için geçerli (önerilen).
-title_changes = Şu klasörde değiştirmeye her zaman izin ver
-title_reading = Şu klasörde okumaya her zaman izin ver
+title_changes = Şu klasördeki değişikliklere her zaman izin ver
+title_reading = Şu klasördeki her şeyi okumaya her zaman izin ver

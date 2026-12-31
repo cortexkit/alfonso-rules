@@ -628,6 +628,28 @@ fn a_persons_message_shows_its_quote_its_files_and_how_it_stands() {
             "The spending check was for a different key or cost. Send it again to check the current cost."
         )
     );
+    // The person didn't allow the cost. The code stands in another member when
+    // the message waited in line and never had a turn.
+    for member in ["runnerCode", "reason"] {
+        let mut declined = in_state(waiting("p", "Hello"), State::Refused);
+        let content = &mut declined.content;
+        content.insert("state".into(), "unsent".into());
+        content.insert(member.into(), "spend_limit_reached".into());
+        content.insert("detail".into(), json!({"limit": {"reason": "declined"}}));
+        assert!(
+            crate::list::thing::can_retry_refusal(&declined, true),
+            "a new request has a card of its own"
+        );
+        let Item::User(user) = alone(declined) else {
+            panic!("the person's bubble")
+        };
+        let sending = user.sending.unwrap();
+        assert_eq!(sending.kind, SendingKind::Failed);
+        assert_eq!(
+            sending.reason.as_deref(),
+            Some("You didn\u{2019}t allow what this message costs, so it wasn\u{2019}t sent.")
+        );
+    }
     // The Fonso's model can't answer any more: another can be chosen here.
     // Even when the entry gives only the code, the choice is available.
     for (code, words) in [

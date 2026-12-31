@@ -1500,6 +1500,21 @@ settings/settings_programs
 settings/settings_safety
   Niveau de sécurité
 
+settings/settings_value_after
+  Après
+
+settings/settings_value_before
+  Avant
+
+settings/settings_value_no_entries
+  aucune entrée
+
+settings/settings_value_off
+  Désactivé
+
+settings/settings_value_on
+  Activé
+
 settings/settings_when
   Prise d’effet
 
@@ -2431,6 +2446,7 @@ signed/confirm_action
   $action=allow, $check_by=face → Autoriser avec votre visage
   $action=allow, $check_by=face_id → Autoriser avec Face ID
   $action=allow, $check_by=fingerprint → Autoriser avec votre empreinte
+  $action=allow, $check_by=icon → Autoriser
   $action=allow, $check_by=password → Autoriser avec votre mot de passe
   $action=allow, $check_by=screen_lock → Autoriser avec le verrouillage de l’écran
   $action=allow, $check_by=then_verify → Autoriser, puis confirmer que c’est vous
@@ -2448,6 +2464,10 @@ signed/confirm_action
   $action=allow_all, $check_by=fingerprint, $total=1 → Autoriser la demande avec votre empreinte
   $action=allow_all, $check_by=fingerprint, $total=2 → Autoriser les 2 demandes avec votre empreinte
   $action=allow_all, $check_by=fingerprint, $total=5 → Autoriser les 5 demandes avec votre empreinte
+  $action=allow_all, $check_by=icon, $total=0 → Autoriser les 0 demandes
+  $action=allow_all, $check_by=icon, $total=1 → Autoriser la demande
+  $action=allow_all, $check_by=icon, $total=2 → Autoriser les 2 demandes
+  $action=allow_all, $check_by=icon, $total=5 → Autoriser les 5 demandes
   $action=allow_all, $check_by=password, $total=0 → Autoriser les 0 demandes avec votre mot de passe
   $action=allow_all, $check_by=password, $total=1 → Autoriser la demande avec votre mot de passe
   $action=allow_all, $check_by=password, $total=2 → Autoriser les 2 demandes avec votre mot de passe
@@ -2471,6 +2491,7 @@ signed/confirm_action
   $action=allow_both, $check_by=face → Autoriser les deux avec votre visage
   $action=allow_both, $check_by=face_id → Autoriser les deux avec Face ID
   $action=allow_both, $check_by=fingerprint → Autoriser les deux avec votre empreinte
+  $action=allow_both, $check_by=icon → Autoriser les deux
   $action=allow_both, $check_by=password → Autoriser les deux avec votre mot de passe
   $action=allow_both, $check_by=screen_lock → Autoriser les deux avec le verrouillage de l’écran
   $action=allow_both, $check_by=then_verify → Autoriser les deux, puis confirmer que c’est vous
@@ -2479,6 +2500,7 @@ signed/confirm_action
   $action=allow_once, $check_by=face → Autoriser une fois avec votre visage
   $action=allow_once, $check_by=face_id → Autoriser une fois avec Face ID
   $action=allow_once, $check_by=fingerprint → Autoriser une fois avec votre empreinte
+  $action=allow_once, $check_by=icon → Autoriser une fois
   $action=allow_once, $check_by=password → Autoriser une fois avec votre mot de passe
   $action=allow_once, $check_by=screen_lock → Autoriser une fois avec le verrouillage de l’écran
   $action=allow_once, $check_by=then_verify → Autoriser une fois, puis confirmer que c’est vous
@@ -2532,6 +2554,22 @@ signed/confirm_action
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → Autoriser 5 sur 1 avec votre empreinte
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → Autoriser 5 sur 2 avec votre empreinte
   $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → Autoriser 5 sur 5 avec votre empreinte
+  $action=allow_some, $check_by=icon, $selected=0, $total=0 → Autoriser 0 sur 0
+  $action=allow_some, $check_by=icon, $selected=0, $total=1 → Autoriser 0 sur 1
+  $action=allow_some, $check_by=icon, $selected=0, $total=2 → Autoriser 0 sur 2
+  $action=allow_some, $check_by=icon, $selected=0, $total=5 → Autoriser 0 sur 5
+  $action=allow_some, $check_by=icon, $selected=1, $total=0 → Autoriser 1 sur 0
+  $action=allow_some, $check_by=icon, $selected=1, $total=1 → Autoriser 1 sur 1
+  $action=allow_some, $check_by=icon, $selected=1, $total=2 → Autoriser 1 sur 2
+  $action=allow_some, $check_by=icon, $selected=1, $total=5 → Autoriser 1 sur 5
+  $action=allow_some, $check_by=icon, $selected=2, $total=0 → Autoriser 2 sur 0
+  $action=allow_some, $check_by=icon, $selected=2, $total=1 → Autoriser 2 sur 1
+  $action=allow_some, $check_by=icon, $selected=2, $total=2 → Autoriser 2 sur 2
+  $action=allow_some, $check_by=icon, $selected=2, $total=5 → Autoriser 2 sur 5
+  $action=allow_some, $check_by=icon, $selected=5, $total=0 → Autoriser 5 sur 0
+  $action=allow_some, $check_by=icon, $selected=5, $total=1 → Autoriser 5 sur 1
+  $action=allow_some, $check_by=icon, $selected=5, $total=2 → Autoriser 5 sur 2
+  $action=allow_some, $check_by=icon, $selected=5, $total=5 → Autoriser 5 sur 5
   $action=allow_some, $check_by=password, $selected=0, $total=0 → Autoriser 0 sur 0 avec votre mot de passe
   $action=allow_some, $check_by=password, $selected=0, $total=1 → Autoriser 0 sur 1 avec votre mot de passe
   $action=allow_some, $check_by=password, $selected=0, $total=2 → Autoriser 0 sur 2 avec votre mot de passe
@@ -2615,6 +2653,7 @@ signed/confirm_action
   $action=approve, $check_by=face → Approuver avec votre visage
   $action=approve, $check_by=face_id → Approuver avec Face ID
   $action=approve, $check_by=fingerprint → Approuver avec votre empreinte
+  $action=approve, $check_by=icon → Approuver
   $action=approve, $check_by=password → Approuver avec votre mot de passe
   $action=approve, $check_by=screen_lock → Approuver avec le verrouillage de l’écran
   $action=approve, $check_by=then_verify → Approuver, puis confirmer que c’est vous
@@ -2623,6 +2662,7 @@ signed/confirm_action
   $action=use_new, $check_by=face → Utiliser les nouveaux réglages (avec votre visage)
   $action=use_new, $check_by=face_id → Utiliser les nouveaux réglages (avec Face ID)
   $action=use_new, $check_by=fingerprint → Utiliser les nouveaux réglages (avec votre empreinte)
+  $action=use_new, $check_by=icon → Utiliser les nouveaux réglages
   $action=use_new, $check_by=password → Utiliser les nouveaux réglages (avec votre mot de passe)
   $action=use_new, $check_by=screen_lock → Utiliser les nouveaux réglages (avec le verrouillage de l’écran)
   $action=use_new, $check_by=then_verify → Utiliser les nouveaux réglages, puis confirmer que c’est vous
@@ -2755,4 +2795,5 @@ standing/ask_again_unknown
   On ne sait pas si cela a réussi.
 
 Terms not reached by a message
+  -check-method[icon] → la vérification du système
   -check-method[then_verify] → la vérification du système

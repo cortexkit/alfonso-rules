@@ -1016,6 +1016,12 @@ fn refusal(send: &QueuedSend, language: Language) -> Option<String> {
     if let Some(restoring) = Restoring::from_end(send) {
         return Some(restoring.words(language));
     }
+    // The code stands in either place: a message that waited in line never had a
+    // turn of its own.
+    let codes = [send.runner_code.as_deref(), send.reason.as_deref()];
+    if service_answers::cost_was_declined(codes, send.detail.as_ref()) {
+        return Some(crate::spend_pause::declined_before_sending(language));
+    }
     let words = match send.runner_code.as_deref() {
         Some("account_limit_exhausted") => list::account_limited(language),
         Some("account_selection_refused") => list::no_chosen_account(language),

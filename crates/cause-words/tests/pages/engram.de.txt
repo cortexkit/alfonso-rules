@@ -469,9 +469,17 @@ quota_above_account_limit
 quota_below_used
     here: Das neue Speicherlimit liegt unter dem bereits belegten Speicherplatz.
 
+recovery_key_none
+    here: Dieser Computer hat keinen Wiederherstellungsschlüssel. Geht der Computer verloren, lassen sich seine Anmeldungen und gespeicherten Schlüssel nicht aus der Sicherung wiederherstellen.
+        help: Hol dir deinen Wiederherstellungsschlüssel von einem anderen Computer oder gib ihn hier ein.
+
 recovery_key_wrong
     here: Der Wiederherstellungsschlüssel konnte diese Sicherung nicht öffnen.
         help: Prüfe, ob der Schlüssel zu dieser Sicherung gehört.
+
+recovery_lock_wrong
+    here: Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer.
+        help: Prüfe die Computer in deiner Sicherung und entferne jeden, den du nicht kennst.
 
 restore_database_check_problem
     here: Eine Datenbank war beschädigt oder ließ sich nicht prüfen.

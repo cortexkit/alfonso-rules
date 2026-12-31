@@ -415,13 +415,34 @@ wants_sudo_as = { $asker ->
     }
 }
 confirm_action = { $action ->
-    [use_new] 采用新设置，{ WORDS($check_by, -check-method) }
-    [approve] 批准，{ WORDS($check_by, -check-method) }
-    [allow_some] 允许 { $selected } 项（共 { $total } 项），{ WORDS($check_by, -check-method) }
-    [allow_both] 允许这两项，{ WORDS($check_by, -check-method) }
-    [allow_all] 允许全部 { $total } 项，{ WORDS($check_by, -check-method) }
-    [allow_once] 允许一次，{ WORDS($check_by, -check-method) }
-   *[allow] 允许，{ WORDS($check_by, -check-method) }
+    [use_new] { $check_by ->
+        [icon] 采用新设置
+       *[other] 采用新设置，{ WORDS($check_by, -check-method) }
+    }
+    [approve] { $check_by ->
+        [icon] 批准
+       *[other] 批准，{ WORDS($check_by, -check-method) }
+    }
+    [allow_some] { $check_by ->
+        [icon] 允许 { $selected } 项（共 { $total } 项）
+       *[other] 允许 { $selected } 项（共 { $total } 项），{ WORDS($check_by, -check-method) }
+    }
+    [allow_both] { $check_by ->
+        [icon] 允许这两项
+       *[other] 允许这两项，{ WORDS($check_by, -check-method) }
+    }
+    [allow_all] { $check_by ->
+        [icon] 允许全部 { $total } 项
+       *[other] 允许全部 { $total } 项，{ WORDS($check_by, -check-method) }
+    }
+    [allow_once] { $check_by ->
+        [icon] 允许一次
+       *[other] 允许一次，{ WORDS($check_by, -check-method) }
+    }
+   *[allow] { $check_by ->
+        [icon] 允许
+       *[other] 允许，{ WORDS($check_by, -check-method) }
+    }
 }
 requester_label = { $asker ->
     [worker] { $fonso ->

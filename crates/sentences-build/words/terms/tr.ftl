@@ -38,23 +38,25 @@
 }
 
 -check-method = { $word ->
-    [fingerprint] parmak izinizle
-    [face] yüzünüzle
-    [screen_lock] ekran kilidinizle
+    [icon] kimlik doğrulamasıyla
+    [fingerprint] parmak iziyle
+    [face] yüz tanımayla
+    [screen_lock] ekran kilidiyle
     [face_id] Face ID ile
     [touch_id] Touch ID ile
     [windows_hello] Windows Hello ile
-    [password] parolanızla
+    [password] parolayla
    *[then_verify] kimlik doğrulamasıyla
 }
 -check-method-first = { $word ->
-    [fingerprint] Parmak izinizle
-    [face] Yüzünüzle
-    [screen_lock] Ekran kilidinizle
+    [icon] Kimlik doğrulamasıyla
+    [fingerprint] Parmak iziyle
+    [face] Yüz tanımayla
+    [screen_lock] Ekran kilidiyle
     [face_id] Face ID ile
     [touch_id] Touch ID ile
     [windows_hello] Windows Hello ile
-    [password] Parolanızla
+    [password] Parolayla
    *[then_verify] Kimlik doğrulamasıyla
 }
 

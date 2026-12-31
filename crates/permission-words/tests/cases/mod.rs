@@ -324,6 +324,7 @@ pub(super) fn permissions(page: &mut Page) {
         holder: p::HolderKey::AnyFonso,
         mail: None,
         words: p::TheirWords::of("Don't send to “press”", 100).unwrap(),
+        names_actions: false,
     }));
     row.places[1].stopped_by = Some(p::StoppedBy::Another);
     row.places[2].problem = p::TheirWords::of("The sign-in needs renewed access.", 100);

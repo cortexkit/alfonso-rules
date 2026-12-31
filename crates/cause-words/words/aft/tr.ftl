@@ -273,7 +273,7 @@ tools_not_ready = { -agent-foundational-toolkit } araçlarını hazırlayamadı.
 
 undo_history_exists = Geri alma geçmişinin kopyalanacağı sohbetin zaten kendi geçmişi var.
 
-undo_history_of_another_fonso = Geri alma geçmişi bir Fonso’dan başka bir Fonso’ya kopyalanamaz.
+undo_history_of_another_fonso = Geri alma geçmişi bir Fonsodan başka bir Fonsoya kopyalanamaz.
 
 undo_history_unconfirmed = { -agent-foundational-toolkit } geri alma geçmişinin kopyalandığını doğrulayamadı.
     .help = Tekrar denemeden önce yeni sohbette geri almanın çalışıp çalışmadığına bakın.
@@ -320,7 +320,7 @@ local_secret_ssh_title = SSH ile oturum açmaya izin verilsin mi?
 local_secret_sudo_password = { $computer } bilgisayarındaki { $user } kullanıcısının parolası
 local_secret_sudo_prompt = Yönetici olarak ve korumalı alanın dışında, tüm bilgisayara tam erişimle çalışır. Parola yalnızca bu komut için kullanılır. Fonso parolayı hiçbir zaman görmez.
 local_secret_sudo_title = { $computer } bilgisayarında yönetici olarak bir komut çalıştırmak için parola girilsin mi?
-local_secret_undoable = Fonso’ya göre bu işlem geri alınabilir mi?
+local_secret_undoable = Fonsoya göre bu işlem geri alınabilir mi?
 local_secret_undoable_no = Hayır
 local_secret_undoable_unknown = Fonso bilmiyor
 local_secret_undoable_yes = Evet

@@ -342,6 +342,7 @@ fn limits(out: &mut String) {
         None,
         Some("limit_reached"),
         Some("totals_unsynced"),
+        Some("declined"),
         Some("other"),
     ] {
         limit.reason = reason.map(str::to_owned);

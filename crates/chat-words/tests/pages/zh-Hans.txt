@@ -1412,6 +1412,11 @@ facts/spend_counted_today_reserved
     今天已计入 ‹total›，其中预留 ‹reserved›。
 
 
+facts/spend_dictation_declined
+    Dictation stopped: you didn’t allow what it costs.
+    听写已停止：你没有同意支付这笔费用。
+
+
 facts/spend_dictation_limit
     Dictation stopped: a spending limit was reached.
     听写已停止：已达到支出限额。
@@ -1611,9 +1616,19 @@ facts/spend_run_changed
     没有回复：先前核对支出时用的是另一个密钥或不同的费用。请发送一条新消息，核对当前费用。
 
 
+facts/spend_run_declined
+    You didn’t allow the next step’s cost, so it stopped here.
+    你没有同意支付下一步的费用，因此回复到这里就停止了。
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     先前核对支出时用的是另一个密钥或不同的费用。请再次发送这条消息，核对当前费用。
+
+
+facts/spend_send_declined
+    You didn’t allow what this message costs, so it wasn’t sent.
+    你没有同意支付发送这条消息的费用，因此消息未发送。
 
 
 facts/spend_sign_in_daily_reached
@@ -1639,6 +1654,11 @@ facts/spend_sign_in_monthly_short
 facts/spend_voice_card
     Not turned into text: a spending limit was reached. Approve the card, then try again.
     未转换为文字：已达到支出限额。请先在卡片上批准，再试一次。
+
+
+facts/spend_voice_declined
+    Not turned into text: you didn’t allow what it costs.
+    未转换为文字：你没有同意支付这笔费用。
 
 
 facts/spend_voice_key

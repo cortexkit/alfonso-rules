@@ -1489,6 +1489,21 @@ settings/settings_programs
 settings/settings_safety
   Güvenlik düzeyi
 
+settings/settings_value_after
+  Sonra
+
+settings/settings_value_before
+  Önce
+
+settings/settings_value_no_entries
+  öğe yok
+
+settings/settings_value_off
+  Kapalı
+
+settings/settings_value_on
+  Açık
+
 settings/settings_when
   Ne zaman geçerli olur
 
@@ -1612,7 +1627,7 @@ signed/access_read_one
   $name=Harbour token → Şu gizli bilgiyi okumak: “Harbour token”
 
 signed/act_allow_revoked
-  Siz geri alana kadar izin ver
+  Geri alınana kadar izin ver
 
 signed/another_computer
   başka bir bilgisayar
@@ -2414,34 +2429,39 @@ signed/wants_sudo_as
   $asker=worker, $fonso=Juniper, $user=build → Juniper için çalışan bir yardımcı ajan “build” kullanıcısı olarak bir komut çalıştırmak istiyor
 
 signed/confirm_action
-  $action=allow, $check_by=face → Yüzünüzle izin ver
+  $action=allow, $check_by=face → Yüz tanımayla izin ver
   $action=allow, $check_by=face_id → Face ID ile izin ver
-  $action=allow, $check_by=fingerprint → Parmak izinizle izin ver
-  $action=allow, $check_by=password → Parolanızla izin ver
-  $action=allow, $check_by=screen_lock → Ekran kilidinizle izin ver
+  $action=allow, $check_by=fingerprint → Parmak iziyle izin ver
+  $action=allow, $check_by=icon → İzin ver
+  $action=allow, $check_by=password → Parolayla izin ver
+  $action=allow, $check_by=screen_lock → Ekran kilidiyle izin ver
   $action=allow, $check_by=then_verify → Kimlik doğrulamasıyla izin ver
   $action=allow, $check_by=touch_id → Touch ID ile izin ver
   $action=allow, $check_by=windows_hello → Windows Hello ile izin ver
-  $action=allow_all, $check_by=face, $total=0 → 0 isteğin tümüne yüzünüzle izin ver
-  $action=allow_all, $check_by=face, $total=1 → 1 isteğin tümüne yüzünüzle izin ver
-  $action=allow_all, $check_by=face, $total=2 → 2 isteğin tümüne yüzünüzle izin ver
-  $action=allow_all, $check_by=face, $total=5 → 5 isteğin tümüne yüzünüzle izin ver
+  $action=allow_all, $check_by=face, $total=0 → 0 isteğin tümüne yüz tanımayla izin ver
+  $action=allow_all, $check_by=face, $total=1 → 1 isteğin tümüne yüz tanımayla izin ver
+  $action=allow_all, $check_by=face, $total=2 → 2 isteğin tümüne yüz tanımayla izin ver
+  $action=allow_all, $check_by=face, $total=5 → 5 isteğin tümüne yüz tanımayla izin ver
   $action=allow_all, $check_by=face_id, $total=0 → 0 isteğin tümüne Face ID ile izin ver
   $action=allow_all, $check_by=face_id, $total=1 → 1 isteğin tümüne Face ID ile izin ver
   $action=allow_all, $check_by=face_id, $total=2 → 2 isteğin tümüne Face ID ile izin ver
   $action=allow_all, $check_by=face_id, $total=5 → 5 isteğin tümüne Face ID ile izin ver
-  $action=allow_all, $check_by=fingerprint, $total=0 → 0 isteğin tümüne parmak izinizle izin ver
-  $action=allow_all, $check_by=fingerprint, $total=1 → 1 isteğin tümüne parmak izinizle izin ver
-  $action=allow_all, $check_by=fingerprint, $total=2 → 2 isteğin tümüne parmak izinizle izin ver
-  $action=allow_all, $check_by=fingerprint, $total=5 → 5 isteğin tümüne parmak izinizle izin ver
-  $action=allow_all, $check_by=password, $total=0 → 0 isteğin tümüne parolanızla izin ver
-  $action=allow_all, $check_by=password, $total=1 → 1 isteğin tümüne parolanızla izin ver
-  $action=allow_all, $check_by=password, $total=2 → 2 isteğin tümüne parolanızla izin ver
-  $action=allow_all, $check_by=password, $total=5 → 5 isteğin tümüne parolanızla izin ver
-  $action=allow_all, $check_by=screen_lock, $total=0 → 0 isteğin tümüne ekran kilidinizle izin ver
-  $action=allow_all, $check_by=screen_lock, $total=1 → 1 isteğin tümüne ekran kilidinizle izin ver
-  $action=allow_all, $check_by=screen_lock, $total=2 → 2 isteğin tümüne ekran kilidinizle izin ver
-  $action=allow_all, $check_by=screen_lock, $total=5 → 5 isteğin tümüne ekran kilidinizle izin ver
+  $action=allow_all, $check_by=fingerprint, $total=0 → 0 isteğin tümüne parmak iziyle izin ver
+  $action=allow_all, $check_by=fingerprint, $total=1 → 1 isteğin tümüne parmak iziyle izin ver
+  $action=allow_all, $check_by=fingerprint, $total=2 → 2 isteğin tümüne parmak iziyle izin ver
+  $action=allow_all, $check_by=fingerprint, $total=5 → 5 isteğin tümüne parmak iziyle izin ver
+  $action=allow_all, $check_by=icon, $total=0 → 0 isteğin tümüne izin ver
+  $action=allow_all, $check_by=icon, $total=1 → 1 isteğin tümüne izin ver
+  $action=allow_all, $check_by=icon, $total=2 → 2 isteğin tümüne izin ver
+  $action=allow_all, $check_by=icon, $total=5 → 5 isteğin tümüne izin ver
+  $action=allow_all, $check_by=password, $total=0 → 0 isteğin tümüne parolayla izin ver
+  $action=allow_all, $check_by=password, $total=1 → 1 isteğin tümüne parolayla izin ver
+  $action=allow_all, $check_by=password, $total=2 → 2 isteğin tümüne parolayla izin ver
+  $action=allow_all, $check_by=password, $total=5 → 5 isteğin tümüne parolayla izin ver
+  $action=allow_all, $check_by=screen_lock, $total=0 → 0 isteğin tümüne ekran kilidiyle izin ver
+  $action=allow_all, $check_by=screen_lock, $total=1 → 1 isteğin tümüne ekran kilidiyle izin ver
+  $action=allow_all, $check_by=screen_lock, $total=2 → 2 isteğin tümüne ekran kilidiyle izin ver
+  $action=allow_all, $check_by=screen_lock, $total=5 → 5 isteğin tümüne ekran kilidiyle izin ver
   $action=allow_all, $check_by=then_verify, $total=0 → 0 isteğin tümüne kimlik doğrulamasıyla izin ver
   $action=allow_all, $check_by=then_verify, $total=1 → 1 isteğin tümüne kimlik doğrulamasıyla izin ver
   $action=allow_all, $check_by=then_verify, $total=2 → 2 isteğin tümüne kimlik doğrulamasıyla izin ver
@@ -2454,38 +2474,40 @@ signed/confirm_action
   $action=allow_all, $check_by=windows_hello, $total=1 → 1 isteğin tümüne Windows Hello ile izin ver
   $action=allow_all, $check_by=windows_hello, $total=2 → 2 isteğin tümüne Windows Hello ile izin ver
   $action=allow_all, $check_by=windows_hello, $total=5 → 5 isteğin tümüne Windows Hello ile izin ver
-  $action=allow_both, $check_by=face → İkisine de yüzünüzle izin ver
+  $action=allow_both, $check_by=face → İkisine de yüz tanımayla izin ver
   $action=allow_both, $check_by=face_id → İkisine de Face ID ile izin ver
-  $action=allow_both, $check_by=fingerprint → İkisine de parmak izinizle izin ver
-  $action=allow_both, $check_by=password → İkisine de parolanızla izin ver
-  $action=allow_both, $check_by=screen_lock → İkisine de ekran kilidinizle izin ver
+  $action=allow_both, $check_by=fingerprint → İkisine de parmak iziyle izin ver
+  $action=allow_both, $check_by=icon → İkisine de izin ver
+  $action=allow_both, $check_by=password → İkisine de parolayla izin ver
+  $action=allow_both, $check_by=screen_lock → İkisine de ekran kilidiyle izin ver
   $action=allow_both, $check_by=then_verify → İkisine de kimlik doğrulamasıyla izin ver
   $action=allow_both, $check_by=touch_id → İkisine de Touch ID ile izin ver
   $action=allow_both, $check_by=windows_hello → İkisine de Windows Hello ile izin ver
-  $action=allow_once, $check_by=face → Yüzünüzle bir kez izin ver
+  $action=allow_once, $check_by=face → Yüz tanımayla bir kez izin ver
   $action=allow_once, $check_by=face_id → Face ID ile bir kez izin ver
-  $action=allow_once, $check_by=fingerprint → Parmak izinizle bir kez izin ver
-  $action=allow_once, $check_by=password → Parolanızla bir kez izin ver
-  $action=allow_once, $check_by=screen_lock → Ekran kilidinizle bir kez izin ver
+  $action=allow_once, $check_by=fingerprint → Parmak iziyle bir kez izin ver
+  $action=allow_once, $check_by=icon → Bir kez izin ver
+  $action=allow_once, $check_by=password → Parolayla bir kez izin ver
+  $action=allow_once, $check_by=screen_lock → Ekran kilidiyle bir kez izin ver
   $action=allow_once, $check_by=then_verify → Kimlik doğrulamasıyla bir kez izin ver
   $action=allow_once, $check_by=touch_id → Touch ID ile bir kez izin ver
   $action=allow_once, $check_by=windows_hello → Windows Hello ile bir kez izin ver
-  $action=allow_some, $check_by=face, $selected=0, $total=0 → 0 istekten 0 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=0, $total=1 → 1 istekten 0 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=0, $total=2 → 2 istekten 0 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=0, $total=5 → 5 istekten 0 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=1, $total=0 → 0 istekten 1 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=1, $total=1 → 1 istekten 1 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=1, $total=2 → 2 istekten 1 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=1, $total=5 → 5 istekten 1 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=2, $total=0 → 0 istekten 2 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=2, $total=1 → 1 istekten 2 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=2, $total=2 → 2 istekten 2 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=2, $total=5 → 5 istekten 2 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=5, $total=0 → 0 istekten 5 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=5, $total=1 → 1 istekten 5 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=5, $total=2 → 2 istekten 5 tanesine yüzünüzle izin ver
-  $action=allow_some, $check_by=face, $selected=5, $total=5 → 5 istekten 5 tanesine yüzünüzle izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=0 → 0 istekten 0 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=1 → 1 istekten 0 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=2 → 2 istekten 0 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=0, $total=5 → 5 istekten 0 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=0 → 0 istekten 1 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=1 → 1 istekten 1 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=2 → 2 istekten 1 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=1, $total=5 → 5 istekten 1 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=0 → 0 istekten 2 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=1 → 1 istekten 2 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=2 → 2 istekten 2 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=2, $total=5 → 5 istekten 2 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=0 → 0 istekten 5 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=1 → 1 istekten 5 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=2 → 2 istekten 5 tanesine yüz tanımayla izin ver
+  $action=allow_some, $check_by=face, $selected=5, $total=5 → 5 istekten 5 tanesine yüz tanımayla izin ver
   $action=allow_some, $check_by=face_id, $selected=0, $total=0 → 0 istekten 0 tanesine Face ID ile izin ver
   $action=allow_some, $check_by=face_id, $selected=0, $total=1 → 1 istekten 0 tanesine Face ID ile izin ver
   $action=allow_some, $check_by=face_id, $selected=0, $total=2 → 2 istekten 0 tanesine Face ID ile izin ver
@@ -2502,54 +2524,70 @@ signed/confirm_action
   $action=allow_some, $check_by=face_id, $selected=5, $total=1 → 1 istekten 5 tanesine Face ID ile izin ver
   $action=allow_some, $check_by=face_id, $selected=5, $total=2 → 2 istekten 5 tanesine Face ID ile izin ver
   $action=allow_some, $check_by=face_id, $selected=5, $total=5 → 5 istekten 5 tanesine Face ID ile izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=0, $total=0 → 0 istekten 0 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=0, $total=1 → 1 istekten 0 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=0, $total=2 → 2 istekten 0 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=0, $total=5 → 5 istekten 0 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=1, $total=0 → 0 istekten 1 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=1, $total=1 → 1 istekten 1 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=1, $total=2 → 2 istekten 1 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=1, $total=5 → 5 istekten 1 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=2, $total=0 → 0 istekten 2 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=2, $total=1 → 1 istekten 2 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=2, $total=2 → 2 istekten 2 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=2, $total=5 → 5 istekten 2 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=5, $total=0 → 0 istekten 5 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → 1 istekten 5 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → 2 istekten 5 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → 5 istekten 5 tanesine parmak izinizle izin ver
-  $action=allow_some, $check_by=password, $selected=0, $total=0 → 0 istekten 0 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=0, $total=1 → 1 istekten 0 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=0, $total=2 → 2 istekten 0 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=0, $total=5 → 5 istekten 0 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=1, $total=0 → 0 istekten 1 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=1, $total=1 → 1 istekten 1 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=1, $total=2 → 2 istekten 1 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=1, $total=5 → 5 istekten 1 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=2, $total=0 → 0 istekten 2 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=2, $total=1 → 1 istekten 2 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=2, $total=2 → 2 istekten 2 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=2, $total=5 → 5 istekten 2 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=5, $total=0 → 0 istekten 5 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=5, $total=1 → 1 istekten 5 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=5, $total=2 → 2 istekten 5 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=password, $selected=5, $total=5 → 5 istekten 5 tanesine parolanızla izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=0, $total=0 → 0 istekten 0 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=0, $total=1 → 1 istekten 0 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=0, $total=2 → 2 istekten 0 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=0, $total=5 → 5 istekten 0 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=1, $total=0 → 0 istekten 1 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=1, $total=1 → 1 istekten 1 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=1, $total=2 → 2 istekten 1 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=1, $total=5 → 5 istekten 1 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=2, $total=0 → 0 istekten 2 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=2, $total=1 → 1 istekten 2 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=2, $total=2 → 2 istekten 2 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=2, $total=5 → 5 istekten 2 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=5, $total=0 → 0 istekten 5 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=5, $total=1 → 1 istekten 5 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=5, $total=2 → 2 istekten 5 tanesine ekran kilidinizle izin ver
-  $action=allow_some, $check_by=screen_lock, $selected=5, $total=5 → 5 istekten 5 tanesine ekran kilidinizle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=0 → 0 istekten 0 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=1 → 1 istekten 0 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=2 → 2 istekten 0 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=0, $total=5 → 5 istekten 0 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=0 → 0 istekten 1 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=1 → 1 istekten 1 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=2 → 2 istekten 1 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=1, $total=5 → 5 istekten 1 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=0 → 0 istekten 2 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=1 → 1 istekten 2 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=2 → 2 istekten 2 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=2, $total=5 → 5 istekten 2 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=0 → 0 istekten 5 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=1 → 1 istekten 5 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=2 → 2 istekten 5 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=fingerprint, $selected=5, $total=5 → 5 istekten 5 tanesine parmak iziyle izin ver
+  $action=allow_some, $check_by=icon, $selected=0, $total=0 → 0 istekten 0 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=0, $total=1 → 1 istekten 0 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=0, $total=2 → 2 istekten 0 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=0, $total=5 → 5 istekten 0 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=1, $total=0 → 0 istekten 1 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=1, $total=1 → 1 istekten 1 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=1, $total=2 → 2 istekten 1 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=1, $total=5 → 5 istekten 1 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=2, $total=0 → 0 istekten 2 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=2, $total=1 → 1 istekten 2 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=2, $total=2 → 2 istekten 2 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=2, $total=5 → 5 istekten 2 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=5, $total=0 → 0 istekten 5 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=5, $total=1 → 1 istekten 5 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=5, $total=2 → 2 istekten 5 tanesine izin ver
+  $action=allow_some, $check_by=icon, $selected=5, $total=5 → 5 istekten 5 tanesine izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=0 → 0 istekten 0 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=1 → 1 istekten 0 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=2 → 2 istekten 0 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=0, $total=5 → 5 istekten 0 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=0 → 0 istekten 1 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=1 → 1 istekten 1 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=2 → 2 istekten 1 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=1, $total=5 → 5 istekten 1 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=0 → 0 istekten 2 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=1 → 1 istekten 2 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=2 → 2 istekten 2 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=2, $total=5 → 5 istekten 2 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=0 → 0 istekten 5 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=1 → 1 istekten 5 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=2 → 2 istekten 5 tanesine parolayla izin ver
+  $action=allow_some, $check_by=password, $selected=5, $total=5 → 5 istekten 5 tanesine parolayla izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=0 → 0 istekten 0 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=1 → 1 istekten 0 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=2 → 2 istekten 0 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=0, $total=5 → 5 istekten 0 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=0 → 0 istekten 1 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=1 → 1 istekten 1 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=2 → 2 istekten 1 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=1, $total=5 → 5 istekten 1 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=0 → 0 istekten 2 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=1 → 1 istekten 2 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=2 → 2 istekten 2 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=2, $total=5 → 5 istekten 2 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=0 → 0 istekten 5 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=1 → 1 istekten 5 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=2 → 2 istekten 5 tanesine ekran kilidiyle izin ver
+  $action=allow_some, $check_by=screen_lock, $selected=5, $total=5 → 5 istekten 5 tanesine ekran kilidiyle izin ver
   $action=allow_some, $check_by=then_verify, $selected=0, $total=0 → 0 istekten 0 tanesine kimlik doğrulamasıyla izin ver
   $action=allow_some, $check_by=then_verify, $selected=0, $total=1 → 1 istekten 0 tanesine kimlik doğrulamasıyla izin ver
   $action=allow_some, $check_by=then_verify, $selected=0, $total=2 → 2 istekten 0 tanesine kimlik doğrulamasıyla izin ver
@@ -2598,19 +2636,21 @@ signed/confirm_action
   $action=allow_some, $check_by=windows_hello, $selected=5, $total=1 → 1 istekten 5 tanesine Windows Hello ile izin ver
   $action=allow_some, $check_by=windows_hello, $selected=5, $total=2 → 2 istekten 5 tanesine Windows Hello ile izin ver
   $action=allow_some, $check_by=windows_hello, $selected=5, $total=5 → 5 istekten 5 tanesine Windows Hello ile izin ver
-  $action=approve, $check_by=face → Yüzünüzle onayla
+  $action=approve, $check_by=face → Yüz tanımayla onayla
   $action=approve, $check_by=face_id → Face ID ile onayla
-  $action=approve, $check_by=fingerprint → Parmak izinizle onayla
-  $action=approve, $check_by=password → Parolanızla onayla
-  $action=approve, $check_by=screen_lock → Ekran kilidinizle onayla
+  $action=approve, $check_by=fingerprint → Parmak iziyle onayla
+  $action=approve, $check_by=icon → Onayla
+  $action=approve, $check_by=password → Parolayla onayla
+  $action=approve, $check_by=screen_lock → Ekran kilidiyle onayla
   $action=approve, $check_by=then_verify → Kimlik doğrulamasıyla onayla
   $action=approve, $check_by=touch_id → Touch ID ile onayla
   $action=approve, $check_by=windows_hello → Windows Hello ile onayla
-  $action=use_new, $check_by=face → Yeni ayarları yüzünüzle kullan
+  $action=use_new, $check_by=face → Yeni ayarları yüz tanımayla kullan
   $action=use_new, $check_by=face_id → Yeni ayarları Face ID ile kullan
-  $action=use_new, $check_by=fingerprint → Yeni ayarları parmak izinizle kullan
-  $action=use_new, $check_by=password → Yeni ayarları parolanızla kullan
-  $action=use_new, $check_by=screen_lock → Yeni ayarları ekran kilidinizle kullan
+  $action=use_new, $check_by=fingerprint → Yeni ayarları parmak iziyle kullan
+  $action=use_new, $check_by=icon → Yeni ayarları kullan
+  $action=use_new, $check_by=password → Yeni ayarları parolayla kullan
+  $action=use_new, $check_by=screen_lock → Yeni ayarları ekran kilidiyle kullan
   $action=use_new, $check_by=then_verify → Yeni ayarları kimlik doğrulamasıyla kullan
   $action=use_new, $check_by=touch_id → Yeni ayarları Touch ID ile kullan
   $action=use_new, $check_by=windows_hello → Yeni ayarları Windows Hello ile kullan
@@ -2741,5 +2781,7 @@ standing/ask_again_unknown
   İşlemin başarılı olup olmadığı bilinmiyor.
 
 Terms not reached by a message
+  -check-method[icon] → kimlik doğrulamasıyla
   -check-method[then_verify] → kimlik doğrulamasıyla
+  -check-method-first[icon] → Kimlik doğrulamasıyla
   -check-method-first[then_verify] → Kimlik doğrulamasıyla

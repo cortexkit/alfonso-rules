@@ -208,11 +208,11 @@ fonso_gone
 
 fonso_not_made_here
     all: Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
-        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
     on studio: Şu anda studio bilgisayarında yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
-        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
     on one without a name: Şu anda o bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
-        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonso’yu başka bir bilgisayara taşıyın.
+        help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.
 
 fonsos_unavailable
     all: Fonsolar ve Projeler yanıt vermiyor, bu yüzden Fonso listeniz gösterilemiyor.
@@ -315,7 +315,7 @@ local_programs_unavailable
         help: Biraz sonra yeniden deneyin.
 
 mail_limits_unknown
-    all: Hizmet Bağlantıları yeni başladı ve bu Fonso’nun hangi e-postaları kullanabileceğini henüz bilmiyor.
+    all: Hizmet Bağlantıları yeni başladı ve bu Fonsonun hangi e-postaları kullanabileceğini henüz bilmiyor.
         help: Biraz sonra yeniden deneyin.
 
 newer_version_for_denial
@@ -954,49 +954,49 @@ row_all_tools (label)
     all: Bike Rides: Tüm araçlar
 
 row_bot_default (sentence)
-    all: model.json olarak “issue” kayıtlarını ve yorumları okuyabilir, tepki ekleyebilir
+    all: model.json olarak issue kayıtlarını ve yorumları okuyabilir, tepki ekleyebilir
 
 row_bot_issues (sentence)
-    all: model.json yeni “issue” kayıtları açabilir. Şu anda hiçbir deposu yok.
+    all: model.json yeni issue kayıtları açabilir. Şu anda hiçbir deposu yok.
 
 row_bot_issues_heading (label)
-    all: model.json olarak “issue” oluşturmak
+    all: model.json olarak issue açmak
 
 row_bot_issues_on (sentence)
-    all: model.json şu depolarda yeni “issue” kayıtları açabilir: a.txt, b.txt ve c.txt.
-    repositories 1 of 1: model.json, a.txt deposunda yeni “issue” kayıtları açabilir.
-    repositories 2 of 2: model.json şu depolarda yeni “issue” kayıtları açabilir: a.txt ve b.txt.
-    repositories 2 of 3: model.json şu depolarda yeni “issue” kayıtları açabilir: a.txt, b.txt ve 1 tane daha.
-    repositories 2 of 7: model.json şu depolarda yeni “issue” kayıtları açabilir: a.txt, b.txt ve 5 tane daha.
-    repositories 2 of 1000002: model.json şu depolarda yeni “issue” kayıtları açabilir: a.txt, b.txt ve 1000000 tane daha.
+    all: model.json şu depolarda yeni issue kayıtları açabilir: a.txt, b.txt ve c.txt.
+    repositories 1 of 1: model.json, a.txt deposunda yeni issue kayıtları açabilir.
+    repositories 2 of 2: model.json şu depolarda yeni issue kayıtları açabilir: a.txt ve b.txt.
+    repositories 2 of 3: model.json şu depolarda yeni issue kayıtları açabilir: a.txt, b.txt ve 1 tane daha.
+    repositories 2 of 7: model.json şu depolarda yeni issue kayıtları açabilir: a.txt, b.txt ve 5 tane daha.
+    repositories 2 of 1000002: model.json şu depolarda yeni issue kayıtları açabilir: a.txt, b.txt ve 1000000 tane daha.
 
 row_bot_pull_requests (sentence)
-    all: model.json yeni “pull request” kayıtları açabilir. Şu anda hiçbir deposu yok.
+    all: model.json yeni pull request kayıtları açabilir. Şu anda hiçbir deposu yok.
 
 row_bot_pull_requests_heading (label)
-    all: model.json olarak “pull request” oluşturmak
+    all: model.json olarak pull request açmak
 
 row_bot_pull_requests_on (sentence)
-    all: model.json şu depolarda yeni “pull request” kayıtları açabilir: a.txt, b.txt ve c.txt.
-    repositories 1 of 1: model.json, a.txt deposunda yeni “pull request” kayıtları açabilir.
-    repositories 2 of 2: model.json şu depolarda yeni “pull request” kayıtları açabilir: a.txt ve b.txt.
-    repositories 2 of 3: model.json şu depolarda yeni “pull request” kayıtları açabilir: a.txt, b.txt ve 1 tane daha.
-    repositories 2 of 7: model.json şu depolarda yeni “pull request” kayıtları açabilir: a.txt, b.txt ve 5 tane daha.
-    repositories 2 of 1000002: model.json şu depolarda yeni “pull request” kayıtları açabilir: a.txt, b.txt ve 1000000 tane daha.
+    all: model.json şu depolarda yeni pull request kayıtları açabilir: a.txt, b.txt ve c.txt.
+    repositories 1 of 1: model.json, a.txt deposunda yeni pull request kayıtları açabilir.
+    repositories 2 of 2: model.json şu depolarda yeni pull request kayıtları açabilir: a.txt ve b.txt.
+    repositories 2 of 3: model.json şu depolarda yeni pull request kayıtları açabilir: a.txt, b.txt ve 1 tane daha.
+    repositories 2 of 7: model.json şu depolarda yeni pull request kayıtları açabilir: a.txt, b.txt ve 5 tane daha.
+    repositories 2 of 1000002: model.json şu depolarda yeni pull request kayıtları açabilir: a.txt, b.txt ve 1000000 tane daha.
 
 row_bot_speak (sentence)
-    all: model.json, “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir. Şu anda hiçbir deposu yok.
+    all: model.json, issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir. Şu anda hiçbir deposu yok.
 
 row_bot_speak_heading (label)
     all: model.json olarak yazmak
 
 row_bot_speak_on (sentence)
-    all: model.json, şu depolardaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve c.txt.
-    repositories 1 of 1: model.json, a.txt deposundaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir.
-    repositories 2 of 2: model.json, şu depolardaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt ve b.txt.
-    repositories 2 of 3: model.json, şu depolardaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve 1 tane daha.
-    repositories 2 of 7: model.json, şu depolardaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve 5 tane daha.
-    repositories 2 of 1000002: model.json, şu depolardaki “issue” ve “pull request” kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bunları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve 1000000 tane daha.
+    all: model.json, şu depolardaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve c.txt.
+    repositories 1 of 1: model.json, a.txt deposundaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir.
+    repositories 2 of 2: model.json, şu depolardaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt ve b.txt.
+    repositories 2 of 3: model.json, şu depolardaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve 1 tane daha.
+    repositories 2 of 7: model.json, şu depolardaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve 5 tane daha.
+    repositories 2 of 1000002: model.json, şu depolardaki issue ve pull request kayıtlarına yorum yapabilir, inceleme ve tepki ekleyebilir, bu kayıtları düzenleyebilir, kapatabilir ve yeniden açabilir: a.txt, b.txt ve 1000000 tane daha.
 
 row_bot_speak_on_heading (label)
     all: Şu depolarda model.json olarak yazmak: a.txt, b.txt ve c.txt

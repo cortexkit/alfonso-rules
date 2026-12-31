@@ -156,3 +156,82 @@ fn a_message_whose_folder_is_gone_names_the_folder_if_the_computer_did() {
         assert!(app.offers("m1").send_again);
     }
 }
+
+/// A no to the card about the cost is the person's word. Nothing asks them again until they press "Send again" themselves, whatever class
+/// the runner gives the refusal, and then it's a new request.
+#[test]
+fn a_message_whose_cost_wasnt_allowed_waits_for_the_person() {
+    let detail = json!({"limit": {"reason": "declined"}});
+    let refused = |class| {
+        json!({"code": "runner_refused", "detail": {
+            "class": class, "runnerCode": "spend_limit_reached", "limit": {"reason": "declined"},
+        }})
+    };
+    for (answer, is_refused) in [
+        (
+            json!({"ok": false, "code": "not_delivered", "reason": "spend_limit_reached", "detail": detail}),
+            false,
+        ),
+        (
+            json!({"ok": false, "code": "not_delivered", "reason": "error", "runnerCode": "spend_limit_reached",
+                "terminal": true, "detail": detail}),
+            false,
+        ),
+        (refused("transient"), true),
+        (refused("final"), true),
+    ] {
+        let mut app = App::at_studio();
+        let request = app.sends("m1");
+        let next = if is_refused {
+            app.refuses(&request, "runner_refused", &answer["detail"].to_string())
+        } else {
+            app.answers(&request, &answer.to_string())
+        };
+        assert_eq!(next, []);
+        assert_eq!(app.why("m1"), Why::CostDeclined);
+        assert_eq!(app.waits(24 * 60 * MINUTE), [], "{answer}");
+
+        app.offers_retry_at(studio());
+        let entry = json!({"state": "unsent", "reason": "spend_limit_reached", "detail": detail});
+        app.shows(&[("m1", Shows::read("refused", entry.as_object().unwrap()))]);
+        assert_eq!(app.why("m1"), Why::CostDeclined);
+        guarded(&app.wants_again("m1", "m2"), "m1", "m2");
+    }
+
+    // A full limit with room later on is another matter, and so is a reason of a later version.
+    for reason in ["limit_reached", "later"] {
+        let entry = json!({"state": "unsent", "reason": "spend_limit_reached",
+            "detail": {"limit": {"reason": reason}}});
+        let mut app = App::at_studio();
+        app.has_taken("m1");
+        app.shows(&[("m1", Shows::read("refused", entry.as_object().unwrap()))]);
+        assert_ne!(app.why("m1"), Why::CostDeclined);
+    }
+}
+
+/// What Chat Views sends after such a no: the refusal of a message it was just given, and the entry of one that had waited.
+#[test]
+fn a_recorded_no_to_the_cost_stops_the_message() {
+    const REFUSED: &str =
+        include_str!("../../../chat-facts/fixtures/chat-list-declined-v1/refused.json");
+    const UNSENT: &str =
+        include_str!("../../../chat-facts/fixtures/chat-list-declined-v1/unsent.json");
+    let mut app = App::at_studio();
+    let request = app.sends("m1");
+    assert_eq!(app.refuses(&request, "runner_refused", REFUSED), []);
+    assert_eq!(app.why("m1"), Why::CostDeclined);
+    assert_eq!(app.waits(24 * 60 * MINUTE), []);
+
+    let entry: serde_json::Value = serde_json::from_str(UNSENT).unwrap();
+    let mut app = App::at_studio();
+    app.has_taken("m1");
+    app.shows(&[(
+        "m1",
+        Shows::read(
+            entry["state"].as_str().unwrap(),
+            entry["content"].as_object().unwrap(),
+        ),
+    )]);
+    assert_eq!(app.why("m1"), Why::CostDeclined);
+    assert_eq!(app.waits(24 * 60 * MINUTE), []);
+}

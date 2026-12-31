@@ -672,6 +672,9 @@ spend_voice_offline = Not turned into text: what your other computers have spent
 # Speech-to-text was prevented for a reason the app cannot name.
 spend_voice_unknown = Not turned into text: a spending limit holds it back for now.
 
+# Speech-to-text was not started because the person answered “Don’t allow” on the card that asked about its cost. No limit has to be reached for that.
+spend_voice_declined = Not turned into text: you didn’t allow what it costs.
+
 # The key used to pay for speech-to-text reached its own limit.
 spend_voice_key = Not turned into text: the key that would pay for it has reached its spending limit.
 
@@ -684,11 +687,20 @@ spend_dictation_offline = Dictation stopped: what your other computers have spen
 # Live dictation stopped because of a spending rule the app cannot name.
 spend_dictation_unknown = Dictation stopped: a spending limit holds it back for now.
 
+# Live dictation stopped because the person answered “Don’t allow” on the card that asked about its cost.
+spend_dictation_declined = Dictation stopped: you didn’t allow what it costs.
+
 # A message is returned unsent because its spending check was for a different key or amount.
 spend_send_changed = The spending check was for a different key or cost. Send it again to check the current cost.
 
+# Line below a message of the person that was never sent: they answered “Don’t allow” on the card that asked about its cost. “It” is the message. They can send it again, and are asked again then.
+spend_send_declined = You didn’t allow what this message costs, so it wasn’t sent.
+
 # A reply failed to start because its spending check was for a different key or amount.
 spend_run_changed = No answer: the spending check was for a different key or cost. Send a new message to check the current cost.
+
+# Line at a chat’s end. The person answered “Don’t allow” on the card that asked about the next paid step. “It” is the Fonso’s reply, and what it did before stands above.
+spend_run_declined = You didn’t allow the next step’s cost, so it stopped here.
 
 # The reply ended because the Fonso's model account is at a limit, by the kind of limit the runner reported.
 account_limit = { $window ->

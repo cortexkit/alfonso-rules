@@ -329,6 +329,8 @@ pub enum Why {
     SpendingPlacementChanged,
     /// Spending could not be checked, so the message was not delivered.
     SpendCheckUnavailable,
+    /// The person has answered no to the card about its cost. The limit may have room. Sending again asks with a new card.
+    CostDeclined,
     /// The Fonso's program isn't on this computer, or the only copy of it doesn't run. The computer has recorded nothing, so the
     /// same message goes through once the program is installed.
     NoProgram {

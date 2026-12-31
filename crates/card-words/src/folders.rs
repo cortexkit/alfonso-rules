@@ -9,17 +9,14 @@
 mod emoji;
 mod path;
 mod shown;
-mod words {
-    include!(concat!(env!("OUT_DIR"), "/words.rs"));
-}
 
 use std::collections::BTreeSet;
 
 use sentences::{Filling, Language, Of, Piece, Sentence};
 
+use crate::words::folders as w;
 use path::Path;
 use shown::shown;
-use words::folders as w;
 
 /// The id of the answer that the asking service suggests. The others end in a number.
 const SUGGESTED: &str = "allow_scope";

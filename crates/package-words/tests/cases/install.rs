@@ -492,8 +492,8 @@ pub(crate) fn install(page: &mut Reads) {
 
 fn buttons(page: &mut Reads) {
     let l = page.language;
-    let checks = every!(vec![CheckBy::Fingerprint, CheckBy::Face, CheckBy::ScreenLock, CheckBy::FaceId, CheckBy::TouchId, CheckBy::WindowsHello, CheckBy::Password, CheckBy::ThenVerify];
-        CheckBy::Fingerprint, CheckBy::Face, CheckBy::ScreenLock, CheckBy::FaceId, CheckBy::TouchId, CheckBy::WindowsHello, CheckBy::Password, CheckBy::ThenVerify);
+    let checks = every!(vec![CheckBy::Icon, CheckBy::Fingerprint, CheckBy::Face, CheckBy::ScreenLock, CheckBy::FaceId, CheckBy::TouchId, CheckBy::WindowsHello, CheckBy::Password, CheckBy::ThenVerify];
+        CheckBy::Icon, CheckBy::Fingerprint, CheckBy::Face, CheckBy::ScreenLock, CheckBy::FaceId, CheckBy::TouchId, CheckBy::WindowsHello, CheckBy::Password, CheckBy::ThenVerify);
     page.case("Installing · The yes, with each way to check who is there");
     for what in whats() {
         for computer in [0, 3] {

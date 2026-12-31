@@ -334,12 +334,16 @@ spend_voice_limit = 未转换为文字：已达到支出限额。
 spend_voice_card = 未转换为文字：已达到支出限额。请先在卡片上批准，再试一次。
 spend_voice_offline = 未转换为文字：目前无法检查你其他电脑的支出。
 spend_voice_unknown = 未转换为文字：目前受支出限额限制。
+spend_voice_declined = 未转换为文字：你没有同意支付这笔费用。
 spend_voice_key = 未转换为文字：用来付费的密钥已达到它的支出限额。
 spend_dictation_limit = 听写已停止：已达到支出限额。
 spend_dictation_offline = 听写已停止：目前无法检查你其他电脑的支出。
 spend_dictation_unknown = 听写已停止：目前受支出限额限制。
+spend_dictation_declined = 听写已停止：你没有同意支付这笔费用。
 spend_send_changed = 先前核对支出时用的是另一个密钥或不同的费用。请再次发送这条消息，核对当前费用。
+spend_send_declined = 你没有同意支付发送这条消息的费用，因此消息未发送。
 spend_run_changed = 没有回复：先前核对支出时用的是另一个密钥或不同的费用。请发送一条新消息，核对当前费用。
+spend_run_declined = 你没有同意支付下一步的费用，因此回复到这里就停止了。
 account_limit = { $window ->
     [five_hour] 没有回复：这个 Fonso 的账户已达到 5 小时用量限额。
     [seven_day] 没有回复：这个 Fonso 的账户已达到每周用量限额。

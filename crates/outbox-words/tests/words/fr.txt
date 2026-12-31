@@ -2032,6 +2032,9 @@ Stopped: Spending changed
 Stopped: Spend check unavailable
   Envoi impossible | Vos dépenses n’ont pas pu être vérifiées. Ce message n’a donc pas été envoyé.
 
+Stopped: Cost declined
+  Envoi impossible | Vous n’avez pas autorisé la dépense liée à ce message. Il n’a donc pas été envoyé.
+
 Stopped: Program missing
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
     Envoi impossible | Claude Code n’est pas installé sur Den. Installez-le, puis renvoyez le message. [InstallProgram("claude-code")]

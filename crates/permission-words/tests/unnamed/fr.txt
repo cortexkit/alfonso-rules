@@ -1082,6 +1082,31 @@ Allow again while another computer is still starting, for long
   Autoriser à nouveau avec votre empreinte
   Faites défiler jusqu’en bas pour autoriser à nouveau
 
+Signed change · Confirm · Icon
+  Confirmer cette autorisation ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être confirmé qu’en bloc.
+  Confirmer
+  Faites défiler jusqu’en bas pour pouvoir confirmer
+
+Signed change · AllowAgain · Icon
+  Laisser un Fonso refaire la demande ?
+  Pour : un Fonso
+  [As written] Cedar may mail the press list.
+  [As written] Only with the work account.
+  Sur tous les ordinateurs
+  Expiration : <at 1800000010000>
+  Cela forme un tout et ne peut être autorisé à nouveau qu’en bloc.
+  Ce refus cessera de s’appliquer sur tous vos ordinateurs.
+  La personne ou le programme concerné vous demandera l’autorisation la prochaine fois.
+  Ce que vous aviez autorisé auparavant redevient valable, sauf si un autre « Ne pas autoriser » s’y applique.
+  Autoriser à nouveau
+  Faites défiler jusqu’en bas pour autoriser à nouveau
+
 Signed change · Confirm · FaceId
   Confirmer cette autorisation ?
   Pour : un Fonso

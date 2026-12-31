@@ -2032,6 +2032,9 @@ Stopped: Spending changed
 Stopped: Spend check unavailable
   Couldn’t be sent | Your spending couldn’t be checked, so this wasn’t sent.
 
+Stopped: Cost declined
+  Couldn’t be sent | You didn’t allow what this message costs, so it wasn’t sent.
+
 Stopped: Program missing
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named, chat / Android named, chat / iPhone named, chat / iPad named, chat / computer remote named, room / Android named, room / iPhone named, room / iPad named, room / computer remote named
     Couldn’t be sent | Claude Code isn’t installed on Den. Install it, then send again. [InstallProgram("claude-code")]

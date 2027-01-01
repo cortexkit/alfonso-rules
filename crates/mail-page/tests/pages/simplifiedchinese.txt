@@ -144,6 +144,17 @@ the list to pick from: closed, not allowed, not readable
     [连接邮箱账户…]
     如果使用 Apple Mail，请在 Birch 上的“邮件”应用中添加账户。
 
+a new address
+    分配给 Mira
+    billing@example.com
+    | *这会限制 Mira 的 Gmail 和 Apple Mail 工具：在所有账户中都只能访问已分配的邮件。*
+    | 这项限制不影响浏览器、文件、命令或你自己添加的服务器。Mira 的聊天中已有的邮件会保留。
+    邮件规则 [哪些邮件算在内？]
+    [添加规则: 发件人 / 主题包含]
+    Alfonso 找到发往这个地址的新邮件时，Mira 会收到通知，也可以阅读这些邮件。不包括附件。
+    (限制访问并分配 ✓)
+      until the end was seen: [向下滚动以分配]
+
 a new address with a rule, its end seen
     分配给 Mira
     billing@example.com
@@ -154,6 +165,16 @@ a new address with a rule, its end seen
     主题包含: Invoice
     Alfonso 找到由 ada@example.org 发往这个地址、主题包含“Invoice”的新邮件时，Mira 会收到通知，也可以阅读这些邮件。发往这个地址的其他邮件不在这条规则的通知和读取范围内。不包括附件。
     [限制访问并分配 ✓]
+
+a new address that another Fonso has, its end not seen yet
+    分配给 Mira
+    studio@example.com
+    | 目前，Cedar 会收到这些邮件的通知。重新分配地址后，Cedar 不会再收到通知，也不能再打开这些邮件。聊天中已有的内容会保留。
+    邮件规则 [哪些邮件算在内？]
+    [添加规则: 发件人 / 主题包含]
+    Alfonso 找到发往这个地址的新邮件时，Mira 会收到通知，也可以阅读这些邮件。不包括附件。
+    (重新分配给 Mira ✓)
+      until the end was seen: [向下滚动以重新分配]
 
 a new address that another Fonso has, and the access gets limited
     分配给 Mira

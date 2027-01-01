@@ -7214,6 +7214,467 @@ Recorded review · catalog-review-v2.20/flow-growth-text.json · get-without-gro
   Kullananlar
   Kullanan Fonso yok
 
+Recorded review · catalog-review-v2.20/flow-template-text.json · prepare-without
+  Yüklemeyi incele
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” bu güncellemeden sonra daha fazlasını yapabilir
+  Şablon ayarları değişti.
+  Otomasyon şablonu değişti.
+  ☐ “Both limits” otomasyonuna ek erişim izni ver
+  “Copy limit” bu güncellemeden sonra daha fazlasını yapabilir
+  Otomasyon şablonu değişti.
+  ☐ “Copy limit” otomasyonuna ek erişim izni ver
+  “Setting limit” bu güncellemeden sonra daha fazlasını yapabilir
+  Şablon ayarları değişti.
+  ☐ “Setting limit” otomasyonuna ek erişim izni ver
+  [ Kimlik doğrulamasıyla yükle ]
+  İnceleme, seçilen paket sürümleriyle eşleşmiyor.
+  Süresi <left until 600000> sonra doluyor
+  [ Yeniden kontrol et ]
+  [ Vazgeç ]
+  Genel bakış / Ayrıntılar
+  ‹Test-vector flow; only its id and version are exercised›
+  Bu paketler, CortexKit dışındaki yayıncılardan geliyor.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/longer-running›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Longer running›
+  ‹@example/longer-running›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  Kullananlar
+  Kullanan Fonso yok
+
+Recorded review · catalog-review-v2.20/flow-template-text.json · prepare-with
+  Yüklemeyi incele
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” bu güncellemeden sonra daha fazlasını yapabilir
+  Şablon ayarları değişti.
+    ‹The setting "Count" allows more than before.›
+  Otomasyon şablonu değişti.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ “Both limits” otomasyonuna ek erişim izni ver
+  “Copy limit” bu güncellemeden sonra daha fazlasını yapabilir
+  Otomasyon şablonu değişti.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ “Copy limit” otomasyonuna ek erişim izni ver
+  “Setting limit” bu güncellemeden sonra daha fazlasını yapabilir
+  Şablon ayarları değişti.
+    ‹The setting "Count" allows more than before.›
+  ☐ “Setting limit” otomasyonuna ek erişim izni ver
+  [ Kimlik doğrulamasıyla yükle ]
+  İnceleme, seçilen paket sürümleriyle eşleşmiyor.
+  Süresi <left until 600000> sonra doluyor
+  [ Yeniden kontrol et ]
+  [ Vazgeç ]
+  Genel bakış / Ayrıntılar
+  ‹Test-vector flow; only its id and version are exercised›
+  Bu paketler, CortexKit dışındaki yayıncılardan geliyor.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/longer-running›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Longer running›
+  ‹@example/longer-running›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  Kullananlar
+  Kullanan Fonso yok
+
+Recorded review · catalog-review-v2.20/flow-template-words.json · prepare-without
+  Yüklemeyi incele
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” bu güncellemeden sonra daha fazlasını yapabilir
+  Şablon ayarları değişti.
+    ‹The setting "Count" allows more than before.›
+  Otomasyon şablonu değişti.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ “Both limits” otomasyonuna ek erişim izni ver
+  “Copy limit” bu güncellemeden sonra daha fazlasını yapabilir
+  Otomasyon şablonu değişti.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ “Copy limit” otomasyonuna ek erişim izni ver
+  “Due date” bu güncellemeden sonra daha fazlasını yapabilir
+  Otomasyon şablonu değişti.
+    ‹Board items that wait for it now show its time as their due date.›
+  ☐ “Due date” otomasyonuna ek erişim izni ver
+  “Many settings” bu güncellemeden sonra daha fazlasını yapabilir
+  Şablon ayarları değişti.
+    ‹The setting "First limit" allows more than before. The setting "Second limit" allows more than before. The setting "Third limit" allows more than before. Other template rules also changed.›
+  ☐ “Many settings” otomasyonuna ek erişim izni ver
+  “Setting limit” bu güncellemeden sonra daha fazlasını yapabilir
+  Şablon ayarları değişti.
+    ‹The setting "Count" allows more than before.›
+  ☐ “Setting limit” otomasyonuna ek erişim izni ver
+  [ Kimlik doğrulamasıyla yükle ]
+  İnceleme, seçilen paket sürümleriyle eşleşmiyor.
+  Süresi <left until 600000> sonra doluyor
+  [ Yeniden kontrol et ]
+  [ Vazgeç ]
+  Genel bakış / Ayrıntılar
+  ‹Test-vector flow; only its id and version are exercised›
+  Bu paketler, CortexKit dışındaki yayıncılardan geliyor.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/due-date›
+  ‹@example/many-settings›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Due date›
+  ‹@example/due-date›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹at: A time at most 7 days ahead›
+  Ne zaman çalışır: ‹once, at a time each Fonso sets›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Many settings›
+  ‹@example/many-settings›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹First limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Second limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Third limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fourth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fifth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Sixth limit: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  Kullananlar
+  Kullanan Fonso yok
+
+Recorded review · catalog-review-v2.20/flow-template-words.json · prepare-with
+  Yüklemeyi incele
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” bu güncellemeden sonra daha fazlasını yapabilir
+  “Count” ayarı artık eskisinden fazlasına izin veriyor.
+  Bir Fonsonun bu otomasyondan en fazla 5 kopyası olabilir. Önceki sınır: 2.
+  ☐ “Both limits” otomasyonuna ek erişim izni ver
+  “Copy limit” bu güncellemeden sonra daha fazlasını yapabilir
+  Bir Fonsonun bu otomasyondan en fazla 5 kopyası olabilir. Önceki sınır: 2.
+  ☐ “Copy limit” otomasyonuna ek erişim izni ver
+  “Due date” bu güncellemeden sonra daha fazlasını yapabilir
+  Bu otomasyonu bekleyen pano maddelerinde artık otomasyonun planlanan çalışma zamanı bitiş tarihi olarak gösterilir.
+  ☐ “Due date” otomasyonuna ek erişim izni ver
+  “Many settings” bu güncellemeden sonra daha fazlasını yapabilir
+  “First limit” ayarı artık eskisinden fazlasına izin veriyor.
+  “Second limit” ayarı artık eskisinden fazlasına izin veriyor.
+  “Third limit” ayarı artık eskisinden fazlasına izin veriyor.
+  “Fourth limit” ayarı artık eskisinden fazlasına izin veriyor.
+  “Fifth limit” ayarı artık eskisinden fazlasına izin veriyor.
+  “Sixth limit” ayarı artık eskisinden fazlasına izin veriyor.
+  ☐ “Many settings” otomasyonuna ek erişim izni ver
+  “Setting limit” bu güncellemeden sonra daha fazlasını yapabilir
+  “Count” ayarı artık eskisinden fazlasına izin veriyor.
+  ☐ “Setting limit” otomasyonuna ek erişim izni ver
+  [ Kimlik doğrulamasıyla yükle ]
+  İnceleme, seçilen paket sürümleriyle eşleşmiyor.
+  Süresi <left until 600000> sonra doluyor
+  [ Yeniden kontrol et ]
+  [ Vazgeç ]
+  Genel bakış / Ayrıntılar
+  ‹Test-vector flow; only its id and version are exercised›
+  Bu paketler, CortexKit dışındaki yayıncılardan geliyor.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/due-date›
+  ‹@example/many-settings›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Due date›
+  ‹@example/due-date›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹at: A time at most 7 days ahead›
+  Ne zaman çalışır: ‹once, at a time each Fonso sets›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Many settings›
+  ‹@example/many-settings›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹First limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Second limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Third limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fourth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fifth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Sixth limit: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Otomasyon
+  ‹@example›
+  Sürüm 1.0.0 → 2.0.0
+  Güncellenecek
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Okuyabildikleri: Hiçbir şey
+  Değiştirebildikleri: Hiçbir şey
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Ne zaman çalışır: ‹Every minute›
+  Açıklama: ‹Run the example automation.›
+  [ Ayrıntılar ]
+  [ Kaynak kodu ]
+  [ Dosyaları karşılaştır ]
+  Kullananlar
+  Kullanan Fonso yok
+
 Recorded review · catalog-review-v2.20/google-slack-google-calendar-first-install.json · app-google-calendar-first-install
   Yüklemeyi incele
   ‹Google Calendar›

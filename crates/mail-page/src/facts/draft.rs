@@ -3,7 +3,7 @@
 use serde::{Deserialize, Serialize};
 use unicode_normalization::{UnicodeNormalization as _, char::is_combining_mark};
 
-use super::Limits;
+use super::{LIMITS, Limits};
 use crate::Private;
 
 const ADDRESS_LENGTH: usize = 100;
@@ -186,10 +186,18 @@ impl Draft {
         }
     }
 
-    /// The rule as it stands there, without what isn't complete.
+    /// What it is once the person leaves the field for senders.
+    fn ended(&self, limits: Limits) -> Self {
+        let mut ended = self.clone();
+        ended.end_from(limits);
+        ended
+    }
+
+    /// The rule as it stands there, without what isn't complete. A sender that is still being typed counts as soon as it's an address, so
+    /// leaving the field changes nothing on the page. Otherwise a press on the button right after typing would mean a page that is gone.
     pub fn preview(&self) -> Rule {
         Rule {
-            from: self.from.clone().unwrap_or_default(),
+            from: self.ended(LIMITS).from.unwrap_or_default(),
             subject: self
                 .subject
                 .clone()
@@ -227,7 +235,7 @@ impl Draft {
     /// The rule to send, if everything in the fields is complete and accepted.
     pub fn rule(&self, limits: Limits) -> Option<Rule> {
         let rule = self.preview();
-        (self.typed_from.trim().is_empty()
+        (self.ended(limits).typed_from.trim().is_empty()
             && rule.from.len() <= limits.from
             && self.issue(Field::Subject, limits).is_none())
         .then_some(rule)

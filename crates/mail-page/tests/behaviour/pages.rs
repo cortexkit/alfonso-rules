@@ -17,7 +17,7 @@ use crate::{
 const HOUR: i64 = 3_600_000;
 
 /// The pages that are written down in every language.
-const CHOSEN: [&str; 17] = [
+const CHOSEN: [&str; 19] = [
     "the list, and the computer that looks doesn't answer",
     "a problem: Mail is closed",
     "a problem: the limit, until tomorrow",
@@ -29,7 +29,9 @@ const CHOSEN: [&str; 17] = [
     "the limit waits for a computer that this phone doesn't know",
     "the list to pick from",
     "the list to pick from: closed, not allowed, not readable",
+    "a new address",
     "a new address with a rule, its end seen",
+    "a new address that another Fonso has, its end not seen yet",
     "a new address that another Fonso has, and the access gets limited",
     "the answer got lost",
     "nobody could say what became of it",
@@ -353,6 +355,15 @@ fn all() -> Vec<(&'static str, App)> {
             let mut app = App::opened();
             app.services.limited.insert(MIRA.into());
             app.pick("repairs@example.com");
+            app.answer_all();
+            app
+        },
+    );
+    add(
+        "a new address that another Fonso has, its end not seen yet",
+        {
+            let mut app = with_everything();
+            app.pick("studio@example.com");
             app.answer_all();
             app
         },

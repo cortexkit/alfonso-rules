@@ -92,3 +92,17 @@ another_computer = Sur un autre ordinateur…
 project_on_computer = Créez d’abord le projet sur l’ordinateur « { $computer } »
 project_on_other_computers = Créez d’abord le projet sur un autre de vos ordinateurs
 another_computer_search = serveur
+
+own_project = { $name } aura son propre projet, avec le même nom.
+own_project_unnamed = Le nouveau Fonso aura son propre projet, avec le même nom.
+making_project = Création du projet…
+making_both = Création de l’espace de travail et du projet…
+project_taken = Il existe déjà un projet nommé « { $name } ». Choisissez-le ou utilisez un autre nom.
+workspace_taken = Il existe déjà un espace de travail nommé « { $name } ». Choisissez-le ou utilisez un autre nom.
+no_project_taken = Il existe déjà un projet nommé « { $name } ». Donnez un autre nom au Fonso ou choisissez un projet.
+no_project_too_long = Le nom d’un projet peut comporter { $count } caractères au maximum. Donnez un nom plus court au Fonso ou choisissez un projet.
+workspace_gone = Cet espace de travail n’existe plus. Choisissez-en un autre.
+name_characters = Ce nom contient des caractères non autorisés.
+maybe_made = On ne sait pas si le projet a été créé. Réessayez : aucun doublon ne sera créé.
+not_made = Impossible de confirmer que c’est vous. Rien n’a été créé.
+made_not_hired = Le projet « { $name } » a bien été créé, mais personne n’a encore été recruté.

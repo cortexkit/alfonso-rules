@@ -144,6 +144,17 @@ the list to pick from: closed, not allowed, not readable
     [Connecter un compte de messagerie…]
     Pour Apple Mail, ajoutez le compte dans Mail sur Birch.
 
+a new address
+    Attribuer à Mira
+    billing@example.com
+    | *Avec les outils Gmail et Apple Mail, Mira ne pourra accéder qu’aux e-mails attribués. Cela vaut pour tous les comptes.*
+    | Cela ne limite pas le navigateur, les fichiers, les commandes ni les serveurs que vous avez ajoutés vous-même. Les e-mails déjà présents dans les discussions du Fonso Mira y restent.
+    E-mails entrants [Quels e-mails comptent ?]
+    [Ajouter une règle: De / L’objet contient]
+    Quand Alfonso trouve un nouvel e-mail envoyé à cette adresse, Mira reçoit un avis et peut le lire. Les pièces jointes ne sont pas incluses.
+    (Limiter l’accès et attribuer ✓)
+      until the end was seen: [Descendre pour attribuer]
+
 a new address with a rule, its end seen
     Attribuer à Mira
     billing@example.com
@@ -154,6 +165,16 @@ a new address with a rule, its end seen
     L’objet contient: Invoice
     Quand Alfonso trouve un nouvel e-mail de ada@example.org envoyé à cette adresse avec « Invoice » dans l’objet, Mira reçoit un avis et peut le lire. Cette règle ne signale pas les autres e-mails envoyés à cette adresse et ne permet pas de les lire. Les pièces jointes ne sont pas incluses.
     [Limiter l’accès et attribuer ✓]
+
+a new address that another Fonso has, its end not seen yet
+    Attribuer à Mira
+    studio@example.com
+    | Alfonso signale actuellement ces e-mails à Cedar. Si vous réattribuez l’adresse, Cedar ne recevra plus d’avis à leur sujet et ne pourra plus les ouvrir. Ce qui est déjà dans ses discussions y reste.
+    E-mails entrants [Quels e-mails comptent ?]
+    [Ajouter une règle: De / L’objet contient]
+    Quand Alfonso trouve un nouvel e-mail envoyé à cette adresse, Mira reçoit un avis et peut le lire. Les pièces jointes ne sont pas incluses.
+    (Réattribuer à Mira ✓)
+      until the end was seen: [Descendre pour réattribuer]
 
 a new address that another Fonso has, and the access gets limited
     Attribuer à Mira

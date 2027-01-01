@@ -176,6 +176,9 @@ move_to = { $fonso ->
    *[other] Neu zuweisen: { $fonso }
 }
 save = Speichern
+scroll_to_assign = Zum Zuweisen nach unten scrollen
+scroll_to_move = Zum Neuzuweisen nach unten scrollen
+scroll_to_save = Zum Speichern nach unten scrollen
 verify = Bestätige, dass du es bist
 unassign_ask = Zuweisung aufheben…
 

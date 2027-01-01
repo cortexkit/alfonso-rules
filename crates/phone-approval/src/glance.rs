@@ -423,16 +423,18 @@ fn ordinary_line(card: &Object<'_>, kind: &Kind) -> GlanceLine {
         }
     }
     let tool_names_its_target = *kind == Kind::ToolPermission && target.is_some();
-    let title_asks = title
-        .as_ref()
-        .is_some_and(|title| title.text.trim_end().ends_with('?'))
-        && prompt
-            .as_ref()
-            .is_none_or(|prompt| !prompt.text.contains('?'));
+    let title_asks = title_asks(title.as_ref(), prompt.as_ref());
     let chosen = if tool_names_its_target || title_asks {
         title.or(prompt)
     } else {
         prompt.or(title)
     };
     chosen.map_or(GlanceLine::Unreadable, GlanceLine::Question)
+}
+
+/// Whether the title is the card's question, and the prompt says more about it. A card on which both ask has its question in the prompt.
+pub(crate) fn title_asks(title: Option<&CardText>, prompt: Option<&CardText>) -> bool {
+    let asks =
+        |text: Option<&CardText>| text.is_some_and(|text| text.text.trim_end().ends_with('?'));
+    asks(title) && !asks(prompt)
 }

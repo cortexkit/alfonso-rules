@@ -128,6 +128,9 @@ assign = 分配
 limit_and_assign = 限制访问并分配
 move_to = 重新分配给 { $fonso }
 save = 保存
+scroll_to_assign = 向下滚动以分配
+scroll_to_move = 向下滚动以重新分配
+scroll_to_save = 向下滚动以保存
 verify = 请验证身份
 unassign_ask = 解除分配…
 

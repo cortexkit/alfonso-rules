@@ -13,3 +13,35 @@ agents_and_projects_too_old
 fonsos_not_taken_over
     all: Yedekteki Fonsoları devralmak
         help: Yedekte hangi bilgisayardan alındığı yazmıyor, bu yüzden Fonsolar otomatik olarak devralınmadı. Bunu “Bilgisayarlar” sayfasında yapabilirsiniz.
+
+Phrases
+
+ask_create_project (sentence)
+    all: “model.json” bilgisayarında “model.json” adlı proje oluşturulsun mu?
+
+ask_create_project_and_workspace (sentence)
+    all: “model.json” bilgisayarında “model.json” adlı yeni bir çalışma alanı ve içinde “model.json” adlı proje oluşturulsun mu?
+
+ask_create_project_in (sentence)
+    all: “model.json” bilgisayarındaki “model.json” adlı çalışma alanında “model.json” adlı proje oluşturulsun mu?
+
+ask_create_workspace (sentence)
+    all: “model.json” bilgisayarında “model.json” adlı çalışma alanı oluşturulsun mu?
+
+ask_mail_assign (sentence)
+    all: “model.json”, “model.json” bilgisayarında “model.json” adresine gelen e-postaları okuyabilsin mi?
+
+ask_mail_assign_and_limit (sentence)
+    all: “model.json”, “model.json” bilgisayarında “model.json” adresine gelen e-postaları okuyabilsin ve tüm bilgisayarlarda diğer e-postalara erişimi kaldırılsın mı?
+
+ask_mail_lift_limit (sentence)
+    all: “model.json”, buna izin veren her bilgisayarda Gmail ve Apple Mail üzerinden tüm e-postalara yeniden erişebilsin mi?
+
+ask_mail_move (sentence)
+    all: “model.json” bilgisayarında “model.json” adresine gelen e-postalar artık “model.json” adlı Fonsoya atansın mı?
+
+ask_mail_move_and_limit (sentence)
+    all: “model.json” bilgisayarında “model.json” adresine gelen e-postalar artık “model.json” adlı Fonsoya atansın ve bu Fonso için tüm bilgisayarlarda diğer e-postalara erişim kaldırılsın mı?
+
+ask_mail_widen (sentence)
+    all: “model.json”, “model.json” bilgisayarında “model.json” adresine gelen ve şu anda okuyamadığı e-postaları okuyabilsin mi?

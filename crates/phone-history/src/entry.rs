@@ -211,6 +211,8 @@ impl Entry {
             prompt: entry.text("prompt").map(boxed),
             target: entry.inner("target", |target| {
                 Some(Target {
+                    // That's about a card that still asks. What was decided shows all of it.
+                    is_named: false,
                     kind: target.text("kind").unwrap_or_default().to_owned(),
                     label: one_line(target.text("label")?, usize::MAX)?,
                     id: target.id("id").map(|id| id.to_string()),

@@ -3,7 +3,8 @@
 use std::{fmt::Write as _, fs, path::Path};
 
 use new_fonso::{
-    Abilities, Head, List, Lists, Pick, Project, Space, Spot, Step, Workspace, above, around, rows,
+    Abilities, Head, List, Lists, Pick, Problem, Project, Space, Spot, Step, Workspace, above,
+    around, making, own_project, rows,
 };
 use sentences::{Language, text};
 
@@ -366,6 +367,28 @@ fn pages(l: Language) -> String {
         .unwrap(),
     ] {
         writeln!(out, "  {}", text(&sentence)).unwrap();
+    }
+
+    out.push_str("\nno project, which makes one\n");
+    for name in ["Mira", ""] {
+        writeln!(out, "  {}", text(&own_project(name, l))).unwrap();
+    }
+    out.push_str("\nmaking the project\n");
+    for with_workspace in [false, true] {
+        writeln!(out, "  {}", text(&making(with_workspace, l))).unwrap();
+    }
+    for problem in [
+        Problem::ProjectTaken,
+        Problem::WorkspaceTaken,
+        Problem::NoProjectTaken,
+        Problem::TooLong,
+        Problem::WorkspaceGone,
+        Problem::Characters,
+        Problem::MaybeMade,
+        Problem::NotMade,
+        Problem::MadeNotHired,
+    ] {
+        writeln!(out, "  {problem:?}: {}", text(&problem.says("Orchard", l))).unwrap();
     }
     out
 }

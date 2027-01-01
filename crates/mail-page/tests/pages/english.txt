@@ -493,6 +493,7 @@ a new address
     [Add a rule: From / Subject contains]
     When Alfonso finds new mail to this address, Mira is told and can read it. Attachments aren’t included.
     (Limit access and assign ✓)
+      until the end was seen: [Scroll down to assign]
 
 a new address with a rule, its end seen
     Assign to Mira
@@ -513,6 +514,16 @@ a new address of Apple Mail, and the access is limited already
     When Alfonso finds new mail to this address, Mira is told and can read it. Attachments aren’t included.
     Alfonso looks only while Mail is open on Birch, so it can miss some.
     [Assign ✓]
+
+a new address that another Fonso has, its end not seen yet
+    Assign to Mira
+    studio@example.com
+    | Cedar gets this mail today. When you move the address, Cedar no longer gets or opens it. What’s already in Cedar’s chats stays there.
+    Receiving [What counts?]
+    [Add a rule: From / Subject contains]
+    When Alfonso finds new mail to this address, Mira is told and can read it. Attachments aren’t included.
+    (Move to Mira ✓)
+      until the end was seen: [Scroll down to move it]
 
 a new address that another Fonso has
     Assign to Mira
@@ -546,6 +557,7 @@ what was typed isn't an address
       ! At most 256 characters.
     When Alfonso finds new mail to this address with “xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx” in the subject, Mira is told and can read it. Other mail to this address isn’t passed on. Attachments aren’t included.
     (Limit access and assign ✓)
+      until the end was seen: [Scroll down to assign]
 
 a yes of this phone doesn't count yet
     Assign to Mira

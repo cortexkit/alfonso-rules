@@ -477,3 +477,20 @@ around the lists
   返回
   Orchard（新）
   Trees（新）
+
+no project, which makes one
+  Mira 将拥有自己的同名项目。
+  新 Fonso 将拥有自己的同名项目。
+
+making the project
+  正在创建项目…
+  正在创建工作区和项目…
+  ProjectTaken: 已有名为“Orchard”的项目。请选择该项目，或使用其他名称。
+  WorkspaceTaken: 已有名为“Orchard”的工作区。请选择该工作区，或使用其他名称。
+  NoProjectTaken: 已有名为“Orchard”的项目。请给 Fonso 换一个名字，或选择一个项目。
+  TooLong: 项目名称最多 80 个字符。请给 Fonso 换一个更短的名字，或选择一个项目。
+  WorkspaceGone: 此工作区已不存在。请选择其他工作区。
+  Characters: 这个名称包含无法使用的字符。
+  MaybeMade: 目前无法确定项目是否已创建。请再试一次，不会重复创建项目。
+  NotMade: 未能验证你的身份。没有创建任何项目或工作区。
+  MadeNotHired: 项目“Orchard”已创建，但还没有聘用 Fonso。

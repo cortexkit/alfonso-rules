@@ -144,6 +144,17 @@ the list to pick from: closed, not allowed, not readable
     [E-posta hesabı bağla…]
     Apple Mail için hesabı Birch bilgisayarındaki Mail uygulamasına ekleyin.
 
+a new address
+    Mira için adres ata
+    billing@example.com
+    | *Bu değişiklik, Mira için Gmail ve Apple Mail araçlarını tüm hesaplarda yalnızca atanmış e-postalarla sınırlar.*
+    | Tarayıcı, dosyalar, komutlar ve kendi eklediğiniz sunucular bu kısıtlamadan etkilenmez. Mira adlı Fonsonun sohbetlerindeki e-postalar orada kalır.
+    Gelen e-posta kuralı [Hangi e-postalar sayılır?]
+    [Kural ekle: Kimden / Konuda geçen]
+    Alfonso bu adrese gelen yeni bir e-posta bulduğunda Mira haberdar olur ve e-postayı okuyabilir. Ekler dahil değil.
+    (Erişimi sınırla ve ata ✓)
+      until the end was seen: [Atamak için aşağı kaydır]
+
 a new address with a rule, its end seen
     Mira için adres ata
     billing@example.com
@@ -154,6 +165,16 @@ a new address with a rule, its end seen
     Konuda geçen: Invoice
     Alfonso bu adrese gelen, göndereni ada@example.org olan ve konusunda “Invoice” geçen yeni bir e-posta bulduğunda Mira haberdar olur ve e-postayı okuyabilir. Bu kural, aynı adrese gelen diğer e-postalar için bildirim veya okuma izni vermez. Ekler dahil değil.
     [Erişimi sınırla ve ata ✓]
+
+a new address that another Fonso has, its end not seen yet
+    Mira için adres ata
+    studio@example.com
+    | Şu anda bu e-postalardan Cedar haberdar oluyor. Adresi yeniden atadığınızda Cedar bu e-postalardan artık haberdar olmaz ve bunları açamaz. Sohbetlerinde zaten olanlar kalır.
+    Gelen e-posta kuralı [Hangi e-postalar sayılır?]
+    [Kural ekle: Kimden / Konuda geçen]
+    Alfonso bu adrese gelen yeni bir e-posta bulduğunda Mira haberdar olur ve e-postayı okuyabilir. Ekler dahil değil.
+    (Mira adlı Fonsoya ata ✓)
+      until the end was seen: [Yeniden atamak için aşağı kaydır]
 
 a new address that another Fonso has, and the access gets limited
     Mira için adres ata

@@ -15,6 +15,10 @@ Four files aren't here, because no phone ever has to do with them: `old-client.j
 `review-changelog.json` is newer, too: from `catalog-review-v2.24` (commit `686979c6`), unchanged. It has the notes that publishers write
 about new versions, and the same reviews without them.
 
+`flow-template-text.json` and `flow-template-words.json` are from the recordings of 1 January 2027 for the service's version 0.1.190, before its
+tag was set. They have the update of an automation that may do more than the version before, with the English text about it and then with the
+phrases for other languages, each once for an app that reads them and once for one that doesn't.
+
 `lifted-dependency.json` is from another set of the service, `catalog-hire-v1` (tag `catalog-hire-v1.8`, commit `2e7a54c5`): a hire and
 an installation that both make a package newer that is there already and that others use.
 

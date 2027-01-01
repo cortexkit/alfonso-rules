@@ -13,3 +13,35 @@ agents_and_projects_too_old
 fonsos_not_taken_over
     all: Reprendre les Fonsos de la sauvegarde
         help: La sauvegarde n’indique pas de quel ordinateur elle provient. Les Fonsos n’ont donc pas été repris automatiquement. Vous pouvez le faire sous « Ordinateurs ».
+
+Phrases
+
+ask_create_project (sentence)
+    all: Créer le projet « model.json » sur « model.json » ?
+
+ask_create_project_and_workspace (sentence)
+    all: Créer l’espace de travail « model.json » sur « model.json » et y créer le projet « model.json » ?
+
+ask_create_project_in (sentence)
+    all: Créer le projet « model.json » dans l’espace de travail « model.json » sur « model.json » ?
+
+ask_create_workspace (sentence)
+    all: Créer l’espace de travail « model.json » sur « model.json » ?
+
+ask_mail_assign (sentence)
+    all: Autoriser « model.json » à lire les e-mails adressés à « model.json » sur « model.json » ?
+
+ask_mail_assign_and_limit (sentence)
+    all: Autoriser « model.json » à lire les e-mails adressés à « model.json » sur « model.json » et lui retirer l’accès aux autres e-mails sur tous les ordinateurs ?
+
+ask_mail_lift_limit (sentence)
+    all: Autoriser « model.json » à utiliser de nouveau tous les e-mails via Gmail et Apple Mail, sur chaque ordinateur qui le permet ?
+
+ask_mail_move (sentence)
+    all: Réattribuer à « model.json » les e-mails adressés à « model.json » sur « model.json » ?
+
+ask_mail_move_and_limit (sentence)
+    all: Réattribuer à « model.json » les e-mails adressés à « model.json » sur « model.json » et lui retirer l’accès aux autres e-mails sur tous les ordinateurs ?
+
+ask_mail_widen (sentence)
+    all: Autoriser « model.json » à lire sur « model.json » des e-mails adressés à « model.json » auxquels il n’a pas accès actuellement ?

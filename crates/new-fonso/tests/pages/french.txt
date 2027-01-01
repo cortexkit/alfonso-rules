@@ -482,3 +482,20 @@ around the lists
   Retour
   Orchard (nouveau)
   Trees (nouveau)
+
+no project, which makes one
+  Mira aura son propre projet, avec le même nom.
+  Le nouveau Fonso aura son propre projet, avec le même nom.
+
+making the project
+  Création du projet…
+  Création de l’espace de travail et du projet…
+  ProjectTaken: Il existe déjà un projet nommé « Orchard ». Choisissez-le ou utilisez un autre nom.
+  WorkspaceTaken: Il existe déjà un espace de travail nommé « Orchard ». Choisissez-le ou utilisez un autre nom.
+  NoProjectTaken: Il existe déjà un projet nommé « Orchard ». Donnez un autre nom au Fonso ou choisissez un projet.
+  TooLong: Le nom d’un projet peut comporter 80 caractères au maximum. Donnez un nom plus court au Fonso ou choisissez un projet.
+  WorkspaceGone: Cet espace de travail n’existe plus. Choisissez-en un autre.
+  Characters: Ce nom contient des caractères non autorisés.
+  MaybeMade: On ne sait pas si le projet a été créé. Réessayez : aucun doublon ne sera créé.
+  NotMade: Impossible de confirmer que c’est vous. Rien n’a été créé.
+  MadeNotHired: Le projet « Orchard » a bien été créé, mais personne n’a encore été recruté.

@@ -69,6 +69,7 @@
     )
 )]
 
+mod making;
 mod place;
 mod rows;
 mod say;
@@ -77,6 +78,7 @@ mod words {
     include!(concat!(env!("OUT_DIR"), "/words.rs"));
 }
 
+pub use making::{Problem, making, own_project};
 pub use place::{Pick, Space, Spot, Step};
 pub use rows::{
     Abilities, Above, Head, LONGEST_NAME, Lead, List, Lists, Project, Row, Section, SectionKind,

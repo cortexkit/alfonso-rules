@@ -13,3 +13,35 @@ agents_and_projects_too_old
 fonsos_not_taken_over
     all: Take over the Fonsos from the backup
         help: The backup doesn’t say which computer it’s from, so they weren’t taken over automatically. You can do it under Computers.
+
+Phrases
+
+ask_create_project (sentence)
+    all: Create project “model.json” on “model.json”?
+
+ask_create_project_and_workspace (sentence)
+    all: Create project “model.json” in the new workspace “model.json” on “model.json”?
+
+ask_create_project_in (sentence)
+    all: Create project “model.json” in the workspace “model.json” on “model.json”?
+
+ask_create_workspace (sentence)
+    all: Create workspace “model.json” on “model.json”?
+
+ask_mail_assign (sentence)
+    all: Let “model.json” read the mail of “model.json” on “model.json”?
+
+ask_mail_assign_and_limit (sentence)
+    all: Let “model.json” read the mail of “model.json” on “model.json”, and no other mail on any computer?
+
+ask_mail_lift_limit (sentence)
+    all: Let “model.json” use all mail again through Gmail and Apple Mail, on every computer that allows it?
+
+ask_mail_move (sentence)
+    all: Give the mail of “model.json” on “model.json” to “model.json” instead?
+
+ask_mail_move_and_limit (sentence)
+    all: Give the mail of “model.json” on “model.json” to “model.json” instead, who can then read no other mail on any computer?
+
+ask_mail_widen (sentence)
+    all: Let “model.json” read mail of “model.json” on “model.json” that it can’t read today?

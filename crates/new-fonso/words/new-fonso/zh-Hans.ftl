@@ -84,3 +84,17 @@ another_computer = 在另一台电脑上…
 project_on_computer = 先在 { $computer } 上创建项目
 project_on_other_computers = 先在你的其他电脑中的任意一台上创建项目
 another_computer_search = 服务器
+
+own_project = { $name } 将拥有自己的同名项目。
+own_project_unnamed = 新 Fonso 将拥有自己的同名项目。
+making_project = 正在创建项目…
+making_both = 正在创建工作区和项目…
+project_taken = 已有名为“{ $name }”的项目。请选择该项目，或使用其他名称。
+workspace_taken = 已有名为“{ $name }”的工作区。请选择该工作区，或使用其他名称。
+no_project_taken = 已有名为“{ $name }”的项目。请给 Fonso 换一个名字，或选择一个项目。
+no_project_too_long = 项目名称最多 { $count } 个字符。请给 Fonso 换一个更短的名字，或选择一个项目。
+workspace_gone = 此工作区已不存在。请选择其他工作区。
+name_characters = 这个名称包含无法使用的字符。
+maybe_made = 目前无法确定项目是否已创建。请再试一次，不会重复创建项目。
+not_made = 未能验证你的身份。没有创建任何项目或工作区。
+made_not_hired = 项目“{ $name }”已创建，但还没有聘用 Fonso。

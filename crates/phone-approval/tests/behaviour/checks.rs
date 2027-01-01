@@ -66,6 +66,68 @@ fn a_check_and_then_the_answer() {
     assert_eq!(phone.is_checked(check.number, Checked::Verified), []);
 }
 
+/// Some cards ask in the title and say more about it in the prompt. The system's window has room for one of them, and that's the question.
+#[test]
+fn a_check_names_the_question_of_the_card() {
+    for (title, prompt, asked) in [
+        (
+            "Let Cedar use Editor?",
+            "It can read this app and act in it.",
+            "title",
+        ),
+        ("Let Cedar use Editor?", "Allow it once?", "prompt"),
+        ("Editor", "Cedar wants to use Editor.", "prompt"),
+    ] {
+        let card = with(careful(card()), |card| {
+            card["title"] = json!(title);
+            card["prompt"] = json!(prompt);
+        });
+        let mut phone = Phone::with(&card);
+        let actions = phone.taps("allow");
+        let [Action::Check(check)] = &actions[..] else {
+            panic!("only a check: {actions:?}");
+        };
+        assert_eq!(
+            check.question.at,
+            phone_approval::At::Card(asked.into()),
+            "{title}"
+        );
+    }
+}
+
+/// The app doesn't draw it below the headline once more.
+#[test]
+fn a_target_that_the_headline_names_whole_is_marked() {
+    for (title, prompt, label, is_drawn) in [
+        ("Let Cedar use Editor?", "It can read it.", "Editor", false),
+        ("Let Cedar browse example.com?", "", "example.com", false),
+        ("Is it example.com. Or not?", "", "example.com", false),
+        (
+            "Let Cedar browse shop.example.com?",
+            "",
+            "example.com",
+            true,
+        ),
+        ("Let Cedar browse example.com.au?", "", "example.com", true),
+        ("Let Cedar browse example.com/all?", "", "example.com", true),
+        ("Let Cedar use Editors?", "", "Editor", true),
+        ("Let Cedar use it?", "", "Editor", true),
+        // Here the prompt is the question, and the title only a name for the card.
+        ("Editor?", "Let Cedar use it?", "Editor", true),
+        ("Cedar wants to use Editor", "", "Editor", true),
+    ] {
+        let phone = Phone::with(&with(card(), |card| {
+            card["title"] = json!(title);
+            card["prompt"] = json!(prompt);
+            card["target"] = json!({"kind": "app", "label": label});
+        }));
+        let page = phone.page();
+        let what = page.what.as_ref().expect("it can be read");
+        let target = what.target.as_ref().expect("it stays in the card");
+        assert_eq!(!target.is_named, is_drawn, "{title} {label}");
+    }
+}
+
 #[test]
 fn a_check_that_comes_to_nothing() {
     for (end, line) in [

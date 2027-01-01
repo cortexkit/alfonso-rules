@@ -70,7 +70,7 @@
 //! - It sends each [`Do::Ask`] once, whatever becomes of it, and says honestly whether it can have arrived.
 //! - It answers the service's question `operator.confirm`, which comes on the same connection while a commit with `checks` is on its way.
 //! - It reads `callosum.approval_key_standing` on the computer that [`Mail::asks`] names.
-//! - It hands in [`Event::EndedFrom`] also when a button is pressed while the field for senders has the cursor.
+//! - It hands in [`Event::EndedFrom`] when the field for senders loses the cursor. A button can be pressed before or after that.
 //! - It seals what [`Do::Keep`] gives, and draws every address from left to right in every language.
 
 #![forbid(unsafe_code)]

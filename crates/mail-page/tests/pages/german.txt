@@ -144,6 +144,17 @@ the list to pick from: closed, not allowed, not readable
     [E-Mail-Konto verbinden…]
     Für Apple Mail fügst du das Konto in Mail auf Birch hinzu.
 
+a new address
+    Zuweisen an Mira
+    billing@example.com
+    | *Damit kann Mira mit den Gmail- und Apple-Mail-Werkzeugen in allen Konten nur noch auf zugewiesene E-Mails zugreifen.*
+    | Browser, Dateien, Befehle und von dir selbst hinzugefügte Server bleiben davon unberührt. E-Mails, die schon in den Chats von Mira stehen, bleiben dort.
+    Eingehende E-Mails [Welche E-Mails zählen?]
+    [Regel hinzufügen: Von / Betreff enthält]
+    Wenn Alfonso neue E-Mails an diese Adresse findet, erfährt Mira davon und kann sie lesen. Anhänge sind nicht dabei.
+    (Zugriff beschränken und zuweisen ✓)
+      until the end was seen: [Zum Zuweisen nach unten scrollen]
+
 a new address with a rule, its end seen
     Zuweisen an Mira
     billing@example.com
@@ -154,6 +165,16 @@ a new address with a rule, its end seen
     Betreff enthält: Invoice
     Wenn Alfonso neue E-Mails von ada@example.org mit „Invoice“ im Betreff an diese Adresse findet, erfährt Mira davon und kann sie lesen. Andere E-Mails an diese Adresse werden mit dieser Regel weder gemeldet noch zum Lesen freigegeben. Anhänge sind nicht dabei.
     [Zugriff beschränken und zuweisen ✓]
+
+a new address that another Fonso has, its end not seen yet
+    Zuweisen an Mira
+    studio@example.com
+    | Zurzeit erfährt Cedar von diesen E-Mails. Weist du die Adresse neu zu, erfährt Cedar nichts mehr davon und kann sie nicht mehr öffnen. Was schon in den Chats steht, bleibt dort.
+    Eingehende E-Mails [Welche E-Mails zählen?]
+    [Regel hinzufügen: Von / Betreff enthält]
+    Wenn Alfonso neue E-Mails an diese Adresse findet, erfährt Mira davon und kann sie lesen. Anhänge sind nicht dabei.
+    (Neu zuweisen: Mira ✓)
+      until the end was seen: [Zum Neuzuweisen nach unten scrollen]
 
 a new address that another Fonso has, and the access gets limited
     Zuweisen an Mira

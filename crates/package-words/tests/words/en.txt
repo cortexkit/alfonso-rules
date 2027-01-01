@@ -7214,6 +7214,467 @@ Recorded review · catalog-review-v2.20/flow-growth-text.json · get-without-gro
   Used by
   No Fonsos
 
+Recorded review · catalog-review-v2.20/flow-template-text.json · prepare-without
+  Review installation
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” can do more after this update
+  The template settings changed.
+  The automation template changed.
+  ☐ Allow more access for “Both limits”
+  “Copy limit” can do more after this update
+  The automation template changed.
+  ☐ Allow more access for “Copy limit”
+  “Setting limit” can do more after this update
+  The template settings changed.
+  ☐ Allow more access for “Setting limit”
+  [ Install, then verify it’s you ]
+  The review doesn’t match the selected package versions.
+  Expires in <left until 600000>
+  [ Check again ]
+  [ Cancel ]
+  Overview / Details
+  ‹Test-vector flow; only its id and version are exercised›
+  These packages are from outside publishers.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/longer-running›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Longer running›
+  ‹@example/longer-running›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  Used by
+  No Fonsos
+
+Recorded review · catalog-review-v2.20/flow-template-text.json · prepare-with
+  Review installation
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” can do more after this update
+  The template settings changed.
+    ‹The setting "Count" allows more than before.›
+  The automation template changed.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ Allow more access for “Both limits”
+  “Copy limit” can do more after this update
+  The automation template changed.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ Allow more access for “Copy limit”
+  “Setting limit” can do more after this update
+  The template settings changed.
+    ‹The setting "Count" allows more than before.›
+  ☐ Allow more access for “Setting limit”
+  [ Install, then verify it’s you ]
+  The review doesn’t match the selected package versions.
+  Expires in <left until 600000>
+  [ Check again ]
+  [ Cancel ]
+  Overview / Details
+  ‹Test-vector flow; only its id and version are exercised›
+  These packages are from outside publishers.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/longer-running›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Longer running›
+  ‹@example/longer-running›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  Used by
+  No Fonsos
+
+Recorded review · catalog-review-v2.20/flow-template-words.json · prepare-without
+  Review installation
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” can do more after this update
+  The template settings changed.
+    ‹The setting "Count" allows more than before.›
+  The automation template changed.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ Allow more access for “Both limits”
+  “Copy limit” can do more after this update
+  The automation template changed.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  ☐ Allow more access for “Copy limit”
+  “Due date” can do more after this update
+  The automation template changed.
+    ‹Board items that wait for it now show its time as their due date.›
+  ☐ Allow more access for “Due date”
+  “Many settings” can do more after this update
+  The template settings changed.
+    ‹The setting "First limit" allows more than before. The setting "Second limit" allows more than before. The setting "Third limit" allows more than before. Other template rules also changed.›
+  ☐ Allow more access for “Many settings”
+  “Setting limit” can do more after this update
+  The template settings changed.
+    ‹The setting "Count" allows more than before.›
+  ☐ Allow more access for “Setting limit”
+  [ Install, then verify it’s you ]
+  The review doesn’t match the selected package versions.
+  Expires in <left until 600000>
+  [ Check again ]
+  [ Cancel ]
+  Overview / Details
+  ‹Test-vector flow; only its id and version are exercised›
+  These packages are from outside publishers.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/due-date›
+  ‹@example/many-settings›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Due date›
+  ‹@example/due-date›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹at: A time at most 7 days ahead›
+  Runs: ‹once, at a time each Fonso sets›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Many settings›
+  ‹@example/many-settings›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹First limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Second limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Third limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fourth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fifth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Sixth limit: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  Used by
+  No Fonsos
+
+Recorded review · catalog-review-v2.20/flow-template-words.json · prepare-with
+  Review installation
+  ‹@example/copy-limit›
+  ‹@example/copy-limit›
+  “Both limits” can do more after this update
+  The setting “Count” allows more than before.
+  A Fonso can have up to 5 copies. The previous limit was 2.
+  ☐ Allow more access for “Both limits”
+  “Copy limit” can do more after this update
+  A Fonso can have up to 5 copies. The previous limit was 2.
+  ☐ Allow more access for “Copy limit”
+  “Due date” can do more after this update
+  Board items that wait for it now show its time as their due date.
+  ☐ Allow more access for “Due date”
+  “Many settings” can do more after this update
+  The setting “First limit” allows more than before.
+  The setting “Second limit” allows more than before.
+  The setting “Third limit” allows more than before.
+  The setting “Fourth limit” allows more than before.
+  The setting “Fifth limit” allows more than before.
+  The setting “Sixth limit” allows more than before.
+  ☐ Allow more access for “Many settings”
+  “Setting limit” can do more after this update
+  The setting “Count” allows more than before.
+  ☐ Allow more access for “Setting limit”
+  [ Install, then verify it’s you ]
+  The review doesn’t match the selected package versions.
+  Expires in <left until 600000>
+  [ Check again ]
+  [ Cancel ]
+  Overview / Details
+  ‹Test-vector flow; only its id and version are exercised›
+  These packages are from outside publishers.
+  ‹@example/both-limits›
+  ‹@example/copy-limit›
+  ‹@example/due-date›
+  ‹@example/many-settings›
+  ‹@example/setting-limit›
+  ·
+  ‹Both limits›
+  ‹@example/both-limits›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Copy limit›
+  ‹@example/copy-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 5›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Due date›
+  ‹@example/due-date›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹at: A time at most 7 days ahead›
+  Runs: ‹once, at a time each Fonso sets›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Many settings›
+  ‹@example/many-settings›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹First limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Second limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Third limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fourth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Fifth limit: A whole number from 1 to 10›
+  ‹Settings›: ‹Sixth limit: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  ·
+  ‹Setting limit›
+  ‹@example/setting-limit›
+  Automation
+  ‹@example›
+  Version 1.0.0 → 2.0.0
+  Will update
+  ‹Test-vector flow; only its id and version are exercised›
+  ‹Run the example automation.›
+  Can read: Nothing
+  Can change: Nothing
+  ‹Settings›: ‹Count: A whole number from 1 to 10›
+  Runs: ‹Every minute›
+  Explanation: ‹Run the example automation.›
+  [ Details ]
+  [ Source code ]
+  [ Compare files ]
+  Used by
+  No Fonsos
+
 Recorded review · catalog-review-v2.20/google-slack-google-calendar-first-install.json · app-google-calendar-first-install
   Review installation
   ‹Google Calendar›

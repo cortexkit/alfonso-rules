@@ -556,3 +556,81 @@ fn a_name_from_right_to_left_keeps_its_direction_to_itself_in_a_question() {
         }
     }
 }
+
+/// A phone that assigns an address or makes a project is asked these, and its check begins by itself only for a question that it can read. Each is
+/// written here as the service files it.
+#[test]
+fn every_question_about_mail_and_new_projects_is_read_in_every_language() {
+    let filed = [
+        (
+            "ask_create_project",
+            r#"Create project "Garden" on "studio"?"#,
+        ),
+        (
+            "ask_create_project_in",
+            r#"Create project "Garden" in the workspace "Home" on "studio"?"#,
+        ),
+        (
+            "ask_create_project_and_workspace",
+            r#"Create project "Garden" in the new workspace "Home" on "studio"?"#,
+        ),
+        (
+            "ask_create_workspace",
+            r#"Create workspace "Garden" on "studio"?"#,
+        ),
+        (
+            "ask_mail_assign",
+            r#"Let "Mira" read the mail of "bills@example.com" on "studio"?"#,
+        ),
+        (
+            "ask_mail_assign_and_limit",
+            r#"Let "Mira" read the mail of "bills@example.com" on "studio", and no other mail on any computer?"#,
+        ),
+        (
+            "ask_mail_move",
+            r#"Give the mail of "bills@example.com" on "studio" to "Mira" instead?"#,
+        ),
+        (
+            "ask_mail_move_and_limit",
+            r#"Give the mail of "bills@example.com" on "studio" to "Mira" instead, who can then read no other mail on any computer?"#,
+        ),
+        (
+            "ask_mail_widen",
+            r#"Let "Mira" read mail of "bills@example.com" on "studio" that it can't read today?"#,
+        ),
+        (
+            "ask_mail_lift_limit",
+            r#"Let "Mira" use all mail again through Gmail and Apple Mail, on every computer that allows it?"#,
+        ),
+    ];
+    let all = [
+        ("name", "Garden"),
+        ("workspace", "Home"),
+        ("fonso", "Mira"),
+        ("address", "bills@example.com"),
+        ("computer", "studio"),
+    ];
+    for (code, filed) in filed {
+        // A question is sent with the values that it has, and with no others.
+        let values: serde_json::Map<String, Value> = all
+            .iter()
+            .filter(|(_, value)| filed.contains(&format!("\"{value}\"")))
+            .map(|(name, value)| ((*name).to_owned(), json!(value)))
+            .collect();
+        let words = json!({"module": "entorhinal", "code": code, "values": values});
+        // In English the question stands as it was filed, so there's nothing to read.
+        for language in Language::ALL
+            .into_iter()
+            .filter(|its| *its != Language::English)
+        {
+            let read = read_from(filed, &words, "entorhinal", &Where::Here, language)
+                .unwrap_or_else(|| panic!("{code} in {language:?}"));
+            for value in values.values() {
+                assert!(read.contains(value.as_str().unwrap()), "{code}: {read}");
+            }
+            let other = filed.replace("Mira", "Cedar").replace("Garden", "Meadow");
+            let other = read_from(&other, &words, "entorhinal", &Where::Here, language);
+            assert!(other.is_none(), "{code} was read beside another question");
+        }
+    }
+}

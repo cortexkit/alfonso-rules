@@ -413,6 +413,7 @@ fn a_command_outside_the_sandbox() {
     };
     let what = What {
         target: Some(Target {
+            is_named: false,
             kind: "sandbox_escape".to_owned(),
             label: at("target/label", "Shell command"),
             id: None,
@@ -470,6 +471,7 @@ fn an_ordinary_request_with_a_preview() {
     });
     let what = What {
         target: Some(Target {
+            is_named: false,
             kind: "browser".to_owned(),
             label: at("target/label", "docs.example.org"),
             id: None,
@@ -1391,6 +1393,7 @@ fn name_of_target_package(recorded: &Value) {
         page(&card).what.unwrap().target.clone().unwrap()
     };
     let mail = |id: Option<&str>| Target {
+        is_named: false,
         kind: "app".to_owned(),
         label: at("target/label", "Mail"),
         id: id.map(str::to_owned),

@@ -152,6 +152,18 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.62.0
+
+**The form for a new Fonso can say that it makes a project,** and why one couldn't be made: `new_fonso::making` and `new_fonso::Problem`, for each refusal that the computer knows. Where "No project" is chosen and the computer makes one all the same, `new_fonso::own_project` says so below the rows. A name that the person types for a new project or workspace is cut to 80 characters now (100 before), which is what the computers take.
+
+**The Mail page has a sentence for its button while the boxes above it aren't read to their end:** `RuleWords::scroll`, such as "Scroll down to assign". Show it in place of `main` when the end really lies below the edge of the screen, never before the page was drawn once; such a press only scrolls. Where the end is in sight, `main` stands there from the beginning.
+
+**The check of the person names the card's question, also where the title asks it.** A card such as "Let Cedar use Editor?" with "It can read this app and act in it." below it had the second sentence in the system's window. A prompt that asks itself still comes first. Nothing to do.
+
+**A card that says "Let Cedar use Editor?" needs no line "Editor" below it.** `Target::is_named` says when the headline has the whole name; leave that line out then. "shop.example.com" doesn't name "example.com".
+
+**On the Mail page, a sender that's still being typed counts as soon as it's an address.** The button works at once and keeps its key when the field is left, so hand in `EndedFrom` before or after the press, as it comes.
+
 ### Moving to 0.61.0
 
 **A Fonso's Mail page has its rules and words: the new crate `mail-page`.** It decides which computer is asked, what a change does and what became of one whose answer was lost, and hands you finished sentences and buttons with keys. Events go in, orders come out, as in `add-computer-page`. Yours are the connection, the check of the person, the sealed storage, and saying honestly whether an order can have arrived. Send each `Do::Ask` once and never again. Name the computers by the id that the services use for them, the `computer_id` of their answers.

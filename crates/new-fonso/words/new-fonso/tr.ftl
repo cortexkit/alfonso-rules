@@ -84,3 +84,17 @@ another_computer = Başka bir bilgisayarda…
 project_on_computer = Önce projeyi { $computer } bilgisayarında oluşturun
 project_on_other_computers = Önce projeyi diğer bilgisayarlarınızdan birinde oluşturun
 another_computer_search = sunucu
+
+own_project = { $name } için aynı adla ayrı bir proje oluşturulacak.
+own_project_unnamed = Yeni Fonso için aynı adla ayrı bir proje oluşturulacak.
+making_project = Proje oluşturuluyor…
+making_both = Çalışma alanı ve proje oluşturuluyor…
+project_taken = “{ $name }” adlı bir proje zaten var. Onu seçin veya başka bir ad kullanın.
+workspace_taken = “{ $name }” adlı bir çalışma alanı zaten var. Onu seçin veya başka bir ad kullanın.
+no_project_taken = “{ $name }” adlı bir proje zaten var. Fonsoya başka bir ad verin veya bir proje seçin.
+no_project_too_long = Proje adı en fazla { $count } karakter olabilir. Fonsoya daha kısa bir ad verin veya bir proje seçin.
+workspace_gone = Bu çalışma alanı artık yok. Başka birini seçin.
+name_characters = Bu adda kullanılamayan karakterler var.
+maybe_made = Projenin oluşturulup oluşturulmadığı henüz bilinmiyor. Yeniden deneyin; proje ikinci kez oluşturulmaz.
+not_made = Kimliğiniz doğrulanamadı. Hiçbir şey oluşturulmadı.
+made_not_hired = “{ $name }” projesi oluşturuldu, ancak henüz kimse işe alınmadı.

@@ -82,8 +82,10 @@ fn a_review_that_says_more_needs_a_second_press_and_its_end_in_sight() {
     assert_eq!(commits(&orders), 0);
     let button = app.button(Press::LimitAndAssign);
     assert!(!button.works && button.checks, "the box wasn't seen");
+    app.assert_reads("  until the end was seen: [Scroll down to assign]");
     assert!(app.press_key(&button.key).is_empty());
     app.see_end();
+    assert!(!app.reads().iter().any(|line| line.contains("Scroll down")));
     let orders = app.press(Press::LimitAndAssign);
     assert_eq!(commits(&orders), 1, "the review that stands there counts");
     app.answer_all();
@@ -516,4 +518,43 @@ fn a_second_tap_on_the_same_button_does_nothing() {
     app.answer_all();
     assert!(app.press_key(&key).is_empty());
     assert_eq!(app.services.book.len(), 1);
+}
+
+/// Somebody types a sender and presses the button at once. Leaving the field comes before the press, after it, or not at all.
+#[test]
+fn a_press_right_after_typing_counts_with_what_was_typed() {
+    for order in 0..3 {
+        let mut app = ready();
+        app.give(Event::AddRule(Field::From));
+        app.give(Event::TypedFrom("press@harbour.exam".into()));
+        app.give(Event::TypedFrom("press@harbour.example".into()));
+        app.answer_all();
+        let button = app.button(Press::LimitAndAssign);
+        assert!(button.works);
+        if order == 0 {
+            app.give(Event::EndedFrom);
+        }
+        app.press_key(&button.key);
+        if order == 1 {
+            app.give(Event::EndedFrom);
+        }
+        app.answer_all();
+        assert_eq!(app.done(), 1, "order {order}");
+        let change = &app.services.book[0].change;
+        assert_eq!(
+            change["rule"]["from"],
+            json!(["press@harbour.example"]),
+            "order {order}"
+        );
+    }
+}
+
+/// What isn't an address yet is never left out in silence.
+#[test]
+fn no_button_works_while_half_an_address_stands_in_the_field() {
+    let mut app = ready();
+    app.give(Event::AddRule(Field::From));
+    app.give(Event::TypedFrom("press@".into()));
+    app.answer_all();
+    assert!(!app.button(Press::LimitAndAssign).works);
 }

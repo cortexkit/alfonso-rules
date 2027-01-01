@@ -212,6 +212,9 @@ move_to = { $fonso ->
    *[other] { $fonso } adlı Fonsoya ata
 }
 save = Kaydet
+scroll_to_assign = Atamak için aşağı kaydır
+scroll_to_move = Yeniden atamak için aşağı kaydır
+scroll_to_save = Kaydetmek için aşağı kaydır
 verify = Kimliğini doğrula
 unassign_ask = Atamayı kaldır…
 

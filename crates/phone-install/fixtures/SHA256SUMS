@@ -1,5 +1,5 @@
 c7e73fc7c26a3cb353fb38ac5a594a2ecd50ab64e136bb8d57414bb8a563a1c7  catalog-review-v2.20/README.md
-928b8efe0babc705b90c9b5eefa3974daf4368802f207365bade15a1c14f1684  catalog-review-v2.20/SHA256SUMS
+5f10e80109b3d1968968645e19b413f514ff52fccb94a8bc1be6ba0d2557769c  catalog-review-v2.20/SHA256SUMS
 6d8bf5d8af6aee4fe2485e959806263910997c2ec9bf4a4db7d448858f47f2fe  catalog-review-v2.20/agent-plugin-present-dependency.json
 6566a057ba222053d96696738dcb3cb14f6565b4bf56c3029a6c74fcb47e2018  catalog-review-v2.20/agent-plugin-server.json
 763a02f5f761729542b921b24539f85420b17cf30c93bb02e12c80a248669da3  catalog-review-v2.20/agent-plugin-skills-only.json
@@ -10,6 +10,8 @@ f8ed5975bb1b9ac7c253b8b767275fdc535ae9b09e6d963d17976237b1973d3e  catalog-review
 2d20dfa15cb956b2fbad44a54d8a630d3415adf9e11c135bc492ea45dd8880c3  catalog-review-v2.20/cto-pair.json
 4a4c3cde1119600932bac39415906528e373173c1a2d64a561082318d7e03bd0  catalog-review-v2.20/dependency-flow-update.json
 cb15dafa45762899a44030700a3e98c4bf6de2b73116b56d1908d99b3bdce232  catalog-review-v2.20/flow-growth-text.json
+c2b6c6b103531fff889943120fdd09627a6f0d0dbb2a8e3e8ee02a11fc3dda56  catalog-review-v2.20/flow-template-text.json
+453ca47f020c602028df2651cf68cbf6d926e55f4b51ddce422ef644aa1663ec  catalog-review-v2.20/flow-template-words.json
 fdd2539dd2d827bb5dbbad65c37c0dd96ef530e652a4227c370aec91e89118ba  catalog-review-v2.20/google-slack-google-calendar-first-install.json
 6aa55096b8d46a44b4a3cb32ddd16072c8873b6c75d251fd1ac352c8493a9ba6  catalog-review-v2.20/google-slack-google-chat-first-install.json
 236c4ced75a30b73a6c6b3a3fdce90b1df6690c9cf62859b4afb18c7d76a7114  catalog-review-v2.20/google-slack-google-docs-first-install.json

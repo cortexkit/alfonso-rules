@@ -295,6 +295,9 @@ impl OpenCard {
         }
         match what.kind {
             Kind::SandboxEscape => what.title.clone().or_else(|| what.prompt.clone()),
+            _ if crate::glance::title_asks(what.title.as_ref(), what.prompt.as_ref()) => {
+                what.title.clone()
+            }
             _ => what.prompt.clone(),
         }
     }

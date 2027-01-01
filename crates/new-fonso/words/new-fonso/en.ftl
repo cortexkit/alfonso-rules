@@ -145,3 +145,31 @@ project_on_computer = Make the project on { $computer } first
 project_on_other_computers = Make the project on one of your other computers first
 # Nobody sees this. It’s another word for such a computer that a person may type into the search.
 another_computer_search = server
+
+# Making the project, with the last button of the form. All of this happens before the Fonso is hired.
+
+# Small, below the rows of the form while “No project” is chosen. The last press makes a project for the Fonso all the same, and the person should know that before. $name is the Fonso’s name.
+own_project = { $name } gets a project of its own, with the same name.
+# The same while the form has no name yet.
+own_project_unnamed = It gets a project of its own, with the same name.
+# While the computer makes it. The second when a new workspace is made together with it.
+making_project = Making the project…
+making_both = Making the workspace and the project…
+# Below the field, or at the row of the project: another one is called that already. $name is the name.
+project_taken = There’s already a project called “{ $name }”. Pick it, or choose another name.
+# The same for the workspace.
+workspace_taken = There’s already a workspace called “{ $name }”. Pick it, or choose another name.
+# The person chose “No project”. Behind it the computer makes a project that is called like the new Fonso, and that name is taken. $name is the name.
+no_project_taken = A project called “{ $name }” is already there. Give the Fonso another name, or pick a project.
+# The same choice, and the Fonso’s name is too long for a project.
+no_project_too_long = A project’s name can have at most { $count } characters. Give the Fonso a shorter name, or pick a project.
+# At the row of the workspace: it was removed while the form was open.
+workspace_gone = This workspace isn’t there any more. Pick another one.
+# The computer didn’t accept the name of a new project or workspace.
+name_characters = This name has characters that can’t be used.
+# The answer got lost. Trying again can’t make a second one.
+maybe_made = It isn’t known whether the project was made. Try again: it won’t be made twice.
+# The person was asked whether it’s them, and that failed or was closed.
+not_made = You weren’t verified. Nothing was made.
+# Above the reason why the hire didn’t work. $name is the new project.
+made_not_hired = The project “{ $name }” is there now, but nobody has been hired yet.

@@ -168,6 +168,9 @@ assign = Attribuer
 limit_and_assign = Limiter l’accès et attribuer
 move_to = Réattribuer à { $fonso }
 save = Enregistrer
+scroll_to_assign = Descendre pour attribuer
+scroll_to_move = Descendre pour réattribuer
+scroll_to_save = Descendre pour enregistrer
 verify = Confirmez que c’est vous
 unassign_ask = Retirer l’attribution…
 

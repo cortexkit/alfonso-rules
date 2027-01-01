@@ -696,9 +696,9 @@ fn order(name: &str, id: &str) -> (String, String, String) {
     (name.to_lowercase(), name.to_owned(), id.to_owned())
 }
 
-/// The longest name that a new project or workspace can get here, in characters. The registry has no limit, and no list has room for more, so
-/// let the field take no more than that.
-pub const LONGEST_NAME: usize = 100;
+/// The longest name that a new project or workspace can get here, in characters (Unicode scalar values). A computer accepts no longer one
+/// from a phone.
+pub const LONGEST_NAME: usize = 80;
 
 /// What is typed as the name of something new: what a person sees of it, and nothing that nobody sees. So the row shows exactly the name that
 /// will be made. `None` if nothing of it can be seen.

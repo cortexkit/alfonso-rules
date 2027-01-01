@@ -486,3 +486,20 @@ around the lists
   Geri
   Orchard (yeni)
   Trees (yeni)
+
+no project, which makes one
+  Mira için aynı adla ayrı bir proje oluşturulacak.
+  Yeni Fonso için aynı adla ayrı bir proje oluşturulacak.
+
+making the project
+  Proje oluşturuluyor…
+  Çalışma alanı ve proje oluşturuluyor…
+  ProjectTaken: “Orchard” adlı bir proje zaten var. Onu seçin veya başka bir ad kullanın.
+  WorkspaceTaken: “Orchard” adlı bir çalışma alanı zaten var. Onu seçin veya başka bir ad kullanın.
+  NoProjectTaken: “Orchard” adlı bir proje zaten var. Fonsoya başka bir ad verin veya bir proje seçin.
+  TooLong: Proje adı en fazla 80 karakter olabilir. Fonsoya daha kısa bir ad verin veya bir proje seçin.
+  WorkspaceGone: Bu çalışma alanı artık yok. Başka birini seçin.
+  Characters: Bu adda kullanılamayan karakterler var.
+  MaybeMade: Projenin oluşturulup oluşturulmadığı henüz bilinmiyor. Yeniden deneyin; proje ikinci kez oluşturulmaz.
+  NotMade: Kimliğiniz doğrulanamadı. Hiçbir şey oluşturulmadı.
+  MadeNotHired: “Orchard” projesi oluşturuldu, ancak henüz kimse işe alınmadı.

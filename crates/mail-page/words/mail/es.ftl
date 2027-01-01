@@ -159,6 +159,9 @@ assign = Asignar
 limit_and_assign = Limitar el acceso y asignar
 move_to = Reasignar a { $fonso }
 save = Guardar
+scroll_to_assign = Bajar para asignar
+scroll_to_move = Bajar para reasignar
+scroll_to_save = Bajar para guardar
 verify = Verifica que eres tú
 unassign_ask = Quitar la asignación…
 

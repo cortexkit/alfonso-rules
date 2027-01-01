@@ -223,6 +223,11 @@ pub struct RuleWords {
     pub check_again: Option<Sentence>,
     /// The words of [`RulePage::main`].
     pub main: Option<Sentence>,
+    /// What stands on that button in place of its words while the end of the boxes lies below the edge of the screen. Such a press only
+    /// scrolls on. `None` if there's no box, or once [`RulePage::boxes`] was handed back.
+    ///
+    /// Show it only after the page was drawn once: most pages fit, and their button must not change its words a moment after opening.
+    pub scroll: Option<Sentence>,
     /// For a screen reader, if the button has the sign of the check.
     pub verify: Option<Sentence>,
     /// The words of [`RulePage::unassign`].
@@ -781,6 +786,15 @@ impl<Zone: TimeZone> Say<'_, '_, Zone> {
             note: page.note.as_ref().map(|note| self.note(note, name)),
             check_again: self.maybe(page.check_again.as_ref(), name),
             main: self.maybe(page.main.as_ref(), name),
+            scroll: page
+                .main
+                .as_ref()
+                .filter(|_| page.boxes.is_some())
+                .map(|main| match main.press {
+                    Press::Move => w::scroll_to_move(l),
+                    Press::Save => w::scroll_to_save(l),
+                    _ => w::scroll_to_assign(l),
+                }),
             verify: page
                 .main
                 .as_ref()

@@ -486,3 +486,20 @@ around the lists
   Back
   Orchard (new)
   Trees (new)
+
+no project, which makes one
+  Mira gets a project of its own, with the same name.
+  It gets a project of its own, with the same name.
+
+making the project
+  Making the project…
+  Making the workspace and the project…
+  ProjectTaken: There’s already a project called “Orchard”. Pick it, or choose another name.
+  WorkspaceTaken: There’s already a workspace called “Orchard”. Pick it, or choose another name.
+  NoProjectTaken: A project called “Orchard” is already there. Give the Fonso another name, or pick a project.
+  TooLong: A project’s name can have at most 80 characters. Give the Fonso a shorter name, or pick a project.
+  WorkspaceGone: This workspace isn’t there any more. Pick another one.
+  Characters: This name has characters that can’t be used.
+  MaybeMade: It isn’t known whether the project was made. Try again: it won’t be made twice.
+  NotMade: You weren’t verified. Nothing was made.
+  MadeNotHired: The project “Orchard” is there now, but nobody has been hired yet.

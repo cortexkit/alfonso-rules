@@ -13,3 +13,35 @@ agents_and_projects_too_old
 fonsos_not_taken_over
     all: Traspasar los Fonsos de la copia de seguridad
         help: La copia de seguridad no indica de qué equipo es, así que los Fonsos no se traspasaron automáticamente. Puedes hacerlo en «Equipos».
+
+Phrases
+
+ask_create_project (sentence)
+    all: ¿Crear el proyecto «model.json» en «model.json»?
+
+ask_create_project_and_workspace (sentence)
+    all: ¿Crear en «model.json» el espacio de trabajo «model.json» y, dentro de él, el proyecto «model.json»?
+
+ask_create_project_in (sentence)
+    all: ¿Crear el proyecto «model.json» en el espacio de trabajo «model.json» de «model.json»?
+
+ask_create_workspace (sentence)
+    all: ¿Crear el espacio de trabajo «model.json» en «model.json»?
+
+ask_mail_assign (sentence)
+    all: ¿Permitir que «model.json» lea en «model.json» el correo que llega a «model.json»?
+
+ask_mail_assign_and_limit (sentence)
+    all: ¿Permitir que «model.json» lea en «model.json» el correo que llega a «model.json» y quitarle el acceso al resto del correo en todos los equipos?
+
+ask_mail_lift_limit (sentence)
+    all: ¿Permitir que «model.json» vuelva a usar todo el correo mediante Gmail y Apple Mail, en cada equipo que lo permita?
+
+ask_mail_move (sentence)
+    all: ¿Reasignar a «model.json» el correo que llega a «model.json» en «model.json»?
+
+ask_mail_move_and_limit (sentence)
+    all: ¿Reasignar a «model.json» el correo que llega a «model.json» en «model.json» y quitarle el acceso al resto del correo en todos los equipos?
+
+ask_mail_widen (sentence)
+    all: ¿Permitir que «model.json» lea en «model.json» correo que llega a «model.json» y que hasta ahora no podía leer?

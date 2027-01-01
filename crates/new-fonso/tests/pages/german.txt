@@ -482,3 +482,20 @@ around the lists
   Zurück
   Orchard (neu)
   Trees (neu)
+
+no project, which makes one
+  Mira bekommt ein eigenes Projekt mit demselben Namen.
+  Der neue Fonso bekommt ein eigenes Projekt mit demselben Namen.
+
+making the project
+  Das Projekt wird erstellt…
+  Arbeitsbereich und Projekt werden erstellt…
+  ProjectTaken: Es gibt schon ein Projekt namens „Orchard“. Wähle es aus oder nimm einen anderen Namen.
+  WorkspaceTaken: Es gibt schon einen Arbeitsbereich namens „Orchard“. Wähle ihn aus oder nimm einen anderen Namen.
+  NoProjectTaken: Ein Projekt namens „Orchard“ gibt es schon. Gib dem Fonso einen anderen Namen oder wähle ein Projekt aus.
+  TooLong: Ein Projektname darf höchstens 80 Zeichen haben. Gib dem Fonso einen kürzeren Namen oder wähle ein Projekt aus.
+  WorkspaceGone: Diesen Arbeitsbereich gibt es nicht mehr. Wähle einen anderen aus.
+  Characters: Dieser Name enthält Zeichen, die hier nicht erlaubt sind.
+  MaybeMade: Es ist noch nicht klar, ob das Projekt erstellt wurde. Versuch es noch einmal. Dabei entsteht kein zweites Projekt.
+  NotMade: Es konnte nicht bestätigt werden, dass du es bist. Es wurde nichts erstellt.
+  MadeNotHired: Das Projekt „Orchard“ wurde erstellt, aber noch niemand eingestellt.

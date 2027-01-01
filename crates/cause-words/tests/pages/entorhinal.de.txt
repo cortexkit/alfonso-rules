@@ -13,3 +13,35 @@ agents_and_projects_too_old
 fonsos_not_taken_over
     all: Die Fonsos aus der Sicherung übernehmen
         help: In der Sicherung steht nicht, von welchem Computer sie ist. Deshalb wurden die Fonsos nicht automatisch übernommen. Du kannst das unter „Computer“ tun.
+
+Phrases
+
+ask_create_project (sentence)
+    all: Projekt „model.json“ auf „model.json“ erstellen?
+
+ask_create_project_and_workspace (sentence)
+    all: Den Arbeitsbereich „model.json“ auf „model.json“ anlegen und darin das Projekt „model.json“ erstellen?
+
+ask_create_project_in (sentence)
+    all: Projekt „model.json“ im Arbeitsbereich „model.json“ auf „model.json“ erstellen?
+
+ask_create_workspace (sentence)
+    all: Arbeitsbereich „model.json“ auf „model.json“ erstellen?
+
+ask_mail_assign (sentence)
+    all: Darf „model.json“ die E-Mails an „model.json“ auf „model.json“ lesen?
+
+ask_mail_assign_and_limit (sentence)
+    all: „model.json“ erlauben, auf „model.json“ die E-Mails an „model.json“ zu lesen, und ihm auf allen Computern den Zugriff auf andere E-Mails entziehen?
+
+ask_mail_lift_limit (sentence)
+    all: Darf „model.json“ wieder alle E-Mails über Gmail und Apple Mail nutzen, auf jedem Computer, der es erlaubt?
+
+ask_mail_move (sentence)
+    all: Auf „model.json“ die E-Mails an „model.json“ stattdessen „model.json“ zuweisen?
+
+ask_mail_move_and_limit (sentence)
+    all: Auf „model.json“ die E-Mails an „model.json“ stattdessen „model.json“ zuweisen und ihm auf allen Computern den Zugriff auf andere E-Mails entziehen?
+
+ask_mail_widen (sentence)
+    all: „model.json“ auf „model.json“ erlauben, E-Mails an „model.json“ zu lesen, auf die er derzeit keinen Zugriff hat?

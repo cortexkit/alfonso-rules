@@ -286,6 +286,8 @@ fn a_recorded_review_has_a_yes_unless_there_is_a_reason() {
     let expected = [
         ("dependency-flow-update.json", "FlowUpdate"),
         ("flow-growth-text.json", "AllowMoreAccess"),
+        ("flow-template-text.json", "NotWhatWasAsked"),
+        ("flow-template-words.json", "NotWhatWasAsked"),
         ("hire-github-skills.json", "NotWhatWasAsked"),
         ("hire.json", "NotWhatWasAsked"),
         ("in-use.json", "FlowUpdate"),

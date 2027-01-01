@@ -512,7 +512,10 @@ impl Mail {
         };
         let before = editor.draft.clone();
         change(&mut editor.draft);
-        if editor.draft == before {
+        // The same rule in other words, above all a sender that became complete because the field was left. A press that waits for its review
+        // still means exactly this.
+        let rule = editor.draft.rule(facts::LIMITS);
+        if editor.draft == before || rule.is_some() && rule == before.rule(facts::LIMITS) {
             return;
         }
         editor.conflict = None;

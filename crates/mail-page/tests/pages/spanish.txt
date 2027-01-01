@@ -144,6 +144,17 @@ the list to pick from: closed, not allowed, not readable
     [Conectar una cuenta de correo…]
     Para Apple Mail, añade la cuenta en el Mail de Birch.
 
+a new address
+    Asignar a Mira
+    billing@example.com
+    | *Con las herramientas de Gmail y Apple Mail, Mira solo podrá acceder al correo asignado. El límite se aplica a todas las cuentas.*
+    | No limita el navegador, los archivos, los comandos ni los servidores que hayas añadido tú. El correo que ya está en los chats de Mira se queda ahí.
+    Correo entrante [¿Qué mensajes cuentan?]
+    [Añadir una regla: De / El asunto contiene]
+    Cuando Alfonso encuentra correo nuevo para esta dirección, Mira recibe un aviso y puede leerlo. Los archivos adjuntos no se incluyen.
+    (Limitar el acceso y asignar ✓)
+      until the end was seen: [Bajar para asignar]
+
 a new address with a rule, its end seen
     Asignar a Mira
     billing@example.com
@@ -154,6 +165,16 @@ a new address with a rule, its end seen
     El asunto contiene: Invoice
     Cuando Alfonso encuentra correo nuevo de ada@example.org para esta dirección con «Invoice» en el asunto, Mira recibe un aviso y puede leerlo. Con esta regla, el Fonso no recibe avisos sobre el resto del correo de esta dirección ni puede leerlo. No se incluyen los archivos adjuntos.
     [Limitar el acceso y asignar ✓]
+
+a new address that another Fonso has, its end not seen yet
+    Asignar a Mira
+    studio@example.com
+    | Ahora Cedar recibe avisos sobre este correo. Si reasignas la dirección, dejará de recibir esos avisos y de poder abrir los mensajes. Lo que ya está en sus chats se queda ahí.
+    Correo entrante [¿Qué mensajes cuentan?]
+    [Añadir una regla: De / El asunto contiene]
+    Cuando Alfonso encuentra correo nuevo para esta dirección, Mira recibe un aviso y puede leerlo. Los archivos adjuntos no se incluyen.
+    (Reasignar a Mira ✓)
+      until the end was seen: [Bajar para reasignar]
 
 a new address that another Fonso has, and the access gets limited
     Asignar a Mira

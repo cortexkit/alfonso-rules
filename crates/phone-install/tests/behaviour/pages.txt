@@ -239,6 +239,278 @@ Update { from: Some("1.0.0") } flow @example/flow-watch 2.0.0 on studio: Reviewi
   [ ] Catalog fixture (@example/flow-watch): [OperationAdded(AccessOperation { service: "calendar", name: "list", text: None })]
   end Some(At { at: 600000 }), no yes: Some(AllowMoreAccess)
 
+== flow-template-text.json
+-- prepare-without
+Add flow @example/copy-limit 2.0.0 on studio: Reviewing
+  about flow @example/copy-limit 2.0.0 None: Test-vector flow; only its id and version are exercised
+  * flow @example/both-limits 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/copy-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/longer-running 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/setting-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  = Flows (Automations) (basal)
+    @example/both-limits 2.0.0: Both limits
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [], text: None }); TemplateChanged(TemplateSays { words: [], text: None })
+    @example/copy-limit 2.0.0: Copy limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 5
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateChanged(TemplateSays { words: [], text: None })
+    @example/longer-running 2.0.0: Longer running
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 5
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: -
+    @example/setting-limit 2.0.0: Setting limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [], text: None })
+  files of @example/both-limits: 1.0.0 ccc46cc4 -> 2.0.0 1965b9d8
+  files of @example/copy-limit: 1.0.0 9cf40349 -> 2.0.0 54519a93
+  files of @example/longer-running: 1.0.0 3563a257 -> 2.0.0 ff5d3ba0
+  files of @example/setting-limit: 1.0.0 04243221 -> 2.0.0 3c03659b
+  used by 0 in all, 0 named: -
+  [ ] Both limits (@example/both-limits): [TemplateSettingsChanged(TemplateSays { words: [], text: None }), TemplateChanged(TemplateSays { words: [], text: None })]
+  [ ] Copy limit (@example/copy-limit): [TemplateChanged(TemplateSays { words: [], text: None })]
+  [ ] Setting limit (@example/setting-limit): [TemplateSettingsChanged(TemplateSays { words: [], text: None })]
+  end Some(At { at: 600000 }), no yes: Some(NotWhatWasAsked)
+
+-- prepare-with
+Add flow @example/copy-limit 2.0.0 on studio: Reviewing
+  about flow @example/copy-limit 2.0.0 None: Test-vector flow; only its id and version are exercised
+  * flow @example/both-limits 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/copy-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/longer-running 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/setting-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  = Flows (Automations) (basal)
+    @example/both-limits 2.0.0: Both limits
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) }); TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/copy-limit 2.0.0: Copy limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 5
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/longer-running 2.0.0: Longer running
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 5
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: -
+    @example/setting-limit 2.0.0: Setting limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+  files of @example/both-limits: 1.0.0 ccc46cc4 -> 2.0.0 1965b9d8
+  files of @example/copy-limit: 1.0.0 9cf40349 -> 2.0.0 54519a93
+  files of @example/longer-running: 1.0.0 3563a257 -> 2.0.0 ff5d3ba0
+  files of @example/setting-limit: 1.0.0 04243221 -> 2.0.0 3c03659b
+  used by 0 in all, 0 named: -
+  [ ] Both limits (@example/both-limits): [TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) }), TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Copy limit (@example/copy-limit): [TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Setting limit (@example/setting-limit): [TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  end Some(At { at: 600000 }), no yes: Some(NotWhatWasAsked)
+
+== flow-template-words.json
+-- prepare-without
+Add flow @example/copy-limit 2.0.0 on studio: Reviewing
+  about flow @example/copy-limit 2.0.0 None: Test-vector flow; only its id and version are exercised
+  * flow @example/both-limits 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/copy-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/due-date 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/many-settings 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/setting-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  = Flows (Automations) (basal)
+    @example/both-limits 2.0.0: Both limits
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) }); TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/copy-limit 2.0.0: Copy limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 5
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/due-date 2.0.0: Due date
+      for: Run the example automation.
+      runs: once, at a time each Fonso sets
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: at: A time at most 7 days ahead
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/many-settings 2.0.0: Many settings
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: First limit: A whole number from 1 to 10
+      Settings: Second limit: A whole number from 1 to 10
+      Settings: Third limit: A whole number from 1 to 10
+      Settings: Fourth limit: A whole number from 1 to 10
+      Settings: Fifth limit: A whole number from 1 to 10
+      Settings: Sixth limit: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/setting-limit 2.0.0: Setting limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+  files of @example/both-limits: 1.0.0 ccc46cc4 -> 2.0.0 1965b9d8
+  files of @example/copy-limit: 1.0.0 9cf40349 -> 2.0.0 54519a93
+  files of @example/due-date: 1.0.0 8515a495 -> 2.0.0 673e5ce8
+  files of @example/many-settings: 1.0.0 559ea808 -> 2.0.0 2f5ca9de
+  files of @example/setting-limit: 1.0.0 04243221 -> 2.0.0 3c03659b
+  used by 0 in all, 0 named: -
+  [ ] Both limits (@example/both-limits): [TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) }), TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Copy limit (@example/copy-limit): [TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Due date (@example/due-date): [TemplateChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Many settings (@example/many-settings): [TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Setting limit (@example/setting-limit): [TemplateSettingsChanged(TemplateSays { words: [], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  end Some(At { at: 600000 }), no yes: Some(NotWhatWasAsked)
+
+-- prepare-with
+Add flow @example/copy-limit 2.0.0 on studio: Reviewing
+  about flow @example/copy-limit 2.0.0 None: Test-vector flow; only its id and version are exercised
+  * flow @example/both-limits 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/copy-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/due-date 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/many-settings 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  * flow @example/setting-limit 2.0.0, instead of 1.0.0, by @example e59aba44 not certified, with -: Test-vector flow; only its id and version are exercised
+  = Flows (Automations) (basal)
+    @example/both-limits 2.0.0: Both limits
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Count", from: None }}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) }); TemplateChanged(TemplateSays { words: [Phrase { code: "template_copies_per_fonso", values: {"after": Integer(5), "before": Integer(2)}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/copy-limit 2.0.0: Copy limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 5
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateChanged(TemplateSays { words: [Phrase { code: "template_copies_per_fonso", values: {"after": Integer(5), "before": Integer(2)}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/due-date 2.0.0: Due date
+      for: Run the example automation.
+      runs: once, at a time each Fonso sets
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: at: A time at most 7 days ahead
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateChanged(TemplateSays { words: [Phrase { code: "template_due_date_shown", values: {}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/many-settings 2.0.0: Many settings
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: First limit: A whole number from 1 to 10
+      Settings: Second limit: A whole number from 1 to 10
+      Settings: Third limit: A whole number from 1 to 10
+      Settings: Fourth limit: A whole number from 1 to 10
+      Settings: Fifth limit: A whole number from 1 to 10
+      Settings: Sixth limit: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "First limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Second limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Third limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Fourth limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Fifth limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Sixth limit", from: None }}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+    @example/setting-limit 2.0.0: Setting limit
+      for: Run the example automation.
+      runs: Every minute
+      explanation: Run the example automation.
+      can read: -
+      can change: -
+      Settings: Count: A whole number from 1 to 10
+      source: javascript, 12 bytes, 4ad2292c
+      update of 1: None
+        may do more: TemplateSettingsChanged(TemplateSays { words: [Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Count", from: None }}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })
+  files of @example/both-limits: 1.0.0 ccc46cc4 -> 2.0.0 1965b9d8
+  files of @example/copy-limit: 1.0.0 9cf40349 -> 2.0.0 54519a93
+  files of @example/due-date: 1.0.0 8515a495 -> 2.0.0 673e5ce8
+  files of @example/many-settings: 1.0.0 559ea808 -> 2.0.0 2f5ca9de
+  files of @example/setting-limit: 1.0.0 04243221 -> 2.0.0 3c03659b
+  used by 0 in all, 0 named: -
+  [ ] Both limits (@example/both-limits): [TemplateSettingsChanged(TemplateSays { words: [Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Count", from: None }}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) }), TemplateChanged(TemplateSays { words: [Phrase { code: "template_copies_per_fonso", values: {"after": Integer(5), "before": Integer(2)}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Copy limit (@example/copy-limit): [TemplateChanged(TemplateSays { words: [Phrase { code: "template_copies_per_fonso", values: {"after": Integer(5), "before": Integer(2)}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Due date (@example/due-date): [TemplateChanged(TemplateSays { words: [Phrase { code: "template_due_date_shown", values: {}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Many settings (@example/many-settings): [TemplateSettingsChanged(TemplateSays { words: [Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "First limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Second limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Third limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Fourth limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Fifth limit", from: None }}, module: Some("basal") }, Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Sixth limit", from: None }}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  [ ] Setting limit (@example/setting-limit): [TemplateSettingsChanged(TemplateSays { words: [Phrase { code: "template_setting_wider", values: {"setting": Quote { text: "Count", from: None }}, module: Some("basal") }], text: Some(Prose { paragraphs: [Paragraph(1 parts)] }) })]
+  end Some(At { at: 600000 }), no yes: Some(NotWhatWasAsked)
+
 == google-slack-google-calendar-first-install.json
 -- app-google-calendar-first-install
 Add plugin @cortexkit/plugin-google-calendar 1.0.0 on studio: Reviewing

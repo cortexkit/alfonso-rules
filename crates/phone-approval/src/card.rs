@@ -1038,6 +1038,26 @@ fn difference(at: usize, raw: &RawValue) -> Option<Difference> {
     })
 }
 
+/// Whether the text has the whole name in it, and not only a longer one: "shop.example.com" doesn't name "example.com", and "Editors" not
+/// "Editor". The sign that ends a sentence isn't part of a name.
+fn names_whole(text: &str, name: &str) -> bool {
+    let name = name.trim();
+    let goes_on = |one: char| one.is_alphanumeric() || matches!(one, '-' | '_' | '/' | '@' | ':');
+    !name.is_empty()
+        && text.match_indices(name).any(|(at, _)| {
+            let before = text.get(..at).unwrap_or_default();
+            let mut after = text.get(at + name.len()..).unwrap_or_default().chars();
+            let is_begun = before
+                .chars()
+                .next_back()
+                .is_some_and(|one| goes_on(one) || one == '.');
+            let next = after.next();
+            let is_going_on = next.is_some_and(goes_on)
+                || next == Some('.') && after.next().is_some_and(char::is_alphanumeric);
+            !is_begun && !is_going_on
+        })
+}
+
 /// Everything of the card that is there to be read.
 fn what(card: &mut Object<'_>, kind: Kind) -> What {
     let text = |card: &mut Object<'_>, name: &'static str| {
@@ -1063,19 +1083,30 @@ fn what(card: &mut Object<'_>, kind: Kind) -> What {
         suggested_is: card.glance("suggestedIs"),
         has_lasting_yes: false,
     });
+    let (title, prompt) = (text(card, "title"), text(card, "prompt"));
+    // "Let Cedar use Editor?" and right below it "Editor" says one thing twice.
+    let headline = title
+        .as_ref()
+        .filter(|_| crate::glance::title_asks(title.as_ref(), prompt.as_ref()))
+        .map(|title| title.text.clone());
+    let target = card.inner("target", |target| {
+        let label: String = target.need("label")?;
+        Some(Target {
+            kind: target.need("kind")?,
+            is_named: headline
+                .as_ref()
+                .is_some_and(|headline| names_whole(headline, &label)),
+            label: CardText::card(label, "target/label"),
+            // Without it only a picture is missing.
+            id: filled(target.glance("id")),
+        })
+    });
     What {
         media: None,
         spending: None,
-        title: text(card, "title"),
-        prompt: text(card, "prompt"),
-        target: card.inner("target", |target| {
-            Some(Target {
-                kind: target.need("kind")?,
-                label: CardText::card(target.need("label")?, "target/label"),
-                // Without it only a picture is missing.
-                id: filled(target.glance("id")),
-            })
-        }),
+        title,
+        prompt,
+        target,
         command,
         tool,
         note: card.take("escalationNote").map(CardText::as_written),

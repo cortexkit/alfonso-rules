@@ -242,6 +242,12 @@ limit_and_assign = Limit access and assign
 move_to = Move to { $fonso }
 # For a saved rule.
 save = Save
+# On the same button while the boxes above it aren't read to their end. A press only scrolls down.
+scroll_to_assign = Scroll down to assign
+# When another Fonso has the address.
+scroll_to_move = Scroll down to move it
+# For a saved rule.
+scroll_to_save = Scroll down to save
 # For a screen reader: the sign of the check on a button.
 verify = Verify it’s you
 # Quiet, at the foot of the page.

@@ -548,6 +548,12 @@ pub fn reads(page: &Page, words: &words::PageWords, now: i64) -> Vec<String> {
             out.extend(words.note.iter().map(text));
             out.extend(maybe(&page.check_again, &words.check_again));
             out.extend(maybe(&page.main, &words.main));
+            out.extend(
+                words
+                    .scroll
+                    .iter()
+                    .map(|one| format!("  until the end was seen: [{}]", text(one))),
+            );
             out.extend(maybe(&page.unassign, &words.unassign));
         }
         (Page::Unassign(page), words::PageWords::Unassign(words)) => {

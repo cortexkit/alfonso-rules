@@ -10,8 +10,8 @@ use chrono::{NaiveDate, TimeZone};
 use sentences::{Filling, Language, Millis, Of, Sentence, outside_up_to};
 
 use crate::{
-    Button, Device, Failure, Named, NotTaken, Page, Place, Press, Row, RowKey, Says, System, Text,
-    TheirName, Title,
+    Button, Device, Failure, Field, Named, NotTaken, Page, Place, Press, Row, RowKey, Says, System,
+    Text, TheirName, Title,
 };
 
 mod generated {
@@ -84,7 +84,17 @@ pub fn page<Zone: TimeZone>(language: Language, page: &Page, clock: &Clock<'_, Z
     PageWords {
         title: say.title(page.title),
         strong: page.strong.as_ref().map(|text| say.text(text)),
-        texts: page.texts.iter().map(|text| say.text(text)).collect(),
+        texts: page
+            .texts
+            .iter()
+            .map(|text| match (text, page.field) {
+                (Text::Failed(Failure::CodeOver), Some(Field::Digits)) => w::code_over_typed(say.l),
+                (Text::Failed(Failure::CodeOver), Some(Field::Scanner)) => {
+                    w::code_over_scanned(say.l)
+                }
+                _ => say.text(text),
+            })
+            .collect(),
         heading: (!page.rows.is_empty()).then(|| w::heading(language)),
         rows: page.rows.iter().map(|row| say.row(row)).collect(),
         below: page.below.iter().map(|text| say.text(text)).collect(),

@@ -1,7 +1,8 @@
 //! What the person has to know about this device before they answer: whether its approvals count on a computer.
 //!
 //! There are three places and no other: the page of [changed settings](settings), the sheet ["Verify it's you"](verify), and
-//! [the computer's page](on_its_page). `approval-standing` decides what stands there. A computer without a name is "the computer".
+//! [the computer's page](on_its_page). `approval-standing` decides what stands there. [`vault`] is about something else that a computer asks its
+//! owner once: whether this device may use its vault. A computer without a name is "the computer".
 
 use approval_standing::{AskAgain, AskFailed, Note};
 
@@ -99,5 +100,32 @@ pub fn on_its_page(
             AskFailed::Refused => w::standing::ask_again_refused(lang, home()),
             AskFailed::Unknown => w::standing::ask_again_unknown(lang),
         }),
+    }
+}
+
+/// What stands in the place of a computer's sign-ins, keys and passwords while it keeps this device away from its vault, because nobody has
+/// allowed the device there yet. `callosum.own_proof_read` says so with `vault_held`.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct VaultWords {
+    /// What to do, and what doesn't work until then.
+    pub text: Sentence,
+    /// The command that does the same, for that computer. It isn't a word of the app, so it's the same in every language.
+    pub command: String,
+}
+
+/// `own_fingerprint` is that of this device, as the computers name it. `computer` is empty for one without a name.
+pub fn vault(
+    computer: &str,
+    own_fingerprint: &str,
+    device: Device,
+    language: Language,
+) -> VaultWords {
+    VaultWords {
+        text: w::standing::vault_waits(
+            crate::language(language),
+            device.into(),
+            home_name(Some(computer), None),
+        ),
+        command: format!("ck callosum vault-hold clear {own_fingerprint}"),
     }
 }

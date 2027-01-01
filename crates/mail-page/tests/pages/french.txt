@@ -1,0 +1,217 @@
+the list, and the computer that looks doesn't answer
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    - billing@example.com >
+      De ada@example.org, « Invoice » dans l’objet
+      ! Birch ne répond pas. Alfonso utilise cet ordinateur pour vérifier cette adresse.
+    - repairs@example.com >
+      Tous les nouveaux e-mails
+      ! Birch ne répond pas. Alfonso utilise cet ordinateur pour vérifier cette adresse.
+    [Attribuer une adresse…]
+
+a problem: Mail is closed
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    - billing@example.com >
+      De ada@example.org, « Invoice » dans l’objet
+      Dernière vérification : 09:41
+    - repairs@example.com >
+      Tous les nouveaux e-mails
+      ! L’app Mail est fermée sur Birch. Ouvrez-la sur cet ordinateur pour qu’elle relève les nouveaux e-mails.
+    [Attribuer une adresse…]
+
+a problem: the limit, until tomorrow
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    - billing@example.com >
+      De ada@example.org, « Invoice » dans l’objet
+      ! La limite quotidienne de Google est atteinte. Alfonso vérifiera à nouveau demain à 09:41.
+    - repairs@example.com >
+      Tous les nouveaux e-mails
+      Dernière vérification : 09:41
+    [Attribuer une adresse…]
+
+a problem: Mira works elsewhere now
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    - billing@example.com >
+      De ada@example.org, « Invoice » dans l’objet
+      ! Mira travaille maintenant sur Oak. Ces e-mails se trouvent uniquement dans Gmail sur Birch.
+    - repairs@example.com >
+      Tous les nouveaux e-mails
+      Dernière vérification : 09:41
+    [Attribuer une adresse…]
+
+a problem: macOS doesn't allow it
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    - billing@example.com >
+      De ada@example.org, « Invoice » dans l’objet
+      Dernière vérification : 09:41
+    - repairs@example.com >
+      Tous les nouveaux e-mails
+      !! Sur Birch, macOS n’autorise pas encore la lecture des e-mails. Donnez cette autorisation dans Alfonso sur cet ordinateur.
+    [Attribuer une adresse…]
+
+mail may have been missed
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    - billing@example.com >
+      De ada@example.org, « Invoice » dans l’objet
+      ! Alfonso a peut-être manqué des e-mails.
+      [Ouvrir Gmail]
+      [J’ai vérifié]
+    - repairs@example.com >
+      Tous les nouveaux e-mails
+      ! Alfonso a peut-être manqué des e-mails.
+      [J’ai vérifié]
+    [Attribuer une adresse…]
+
+the limit waits for a computer that is off
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    ! Alfonso ne peut pas joindre Oak. Tant que cet ordinateur n’a pas confirmé la restriction d’accès, Mira pourrait encore y lire des boîtes mail entières.
+    - billing@example.com >
+      Tous les nouveaux e-mails
+      ! En attente. Allumez Oak pour terminer.
+    [Attribuer une adresse…]
+
+the limit waits for two updates
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    ! CortexKit doit être mis à jour sur Oak et studio. Tant que ces ordinateurs n’ont pas confirmé la restriction d’accès, Mira pourrait encore y lire des boîtes mail entières.
+    - billing@example.com >
+      Tous les nouveaux e-mails
+      ! En attente. Mettez CortexKit à jour sur Oak et studio pour terminer.
+    [Attribuer une adresse…]
+
+the limit waits for a computer that this phone doesn't know
+    E-mail
+    Mira reçoit des avis sur les nouveaux e-mails envoyés à ces adresses et peut les lire.
+    ! Un autre ordinateur n’a pas encore confirmé la restriction d’accès. D’ici là, Mira pourrait encore y lire des boîtes mail entières.
+    - billing@example.com >
+      Tous les nouveaux e-mails
+      ! En attente. Un autre ordinateur va le confirmer dans un instant.
+    [Attribuer une adresse…]
+
+the list to pick from
+    Attribuer une adresse
+    search: Rechercher des adresses
+    - billing@example.com >
+    - billing@example.com
+      Utilisez celle qui est sur Birch
+    - billing@example.com
+      Utilisez celle de Gmail
+    - garden@example.net
+      Mira travaille sur Birch. Ces e-mails se trouvent uniquement dans Mail sur Oak.
+    - office@example.net
+      Deux comptes dans Mail sur Birch
+    - office@example.net
+      Deux comptes dans Mail sur Birch
+    - only@example.com
+      Mira travaille sur Birch. Ces e-mails se trouvent uniquement dans Gmail sur Oak.
+    - reason0@example.com
+      L’app Mail est fermée sur Birch
+    - reason1@example.com
+      Impossible de lire cette adresse
+    - reason2@example.com
+      Impossible de joindre Birch
+    - reason3@example.com
+      Mettez CortexKit à jour sur Birch
+    - reason4@example.com
+      Arrivera avec une version ultérieure
+    - reason5@example.com
+      Impossible de vérifier cette adresse
+    - repairs@example.com
+      Mira l’a déjà
+    - shared@example.net >
+      Office · Birch
+    - shared@example.net >
+      Orders · Birch
+    - studio@example.com >
+      Les avis de nouveaux e-mails vont à Cedar
+    Sur Birch, Mail a deux comptes nommés « Office » avec cette adresse. Donnez un autre nom à l’un d’eux dans Mail, puis choisissez-le ici.
+    [Connecter un compte de messagerie…]
+    Pour Apple Mail, ajoutez le compte dans Mail sur Birch.
+
+the list to pick from: closed, not allowed, not readable
+    Attribuer une adresse
+    search: Rechercher des adresses
+    - billing@example.com >
+    L’app Mail est fermée sur Birch. Les adresses de cet ordinateur ne sont donc pas dans la liste. Ouvrez-y Mail.
+    Sur Oak, macOS n’autorise pas encore la lecture des e-mails. Donnez cette autorisation dans Alfonso sur cet ordinateur.
+    Alfonso n’a pas pu vérifier les adresses sur studio.
+    [Connecter un compte de messagerie…]
+    Pour Apple Mail, ajoutez le compte dans Mail sur Birch.
+
+a new address with a rule, its end seen
+    Attribuer à Mira
+    billing@example.com
+    | *Avec les outils Gmail et Apple Mail, Mira ne pourra accéder qu’aux e-mails attribués. Cela vaut pour tous les comptes.*
+    | Cela ne limite pas le navigateur, les fichiers, les commandes ni les serveurs que vous avez ajoutés vous-même. Les e-mails déjà présents dans les discussions du Fonso Mira y restent.
+    E-mails entrants [Quels e-mails comptent ?]
+    De: (ada@example.org x) Ajouter une adresse
+    L’objet contient: Invoice
+    Quand Alfonso trouve un nouvel e-mail de ada@example.org envoyé à cette adresse avec « Invoice » dans l’objet, Mira reçoit un avis et peut le lire. Cette règle ne signale pas les autres e-mails envoyés à cette adresse et ne permet pas de les lire. Les pièces jointes ne sont pas incluses.
+    [Limiter l’accès et attribuer ✓]
+
+a new address that another Fonso has, and the access gets limited
+    Attribuer à Mira
+    billing@example.com
+    | Alfonso signale actuellement ces e-mails à Cedar. Si vous réattribuez l’adresse, Cedar ne recevra plus d’avis à leur sujet et ne pourra plus les ouvrir. Ce qui est déjà dans ses discussions y reste.
+    | *Avec les outils Gmail et Apple Mail, Mira ne pourra accéder qu’aux e-mails attribués. Cela vaut pour tous les comptes.*
+    | Cela ne limite pas le navigateur, les fichiers, les commandes ni les serveurs que vous avez ajoutés vous-même. Les e-mails déjà présents dans les discussions du Fonso Mira y restent.
+    E-mails entrants [Quels e-mails comptent ?]
+    [Ajouter une règle: De / L’objet contient]
+    Quand Alfonso trouve un nouvel e-mail envoyé à cette adresse, Mira reçoit un avis et peut le lire. Les pièces jointes ne sont pas incluses.
+    [Réattribuer à Mira ✓]
+
+the answer got lost
+    Attribuer à Mira
+    billing@example.com
+    | *Avec les outils Gmail et Apple Mail, Mira ne pourra accéder qu’aux e-mails attribués. Cela vaut pour tous les comptes.*
+    | Cela ne limite pas le navigateur, les fichiers, les commandes ni les serveurs que vous avez ajoutés vous-même. Les e-mails déjà présents dans les discussions du Fonso Mira y restent.
+    E-mails entrants [Quels e-mails comptent ?]
+    [Ajouter une règle: De / L’objet contient]
+    Quand Alfonso trouve un nouvel e-mail envoyé à cette adresse, Mira reçoit un avis et peut le lire. Les pièces jointes ne sont pas incluses.
+    Cette modification n’a peut-être pas été faite. Alfonso vérifie.
+    (Limiter l’accès et attribuer ✓)
+
+nobody could say what became of it
+    Attribuer à Mira
+    billing@example.com
+    | *Avec les outils Gmail et Apple Mail, Mira ne pourra accéder qu’aux e-mails attribués. Cela vaut pour tous les comptes.*
+    | Cela ne limite pas le navigateur, les fichiers, les commandes ni les serveurs que vous avez ajoutés vous-même. Les e-mails déjà présents dans les discussions du Fonso Mira y restent.
+    E-mails entrants [Quels e-mails comptent ?]
+    [Ajouter une règle: De / L’objet contient]
+    Quand Alfonso trouve un nouvel e-mail envoyé à cette adresse, Mira reçoit un avis et peut le lire. Les pièces jointes ne sont pas incluses.
+    Alfonso ne sait pas si cette modification a été faite.
+    [Vérifier à nouveau]
+    (Limiter l’accès et attribuer ✓)
+
+an assigned address with a problem
+    E-mail
+    repairs@example.com
+    ! L’app Mail est fermée sur Birch. Ouvrez-la sur cet ordinateur pour qu’elle relève les nouveaux e-mails.
+    Dernière vérification : 09:41
+    E-mails entrants [Quels e-mails comptent ?]
+    [Ajouter une règle: De / L’objet contient]
+    Quand Alfonso trouve un nouvel e-mail envoyé à cette adresse, Mira reçoit un avis et peut le lire. Les pièces jointes ne sont pas incluses.
+    [Retirer l’attribution…]
+
+unassign while the computer that looks doesn't answer
+    Retirer l’attribution de billing@example.com ?
+    Mira ne recevra plus d’avis sur les e-mails envoyés à cette adresse et ne pourra plus les ouvrir. Ce qui est déjà dans ses discussions y reste. Son accès à toute la boîte mail ne sera pas rétabli automatiquement.
+    Birch l’apprendra à sa prochaine connexion.
+    [Retirer l’attribution]
+    [Annuler]
+
+what counts
+    Cette adresse doit se trouver dans « À » ou « Cc ».
+    L’information dans le champ « De » vient de l’e-mail lui-même. Elle ne prouve pas qui a écrit le message.
+    La règle « L’objet contient » ne vérifie pas le corps du message.
+    Un e-mail peut en citer de plus anciens. Mira voit aussi ces citations.
+    Un e-mail déplacé dans la boîte de réception peut compter comme nouveau. Un e-mail déplacé ailleurs avant le passage d’Alfonso peut être manqué.
+    Google ne donne pas accès à tous les e-mails.
+    Ces règles concernent les outils de messagerie d’Alfonso, pas le navigateur, les fichiers, les commandes ni les serveurs que vous avez ajoutés vous-même.
+

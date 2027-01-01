@@ -25,6 +25,20 @@ the digits, after the code of this computer itself
   button  Continuer
   button  Annuler
 
+the scanner, after a code that isn't shown now
+  title   Ajouter un ordinateur
+  text    Ce n’est pas le code affiché sur le nouvel ordinateur. Scannez celui qui s’affiche à l’écran.
+  field   Scanner
+  button  Saisir plutôt le code
+  button  Annuler
+
+the digits, after a code that isn't shown now
+  title   Ajouter un ordinateur
+  text    Ce n’est pas le code affiché sur le nouvel ordinateur. Vérifiez le code à l’écran et saisissez-le.
+  field   Digits
+  button  Continuer
+  button  Annuler
+
 looking
   title   Ajouter un ordinateur
   text    Recherche de l’ordinateur…
@@ -864,7 +878,7 @@ NoMatch
 
 CodeOver
   title   Ajouter un ordinateur
-  text    Ce code n’est plus valable. Le nouvel ordinateur en affiche un autre.
+  text    Ce n’est pas le code affiché sur le nouvel ordinateur.
   button  Scanner à nouveau
   button  Fermer
 
@@ -966,7 +980,7 @@ NoKey
 
 SwitchedOff
   title   Ajouter un ordinateur
-  text    Il n’est pas encore possible d’ajouter ainsi des ordinateurs à votre compte.
+  text    Vous ne pouvez pas encore ajouter un ordinateur à votre compte avec un code. Connectez-vous plutôt sur le nouvel ordinateur.
   button  Scanner à nouveau
   button  Fermer
 
@@ -1103,7 +1117,7 @@ not reached, on a computer
 a final refusal: NoRequest
   title   Ajouter un ordinateur
   text    L’ordinateur « Test Mac » n’a pas été ajouté.
-  text    Ce code n’est plus valable. Le nouvel ordinateur en affiche un autre.
+  text    Ce n’est pas le code affiché sur le nouvel ordinateur.
   button  Saisir à nouveau
   button  Fermer
 
@@ -1199,8 +1213,7 @@ a final refusal: SignedOut
 a final refusal: SwitchedOff
   title   Ajouter un ordinateur
   text    L’ordinateur « Test Mac » n’a pas été ajouté.
-  text    Il n’est pas encore possible d’ajouter ainsi des ordinateurs à votre compte.
-  text    Recommencez avec un nouveau code.
+  text    Vous ne pouvez pas encore ajouter un ordinateur à votre compte avec un code. Connectez-vous plutôt sur le nouvel ordinateur.
   button  Fermer
 
 a final refusal: Mistake

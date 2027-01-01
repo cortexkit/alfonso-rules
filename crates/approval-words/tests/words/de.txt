@@ -2796,6 +2796,16 @@ standing/ask_again_refused
 standing/ask_again_unknown
   Ob es geklappt hat, ist nicht bekannt.
 
+standing/vault_waits
+  $device=android_phone, $home=[unnamed] → Du kannst die Geheimnisse aus diesem Tresor von diesem Telefon aus noch nicht verwenden. Öffne auf dem Computer mit dem Tresor in Alfonso die Seite „Computer“ und erlaube diesem Telefon den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf dem Computer mit dem Tresor ausführen.
+  $device=android_phone, $home=studio → Du kannst die Geheimnisse aus dem Tresor auf studio von diesem Telefon aus noch nicht verwenden. Öffne auf studio in Alfonso die Seite „Computer“ und erlaube diesem Telefon den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf studio ausführen.
+  $device=computer, $home=[unnamed] → Du kannst die Geheimnisse aus diesem Tresor von diesem Computer aus noch nicht verwenden. Öffne auf dem Computer mit dem Tresor in Alfonso die Seite „Computer“ und erlaube diesem Computer den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf dem Computer mit dem Tresor ausführen.
+  $device=computer, $home=studio → Du kannst die Geheimnisse aus dem Tresor auf studio von diesem Computer aus noch nicht verwenden. Öffne auf studio in Alfonso die Seite „Computer“ und erlaube diesem Computer den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf studio ausführen.
+  $device=ipad, $home=[unnamed] → Du kannst die Geheimnisse aus diesem Tresor von diesem iPad aus noch nicht verwenden. Öffne auf dem Computer mit dem Tresor in Alfonso die Seite „Computer“ und erlaube diesem iPad den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf dem Computer mit dem Tresor ausführen.
+  $device=ipad, $home=studio → Du kannst die Geheimnisse aus dem Tresor auf studio von diesem iPad aus noch nicht verwenden. Öffne auf studio in Alfonso die Seite „Computer“ und erlaube diesem iPad den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf studio ausführen.
+  $device=iphone, $home=[unnamed] → Du kannst die Geheimnisse aus diesem Tresor von diesem iPhone aus noch nicht verwenden. Öffne auf dem Computer mit dem Tresor in Alfonso die Seite „Computer“ und erlaube diesem iPhone den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf dem Computer mit dem Tresor ausführen.
+  $device=iphone, $home=studio → Du kannst die Geheimnisse aus dem Tresor auf studio von diesem iPhone aus noch nicht verwenden. Öffne auf studio in Alfonso die Seite „Computer“ und erlaube diesem iPhone den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf studio ausführen.
+
 Terms not reached by a message
   -check-method[icon] → der Prüfung des Systems
   -check-method[then_verify] → der Prüfung des Systems

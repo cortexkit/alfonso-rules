@@ -44,3 +44,8 @@ ask_again_refused = { $home ->
    *[other] Das hat nicht geklappt. Auf { $home } hat sich nichts geändert.
 }
 ask_again_unknown = Ob es geklappt hat, ist nicht bekannt.
+
+vault_waits = { $home ->
+    [unnamed] Du kannst die Geheimnisse aus diesem Tresor von { WORDS($device, -this-device-dative) } aus noch nicht verwenden. Öffne auf dem Computer mit dem Tresor in Alfonso die Seite „Computer“ und erlaube { WORDS($device, -this-device-dative) } den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf dem Computer mit dem Tresor ausführen.
+   *[other] Du kannst die Geheimnisse aus dem Tresor auf { $home } von { WORDS($device, -this-device-dative) } aus noch nicht verwenden. Öffne auf { $home } in Alfonso die Seite „Computer“ und erlaube { WORDS($device, -this-device-dative) } den Zugriff auf den Tresor. Alternativ kannst du den Befehl unten auf { $home } ausführen.
+}

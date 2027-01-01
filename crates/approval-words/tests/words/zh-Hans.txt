@@ -2790,5 +2790,15 @@ standing/ask_again_refused
 standing/ask_again_unknown
   不清楚操作是否成功。
 
+standing/vault_waits
+  $device=android_phone, $home=[unnamed] → 你还不能在这部手机上使用这个保险库里的机密信息。请在保险库所在的电脑上打开 Alfonso 的“电脑”页面，允许这部手机使用保险库，或在那台电脑上运行下面的命令。
+  $device=android_phone, $home=studio → 你还不能在这部手机上使用 studio 上保险库里的机密信息。请在 studio 上打开 Alfonso 的“电脑”页面，允许这部手机使用保险库，或在 studio 上运行下面的命令。
+  $device=computer, $home=[unnamed] → 你还不能在这台电脑上使用这个保险库里的机密信息。请在保险库所在的电脑上打开 Alfonso 的“电脑”页面，允许这台电脑使用保险库，或在那台电脑上运行下面的命令。
+  $device=computer, $home=studio → 你还不能在这台电脑上使用 studio 上保险库里的机密信息。请在 studio 上打开 Alfonso 的“电脑”页面，允许这台电脑使用保险库，或在 studio 上运行下面的命令。
+  $device=ipad, $home=[unnamed] → 你还不能在这台 iPad 上使用这个保险库里的机密信息。请在保险库所在的电脑上打开 Alfonso 的“电脑”页面，允许这台 iPad 使用保险库，或在那台电脑上运行下面的命令。
+  $device=ipad, $home=studio → 你还不能在这台 iPad 上使用 studio 上保险库里的机密信息。请在 studio 上打开 Alfonso 的“电脑”页面，允许这台 iPad 使用保险库，或在 studio 上运行下面的命令。
+  $device=iphone, $home=[unnamed] → 你还不能在这部 iPhone 上使用这个保险库里的机密信息。请在保险库所在的电脑上打开 Alfonso 的“电脑”页面，允许这部 iPhone 使用保险库，或在那台电脑上运行下面的命令。
+  $device=iphone, $home=studio → 你还不能在这部 iPhone 上使用 studio 上保险库里的机密信息。请在 studio 上打开 Alfonso 的“电脑”页面，允许这部 iPhone 使用保险库，或在 studio 上运行下面的命令。
+
 Terms not reached by a message
   -check-method[icon] → 然后验证身份

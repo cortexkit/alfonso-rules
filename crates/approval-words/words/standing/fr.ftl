@@ -44,3 +44,8 @@ ask_again_refused = { $home ->
    *[other] Cela n’a pas réussi. Rien n’a changé sur { $home }.
 }
 ask_again_unknown = On ne sait pas si cela a réussi.
+
+vault_waits = { $home ->
+    [unnamed] Vous ne pouvez pas encore utiliser les secrets de ce coffre depuis { WORDS($device, -this-device) }. Sur l’ordinateur où se trouve le coffre, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis { WORDS($device, -this-device) }, ou exécutez la commande ci-dessous.
+   *[other] Vous ne pouvez pas encore utiliser les secrets du coffre de { $home } depuis { WORDS($device, -this-device) }. Sur { $home }, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis { WORDS($device, -this-device) }, ou exécutez la commande ci-dessous.
+}

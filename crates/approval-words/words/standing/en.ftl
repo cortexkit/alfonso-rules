@@ -75,3 +75,11 @@ ask_again_refused = { $home ->
 
 # After a tap on that button when no answer came. Nobody knows whether it arrived.
 ask_again_unknown = It isn’t known whether this worked.
+
+# In the place of the person’s sign-ins, keys and passwords, when that computer keeps this device away from its vault: the device was added on
+# another computer, and nobody has allowed it on this one yet. “Computers” is the name of a page in Alfonso there. A command stands below, to
+# be typed on that computer.
+vault_waits = { $home ->
+    [unnamed] Confirm { WORDS($device, -this-device) } on the computer first. Until then, its secrets can’t be used from { WORDS($device, -this-device) }. On the computer, open Computers and allow vault use for { WORDS($device, -this-device) }, or run the command below.
+   *[other] Confirm { WORDS($device, -this-device) } on { $home } first. Until then, its secrets can’t be used from { WORDS($device, -this-device) }. On { $home }, open Computers and allow vault use for { WORDS($device, -this-device) }, or run the command below.
+}

@@ -25,6 +25,20 @@ the digits, after the code of this computer itself
   button  Continue
   button  Cancel
 
+the scanner, after a code that isn't shown now
+  title   Add a computer
+  text    The new computer doesn’t show this code now. Scan what it shows.
+  field   Scanner
+  button  Type the code instead
+  button  Cancel
+
+the digits, after a code that isn't shown now
+  title   Add a computer
+  text    The new computer doesn’t show this code now. Look at it again and type what it shows.
+  field   Digits
+  button  Continue
+  button  Cancel
+
 looking
   title   Add a computer
   text    Looking for the computer…
@@ -864,7 +878,7 @@ NoMatch
 
 CodeOver
   title   Add a computer
-  text    That code is no longer good. The new computer shows a new one.
+  text    The new computer doesn’t show this code now.
   button  Scan again
   button  Close
 
@@ -966,7 +980,7 @@ NoKey
 
 SwitchedOff
   title   Add a computer
-  text    Computers can’t be added to your account like this yet.
+  text    Adding with a code isn’t open for your account yet. Sign in on the new computer instead.
   button  Scan again
   button  Close
 
@@ -1103,7 +1117,7 @@ not reached, on a computer
 a final refusal: NoRequest
   title   Add a computer
   text    “Test Mac” wasn’t added.
-  text    That code is no longer good. The new computer shows a new one.
+  text    The new computer doesn’t show this code now.
   button  Type again
   button  Close
 
@@ -1199,8 +1213,7 @@ a final refusal: SignedOut
 a final refusal: SwitchedOff
   title   Add a computer
   text    “Test Mac” wasn’t added.
-  text    Computers can’t be added to your account like this yet.
-  text    Use a new code to start again.
+  text    Adding with a code isn’t open for your account yet. Sign in on the new computer instead.
   button  Close
 
 a final refusal: Mistake

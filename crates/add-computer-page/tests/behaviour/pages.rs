@@ -132,6 +132,13 @@ fn pages(language: Language) -> String {
     let own = Exchanged::Refused(Refusal::ThisComputer);
     app.give(Event::Exchanged(exchange, own));
     show("the digits, after the code of this computer itself", &app);
+    for (name, on) in [("the scanner", PHONE), ("the digits", COMPUTER)] {
+        let mut app = App::new(on);
+        let exchange = app.exchange();
+        let over = Exchanged::Refused(Refusal::NoRequest);
+        app.give(Event::Exchanged(exchange, over));
+        show(&format!("{name}, after a code that isn't shown now"), &app);
+    }
     let mut app = App::new(PHONE);
     app.exchange();
     show("looking", &app);

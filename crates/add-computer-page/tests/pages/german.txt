@@ -25,6 +25,20 @@ the digits, after the code of this computer itself
   button  Weiter
   button  Abbrechen
 
+the scanner, after a code that isn't shown now
+  title   Computer hinzufügen
+  text    Der neue Computer zeigt diesen Code gerade nicht an. Scanne den Code, den er anzeigt.
+  field   Scanner
+  button  Code stattdessen eingeben
+  button  Abbrechen
+
+the digits, after a code that isn't shown now
+  title   Computer hinzufügen
+  text    Der neue Computer zeigt diesen Code gerade nicht an. Prüfe den Code dort und gib ihn ein.
+  field   Digits
+  button  Weiter
+  button  Abbrechen
+
 looking
   title   Computer hinzufügen
   text    Der Computer wird gesucht…
@@ -864,7 +878,7 @@ NoMatch
 
 CodeOver
   title   Computer hinzufügen
-  text    Dieser Code gilt nicht mehr. Der neue Computer zeigt einen neuen an.
+  text    Der neue Computer zeigt diesen Code gerade nicht an.
   button  Noch einmal scannen
   button  Schließen
 
@@ -966,7 +980,7 @@ NoKey
 
 SwitchedOff
   title   Computer hinzufügen
-  text    Computer können deinem Konto noch nicht auf diese Weise hinzugefügt werden.
+  text    Mit einem Code kannst du deinem Konto noch keinen Computer hinzufügen. Melde dich stattdessen auf dem neuen Computer an.
   button  Noch einmal scannen
   button  Schließen
 
@@ -1103,7 +1117,7 @@ not reached, on a computer
 a final refusal: NoRequest
   title   Computer hinzufügen
   text    „Test Mac“ wurde nicht hinzugefügt.
-  text    Dieser Code gilt nicht mehr. Der neue Computer zeigt einen neuen an.
+  text    Der neue Computer zeigt diesen Code gerade nicht an.
   button  Noch einmal eingeben
   button  Schließen
 
@@ -1199,8 +1213,7 @@ a final refusal: SignedOut
 a final refusal: SwitchedOff
   title   Computer hinzufügen
   text    „Test Mac“ wurde nicht hinzugefügt.
-  text    Computer können deinem Konto noch nicht auf diese Weise hinzugefügt werden.
-  text    Fang mit einem neuen Code noch einmal an.
+  text    Mit einem Code kannst du deinem Konto noch keinen Computer hinzufügen. Melde dich stattdessen auf dem neuen Computer an.
   button  Schließen
 
 a final refusal: Mistake

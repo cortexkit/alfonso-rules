@@ -2810,6 +2810,16 @@ standing/ask_again_refused
 standing/ask_again_unknown
   On ne sait pas si cela a réussi.
 
+standing/vault_waits
+  $device=android_phone, $home=[unnamed] → Vous ne pouvez pas encore utiliser les secrets de ce coffre depuis ce téléphone. Sur l’ordinateur où se trouve le coffre, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis ce téléphone, ou exécutez la commande ci-dessous.
+  $device=android_phone, $home=studio → Vous ne pouvez pas encore utiliser les secrets du coffre de studio depuis ce téléphone. Sur studio, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis ce téléphone, ou exécutez la commande ci-dessous.
+  $device=computer, $home=[unnamed] → Vous ne pouvez pas encore utiliser les secrets de ce coffre depuis cet ordinateur. Sur l’ordinateur où se trouve le coffre, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis cet ordinateur, ou exécutez la commande ci-dessous.
+  $device=computer, $home=studio → Vous ne pouvez pas encore utiliser les secrets du coffre de studio depuis cet ordinateur. Sur studio, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis cet ordinateur, ou exécutez la commande ci-dessous.
+  $device=ipad, $home=[unnamed] → Vous ne pouvez pas encore utiliser les secrets de ce coffre depuis cet iPad. Sur l’ordinateur où se trouve le coffre, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis cet iPad, ou exécutez la commande ci-dessous.
+  $device=ipad, $home=studio → Vous ne pouvez pas encore utiliser les secrets du coffre de studio depuis cet iPad. Sur studio, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis cet iPad, ou exécutez la commande ci-dessous.
+  $device=iphone, $home=[unnamed] → Vous ne pouvez pas encore utiliser les secrets de ce coffre depuis cet iPhone. Sur l’ordinateur où se trouve le coffre, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis cet iPhone, ou exécutez la commande ci-dessous.
+  $device=iphone, $home=studio → Vous ne pouvez pas encore utiliser les secrets du coffre de studio depuis cet iPhone. Sur studio, ouvrez la page « Ordinateurs » dans Alfonso pour autoriser l’accès depuis cet iPhone, ou exécutez la commande ci-dessous.
+
 Terms not reached by a message
   -check-method[icon] → la vérification du système
   -check-method[then_verify] → la vérification du système

@@ -44,3 +44,8 @@ ask_again_refused = { $home ->
    *[other] Bu işe yaramadı. { $home } bilgisayarında hiçbir şey değişmedi.
 }
 ask_again_unknown = İşlemin başarılı olup olmadığı bilinmiyor.
+
+vault_waits = { $home ->
+    [unnamed] { WORDS($device, -this-device-on-first) } bu kasadaki gizli bilgileri henüz kullanamazsınız. Kasanın bulunduğu bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açıp { WORDS($device, -this-device-of) } kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+   *[other] { WORDS($device, -this-device-on-first) } { $home } bilgisayarındaki kasada saklanan gizli bilgileri henüz kullanamazsınız. { $home } bilgisayarında Alfonso’nun “Bilgisayarlar” sayfasını açıp { WORDS($device, -this-device-of) } kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+}

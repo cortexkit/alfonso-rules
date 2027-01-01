@@ -2811,6 +2811,16 @@ standing/ask_again_refused
 standing/ask_again_unknown
   No se sabe si funcionó.
 
+standing/vault_waits
+  $device=android_phone, $home=[unnamed] → Desde este teléfono aún no puedes usar los secretos de esta bóveda. En el equipo donde está la bóveda, abre «Equipos» en Alfonso y permite el acceso desde este teléfono. También puedes ejecutar el comando de abajo en el equipo de la bóveda.
+  $device=android_phone, $home=studio → Desde este teléfono aún no puedes usar los secretos de la bóveda de studio. En studio, abre «Equipos» en Alfonso y permite el acceso desde este teléfono. También puedes ejecutar el comando de abajo en studio.
+  $device=computer, $home=[unnamed] → Desde este equipo aún no puedes usar los secretos de esta bóveda. En el equipo donde está la bóveda, abre «Equipos» en Alfonso y permite el acceso desde este equipo. También puedes ejecutar el comando de abajo en el equipo de la bóveda.
+  $device=computer, $home=studio → Desde este equipo aún no puedes usar los secretos de la bóveda de studio. En studio, abre «Equipos» en Alfonso y permite el acceso desde este equipo. También puedes ejecutar el comando de abajo en studio.
+  $device=ipad, $home=[unnamed] → Desde este iPad aún no puedes usar los secretos de esta bóveda. En el equipo donde está la bóveda, abre «Equipos» en Alfonso y permite el acceso desde este iPad. También puedes ejecutar el comando de abajo en el equipo de la bóveda.
+  $device=ipad, $home=studio → Desde este iPad aún no puedes usar los secretos de la bóveda de studio. En studio, abre «Equipos» en Alfonso y permite el acceso desde este iPad. También puedes ejecutar el comando de abajo en studio.
+  $device=iphone, $home=[unnamed] → Desde este iPhone aún no puedes usar los secretos de esta bóveda. En el equipo donde está la bóveda, abre «Equipos» en Alfonso y permite el acceso desde este iPhone. También puedes ejecutar el comando de abajo en el equipo de la bóveda.
+  $device=iphone, $home=studio → Desde este iPhone aún no puedes usar los secretos de la bóveda de studio. En studio, abre «Equipos» en Alfonso y permite el acceso desde este iPhone. También puedes ejecutar el comando de abajo en studio.
+
 Terms not reached by a message
   -check-method[icon] → la verificación del sistema
   -check-method[then_verify] → la verificación del sistema

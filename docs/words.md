@@ -19,6 +19,7 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/card-words/words/actions` | The names of what a Fonso may do on GitHub or with a saved secret, as they stand on a card that a person signs. The Credential Vault publishes the English, and it's part of what is signed, so it never changes here |
 | `crates/settings-words/words/aft` and its neighbors | What the settings of each part are called, the labels of their choices, the headings of a page, and what a safety level means for a setting. The parts publish the English, so it never changes here |
 | `crates/package-words/words/catalog`, `install` and `project` | The Catalog and its packages, the review before something is installed or updated, and the page of a project |
+| `crates/mail-page/words/mail` | The Mail page of a Fonso: its addresses, the list to pick from, the rule for one address and the questions before a change |
 | `crates/add-computer-page/words/add` | The page on which a person adds a new computer by its code, and the card about it on their other devices |
 | `crates/automations-page/words/page` | The phones’ page with everything that Fonsos have set up to run by itself: its headings, how many of a kind need the person, and when the next one comes |
 | `crates/chat-words/words/steps` | The titles of steps, what they say while running, and what they count as in a folded stretch |

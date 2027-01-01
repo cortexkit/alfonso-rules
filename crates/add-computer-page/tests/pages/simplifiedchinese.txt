@@ -25,6 +25,20 @@ the digits, after the code of this computer itself
   button  继续
   button  取消
 
+the scanner, after a code that isn't shown now
+  title   添加电脑
+  text    新电脑现在显示的不是这个代码。请扫描新电脑屏幕上的代码。
+  field   Scanner
+  button  改为输入代码
+  button  取消
+
+the digits, after a code that isn't shown now
+  title   添加电脑
+  text    新电脑现在显示的不是这个代码。请核对并输入新电脑屏幕上的代码。
+  field   Digits
+  button  继续
+  button  取消
+
 looking
   title   添加电脑
   text    正在查找电脑…
@@ -864,7 +878,7 @@ NoMatch
 
 CodeOver
   title   添加电脑
-  text    这个代码已失效。新电脑已显示新代码。
+  text    新电脑现在显示的不是这个代码。
   button  重新扫描
   button  关闭
 
@@ -966,7 +980,7 @@ NoKey
 
 SwitchedOff
   title   添加电脑
-  text    暂时还不能以这种方式向你的账户添加电脑。
+  text    你的账户还不能用代码添加电脑。请改为在新电脑上登录。
   button  重新扫描
   button  关闭
 
@@ -1103,7 +1117,7 @@ not reached, on a computer
 a final refusal: NoRequest
   title   添加电脑
   text    “Test Mac”未添加。
-  text    这个代码已失效。新电脑已显示新代码。
+  text    新电脑现在显示的不是这个代码。
   button  重新输入
   button  关闭
 
@@ -1199,8 +1213,7 @@ a final refusal: SignedOut
 a final refusal: SwitchedOff
   title   添加电脑
   text    “Test Mac”未添加。
-  text    暂时还不能以这种方式向你的账户添加电脑。
-  text    请使用新的代码重新开始。
+  text    你的账户还不能用代码添加电脑。请改为在新电脑上登录。
   button  关闭
 
 a final refusal: Mistake

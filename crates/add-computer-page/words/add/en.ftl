@@ -132,7 +132,10 @@ not_taken_late = { $computer } didn’t take “{ $name }”: it took too long.
 
 # The first three stand above the scanner or the field for the digits, so that the person can go on at once.
 no_match = That code didn’t match. Use the one that the new computer shows now.
-code_over = That code is no longer good. The new computer shows a new one.
+# Nobody has this code. Perhaps a digit was wrong, and perhaps the new computer shows another code by now: nobody can tell which, so the sentence is true for both. The second stands above the field for the digits, the third above the scanner.
+code_over = The new computer doesn’t show this code now.
+code_over_typed = The new computer doesn’t show this code now. Look at it again and type what it shows.
+code_over_scanned = The new computer doesn’t show this code now. Scan what it shows.
 no_code = That isn’t a code for adding a computer. Use the one that the new computer shows.
 # The camera read the code of another app or a link.
 other_use = That code is for something else. Use the one that the new computer shows.
@@ -165,7 +168,8 @@ key_retired_unnamed = The new computer can’t be added like this. Start again t
 deleting = Your account is being deleted. Cancel that first.
 signed_out = Sign in first. Then use the code once more.
 no_key = { WORDS($device, -add-this-device-first) } can’t approve anything for your account yet.
-switched_off = Computers can’t be added to your account like this yet.
+# The account’s service doesn’t let this account add a computer by its code. Signing in there works, as it did before.
+switched_off = Adding with a code isn’t open for your account yet. Sign in on the new computer instead.
 refused = CortexKit refused this. Start again with a new code.
 # The new computer’s own answers after the yes.
 account_not_accepted = “{ $name }” didn’t accept the account. Start again there.

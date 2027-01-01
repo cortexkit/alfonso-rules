@@ -44,3 +44,8 @@ ask_again_refused = { $home ->
    *[other] No funcionó. No ha cambiado nada en { $home }.
 }
 ask_again_unknown = No se sabe si funcionó.
+
+vault_waits = { $home ->
+    [unnamed] Desde { WORDS($device, -this-device) } aún no puedes usar los secretos de esta bóveda. En el equipo donde está la bóveda, abre «Equipos» en Alfonso y permite el acceso desde { WORDS($device, -this-device) }. También puedes ejecutar el comando de abajo en el equipo de la bóveda.
+   *[other] Desde { WORDS($device, -this-device) } aún no puedes usar los secretos de la bóveda de { $home }. En { $home }, abre «Equipos» en Alfonso y permite el acceso desde { WORDS($device, -this-device) }. También puedes ejecutar el comando de abajo en { $home }.
+}

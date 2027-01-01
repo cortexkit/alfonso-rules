@@ -1,0 +1,217 @@
+the list, and the computer that looks doesn't answer
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    - billing@example.com >
+      Von ada@example.org, „Invoice“ im Betreff
+      ! Birch antwortet nicht. Alfonso braucht diesen Computer, um die E-Mails an diese Adresse zu prüfen.
+    - repairs@example.com >
+      Alle neuen E-Mails
+      ! Birch antwortet nicht. Alfonso braucht diesen Computer, um die E-Mails an diese Adresse zu prüfen.
+    [Adresse zuweisen…]
+
+a problem: Mail is closed
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    - billing@example.com >
+      Von ada@example.org, „Invoice“ im Betreff
+      Zuletzt geprüft: 09:41
+    - repairs@example.com >
+      Alle neuen E-Mails
+      ! Die App „Mail“ ist auf Birch geschlossen. Öffne sie dort, damit sie neue E-Mails abrufen kann.
+    [Adresse zuweisen…]
+
+a problem: the limit, until tomorrow
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    - billing@example.com >
+      Von ada@example.org, „Invoice“ im Betreff
+      ! Das Tageslimit von Google ist erreicht. Alfonso prüft morgen um 09:41 wieder.
+    - repairs@example.com >
+      Alle neuen E-Mails
+      Zuletzt geprüft: 09:41
+    [Adresse zuweisen…]
+
+a problem: Mira works elsewhere now
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    - billing@example.com >
+      Von ada@example.org, „Invoice“ im Betreff
+      ! Mira arbeitet jetzt auf Oak. Diese E-Mails gibt es nur in Gmail auf Birch.
+    - repairs@example.com >
+      Alle neuen E-Mails
+      Zuletzt geprüft: 09:41
+    [Adresse zuweisen…]
+
+a problem: macOS doesn't allow it
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    - billing@example.com >
+      Von ada@example.org, „Invoice“ im Betreff
+      Zuletzt geprüft: 09:41
+    - repairs@example.com >
+      Alle neuen E-Mails
+      !! macOS erlaubt auf Birch noch keinen Zugriff auf die E-Mails. Erlaube ihn dort in Alfonso.
+    [Adresse zuweisen…]
+
+mail may have been missed
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    - billing@example.com >
+      Von ada@example.org, „Invoice“ im Betreff
+      ! Vielleicht hat Alfonso E-Mails übersehen.
+      [Gmail öffnen]
+      [Ich habe nachgesehen]
+    - repairs@example.com >
+      Alle neuen E-Mails
+      ! Vielleicht hat Alfonso E-Mails übersehen.
+      [Ich habe nachgesehen]
+    [Adresse zuweisen…]
+
+the limit waits for a computer that is off
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    ! Alfonso hat keine Verbindung zu Oak. Bis dieser Computer die Beschränkung bestätigt, könnte Mira dort noch ganze Postfächer lesen.
+    - billing@example.com >
+      Alle neuen E-Mails
+      ! Steht noch aus. Schalte Oak ein, um das abzuschließen.
+    [Adresse zuweisen…]
+
+the limit waits for two updates
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    ! CortexKit auf Oak und studio braucht ein Update. Bis diese Computer die Beschränkung bestätigen, könnte Mira dort noch ganze Postfächer lesen.
+    - billing@example.com >
+      Alle neuen E-Mails
+      ! Steht noch aus. Aktualisiere CortexKit auf Oak und studio, um das abzuschließen.
+    [Adresse zuweisen…]
+
+the limit waits for a computer that this phone doesn't know
+    E-Mail
+    Mira erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
+    ! Ein anderer Computer hat die Beschränkung noch nicht bestätigt. Bis dahin könnte Mira dort noch ganze Postfächer lesen.
+    - billing@example.com >
+      Alle neuen E-Mails
+      ! Steht noch aus. Ein anderer Computer bestätigt es gleich.
+    [Adresse zuweisen…]
+
+the list to pick from
+    Adresse zuweisen
+    search: Adressen suchen
+    - billing@example.com >
+    - billing@example.com
+      Nimm die auf Birch
+    - billing@example.com
+      Nimm die aus Gmail
+    - garden@example.net
+      Mira arbeitet auf Birch. Diese E-Mails gibt es nur in Mail auf Oak.
+    - office@example.net
+      Zwei Konten in Mail auf Birch
+    - office@example.net
+      Zwei Konten in Mail auf Birch
+    - only@example.com
+      Mira arbeitet auf Birch. Diese E-Mails gibt es nur in Gmail auf Oak.
+    - reason0@example.com
+      Mail ist auf Birch geschlossen
+    - reason1@example.com
+      Diese Adresse lässt sich nicht lesen
+    - reason2@example.com
+      Keine Verbindung zu Birch
+    - reason3@example.com
+      Aktualisiere CortexKit auf Birch
+    - reason4@example.com
+      Kommt mit einer späteren Version
+    - reason5@example.com
+      Diese Adresse lässt sich nicht prüfen
+    - repairs@example.com
+      Mira hat sie schon
+    - shared@example.net >
+      Office · Birch
+    - shared@example.net >
+      Orders · Birch
+    - studio@example.com >
+      Cedar erfährt zurzeit von neuen E-Mails
+    Mail auf Birch hat zwei Konten namens „Office“ mit dieser Adresse. Gib einem davon in Mail einen anderen Namen und wähle es dann hier aus.
+    [E-Mail-Konto verbinden…]
+    Für Apple Mail fügst du das Konto in Mail auf Birch hinzu.
+
+the list to pick from: closed, not allowed, not readable
+    Adresse zuweisen
+    search: Adressen suchen
+    - billing@example.com >
+    Mail ist auf Birch geschlossen. Die Adressen von dort fehlen deshalb in der Liste. Öffne es dort.
+    macOS erlaubt auf Oak noch keinen Zugriff auf die E-Mails. Erlaube ihn dort in Alfonso.
+    Alfonso konnte die Adressen auf studio nicht prüfen.
+    [E-Mail-Konto verbinden…]
+    Für Apple Mail fügst du das Konto in Mail auf Birch hinzu.
+
+a new address with a rule, its end seen
+    Zuweisen an Mira
+    billing@example.com
+    | *Damit kann Mira mit den Gmail- und Apple-Mail-Werkzeugen in allen Konten nur noch auf zugewiesene E-Mails zugreifen.*
+    | Browser, Dateien, Befehle und von dir selbst hinzugefügte Server bleiben davon unberührt. E-Mails, die schon in den Chats von Mira stehen, bleiben dort.
+    Eingehende E-Mails [Welche E-Mails zählen?]
+    Von: (ada@example.org x) Adresse hinzufügen
+    Betreff enthält: Invoice
+    Wenn Alfonso neue E-Mails von ada@example.org mit „Invoice“ im Betreff an diese Adresse findet, erfährt Mira davon und kann sie lesen. Andere E-Mails an diese Adresse werden mit dieser Regel weder gemeldet noch zum Lesen freigegeben. Anhänge sind nicht dabei.
+    [Zugriff beschränken und zuweisen ✓]
+
+a new address that another Fonso has, and the access gets limited
+    Zuweisen an Mira
+    billing@example.com
+    | Zurzeit erfährt Cedar von diesen E-Mails. Weist du die Adresse neu zu, erfährt Cedar nichts mehr davon und kann sie nicht mehr öffnen. Was schon in den Chats steht, bleibt dort.
+    | *Damit kann Mira mit den Gmail- und Apple-Mail-Werkzeugen in allen Konten nur noch auf zugewiesene E-Mails zugreifen.*
+    | Browser, Dateien, Befehle und von dir selbst hinzugefügte Server bleiben davon unberührt. E-Mails, die schon in den Chats von Mira stehen, bleiben dort.
+    Eingehende E-Mails [Welche E-Mails zählen?]
+    [Regel hinzufügen: Von / Betreff enthält]
+    Wenn Alfonso neue E-Mails an diese Adresse findet, erfährt Mira davon und kann sie lesen. Anhänge sind nicht dabei.
+    [Neu zuweisen: Mira ✓]
+
+the answer got lost
+    Zuweisen an Mira
+    billing@example.com
+    | *Damit kann Mira mit den Gmail- und Apple-Mail-Werkzeugen in allen Konten nur noch auf zugewiesene E-Mails zugreifen.*
+    | Browser, Dateien, Befehle und von dir selbst hinzugefügte Server bleiben davon unberührt. E-Mails, die schon in den Chats von Mira stehen, bleiben dort.
+    Eingehende E-Mails [Welche E-Mails zählen?]
+    [Regel hinzufügen: Von / Betreff enthält]
+    Wenn Alfonso neue E-Mails an diese Adresse findet, erfährt Mira davon und kann sie lesen. Anhänge sind nicht dabei.
+    Vielleicht wurde diese Änderung nicht vorgenommen. Alfonso prüft das gerade.
+    (Zugriff beschränken und zuweisen ✓)
+
+nobody could say what became of it
+    Zuweisen an Mira
+    billing@example.com
+    | *Damit kann Mira mit den Gmail- und Apple-Mail-Werkzeugen in allen Konten nur noch auf zugewiesene E-Mails zugreifen.*
+    | Browser, Dateien, Befehle und von dir selbst hinzugefügte Server bleiben davon unberührt. E-Mails, die schon in den Chats von Mira stehen, bleiben dort.
+    Eingehende E-Mails [Welche E-Mails zählen?]
+    [Regel hinzufügen: Von / Betreff enthält]
+    Wenn Alfonso neue E-Mails an diese Adresse findet, erfährt Mira davon und kann sie lesen. Anhänge sind nicht dabei.
+    Alfonso weiß nicht, ob diese Änderung vorgenommen wurde.
+    [Erneut prüfen]
+    (Zugriff beschränken und zuweisen ✓)
+
+an assigned address with a problem
+    E-Mail
+    repairs@example.com
+    ! Die App „Mail“ ist auf Birch geschlossen. Öffne sie dort, damit sie neue E-Mails abrufen kann.
+    Zuletzt geprüft: 09:41
+    Eingehende E-Mails [Welche E-Mails zählen?]
+    [Regel hinzufügen: Von / Betreff enthält]
+    Wenn Alfonso neue E-Mails an diese Adresse findet, erfährt Mira davon und kann sie lesen. Anhänge sind nicht dabei.
+    [Zuweisung aufheben…]
+
+unassign while the computer that looks doesn't answer
+    Zuweisung von billing@example.com aufheben?
+    Mira erfährt dann nichts mehr von E-Mails an diese Adresse und kann sie nicht mehr öffnen. Was schon in den Chats von Mira steht, bleibt. Der Fonso bekommt den Zugriff auf das ganze Postfach nicht automatisch zurück.
+    Birch erfährt davon, sobald der Computer wieder verbunden ist.
+    [Zuweisung aufheben]
+    [Abbrechen]
+
+what counts
+    Diese Adresse muss unter „An“ oder „Cc“ stehen.
+    Die Angabe unter „Von“ stammt aus der E-Mail selbst. Sie beweist nicht, wer die E-Mail geschrieben hat.
+    Die Regel „Betreff enthält“ prüft nicht den Text der E-Mail.
+    Eine E-Mail kann ältere zitieren. Mira sieht auch diese Zitate.
+    Wird eine E-Mail in den Posteingang verschoben, kann sie als neu zählen. Wird sie daraus verschoben, bevor Alfonso prüft, kann sie übersehen werden.
+    Google stellt nicht jede E-Mail bereit.
+    Diese Regeln gelten für Alfonsos eigene E-Mail-Werkzeuge, nicht für Browser, Dateien, Befehle oder von dir selbst hinzugefügte Server.
+

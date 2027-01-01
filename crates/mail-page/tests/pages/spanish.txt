@@ -1,0 +1,217 @@
+the list, and the computer that looks doesn't answer
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    - billing@example.com >
+      De ada@example.org, «Invoice» en el asunto
+      ! Birch no responde. Alfonso comprueba esta dirección desde ese equipo.
+    - repairs@example.com >
+      Todo el correo nuevo
+      ! Birch no responde. Alfonso comprueba esta dirección desde ese equipo.
+    [Asignar una dirección…]
+
+a problem: Mail is closed
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    - billing@example.com >
+      De ada@example.org, «Invoice» en el asunto
+      Última comprobación: 09:41
+    - repairs@example.com >
+      Todo el correo nuevo
+      ! Mail está cerrado en Birch. Ábrelo en ese equipo y deja que reciba el correo nuevo.
+    [Asignar una dirección…]
+
+a problem: the limit, until tomorrow
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    - billing@example.com >
+      De ada@example.org, «Invoice» en el asunto
+      ! Se alcanzó el límite diario de Google. Alfonso volverá a comprobar el correo mañana a las 09:41.
+    - repairs@example.com >
+      Todo el correo nuevo
+      Última comprobación: 09:41
+    [Asignar una dirección…]
+
+a problem: Mira works elsewhere now
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    - billing@example.com >
+      De ada@example.org, «Invoice» en el asunto
+      ! Mira trabaja ahora en Oak. Este correo solo está en el Gmail de Birch.
+    - repairs@example.com >
+      Todo el correo nuevo
+      Última comprobación: 09:41
+    [Asignar una dirección…]
+
+a problem: macOS doesn't allow it
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    - billing@example.com >
+      De ada@example.org, «Invoice» en el asunto
+      Última comprobación: 09:41
+    - repairs@example.com >
+      Todo el correo nuevo
+      !! En Birch, macOS aún no permite leer el correo. Da permiso desde Alfonso en ese equipo.
+    [Asignar una dirección…]
+
+mail may have been missed
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    - billing@example.com >
+      De ada@example.org, «Invoice» en el asunto
+      ! Es posible que a Alfonso se le haya pasado algún correo.
+      [Abrir Gmail]
+      [Ya lo he revisado]
+    - repairs@example.com >
+      Todo el correo nuevo
+      ! Es posible que a Alfonso se le haya pasado algún correo.
+      [Ya lo he revisado]
+    [Asignar una dirección…]
+
+the limit waits for a computer that is off
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    ! Alfonso no puede conectar con Oak. Hasta que ese equipo confirme el límite de acceso, Mira aún podría leer allí buzones enteros.
+    - billing@example.com >
+      Todo el correo nuevo
+      ! Pendiente. Enciende Oak para terminar.
+    [Asignar una dirección…]
+
+the limit waits for two updates
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    ! CortexKit necesita una actualización en Oak y studio. Hasta que esos equipos confirmen el límite de acceso, Mira aún podría leer allí buzones enteros.
+    - billing@example.com >
+      Todo el correo nuevo
+      ! Pendiente. Actualiza CortexKit en Oak y studio para terminar.
+    [Asignar una dirección…]
+
+the limit waits for a computer that this phone doesn't know
+    Correo
+    Mira recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
+    ! Otro equipo todavía no ha confirmado el límite de acceso. Hasta entonces, Mira aún podría leer allí buzones enteros.
+    - billing@example.com >
+      Todo el correo nuevo
+      ! Pendiente. Otro equipo lo confirmará en un momento.
+    [Asignar una dirección…]
+
+the list to pick from
+    Asignar una dirección
+    search: Buscar direcciones
+    - billing@example.com >
+    - billing@example.com
+      Usa la de Birch
+    - billing@example.com
+      Usa la de Gmail
+    - garden@example.net
+      Mira trabaja en Birch. Este correo solo está en el Mail de Oak.
+    - office@example.net
+      Dos cuentas en Mail en Birch
+    - office@example.net
+      Dos cuentas en Mail en Birch
+    - only@example.com
+      Mira trabaja en Birch. Este correo solo está en el Gmail de Oak.
+    - reason0@example.com
+      Mail está cerrado en Birch
+    - reason1@example.com
+      No se puede leer esta dirección
+    - reason2@example.com
+      No se puede conectar con Birch
+    - reason3@example.com
+      Actualiza CortexKit en Birch
+    - reason4@example.com
+      Llegará con una versión posterior
+    - reason5@example.com
+      No se puede comprobar esta dirección
+    - repairs@example.com
+      Mira ya la tiene
+    - shared@example.net >
+      Office · Birch
+    - shared@example.net >
+      Orders · Birch
+    - studio@example.com >
+      Los avisos de correo le llegan ahora a Cedar
+    El Mail de Birch tiene dos cuentas llamadas «Office» con esta dirección. Cambia el nombre de una de ellas en Mail y luego elígela aquí.
+    [Conectar una cuenta de correo…]
+    Para Apple Mail, añade la cuenta en el Mail de Birch.
+
+the list to pick from: closed, not allowed, not readable
+    Asignar una dirección
+    search: Buscar direcciones
+    - billing@example.com >
+    Mail está cerrado en Birch, así que las direcciones de allí no aparecen en la lista. Ábrelo allí.
+    En Oak, macOS aún no permite leer el correo. Da permiso desde Alfonso allí.
+    Alfonso no pudo comprobar las direcciones de studio.
+    [Conectar una cuenta de correo…]
+    Para Apple Mail, añade la cuenta en el Mail de Birch.
+
+a new address with a rule, its end seen
+    Asignar a Mira
+    billing@example.com
+    | *Con las herramientas de Gmail y Apple Mail, Mira solo podrá acceder al correo asignado. El límite se aplica a todas las cuentas.*
+    | No limita el navegador, los archivos, los comandos ni los servidores que hayas añadido tú. El correo que ya está en los chats de Mira se queda ahí.
+    Correo entrante [¿Qué mensajes cuentan?]
+    De: (ada@example.org x) Añadir una dirección
+    El asunto contiene: Invoice
+    Cuando Alfonso encuentra correo nuevo de ada@example.org para esta dirección con «Invoice» en el asunto, Mira recibe un aviso y puede leerlo. Con esta regla, el Fonso no recibe avisos sobre el resto del correo de esta dirección ni puede leerlo. No se incluyen los archivos adjuntos.
+    [Limitar el acceso y asignar ✓]
+
+a new address that another Fonso has, and the access gets limited
+    Asignar a Mira
+    billing@example.com
+    | Ahora Cedar recibe avisos sobre este correo. Si reasignas la dirección, dejará de recibir esos avisos y de poder abrir los mensajes. Lo que ya está en sus chats se queda ahí.
+    | *Con las herramientas de Gmail y Apple Mail, Mira solo podrá acceder al correo asignado. El límite se aplica a todas las cuentas.*
+    | No limita el navegador, los archivos, los comandos ni los servidores que hayas añadido tú. El correo que ya está en los chats de Mira se queda ahí.
+    Correo entrante [¿Qué mensajes cuentan?]
+    [Añadir una regla: De / El asunto contiene]
+    Cuando Alfonso encuentra correo nuevo para esta dirección, Mira recibe un aviso y puede leerlo. Los archivos adjuntos no se incluyen.
+    [Reasignar a Mira ✓]
+
+the answer got lost
+    Asignar a Mira
+    billing@example.com
+    | *Con las herramientas de Gmail y Apple Mail, Mira solo podrá acceder al correo asignado. El límite se aplica a todas las cuentas.*
+    | No limita el navegador, los archivos, los comandos ni los servidores que hayas añadido tú. El correo que ya está en los chats de Mira se queda ahí.
+    Correo entrante [¿Qué mensajes cuentan?]
+    [Añadir una regla: De / El asunto contiene]
+    Cuando Alfonso encuentra correo nuevo para esta dirección, Mira recibe un aviso y puede leerlo. Los archivos adjuntos no se incluyen.
+    Es posible que este cambio no se haya hecho. Alfonso lo está comprobando.
+    (Limitar el acceso y asignar ✓)
+
+nobody could say what became of it
+    Asignar a Mira
+    billing@example.com
+    | *Con las herramientas de Gmail y Apple Mail, Mira solo podrá acceder al correo asignado. El límite se aplica a todas las cuentas.*
+    | No limita el navegador, los archivos, los comandos ni los servidores que hayas añadido tú. El correo que ya está en los chats de Mira se queda ahí.
+    Correo entrante [¿Qué mensajes cuentan?]
+    [Añadir una regla: De / El asunto contiene]
+    Cuando Alfonso encuentra correo nuevo para esta dirección, Mira recibe un aviso y puede leerlo. Los archivos adjuntos no se incluyen.
+    Alfonso no sabe si este cambio se hizo.
+    [Volver a comprobar]
+    (Limitar el acceso y asignar ✓)
+
+an assigned address with a problem
+    Correo
+    repairs@example.com
+    ! Mail está cerrado en Birch. Ábrelo en ese equipo y deja que reciba el correo nuevo.
+    Última comprobación: 09:41
+    Correo entrante [¿Qué mensajes cuentan?]
+    [Añadir una regla: De / El asunto contiene]
+    Cuando Alfonso encuentra correo nuevo para esta dirección, Mira recibe un aviso y puede leerlo. Los archivos adjuntos no se incluyen.
+    [Quitar la asignación…]
+
+unassign while the computer that looks doesn't answer
+    ¿Quitar la asignación de billing@example.com?
+    Mira ya no recibirá avisos sobre el correo de esta dirección ni podrá abrirlo. Lo que ya está en sus chats se queda. Su acceso al buzón entero no se restablece automáticamente.
+    Birch se enterará cuando vuelva a conectarse.
+    [Quitar la asignación]
+    [Cancelar]
+
+what counts
+    Esta dirección tiene que estar en «Para» o «Cc».
+    El dato que aparece en «De» viene del propio mensaje. No demuestra quién lo escribió.
+    La regla «El asunto contiene» no tiene en cuenta el cuerpo del mensaje.
+    Un correo puede citar otros anteriores. Mira también ve esas citas.
+    Un correo que se mueve a la bandeja de entrada puede contar como nuevo. Uno que se saca de ella antes de que Alfonso lo compruebe puede pasarse por alto.
+    Google no da acceso a todos los correos.
+    Estas reglas se aplican a las herramientas de correo de Alfonso, no al navegador, los archivos, los comandos ni los servidores que hayas añadido tú.
+

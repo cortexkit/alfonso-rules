@@ -2796,6 +2796,16 @@ standing/ask_again_refused
 standing/ask_again_unknown
   It isn’t known whether this worked.
 
+standing/vault_waits
+  $device=android_phone, $home=[unnamed] → Confirm this phone on the computer first. Until then, its secrets can’t be used from this phone. On the computer, open Computers and allow vault use for this phone, or run the command below.
+  $device=android_phone, $home=studio → Confirm this phone on studio first. Until then, its secrets can’t be used from this phone. On studio, open Computers and allow vault use for this phone, or run the command below.
+  $device=computer, $home=[unnamed] → Confirm this computer on the computer first. Until then, its secrets can’t be used from this computer. On the computer, open Computers and allow vault use for this computer, or run the command below.
+  $device=computer, $home=studio → Confirm this computer on studio first. Until then, its secrets can’t be used from this computer. On studio, open Computers and allow vault use for this computer, or run the command below.
+  $device=ipad, $home=[unnamed] → Confirm this iPad on the computer first. Until then, its secrets can’t be used from this iPad. On the computer, open Computers and allow vault use for this iPad, or run the command below.
+  $device=ipad, $home=studio → Confirm this iPad on studio first. Until then, its secrets can’t be used from this iPad. On studio, open Computers and allow vault use for this iPad, or run the command below.
+  $device=iphone, $home=[unnamed] → Confirm this iPhone on the computer first. Until then, its secrets can’t be used from this iPhone. On the computer, open Computers and allow vault use for this iPhone, or run the command below.
+  $device=iphone, $home=studio → Confirm this iPhone on studio first. Until then, its secrets can’t be used from this iPhone. On studio, open Computers and allow vault use for this iPhone, or run the command below.
+
 Terms not reached by a message
   -check-method[icon] → the system check
   -check-method[then_verify] → the system check

@@ -46,8 +46,15 @@ fn a_code_that_did_not_match() {
 #[test]
 fn a_code_that_nobody_has() {
     let app = looked(Found::Refused(Refusal::NoRequest));
-    app.assert_reads("That code is no longer good. The new computer shows a new one.");
+    app.assert_reads("The new computer doesn’t show this code now. Scan what it shows.");
     assert_eq!(app.adding.page().field, Some(Field::Scanner));
+    // One digit can be wrong, so somebody who types is asked to look again.
+    let mut app = App::new(COMPUTER);
+    let number = number!(app.give(Event::Typed(DIGITS.into())), LookUp);
+    app.give(Event::Found(number, Found::Refused(Refusal::NoRequest)));
+    app.assert_reads(
+        "The new computer doesn’t show this code now. Look at it again and type what it shows.",
+    );
 }
 
 const OWN: [&str; 4] = [
@@ -487,7 +494,7 @@ fn every_refusal_has_a_sentence_or_cannot_reach_a_person() {
             "key_retired: “Test Mac” can’t be added like this. Start again there.",
             "add_limit: You have added three computers from other networks in the last 24 hours.",
             "auth_failed: Sign in first. Then use the code once more.",
-            "not_found: Computers can’t be added to your account like this yet.",
+            "not_found: Adding with a code isn’t open for your account yet. Sign in on the new computer instead.",
             "add_conflict: CortexKit refused this. Start again with a new code.",
             "bad_request: CortexKit refused this. Start again with a new code.",
             "signature_invalid: CortexKit refused this. Start again with a new code.",

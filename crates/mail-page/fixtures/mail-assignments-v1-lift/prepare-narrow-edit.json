@@ -1,0 +1,44 @@
+{
+  "caller": "direct",
+  "operator_app": "alfonso-desktop",
+  "reply": {
+    "result": {
+      "address": "billing+uk@example.com",
+      "agent_id": "agent_0123456789abcdef",
+      "change": {
+        "assignment_id": "00000000000000000000000000000004",
+        "expected_revision": "1",
+        "kind": "edit",
+        "rule": {
+          "from": [
+            "partner@example.org"
+          ]
+        }
+      },
+      "change_kind": "edit",
+      "digest": "001db0e7a5d7a1ac2ae89f17078a1d6d0f96cdbbff73d9113b043e8d6c7a752d",
+      "expires_at_ms": 301700,
+      "limits_now": [],
+      "needs_presence": false,
+      "review_id": "00000000000000000000000000000007",
+      "rule_change": "narrower",
+      "waiting": []
+    }
+  },
+  "request": {
+    "method": "mail.prepare",
+    "params": {
+      "agent_id": "agent_0123456789abcdef",
+      "change": {
+        "assignment_id": "00000000000000000000000000000004",
+        "expected_revision": "1",
+        "kind": "edit",
+        "rule": {
+          "from": [
+            "partner@example.org"
+          ]
+        }
+      }
+    }
+  }
+}

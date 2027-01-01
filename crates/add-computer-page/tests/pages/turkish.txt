@@ -25,6 +25,20 @@ the digits, after the code of this computer itself
   button  Devam et
   button  Vazgeç
 
+the scanner, after a code that isn't shown now
+  title   Bilgisayar ekleyin
+  text    Yeni bilgisayar şu anda bu kodu göstermiyor. Gösterdiği kodu tarayın.
+  field   Scanner
+  button  Bunun yerine kodu yaz
+  button  Vazgeç
+
+the digits, after a code that isn't shown now
+  title   Bilgisayar ekleyin
+  text    Yeni bilgisayar şu anda bu kodu göstermiyor. Yeni bilgisayarın ekranına tekrar bakıp oradaki kodu girin.
+  field   Digits
+  button  Devam et
+  button  Vazgeç
+
 looking
   title   Bilgisayar ekleyin
   text    Bilgisayar aranıyor…
@@ -864,7 +878,7 @@ NoMatch
 
 CodeOver
   title   Bilgisayar ekleyin
-  text    Bu kod artık geçerli değil. Yeni bilgisayar yeni bir kod gösteriyor.
+  text    Yeni bilgisayar şu anda bu kodu göstermiyor.
   button  Yeniden tara
   button  Kapat
 
@@ -966,7 +980,7 @@ NoKey
 
 SwitchedOff
   title   Bilgisayar ekleyin
-  text    Hesabınıza henüz bu şekilde bilgisayar eklenemiyor.
+  text    Hesabınıza henüz kodla bilgisayar ekleyemezsiniz. Bunun yerine yeni bilgisayarda oturum açın.
   button  Yeniden tara
   button  Kapat
 
@@ -1103,7 +1117,7 @@ not reached, on a computer
 a final refusal: NoRequest
   title   Bilgisayar ekleyin
   text    “Test Mac” eklenmedi.
-  text    Bu kod artık geçerli değil. Yeni bilgisayar yeni bir kod gösteriyor.
+  text    Yeni bilgisayar şu anda bu kodu göstermiyor.
   button  Yeniden yaz
   button  Kapat
 
@@ -1199,8 +1213,7 @@ a final refusal: SignedOut
 a final refusal: SwitchedOff
   title   Bilgisayar ekleyin
   text    “Test Mac” eklenmedi.
-  text    Hesabınıza henüz bu şekilde bilgisayar eklenemiyor.
-  text    Yeni bir kodla yeniden başlayın.
+  text    Hesabınıza henüz kodla bilgisayar ekleyemezsiniz. Bunun yerine yeni bilgisayarda oturum açın.
   button  Kapat
 
 a final refusal: Mistake

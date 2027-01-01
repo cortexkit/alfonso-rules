@@ -176,13 +176,14 @@ impl Adding {
         let (explanation, needs_new_code) = match reason {
             Refusal::SignedOut => (Text::Failed(Failure::SignInFirst), true),
             Refusal::NetworkDiffers => (Text::OtherNetwork, true),
-            // These already tell the person to begin anew, or say it's already in the account.
+            // These already say what to do instead, or that it's in the account already.
             Refusal::NoRequest
             | Refusal::ChallengeOver
             | Refusal::KeyRetired
             | Refusal::Mistake
             | Refusal::Unknown
-            | Refusal::Here => (Text::Failed(why), false),
+            | Refusal::Here
+            | Refusal::SwitchedOff => (Text::Failed(why), false),
             Refusal::Full
             | Refusal::Deleting
             | Refusal::NoKey
@@ -190,7 +191,6 @@ impl Adding {
             | Refusal::Busy
             | Refusal::Elsewhere
             | Refusal::ThreeFar { .. }
-            | Refusal::SwitchedOff
             | Refusal::ThisComputer => (Text::Failed(why), true),
         };
         page.texts = vec![Text::NotAdded, explanation];

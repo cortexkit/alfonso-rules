@@ -25,6 +25,20 @@ the digits, after the code of this computer itself
   button  Continuar
   button  Cancelar
 
+the scanner, after a code that isn't shown now
+  title   Añadir un equipo
+  text    Ese no es el código que muestra el equipo nuevo. Escanea el que aparece en su pantalla.
+  field   Scanner
+  button  Escribir el código en vez de escanearlo
+  button  Cancelar
+
+the digits, after a code that isn't shown now
+  title   Añadir un equipo
+  text    Ese no es el código que muestra el equipo nuevo. Vuelve a mirar el código en la pantalla del equipo e introdúcelo tal como aparece.
+  field   Digits
+  button  Continuar
+  button  Cancelar
+
 looking
   title   Añadir un equipo
   text    Buscando el equipo…
@@ -864,7 +878,7 @@ NoMatch
 
 CodeOver
   title   Añadir un equipo
-  text    Ese código ya no sirve. El equipo nuevo muestra otro.
+  text    Ese no es el código que muestra el equipo nuevo.
   button  Escanear otra vez
   button  Cerrar
 
@@ -966,7 +980,7 @@ NoKey
 
 SwitchedOff
   title   Añadir un equipo
-  text    Todavía no se pueden añadir equipos a tu cuenta de esta forma.
+  text    Todavía no puedes añadir equipos a tu cuenta con un código. En su lugar, inicia sesión en el equipo nuevo.
   button  Escanear otra vez
   button  Cerrar
 
@@ -1103,7 +1117,7 @@ not reached, on a computer
 a final refusal: NoRequest
   title   Añadir un equipo
   text    «Test Mac» no se añadió.
-  text    Ese código ya no sirve. El equipo nuevo muestra otro.
+  text    Ese no es el código que muestra el equipo nuevo.
   button  Escribir otra vez
   button  Cerrar
 
@@ -1199,8 +1213,7 @@ a final refusal: SignedOut
 a final refusal: SwitchedOff
   title   Añadir un equipo
   text    «Test Mac» no se añadió.
-  text    Todavía no se pueden añadir equipos a tu cuenta de esta forma.
-  text    Empieza de nuevo con otro código.
+  text    Todavía no puedes añadir equipos a tu cuenta con un código. En su lugar, inicia sesión en el equipo nuevo.
   button  Cerrar
 
 a final refusal: Mistake

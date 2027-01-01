@@ -28,6 +28,7 @@
 | [`automations-page`](crates/automations-page) | What stands where on the page with everything that Fonsos have set up to run by itself: what needs the person, what runs, the page of one kind, a search, and when the page changes next. With its words in six languages. It reads nothing | iPhone, Android |
 | [`restore-words`](crates/restore-words) | The words for those restore views in six languages; it decides nothing and sends nothing | Connected Devices and Automations on iPhone and Android |
 | [`remove-computer`](crates/remove-computer) | How a phone removes a lost, sold or given away computer from the person’s account: what to ask, sign and send next, the page in six languages, and the list of keys and passwords that it had. The signature and its check stay with the app | The account’s push service (`removals-other`) on iPhone and Android |
+| [`mail-page`](crates/mail-page) | The Mail page of a Fonso: which addresses it has, whose mail counts, which computer is asked, and what became of a change whose answer was lost. With its words. The connection, the check of the person and the storage stay with the app | iPhone, Android |
 | [`add-computer-page`](crates/add-computer-page) | The page on which a person adds a new computer by the code that it shows: which page stands there, when a yes counts, what the app does next, also after a restart, and the card about it on the other devices. With its words in six languages. The exchange, the signatures and the check stay with the app | iPhone, Android, computers |
 | [`country-names`](crates/country-names) | The names of countries in six languages, by their two letters, for an app whose system has none to ask. They are from Unicode's CLDR | computers |
 | [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
@@ -150,6 +151,16 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.61.0
+
+**A Fonso's Mail page has its rules and words: the new crate `mail-page`.** It decides which computer is asked, what a change does and what became of one whose answer was lost, and hands you finished sentences and buttons with keys. Events go in, orders come out, as in `add-computer-page`. Yours are the connection, the check of the person, the sealed storage, and saying honestly whether an order can have arrived. Send each `Do::Ask` once and never again. Name the computers by the id that the services use for them, the `computer_id` of their answers.
+
+**A code that isn't shown now is called that.** On the page that adds a computer, "That code is no longer good" was wrong for a mistyped digit. Nobody can tell the two apart, so the sentence is true for both now, and it asks the person to look again or to scan. `Failure::CodeOver` stays; nothing to do.
+
+**An account for which adding with a code isn't open** hears what to do instead: sign in on the new computer. That's `Failure::SwitchedOff`. Map your own service's refusal for it there.
+
+**A computer that keeps a device away from its vault has its sentence in `approval-words`:** `standing::vault` gives the text and the command below it. Show it where sign-ins, keys and passwords would stand, for each computer whose `callosum.own_proof_read` says `vault_held`, and not "no vault".
 
 ### Moving to 0.60.0
 

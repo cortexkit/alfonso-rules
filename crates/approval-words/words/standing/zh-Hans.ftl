@@ -44,3 +44,8 @@ ask_again_refused = { $home ->
    *[other] 操作未成功。{ $home } 上没有任何更改。
 }
 ask_again_unknown = 不清楚操作是否成功。
+
+vault_waits = { $home ->
+    [unnamed] 你还不能在{ WORDS($device, -this-device-on) }使用这个保险库里的机密信息。请在保险库所在的电脑上打开 Alfonso 的“电脑”页面，允许{ WORDS($device, -this-device) }使用保险库，或在那台电脑上运行下面的命令。
+   *[other] 你还不能在{ WORDS($device, -this-device-on) }使用 { $home } 上保险库里的机密信息。请在 { $home } 上打开 Alfonso 的“电脑”页面，允许{ WORDS($device, -this-device) }使用保险库，或在 { $home } 上运行下面的命令。
+}

@@ -1,0 +1,217 @@
+the list, and the computer that looks doesn't answer
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    - billing@example.com >
+      来自 ada@example.org，主题包含“Invoice”
+      ! Birch 没有响应。Alfonso 要通过这台电脑检查发往这个地址的邮件。
+    - repairs@example.com >
+      所有新邮件
+      ! Birch 没有响应。Alfonso 要通过这台电脑检查发往这个地址的邮件。
+    [分配地址…]
+
+a problem: Mail is closed
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    - billing@example.com >
+      来自 ada@example.org，主题包含“Invoice”
+      上次检查：09:41
+    - repairs@example.com >
+      所有新邮件
+      ! Birch 上的“邮件”应用已关闭。请在那台电脑上打开“邮件”，让它收取新邮件。
+    [分配地址…]
+
+a problem: the limit, until tomorrow
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    - billing@example.com >
+      来自 ada@example.org，主题包含“Invoice”
+      ! 已达到 Google 的每日限额。Alfonso 会在明天 09:41 再次检查。
+    - repairs@example.com >
+      所有新邮件
+      上次检查：09:41
+    [分配地址…]
+
+a problem: Mira works elsewhere now
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    - billing@example.com >
+      来自 ada@example.org，主题包含“Invoice”
+      ! Mira 现在改在 Oak 上工作。这些邮件只在 Birch 上的 Gmail 中。
+    - repairs@example.com >
+      所有新邮件
+      上次检查：09:41
+    [分配地址…]
+
+a problem: macOS doesn't allow it
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    - billing@example.com >
+      来自 ada@example.org，主题包含“Invoice”
+      上次检查：09:41
+    - repairs@example.com >
+      所有新邮件
+      !! Birch 上的 macOS 尚未允许读取邮件。请在那台电脑上的 Alfonso 中开启邮件读取权限。
+    [分配地址…]
+
+mail may have been missed
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    - billing@example.com >
+      来自 ada@example.org，主题包含“Invoice”
+      ! Alfonso 可能漏掉了一些邮件。
+      [打开 Gmail]
+      [我已检查]
+    - repairs@example.com >
+      所有新邮件
+      ! Alfonso 可能漏掉了一些邮件。
+      [我已检查]
+    [分配地址…]
+
+the limit waits for a computer that is off
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    ! Alfonso 无法连接到 Oak。在访问限制得到确认之前，Mira 仍可能读取那里的整个邮箱。
+    - billing@example.com >
+      所有新邮件
+      ! 尚未完成。请给以下电脑开机：Oak。
+    [分配地址…]
+
+the limit waits for two updates
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    ! Oak 和 studio 上的 CortexKit 需要更新。在访问限制得到确认之前，Mira 仍可能读取那里的整个邮箱。
+    - billing@example.com >
+      所有新邮件
+      ! 尚未完成。请更新 Oak 和 studio 上的 CortexKit。
+    [分配地址…]
+
+the limit waits for a computer that this phone doesn't know
+    邮件
+    Mira 会收到这些地址的新邮件通知，也能阅读这些邮件。
+    ! 另一台电脑尚未确认访问限制。在确认之前，Mira 仍可能读取那里的整个邮箱。
+    - billing@example.com >
+      所有新邮件
+      ! 等待中。另一台电脑很快就会确认。
+    [分配地址…]
+
+the list to pick from
+    分配地址
+    search: 搜索地址
+    - billing@example.com >
+    - billing@example.com
+      请使用 Birch 上的那个
+    - billing@example.com
+      请使用 Gmail 中的那个
+    - garden@example.net
+      Mira 在 Birch 上工作。这些邮件只在 Oak 上的“邮件”应用中。
+    - office@example.net
+      Birch 上的“邮件”中有两个账户使用此地址
+    - office@example.net
+      Birch 上的“邮件”中有两个账户使用此地址
+    - only@example.com
+      Mira 在 Birch 上工作。这些邮件只在 Oak 上的 Gmail 中。
+    - reason0@example.com
+      Birch 上的“邮件”应用已关闭
+    - reason1@example.com
+      无法读取这个地址
+    - reason2@example.com
+      无法连接到 Birch
+    - reason3@example.com
+      请更新 Birch 上的 CortexKit
+    - reason4@example.com
+      以后的版本会支持
+    - reason5@example.com
+      无法检查这个地址
+    - repairs@example.com
+      已分配给 Mira
+    - shared@example.net >
+      Office · Birch
+    - shared@example.net >
+      Orders · Birch
+    - studio@example.com >
+      Cedar 目前接收新邮件通知
+    Birch 上的“邮件”应用中有两个名为“Office”的账户使用这个地址。请在“邮件”应用中为其中一个改名，然后在这里选择它。
+    [连接邮箱账户…]
+    如果使用 Apple Mail，请在 Birch 上的“邮件”应用中添加账户。
+
+the list to pick from: closed, not allowed, not readable
+    分配地址
+    search: 搜索地址
+    - billing@example.com >
+    Birch 上的“邮件”应用已关闭，所以列表中没有那里的地址。请在相应的电脑上打开“邮件”。
+    Oak 上的 macOS 尚未允许读取邮件。请在相应电脑上的 Alfonso 中开启邮件读取权限。
+    Alfonso 未能检查 studio 上的地址。
+    [连接邮箱账户…]
+    如果使用 Apple Mail，请在 Birch 上的“邮件”应用中添加账户。
+
+a new address with a rule, its end seen
+    分配给 Mira
+    billing@example.com
+    | *这会限制 Mira 的 Gmail 和 Apple Mail 工具：在所有账户中都只能访问已分配的邮件。*
+    | 这项限制不影响浏览器、文件、命令或你自己添加的服务器。Mira 的聊天中已有的邮件会保留。
+    邮件规则 [哪些邮件算在内？]
+    发件人: (ada@example.org x) 添加地址
+    主题包含: Invoice
+    Alfonso 找到由 ada@example.org 发往这个地址、主题包含“Invoice”的新邮件时，Mira 会收到通知，也可以阅读这些邮件。发往这个地址的其他邮件不在这条规则的通知和读取范围内。不包括附件。
+    [限制访问并分配 ✓]
+
+a new address that another Fonso has, and the access gets limited
+    分配给 Mira
+    billing@example.com
+    | 目前，Cedar 会收到这些邮件的通知。重新分配地址后，Cedar 不会再收到通知，也不能再打开这些邮件。聊天中已有的内容会保留。
+    | *这会限制 Mira 的 Gmail 和 Apple Mail 工具：在所有账户中都只能访问已分配的邮件。*
+    | 这项限制不影响浏览器、文件、命令或你自己添加的服务器。Mira 的聊天中已有的邮件会保留。
+    邮件规则 [哪些邮件算在内？]
+    [添加规则: 发件人 / 主题包含]
+    Alfonso 找到发往这个地址的新邮件时，Mira 会收到通知，也可以阅读这些邮件。不包括附件。
+    [重新分配给 Mira ✓]
+
+the answer got lost
+    分配给 Mira
+    billing@example.com
+    | *这会限制 Mira 的 Gmail 和 Apple Mail 工具：在所有账户中都只能访问已分配的邮件。*
+    | 这项限制不影响浏览器、文件、命令或你自己添加的服务器。Mira 的聊天中已有的邮件会保留。
+    邮件规则 [哪些邮件算在内？]
+    [添加规则: 发件人 / 主题包含]
+    Alfonso 找到发往这个地址的新邮件时，Mira 会收到通知，也可以阅读这些邮件。不包括附件。
+    这项更改可能没有成功。Alfonso 正在检查。
+    (限制访问并分配 ✓)
+
+nobody could say what became of it
+    分配给 Mira
+    billing@example.com
+    | *这会限制 Mira 的 Gmail 和 Apple Mail 工具：在所有账户中都只能访问已分配的邮件。*
+    | 这项限制不影响浏览器、文件、命令或你自己添加的服务器。Mira 的聊天中已有的邮件会保留。
+    邮件规则 [哪些邮件算在内？]
+    [添加规则: 发件人 / 主题包含]
+    Alfonso 找到发往这个地址的新邮件时，Mira 会收到通知，也可以阅读这些邮件。不包括附件。
+    Alfonso 无法确定这项更改是否成功。
+    [重新检查]
+    (限制访问并分配 ✓)
+
+an assigned address with a problem
+    邮件
+    repairs@example.com
+    ! Birch 上的“邮件”应用已关闭。请在那台电脑上打开“邮件”，让它收取新邮件。
+    上次检查：09:41
+    邮件规则 [哪些邮件算在内？]
+    [添加规则: 发件人 / 主题包含]
+    Alfonso 找到发往这个地址的新邮件时，Mira 会收到通知，也可以阅读这些邮件。不包括附件。
+    [解除分配…]
+
+unassign while the computer that looks doesn't answer
+    要解除 billing@example.com 的分配吗？
+    解除后，Mira 不会再收到这个地址的邮件通知，也不能再打开这些邮件。聊天中已有的内容会保留。Fonso 访问整个邮箱的权限不会自动恢复。
+    Birch 恢复连接后才会得知这项更改。
+    [解除分配]
+    [取消]
+
+what counts
+    这个地址必须出现在“收件人”或“抄送”中。
+    “发件人”一栏的信息来自邮件本身，不能证明邮件是谁写的。
+    Alfonso 按主题规则筛选邮件时只看主题，不看正文。
+    邮件可能引用较早的邮件。Mira 也会看到这些引用内容。
+    移入收件箱的邮件可能算作新邮件。在 Alfonso 检查之前被移走的邮件可能会被漏掉。
+    Google 并不会提供所有邮件。
+    这些规则适用于 Alfonso 自己的邮件工具，不适用于浏览器、文件、命令或你自己添加的服务器。
+

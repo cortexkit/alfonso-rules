@@ -2796,6 +2796,16 @@ standing/ask_again_refused
 standing/ask_again_unknown
   İşlemin başarılı olup olmadığı bilinmiyor.
 
+standing/vault_waits
+  $device=android_phone, $home=[unnamed] → Bu telefonda bu kasadaki gizli bilgileri henüz kullanamazsınız. Kasanın bulunduğu bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açıp bu telefonun kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+  $device=android_phone, $home=studio → Bu telefonda studio bilgisayarındaki kasada saklanan gizli bilgileri henüz kullanamazsınız. studio bilgisayarında Alfonso’nun “Bilgisayarlar” sayfasını açıp bu telefonun kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+  $device=computer, $home=[unnamed] → Bu bilgisayarda bu kasadaki gizli bilgileri henüz kullanamazsınız. Kasanın bulunduğu bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açıp bu bilgisayarın kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+  $device=computer, $home=studio → Bu bilgisayarda studio bilgisayarındaki kasada saklanan gizli bilgileri henüz kullanamazsınız. studio bilgisayarında Alfonso’nun “Bilgisayarlar” sayfasını açıp bu bilgisayarın kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+  $device=ipad, $home=[unnamed] → Bu iPad’de bu kasadaki gizli bilgileri henüz kullanamazsınız. Kasanın bulunduğu bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açıp bu iPad’in kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+  $device=ipad, $home=studio → Bu iPad’de studio bilgisayarındaki kasada saklanan gizli bilgileri henüz kullanamazsınız. studio bilgisayarında Alfonso’nun “Bilgisayarlar” sayfasını açıp bu iPad’in kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+  $device=iphone, $home=[unnamed] → Bu iPhone’da bu kasadaki gizli bilgileri henüz kullanamazsınız. Kasanın bulunduğu bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açıp bu iPhone’un kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+  $device=iphone, $home=studio → Bu iPhone’da studio bilgisayarındaki kasada saklanan gizli bilgileri henüz kullanamazsınız. studio bilgisayarında Alfonso’nun “Bilgisayarlar” sayfasını açıp bu iPhone’un kasayı kullanmasına izin verin. Bunun yerine aynı bilgisayarda aşağıdaki komutu çalıştırabilirsiniz.
+
 Terms not reached by a message
   -check-method[icon] → kimlik doğrulamasıyla
   -check-method[then_verify] → kimlik doğrulamasıyla

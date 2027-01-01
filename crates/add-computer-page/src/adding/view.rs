@@ -339,6 +339,7 @@ impl Adding {
         let says = |link: Option<Link>| {
             Some(match link? {
                 Link::Connected => Says::Connected,
+                Link::ConnectedWhenOn => Says::ConnectsWhenOn,
                 Link::LetsInAt(at) => Says::LetsInAt(at),
                 Link::AsksThere => Says::AsksThere,
                 Link::NotTaken(_) => Says::NotTaken,
@@ -396,6 +397,10 @@ impl Adding {
                 .as_ref()
                 .map(|old| Text::Replaces(old.name.clone())),
         );
+        let mut others = ask.computers.iter().chain(&ask.apart);
+        if others.any(|one| looks_like_the_new_one(one, asked)) {
+            texts.push(Text::SameName);
+        }
         if !ask.apart.is_empty() {
             let apart = ask.apart.iter().map(|one| named(one, asked)).collect();
             texts.push(Text::NotConnectedWith(apart));
@@ -463,15 +468,24 @@ impl Later {
     }
 }
 
+fn look(listed: &Listed) -> Option<String> {
+    sentences::outside(listed.name.as_str())
+}
+
+fn looks_like_the_new_one(one: &Listed, asked: &Asked) -> bool {
+    let new = sentences::outside(asked.ask.name.as_str());
+    new.is_some() && look(one) == new
+}
+
 /// A computer with its short mark, if another one on this page looks the same.
 fn named(one: &Listed, asked: &Asked) -> Named {
-    let look = |listed: &Listed| sentences::outside(listed.name.as_str());
     let all = asked.ask.computers.iter().chain(&asked.ask.apart);
     let same: Vec<&Listed> = all
         .filter(|other| other.key != one.key && look(other) == look(one))
         .collect();
     let short: String = one.key.chars().take(8).collect();
-    let mark = if same.is_empty() && look(one).is_some() {
+    let is_alone = same.is_empty() && !looks_like_the_new_one(one, asked);
+    let mark = if is_alone && look(one).is_some() {
         None
     } else if same.iter().any(|other| other.key.starts_with(&short)) {
         Some(one.key.clone())

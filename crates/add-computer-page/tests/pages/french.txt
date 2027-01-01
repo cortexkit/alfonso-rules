@@ -256,10 +256,11 @@ a very long name
   title   Ajouter « The big old computer from the office on the second floor by the… » à vos ordinateurs ?
   text    Seulement s’il est à vous et que vous êtes en train de l’installer. Il est sur le réseau de ce téléphone.
   heading Il fonctionne avec
-     -    The big old computer from the office on the second floor by the window
+     -    The big old computer from the office on the second floor by the window · a
              allumé
      -    Ce téléphone
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  below   Un autre de vos ordinateurs porte le même nom.
   check   Ajouter
   button  Ne pas ajouter
 
@@ -371,6 +372,7 @@ a very long name, 50 computers
      -    Ce téléphone
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
+  below   Un autre de vos ordinateurs porte le même nom.
   button  Ajouter quand même
   button  Ne pas ajouter
 

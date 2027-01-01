@@ -4,7 +4,7 @@
 //! [`thing`](super::thing::thing) makes each of them from one entry. Here
 //! stands which of them have to be made again: the entries a [`Cut`] names,
 //! and those that asked the app something it now answers otherwise
-//! ([`Making::heard`]). Seven rules then look at more than one entry
+//! ([`Making::heard`]). Eight rules then look at more than one entry
 //! ([`ties`]). What comes out are [`Parts`], which the rows of each level of
 //! detail are made from.
 //!
@@ -182,6 +182,8 @@ struct Stands {
     command: Option<String>,
     /// The divider above the first block of a changed step.
     model: Option<Arc<Item>>,
+    /// A call above it doesn't show yet, and as little is known of this one.
+    waits_below: bool,
 }
 
 /// What one update still has to do.
@@ -296,6 +298,10 @@ impl Row {
     /// Its things under what the rules say of it.
     fn stand(&mut self, language: Language) {
         if self.given.is_none() && self.made_in != Some(language) {
+            self.shown.clear();
+            return;
+        }
+        if self.stands.waits_below {
             self.shown.clear();
             return;
         }
@@ -902,6 +908,22 @@ impl Making {
             {
                 row.stands.command = command.map(str::to_owned);
                 work.lay.insert(at);
+            }
+        }
+        if rules.nameless {
+            let calls: Vec<(Spot, bool)> = self
+                .index
+                .nameless()
+                .map(|(spot, waits)| (spot.clone(), waits))
+                .collect();
+            for (spot, waits_below) in calls {
+                if let Some(at) = self.at(&spot)
+                    && let Some(row) = self.rows.get_mut(at)
+                    && row.stands.waits_below != waits_below
+                {
+                    row.stands.waits_below = waits_below;
+                    work.lay.insert(at);
+                }
             }
         }
         if rules.stopped {

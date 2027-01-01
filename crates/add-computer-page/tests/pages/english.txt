@@ -256,10 +256,11 @@ a very long name
   title   Add “The big old computer from the office on the second floor by the…” to your computers?
   text    Only if it’s yours and you’re setting it up right now. It’s in this phone’s network.
   heading It works together with
-     -    The big old computer from the office on the second floor by the window
+     -    The big old computer from the office on the second floor by the window · a
              on now
      -    This phone
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
+  below   Another one of your computers has the same name.
   check   Add
   button  Don’t add
 
@@ -371,6 +372,7 @@ a very long name, 50 computers
      -    This phone
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
+  below   Another one of your computers has the same name.
   button  Add it anyway
   button  Don’t add
 

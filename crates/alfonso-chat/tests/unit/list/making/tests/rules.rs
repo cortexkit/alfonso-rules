@@ -789,3 +789,69 @@ fn a_call_about_a_command_in_the_background_is_named_after_it() {
         "the app doesn't say it yet"
     );
 }
+
+/// A reply whose calls all get their input at once, at its end. Nothing may come in above what stands there.
+#[test]
+fn a_call_without_its_input_waits_below_one_that_does_not_show_yet() {
+    let begun = |id: &str, at: u32, tool: &str| {
+        let content = json!({"tool": tool, "callId": id});
+        in_state(entry(id, Kind::Call, at, content), State::Writing)
+    };
+    let given = |id: &str, at: u32, tool: &str, input: serde_json::Value| {
+        in_state(call(id, at, tool, input), State::Writing)
+    };
+    let sends = || {
+        given(
+            "a",
+            2,
+            "peer_send",
+            json!({"agent": "BEN", "message": "Hi"}),
+        )
+    };
+    let posts = || given("b", 3, "room", json!({"action": "post", "text": "Hi"}));
+    let runs = || given("c", 4, "bash", json!({"command": "ls"}));
+
+    let mut bench = Bench::of(vec![person("p", 1, "Go."), begun("a", 2, "peer_send")]);
+    bench.notice(vec![begun("b", 3, "room")]);
+    bench.notice(vec![begun("c", 4, "bash")]);
+    assert_eq!(keys(&bench), ["p:person"]);
+    // One after the other, in their order.
+    bench.notice(vec![sends()]);
+    assert_eq!(keys(&bench), ["p:person", "a:call"]);
+    bench.notice(vec![posts()]);
+    assert_eq!(keys(&bench), ["p:person", "a:call", "b:call", "c:call"]);
+    bench.notice(vec![runs()]);
+    assert_eq!(keys(&bench), ["p:person", "a:call", "b:call", "c:call"]);
+
+    // All at once.
+    let all = || {
+        vec![
+            begun("a", 2, "peer_send"),
+            begun("b", 3, "room"),
+            begun("c", 4, "bash"),
+        ]
+    };
+    let mut bench = Bench::of(all());
+    assert_eq!(keys(&bench), [""; 0]);
+    bench.notice(vec![sends(), posts(), runs()]);
+    assert_eq!(keys(&bench), ["a:call", "b:call", "c:call"]);
+
+    // Whoever has its input shows, and so does what stands above the one that waits.
+    let bench = Bench::of(vec![
+        begun("a", 2, "bash"),
+        begun("b", 3, "room"),
+        runs(),
+        begun("d", 5, "read"),
+    ]);
+    assert_eq!(keys(&bench), ["a:call", "c:call"]);
+
+    // The one above is taken back, or ends without an input.
+    let mut bench = Bench::of(all());
+    bench.takes_back("a");
+    assert_eq!(keys(&bench), [""; 0], "the room still hides");
+    bench.takes_back("b");
+    assert_eq!(keys(&bench), ["c:call"]);
+    let mut bench = Bench::of(vec![begun("a", 2, "peer_send"), begun("c", 4, "bash")]);
+    bench.notice(vec![in_state(begun("a", 2, "peer_send"), State::Failed)]);
+    assert_eq!(keys(&bench), ["a:call", "c:call"]);
+}

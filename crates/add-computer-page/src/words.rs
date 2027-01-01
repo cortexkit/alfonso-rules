@@ -261,6 +261,7 @@ impl<Zone: TimeZone> Say<'_, Zone> {
                     NotTaken::Other => w::not_taken(l, who, name),
                 }
             }
+            Text::SameName => w::same_name(l),
             Text::Replaces(old) => w::replaces(
                 l,
                 Filling::name(old.as_str(), Of::Computer, None).unwrap_or_else(unnamed),

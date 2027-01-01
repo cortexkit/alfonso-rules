@@ -96,6 +96,8 @@ not_connected_with = Not connected with { $computer }. You can do that there lat
 not_connected_with_several = Not connected with { $computers }. You can do that on each of them later.
 # The same machine was in the account before. $old: what it was called.
 replaces = It replaces the earlier entry “{ $old }”.
+# Below the question and below “is added”: one of the person’s other computers is called the same as the new one. A short mark stands beside that one in the list.
+same_name = Another one of your computers has the same name.
 # For a computer from another network. “It” is the new computer.
 let_in_later = Your other computers let it in after ten minutes. Until then you can still remove it.
 # The same when it can’t be taken back here.

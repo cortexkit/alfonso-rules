@@ -256,10 +256,11 @@ a very long name
   title   ¿Añadir «The big old computer from the office on the second floor by the…» a tus equipos?
   text    Solo si es tuyo y lo estás configurando ahora mismo. Está en la red de este teléfono.
   heading Funciona junto con
-     -    The big old computer from the office on the second floor by the window
+     -    The big old computer from the office on the second floor by the window · a
              encendido ahora
      -    Este teléfono
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  below   Otro de tus equipos tiene el mismo nombre.
   check   Añadir
   button  No añadir
 
@@ -371,6 +372,7 @@ a very long name, 50 computers
      -    Este teléfono
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
+  below   Otro de tus equipos tiene el mismo nombre.
   button  Añadir de todos modos
   button  No añadir
 

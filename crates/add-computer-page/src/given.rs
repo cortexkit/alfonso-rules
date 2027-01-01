@@ -170,6 +170,9 @@ pub enum Link {
     /// has pressed “Continue” on the new computer, and then it doesn't ask for that press any more. For an earlier connection say
     /// [`Link::Waiting`].
     Connected,
+    /// The two know each other since the yes, and that computer can't be reached at the moment. It counts as the same sign as
+    /// [`Link::Connected`].
+    ConnectedWhenOn,
     /// Nothing that a person has to know: it has taken the yes (`granted`), or it waits for the new computer to be in the account (`waiting`
     /// with `account`).
     Waiting,

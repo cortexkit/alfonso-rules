@@ -131,6 +131,8 @@ pub enum Text {
     NotTaken(Named, NotTaken),
     /// It replaces an earlier entry, which this device calls by this name.
     Replaces(TheirName),
+    /// Another computer on this page has the same name. Its row has a mark then.
+    SameName,
     /// The others let it in after ten minutes.
     LetInLater {
         /// It can be removed until then. One that was in the account already can't be taken back here.

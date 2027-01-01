@@ -256,10 +256,11 @@ a very long name
   title   „The big old computer from the office on the second floor by the…“ zu deinen Computern hinzufügen?
   text    Nur wenn er dir gehört und du ihn gerade einrichtest. Er ist im Netzwerk dieses Telefons.
   heading Er arbeitet zusammen mit
-     -    The big old computer from the office on the second floor by the window
+     -    The big old computer from the office on the second floor by the window · a
              jetzt an
      -    Dieses Telefon
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  below   Ein anderer deiner Computer heißt genauso.
   check   Hinzufügen
   button  Nicht hinzufügen
 
@@ -371,6 +372,7 @@ a very long name, 50 computers
      -    Dieses Telefon
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
+  below   Ein anderer deiner Computer heißt genauso.
   button  Trotzdem hinzufügen
   button  Nicht hinzufügen
 

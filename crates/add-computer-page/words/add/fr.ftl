@@ -45,6 +45,7 @@ only_this_later_only = { WORDS($device, -add-this-device-first) } peut l’utili
 not_connected_with = Pas de connexion avec { $computer }. Vous pourrez établir la connexion plus tard sur cet ordinateur.
 not_connected_with_several = Pas de connexion avec { $computers }. Vous pourrez établir la connexion plus tard sur chacun d’eux.
 replaces = Il remplace l’ancienne entrée « { $old } ».
+same_name = Un autre de vos ordinateurs porte le même nom.
 let_in_later = Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
 let_in_later_only = Vos autres ordinateurs l’acceptent au bout de dix minutes.
 

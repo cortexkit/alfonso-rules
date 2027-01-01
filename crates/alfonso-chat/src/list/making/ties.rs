@@ -1,4 +1,4 @@
-//! The seven rules that look at more than one entry.
+//! The eight rules that look at more than one entry.
 //!
 //! 1. **An ask's card stands in full once,** where the newest thing about the
 //!    ask happened: where the Fonso asked, or where the person's answer
@@ -16,6 +16,11 @@
 //!    that one.
 //! 7. **A new model is named above the first block of its step,** when both
 //!    steps show in this stretch and the preceding step names another model.
+//! 8. **A call of which only the tool is known waits below one that doesn't
+//!    show yet.** Some programs give all calls of a reply their input at once,
+//!    at its end. The one above would come in over those that stand there and
+//!    push everything up. The line at the chat's end says meanwhile what the
+//!    Fonso does.
 //!
 //! Each rule has an index that is kept as entries come and go, so that none
 //! has to walk the chat.
@@ -25,7 +30,7 @@ use std::ops::Bound::{Excluded, Included, Unbounded};
 use std::sync::Arc;
 
 use super::super::commands::Command;
-use super::super::thing::{Ask, Does, Ties};
+use super::super::thing::{Ask, Does, Nameless, Ties};
 use super::Spot;
 use super::models;
 use crate::rows::items::{AskCard, AskReplyCard, PassedOn};
@@ -53,6 +58,8 @@ pub(super) struct Index {
     /// The task each call is about, and the same by the task.
     about: BTreeMap<Spot, String>,
     calls_about: HashMap<String, BTreeSet<Spot>>,
+    /// The calls that go on without their input, and whether each one hides.
+    nameless: BTreeMap<Spot, bool>,
     pub models: models::Index,
 }
 
@@ -68,6 +75,8 @@ pub(super) struct Stale {
     /// Calls about a command whose name may be another one.
     pub commands: BTreeSet<Spot>,
     pub models: BTreeSet<Spot>,
+    /// Another call has got its input, or one has come without.
+    pub nameless: bool,
 }
 
 impl Index {
@@ -118,6 +127,10 @@ impl Index {
             let calls = self.calls_about.entry(task.clone()).or_default();
             calls.insert(spot.clone());
             stale.commands.insert(spot.clone());
+        }
+        if let Some(Nameless { hides }) = ties.nameless {
+            self.nameless.insert(spot.clone(), hides);
+            stale.nameless = true;
         }
     }
 
@@ -172,6 +185,21 @@ impl Index {
             self.about.remove(spot);
             drop_from(&mut self.calls_about, task, spot);
         }
+        if ties.nameless.is_some() {
+            self.nameless.remove(spot);
+            stale.nameless = true;
+        }
+    }
+
+    /// The calls without their input, from the top, and whether each has to
+    /// wait for one above it.
+    pub fn nameless(&self) -> impl Iterator<Item = (&Spot, bool)> {
+        let mut is_below = false;
+        self.nameless.iter().map(move |(spot, hides)| {
+            let waits = is_below;
+            is_below |= hides;
+            (spot, waits)
+        })
     }
 
     /// The command of this task may be called something else now.

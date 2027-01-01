@@ -1442,9 +1442,12 @@ impl World {
             2 if self.dice.once_in(2) => self.give(at, Event::Online),
             2 => self.give(at, Event::Continued { request }),
             _ => {
-                let link = self
-                    .dice
-                    .of(&[Link::Connected, Link::Waiting, Link::AsksThere]);
+                let link = self.dice.of(&[
+                    Link::Connected,
+                    Link::ConnectedWhenOn,
+                    Link::Waiting,
+                    Link::AsksThere,
+                ]);
                 let links = vec![(Some("key00000".into()), link)];
                 self.give(at, Event::Links { request, links });
             }

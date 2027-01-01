@@ -45,6 +45,7 @@ only_this_later_only = { WORDS($device, -add-this-device) }可以在十分钟后
 not_connected_with = 不会与 { $computer } 连接。你可以稍后在那台电脑上连接。
 not_connected_with_several = 不会与 { $computers } 连接。你可以稍后分别在这些电脑上连接。
 replaces = 它将替换之前的条目“{ $old }”。
+same_name = 你的另一台电脑也叫这个名字。
 let_in_later = 你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
 let_in_later_only = 你的其他电脑会在十分钟后接受它。
 

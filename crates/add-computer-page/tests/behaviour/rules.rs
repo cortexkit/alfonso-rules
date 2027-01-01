@@ -126,6 +126,12 @@ fn a_computer_that_asks_somebody_there_says_so_before_the_yes() {
     });
     app.assert_reads("- mac-studio | on now");
     app.assert_reads("- Test VM | connected");
+    // It was on during the question, and it's off now.
+    app.give(Event::Links {
+        request: request(),
+        links: vec![(Some("aaaa1111".into()), Link::ConnectedWhenOn)],
+    });
+    app.assert_reads("- mac-studio | connects when it’s on again");
 }
 
 #[test]
@@ -960,6 +966,27 @@ fn two_of_one_name_have_a_mark() {
             "- This phone | ",
         ]
     );
+}
+
+#[test]
+fn a_computer_with_the_name_of_the_new_one_has_a_mark_and_the_page_says_so() {
+    let same = "Another one of your computers has the same name.";
+    let mut app = App::new(PHONE);
+    let mut paired = two();
+    paired[0].name = "Test\u{200b} Mac".into();
+    app.ask(Some(Network::Same), paired);
+    assert_eq!(app.reads()[0], "Add “Test Mac” to your computers?");
+    app.assert_reads("- Test Mac · aaaa1111 | on now");
+    app.assert_reads("- Test VM | when it’s on again");
+    app.assert_reads(same);
+    assert!(!near().reads().contains(&same.to_owned()));
+    // An entry that the new one replaces isn't another computer.
+    let app = with(|paired| {
+        paired[1].same_machine = true;
+        paired[1].name = "Test Mac".into();
+    });
+    app.assert_reads("It replaces the earlier entry “Test Mac”.");
+    assert!(!app.reads().contains(&same.to_owned()));
 }
 
 #[test]

@@ -256,10 +256,11 @@ a very long name
   title   要将“The big old computer from the office on the second floor by the…”添加到你的电脑中吗？
   text    仅当它是你的电脑，并且你正在设置它时才添加。它与这部手机在同一网络中。
   heading 它将与以下设备协同工作
-     -    The big old computer from the office on the second floor by the window
+     -    The big old computer from the office on the second floor by the window · a
              已开机
      -    这部手机
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  below   你的另一台电脑也叫这个名字。
   check   添加
   button  不添加
 
@@ -371,6 +372,7 @@ a very long name, 50 computers
      -    这部手机
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
+  below   你的另一台电脑也叫这个名字。
   button  仍要添加
   button  不添加
 

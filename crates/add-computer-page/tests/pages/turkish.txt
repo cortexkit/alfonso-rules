@@ -256,10 +256,11 @@ a very long name
   title   “The big old computer from the office on the second floor by the…” bilgisayarlarınıza eklensin mi?
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu telefonla aynı ağda.
   heading Birlikte çalışacağı cihazlar
-     -    The big old computer from the office on the second floor by the window
+     -    The big old computer from the office on the second floor by the window · a
              şu anda açık
      -    Bu telefon
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  below   Diğer bilgisayarlarınızdan birinin adı da aynı.
   check   Ekle
   button  Reddet
 
@@ -371,6 +372,7 @@ a very long name, 50 computers
      -    Bu telefon
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
+  below   Diğer bilgisayarlarınızdan birinin adı da aynı.
   button  Yine de ekle
   button  Reddet
 

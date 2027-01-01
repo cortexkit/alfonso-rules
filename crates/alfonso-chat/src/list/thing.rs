@@ -244,6 +244,14 @@ pub(super) struct Ties {
     pub about: Option<String>,
     /// The reply step this visible block belongs to, whether its model is known or not.
     pub reply: Option<Reply>,
+    /// It is a call that goes on, and nothing but its tool is known yet.
+    pub nameless: Option<Nameless>,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub(super) struct Nameless {
+    /// It may become a card, so nothing stands for it yet.
+    pub hides: bool,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]

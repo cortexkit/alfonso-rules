@@ -921,7 +921,8 @@ impl Adding {
             Event::Links { request, links } => {
                 if self.is_about(&request) {
                     // Nobody connects with the new computer before somebody has pressed “Continue” there.
-                    self.continued |= links.iter().any(|(_, link)| *link == Link::Connected);
+                    let know_each_other = [Link::Connected, Link::ConnectedWhenOn];
+                    self.continued |= links.iter().any(|(_, link)| know_each_other.contains(link));
                     self.links = links;
                 }
             }

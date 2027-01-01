@@ -30,12 +30,20 @@ impl One<'_> {
         let ended = !matches!(self.entry.state, State::Writing | State::Running);
         let failed = self.entry.state == State::Failed;
         let Some(input) = input.as_deref() else {
+            if ended {
+                return self.work(tool, None, false);
+            }
             // A call without its input may still turn out to be a card. It
             // shows once that is known, and never as a row of work first.
-            if !ended && (self.asks(tool, "") || tool == "peer_send") {
-                return Made::default();
-            }
-            return self.work(tool, None, false);
+            let is_a_room = tool == "room" && self.in_record("action").is_empty();
+            let hides = is_a_room || tool == "peer_send" || self.asks(tool, "");
+            let mut made = if hides {
+                Made::default()
+            } else {
+                self.work(tool, None, false)
+            };
+            made.ties.nameless = Some(Nameless { hides });
+            return made;
         };
         let action = self.action(input);
         if self.setting.ask_cards && tool == "ask" && action == "append" && !failed {

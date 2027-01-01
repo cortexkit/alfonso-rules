@@ -1115,7 +1115,7 @@ fn a_call_says_how_it_went() {
 /// A call that can still become a card is never a row of work first.
 #[test]
 fn a_call_that_may_become_a_card_waits_for_its_input() {
-    for tool in ["ask", "peer_send"] {
+    for tool in ["ask", "peer_send", "room"] {
         let content = json!({"tool": tool, "callId": "c"});
         let begun = in_state(entry("c", Kind::Call, 1, content.clone()), State::Writing);
         assert!(Bench::of(vec![begun]).things().is_empty(), "{tool}");

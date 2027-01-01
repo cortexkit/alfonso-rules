@@ -151,6 +151,14 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.58.0
+
+**Adding a computer:** `Link::ConnectedWhenOn` is for a computer that knows the new one and is off at the moment. The row says “connects when it’s on again”, and it counts as the sign that somebody has pressed “Continue”, like
+`Link::Connected`. If the new computer has the same name as another one, the page says so below the list, and that other one has a short mark.
+
+**Nothing comes in above calls that stand there already.** Some programs give all calls of a reply their input at once, at its end. A call that may become a card hides until then, and now the calls below it that are known
+only by their tool wait with it. `room` hides like `peer_send` until its action is known. An app has nothing to do for it.
+
 ### Moving to 0.57.0
 
 **A reply's reminder has its own line.** When a Fonso ends its turn without answering, its program reminds it once. That note arrives with the code `answer_check` and reads "The Fonso hadn’t answered you

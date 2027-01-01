@@ -45,6 +45,7 @@ only_this_later_only = { WORDS($device, -add-this-device-first) } onu on dakika 
 not_connected_with = Şu bilgisayarla bağlantı yok: { $computer }. Bağlantıyı daha sonra orada kurabilirsiniz.
 not_connected_with_several = Şu bilgisayarlarla bağlantı yok: { $computers }. Bağlantıyı daha sonra her birinde kurabilirsiniz.
 replaces = Önceki “{ $old }” kaydının yerini alır.
+same_name = Diğer bilgisayarlarınızdan birinin adı da aynı.
 let_in_later = Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
 let_in_later_only = Diğer bilgisayarlarınız onu on dakika sonra kabul eder.
 

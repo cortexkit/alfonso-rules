@@ -55,7 +55,7 @@
 //! let Does::Ask(question) = &behind.remove.does else { panic!() };
 //! assert_eq!(text(&words::question(Language::English, question).title), "Remove Clio’s bot on Telegram?");
 //! let Does::Send(remove) = &question.yes.does else { panic!() };
-//! assert_eq!(remove.request().body, r#"{"kind":"chat_bots.remove","bot_id":"cb_1"}"#);
+//! assert_eq!(remove.request().body, r#"{"method":"chat_bots.remove","params":{"bot_id":"cb_1"}}"#);
 //!
 //! // No answer came, so the list is read on a fresh connection. The bot is still there: the button is back, and nothing is sent by itself.
 //! let after = remove.lost(&list);
@@ -120,6 +120,7 @@ mod link;
 mod page;
 mod private;
 mod read;
+mod saved;
 mod setup;
 pub mod words;
 
@@ -133,4 +134,5 @@ pub use label::label;
 pub use link::Link;
 pub use page::{Offer, Page, Row, RowKey, page};
 pub use private::Private;
+pub use saved::{Said, SavedToken, token_in_use};
 pub use setup::{Setup, Standing, Step, setup};

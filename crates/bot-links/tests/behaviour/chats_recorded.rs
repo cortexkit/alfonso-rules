@@ -2,7 +2,10 @@
 
 use std::collections::BTreeSet;
 
-use bot_links::{Change, Device, Does, Saved, Service, Then, Tokens, chats::List, setup, words};
+use bot_links::{
+    Change, Device, Does, Said, Saved, SavedToken, Service, Then, Tokens, chats::List, setup,
+    token_in_use, words,
+};
 use sentences::Language;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
@@ -46,7 +49,14 @@ fn tokens_of(fonso: &bot_links::Fonso, list: &List, service: Service) -> Tokens 
 
 /// The change asks for exactly what was recorded, and its answer is understood.
 fn plays(name: &str, change: &Change) -> bot_links::After {
-    assert_eq!(body(change), sample(name)["request"], "{name}");
+    // Recorded before the service took the form of all others. The names and members are the same.
+    let mut params = sample(name)["request"].clone();
+    let method = params.as_object_mut().unwrap().remove("kind").unwrap();
+    assert_eq!(
+        body(change),
+        json!({"method": method, "params": params}),
+        "{name}"
+    );
     let after = change.answered(&reply(name), 1_000);
     assert_eq!(after.then, Then::Read, "{name}");
     assert!(after.again.is_none(), "{name}");
@@ -276,4 +286,89 @@ fn a_refusal_is_never_taken_for_an_answer() {
     }
     assert_eq!(codes.len(), 15);
     assert_eq!(sentences.len(), 15);
+}
+
+#[test]
+fn a_bot_goes_together_with_its_token() {
+    let (empty, all) = (list("empty"), list("all_states_and_roles"));
+    let computer = |id: &str| bot_links::Computer {
+        id: id.into(),
+        name: id.into(),
+    };
+    let (birch, oak) = (computer("birch"), computer("oak"));
+    let in_use = |provider: &str, credential: &str, called: Option<&str>| {
+        let said = [(&birch, &empty), (&oak, &all)].map(|(computer, list)| Said {
+            computer,
+            device: Device::Phone,
+            list,
+        });
+        token_in_use(provider, credential, said, false, |_| {
+            called.map(str::to_owned)
+        })
+    };
+    let says = |token: &SavedToken| {
+        let words = words::deleting_token(Language::English, token);
+        (say(&words.goes), words.then.as_ref().map(say))
+    };
+    let clio = in_use("telegram-bot", "apikey:juniper", Some("Clio")).unwrap();
+    assert_eq!(
+        says(&clio),
+        (
+            "This also removes @juniper_bot on Telegram.".into(),
+            Some("Clio can’t read or answer there any more. To connect a bot again, open “Bot links” in Clio’s details.".into())
+        )
+    );
+    let fonso = clio.fonso().unwrap();
+    assert_eq!(
+        (fonso.id.as_str(), &*fonso.computer.id),
+        ("agent_clio", "oak")
+    );
+    // The bot goes first, and its answer names the same token.
+    let after = plays("remove_telegram", clio.remove().unwrap());
+    assert_eq!(after.delete.unwrap().as_str(), "apikey:juniper");
+
+    let nameless = in_use("telegram-bot", "apikey:juniper", None).unwrap();
+    assert_eq!(says(&nameless).1, None);
+    // This one has no name on its service yet.
+    let other = "cortexkit:test-bot:1";
+    let bare = in_use("discord-bot", other, Some("Cedar")).unwrap();
+    assert_eq!(says(&bare).0, "This also removes Cedar’s bot on Discord.");
+    let bare = in_use("discord-bot", other, None).unwrap();
+    assert_eq!(
+        says(&bare),
+        ("This also removes a bot on Discord.".into(), None)
+    );
+    // A computer that is off may have the bot. The second has the same id for another service.
+    for (provider, id, service) in [
+        ("telegram-bot", "apikey:other", "Telegram"),
+        ("discord-bot", "apikey:juniper", "Discord"),
+    ] {
+        let token = in_use(provider, id, None).unwrap();
+        let maybe =
+            format!("A bot on {service} may be using this key. If so, it stops at its next start.");
+        assert_eq!(says(&token), (maybe, None));
+        assert!(token.remove().is_none() && token.fonso().is_none());
+    }
+    // The workspace's own. The bots there have theirs, and the computer looks after these.
+    let slack = in_use("slack-bot", "apikey:oak-manager", None).unwrap();
+    assert_eq!(
+        says(&slack).0,
+        "Your Fonsos’ bots on Slack go on. New ones can’t be connected until you save a key again."
+    );
+    assert!(slack.remove().is_none());
+    assert_eq!(in_use("openai", "apikey:juniper", None), None);
+
+    // Every computer has answered: then surely no bot uses it. But one bot that can't be read may.
+    let sure = |list: &List| {
+        let said = Said {
+            computer: &oak,
+            device: Device::Phone,
+            list,
+        };
+        token_in_use("telegram-bot", "apikey:other", [said], true, |_| None).is_none()
+    };
+    assert!(sure(&all));
+    let broken = String::from_utf8(reply("all_states_and_roles")).unwrap();
+    let broken = broken.replace("\"state\":\"stopped\"", "\"state\":7");
+    assert!(!sure(&List::read(broken.as_bytes()).unwrap()));
 }

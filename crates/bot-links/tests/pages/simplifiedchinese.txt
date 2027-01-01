@@ -424,3 +424,12 @@
   Clio 在 Slack 上的机器人不会一起迁移。迁移后，请在另一台电脑上重新连接。
   Clio 在 Slack 和 Telegram 上的机器人不会一起迁移。迁移后，请在 oak 上重新连接。
   Clio 在 Slack 和 Telegram 上的机器人不会一起迁移。迁移后，请在另一台电脑上重新连接。
+
+# a token is deleted under Sign-ins & keys
+  这也会移除 Telegram 上的 @clio_orders_bot。
+  Clio 将无法再在那里阅读和回复。要重新连接机器人，请在 Clio 的详细信息中打开“机器人关联”。
+  这也会移除 Clio 在 Telegram 上的机器人。
+  Clio 将无法再在那里阅读和回复。要重新连接机器人，请在 Clio 的详细信息中打开“机器人关联”。
+  这也会移除 Telegram 上的一个机器人。
+  Discord 上的某个机器人可能正在使用这个密钥。如果是这样，它下次启动时将停止工作。
+  你的 Fonso 在 Slack 上的机器人会继续运行。在你重新保存密钥之前，无法连接新的机器人。

@@ -313,6 +313,21 @@ bot_gone_token_left = The bot is gone. Its token is still in Sign-ins & keys.
 token_stays = The token that wasn’t taken is still in Sign-ins & keys.
 token_may_stay = The token that wasn’t taken may still be in Sign-ins & keys.
 
+## On the page “Sign-ins & keys”, above the button that deletes a saved key. The key is the token of a bot, and the person may not think of that. The bot is removed together with it. In bold, but for the last one.
+
+# $bot: the bot’s name there, such as “@clio_orders_bot”.
+this_bot_goes = This also removes { $bot } on { $service }.
+# The same when that name isn’t known.
+bot_of_goes = This also removes { $fonso }’s bot on { $service }.
+# The same when the Fonso isn’t known either.
+a_bot_goes = This also removes a bot on { $service }.
+# Nobody knows which bot it belongs to, or whether any uses it. A bot keeps its token in memory while it runs.
+bot_may_stop = A bot on { $service } may be using this key. If so, it stops at its next start.
+# The key is the one of the whole Slack workspace, with which Alfonso makes the bots there. Each of these has a token of its own.
+no_new_bots = Your Fonsos’ bots on Slack go on. New ones can’t be connected until you save a key again.
+# Below one of the first three, not in bold. “Bot links” is the page whose title is above; use its name.
+bot_then = { $fonso } can’t read or answer there any more. To connect a bot again, open “Bot links” in { $fonso }’s details.
+
 ## Why something wasn’t done.
 
 only_paired = { $computer ->

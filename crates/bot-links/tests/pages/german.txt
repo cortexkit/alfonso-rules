@@ -424,3 +424,12 @@
   Der Bot von Clio auf Slack zieht nicht mit um. Verbinde ihn nach dem Umzug auf dem anderen Computer neu.
   Die Bots von Clio auf Slack und Telegram ziehen nicht mit um. Verbinde sie nach dem Umzug auf oak neu.
   Die Bots von Clio auf Slack und Telegram ziehen nicht mit um. Verbinde sie nach dem Umzug auf dem anderen Computer neu.
+
+# a token is deleted under Sign-ins & keys
+  Damit wird auch @clio_orders_bot auf Telegram entfernt.
+  Clio kann dort dann nicht mehr lesen und antworten. Um wieder einen Bot zu verbinden, öffne in den Details von Clio „Bot-Verknüpfungen“.
+  Damit wird auch der Bot von Clio auf Telegram entfernt.
+  Clio kann dort dann nicht mehr lesen und antworten. Um wieder einen Bot zu verbinden, öffne in den Details von Clio „Bot-Verknüpfungen“.
+  Damit wird auch ein Bot auf Telegram entfernt.
+  Vielleicht verwendet ein Bot auf Discord diesen Schlüssel. Dann hört er beim nächsten Start auf zu funktionieren.
+  Die Bots deiner Fonsos auf Slack funktionieren weiter. Neue lassen sich erst wieder verbinden, wenn du wieder einen Schlüssel speicherst.

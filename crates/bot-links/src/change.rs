@@ -89,7 +89,7 @@ pub struct Request {
     pub part: &'static str,
     /// The operation.
     pub operation: &'static str,
-    /// The whole body as JSON, with the operation in it.
+    /// The whole body as JSON: `{"method": …, "params": {…}}`, the same form on this computer and on the way to another one.
     pub body: String,
     /// How long the app waits for an answer at least. The person needs time for a check.
     pub wait: Duration,
@@ -475,19 +475,11 @@ impl Change {
             ),
         };
         let is_vault = matches!(self.what, What::TakeBack(_));
-        let body = if is_vault {
-            json!({"method": operation, "params": body})
-        } else {
-            let mut whole = json!({"kind": operation});
-            if let (Some(whole), Value::Object(body)) = (whole.as_object_mut(), body) {
-                whole.extend(body);
-            }
-            whole
-        };
         Request {
             part: if is_vault { VAULT } else { CHAT_BOTS },
             operation,
-            body: body.to_string(),
+            // Connected Devices reads the operation from `method`, so a call in any other form never reaches another computer.
+            body: json!({"method": operation, "params": body}).to_string(),
             wait: Duration::from_secs(if self.asks_check() { 300 } else { 60 }),
         }
     }

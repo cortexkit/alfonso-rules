@@ -189,6 +189,13 @@ bot_gone_token_left = 机器人已移除。它的令牌仍在“登录与密钥�
 token_stays = 未被接受的令牌仍在“登录与密钥”中。
 token_may_stay = 未被接受的令牌可能仍在“登录与密钥”中。
 
+this_bot_goes = 这也会移除 { $service } 上的 { $bot }。
+bot_of_goes = 这也会移除 { $fonso } 在 { $service } 上的机器人。
+a_bot_goes = 这也会移除 { $service } 上的一个机器人。
+bot_may_stop = { $service } 上的某个机器人可能正在使用这个密钥。如果是这样，它下次启动时将停止工作。
+no_new_bots = 你的 Fonso 在 Slack 上的机器人会继续运行。在你重新保存密钥之前，无法连接新的机器人。
+bot_then = { $fonso } 将无法再在那里阅读和回复。要重新连接机器人，请在 { $fonso } 的详细信息中打开“机器人关联”。
+
 only_paired = { $computer ->
     [unnamed] 只能在已与那台电脑配对的设备上更改。
    *[other] 只能在已与 { $computer } 配对的设备上更改。

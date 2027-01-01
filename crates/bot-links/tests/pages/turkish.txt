@@ -424,3 +424,12 @@
   Clio taşınırken Slack üzerindeki botu taşınmaz. Taşındıktan sonra botu diğer bilgisayarda yeniden bağlayın.
   Clio taşınırken Slack ve Telegram üzerindeki botları taşınmaz. Taşındıktan sonra botları oak bilgisayarında yeniden bağlayın.
   Clio taşınırken Slack ve Telegram üzerindeki botları taşınmaz. Taşındıktan sonra botları diğer bilgisayarda yeniden bağlayın.
+
+# a token is deleted under Sign-ins & keys
+  Telegram üzerindeki @clio_orders_bot botu da kaldırılır.
+  Clio artık orada okuyamaz ve yanıt veremez. Yeniden bot bağlamak için Clio ayrıntılarında “Bot bağlantıları” sayfasını açın.
+  Clio için Telegram üzerindeki bot da kaldırılır.
+  Clio artık orada okuyamaz ve yanıt veremez. Yeniden bot bağlamak için Clio ayrıntılarında “Bot bağlantıları” sayfasını açın.
+  Telegram üzerindeki bir bot da kaldırılır.
+  Discord üzerindeki bir bot bu anahtarı kullanıyor olabilir. Kullanıyorsa bir sonraki başlatılışında durur.
+  Fonsolarınızın Slack’teki botları çalışmaya devam eder. Yeniden bir anahtar kaydedene kadar yeni bot bağlayamazsınız.

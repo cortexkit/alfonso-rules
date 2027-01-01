@@ -207,6 +207,13 @@ bot_gone_token_left = Bot kaldırıldı. Tokeni hâlâ “Oturumlar ve anahtarla
 token_stays = Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfasında.
 token_may_stay = Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfasında olabilir.
 
+this_bot_goes = { $service } üzerindeki { $bot } botu da kaldırılır.
+bot_of_goes = { $fonso } için { $service } üzerindeki bot da kaldırılır.
+a_bot_goes = { $service } üzerindeki bir bot da kaldırılır.
+bot_may_stop = { $service } üzerindeki bir bot bu anahtarı kullanıyor olabilir. Kullanıyorsa bir sonraki başlatılışında durur.
+no_new_bots = Fonsolarınızın Slack’teki botları çalışmaya devam eder. Yeniden bir anahtar kaydedene kadar yeni bot bağlayamazsınız.
+bot_then = { $fonso } artık orada okuyamaz ve yanıt veremez. Yeniden bot bağlamak için { $fonso } ayrıntılarında “Bot bağlantıları” sayfasını açın.
+
 only_paired = { $computer ->
     [unnamed] Bu, yalnızca o bilgisayarla eşleştirilmiş bir cihazdan değiştirilebilir.
    *[other] Bu, yalnızca { $computer } bilgisayarıyla eşleştirilmiş bir cihazdan değiştirilebilir.

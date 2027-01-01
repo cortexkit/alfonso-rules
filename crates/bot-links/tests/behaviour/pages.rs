@@ -5,8 +5,8 @@
 use std::{collections::BTreeSet, fmt::Write as _, fs, path::Path};
 
 use bot_links::{
-    BotPage, Button, Change, Device, Does, Question, Saved, Service, Source, Sources, chats::List,
-    github_bot, setup, stay_behind, words,
+    BotPage, Button, Change, Device, Does, Question, Said, Saved, Service, Source, Sources,
+    chats::List, github_bot, setup, stay_behind, token_in_use, words,
 };
 use sentences::{Language, Sentence};
 use serde_json::{Value, json};
@@ -537,10 +537,42 @@ fn moves(out: &mut Out) {
     }
 }
 
+fn deleting(out: &mut Out) {
+    out.head("a token is deleted under Sign-ins & keys");
+    let computer = clio().computer;
+    let bot = |handle: Value| {
+        let bot = json!({"credential": "cred_1", "handle": handle});
+        Chats::empty().with_bot("telegram", bot).read()
+    };
+    let (named, bare) = (bot(json!("clio_orders_bot")), bot(json!(null)));
+    for (provider, list, name) in [
+        ("telegram-bot", &named, Some("Clio")),
+        ("telegram-bot", &bare, Some("Clio")),
+        ("telegram-bot", &bare, None),
+        ("discord-bot", &bare, None),
+        ("slack-bot", &bare, None),
+    ] {
+        let said = Said {
+            computer: &computer,
+            device: Device::Phone,
+            list,
+        };
+        let name = |_: &str| name.map(str::to_owned);
+        let token = token_in_use(provider, "cred_1", [said], false, name).unwrap();
+        let words = words::deleting_token(out.l, &token);
+        out.say(&words.goes);
+        if let Some(then) = &words.then {
+            out.say(then);
+        }
+    }
+}
+
 fn written(l: Language) -> String {
     let text = format!("# Bot links in {l:?}\n");
     let mut out = Out { l, text };
-    for part in [the_page, rows, on_github, people, setups, afterwards, moves] {
+    for part in [
+        the_page, rows, on_github, people, setups, afterwards, moves, deleting,
+    ] {
         part(&mut out);
     }
     out.text

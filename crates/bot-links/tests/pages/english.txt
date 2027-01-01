@@ -424,3 +424,12 @@
   Clio’s bot on Slack doesn’t move along. After the move, connect it again on the other computer.
   Clio’s bots on Slack and Telegram don’t move along. After the move, connect them again on oak.
   Clio’s bots on Slack and Telegram don’t move along. After the move, connect them again on the other computer.
+
+# a token is deleted under Sign-ins & keys
+  This also removes @clio_orders_bot on Telegram.
+  Clio can’t read or answer there any more. To connect a bot again, open “Bot links” in Clio’s details.
+  This also removes Clio’s bot on Telegram.
+  Clio can’t read or answer there any more. To connect a bot again, open “Bot links” in Clio’s details.
+  This also removes a bot on Telegram.
+  A bot on Discord may be using this key. If so, it stops at its next start.
+  Your Fonsos’ bots on Slack go on. New ones can’t be connected until you save a key again.

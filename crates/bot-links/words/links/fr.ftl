@@ -214,6 +214,13 @@ bot_gone_token_left = Le bot n’est plus là. Son jeton est encore dans « Se
 token_stays = Le jeton qui n’a pas été accepté est encore dans « Sessions et clés ».
 token_may_stay = Le jeton qui n’a pas été accepté est peut-être encore dans « Sessions et clés ».
 
+this_bot_goes = Cela retire aussi { $bot } sur { $service }.
+bot_of_goes = Cela retire aussi le bot de { $fonso } sur { $service }.
+a_bot_goes = Cela retire aussi un bot sur { $service }.
+bot_may_stop = Un bot sur { $service } utilise peut-être cette clé. Dans ce cas, il ne fonctionnera plus à son prochain démarrage.
+no_new_bots = Les bots de vos Fonsos sur Slack continuent de fonctionner. Vous ne pourrez pas en connecter de nouveaux tant que vous n’aurez pas enregistré une nouvelle clé.
+bot_then = { $fonso } ne pourra plus y lire ni y répondre. Pour connecter à nouveau un bot, ouvrez « Liens de bots » dans les détails de { $fonso }.
+
 only_paired = { $computer ->
     [unnamed] Cela ne peut être modifié que depuis un appareil associé à l’ordinateur concerné.
    *[other] Cela ne peut être modifié que depuis un appareil associé à { $computer }.

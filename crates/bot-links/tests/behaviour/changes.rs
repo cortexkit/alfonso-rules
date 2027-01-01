@@ -212,7 +212,7 @@ fn letting_somebody_in_asks_for_a_check_and_taking_away_doesnt() {
         let wait = change.request().wait.as_secs();
         assert_eq!(wait >= 300, asks_check, "{name}");
         assert_eq!(change.request().part, "wernicke");
-        assert_eq!(body(&change)["kind"], change.request().operation);
+        assert_eq!(body(&change)["method"], change.request().operation);
     }
 }
 
@@ -228,7 +228,7 @@ fn switching_on_sends_only_the_bot() {
     let request = on.request();
     assert_eq!(
         request.body,
-        r#"{"kind":"chat_bots.switch_on","bot_id":"cb_telegram"}"#
+        r#"{"method":"chat_bots.switch_on","params":{"bot_id":"cb_telegram"}}"#
     );
     assert_eq!(request.operation, "chat_bots.switch_on");
     let after = on.answered(b"{}", 0);
@@ -406,7 +406,7 @@ fn the_token_of_a_bot_that_is_switched_off_is_never_deleted() {
         let remove = change(&behind(&clio(), &list, &format!("cb_{service}")).remove);
         assert_eq!(
             body(&remove),
-            json!({"kind": "chat_bots.remove", "bot_id": format!("cb_{service}")})
+            json!({"method": "chat_bots.remove", "params": {"bot_id": format!("cb_{service}")}})
         );
         for answer in [&b"{}"[..], br#"{"credential": "cred_1"}"#] {
             let after = remove.answered(answer, 0);
@@ -435,16 +435,16 @@ fn allowing_sends_what_stood_on_the_screen() {
     let allow = |at, button| body(&change(&of_person(&list, Service::Telegram, at, button)));
     assert_eq!(
         allow(0, "Allow for Clio"),
-        json!({"kind": "chat_people.allow", "person_id": "cp_Sam Ortiz", "agent_id": "agent_clio",
-            "shown": {"name": "Sam Ortiz", "handle": "sam_o"}})
+        json!({"method": "chat_people.allow", "params": {"person_id": "cp_Sam Ortiz", "agent_id": "agent_clio",
+            "shown": {"name": "Sam Ortiz", "handle": "sam_o"}}})
     );
     assert_eq!(
         allow(1, "Allow for all my Fonsos on Telegram"),
-        json!({"kind": "chat_people.allow", "person_id": "cp_Kim", "all": true, "shown": {"name": "Kim"}})
+        json!({"method": "chat_people.allow", "params": {"person_id": "cp_Kim", "all": true, "shown": {"name": "Kim"}}})
     );
     assert_eq!(
         allow(0, "Ignore"),
-        json!({"kind": "chat_people.ignore", "person_id": "cp_Sam Ortiz"})
+        json!({"method": "chat_people.ignore", "params": {"person_id": "cp_Sam Ortiz"}})
     );
 }
 

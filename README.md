@@ -154,6 +154,12 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.65.0
+
+**Chat Bots is called like every other part,** with `{"method": …, "params": {…}}`. `Request::body` has that form now, so send it as it is, to this computer and to another one. The call for the list has it, too: `{"method": "chat_bots.list", "params": {}}`.
+
+**A bot goes together with its token.** On the page on which saved keys are deleted, ask `token_in_use` before you delete one. If it’s a bot’s, `words::deleting_token` has the text above the button, and `SavedToken::remove` is what to send first: a running bot keeps its token in memory and would go on answering until its next start.
+
 ### Moving to 0.64.0
 
 **A Fonso’s own bots have a page of their own.** `bot-links` is new and changes nothing in the other crates. It reads what Service Connections says about the bot on GitHub (`github::Bot::read`) and what Chat Bots says about Slack, Discord and Telegram (`chats::List::read`). `page` has the rows of the page, `bot` and `github_bot` what stands behind one, `setup` the steps that connect a bot, and `stay_behind` what the move of a Fonso has to say about them. Every button says what it does (`Does`) and whether it has the check “Verify it’s you” (`asks_check`). For your app:

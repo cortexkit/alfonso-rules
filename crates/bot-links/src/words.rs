@@ -8,7 +8,7 @@ use sentences::{Filling, Language, Millis, Of, Sentence, Where};
 
 use crate::{
     After, BotPage, Button, Code, Computer, Device, Fonso, GitHubPage, Offer, Page, PersonRow,
-    Place, Private, Question, Row, Service, Setup, Standing, StayBehind, Step,
+    Place, Private, Question, Row, SavedToken, Service, Setup, Standing, StayBehind, Step,
     behind::GitHubNote,
     button::{About, Label, Who},
     change::Told,
@@ -783,6 +783,39 @@ fn tell(l: Language, told: Told, after: &After) -> Sentence {
 #[must_use]
 pub fn token_left(language: Language) -> Sentence {
     w::bot_gone_token_left(language)
+}
+
+/// What stands above the button that deletes a bot's token from the vault.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct DeletingToken {
+    /// What goes with it. In bold.
+    pub goes: Sentence,
+    /// What that means, and how a bot comes back. `None` if there's nothing more to say.
+    pub then: Option<Sentence>,
+}
+
+/// Before a bot's token is deleted from the vault under “Sign-ins & keys”.
+#[must_use]
+pub fn deleting_token(language: Language, token: &SavedToken) -> DeletingToken {
+    let l = language;
+    let service = || service_in(token.service);
+    let Some(bot) = &token.bot else {
+        let goes = match token.service {
+            Service::Slack => w::no_new_bots(l),
+            _ => w::bot_may_stop(l, service()),
+        };
+        return DeletingToken { goes, then: None };
+    };
+    let fonso = || (!bot.fonso.name.trim().is_empty()).then(|| named(&bot.fonso));
+    let goes = match (bot.handle.as_ref().and_then(Name::handle), fonso()) {
+        (Some(bot), _) => w::this_bot_goes(l, bot, service()),
+        (None, Some(fonso)) => w::bot_of_goes(l, fonso, service()),
+        (None, None) => w::a_bot_goes(l, service()),
+    };
+    DeletingToken {
+        goes,
+        then: fonso().map(|fonso| w::bot_then(l, fonso)),
+    }
 }
 
 /// In the window in which a Fonso is moved. `to` is the computer that it goes to.

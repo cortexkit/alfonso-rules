@@ -174,7 +174,7 @@ fn slack_begins_with_the_workspace_and_goes_on_with_the_fonso() {
     );
     assert_eq!(
         body(&change(connected.steps[2].button.as_ref().unwrap())),
-        json!({"kind": "chat_bots.connect", "service": "slack", "agent_id": "agent_clio"})
+        json!({"method": "chat_bots.connect", "params": {"service": "slack", "agent_id": "agent_clio"}})
     );
 
     let refused = of(&fresh.clone().workspace("token_refused"), Service::Slack);
@@ -247,7 +247,10 @@ fn the_page_is_about_the_bot_that_isnt_finished() {
         );
     let setup = of(&chats, Service::Discord);
     let stop = body(&change(&setup.stop.unwrap()));
-    assert_eq!(stop, json!({"kind": "chat_bots.remove", "bot_id": "cb_2"}));
+    assert_eq!(
+        stop,
+        json!({"method": "chat_bots.remove", "params": {"bot_id": "cb_2"}})
+    );
     let stopped = Chats::empty().with_state("telegram", "stopped", "token_refused");
     assert!(
         trouble(&of(&stopped, Service::Telegram))
@@ -362,14 +365,14 @@ fn the_pasted_tokens_go_on_under_a_label() {
     assert_eq!(label, "clio-2");
     assert_eq!(
         sent,
-        json!({"kind": "chat_bots.connect", "service": "telegram", "agent_id": "agent_clio", "credential": "cred_1"})
+        json!({"method": "chat_bots.connect", "params": {"service": "telegram", "agent_id": "agent_clio", "credential": "cred_1"}})
     );
     // Those of a workspace belong to no Fonso.
     let (label, sent) = paste(Service::Slack, Chats::empty().workspace("not_connected"));
     assert_eq!(label, "slack-1");
     assert_eq!(
         sent,
-        json!({"kind": "chat_bots.connect", "service": "slack", "credential": "cred_1"})
+        json!({"method": "chat_bots.connect", "params": {"service": "slack", "credential": "cred_1"}})
     );
 }
 
@@ -381,7 +384,7 @@ fn code(answer: serde_json::Value, now: i64) -> Option<Code> {
     let link_me = change(setup.steps[3].button.as_ref().unwrap());
     assert_eq!(
         body(&link_me),
-        json!({"kind": "chat_people.link_me", "bot_id": "cb_slack"})
+        json!({"method": "chat_people.link_me", "params": {"bot_id": "cb_slack"}})
     );
     link_me.answered(answer.to_string().as_bytes(), now).code
 }

@@ -214,6 +214,13 @@ bot_gone_token_left = El bot ya no está. Su token sigue en «Sesiones y claves 
 token_stays = El token que no se aceptó sigue en «Sesiones y claves de API».
 token_may_stay = Puede que el token que no se aceptó siga en «Sesiones y claves de API».
 
+this_bot_goes = Esto también quita { $bot } en { $service }.
+bot_of_goes = Esto también quita el bot de { $fonso } en { $service }.
+a_bot_goes = Esto también quita un bot en { $service }.
+bot_may_stop = Puede que un bot en { $service } use esta clave. En ese caso, dejará de funcionar la próxima vez que se inicie.
+no_new_bots = Los bots de tus Fonsos en Slack siguen funcionando. No podrás conectar otros nuevos hasta que vuelvas a guardar una clave.
+bot_then = { $fonso } ya no podrá leer ni responder allí. Para volver a conectar un bot, abre «Vínculos de bots» en los detalles de { $fonso }.
+
 only_paired = { $computer ->
     [unnamed] Esto solo se puede cambiar desde un dispositivo emparejado con ese equipo.
    *[other] Esto solo se puede cambiar desde un dispositivo emparejado con { $computer }.

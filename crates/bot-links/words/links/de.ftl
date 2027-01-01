@@ -210,6 +210,13 @@ bot_gone_token_left = Der Bot ist weg. Sein Token ist noch unter „Anmeldungen 
 token_stays = Das nicht angenommene Token ist noch unter „Anmeldungen und Schlüssel“.
 token_may_stay = Das nicht angenommene Token ist vielleicht noch unter „Anmeldungen und Schlüssel“.
 
+this_bot_goes = Damit wird auch { $bot } auf { $service } entfernt.
+bot_of_goes = Damit wird auch der Bot von { $fonso } auf { $service } entfernt.
+a_bot_goes = Damit wird auch ein Bot auf { $service } entfernt.
+bot_may_stop = Vielleicht verwendet ein Bot auf { $service } diesen Schlüssel. Dann hört er beim nächsten Start auf zu funktionieren.
+no_new_bots = Die Bots deiner Fonsos auf Slack funktionieren weiter. Neue lassen sich erst wieder verbinden, wenn du wieder einen Schlüssel speicherst.
+bot_then = { $fonso } kann dort dann nicht mehr lesen und antworten. Um wieder einen Bot zu verbinden, öffne in den Details von { $fonso } „Bot-Verknüpfungen“.
+
 only_paired = { $computer ->
     [unnamed] Das lässt sich nur mit einem Gerät ändern, das mit dem betreffenden Computer gekoppelt ist.
    *[other] Das lässt sich nur mit einem Gerät ändern, das mit { $computer } gekoppelt ist.

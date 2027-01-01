@@ -92,7 +92,7 @@ fn the_english_of_every_recorded_notice_is_what_its_words_say() {
         // The crate's own comparison agrees.
         assert_eq!(words.first_difference(zone()), None, "{name}");
     }
-    assert_eq!(texts, 138);
+    assert_eq!(texts, 140);
 }
 
 /// A text as it's drawn, with an empty line between two paragraphs.

@@ -25,7 +25,10 @@ applies_next = { $module ->
     [nats_hub] { -message-bus-hub } bölümünün bir sonraki açılışında geçerli olur
     [nats_server] { -message-bus-server } bölümünün bir sonraki açılışında geçerli olur
     [occipital] { -chat-views } bölümünün bir sonraki açılışında geçerli olur
-   *[other_service] { -unnamed-service(case: "genitive") } bir sonraki açılışında geçerli olur
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service(case: "genitive") } bir sonraki açılışında geçerli olur
+           *[other] “{ $service }” hizmetinin bir sonraki açılışında geçerli olur
+        }
     [plexus] { -service-connections } bölümünün bir sonraki açılışında geçerli olur
     [prefrontal] { -agent-coordination } bölümünün bir sonraki açılışında geçerli olur
     [striatum] { -ai-model-routing } bölümünün bir sonraki açılışında geçerli olur
@@ -57,7 +60,10 @@ applies_reconnect = { $module ->
     [nats_hub] { -message-bus-hub } bölümü yeniden bağlanınca geçerli olur
     [nats_server] { -message-bus-server } bölümü yeniden bağlanınca geçerli olur
     [occipital] { -chat-views } bölümü yeniden bağlanınca geçerli olur
-   *[other_service] { -unnamed-service } yeniden bağlanınca geçerli olur
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service } yeniden bağlanınca geçerli olur
+           *[other] “{ $service }” hizmeti yeniden bağlanınca geçerli olur
+        }
     [plexus] { -service-connections } bölümü yeniden bağlanınca geçerli olur
     [prefrontal] { -agent-coordination } bölümü yeniden bağlanınca geçerli olur
     [striatum] { -ai-model-routing } bölümü yeniden bağlanınca geçerli olur
@@ -88,7 +94,10 @@ applies_restart = { $module ->
     [nats_hub] { -message-bus-hub } bölümü yeniden başlayınca geçerli olur
     [nats_server] { -message-bus-server } bölümü yeniden başlayınca geçerli olur
     [occipital] { -chat-views } bölümü yeniden başlayınca geçerli olur
-   *[other_service] { -unnamed-service } yeniden başlayınca geçerli olur
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service } yeniden başlayınca geçerli olur
+           *[other] “{ $service }” hizmeti yeniden başlayınca geçerli olur
+        }
     [plexus] { -service-connections } bölümü yeniden başlayınca geçerli olur
     [prefrontal] { -agent-coordination } bölümü yeniden başlayınca geçerli olur
     [striatum] { -ai-model-routing } bölümü yeniden başlayınca geçerli olur
@@ -158,7 +167,10 @@ effect_reconnect = { $module ->
     [nats_hub] { -message-bus-hub } bölümünün açık bağlantıları kapanıp yeniden açılır.
     [nats_server] { -message-bus-server } bölümünün açık bağlantıları kapanıp yeniden açılır.
     [occipital] { -chat-views } bölümünün açık bağlantıları kapanıp yeniden açılır.
-   *[other_service] { -unnamed-service(case: "genitive") } açık bağlantıları kapanıp yeniden açılır.
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service(case: "genitive") } açık bağlantıları kapanıp yeniden açılır.
+           *[other] “{ $service }” hizmetinin açık bağlantıları kapanıp yeniden açılır.
+        }
     [plexus] { -service-connections } bölümünün açık bağlantıları kapanıp yeniden açılır.
     [prefrontal] { -agent-coordination } bölümünün açık bağlantıları kapanıp yeniden açılır.
     [striatum] { -ai-model-routing } bölümünün açık bağlantıları kapanıp yeniden açılır.
@@ -189,7 +201,10 @@ effect_restart = { $module ->
     [nats_hub] { -message-bus-hub } bölümü yeniden başlatılır
     [nats_server] { -message-bus-server } bölümü yeniden başlatılır
     [occipital] { -chat-views } bölümü yeniden başlatılır
-   *[other_service] { -unnamed-service } yeniden başlatılır
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service } yeniden başlatılır
+           *[other] “{ $service }” hizmeti yeniden başlatılır
+        }
     [plexus] { -service-connections } bölümü yeniden başlatılır
     [prefrontal] { -agent-coordination } bölümü yeniden başlatılır
     [striatum] { -ai-model-routing } bölümü yeniden başlatılır
@@ -220,7 +235,10 @@ effect_together = { $module ->
     [nats_hub] { -message-bus-hub } bölümünün tüm yeni ayarları aynı anda geçerli olur.
     [nats_server] { -message-bus-server } bölümünün tüm yeni ayarları aynı anda geçerli olur.
     [occipital] { -chat-views } bölümünün tüm yeni ayarları aynı anda geçerli olur.
-   *[other_service] { -unnamed-service(case: "genitive") } tüm yeni ayarları aynı anda geçerli olur.
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service(case: "genitive") } tüm yeni ayarları aynı anda geçerli olur.
+           *[other] “{ $service }” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
+        }
     [plexus] { -service-connections } bölümünün tüm yeni ayarları aynı anda geçerli olur.
     [prefrontal] { -agent-coordination } bölümünün tüm yeni ayarları aynı anda geçerli olur.
     [striatum] { -ai-model-routing } bölümünün tüm yeni ayarları aynı anda geçerli olur.
@@ -255,7 +273,10 @@ effect_waits_start = { $module ->
     [nats_hub] { -message-bus-hub } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
     [nats_server] { -message-bus-server } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
     [occipital] { -chat-views } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
-   *[other_service] { -unnamed-service } çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service } çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+           *[other] “{ $service }” hizmeti çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+        }
     [plexus] { -service-connections } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
     [prefrontal] { -agent-coordination } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
     [striatum] { -ai-model-routing } bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
@@ -290,7 +311,10 @@ policy_file = { $module ->
     [nats_hub] { -message-bus-hub } bölümünün ayar dosyası
     [nats_server] { -message-bus-server } bölümünün ayar dosyası
     [occipital] { -chat-views } bölümünün ayar dosyası
-   *[other_service] { -unnamed-service(case: "genitive") } ayar dosyası
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service(case: "genitive") } ayar dosyası
+           *[other] “{ $service }” hizmetinin ayar dosyası
+        }
     [plexus] { -service-connections } bölümünün ayar dosyası
     [prefrontal] { -agent-coordination } bölümünün ayar dosyası
     [striatum] { -ai-model-routing } bölümünün ayar dosyası
@@ -323,7 +347,10 @@ policy_permissions = { $module ->
     [nats_hub] { -message-bus-hub } bölümünün bildirdiği ihtiyaçlar
     [nats_server] { -message-bus-server } bölümünün bildirdiği ihtiyaçlar
     [occipital] { -chat-views } bölümünün bildirdiği ihtiyaçlar
-   *[other_service] { -unnamed-service(case: "genitive") } bildirdiği ihtiyaçlar
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service(case: "genitive") } bildirdiği ihtiyaçlar
+           *[other] “{ $service }” hizmetinin bildirdiği ihtiyaçlar
+        }
     [plexus] { -service-connections } bölümünün bildirdiği ihtiyaçlar
     [prefrontal] { -agent-coordination } bölümünün bildirdiği ihtiyaçlar
     [striatum] { -ai-model-routing } bölümünün bildirdiği ihtiyaçlar
@@ -354,7 +381,10 @@ policy_program = { $module ->
     [nats_hub] { -message-bus-hub } bölümünün onaylı programı
     [nats_server] { -message-bus-server } bölümünün onaylı programı
     [occipital] { -chat-views } bölümünün onaylı programı
-   *[other_service] { -unnamed-service(case: "genitive") } onaylı programı
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service(case: "genitive") } onaylı programı
+           *[other] “{ $service }” hizmetinin onaylı programı
+        }
     [plexus] { -service-connections } bölümünün onaylı programı
     [prefrontal] { -agent-coordination } bölümünün onaylı programı
     [striatum] { -ai-model-routing } bölümünün onaylı programı
@@ -451,10 +481,16 @@ replaces_unreadable = { $module ->
         [unnamed] Bilgisayardaki { -chat-views } bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
        *[other] { $home } bilgisayarındaki { -chat-views } bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
     }
-   *[other_service] { $home ->
-        [unnamed] Bilgisayardaki { -unnamed-service(case: "genitive_inside") } ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
-       *[other] { $home } bilgisayarındaki { -unnamed-service(case: "genitive_inside") } ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
-    }
+   *[other_service] { $service ->
+            [unnamed] { $home ->
+                [unnamed] Bilgisayardaki { -unnamed-service(case: "genitive_inside") } ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+               *[other] { $home } bilgisayarındaki { -unnamed-service(case: "genitive_inside") } ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+            }
+           *[other] { $home ->
+                [unnamed] Bilgisayardaki “{ $service }” hizmetinin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+               *[other] { $home } bilgisayarındaki “{ $service }” hizmetinin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+            }
+        }
     [plexus] { $home ->
         [unnamed] Bilgisayardaki { -service-connections } bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
        *[other] { $home } bilgisayarındaki { -service-connections } bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
@@ -546,7 +582,10 @@ module_title = { $module ->
     [nats_hub] { -message-bus-hub }
     [nats_server] { -message-bus-server }
     [occipital] { -chat-views }
-   *[other_service] { -unnamed-service }
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service }
+           *[other] { $service }
+        }
     [plexus] { -service-connections }
     [prefrontal] { -agent-coordination }
     [striatum] { -ai-model-routing }

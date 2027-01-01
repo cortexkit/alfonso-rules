@@ -1007,6 +1007,8 @@ fonso_admission_wait_notice_more = { $reason ->
     }
 fonso_chat_missing = La discussion de { $fonso } n’est pas dans la sauvegarde.
 fonso_chat_missing_more = Le tableau, les tâches et les messages sont là, mais aucune réponse n’est possible sans la discussion. Restaurez une autre sauvegarde qui la contient, ou recrutez un nouveau Fonso pour ce travail.
+fonso_chat_takes_no_changes = { $fonso } ne reçoit plus de nouvelles instructions ni de nouveaux outils
+fonso_chat_takes_no_changes_more = CortexKit a modifié un réglage qui reste fixe une fois la discussion lancée. { $fonso } continue de travailler comme avant. Pour appliquer la modification, déplacez ce Fonso vers un autre programme : une nouvelle discussion y démarrera et l’historique sera conservé.
 fonso_chat_not_started = La discussion de { $fonso } n’a pas démarré
 fonso_chat_not_started_more = Les messages en attente sont conservés. Le prochain essai aura lieu d’ici une heure, ou tout de suite si vous changez le modèle ou le dossier du projet.
 fonso_chat_refuses_messages = La discussion de { $fonso } refuse les messages

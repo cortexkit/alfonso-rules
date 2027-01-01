@@ -364,6 +364,7 @@ impl Sample {
         }
         let setting = Setting {
             speaker: "Alma".into(),
+            whose: alfonso_chat_facts::transcript::Whose::Fonso,
             waits_for: "Alma".into(),
             takes_back: false,
             withdraws_waiting: false,

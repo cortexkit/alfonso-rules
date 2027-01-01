@@ -1497,6 +1497,14 @@ fonso_chat_refuses_messages_more (sentence)
     waiting 5: Bekleyen 5 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f1 için ayarları değiştirdiğinizde yeniden denenecek.
     waiting 1000000: Bekleyen 1000000 mesajın hepsi saklanıyor. Sohbeti yürüten program yeniden başlayınca veya f1 için ayarları değiştirdiğinizde yeniden denenecek.
 
+fonso_chat_takes_no_changes (title)
+    all: f1 artık yeni talimat ve araç alamıyor
+    fonso without a name: f2 artık yeni talimat ve araç alamıyor
+
+fonso_chat_takes_no_changes_more (sentence)
+    all: CortexKit bir ayarı değiştirdi. Bu ayar sohbetin başında belirleniyor ve o sohbet için sonradan değiştirilemiyor. f1 eskisi gibi çalışmaya devam ediyor. Yeni ayarın geçerli olması için bu Fonsoyu başka bir programa taşıyın. Orada yeni bir sohbet başlar ve önceki sohbetin geçmişi korunur.
+    fonso without a name: CortexKit bir ayarı değiştirdi. Bu ayar sohbetin başında belirleniyor ve o sohbet için sonradan değiştirilemiyor. f2 eskisi gibi çalışmaya devam ediyor. Yeni ayarın geçerli olması için bu Fonsoyu başka bir programa taşıyın. Orada yeni bir sohbet başlar ve önceki sohbetin geçmişi korunur.
+
 fonso_files_kept (title)
     all: f1 adlı Fonsonun kendi dosyaları hâlâ bu bilgisayarda
     on studio: f1 adlı Fonsonun kendi dosyaları hâlâ studio bilgisayarında

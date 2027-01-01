@@ -3,7 +3,7 @@
 use chat_words::{Filling, Language, Of, facts, text, times};
 
 use super::{
-    Awaits, LastRun, Naming, PersonAction, RunError, RunSpendLimit, Said, Whose, Zone,
+    Awaits, LastRun, Naming, PersonAction, RunError, RunSpendLimit, Said, Zone,
     is_spending_unchecked,
 };
 
@@ -386,7 +386,7 @@ impl LastRun {
                         cancelled: false,
                         tone: Tone::Failed,
                         said: None,
-                        words: gone.no_answer(Whose::Fonso, naming, language),
+                        words: gone.no_answer(naming.whose, naming, language),
                     });
                 }
                 match error.and_then(|error| error.provider_code.as_deref()) {
@@ -439,6 +439,16 @@ impl LastRun {
                             } else {
                                 crate::spend_pause::declined_on_the_way(language)
                             },
+                        });
+                    }
+                    Some(service_answers::SPEND_LIMIT_REACHED)
+                        if let Some(words) = error.and_then(|error| error.at_limit(language)) =>
+                    {
+                        return Some(Ending {
+                            cancelled: false,
+                            tone: Tone::Failed,
+                            said: None,
+                            words,
                         });
                     }
                     Some("account_selection_final") => {

@@ -512,6 +512,15 @@ mural.enabled
     Modellere ek bellek kayıtlarının görsel olarak sunulması | Show models more memories as a picture
     older: Bellek görselini kullan | Enable memory mural
 
+own_chats
+    OpenCode ve Pi’de başlattığınız sohbetler | Your own OpenCode and Pi chats
+
+own_chats.manage
+    Kendi sohbetlerinizde Magic Context | Magic Context in your own chats
+    - Bellek kayıtları ve özetler | Memories and summaries
+    - Yalnızca bellek kayıtları | Only memories
+    - Kapalı | Nothing
+
 project_docs
     Proje belgeleri | Project documents
 

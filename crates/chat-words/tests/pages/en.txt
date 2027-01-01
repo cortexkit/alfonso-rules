@@ -257,6 +257,9 @@ facts/full_call_unreadable
 facts/full_message_missing
     The host did not return this message.
 
+facts/host_note_answer_check
+    The Fonso hadn’t answered you yet, so it was reminded.
+
 facts/host_note_continued_after_interruption
     The reply was cut off, so the Fonso was asked to go on.
 
@@ -819,11 +822,23 @@ facts/spend_run_changed
 facts/spend_run_declined
     You didn’t allow the next step’s cost, so it stopped here.
 
+facts/spend_run_limit
+    The reply stopped: a spending limit was reached.
+
+facts/spend_run_offline
+    The reply stopped: what your other computers have spent can’t be checked right now.
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
 
 facts/spend_send_declined
     You didn’t allow what this message costs, so it wasn’t sent.
+
+facts/spend_send_limit
+    Not sent: a spending limit was reached.
+
+facts/spend_send_offline
+    Not sent: what your other computers have spent can’t be checked right now.
 
 facts/spend_sign_in_daily_reached
     Paused: the Fonso’s sign-in reached its ‹limit› daily spending limit.

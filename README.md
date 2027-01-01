@@ -151,6 +151,33 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.57.0
+
+**A reply's reminder has its own line.** When a Fonso ends its turn without answering, its program reminds it once. That note arrives with the code `answer_check` and reads "The Fonso hadn’t answered you
+yet, so it was reminded." `HostNote` has the new form `AnswerCheck`; if your app matches over `HostNote`, add it.
+
+**A message that the Spending Tracker ended says why,** at a full limit or while your other computers’ spending can’t be read, instead of "because of an error". Nothing to do for your app.
+
+**Two workspaces with the same name can be told apart in the list for a new Fonso.** Two computers that were set up on their own can each have a workspace "Personal". `new_fonso::Workspace` has the new
+member `known_by`: fill it with the names of its Fonsos as your app shows them, or with those of its projects if it has no Fonso. Only where two rows would have the same name, the first two stand before the
+numbers: "Reedling, Clio · 1 project · 2 Fonsos". With an empty list everything stays as it was.
+
+**The card for changed settings, under "When it takes effect".** A service that isn't a part of CortexKit has its name there now, as above its settings: "All new settings of “Example Tools” take effect
+together." Nothing to do for that. **If your page draws `ModuleEffect::explanation`, take it out:** it's English for developers, and the sentences above it say the same.
+
+**The chat of a quick session names no Fonso when its model is gone.** `alfonso_chat::…::Setting` and `transcript::Naming` have the new member `whose`: `Whose::Session` for a quick session, otherwise
+`Whose::Fonso`. Then it reads "No key or sign-in is left for this session’s model."
+
+**Adding a computer: a code that is refused before its computer has said its name** now gets the true reason, for example "The new computer belongs to another account. Take it out there first." Before, it read
+"CortexKit refused this." Nothing to do.
+
+**Adding a computer: `Do::Approve` comes only after the first answer to `Do::HandOut`,** or after five seconds without one. Before, both came in one turn and could overtake each other on the way; then the
+person's other computers found no signed statement. So answer `HandOut` with `HandedOut` as soon as the service has said something, also a failure. An app that had its own pause there can take it out.
+
+**A chat no longer jumps when a turn ends without a word.** With `Stretches::Collapsed` the list of steps that the Fonso worked in stays open until something else stands below it; before, it shut at the turn's end and
+opened again when the next notice woke the Fonso. A `steps::View` remembers that by itself once it was given `ViewChange::Working(true)`. If you make a view anew for a pane that is still in sight, ask the old one
+`has_worked()`, and give the new one `Working(true)` before what holds now. `rows_with` takes a `fold::Live` or, as before, a `bool`.
+
 ### Moving to 0.56.0
 
 **Once a person has pressed “Remove”, taking a computer back is never forgotten.** In `add-computer-page` only three things end it: the service's word (taken back, joined, or a clear no), the person who stops

@@ -1497,6 +1497,14 @@ fonso_chat_refuses_messages_more (sentence)
     waiting 5: Alle 5 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
     waiting 1000000: Alle 1000000 wartenden Nachrichten bleiben gespeichert. Es wird noch einmal versucht, sie zuzustellen, wenn das Programm, in dem der Chat läuft, neu startet oder wenn du die Einstellungen von f1 änderst.
 
+fonso_chat_takes_no_changes (title)
+    all: f1 bekommt keine neuen Anweisungen oder Werkzeuge mehr
+    fonso without a name: f2 bekommt keine neuen Anweisungen oder Werkzeuge mehr
+
+fonso_chat_takes_no_changes_more (sentence)
+    all: CortexKit hat eine Einstellung geändert. Sobald der Chat läuft, lässt sie sich dort nicht mehr ändern. f1 arbeitet weiter wie bisher. Damit die Änderung wirksam wird, lass den Fonso in ein anderes Programm wechseln. Dort beginnt ein neuer Chat, und der bisherige Verlauf bleibt erhalten.
+    fonso without a name: CortexKit hat eine Einstellung geändert. Sobald der Chat läuft, lässt sie sich dort nicht mehr ändern. f2 arbeitet weiter wie bisher. Damit die Änderung wirksam wird, lass den Fonso in ein anderes Programm wechseln. Dort beginnt ein neuer Chat, und der bisherige Verlauf bleibt erhalten.
+
 fonso_files_kept (title)
     all: Eigene Dateien von f1 sind noch auf diesem Computer
     on studio: Eigene Dateien von f1 sind noch auf studio

@@ -6,6 +6,7 @@ The copied replies come from the corresponding `fixtures/` folders in the Alfons
 | Set | Service | Tag or recording version |
 |---|---|---|
 | `broca-model-refused-v1-pretag` | Model Runner | `broca-model-refused-v1` (before tagging) |
+| `broca-declined-v1-pretag` | Model Runner 0.4.306 | Written by its own code with invented names: messages that ended because of their cost, by a no of the person or at a full limit, and one that a hook refused. `.head` is `session.head`, `.run_result` is `run.result` |
 | `chat-levels-v1` | Alfonso desktop chat-level export | `chat-levels-v1` (generated table) |
 | `chat-list-declined-v1` | Chat Views | Invented answers after a “Don’t allow” on a spending card: a reply that ended before or after its first request, a message that waited, and a refused send ([recording commit `e7986995`](https://github.com/cortexkit/occipital/commit/e7986995)) |
 | `chat-list-holds-v1-pretag` | Chat Views | `chat-list-holds-v1` (before tagging, [recording commit `723cb597`](https://github.com/cortexkit/occipital/commit/723cb597)) |

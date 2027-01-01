@@ -1497,6 +1497,14 @@ fonso_chat_refuses_messages_more (sentence)
     waiting 5: 等待中的 5 条消息都会保留。运行这个聊天的程序重新启动后，或你更改 f1 的设置后，会再次尝试发送。
     waiting 1000000: 等待中的 1000000 条消息都会保留。运行这个聊天的程序重新启动后，或你更改 f1 的设置后，会再次尝试发送。
 
+fonso_chat_takes_no_changes (title)
+    all: f1 无法再接收新的指令和工具
+    fonso without a name: f2 无法再接收新的指令和工具
+
+fonso_chat_takes_no_changes_more (sentence)
+    all: CortexKit 更改了一项设置，但聊天一旦开始，这项设置就无法再更改。f1 仍会照常工作。要让新设置生效，请为这个 Fonso 更换程序。更换后会开始新的聊天，原有的历史记录会保留。
+    fonso without a name: CortexKit 更改了一项设置，但聊天一旦开始，这项设置就无法再更改。f2 仍会照常工作。要让新设置生效，请为这个 Fonso 更换程序。更换后会开始新的聊天，原有的历史记录会保留。
+
 fonso_files_kept (title)
     all: f1 自己的文件仍在这台电脑上
     on studio: f1 自己的文件仍在 studio 上

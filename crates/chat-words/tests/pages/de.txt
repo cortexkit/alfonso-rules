@@ -507,6 +507,11 @@ facts/full_message_missing
     Das Agentenprogramm hat diese Nachricht nicht geliefert.
 
 
+facts/host_note_answer_check
+    The Fonso hadn’t answered you yet, so it was reminded.
+    Der Fonso hatte dir noch nicht geantwortet. Deshalb wurde er daran erinnert.
+
+
 facts/host_note_continued_after_interruption
     The reply was cut off, so the Fonso was asked to go on.
     Die Antwort ist abgebrochen. Deshalb wurde der Fonso gebeten, weiterzumachen.
@@ -1621,6 +1626,16 @@ facts/spend_run_declined
     Du hast der Ausgabe für den nächsten Schritt nicht zugestimmt. Deshalb hört die Antwort hier auf.
 
 
+facts/spend_run_limit
+    The reply stopped: a spending limit was reached.
+    Die Antwort wurde gestoppt: Ein Ausgabenlimit wurde erreicht.
+
+
+facts/spend_run_offline
+    The reply stopped: what your other computers have spent can’t be checked right now.
+    Die Antwort wurde gestoppt: Was deine anderen Computer ausgegeben haben, kann gerade nicht geprüft werden.
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     Die Prüfung der Kosten galt für einen anderen Schlüssel oder Betrag. Sende die Nachricht noch einmal, um die aktuellen Kosten zu prüfen.
@@ -1629,6 +1644,16 @@ facts/spend_send_changed
 facts/spend_send_declined
     You didn’t allow what this message costs, so it wasn’t sent.
     Du hast der Ausgabe für diese Nachricht nicht zugestimmt. Deshalb wurde sie nicht gesendet.
+
+
+facts/spend_send_limit
+    Not sent: a spending limit was reached.
+    Nicht gesendet: Ein Ausgabenlimit wurde erreicht.
+
+
+facts/spend_send_offline
+    Not sent: what your other computers have spent can’t be checked right now.
+    Nicht gesendet: Was deine anderen Computer ausgegeben haben, kann gerade nicht geprüft werden.
 
 
 facts/spend_sign_in_daily_reached

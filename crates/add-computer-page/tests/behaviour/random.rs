@@ -132,6 +132,8 @@ struct Run {
     is_closed: bool,
     /// The order to take it back whose answer is awaited.
     take_back: Option<u64>,
+    /// The signed statements that are on their way, and since when.
+    statements: Option<(u64, u64)>,
     /// The buttons of the run that it replaced.
     strange: Vec<ButtonKey>,
 }
@@ -153,6 +155,7 @@ impl Run {
             is_begun: false,
             is_closed: false,
             take_back: None,
+            statements: None,
             strange: Vec::new(),
         }
     }
@@ -435,6 +438,9 @@ impl World {
                 told.receipt_at.get_or_insert(self.now);
             }
             _ => {}
+        }
+        if let Event::HandedOut(number, _) = &event {
+            run.statements.take_if(|(awaited, _)| awaited == number);
         }
         let ends = self.ends(at, &event);
         let is_press = matches!(event, Event::Pressed(_));
@@ -1056,6 +1062,16 @@ impl World {
                 self.answer(at, || Event::Receipt(number, receipt));
             }
             Do::Approve { number, request } => {
+                if let Some((_, since)) = self.runs[at].statements
+                    && self.runs[at].adding.page().title == Title::Adding
+                {
+                    assert!(
+                        now >= since + 5_000,
+                        "world {world}: the approval overtakes the signed statements"
+                    );
+                    self.reached
+                        .insert("approved without an answer to the statements");
+                }
                 let told = self.told.get_mut(&request).unwrap();
                 assert!(
                     !told.heard_end,
@@ -1125,6 +1141,7 @@ impl World {
                     "world {world}: sent statements after a final refusal"
                 );
                 self.send(Way::Statement(request.clone()));
+                self.runs[at].statements = Some((number, now));
                 let sent = if self.truth[&request].statement && !self.dice.once_in(5) {
                     Sent::Arrived
                 } else {
@@ -1532,6 +1549,7 @@ fn whatever_happens_only_what_is_true_stands_there() {
             "stopped after a lost answer",
             "not sent",
             "not removed yet",
+            "approved without an answer to the statements",
             "not known yet whether it was removed",
         ] {
             assert!(

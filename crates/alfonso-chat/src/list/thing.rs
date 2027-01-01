@@ -137,6 +137,8 @@ pub(super) fn start(entry: &Entry) -> Option<&Value> {
 pub struct Setting {
     /// The name of the Fonso whose chat it is.
     pub speaker: String,
+    /// Whether a Fonso has this chat or it's a quick session, for the words that name neither.
+    pub whose: Whose,
     /// Whose turn a message is said to wait for: the Fonso's, by name, or
     /// “the session” where no Fonso has one.
     pub waits_for: String,
@@ -178,6 +180,7 @@ impl Setting {
     pub(super) fn is_same(&self, other: &Self) -> bool {
         let zone = |setting: &Self| matches!(setting.zone, Zone::Utc);
         self.speaker == other.speaker
+            && self.whose == other.whose
             && self.waits_for == other.waits_for
             && self.takes_back == other.takes_back
             && self.withdraws_waiting == other.withdraws_waiting
@@ -896,10 +899,11 @@ impl One<'_> {
         };
         let models = gone.id().map(held);
         let naming = Naming {
+            whose: self.setting.whose,
             computer: computer.as_deref(),
             models: models.as_ref(),
         };
-        gone.sentence(Whose::Fonso, naming, self.setting.language)
+        gone.sentence(naming.whose, naming, self.setting.language)
     }
 
     /// The Fonso's words: to the person when they are final, and otherwise

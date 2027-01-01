@@ -30,6 +30,24 @@ looking
   text    Buscando el equipo…
   button  Cancelar
 
+refused before there is a name: Elsewhere
+  title   Añadir un equipo
+  text    El equipo nuevo pertenece a otra cuenta. Quítalo primero de esa cuenta.
+  button  Escanear otra vez
+  button  Cerrar
+
+refused before there is a name: Here
+  title   Añadir un equipo
+  text    El equipo nuevo ya está en tu cuenta.
+  button  Abrir la lista de equipos
+  button  Cerrar
+
+refused before there is a name: KeyRetired
+  title   Añadir un equipo
+  text    El equipo nuevo no se puede añadir así. Vuelve a empezar en el equipo nuevo.
+  button  Escanear otra vez
+  button  Cerrar
+
 the same network
   title   ¿Añadir «Test Mac» a tus equipos?
   text    Solo si es tuyo y lo estás configurando ahora mismo. Está en la red de este teléfono.

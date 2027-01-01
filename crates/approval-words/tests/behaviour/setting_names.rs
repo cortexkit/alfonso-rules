@@ -288,3 +288,55 @@ fn each_language_joins_the_heading_in_its_own_way() {
     );
     assert_eq!(own(Language::SimplifiedChinese), "结果重新排序：模型");
 }
+
+/// Below the changes the card says when they count. A service from somebody else has the name there that stands above its settings, in quotation marks,
+/// so one that calls itself like a part of CortexKit doesn't read like that part. A name with a character that nobody can see isn't repeated.
+#[test]
+fn a_service_has_the_same_name_where_the_card_says_when_its_settings_count() {
+    let recorded: Value = serde_json::from_str(include_str!(
+        "../../../phone-approval/fixtures/config-plan-filed-v1/own-file.json"
+    ))
+    .unwrap();
+    let together = |name: &str, language: Language| {
+        let mut card = recorded["app_without_config_plan_files"]["reply"]["result"].clone();
+        card["fieldTexts"][0]["module_name"] = json!(name);
+        let raw = serde_json::value::to_raw_value(&card).unwrap();
+        let changed = changed_settings(&raw, &Place::default()).expect("changed settings");
+        let words = approval_words::settings_card(&changed, Some("studio"), language);
+        let (title, effects) = words.settings.modules.first().expect("one service").clone();
+        (text(&title), text(effects.last().expect("an effect")))
+    };
+    for (name, language, title, effect) in [
+        (
+            "Example Tools",
+            Language::English,
+            "Example Tools",
+            "All new settings of “Example Tools” take effect together.",
+        ),
+        (
+            "Credential Vault",
+            Language::English,
+            "Credential Vault",
+            "All new settings of “Credential Vault” take effect together.",
+        ),
+        (
+            "Example Tools",
+            Language::Turkish,
+            "Example Tools",
+            "“Example Tools” hizmetinin tüm yeni ayarları aynı anda geçerli olur.",
+        ),
+        (
+            "Exam\u{200b}ple",
+            Language::English,
+            "Unnamed service",
+            "All new settings of Unnamed service take effect together.",
+        ),
+    ] {
+        let said = together(name, language);
+        assert_eq!(
+            (said.0.as_str(), said.1.as_str()),
+            (title, effect),
+            "{name}"
+        );
+    }
+}

@@ -347,8 +347,8 @@ fn what_an_older_version_has_stored_is_read() {
     };
     let (_, orders) = read(r#""deciding""#);
     number!(orders, Decline);
-    let (_, orders) = read(r#""approving""#);
-    number!(orders, Approve);
+    let (mut app, orders) = read(r#""approving""#);
+    app.and_the_approval(orders);
     let (mut app, orders) = read(r#"{"added":{"works_at":1798738920000,"handed_out":true}}"#);
     let look = number!(orders, Approve);
     assert!(app.give(Event::Approved(look, added(MINUTE))).is_empty());

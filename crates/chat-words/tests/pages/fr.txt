@@ -507,6 +507,11 @@ facts/full_message_missing
     Le programme hôte n’a pas renvoyé ce message.
 
 
+facts/host_note_answer_check
+    The Fonso hadn’t answered you yet, so it was reminded.
+    Le Fonso ne vous avait pas encore répondu. Un rappel lui a donc été envoyé.
+
+
 facts/host_note_continued_after_interruption
     The reply was cut off, so the Fonso was asked to go on.
     La réponse a été coupée. Le Fonso a donc reçu une demande de continuer.
@@ -1621,6 +1626,16 @@ facts/spend_run_declined
     Vous n’avez pas autorisé la dépense liée à l’étape suivante. La réponse s’est donc arrêtée ici.
 
 
+facts/spend_run_limit
+    The reply stopped: a spending limit was reached.
+    La réponse s’est arrêtée : une limite de dépenses a été atteinte.
+
+
+facts/spend_run_offline
+    The reply stopped: what your other computers have spent can’t be checked right now.
+    La réponse s’est arrêtée : les dépenses de vos autres ordinateurs ne peuvent pas être vérifiées pour le moment.
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     La vérification des dépenses portait sur une autre clé ou un autre coût. Renvoyez le message pour vérifier le coût actuel.
@@ -1629,6 +1644,16 @@ facts/spend_send_changed
 facts/spend_send_declined
     You didn’t allow what this message costs, so it wasn’t sent.
     Vous n’avez pas autorisé la dépense liée à ce message. Il n’a donc pas été envoyé.
+
+
+facts/spend_send_limit
+    Not sent: a spending limit was reached.
+    Message non envoyé : une limite de dépenses a été atteinte.
+
+
+facts/spend_send_offline
+    Not sent: what your other computers have spent can’t be checked right now.
+    Message non envoyé : les dépenses de vos autres ordinateurs ne peuvent pas être vérifiées pour le moment.
 
 
 facts/spend_sign_in_daily_reached

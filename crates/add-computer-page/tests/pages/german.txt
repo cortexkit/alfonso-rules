@@ -30,6 +30,24 @@ looking
   text    Der Computer wird gesucht…
   button  Abbrechen
 
+refused before there is a name: Elsewhere
+  title   Computer hinzufügen
+  text    Der neue Computer gehört zu einem anderen Konto. Entferne ihn zuerst aus dem anderen Konto.
+  button  Noch einmal scannen
+  button  Schließen
+
+refused before there is a name: Here
+  title   Computer hinzufügen
+  text    Der neue Computer ist schon in deinem Konto.
+  button  Liste der Computer öffnen
+  button  Schließen
+
+refused before there is a name: KeyRetired
+  title   Computer hinzufügen
+  text    Der neue Computer kann so nicht hinzugefügt werden. Fang auf dem neuen Computer noch einmal an.
+  button  Noch einmal scannen
+  button  Schließen
+
 the same network
   title   „Test Mac“ zu deinen Computern hinzufügen?
   text    Nur wenn er dir gehört und du ihn gerade einrichtest. Er ist im Netzwerk dieses Telefons.

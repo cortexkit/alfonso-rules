@@ -507,6 +507,11 @@ facts/full_message_missing
     宿主程序没有返回这条消息。
 
 
+facts/host_note_answer_check
+    The Fonso hadn’t answered you yet, so it was reminded.
+    这个 Fonso 还没回复你，所以收到了提醒。
+
+
 facts/host_note_continued_after_interruption
     The reply was cut off, so the Fonso was asked to go on.
     回复中断了，因此已要求这个 Fonso 继续。
@@ -1621,6 +1626,16 @@ facts/spend_run_declined
     你没有同意支付下一步的费用，因此回复到这里就停止了。
 
 
+facts/spend_run_limit
+    The reply stopped: a spending limit was reached.
+    回复已停止：已达到支出限额。
+
+
+facts/spend_run_offline
+    The reply stopped: what your other computers have spent can’t be checked right now.
+    回复已停止：目前无法核对你在其他电脑上的支出。
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     先前核对支出时用的是另一个密钥或不同的费用。请再次发送这条消息，核对当前费用。
@@ -1629,6 +1644,16 @@ facts/spend_send_changed
 facts/spend_send_declined
     You didn’t allow what this message costs, so it wasn’t sent.
     你没有同意支付发送这条消息的费用，因此消息未发送。
+
+
+facts/spend_send_limit
+    Not sent: a spending limit was reached.
+    消息未发送：已达到支出限额。
+
+
+facts/spend_send_offline
+    Not sent: what your other computers have spent can’t be checked right now.
+    消息未发送：目前无法核对你在其他电脑上的支出。
 
 
 facts/spend_sign_in_daily_reached

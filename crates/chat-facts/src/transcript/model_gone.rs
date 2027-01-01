@@ -51,8 +51,9 @@ impl ModelEnd {
 }
 
 /// Whose model it was, for the words that name neither it nor its provider.
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 pub enum Whose {
+    #[default]
     Fonso,
     /// A quick session's, which no Fonso has.
     Session,
@@ -61,6 +62,8 @@ pub enum Whose {
 /// What an app knows beside the runner's reply for the words about such an end.
 #[derive(Clone, Copy, Debug, Default)]
 pub struct Naming<'a> {
+    /// Whose chat it is.
+    pub whose: Whose,
     /// What a sentence calls the computer that serves the chat
     /// ([`computer_within`](super::computer_within)). None where that can't be
     /// known, and then the words name no computer.

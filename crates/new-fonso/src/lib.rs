@@ -36,7 +36,7 @@
 //! use new_fonso::{Abilities, List, Lists, Pick, Space, Step, Workspace, rows};
 //! use sentences::{Language, text};
 //!
-//! let garden = Workspace { id: Some("w1".into()), name: "Garden".into(), projects: Some(2), fonsos: None };
+//! let garden = Workspace { id: Some("w1".into()), name: "Garden".into(), projects: Some(2), fonsos: None, known_by: Vec::new() };
 //! let lists = Lists { workspaces: List::Read(vec![garden]), projects: List::Reading, computers: Vec::new() };
 //! let can = Abilities { can_make_project: true, can_make_workspace: true, ..Abilities::default() };
 //! let shown = rows(&lists, can, &Step::Workspace, "gar", Language::English);

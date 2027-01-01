@@ -512,6 +512,15 @@ mural.enabled
     Modellen weitere Gedächtniseinträge als Bild zeigen | Show models more memories as a picture
     older: Gedächtnisbild verwenden | Enable memory mural
 
+own_chats
+    Deine eigenen OpenCode- und Pi-Chats | Your own OpenCode and Pi chats
+
+own_chats.manage
+    Magic Context in deinen eigenen Chats | Magic Context in your own chats
+    - Gedächtniseinträge und Zusammenfassungen | Memories and summaries
+    - Nur Gedächtniseinträge | Only memories
+    - Aus | Nothing
+
 project_docs
     Projektdokumente | Project documents
 

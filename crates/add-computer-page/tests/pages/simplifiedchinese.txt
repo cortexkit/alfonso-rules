@@ -30,6 +30,24 @@ looking
   text    正在查找电脑…
   button  取消
 
+refused before there is a name: Elsewhere
+  title   添加电脑
+  text    新电脑属于另一个账户。请先将它从那个账户中移除。
+  button  重新扫描
+  button  关闭
+
+refused before there is a name: Here
+  title   添加电脑
+  text    新电脑已在你的账户中。
+  button  打开电脑列表
+  button  关闭
+
+refused before there is a name: KeyRetired
+  title   添加电脑
+  text    无法以这种方式添加新电脑。请在新电脑上重新开始。
+  button  重新扫描
+  button  关闭
+
 the same network
   title   要将“Test Mac”添加到你的电脑中吗？
   text    仅当它是你的电脑，并且你正在设置它时才添加。它与这部手机在同一网络中。

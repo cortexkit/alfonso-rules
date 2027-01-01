@@ -3986,7 +3986,7 @@
     {
      "path": "embedding.api_key",
      "title": "Embedding API key",
-     "description": "The vault credential that holds the embedding endpoint's API key."
+     "description": "The vault credential that holds the embedding endpoint's API key. Your spending limits count only requests with such a key."
     },
     {
      "path": "embedding.api_key.kind",
@@ -5163,6 +5163,33 @@
      "description": "Models that read images get a picture with short notes on the project memories that didn't fit into the chat as text."
     },
     {
+     "path": "own_chats",
+     "title": "Your own OpenCode and Pi chats",
+     "description": "What Magic Context does in the chats that you open yourself in an app connected to CortexKit."
+    },
+    {
+     "path": "own_chats.manage",
+     "title": "Magic Context in your own chats",
+     "description": "What it does in the OpenCode and Pi chats that you open yourself.",
+     "options": [
+      {
+       "value": "all",
+       "label": "Memories and summaries",
+       "description": "Adds your memories and project documents, and shortens long chats with summaries."
+      },
+      {
+       "value": "memories",
+       "label": "Only memories",
+       "description": "Adds your memories and project documents. The app shortens its chats itself."
+      },
+      {
+       "value": "nothing",
+       "label": "Nothing",
+       "description": "Magic Context stays out of these chats."
+      }
+     ]
+    },
+    {
      "path": "project_docs",
      "title": "Project documents",
      "description": "The project documents included in chats."
@@ -5296,7 +5323,7 @@
     {
      "path": "rerank_backend.api_key",
      "title": "Reranker API key",
-     "description": "The vault credential that holds the hosted reranker's API key."
+     "description": "The vault credential that holds the hosted reranker's API key. Your spending limits count only requests with such a key."
     },
     {
      "path": "rerank_backend.api_key.kind",

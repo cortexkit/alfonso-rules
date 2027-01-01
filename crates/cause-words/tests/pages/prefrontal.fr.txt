@@ -1497,6 +1497,14 @@ fonso_chat_refuses_messages_more (sentence)
     waiting 5: Les 5 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
     waiting 1000000: Les 1000000 messages en attente sont tous conservés. Ils seront renvoyés quand le programme de la discussion redémarrera, ou quand vous changerez les réglages de f1.
 
+fonso_chat_takes_no_changes (title)
+    all: f1 ne reçoit plus de nouvelles instructions ni de nouveaux outils
+    fonso without a name: f2 ne reçoit plus de nouvelles instructions ni de nouveaux outils
+
+fonso_chat_takes_no_changes_more (sentence)
+    all: CortexKit a modifié un réglage qui reste fixe une fois la discussion lancée. f1 continue de travailler comme avant. Pour appliquer la modification, déplacez ce Fonso vers un autre programme : une nouvelle discussion y démarrera et l’historique sera conservé.
+    fonso without a name: CortexKit a modifié un réglage qui reste fixe une fois la discussion lancée. f2 continue de travailler comme avant. Pour appliquer la modification, déplacez ce Fonso vers un autre programme : une nouvelle discussion y démarrera et l’historique sera conservé.
+
 fonso_files_kept (title)
     all: Les fichiers propres à f1 sont encore sur cet ordinateur
     on studio: Les fichiers propres à f1 sont encore sur studio

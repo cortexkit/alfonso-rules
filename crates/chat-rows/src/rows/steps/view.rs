@@ -172,7 +172,7 @@ pub enum ViewChange {
     /// What the person did to the stretches with these keys no longer
     /// counts: the settings alone say whether each is open.
     Forgotten(Vec<Arc<str>>),
-    /// Whether the Fonso works.
+    /// Whether the Fonso works. Once it has, the stretch that the chat ends on stays open when it stops, see [`View::has_worked`].
     Working(bool),
 }
 
@@ -189,13 +189,15 @@ pub struct View {
     /// The chosen stretches that left the chat, the last one to go last.
     away: VecDeque<Arc<str>>,
     working: bool,
+    /// It has worked at some time since this view was made.
+    worked: bool,
     /// The parts' revision and the language the rows were made with.
     seen: Option<(u64, chat_words::Language)>,
     /// By the place of each stand's first part.
     stands: BTreeMap<Order, Stand>,
     /// The stretches with something to say for themselves.
     worded: BTreeSet<Order>,
-    /// The last of them, and the stretch the Fonso works in.
+    /// The last of them, and the stretch the Fonso works in or has worked in last.
     newest: Option<Order>,
     running: Option<Order>,
     /// The line that says the Fonso works, and the room at the end.
@@ -347,6 +349,7 @@ impl View {
             chosen: HashMap::new(),
             away: VecDeque::new(),
             working: false,
+            worked: false,
             seen: None,
             stands: BTreeMap::from([(Order::TOP, Stand::top())]),
             worded: BTreeSet::new(),
@@ -404,12 +407,24 @@ impl View {
                     }
                 }
             }
-            ViewChange::Working(working) => self.working = working,
+            ViewChange::Working(working) => {
+                self.working = working;
+                self.worked |= working;
+            }
         }
         if anew {
             self.anew(parts, &mut pass);
         }
         self.finish(parts, pass, &BTreeSet::new())
+    }
+
+    /// Whether the Fonso has worked since this view was made. From then on the stretch that the chat ends on stays open, until something else
+    /// stands below it. A turn can end without a word, and the next one often begins a second later: a stretch that shut in between would
+    /// exchange everything in sight twice.
+    ///
+    /// Whoever makes a view anew for somebody who has the chat in sight says [`ViewChange::Working`] with true and then with what holds now.
+    pub fn has_worked(&self) -> bool {
+        self.worked
     }
 
     /// The rows, top to bottom.
@@ -800,14 +815,14 @@ impl View {
             .collect()
     }
 
-    /// The stretch the Fonso is in, when it works: the one the chat ends on.
+    /// The stretch the Fonso is in, or was in last: the one the chat ends on.
     fn runs_in(&self, parts: &Parts) -> Option<Order> {
         let waits = |stand: &Stand| {
             let first = stand.members.first().and_then(|(at, _)| parts.at(*at));
             matches!(first, Some(Part { what: Thing::Item(item), .. }) if fold::queued(item))
         };
         let (at, stand) = self.stands.iter().rev().find(|(_, stand)| !waits(stand))?;
-        (self.working && stand.kind == Kind::Stretch).then_some(*at)
+        (self.worked && stand.kind == Kind::Stretch).then_some(*at)
     }
 
     /// Which rows the stand has, as the settings, the person and the rest of

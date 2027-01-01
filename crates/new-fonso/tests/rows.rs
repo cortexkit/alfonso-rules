@@ -32,6 +32,7 @@ fn space(id: Option<&str>, name: &str, projects: u64, fonsos: u64) -> Workspace 
         name: name.into(),
         projects: Some(projects),
         fonsos: Some(fonsos),
+        known_by: Vec::new(),
     }
 }
 
@@ -1049,4 +1050,50 @@ fn the_head_of_the_chosen_workspace_stands_below_the_workspaces() {
         chosen: Some(studio()),
     };
     assert_eq!(without(&chosen), rows(&lists, &Step::Workspace, ""));
+}
+
+/// Two computers were set up on their own, and each made a workspace "Personal".
+#[test]
+fn two_workspaces_with_one_name_say_who_works_in_them() {
+    let known = |id: &str, name: &str, known_by: &[&str]| Workspace {
+        known_by: known_by.iter().map(|name| (*name).to_owned()).collect(),
+        ..space(Some(id), name, 1, 1)
+    };
+    let mut lists = lists();
+    *workspaces(&mut lists) = vec![
+        known("w-1", "Personal", &["Reedling", "", "Clio", "Ada"]),
+        known("w-2", "Personal", &["Sorrelo"]),
+        known("w-3", "Personal", &[]),
+        known("w-4", "Studio", &["Basil"]),
+        known("w-5", "", &["Juniper"]),
+        known("w-6", " ", &["Maple"]),
+    ];
+    let details = |typed: &str| {
+        let sections = new_fonso::rows(&lists, PHONE, &Step::Workspace, typed, Language::English);
+        let listed = sections
+            .into_iter()
+            .find(|section| section.kind == SectionKind::Listed);
+        let rows = listed.map(|section| section.rows).unwrap_or_default();
+        rows.iter()
+            .map(|row| (text(&row.title), row.detail.as_ref().map(text)))
+            .map(|(title, detail)| format!("{title}: {}", detail.unwrap_or_default()))
+            .collect::<Vec<_>>()
+    };
+    let personal = [
+        "Personal: Reedling, Clio · 1 project · 1 Fonso",
+        "Personal: Sorrelo · 1 project · 1 Fonso",
+        "Personal: 1 project · 1 Fonso",
+    ];
+    let all = details("");
+    assert_eq!(all.len(), 6, "{all:?}");
+    for one in personal.iter().chain(&[
+        "Studio: 1 project · 1 Fonso",
+        "Unnamed workspace: Juniper · 1 project · 1 Fonso",
+        "Unnamed workspace: Maple · 1 project · 1 Fonso",
+    ]) {
+        assert!(all.iter().any(|said| said == one), "{one} in {all:?}");
+    }
+    assert_eq!(details("pers"), personal);
+    // The name that tells them apart finds its workspace.
+    assert_eq!(details("sorr"), personal[1..2]);
 }

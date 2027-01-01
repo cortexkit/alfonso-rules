@@ -967,6 +967,8 @@ fonso_admission_wait_notice_more = { $reason ->
     }
 fonso_chat_missing = 备份中没有 { $fonso } 的聊天。
 fonso_chat_missing_more = 看板、任务和消息都在这里，但没有聊天就无法回复。请恢复另一个包含该聊天的备份，或者招募一个新的 Fonso 来接手工作。
+fonso_chat_takes_no_changes = { $fonso } 无法再接收新的指令和工具
+fonso_chat_takes_no_changes_more = CortexKit 更改了一项设置，但聊天一旦开始，这项设置就无法再更改。{ $fonso } 仍会照常工作。要让新设置生效，请为这个 Fonso 更换程序。更换后会开始新的聊天，原有的历史记录会保留。
 fonso_chat_not_started = { $fonso } 的聊天没有开始
 fonso_chat_not_started_more = 等待中的消息会保留。一小时内会再试一次；如果你更改模型或项目文件夹，会立即重试。
 fonso_chat_refuses_messages = { $fonso } 的聊天拒收消息

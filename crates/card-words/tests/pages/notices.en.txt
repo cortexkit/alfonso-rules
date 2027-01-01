@@ -23,6 +23,7 @@ Mara isn’t receiving messages.
 Mara’s messages are on hold.
 Mara needs a sign-in.
 Mara waits for a new check of the cost.
+New instructions and tools don’t reach Mara any more.
 Mara runs again, and its waiting messages are going out.
 Mara can’t answer: its last 3 turns ended with an error.
 Mara has waited 1 minute for your answer.
@@ -305,6 +306,11 @@ Mara needs a sign-in.
 --- on that computer
 Mara waits for a new check of the cost.
     The approval from before doesn’t fit this work any more, so nothing was sent. Write to Mara to go on. The cost is checked again then.
+
+=== fonso-chat-takes-no-changes
+--- on that computer
+New instructions and tools don’t reach Mara any more.
+    CortexKit changed something that is fixed when a chat begins. Mara still works as before. To bring it up to date, move it to another program: that begins a new chat and keeps its history.
 
 === fonso-runs-again
 --- on that computer

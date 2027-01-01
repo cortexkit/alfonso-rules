@@ -73,7 +73,7 @@ pub(super) fn user(id: &str) -> Item {
     })
 }
 
-fn reply(id: &str, text: &str) -> Item {
+pub(super) fn reply(id: &str, text: &str) -> Item {
     Item::Reply(Said {
         id: id.into(),
         markdown: text.into(),
@@ -420,15 +420,11 @@ fn opening_a_fold_and_a_turns_end_go_over_no_part() {
             case.open("run:call-1", false);
             case.open("run:call-1", true)
         });
-        // The line that says the Fonso works goes, the room under the last
-        // row takes its place, and the stretch it worked in shuts.
-        holds(
-            "a turn's end",
-            Level::Activity,
-            calls,
-            (0, rows + 2),
-            |case| case.bench.set(0, ViewChange::Working(false)).unwrap(),
-        );
+        // The line that says the Fonso works goes, and the room under the last
+        // row takes its place. The stretch it worked in stays as it is.
+        holds("a turn's end", Level::Activity, calls, (0, 2), |case| {
+            case.bench.set(0, ViewChange::Working(false)).unwrap()
+        });
     }
     holds("an old fold", Level::Activity, 400, (0, 5), |case| {
         case.open("run:m-c1-0", true)

@@ -46,6 +46,26 @@ pub(crate) fn counts(
     }
 }
 
+/// "Reedling, Sorrelo · 2 projects · 3 Fonsos": the first two names come first, so they also stand there when the line is cut. Without a name
+/// that can be seen it's only the numbers.
+pub(crate) fn known_by(
+    language: Language,
+    names: &[String],
+    counts: Option<Sentence>,
+) -> Option<Sentence> {
+    let seen = names
+        .iter()
+        .map(String::as_str)
+        .filter(|name| Filling::name(name, Of::Other, None).is_some());
+    let Some(names) = Filling::first_names(language, seen.take(2), Of::Other) else {
+        return counts;
+    };
+    Some(match counts {
+        Some(counts) => w::known_by(language, Filling::words(counts), names),
+        None => alone(language, names),
+    })
+}
+
 /// What the new Fonso becomes in a project: its head, or one more below the head it has. `None` while nobody knows.
 pub(crate) fn becomes(language: Language, head: &Head) -> Option<Sentence> {
     match head {

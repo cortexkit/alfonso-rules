@@ -1497,6 +1497,14 @@ fonso_chat_refuses_messages_more (sentence)
     waiting 5: Se conservan todos los mensajes en espera (5). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
     waiting 1000000: Se conservan todos los mensajes en espera (1000000). Se volverá a intentar enviarlos cuando se reinicie el programa con el que funciona el chat, o cuando cambies los ajustes de f1.
 
+fonso_chat_takes_no_changes (title)
+    all: A f1 ya no le llegan nuevas instrucciones ni herramientas
+    fonso without a name: A f2 ya no le llegan nuevas instrucciones ni herramientas
+
+fonso_chat_takes_no_changes_more (sentence)
+    all: CortexKit cambió un ajuste que ya no se puede modificar una vez iniciado el chat. f1 sigue trabajando como antes. Para aplicar el cambio, traslada el Fonso a otro programa. Allí se iniciará un chat nuevo y se conservará el historial.
+    fonso without a name: CortexKit cambió un ajuste que ya no se puede modificar una vez iniciado el chat. f2 sigue trabajando como antes. Para aplicar el cambio, traslada el Fonso a otro programa. Allí se iniciará un chat nuevo y se conservará el historial.
+
 fonso_files_kept (title)
     all: Los archivos propios de f1 siguen en este equipo
     on studio: Los archivos propios de f1 siguen en studio

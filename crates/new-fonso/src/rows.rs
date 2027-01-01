@@ -46,6 +46,9 @@ pub struct Workspace {
     pub projects: Option<u64>,
     /// How many Fonsos work in its projects. `None`: nobody has read that.
     pub fonsos: Option<u64>,
+    /// The names of its Fonsos as the app shows them, or those of its projects if it has no Fonso. Two computers can each have made a
+    /// workspace "Personal": only then the first two of these stand below each, before the numbers. Empty: nobody has read that.
+    pub known_by: Vec<String>,
 }
 
 /// A project.
@@ -327,12 +330,26 @@ impl Picker {
             .filter(|(id, _)| !id.is_empty())
             .collect();
         sorted.sort_by_cached_key(|(id, workspace)| order(&workspace.name, id));
+        // As the names are drawn: two without one look the same, too. What is typed doesn't count, so a row never changes while somebody types.
+        let titles: Vec<String> = sorted
+            .iter()
+            .map(|(id, workspace)| {
+                text(&say::alone(l, say::workspace(l, &workspace.name, Some(id))))
+            })
+            .collect();
         let mut rows: Vec<Candidate> = sorted
             .into_iter()
-            .map(|(id, workspace)| {
+            .zip(&titles)
+            .map(|((id, workspace), title)| {
+                let is_twice = titles.iter().filter(|other| *other == title).count() > 1;
+                let counts = say::counts(l, workspace.projects, workspace.fonsos);
                 Candidate::from(Row {
                     title: say::alone(l, say::workspace(l, &workspace.name, Some(id))),
-                    detail: say::counts(l, workspace.projects, workspace.fonsos),
+                    detail: if is_twice {
+                        say::known_by(l, &workspace.known_by, counts)
+                    } else {
+                        counts
+                    },
                     lead: Lead::Workspace,
                     pick: Pick::Space(Space::Listed {
                         id: id.to_owned(),

@@ -512,6 +512,15 @@ mural.enabled
     Show models more memories as a picture
     older: Enable memory mural
 
+own_chats
+    Your own OpenCode and Pi chats
+
+own_chats.manage
+    Magic Context in your own chats
+    - Memories and summaries
+    - Only memories
+    - Nothing
+
 project_docs
     Project documents
 

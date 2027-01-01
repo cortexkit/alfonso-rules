@@ -25,7 +25,10 @@ applies_next = { $module ->
     [nats_hub] Se aplica la próxima vez que se inicie «{ -message-bus-hub }»
     [nats_server] Se aplica la próxima vez que se inicie «{ -message-bus-server }»
     [occipital] Se aplica la próxima vez que se inicie «{ -chat-views }»
-   *[other_service] Se aplica la próxima vez que se inicie { -unnamed-service(case: "the") }
+   *[other_service] { $service ->
+            [unnamed] Se aplica la próxima vez que se inicie { -unnamed-service(case: "the") }
+           *[other] Se aplica la próxima vez que se inicie «{ $service }»
+        }
     [plexus] Se aplica la próxima vez que se inicie «{ -service-connections }»
     [prefrontal] Se aplica la próxima vez que se inicie «{ -agent-coordination }»
     [striatum] Se aplica la próxima vez que se inicie «{ -ai-model-routing }»
@@ -57,7 +60,10 @@ applies_reconnect = { $module ->
     [nats_hub] Se aplica cuando «{ -message-bus-hub }» vuelva a conectarse
     [nats_server] Se aplica cuando «{ -message-bus-server }» vuelva a conectarse
     [occipital] Se aplica cuando «{ -chat-views }» vuelva a conectarse
-   *[other_service] Se aplica cuando { -unnamed-service(case: "the") } vuelva a conectarse
+   *[other_service] { $service ->
+            [unnamed] Se aplica cuando { -unnamed-service(case: "the") } vuelva a conectarse
+           *[other] Se aplica cuando «{ $service }» vuelva a conectarse
+        }
     [plexus] Se aplica cuando «{ -service-connections }» vuelva a conectarse
     [prefrontal] Se aplica cuando «{ -agent-coordination }» vuelva a conectarse
     [striatum] Se aplica cuando «{ -ai-model-routing }» vuelva a conectarse
@@ -88,7 +94,10 @@ applies_restart = { $module ->
     [nats_hub] Se aplica cuando «{ -message-bus-hub }» se reinicie
     [nats_server] Se aplica cuando «{ -message-bus-server }» se reinicie
     [occipital] Se aplica cuando «{ -chat-views }» se reinicie
-   *[other_service] Se aplica cuando { -unnamed-service(case: "the") } se reinicie
+   *[other_service] { $service ->
+            [unnamed] Se aplica cuando { -unnamed-service(case: "the") } se reinicie
+           *[other] Se aplica cuando «{ $service }» se reinicie
+        }
     [plexus] Se aplica cuando «{ -service-connections }» se reinicie
     [prefrontal] Se aplica cuando «{ -agent-coordination }» se reinicie
     [striatum] Se aplica cuando «{ -ai-model-routing }» se reinicie
@@ -158,7 +167,10 @@ effect_reconnect = { $module ->
     [nats_hub] Las conexiones abiertas de «{ -message-bus-hub }» se cierran y se vuelven a abrir.
     [nats_server] Las conexiones abiertas de «{ -message-bus-server }» se cierran y se vuelven a abrir.
     [occipital] Las conexiones abiertas de «{ -chat-views }» se cierran y se vuelven a abrir.
-   *[other_service] Las conexiones abiertas { -unnamed-service(case: "of_the") } se cierran y se vuelven a abrir.
+   *[other_service] { $service ->
+            [unnamed] Las conexiones abiertas { -unnamed-service(case: "of_the") } se cierran y se vuelven a abrir.
+           *[other] Las conexiones abiertas de «{ $service }» se cierran y se vuelven a abrir.
+        }
     [plexus] Las conexiones abiertas de «{ -service-connections }» se cierran y se vuelven a abrir.
     [prefrontal] Las conexiones abiertas de «{ -agent-coordination }» se cierran y se vuelven a abrir.
     [striatum] Las conexiones abiertas de «{ -ai-model-routing }» se cierran y se vuelven a abrir.
@@ -189,7 +201,10 @@ effect_restart = { $module ->
     [nats_hub] Se reinicia «{ -message-bus-hub }»
     [nats_server] Se reinicia «{ -message-bus-server }»
     [occipital] Se reinicia «{ -chat-views }»
-   *[other_service] Se reinicia { -unnamed-service(case: "the") }
+   *[other_service] { $service ->
+            [unnamed] Se reinicia { -unnamed-service(case: "the") }
+           *[other] Se reinicia «{ $service }»
+        }
     [plexus] Se reinicia «{ -service-connections }»
     [prefrontal] Se reinicia «{ -agent-coordination }»
     [striatum] Se reinicia «{ -ai-model-routing }»
@@ -220,7 +235,10 @@ effect_together = { $module ->
     [nats_hub] Todos los ajustes nuevos de «{ -message-bus-hub }» se aplican a la vez.
     [nats_server] Todos los ajustes nuevos de «{ -message-bus-server }» se aplican a la vez.
     [occipital] Todos los ajustes nuevos de «{ -chat-views }» se aplican a la vez.
-   *[other_service] Todos los ajustes nuevos { -unnamed-service(case: "of_the") } se aplican a la vez.
+   *[other_service] { $service ->
+            [unnamed] Todos los ajustes nuevos { -unnamed-service(case: "of_the") } se aplican a la vez.
+           *[other] Todos los ajustes nuevos de «{ $service }» se aplican a la vez.
+        }
     [plexus] Todos los ajustes nuevos de «{ -service-connections }» se aplican a la vez.
     [prefrontal] Todos los ajustes nuevos de «{ -agent-coordination }» se aplican a la vez.
     [striatum] Todos los ajustes nuevos de «{ -ai-model-routing }» se aplican a la vez.
@@ -255,7 +273,10 @@ effect_waits_start = { $module ->
     [nats_hub] «{ -message-bus-hub }» no está en marcha, así que esto no se aplica hasta que se inicie.
     [nats_server] «{ -message-bus-server }» no está en marcha, así que esto no se aplica hasta que se inicie.
     [occipital] «{ -chat-views }» no está en marcha, así que esto no se aplica hasta que se inicie.
-   *[other_service] { -unnamed-service(case: "the_first") } no está en marcha, así que esto no se aplica hasta que se inicie.
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service(case: "the_first") } no está en marcha, así que esto no se aplica hasta que se inicie.
+           *[other] «{ $service }» no está en marcha, así que esto no se aplica hasta que se inicie.
+        }
     [plexus] «{ -service-connections }» no está en marcha, así que esto no se aplica hasta que se inicie.
     [prefrontal] «{ -agent-coordination }» no está en marcha, así que esto no se aplica hasta que se inicie.
     [striatum] «{ -ai-model-routing }» no está en marcha, así que esto no se aplica hasta que se inicie.
@@ -290,7 +311,10 @@ policy_file = { $module ->
     [nats_hub] El archivo de ajustes de «{ -message-bus-hub }»
     [nats_server] El archivo de ajustes de «{ -message-bus-server }»
     [occipital] El archivo de ajustes de «{ -chat-views }»
-   *[other_service] El archivo de ajustes { -unnamed-service(case: "of_the") }
+   *[other_service] { $service ->
+            [unnamed] El archivo de ajustes { -unnamed-service(case: "of_the") }
+           *[other] El archivo de ajustes de «{ $service }»
+        }
     [plexus] El archivo de ajustes de «{ -service-connections }»
     [prefrontal] El archivo de ajustes de «{ -agent-coordination }»
     [striatum] El archivo de ajustes de «{ -ai-model-routing }»
@@ -323,7 +347,10 @@ policy_permissions = { $module ->
     [nats_hub] Lo que «{ -message-bus-hub }» dice que necesita
     [nats_server] Lo que «{ -message-bus-server }» dice que necesita
     [occipital] Lo que «{ -chat-views }» dice que necesita
-   *[other_service] Lo que { -unnamed-service(case: "the") } dice que necesita
+   *[other_service] { $service ->
+            [unnamed] Lo que { -unnamed-service(case: "the") } dice que necesita
+           *[other] Lo que «{ $service }» dice que necesita
+        }
     [plexus] Lo que «{ -service-connections }» dice que necesita
     [prefrontal] Lo que «{ -agent-coordination }» dice que necesita
     [striatum] Lo que «{ -ai-model-routing }» dice que necesita
@@ -354,7 +381,10 @@ policy_program = { $module ->
     [nats_hub] El programa aprobado de «{ -message-bus-hub }»
     [nats_server] El programa aprobado de «{ -message-bus-server }»
     [occipital] El programa aprobado de «{ -chat-views }»
-   *[other_service] El programa aprobado { -unnamed-service(case: "of_the") }
+   *[other_service] { $service ->
+            [unnamed] El programa aprobado { -unnamed-service(case: "of_the") }
+           *[other] El programa aprobado de «{ $service }»
+        }
     [plexus] El programa aprobado de «{ -service-connections }»
     [prefrontal] El programa aprobado de «{ -agent-coordination }»
     [striatum] El programa aprobado de «{ -ai-model-routing }»
@@ -451,10 +481,16 @@ replaces_unreadable = { $module ->
         [unnamed] No se pueden leer los ajustes de «{ -chat-views }» en el equipo. Si apruebas, se reemplazan por completo.
        *[other] No se pueden leer los ajustes de «{ -chat-views }» en { $home }. Si apruebas, se reemplazan por completo.
     }
-   *[other_service] { $home ->
-        [unnamed] No se pueden leer los ajustes { -unnamed-service(case: "of_the") } en el equipo. Si apruebas, se reemplazan por completo.
-       *[other] No se pueden leer los ajustes { -unnamed-service(case: "of_the") } en { $home }. Si apruebas, se reemplazan por completo.
-    }
+   *[other_service] { $service ->
+            [unnamed] { $home ->
+                [unnamed] No se pueden leer los ajustes { -unnamed-service(case: "of_the") } en el equipo. Si apruebas, se reemplazan por completo.
+               *[other] No se pueden leer los ajustes { -unnamed-service(case: "of_the") } en { $home }. Si apruebas, se reemplazan por completo.
+            }
+           *[other] { $home ->
+                [unnamed] No se pueden leer los ajustes de «{ $service }» en el equipo. Si apruebas, se reemplazan por completo.
+               *[other] No se pueden leer los ajustes de «{ $service }» en { $home }. Si apruebas, se reemplazan por completo.
+            }
+        }
     [plexus] { $home ->
         [unnamed] No se pueden leer los ajustes de «{ -service-connections }» en el equipo. Si apruebas, se reemplazan por completo.
        *[other] No se pueden leer los ajustes de «{ -service-connections }» en { $home }. Si apruebas, se reemplazan por completo.
@@ -546,7 +582,10 @@ module_title = { $module ->
     [nats_hub] { -message-bus-hub }
     [nats_server] { -message-bus-server }
     [occipital] { -chat-views }
-   *[other_service] { -unnamed-service }
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service }
+           *[other] { $service }
+        }
     [plexus] { -service-connections }
     [prefrontal] { -agent-coordination }
     [striatum] { -ai-model-routing }

@@ -512,6 +512,15 @@ mural.enabled
     用图片向模型展示更多记忆 | Show models more memories as a picture
     older: 启用记忆图像 | Enable memory mural
 
+own_chats
+    你在 OpenCode 和 Pi 中发起的聊天 | Your own OpenCode and Pi chats
+
+own_chats.manage
+    Magic Context 在你发起的聊天中的作用 | Magic Context in your own chats
+    - 记忆和摘要 | Memories and summaries
+    - 仅记忆 | Only memories
+    - 不使用 | Nothing
+
 project_docs
     项目文档 | Project documents
 

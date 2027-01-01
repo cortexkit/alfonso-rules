@@ -103,6 +103,7 @@ host_note_tool_interrupted = 你在工具调用期间停止了回复。
 host_note_continued_after_interruption = 回复中断了，因此已要求这个 Fonso 继续。
 host_note_continued_after_restart = 这个 Fonso 的宿主程序重新启动了，因此已要求它继续。
 host_note_continued_after_output_limit = 回复达到长度上限，因此已要求这个 Fonso 继续。
+host_note_answer_check = 这个 Fonso 还没回复你，所以收到了提醒。
 explanation_runner = 运行程序
 explanation_plugin = 登录插件
 explanation_host = 宿主程序
@@ -342,8 +343,12 @@ spend_dictation_unknown = 听写已停止：目前受支出限额限制。
 spend_dictation_declined = 听写已停止：你没有同意支付这笔费用。
 spend_send_changed = 先前核对支出时用的是另一个密钥或不同的费用。请再次发送这条消息，核对当前费用。
 spend_send_declined = 你没有同意支付发送这条消息的费用，因此消息未发送。
+spend_send_limit = 消息未发送：已达到支出限额。
+spend_send_offline = 消息未发送：目前无法核对你在其他电脑上的支出。
 spend_run_changed = 没有回复：先前核对支出时用的是另一个密钥或不同的费用。请发送一条新消息，核对当前费用。
 spend_run_declined = 你没有同意支付下一步的费用，因此回复到这里就停止了。
+spend_run_limit = 回复已停止：已达到支出限额。
+spend_run_offline = 回复已停止：目前无法核对你在其他电脑上的支出。
 account_limit = { $window ->
     [five_hour] 没有回复：这个 Fonso 的账户已达到 5 小时用量限额。
     [seven_day] 没有回复：这个 Fonso 的账户已达到每周用量限额。

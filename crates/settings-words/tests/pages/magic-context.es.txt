@@ -512,6 +512,15 @@ mural.enabled
     Mostrar más recuerdos a los modelos en una imagen | Show models more memories as a picture
     older: Activar la imagen de la memoria | Enable memory mural
 
+own_chats
+    Tus propios chats de OpenCode y Pi | Your own OpenCode and Pi chats
+
+own_chats.manage
+    Magic Context en tus propios chats | Magic Context in your own chats
+    - Recuerdos y resúmenes | Memories and summaries
+    - Solo recuerdos | Only memories
+    - Desactivado | Nothing
+
 project_docs
     Documentos del proyecto | Project documents
 

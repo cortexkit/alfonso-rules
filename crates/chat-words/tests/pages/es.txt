@@ -507,6 +507,11 @@ facts/full_message_missing
     El programa anfitrión no devolvió este mensaje.
 
 
+facts/host_note_answer_check
+    The Fonso hadn’t answered you yet, so it was reminded.
+    El Fonso aún no te había respondido, así que se le recordó que lo hiciera.
+
+
 facts/host_note_continued_after_interruption
     The reply was cut off, so the Fonso was asked to go on.
     La respuesta se cortó, así que se le pidió al Fonso que continuara.
@@ -1621,6 +1626,16 @@ facts/spend_run_declined
     No autorizaste el gasto del siguiente paso, así que la respuesta se detuvo aquí.
 
 
+facts/spend_run_limit
+    The reply stopped: a spending limit was reached.
+    La respuesta se detuvo: se alcanzó un límite de gasto.
+
+
+facts/spend_run_offline
+    The reply stopped: what your other computers have spent can’t be checked right now.
+    La respuesta se detuvo: en este momento no se puede comprobar lo que han gastado tus otros equipos.
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     La comprobación del gasto era para otra clave de API u otro coste. Envía el mensaje de nuevo para comprobar el coste actual.
@@ -1629,6 +1644,16 @@ facts/spend_send_changed
 facts/spend_send_declined
     You didn’t allow what this message costs, so it wasn’t sent.
     No autorizaste el gasto de este mensaje, así que no se envió.
+
+
+facts/spend_send_limit
+    Not sent: a spending limit was reached.
+    No se envió: se alcanzó un límite de gasto.
+
+
+facts/spend_send_offline
+    Not sent: what your other computers have spent can’t be checked right now.
+    No se envió: en este momento no se puede comprobar lo que han gastado tus otros equipos.
 
 
 facts/spend_sign_in_daily_reached

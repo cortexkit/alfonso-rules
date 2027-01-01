@@ -123,6 +123,22 @@ pub enum Now {
     Doing,
 }
 
+/// Whether the Fonso works in the chat.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Live {
+    /// It doesn't, and hasn't since the chat came into sight.
+    Rests,
+    /// It has, and has stopped. What it was doing last stays open.
+    HasWorked,
+    Works,
+}
+
+impl From<bool> for Live {
+    fn from(works: bool) -> Self {
+        if works { Self::Works } else { Self::Rests }
+    }
+}
+
 /// One thing the chat column draws, top to bottom.
 #[derive(Clone, Debug, PartialEq)]
 pub(super) enum Shown<'a> {
@@ -148,7 +164,7 @@ pub(super) fn shown<'a>(
         items,
         view,
         chosen,
-        live,
+        live.into(),
         &crate::transcript::NoFacts,
         Language::English,
     )
@@ -161,7 +177,7 @@ pub(super) fn shown_with<'a>(
     items: &'a [Item],
     view: &View,
     chosen: &HashMap<String, bool>,
-    live: bool,
+    live: Live,
     facts: &dyn CallFacts,
     language: Language,
 ) -> Vec<Shown<'a>> {
@@ -228,11 +244,12 @@ pub(super) fn shown_with<'a>(
     let newest = summaries
         .iter()
         .rposition(|sum| sum.as_ref().is_some_and(|sum| !sum.phrases.is_empty()));
-    // The stretch the Alfonso is in, when it works: the one the chat ends on.
+    // The stretch the Alfonso is in, or was in last: the one the chat ends on.
     let end = out
         .iter()
         .rposition(|one| !matches!(one, Stands::Item(item) if queued(item)));
-    let running = end.filter(|end| live && matches!(out.get(*end), Some(Stands::Stretch(_))));
+    let running =
+        end.filter(|end| live != Live::Rests && matches!(out.get(*end), Some(Stands::Stretch(_))));
 
     let mut drawn = Vec::new();
     for (at, (one, summary)) in out.into_iter().zip(summaries).enumerate() {
@@ -269,7 +286,7 @@ pub(super) fn shown_with<'a>(
             }
         }
     }
-    if live {
+    if live == Live::Works {
         drawn.push(Shown::Now(now(view)));
     }
     drawn
@@ -351,7 +368,7 @@ pub(super) fn shows_without_a_line(item: &Item) -> bool {
 }
 
 /// How a stretch that has a line's words stands, or None where the settings
-/// show no stretch. `running` is whether the Alfonso works in it now, and
+/// show no stretch. `running` is whether the Alfonso works in it now or did last, and
 /// `chosen` what the person last did to it, true for open.
 pub(super) fn stands(
     stretches: Stretches,

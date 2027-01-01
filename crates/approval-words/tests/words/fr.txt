@@ -962,7 +962,8 @@ settings/applies_next
   $module=nats_hub → Prend effet au prochain démarrage de « Centre du bus de messages »
   $module=nats_server → Prend effet au prochain démarrage de « Serveur du bus de messages »
   $module=occipital → Prend effet au prochain démarrage de « Affichage des discussions »
-  $module=other_service → Prend effet au prochain démarrage d’un service sans nom
+  $module=other_service, $service=[unnamed] → Prend effet au prochain démarrage d’un service sans nom
+  $module=other_service, $service=Harbour Studio → Prend effet au prochain démarrage de « Harbour Studio »
   $module=plexus → Prend effet au prochain démarrage de « Connexions aux services »
   $module=prefrontal → Prend effet au prochain démarrage de « Coordination des agents »
   $module=striatum → Prend effet au prochain démarrage de « Routage des modèles d’IA »
@@ -996,7 +997,8 @@ settings/applies_reconnect
   $module=nats_hub → Prend effet à la reconnexion de « Centre du bus de messages »
   $module=nats_server → Prend effet à la reconnexion de « Serveur du bus de messages »
   $module=occipital → Prend effet à la reconnexion de « Affichage des discussions »
-  $module=other_service → Prend effet à la reconnexion d’un service sans nom
+  $module=other_service, $service=[unnamed] → Prend effet à la reconnexion d’un service sans nom
+  $module=other_service, $service=Harbour Studio → Prend effet à la reconnexion de « Harbour Studio »
   $module=plexus → Prend effet à la reconnexion de « Connexions aux services »
   $module=prefrontal → Prend effet à la reconnexion de « Coordination des agents »
   $module=striatum → Prend effet à la reconnexion de « Routage des modèles d’IA »
@@ -1027,7 +1029,8 @@ settings/applies_restart
   $module=nats_hub → Prend effet au redémarrage de « Centre du bus de messages »
   $module=nats_server → Prend effet au redémarrage de « Serveur du bus de messages »
   $module=occipital → Prend effet au redémarrage de « Affichage des discussions »
-  $module=other_service → Prend effet au redémarrage d’un service sans nom
+  $module=other_service, $service=[unnamed] → Prend effet au redémarrage d’un service sans nom
+  $module=other_service, $service=Harbour Studio → Prend effet au redémarrage de « Harbour Studio »
   $module=plexus → Prend effet au redémarrage de « Connexions aux services »
   $module=prefrontal → Prend effet au redémarrage de « Coordination des agents »
   $module=striatum → Prend effet au redémarrage de « Routage des modèles d’IA »
@@ -1133,7 +1136,8 @@ settings/effect_reconnect
   $module=nats_hub → Les connexions ouvertes de « Centre du bus de messages » se ferment, puis se rouvrent.
   $module=nats_server → Les connexions ouvertes de « Serveur du bus de messages » se ferment, puis se rouvrent.
   $module=occipital → Les connexions ouvertes de « Affichage des discussions » se ferment, puis se rouvrent.
-  $module=other_service → Les connexions ouvertes d’un service sans nom se ferment, puis se rouvrent.
+  $module=other_service, $service=[unnamed] → Les connexions ouvertes d’un service sans nom se ferment, puis se rouvrent.
+  $module=other_service, $service=Harbour Studio → Les connexions ouvertes de « Harbour Studio » se ferment, puis se rouvrent.
   $module=plexus → Les connexions ouvertes de « Connexions aux services » se ferment, puis se rouvrent.
   $module=prefrontal → Les connexions ouvertes de « Coordination des agents » se ferment, puis se rouvrent.
   $module=striatum → Les connexions ouvertes de « Routage des modèles d’IA » se ferment, puis se rouvrent.
@@ -1164,7 +1168,8 @@ settings/effect_restart
   $module=nats_hub → Redémarrage de « Centre du bus de messages »
   $module=nats_server → Redémarrage de « Serveur du bus de messages »
   $module=occipital → Redémarrage de « Affichage des discussions »
-  $module=other_service → Redémarrage d’un service sans nom
+  $module=other_service, $service=[unnamed] → Redémarrage d’un service sans nom
+  $module=other_service, $service=Harbour Studio → Redémarrage de « Harbour Studio »
   $module=plexus → Redémarrage de « Connexions aux services »
   $module=prefrontal → Redémarrage de « Coordination des agents »
   $module=striatum → Redémarrage de « Routage des modèles d’IA »
@@ -1195,7 +1200,8 @@ settings/effect_together
   $module=nats_hub → Tous les nouveaux réglages de « Centre du bus de messages » prennent effet en même temps.
   $module=nats_server → Tous les nouveaux réglages de « Serveur du bus de messages » prennent effet en même temps.
   $module=occipital → Tous les nouveaux réglages de « Affichage des discussions » prennent effet en même temps.
-  $module=other_service → Tous les nouveaux réglages d’un service sans nom prennent effet en même temps.
+  $module=other_service, $service=[unnamed] → Tous les nouveaux réglages d’un service sans nom prennent effet en même temps.
+  $module=other_service, $service=Harbour Studio → Tous les nouveaux réglages de « Harbour Studio » prennent effet en même temps.
   $module=plexus → Tous les nouveaux réglages de « Connexions aux services » prennent effet en même temps.
   $module=prefrontal → Tous les nouveaux réglages de « Coordination des agents » prennent effet en même temps.
   $module=striatum → Tous les nouveaux réglages de « Routage des modèles d’IA » prennent effet en même temps.
@@ -1230,7 +1236,8 @@ settings/effect_waits_start
   $module=nats_hub → « Centre du bus de messages » est à l’arrêt, la modification attend donc son démarrage.
   $module=nats_server → « Serveur du bus de messages » est à l’arrêt, la modification attend donc son démarrage.
   $module=occipital → « Affichage des discussions » est à l’arrêt, la modification attend donc son démarrage.
-  $module=other_service → Un service sans nom est à l’arrêt, la modification attend donc son démarrage.
+  $module=other_service, $service=[unnamed] → Un service sans nom est à l’arrêt, la modification attend donc son démarrage.
+  $module=other_service, $service=Harbour Studio → « Harbour Studio » est à l’arrêt, la modification attend donc son démarrage.
   $module=plexus → « Connexions aux services » est à l’arrêt, la modification attend donc son démarrage.
   $module=prefrontal → « Coordination des agents » est à l’arrêt, la modification attend donc son démarrage.
   $module=striatum → « Routage des modèles d’IA » est à l’arrêt, la modification attend donc son démarrage.
@@ -1273,7 +1280,8 @@ settings/policy_file
   $module=nats_hub → Fichier de réglages de « Centre du bus de messages »
   $module=nats_server → Fichier de réglages de « Serveur du bus de messages »
   $module=occipital → Fichier de réglages de « Affichage des discussions »
-  $module=other_service → Fichier de réglages d’un service sans nom
+  $module=other_service, $service=[unnamed] → Fichier de réglages d’un service sans nom
+  $module=other_service, $service=Harbour Studio → Fichier de réglages de « Harbour Studio »
   $module=plexus → Fichier de réglages de « Connexions aux services »
   $module=prefrontal → Fichier de réglages de « Coordination des agents »
   $module=striatum → Fichier de réglages de « Routage des modèles d’IA »
@@ -1310,7 +1318,8 @@ settings/policy_permissions
   $module=nats_hub → Ce dont « Centre du bus de messages » dit avoir besoin
   $module=nats_server → Ce dont « Serveur du bus de messages » dit avoir besoin
   $module=occipital → Ce dont « Affichage des discussions » dit avoir besoin
-  $module=other_service → Ce dont un service sans nom dit avoir besoin
+  $module=other_service, $service=[unnamed] → Ce dont un service sans nom dit avoir besoin
+  $module=other_service, $service=Harbour Studio → Ce dont « Harbour Studio » dit avoir besoin
   $module=plexus → Ce dont « Connexions aux services » dit avoir besoin
   $module=prefrontal → Ce dont « Coordination des agents » dit avoir besoin
   $module=striatum → Ce dont « Routage des modèles d’IA » dit avoir besoin
@@ -1341,7 +1350,8 @@ settings/policy_program
   $module=nats_hub → Programme approuvé pour « Centre du bus de messages »
   $module=nats_server → Programme approuvé pour « Serveur du bus de messages »
   $module=occipital → Programme approuvé pour « Affichage des discussions »
-  $module=other_service → Programme approuvé pour un service sans nom
+  $module=other_service, $service=[unnamed] → Programme approuvé pour un service sans nom
+  $module=other_service, $service=Harbour Studio → Programme approuvé pour « Harbour Studio »
   $module=plexus → Programme approuvé pour « Connexions aux services »
   $module=prefrontal → Programme approuvé pour « Coordination des agents »
   $module=striatum → Programme approuvé pour « Routage des modèles d’IA »
@@ -1381,7 +1391,8 @@ settings/replaces_unreadable
   $home=[unnamed], $module=nats_hub → Les réglages de « Centre du bus de messages » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=[unnamed], $module=nats_server → Les réglages de « Serveur du bus de messages » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=[unnamed], $module=occipital → Les réglages de « Affichage des discussions » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
-  $home=[unnamed], $module=other_service → Les réglages d’un service sans nom sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=other_service, $service=[unnamed] → Les réglages d’un service sans nom sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=[unnamed], $module=other_service, $service=Harbour Studio → Les réglages de « Harbour Studio » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=[unnamed], $module=plexus → Les réglages de « Connexions aux services » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=[unnamed], $module=prefrontal → Les réglages de « Coordination des agents » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=[unnamed], $module=striatum → Les réglages de « Routage des modèles d’IA » sur l’ordinateur sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
@@ -1410,7 +1421,8 @@ settings/replaces_unreadable
   $home=studio, $module=nats_hub → Les réglages de « Centre du bus de messages » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=studio, $module=nats_server → Les réglages de « Serveur du bus de messages » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=studio, $module=occipital → Les réglages de « Affichage des discussions » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
-  $home=studio, $module=other_service → Les réglages d’un service sans nom sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=other_service, $service=[unnamed] → Les réglages d’un service sans nom sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
+  $home=studio, $module=other_service, $service=Harbour Studio → Les réglages de « Harbour Studio » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=studio, $module=plexus → Les réglages de « Connexions aux services » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=studio, $module=prefrontal → Les réglages de « Coordination des agents » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
   $home=studio, $module=striatum → Les réglages de « Routage des modèles d’IA » sur studio sont illisibles. Si vous approuvez, ils seront entièrement remplacés.
@@ -1571,7 +1583,8 @@ settings/module_title
   $module=nats_hub → Centre du bus de messages
   $module=nats_server → Serveur du bus de messages
   $module=occipital → Affichage des discussions
-  $module=other_service → Service sans nom
+  $module=other_service, $service=[unnamed] → Service sans nom
+  $module=other_service, $service=Harbour Studio → Harbour Studio
   $module=plexus → Connexions aux services
   $module=prefrontal → Coordination des agents
   $module=striatum → Routage des modèles d’IA

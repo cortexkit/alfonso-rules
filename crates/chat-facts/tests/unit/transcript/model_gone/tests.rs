@@ -50,6 +50,7 @@ fn an_end_names_the_provider_or_the_model_and_the_computer_that_is_known() {
         ),
     ] {
         let naming = Naming {
+            whose: Whose::Fonso,
             computer,
             models: None,
         };
@@ -84,6 +85,7 @@ fn a_held_name_takes_the_place_of_the_one_made_from_the_id() {
         };
         let names = Names::from([(retired.id().unwrap(), Some(name))]);
         let naming = Naming {
+            whose: Whose::Fonso,
             computer: Some("Studio"),
             models: Some(&names),
         };
@@ -102,6 +104,7 @@ fn a_held_name_takes_the_place_of_the_one_made_from_the_id() {
 #[test]
 fn an_end_without_names_reads_as_before() {
     let naming = Naming {
+        whose: Whose::Fonso,
         computer: Some("Studio"),
         models: None,
     };
@@ -146,6 +149,7 @@ fn a_run_that_ended_for_its_model_says_which() {
     };
     let named = json!({"provider": "anthropic", "model": "claude-opus-5-6"});
     let naming = Naming {
+        whose: Whose::Fonso,
         computer: Some("the other computer"),
         models: None,
     };
@@ -176,6 +180,21 @@ fn a_run_that_ended_for_its_model_says_which() {
         );
         assert_eq!(ending.unwrap().words, words);
     }
+    // No Fonso has a quick session.
+    let ending = run("model_unknown", json!({"class": "permanent"})).ending_named(
+        0,
+        zone,
+        "The other computer",
+        Naming {
+            whose: Whose::Session,
+            ..naming
+        },
+        crate::Language::English,
+    );
+    assert_eq!(
+        ending.unwrap().words,
+        "No answer: this session\u{2019}s model isn\u{2019}t available any more."
+    );
     // Whoever can't say which computer it is leaves it out.
     let ending = run("model_unknown", named)
         .ending(0, zone, crate::Language::English)

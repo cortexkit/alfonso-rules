@@ -268,6 +268,10 @@ pub(crate) fn show(
     no_does: NoDoes,
     home: Option<&str>,
 ) -> SettingsWords {
+    let names = &Names {
+        rows,
+        changes: &settings.changes,
+    };
     let safety = settings.safety_level.map(|level| {
         let (_, new) = safety(level.new);
         let value = match level.old {
@@ -283,7 +287,7 @@ pub(crate) fn show(
         )),
         changes: rows
             .iter()
-            .map(|row| change(lang, row, settings, home))
+            .map(|row| change(lang, row, settings, home, names))
             .collect(),
         exact: rows
             .iter()
@@ -291,19 +295,24 @@ pub(crate) fn show(
             .then(|| w::settings::settings_exact(lang)),
         safety,
         replaces: settings.replaces.as_ref().map(|one| {
-            w::settings::replaces_unreadable(lang, home_name(home, None), module(&one.module_id))
+            w::settings::replaces_unreadable(
+                lang,
+                home_name(home, None),
+                module(&one.module_id),
+                names.of(&one.module_id),
+            )
         }),
         policies: settings
             .policies
             .iter()
-            .map(|value| policy(lang, value))
+            .map(|value| policy(lang, value, names))
             .collect(),
         programs_title: (!settings.starts.is_empty()).then(|| w::settings::settings_programs(lang)),
         starts: settings
             .starts
             .iter()
             .map(|one| StartWords {
-                title: heading(lang, &one.module_id),
+                title: heading(lang, &one.module_id, names),
                 note: if one.changed_since_target {
                     Some(w::settings::starts_changed_target(lang))
                 } else if one.changed_since_active {
@@ -362,8 +371,8 @@ pub(crate) fn show(
             .iter()
             .map(|one| {
                 (
-                    heading(lang, &one.module_id),
-                    module_effect(lang, one, home),
+                    heading(lang, &one.module_id, names),
+                    module_effect(lang, one, home, names),
                 )
             })
             .collect();
@@ -371,7 +380,7 @@ pub(crate) fn show(
             .programs
             .iter()
             .map(|one| RollbackWords {
-                title: heading(lang, &one.module_id),
+                title: heading(lang, &one.module_id, names),
                 approved_then: program_file(lang, &one.approved_then),
                 on_disk_now: program_file(lang, &one.on_disk_now),
             })
@@ -380,7 +389,13 @@ pub(crate) fn show(
     result
 }
 
-fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&str>) -> ChangeWords {
+fn change(
+    lang: Language,
+    row: &ChangeRow,
+    settings: &Settings,
+    home: Option<&str>,
+    names: &Names<'_>,
+) -> ChangeWords {
     let change = settings.changes.get(row.change);
     let known = change.and_then(|one| Known::at(&one.module_id, &one.path));
     let value_words = |value: &[Part]| {
@@ -392,7 +407,7 @@ fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&st
         module: row
             .words
             .is_none()
-            .then(|| heading(lang, change.map_or("", |one| &one.module_id))),
+            .then(|| heading(lang, change.map_or("", |one| &one.module_id), names)),
         title: (row.words.as_ref().zip(known.as_ref()))
             .and_then(|(one, known)| known.title(lang, plain(&one.title)?)),
         from: row.words.as_ref().and_then(|one| value_words(&one.from)),
@@ -404,7 +419,7 @@ fn change(lang: Language, row: &ChangeRow, settings: &Settings, home: Option<&st
             )
         }),
         sources: change.map(|one| (source(lang, &one.old_source), source(lang, &one.new_source))),
-        applies: change.map(|one| applies(lang, one, home)),
+        applies: change.map(|one| applies(lang, one, home, names)),
         loosens: row.loosens.then(|| w::settings::settings_loosens(lang)),
         changed_by: row.changed_by.as_ref().map(|value| changed_by(value, lang)),
     }
@@ -483,7 +498,7 @@ fn common(lang: Language, value: &str) -> Option<Sentence> {
 
 /// When the change counts. One that its module holds back counts only when that happens, and the part about the module on the
 /// same page says the same.
-fn applies(lang: Language, change: &Change, home: Option<&str>) -> Sentence {
+fn applies(lang: Language, change: &Change, home: Option<&str>, names: &Names<'_>) -> Sentence {
     let id = &change.module_id;
     let applies = match change.held_until {
         None | Some(Transition::Live) => &change.applies,
@@ -494,29 +509,38 @@ fn applies(lang: Language, change: &Change, home: Option<&str>) -> Sentence {
     };
     match applies {
         Applies::Live => w::settings::applies_now(lang),
-        Applies::ModuleRestart => w::settings::applies_restart(lang, module(id)),
+        Applies::ModuleRestart => w::settings::applies_restart(lang, module(id), names.of(id)),
         Applies::DaemonRestart => w::settings::applies_core(lang, home_name(home, None)),
-        Applies::NextStart => w::settings::applies_next(lang, module(id)),
-        Applies::RouteRebind => w::settings::applies_reconnect(lang, module(id)),
+        Applies::NextStart => w::settings::applies_next(lang, module(id), names.of(id)),
+        Applies::RouteRebind => w::settings::applies_reconnect(lang, module(id), names.of(id)),
         Applies::NewSessions => w::settings::applies_new_chats(lang),
         Applies::Other(_) => w::settings::applies_unknown(lang),
     }
 }
 
-fn module_effect(lang: Language, effect: &ModuleEffect, home: Option<&str>) -> Vec<Sentence> {
+fn module_effect(
+    lang: Language,
+    effect: &ModuleEffect,
+    home: Option<&str>,
+    names: &Names<'_>,
+) -> Vec<Sentence> {
     let id = &effect.module_id;
     let mut result = vec![match effect.transition {
         Transition::Live => w::settings::applies_now(lang),
-        Transition::ModuleRestart => w::settings::effect_restart(lang, module(id)),
-        Transition::RouteRebind => w::settings::effect_reconnect(lang, module(id)),
-        Transition::NextStart => w::settings::applies_next(lang, module(id)),
+        Transition::ModuleRestart => w::settings::effect_restart(lang, module(id), names.of(id)),
+        Transition::RouteRebind => w::settings::effect_reconnect(lang, module(id), names.of(id)),
+        Transition::NextStart => w::settings::applies_next(lang, module(id), names.of(id)),
         Transition::DaemonRestart => w::settings::effect_core(lang, home_name(home, None)),
     }];
     if effect.all_together {
-        result.push(w::settings::effect_together(lang, module(id)));
+        result.push(w::settings::effect_together(lang, module(id), names.of(id)));
     }
     if effect.waits_for_start {
-        result.push(w::settings::effect_waits_start(lang, module(id)));
+        result.push(w::settings::effect_waits_start(
+            lang,
+            module(id),
+            names.of(id),
+        ));
     }
     if effect.waits_for_daemon {
         result.push(w::settings::effect_waits_core(lang, home_name(home, None)));
@@ -524,12 +548,12 @@ fn module_effect(lang: Language, effect: &ModuleEffect, home: Option<&str>) -> V
     result
 }
 
-fn policy(lang: Language, policy: &Policy) -> PolicyWords {
+fn policy(lang: Language, policy: &Policy, names: &Names<'_>) -> PolicyWords {
     let (title, note, entries, programs) = match policy {
         Policy::Declaration {
             module_id, entries, ..
         } => (
-            w::settings::policy_permissions(lang, module(module_id)),
+            w::settings::policy_permissions(lang, module(module_id), names.of(module_id)),
             entries.is_empty().then(|| w::settings::policy_same(lang)),
             entries.as_slice(),
             None,
@@ -550,7 +574,7 @@ fn policy(lang: Language, policy: &Policy) -> PolicyWords {
             new,
             ..
         } => (
-            w::settings::policy_program(lang, module(module_id)),
+            w::settings::policy_program(lang, module(module_id), names.of(module_id)),
             None,
             &[][..],
             Some((
@@ -559,7 +583,7 @@ fn policy(lang: Language, policy: &Policy) -> PolicyWords {
             )),
         ),
         Policy::LayerFile { module_id, .. } => (
-            w::settings::policy_file(lang, module(module_id)),
+            w::settings::policy_file(lang, module(module_id), names.of(module_id)),
             Some(w::settings::policy_same(lang)),
             &[][..],
             None,
@@ -690,8 +714,31 @@ fn safety(level: SafetyLevel) -> (w::Before, w::After) {
     }
 }
 
-fn heading(lang: Language, id: &str) -> Sentence {
-    w::settings::module_title(lang, module(id))
+fn heading(lang: Language, id: &str, names: &Names<'_>) -> Sentence {
+    w::settings::module_title(lang, module(id), names.of(id))
+}
+
+/// What the services on this card are called that aren't parts of CortexKit. The computer sends such a name only beside the changes, so a service that
+/// stands elsewhere on the card and has no change stays without one.
+struct Names<'a> {
+    rows: &'a [ChangeRow],
+    changes: &'a [Change],
+}
+
+impl Names<'_> {
+    /// The name for a sentence. A part of CortexKit has its words there already, whatever the card calls it.
+    fn of(&self, id: &str) -> Filling {
+        let its = |row: &&ChangeRow| {
+            let change = self.changes.get(row.change);
+            change.is_some_and(|change| change.module_id == id)
+        };
+        let called = || plain(&self.rows.iter().find(its)?.words.as_ref()?.module);
+        match module(id) {
+            w::Module::OtherService => name(called(), Of::Module, Some(id)),
+            _ => None,
+        }
+        .unwrap_or_else(unnamed)
+    }
 }
 
 pub(crate) fn module(id: &str) -> w::Module {

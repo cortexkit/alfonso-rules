@@ -112,6 +112,7 @@ fn a_computer_that_asks_somebody_there_says_so_before_the_yes() {
     let receipt = number!(orders, AwaitReceipt);
     let orders = app.give(Event::Receipt(receipt, Receipt::Stored));
     let orders = app.give(Event::Stored(number!(orders, Store), true));
+    let orders = app.and_the_approval(orders);
     app.give(Event::Approved(number!(orders, Approve), added(0)));
     assert_eq!(app.adding.page().title, Title::Added);
     assert_eq!(app.reads()[3..5], lines, "nobody has said anything else");
@@ -252,6 +253,7 @@ fn after_the_check_nothing_brings_the_question_back() {
     let receipt = number!(orders, AwaitReceipt);
     let orders = app.give(Event::Receipt(receipt, Receipt::Stored));
     let orders = app.give(Event::Stored(number!(orders, Store), true));
+    let orders = app.and_the_approval(orders);
     // The service compares the networks itself, also after an answer that got lost.
     app.give(Event::Approved(
         number!(orders, Approve),
@@ -264,17 +266,47 @@ fn after_the_check_nothing_brings_the_question_back() {
     app.assert_reads("CortexKit refused this. Start again with a new code.");
 }
 
+/// The other computers fetch the signed statements as soon as they hear of the approval. So it's not enough to order both in this sequence: the
+/// answer to the statements comes first, or five seconds without one.
+#[test]
+fn the_approval_waits_until_the_statements_have_arrived() {
+    for answer in [
+        Sent::Arrived,
+        Sent::NoAnswer,
+        Sent::Refused(Refusal::Busy),
+        Sent::Refused(Refusal::Mistake),
+    ] {
+        let mut app = near();
+        let (_, receipt) = app.send();
+        let orders = app.give(Event::Receipt(receipt, Receipt::Stored));
+        let orders = app.give(Event::Stored(number!(orders, Store), true));
+        let [Do::HandOut { number, .. }] = orders[..] else {
+            panic!("{orders:?}")
+        };
+        let orders = app.give(Event::HandedOut(number, answer));
+        assert!(matches!(orders[..], [Do::Approve { .. }]), "{orders:?}");
+    }
+
+    let mut app = near();
+    let (_, receipt) = app.send();
+    let orders = app.give(Event::Receipt(receipt, Receipt::Stored));
+    app.give(Event::Stored(number!(orders, Store), true));
+    assert!(app.wait(4_999).is_empty());
+    assert!(
+        app.give(Event::Online).is_empty(),
+        "nothing else ends the pause"
+    );
+    let orders = app.wait(1);
+    assert!(matches!(orders[..], [Do::Approve { .. }]), "{orders:?}");
+}
+
 #[test]
 fn a_network_that_comes_back_sends_at_once() {
     let mut app = near();
     let (_, orders) = app.approve();
-    app.give(Event::HandedOut(number!(orders, HandOut), Sent::NoAnswer));
+    app.give(Event::HandedOut(number!(orders, HandOut), Sent::Arrived));
     let mut number = number!(orders, Approve);
-    assert!(
-        app.give(Event::Online)
-            .iter()
-            .all(|order| matches!(order, Do::HandOut { .. }))
-    );
+    assert!(app.give(Event::Online).is_empty(), "it's on its way");
     for _ in 0..8 {
         app.give(Event::Approved(number, Approved::NotSent));
         number = number!(app.wait(30_000), Approve);
@@ -304,6 +336,7 @@ fn what_is_stored_says_how_far_it_got() {
     let orders = app.give(Event::Receipt(receipt, Receipt::Stored));
     let approving = kept(&orders);
     let orders = app.give(Event::Stored(number!(orders, Store), true));
+    let orders = app.and_the_approval(orders);
     let orders = app.give(Event::Approved(number!(orders, Approve), added(600_000)));
     let is_added = kept(&orders);
     app.now += 500;
@@ -469,7 +502,7 @@ fn a_restart_after_the_receipt_brings_it_to_its_end() {
     let (stored, _) = app.approve();
     let (mut app, orders) = App::restarted(PHONE, &stored);
     app.assert_reads("Almost done. This phone still has to reach CortexKit.");
-    number!(orders, HandOut);
+    let orders = app.and_the_approval(orders);
     let orders = app.give(Event::Approved(number!(orders, Approve), added(0)));
     app.assert_reads("“Test Mac” is added");
     assert!(orders.contains(&Do::TakeIn { request: request() }));

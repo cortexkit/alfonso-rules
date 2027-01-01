@@ -1,3 +1,14 @@
+dd9c3e2a163fd9a0c1a362d8034d0cdfc672693711b2c36bbea7afc53f3f1ad4  broca-declined-v1-pretag/declined-after-a-full-account.open.head.json
+dd9c3e2a163fd9a0c1a362d8034d0cdfc672693711b2c36bbea7afc53f3f1ad4  broca-declined-v1-pretag/declined-after-a-full-account.reopened.head.json
+b1d5dfe0c4c394c5c1fd04329119c9f99dce948f8e84617901b5e5d3c777a8c3  broca-declined-v1-pretag/declined-after-a-step.open.head.json
+b1d5dfe0c4c394c5c1fd04329119c9f99dce948f8e84617901b5e5d3c777a8c3  broca-declined-v1-pretag/declined-after-a-step.reopened.head.json
+ee6fc2b04d4a4507726fccb67ee0bff0ea60f11e869c97a8b9344fb69979a545  broca-declined-v1-pretag/declined-before-the-first-request.open.head.json
+ee6fc2b04d4a4507726fccb67ee0bff0ea60f11e869c97a8b9344fb69979a545  broca-declined-v1-pretag/declined-before-the-first-request.reopened.head.json
+f461fdc6093c77cfb27449a111163c01389ec1eab83733d00c887c226e3404d9  broca-declined-v1-pretag/ended-at-the-limit-after-a-step.reopened.head.json
+2842a6d0398b20e5e3ad31766b54c8c6b62040c7bceecb48ca5192d05a49eec9  broca-declined-v1-pretag/ended-at-the-limit-before-the-first-request.reopened.head.json
+30d1345111652c993535cba2c5ba35963da9fd93c00d05f93c7d50f40ce5d01f  broca-declined-v1-pretag/ended-at-the-limit-while-waiting.reopened.run_result.json
+5c8ffa852f92c050ffbee7624e1901f1b938971838fff68e90340388cac718aa  broca-declined-v1-pretag/refused-by-a-hook.open.head.json
+5c8ffa852f92c050ffbee7624e1901f1b938971838fff68e90340388cac718aa  broca-declined-v1-pretag/refused-by-a-hook.reopened.head.json
 2eca756a053e81197f3f20512f030827c90cdab0f57d4dcfdd4626a500547c26  broca-model-refused-v1-pretag/model_unknown.run.result.reply.json
 31d89b669eb98f37dce580c1b184a8dbc3dddff6d252d7cbc69f938425af3f76  broca-model-refused-v1-pretag/model_unknown.run.status.reply.json
 2916767f95774b2ef9363ddeb6f98e81299a1425595f84c67478a5880bb3aead  broca-model-refused-v1-pretag/model_unknown.session.head.reply.json

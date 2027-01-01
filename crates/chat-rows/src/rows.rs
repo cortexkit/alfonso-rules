@@ -21,7 +21,7 @@ use std::collections::HashMap;
 
 use crate::transcript::CallFacts;
 
-use self::fold::{How, Now, Part, Shown, Summary, shown_with};
+use self::fold::{How, Live, Now, Part, Shown, Summary, shown_with};
 use self::items::{Entry, Item, Sending};
 use crate::chat_levels::View;
 
@@ -115,10 +115,11 @@ pub fn rows_with(
     items: &[Item],
     view: &View,
     chosen: &HashMap<String, bool>,
-    live: bool,
+    live: impl Into<Live>,
     facts: &dyn CallFacts,
     language: Language,
 ) -> Vec<Row> {
+    let live = live.into();
     let mut rows = Vec::new();
     let mut push = |key: String, above: Room, what: What, stretch: Option<String>| {
         rows.push(Row {
@@ -190,7 +191,7 @@ pub fn rows_with(
             Shown::Now(now) => push("now".to_string(), Room::Apart, What::Now(now), None),
         }
     }
-    let end = under_the_last_row(live, any, view);
+    let end = under_the_last_row(live == Live::Works, any, view);
     push("end".to_string(), end, What::End, None);
     group_standing(&mut rows);
     close_up_prompts(&mut rows);

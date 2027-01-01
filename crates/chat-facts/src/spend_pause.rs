@@ -24,6 +24,18 @@ pub fn declined_on_the_way(language: Language) -> String {
     text(&facts::spend_run_declined(language))
 }
 
+/// The line of a message or a reply that the Spending Tracker ended, because it was sent to end there instead of waiting. `None` for a reason
+/// this app doesn't know: then nothing is claimed about a limit. A no of the person has lines of its own.
+pub(crate) fn ended(reason: Option<&str>, nothing_ran: bool, language: Language) -> Option<String> {
+    Some(text(&match (stop(reason), nothing_ran) {
+        (Stop::Limit, true) => facts::spend_send_limit(language),
+        (Stop::Limit, false) => facts::spend_run_limit(language),
+        (Stop::TotalsUnseen, true) => facts::spend_send_offline(language),
+        (Stop::TotalsUnseen, false) => facts::spend_run_offline(language),
+        (Stop::Declined | Stop::Unknown, _) => return None,
+    }))
+}
+
 /// A message lost its previous spending check before it could be sent.
 pub fn different_cost(language: Language) -> String {
     text(&facts::spend_send_changed(language))

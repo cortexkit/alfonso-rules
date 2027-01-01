@@ -104,7 +104,7 @@ fn play(on: On, run: &[Value]) -> (App, Vec<Do>) {
     let orders = app.give(Event::Receipt(receipt, Receipt::Stored));
     let orders = app.give(Event::Stored(number!(orders, Store), true));
     let answer = sent(&step(run, "the device leaves its statement")["reply"]);
-    app.give(Event::HandedOut(number!(orders, HandOut), answer));
+    let orders = app.give(Event::HandedOut(number!(orders, HandOut), answer));
     (app, orders)
 }
 

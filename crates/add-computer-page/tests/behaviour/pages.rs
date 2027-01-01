@@ -136,6 +136,17 @@ fn pages(language: Language) -> String {
     app.exchange();
     show("looking", &app);
 
+    for refusal in [Refusal::Elsewhere, Refusal::Here, Refusal::KeyRetired] {
+        let name = format!("refused before there is a name: {refusal:?}");
+        let mut app = App::new(PHONE);
+        let orders = app.give(Event::Scanned(crate::app::SCANNED.into()));
+        app.give(Event::Found(
+            number!(orders, LookUp),
+            add_computer_page::Found::Refused(refusal),
+        ));
+        show(&name, &app);
+    }
+
     let near = || Some(Network::Same);
     let far = || Some(frankfurt());
     let new = Member::New;

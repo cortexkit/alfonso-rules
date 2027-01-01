@@ -963,7 +963,8 @@ settings/applies_next
   $module=nats_hub → Se aplica la próxima vez que se inicie «Centro del bus de mensajes»
   $module=nats_server → Se aplica la próxima vez que se inicie «Servidor del bus de mensajes»
   $module=occipital → Se aplica la próxima vez que se inicie «Vistas de chats»
-  $module=other_service → Se aplica la próxima vez que se inicie el servicio sin nombre
+  $module=other_service, $service=[unnamed] → Se aplica la próxima vez que se inicie el servicio sin nombre
+  $module=other_service, $service=Harbour Studio → Se aplica la próxima vez que se inicie «Harbour Studio»
   $module=plexus → Se aplica la próxima vez que se inicie «Conexiones con servicios»
   $module=prefrontal → Se aplica la próxima vez que se inicie «Coordinación de agentes»
   $module=striatum → Se aplica la próxima vez que se inicie «Enrutamiento de modelos de IA»
@@ -997,7 +998,8 @@ settings/applies_reconnect
   $module=nats_hub → Se aplica cuando «Centro del bus de mensajes» vuelva a conectarse
   $module=nats_server → Se aplica cuando «Servidor del bus de mensajes» vuelva a conectarse
   $module=occipital → Se aplica cuando «Vistas de chats» vuelva a conectarse
-  $module=other_service → Se aplica cuando el servicio sin nombre vuelva a conectarse
+  $module=other_service, $service=[unnamed] → Se aplica cuando el servicio sin nombre vuelva a conectarse
+  $module=other_service, $service=Harbour Studio → Se aplica cuando «Harbour Studio» vuelva a conectarse
   $module=plexus → Se aplica cuando «Conexiones con servicios» vuelva a conectarse
   $module=prefrontal → Se aplica cuando «Coordinación de agentes» vuelva a conectarse
   $module=striatum → Se aplica cuando «Enrutamiento de modelos de IA» vuelva a conectarse
@@ -1028,7 +1030,8 @@ settings/applies_restart
   $module=nats_hub → Se aplica cuando «Centro del bus de mensajes» se reinicie
   $module=nats_server → Se aplica cuando «Servidor del bus de mensajes» se reinicie
   $module=occipital → Se aplica cuando «Vistas de chats» se reinicie
-  $module=other_service → Se aplica cuando el servicio sin nombre se reinicie
+  $module=other_service, $service=[unnamed] → Se aplica cuando el servicio sin nombre se reinicie
+  $module=other_service, $service=Harbour Studio → Se aplica cuando «Harbour Studio» se reinicie
   $module=plexus → Se aplica cuando «Conexiones con servicios» se reinicie
   $module=prefrontal → Se aplica cuando «Coordinación de agentes» se reinicie
   $module=striatum → Se aplica cuando «Enrutamiento de modelos de IA» se reinicie
@@ -1134,7 +1137,8 @@ settings/effect_reconnect
   $module=nats_hub → Las conexiones abiertas de «Centro del bus de mensajes» se cierran y se vuelven a abrir.
   $module=nats_server → Las conexiones abiertas de «Servidor del bus de mensajes» se cierran y se vuelven a abrir.
   $module=occipital → Las conexiones abiertas de «Vistas de chats» se cierran y se vuelven a abrir.
-  $module=other_service → Las conexiones abiertas del servicio sin nombre se cierran y se vuelven a abrir.
+  $module=other_service, $service=[unnamed] → Las conexiones abiertas del servicio sin nombre se cierran y se vuelven a abrir.
+  $module=other_service, $service=Harbour Studio → Las conexiones abiertas de «Harbour Studio» se cierran y se vuelven a abrir.
   $module=plexus → Las conexiones abiertas de «Conexiones con servicios» se cierran y se vuelven a abrir.
   $module=prefrontal → Las conexiones abiertas de «Coordinación de agentes» se cierran y se vuelven a abrir.
   $module=striatum → Las conexiones abiertas de «Enrutamiento de modelos de IA» se cierran y se vuelven a abrir.
@@ -1165,7 +1169,8 @@ settings/effect_restart
   $module=nats_hub → Se reinicia «Centro del bus de mensajes»
   $module=nats_server → Se reinicia «Servidor del bus de mensajes»
   $module=occipital → Se reinicia «Vistas de chats»
-  $module=other_service → Se reinicia el servicio sin nombre
+  $module=other_service, $service=[unnamed] → Se reinicia el servicio sin nombre
+  $module=other_service, $service=Harbour Studio → Se reinicia «Harbour Studio»
   $module=plexus → Se reinicia «Conexiones con servicios»
   $module=prefrontal → Se reinicia «Coordinación de agentes»
   $module=striatum → Se reinicia «Enrutamiento de modelos de IA»
@@ -1196,7 +1201,8 @@ settings/effect_together
   $module=nats_hub → Todos los ajustes nuevos de «Centro del bus de mensajes» se aplican a la vez.
   $module=nats_server → Todos los ajustes nuevos de «Servidor del bus de mensajes» se aplican a la vez.
   $module=occipital → Todos los ajustes nuevos de «Vistas de chats» se aplican a la vez.
-  $module=other_service → Todos los ajustes nuevos del servicio sin nombre se aplican a la vez.
+  $module=other_service, $service=[unnamed] → Todos los ajustes nuevos del servicio sin nombre se aplican a la vez.
+  $module=other_service, $service=Harbour Studio → Todos los ajustes nuevos de «Harbour Studio» se aplican a la vez.
   $module=plexus → Todos los ajustes nuevos de «Conexiones con servicios» se aplican a la vez.
   $module=prefrontal → Todos los ajustes nuevos de «Coordinación de agentes» se aplican a la vez.
   $module=striatum → Todos los ajustes nuevos de «Enrutamiento de modelos de IA» se aplican a la vez.
@@ -1231,7 +1237,8 @@ settings/effect_waits_start
   $module=nats_hub → «Centro del bus de mensajes» no está en marcha, así que esto no se aplica hasta que se inicie.
   $module=nats_server → «Servidor del bus de mensajes» no está en marcha, así que esto no se aplica hasta que se inicie.
   $module=occipital → «Vistas de chats» no está en marcha, así que esto no se aplica hasta que se inicie.
-  $module=other_service → El servicio sin nombre no está en marcha, así que esto no se aplica hasta que se inicie.
+  $module=other_service, $service=[unnamed] → El servicio sin nombre no está en marcha, así que esto no se aplica hasta que se inicie.
+  $module=other_service, $service=Harbour Studio → «Harbour Studio» no está en marcha, así que esto no se aplica hasta que se inicie.
   $module=plexus → «Conexiones con servicios» no está en marcha, así que esto no se aplica hasta que se inicie.
   $module=prefrontal → «Coordinación de agentes» no está en marcha, así que esto no se aplica hasta que se inicie.
   $module=striatum → «Enrutamiento de modelos de IA» no está en marcha, así que esto no se aplica hasta que se inicie.
@@ -1274,7 +1281,8 @@ settings/policy_file
   $module=nats_hub → El archivo de ajustes de «Centro del bus de mensajes»
   $module=nats_server → El archivo de ajustes de «Servidor del bus de mensajes»
   $module=occipital → El archivo de ajustes de «Vistas de chats»
-  $module=other_service → El archivo de ajustes del servicio sin nombre
+  $module=other_service, $service=[unnamed] → El archivo de ajustes del servicio sin nombre
+  $module=other_service, $service=Harbour Studio → El archivo de ajustes de «Harbour Studio»
   $module=plexus → El archivo de ajustes de «Conexiones con servicios»
   $module=prefrontal → El archivo de ajustes de «Coordinación de agentes»
   $module=striatum → El archivo de ajustes de «Enrutamiento de modelos de IA»
@@ -1311,7 +1319,8 @@ settings/policy_permissions
   $module=nats_hub → Lo que «Centro del bus de mensajes» dice que necesita
   $module=nats_server → Lo que «Servidor del bus de mensajes» dice que necesita
   $module=occipital → Lo que «Vistas de chats» dice que necesita
-  $module=other_service → Lo que el servicio sin nombre dice que necesita
+  $module=other_service, $service=[unnamed] → Lo que el servicio sin nombre dice que necesita
+  $module=other_service, $service=Harbour Studio → Lo que «Harbour Studio» dice que necesita
   $module=plexus → Lo que «Conexiones con servicios» dice que necesita
   $module=prefrontal → Lo que «Coordinación de agentes» dice que necesita
   $module=striatum → Lo que «Enrutamiento de modelos de IA» dice que necesita
@@ -1342,7 +1351,8 @@ settings/policy_program
   $module=nats_hub → El programa aprobado de «Centro del bus de mensajes»
   $module=nats_server → El programa aprobado de «Servidor del bus de mensajes»
   $module=occipital → El programa aprobado de «Vistas de chats»
-  $module=other_service → El programa aprobado del servicio sin nombre
+  $module=other_service, $service=[unnamed] → El programa aprobado del servicio sin nombre
+  $module=other_service, $service=Harbour Studio → El programa aprobado de «Harbour Studio»
   $module=plexus → El programa aprobado de «Conexiones con servicios»
   $module=prefrontal → El programa aprobado de «Coordinación de agentes»
   $module=striatum → El programa aprobado de «Enrutamiento de modelos de IA»
@@ -1382,7 +1392,8 @@ settings/replaces_unreadable
   $home=[unnamed], $module=nats_hub → No se pueden leer los ajustes de «Centro del bus de mensajes» en el equipo. Si apruebas, se reemplazan por completo.
   $home=[unnamed], $module=nats_server → No se pueden leer los ajustes de «Servidor del bus de mensajes» en el equipo. Si apruebas, se reemplazan por completo.
   $home=[unnamed], $module=occipital → No se pueden leer los ajustes de «Vistas de chats» en el equipo. Si apruebas, se reemplazan por completo.
-  $home=[unnamed], $module=other_service → No se pueden leer los ajustes del servicio sin nombre en el equipo. Si apruebas, se reemplazan por completo.
+  $home=[unnamed], $module=other_service, $service=[unnamed] → No se pueden leer los ajustes del servicio sin nombre en el equipo. Si apruebas, se reemplazan por completo.
+  $home=[unnamed], $module=other_service, $service=Harbour Studio → No se pueden leer los ajustes de «Harbour Studio» en el equipo. Si apruebas, se reemplazan por completo.
   $home=[unnamed], $module=plexus → No se pueden leer los ajustes de «Conexiones con servicios» en el equipo. Si apruebas, se reemplazan por completo.
   $home=[unnamed], $module=prefrontal → No se pueden leer los ajustes de «Coordinación de agentes» en el equipo. Si apruebas, se reemplazan por completo.
   $home=[unnamed], $module=striatum → No se pueden leer los ajustes de «Enrutamiento de modelos de IA» en el equipo. Si apruebas, se reemplazan por completo.
@@ -1411,7 +1422,8 @@ settings/replaces_unreadable
   $home=studio, $module=nats_hub → No se pueden leer los ajustes de «Centro del bus de mensajes» en studio. Si apruebas, se reemplazan por completo.
   $home=studio, $module=nats_server → No se pueden leer los ajustes de «Servidor del bus de mensajes» en studio. Si apruebas, se reemplazan por completo.
   $home=studio, $module=occipital → No se pueden leer los ajustes de «Vistas de chats» en studio. Si apruebas, se reemplazan por completo.
-  $home=studio, $module=other_service → No se pueden leer los ajustes del servicio sin nombre en studio. Si apruebas, se reemplazan por completo.
+  $home=studio, $module=other_service, $service=[unnamed] → No se pueden leer los ajustes del servicio sin nombre en studio. Si apruebas, se reemplazan por completo.
+  $home=studio, $module=other_service, $service=Harbour Studio → No se pueden leer los ajustes de «Harbour Studio» en studio. Si apruebas, se reemplazan por completo.
   $home=studio, $module=plexus → No se pueden leer los ajustes de «Conexiones con servicios» en studio. Si apruebas, se reemplazan por completo.
   $home=studio, $module=prefrontal → No se pueden leer los ajustes de «Coordinación de agentes» en studio. Si apruebas, se reemplazan por completo.
   $home=studio, $module=striatum → No se pueden leer los ajustes de «Enrutamiento de modelos de IA» en studio. Si apruebas, se reemplazan por completo.
@@ -1572,7 +1584,8 @@ settings/module_title
   $module=nats_hub → Centro del bus de mensajes
   $module=nats_server → Servidor del bus de mensajes
   $module=occipital → Vistas de chats
-  $module=other_service → Servicio sin nombre
+  $module=other_service, $service=[unnamed] → Servicio sin nombre
+  $module=other_service, $service=Harbour Studio → Harbour Studio
   $module=plexus → Conexiones con servicios
   $module=prefrontal → Coordinación de agentes
   $module=striatum → Enrutamiento de modelos de IA

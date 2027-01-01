@@ -1786,9 +1786,9 @@ Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişt
 Written: Yardımcı ajan şunu yazdı: “Tidy the settings”
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 
 === phone-approval/config-plan-filed-v1/own-file-with-decline-does.json/answers/1/answer/reply/result/elicitation ===
 === phone-approval/config-plan-filed-v1/own-file-with-decline-does.json/answers/3/answer/reply/result/elicitation ===
@@ -1812,9 +1812,9 @@ Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişt
 Written: Yardımcı ajan şunu yazdı: “Tidy the settings”
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 
 === phone-approval/config-plan-filed-v1/own-file-with-decline-does.json/app_without_config_plan_files/reply/result ===
 === phone-approval/config-plan-filed-v1/own-file-with-decline-does.json/operator_reads/0/reply/result/records/0 ===
@@ -1845,9 +1845,9 @@ Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişt
 Written: Yardımcı ajan şunu yazdı: “Tidy the settings”
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 Yes: Parmak iziyle onayla
 
 === phone-approval/config-plan-filed-v1/own-file.json/answers/0/answer/reply/result/elicitation ===
@@ -1873,9 +1873,9 @@ Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişt
 Written: Yardımcı ajan şunu yazdı: “Tidy the settings”
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 
 === phone-approval/config-plan-filed-v1/own-file.json/answers/1/answer/reply/result/elicitation ===
 === phone-approval/config-plan-filed-v1/own-file.json/answers/3/answer/reply/result/elicitation ===
@@ -1899,9 +1899,9 @@ Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişt
 Written: Yardımcı ajan şunu yazdı: “Tidy the settings”
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 
 === phone-approval/config-plan-filed-v1/own-file.json/app_without_config_plan_files/reply/result ===
 === phone-approval/config-plan-filed-v1/own-file.json/operator_reads/0/reply/result/records/0 ===
@@ -1932,9 +1932,9 @@ Changed: Ayar, bir Fonsonun yardımcı ajanının komutu çalışırken değişt
 Written: Yardımcı ajan şunu yazdı: “Tidy the settings”
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 Yes: Parmak iziyle onayla
 
 === phone-approval/config-plan-filed-v1/program-before-write.json/answers/0/answer/reply/result/elicitation ===
@@ -1957,9 +1957,9 @@ New source: Sizin ayarınız
 Applies: Hemen geçerli olur
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 
 === phone-approval/config-plan-filed-v1/program-before-write.json/answers/1/answer/reply/result/elicitation ===
 === phone-approval/config-plan-filed-v1/program-before-write.json/answers/3/answer/reply/result/elicitation ===
@@ -1980,9 +1980,9 @@ New source: Sizin ayarınız
 Applies: Hemen geçerli olur
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 
 === phone-approval/config-plan-filed-v1/program-before-write.json/app_without_config_plan_files/reply/result ===
 === phone-approval/config-plan-filed-v1/program-before-write.json/operator_reads/0/reply/result/records/0 ===
@@ -2010,9 +2010,9 @@ New source: Sizin ayarınız
 Applies: Hemen geçerli olur
 Details: Değerlerin tam hâli
 Effects: Ne zaman geçerli olur
-Module: Adsız hizmet
+Module: a
 Effect: Hemen geçerli olur
-Effect: Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+Effect: “a” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
 Yes: Parmak iziyle onayla
 
 === phone-approval/config-plan-filed-v1/project-file-with-decline-does.json/answers/0/answer/reply/result/elicitation ===

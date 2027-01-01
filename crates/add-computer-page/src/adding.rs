@@ -414,7 +414,9 @@ impl Adding {
                 // While an attempt is under way, the end of the request decides nothing yet.
                 let is_out = [approve, hand_out].into_iter().flatten().any(Again::is_out);
                 let ends = (!unsure && !is_out).then_some(asked.ends);
-                [again(approve), again(hand_out), ends, Some(*gives_up)]
+                let goes_first = hand_out.as_ref().and_then(Again::goes_first_until);
+                let approve = again(approve).map(|at| at.max(goes_first.unwrap_or(0)));
+                [approve, again(hand_out), ends, Some(*gives_up)]
                     .into_iter()
                     .flatten()
                     .min()
@@ -479,13 +481,6 @@ impl Adding {
     }
 
     fn fail(&mut self, (why, until): (Failure, Option<Millis>), name: Option<TheirName>) {
-        // Without a name the sentences about this computer would have a hole.
-        let why = match why {
-            Failure::Elsewhere | Failure::Here | Failure::KeyRetired if name.is_none() => {
-                Failure::Refused
-            }
-            why => why,
-        };
         self.go(Stage::Failed { why, until, name });
     }
 
@@ -798,12 +793,16 @@ impl Adding {
             return self.give_up(out, &asked, (Failure::TooLong, None));
         }
         let request = asked.ask.request.clone();
-        // The signed statements go before the approval: each of the person's other computers counts the ten minutes from the moment when it hears
-        // of the new one.
+        // The signed statements arrive before the approval: the person's other computers fetch them as soon as the service tells them about the
+        // approval, and each counts the ten minutes from the moment when it hears of the new one. Two orders of one turn can overtake each other
+        // on the way, so the approval waits for the first answer, but never for long.
+        let mut waits_until = None;
         for (again, is_approval) in [(&mut *hand_out, false), (&mut *approve, true)] {
             let decides = is_approval || asked.ask.only_connects;
+            let waits = waits_until.is_some_and(|until| !woke || now < until);
             if let Some(again) = again
                 && again.is_due(now, woke)
+                && !waits
             {
                 if decides && was_out {
                     (*unsure, *slow) = (true, true);
@@ -817,6 +816,7 @@ impl Adding {
                     Do::HandOut { number, request }
                 });
             }
+            waits_until = again.as_ref().and_then(Again::goes_first_until);
         }
     }
 

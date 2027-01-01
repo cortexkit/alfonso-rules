@@ -1497,6 +1497,14 @@ fonso_chat_refuses_messages_more (sentence)
     waiting 5: All 5 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change f1’s setup.
     waiting 1000000: All 1000000 waiting messages are kept. They’re tried again when the program that runs the chat restarts, or when you change f1’s setup.
 
+fonso_chat_takes_no_changes (title)
+    all: New instructions and tools don’t reach f1 any more.
+    fonso without a name: New instructions and tools don’t reach f2 any more.
+
+fonso_chat_takes_no_changes_more (sentence)
+    all: CortexKit changed something that is fixed when a chat begins. f1 still works as before. To bring it up to date, move it to another program: that begins a new chat and keeps its history.
+    fonso without a name: CortexKit changed something that is fixed when a chat begins. f2 still works as before. To bring it up to date, move it to another program: that begins a new chat and keeps its history.
+
 fonso_files_kept (title)
     all: f1’s own files are still on this computer.
     on studio: f1’s own files are still on studio.

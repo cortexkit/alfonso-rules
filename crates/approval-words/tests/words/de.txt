@@ -951,7 +951,8 @@ settings/applies_next
   $module=nats_hub → Gilt ab dem nächsten Start von „Nachrichtenbus-Zentrale“
   $module=nats_server → Gilt ab dem nächsten Start von „Nachrichtenbus-Server“
   $module=occipital → Gilt ab dem nächsten Start von „Chatansichten“
-  $module=other_service → Gilt ab dem nächsten Start eines unbenannten Dienstes
+  $module=other_service, $service=[unnamed] → Gilt ab dem nächsten Start eines unbenannten Dienstes
+  $module=other_service, $service=Harbour Studio → Gilt ab dem nächsten Start von „Harbour Studio“
   $module=plexus → Gilt ab dem nächsten Start von „Dienstverbindungen“
   $module=prefrontal → Gilt ab dem nächsten Start von „Agentenkoordination“
   $module=striatum → Gilt ab dem nächsten Start von „KI-Modell-Routing“
@@ -985,7 +986,8 @@ settings/applies_reconnect
   $module=nats_hub → Gilt, sobald sich „Nachrichtenbus-Zentrale“ neu verbindet
   $module=nats_server → Gilt, sobald sich „Nachrichtenbus-Server“ neu verbindet
   $module=occipital → Gilt, sobald sich „Chatansichten“ neu verbindet
-  $module=other_service → Gilt, sobald sich ein unbenannter Dienst neu verbindet
+  $module=other_service, $service=[unnamed] → Gilt, sobald sich ein unbenannter Dienst neu verbindet
+  $module=other_service, $service=Harbour Studio → Gilt, sobald sich „Harbour Studio“ neu verbindet
   $module=plexus → Gilt, sobald sich „Dienstverbindungen“ neu verbindet
   $module=prefrontal → Gilt, sobald sich „Agentenkoordination“ neu verbindet
   $module=striatum → Gilt, sobald sich „KI-Modell-Routing“ neu verbindet
@@ -1016,7 +1018,8 @@ settings/applies_restart
   $module=nats_hub → Gilt, sobald „Nachrichtenbus-Zentrale“ neu startet
   $module=nats_server → Gilt, sobald „Nachrichtenbus-Server“ neu startet
   $module=occipital → Gilt, sobald „Chatansichten“ neu startet
-  $module=other_service → Gilt, sobald ein unbenannter Dienst neu startet
+  $module=other_service, $service=[unnamed] → Gilt, sobald ein unbenannter Dienst neu startet
+  $module=other_service, $service=Harbour Studio → Gilt, sobald „Harbour Studio“ neu startet
   $module=plexus → Gilt, sobald „Dienstverbindungen“ neu startet
   $module=prefrontal → Gilt, sobald „Agentenkoordination“ neu startet
   $module=striatum → Gilt, sobald „KI-Modell-Routing“ neu startet
@@ -1122,7 +1125,8 @@ settings/effect_reconnect
   $module=nats_hub → Die offenen Verbindungen von „Nachrichtenbus-Zentrale“ werden getrennt und neu aufgebaut.
   $module=nats_server → Die offenen Verbindungen von „Nachrichtenbus-Server“ werden getrennt und neu aufgebaut.
   $module=occipital → Die offenen Verbindungen von „Chatansichten“ werden getrennt und neu aufgebaut.
-  $module=other_service → Die offenen Verbindungen eines unbenannten Dienstes werden getrennt und neu aufgebaut.
+  $module=other_service, $service=[unnamed] → Die offenen Verbindungen eines unbenannten Dienstes werden getrennt und neu aufgebaut.
+  $module=other_service, $service=Harbour Studio → Die offenen Verbindungen von „Harbour Studio“ werden getrennt und neu aufgebaut.
   $module=plexus → Die offenen Verbindungen von „Dienstverbindungen“ werden getrennt und neu aufgebaut.
   $module=prefrontal → Die offenen Verbindungen von „Agentenkoordination“ werden getrennt und neu aufgebaut.
   $module=striatum → Die offenen Verbindungen von „KI-Modell-Routing“ werden getrennt und neu aufgebaut.
@@ -1153,7 +1157,8 @@ settings/effect_restart
   $module=nats_hub → Startet „Nachrichtenbus-Zentrale“ neu
   $module=nats_server → Startet „Nachrichtenbus-Server“ neu
   $module=occipital → Startet „Chatansichten“ neu
-  $module=other_service → Startet einen unbenannten Dienst neu
+  $module=other_service, $service=[unnamed] → Startet einen unbenannten Dienst neu
+  $module=other_service, $service=Harbour Studio → Startet „Harbour Studio“ neu
   $module=plexus → Startet „Dienstverbindungen“ neu
   $module=prefrontal → Startet „Agentenkoordination“ neu
   $module=striatum → Startet „KI-Modell-Routing“ neu
@@ -1184,7 +1189,8 @@ settings/effect_together
   $module=nats_hub → Alle neuen Einstellungen von „Nachrichtenbus-Zentrale“ werden zusammen wirksam.
   $module=nats_server → Alle neuen Einstellungen von „Nachrichtenbus-Server“ werden zusammen wirksam.
   $module=occipital → Alle neuen Einstellungen von „Chatansichten“ werden zusammen wirksam.
-  $module=other_service → Alle neuen Einstellungen eines unbenannten Dienstes werden zusammen wirksam.
+  $module=other_service, $service=[unnamed] → Alle neuen Einstellungen eines unbenannten Dienstes werden zusammen wirksam.
+  $module=other_service, $service=Harbour Studio → Alle neuen Einstellungen von „Harbour Studio“ werden zusammen wirksam.
   $module=plexus → Alle neuen Einstellungen von „Dienstverbindungen“ werden zusammen wirksam.
   $module=prefrontal → Alle neuen Einstellungen von „Agentenkoordination“ werden zusammen wirksam.
   $module=striatum → Alle neuen Einstellungen von „KI-Modell-Routing“ werden zusammen wirksam.
@@ -1219,7 +1225,8 @@ settings/effect_waits_start
   $module=nats_hub → „Nachrichtenbus-Zentrale“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
   $module=nats_server → „Nachrichtenbus-Server“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
   $module=occipital → „Chatansichten“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
-  $module=other_service → Ein unbenannter Dienst läuft nicht, deshalb gilt das erst ab dem nächsten Start.
+  $module=other_service, $service=[unnamed] → Ein unbenannter Dienst läuft nicht, deshalb gilt das erst ab dem nächsten Start.
+  $module=other_service, $service=Harbour Studio → „Harbour Studio“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
   $module=plexus → „Dienstverbindungen“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
   $module=prefrontal → „Agentenkoordination“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
   $module=striatum → „KI-Modell-Routing“ läuft nicht, deshalb gilt das erst ab dem nächsten Start.
@@ -1262,7 +1269,8 @@ settings/policy_file
   $module=nats_hub → Die Einstellungsdatei von „Nachrichtenbus-Zentrale“
   $module=nats_server → Die Einstellungsdatei von „Nachrichtenbus-Server“
   $module=occipital → Die Einstellungsdatei von „Chatansichten“
-  $module=other_service → Die Einstellungsdatei eines unbenannten Dienstes
+  $module=other_service, $service=[unnamed] → Die Einstellungsdatei eines unbenannten Dienstes
+  $module=other_service, $service=Harbour Studio → Die Einstellungsdatei von „Harbour Studio“
   $module=plexus → Die Einstellungsdatei von „Dienstverbindungen“
   $module=prefrontal → Die Einstellungsdatei von „Agentenkoordination“
   $module=striatum → Die Einstellungsdatei von „KI-Modell-Routing“
@@ -1299,7 +1307,8 @@ settings/policy_permissions
   $module=nats_hub → Was „Nachrichtenbus-Zentrale“ nach eigenen Angaben braucht
   $module=nats_server → Was „Nachrichtenbus-Server“ nach eigenen Angaben braucht
   $module=occipital → Was „Chatansichten“ nach eigenen Angaben braucht
-  $module=other_service → Was ein unbenannter Dienst nach eigenen Angaben braucht
+  $module=other_service, $service=[unnamed] → Was ein unbenannter Dienst nach eigenen Angaben braucht
+  $module=other_service, $service=Harbour Studio → Was „Harbour Studio“ nach eigenen Angaben braucht
   $module=plexus → Was „Dienstverbindungen“ nach eigenen Angaben braucht
   $module=prefrontal → Was „Agentenkoordination“ nach eigenen Angaben braucht
   $module=striatum → Was „KI-Modell-Routing“ nach eigenen Angaben braucht
@@ -1330,7 +1339,8 @@ settings/policy_program
   $module=nats_hub → Das genehmigte Programm von „Nachrichtenbus-Zentrale“
   $module=nats_server → Das genehmigte Programm von „Nachrichtenbus-Server“
   $module=occipital → Das genehmigte Programm von „Chatansichten“
-  $module=other_service → Das genehmigte Programm eines unbenannten Dienstes
+  $module=other_service, $service=[unnamed] → Das genehmigte Programm eines unbenannten Dienstes
+  $module=other_service, $service=Harbour Studio → Das genehmigte Programm von „Harbour Studio“
   $module=plexus → Das genehmigte Programm von „Dienstverbindungen“
   $module=prefrontal → Das genehmigte Programm von „Agentenkoordination“
   $module=striatum → Das genehmigte Programm von „KI-Modell-Routing“
@@ -1370,7 +1380,8 @@ settings/replaces_unreadable
   $home=[unnamed], $module=nats_hub → Die Einstellungen von „Nachrichtenbus-Zentrale“ auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=[unnamed], $module=nats_server → Die Einstellungen von „Nachrichtenbus-Server“ auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=[unnamed], $module=occipital → Die Einstellungen von „Chatansichten“ auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
-  $home=[unnamed], $module=other_service → Die Einstellungen eines unbenannten Dienstes auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
+  $home=[unnamed], $module=other_service, $service=[unnamed] → Die Einstellungen eines unbenannten Dienstes auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
+  $home=[unnamed], $module=other_service, $service=Harbour Studio → Die Einstellungen von „Harbour Studio“ auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=[unnamed], $module=plexus → Die Einstellungen von „Dienstverbindungen“ auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=[unnamed], $module=prefrontal → Die Einstellungen von „Agentenkoordination“ auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=[unnamed], $module=striatum → Die Einstellungen von „KI-Modell-Routing“ auf dem Computer können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
@@ -1399,7 +1410,8 @@ settings/replaces_unreadable
   $home=studio, $module=nats_hub → Die Einstellungen von „Nachrichtenbus-Zentrale“ auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=studio, $module=nats_server → Die Einstellungen von „Nachrichtenbus-Server“ auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=studio, $module=occipital → Die Einstellungen von „Chatansichten“ auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
-  $home=studio, $module=other_service → Die Einstellungen eines unbenannten Dienstes auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
+  $home=studio, $module=other_service, $service=[unnamed] → Die Einstellungen eines unbenannten Dienstes auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
+  $home=studio, $module=other_service, $service=Harbour Studio → Die Einstellungen von „Harbour Studio“ auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=studio, $module=plexus → Die Einstellungen von „Dienstverbindungen“ auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=studio, $module=prefrontal → Die Einstellungen von „Agentenkoordination“ auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
   $home=studio, $module=striatum → Die Einstellungen von „KI-Modell-Routing“ auf studio können nicht gelesen werden. Wenn du genehmigst, werden sie vollständig ersetzt.
@@ -1560,7 +1572,8 @@ settings/module_title
   $module=nats_hub → Nachrichtenbus-Zentrale
   $module=nats_server → Nachrichtenbus-Server
   $module=occipital → Chatansichten
-  $module=other_service → Unbenannter Dienst
+  $module=other_service, $service=[unnamed] → Unbenannter Dienst
+  $module=other_service, $service=Harbour Studio → Harbour Studio
   $module=plexus → Dienstverbindungen
   $module=prefrontal → Agentenkoordination
   $module=striatum → KI-Modell-Routing

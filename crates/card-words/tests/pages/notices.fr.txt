@@ -23,6 +23,7 @@ Mara ne reçoit pas les messages
 Les messages pour Mara sont retenus
 Mara a besoin que vous vous connectiez
 Mara attend une nouvelle vérification du coût
+Mara ne reçoit plus de nouvelles instructions ni de nouveaux outils
 Mara fonctionne à nouveau, et les messages en attente partent
 Mara ne peut pas répondre : les 3 dernières réponses se sont terminées par une erreur
 Mara attend votre réponse depuis 1 minute
@@ -305,6 +306,11 @@ Mara a besoin que vous vous connectiez
 --- on that computer
 Mara attend une nouvelle vérification du coût
     L’approbation précédente ne correspond plus à ce travail, donc rien n’a été envoyé. Écrivez à Mara pour continuer. Le coût sera alors vérifié à nouveau.
+
+=== fonso-chat-takes-no-changes
+--- on that computer
+Mara ne reçoit plus de nouvelles instructions ni de nouveaux outils
+    CortexKit a modifié un réglage qui reste fixe une fois la discussion lancée. Mara continue de travailler comme avant. Pour appliquer la modification, déplacez ce Fonso vers un autre programme : une nouvelle discussion y démarrera et l’historique sera conservé.
 
 === fonso-runs-again
 --- on that computer

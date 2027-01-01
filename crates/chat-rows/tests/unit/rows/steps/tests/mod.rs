@@ -12,7 +12,7 @@ use std::collections::HashMap;
 use super::*;
 use crate::chat_levels::{Kind, KindView, Level, Stretches, View as Settings};
 use crate::rows::call_facts::HeldFacts;
-use crate::rows::{self, fold, rows_with};
+use crate::rows::{self, fold, fold::Live, rows_with};
 use crate::transcript::CallFacts;
 
 #[test]
@@ -210,6 +210,7 @@ pub(in crate::rows) struct Watched {
     language: crate::Language,
     chosen: HashMap<Arc<str>, bool>,
     working: bool,
+    worked: bool,
     pub(in crate::rows) view: View,
     list: Vec<Row>,
     drawn: super::list::tests::Drawn,
@@ -236,6 +237,7 @@ impl Watched {
             settings,
             chosen: HashMap::new(),
             working: false,
+            worked: false,
             list: Vec::new(),
             drawn: Default::default(),
             lines: Vec::new(),
@@ -264,7 +266,11 @@ impl Watched {
             items,
             &self.settings,
             &chosen,
-            self.working,
+            match (self.working, self.worked) {
+                (true, _) => Live::Works,
+                (false, true) => Live::HasWorked,
+                (false, false) => Live::Rests,
+            },
             facts,
             self.language,
         );
@@ -342,7 +348,10 @@ impl Watched {
             ViewChange::Forgotten(keys) => {
                 self.chosen.retain(|key, _| !keys.contains(key));
             }
-            ViewChange::Working(working) => self.working = *working,
+            ViewChange::Working(working) => {
+                self.working = *working;
+                self.worked |= *working;
+            }
         }
         let forgotten = match &change {
             ViewChange::Forgotten(keys) => keys.clone(),
@@ -463,6 +472,60 @@ fn all_settings() -> Vec<Settings> {
             quiet,
         ])
         .collect()
+}
+
+/// What somebody sees who looks at a Fonso that works through notices: each turn ends without a word, and the next one begins a second later.
+#[test]
+fn what_it_was_doing_stays_open_when_a_turn_ends_without_a_word() {
+    let calls = |ids: &[&str]| limits::work(ids.iter().map(|id| limits::call(id, true)).collect());
+    let is_open = |bench: &Bench, key: &str| {
+        let mut rows = bench.views[0].view.rows();
+        rows.find_map(|row| match &row.what {
+            What::Line { open, .. } if *row.key == *key => Some(*open),
+            _ => None,
+        })
+    };
+    let all = |_: &str| true;
+    let mut bench = Bench::new([Level::Activity.view()]);
+    let touched = bench.take(vec![calls(&["a", "b", "c"])], &all);
+    bench.update(&touched).unwrap();
+    assert_eq!(
+        is_open(&bench, "run:a"),
+        Some(false),
+        "nobody has worked since it's there"
+    );
+
+    bench.set_all(&ViewChange::Working(true)).unwrap();
+    assert_eq!(is_open(&bench, "run:a"), Some(true));
+    let keys = |bench: &Bench| {
+        let rows = bench.views[0].view.rows();
+        rows.filter(|row| !matches!(row.what, What::Now(_)))
+            .map(|row| row.key.clone())
+            .collect::<Vec<_>>()
+    };
+    let before = keys(&bench);
+    bench.set_all(&ViewChange::Working(false)).unwrap();
+    assert_eq!(is_open(&bench, "run:a"), Some(true));
+    assert_eq!(keys(&bench), before, "the turn's end moves nothing");
+
+    // The next turn goes on in the same list.
+    bench.set_all(&ViewChange::Working(true)).unwrap();
+    let touched = bench.take(vec![calls(&["a", "b", "c", "d"])], &all);
+    let changes = bench.changes(&touched).unwrap();
+    assert!(
+        changes[0]
+            .changes
+            .iter()
+            .all(|one| !matches!(one, Change::Remove { .. })),
+        "{changes:?}"
+    );
+    bench.set_all(&ViewChange::Working(false)).unwrap();
+
+    // Words of the Fonso fold it, as they always did.
+    let said = limits::reply("said", "All of it is done.");
+    let touched = bench.take(vec![calls(&["a", "b", "c", "d"]), said], &all);
+    bench.update(&touched).unwrap();
+    assert_eq!(is_open(&bench, "run:a"), Some(false));
 }
 
 // Both ways ask one function for these rooms, so that they agree says nothing

@@ -13,6 +13,7 @@ applies_new_chats = Applies to new chats
 
 # Timing label when the part next starts, not a promise to start it immediately.
 # $module: affected part, e.g. Usage Limits, or an unrecognized service.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 applies_next = { $module ->
     [aft] Applies the next time { -agent-foundational-toolkit } starts
     [astrocyte] Applies the next time { -spending-tracker } starts
@@ -35,7 +36,10 @@ applies_next = { $module ->
     [nats_hub] Applies the next time { -message-bus-hub } starts
     [nats_server] Applies the next time { -message-bus-server } starts
     [occipital] Applies the next time { -chat-views } starts
-   *[other_service] Applies the next time { -unnamed-service } starts
+   *[other_service] { $service ->
+            [unnamed] Applies the next time { -unnamed-service } starts
+           *[other] Applies the next time “{ $service }” starts
+        }
     [plexus] Applies the next time { -service-connections } starts
     [prefrontal] Applies the next time { -agent-coordination } starts
     [striatum] Applies the next time { -ai-model-routing } starts
@@ -49,6 +53,7 @@ applies_next = { $module ->
 applies_now = Applies right away
 
 # Timing label when the affected part reconnects, not necessarily a full restart. $module: e.g. Service Connections.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 applies_reconnect = { $module ->
     [aft] Applies when { -agent-foundational-toolkit } reconnects
     [astrocyte] Applies when { -spending-tracker } reconnects
@@ -71,7 +76,10 @@ applies_reconnect = { $module ->
     [nats_hub] Applies when { -message-bus-hub } reconnects
     [nats_server] Applies when { -message-bus-server } reconnects
     [occipital] Applies when { -chat-views } reconnects
-   *[other_service] Applies when { -unnamed-service } reconnects
+   *[other_service] { $service ->
+            [unnamed] Applies when { -unnamed-service } reconnects
+           *[other] Applies when “{ $service }” reconnects
+        }
     [plexus] Applies when { -service-connections } reconnects
     [prefrontal] Applies when { -agent-coordination } reconnects
     [striatum] Applies when { -ai-model-routing } reconnects
@@ -82,6 +90,7 @@ applies_reconnect = { $module ->
 }
 
 # Timing label when the affected part restarts, not all of CortexKit. $module: e.g. Usage Limits.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 applies_restart = { $module ->
     [aft] Applies when { -agent-foundational-toolkit } restarts
     [astrocyte] Applies when { -spending-tracker } restarts
@@ -104,7 +113,10 @@ applies_restart = { $module ->
     [nats_hub] Applies when { -message-bus-hub } restarts
     [nats_server] Applies when { -message-bus-server } restarts
     [occipital] Applies when { -chat-views } restarts
-   *[other_service] Applies when { -unnamed-service } restarts
+   *[other_service] { $service ->
+            [unnamed] Applies when { -unnamed-service } restarts
+           *[other] Applies when “{ $service }” restarts
+        }
     [plexus] Applies when { -service-connections } restarts
     [prefrontal] Applies when { -agent-coordination } restarts
     [striatum] Applies when { -ai-model-routing } restarts
@@ -177,6 +189,7 @@ effect_matches = Afterwards, the computer applies the new settings. Parts of Cor
 
 # Effect of a yes on live connections of a single part; they close and reconnect.
 # $module: affected part, e.g. Service Connections. Not a restart of all of CortexKit.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 effect_reconnect = { $module ->
     [aft] The open connections of { -agent-foundational-toolkit } close and open again.
     [astrocyte] The open connections of { -spending-tracker } close and open again.
@@ -199,7 +212,10 @@ effect_reconnect = { $module ->
     [nats_hub] The open connections of { -message-bus-hub } close and open again.
     [nats_server] The open connections of { -message-bus-server } close and open again.
     [occipital] The open connections of { -chat-views } close and open again.
-   *[other_service] The open connections of { -unnamed-service } close and open again.
+   *[other_service] { $service ->
+            [unnamed] The open connections of { -unnamed-service } close and open again.
+           *[other] The open connections of “{ $service }” close and open again.
+        }
     [plexus] The open connections of { -service-connections } close and open again.
     [prefrontal] The open connections of { -agent-coordination } close and open again.
     [striatum] The open connections of { -ai-model-routing } close and open again.
@@ -210,6 +226,7 @@ effect_reconnect = { $module ->
 }
 
 # Effect of a yes when one part restarts. $module: part that restarts, e.g. Usage Limits.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 effect_restart = { $module ->
     [aft] Restarts { -agent-foundational-toolkit }
     [astrocyte] Restarts { -spending-tracker }
@@ -232,7 +249,10 @@ effect_restart = { $module ->
     [nats_hub] Restarts { -message-bus-hub }
     [nats_server] Restarts { -message-bus-server }
     [occipital] Restarts { -chat-views }
-   *[other_service] Restarts { -unnamed-service }
+   *[other_service] { $service ->
+            [unnamed] Restarts { -unnamed-service }
+           *[other] Restarts “{ $service }”
+        }
     [plexus] Restarts { -service-connections }
     [prefrontal] Restarts { -agent-coordination }
     [striatum] Restarts { -ai-model-routing }
@@ -244,6 +264,7 @@ effect_restart = { $module ->
 
 # Effect note when the approved new settings for one part take effect as a group.
 # $module: the affected part, e.g. Usage Limits; not all parts or all settings in the app.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 effect_together = { $module ->
     [aft] All new settings of { -agent-foundational-toolkit } take effect together.
     [astrocyte] All new settings of { -spending-tracker } take effect together.
@@ -266,7 +287,10 @@ effect_together = { $module ->
     [nats_hub] All new settings of { -message-bus-hub } take effect together.
     [nats_server] All new settings of { -message-bus-server } take effect together.
     [occipital] All new settings of { -chat-views } take effect together.
-   *[other_service] All new settings of { -unnamed-service } take effect together.
+   *[other_service] { $service ->
+            [unnamed] All new settings of { -unnamed-service } take effect together.
+           *[other] All new settings of “{ $service }” take effect together.
+        }
     [plexus] All new settings of { -service-connections } take effect together.
     [prefrontal] All new settings of { -agent-coordination } take effect together.
     [striatum] All new settings of { -ai-model-routing } take effect together.
@@ -285,6 +309,7 @@ effect_waits_core = { $home ->
 
 # Additional timing note for a part that is not running. $module: part that must start, e.g. Usage Limits.
 # “This” is the setting change; a yes does not itself guarantee that the part will start.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 effect_waits_start = { $module ->
     [aft] { -agent-foundational-toolkit } isn’t running, so this waits until it starts.
     [astrocyte] { -spending-tracker } isn’t running, so this waits until it starts.
@@ -307,7 +332,10 @@ effect_waits_start = { $module ->
     [nats_hub] { -message-bus-hub } isn’t running, so this waits until it starts.
     [nats_server] { -message-bus-server } isn’t running, so this waits until it starts.
     [occipital] { -chat-views } isn’t running, so this waits until it starts.
-   *[other_service] { -unnamed-service } isn’t running, so this waits until it starts.
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service } isn’t running, so this waits until it starts.
+           *[other] “{ $service }” isn’t running, so this waits until it starts.
+        }
     [plexus] { -service-connections } isn’t running, so this waits until it starts.
     [prefrontal] { -agent-coordination } isn’t running, so this waits until it starts.
     [striatum] { -ai-model-routing } isn’t running, so this waits until it starts.
@@ -333,6 +361,7 @@ folders_projects = Projects
 
 # Heading above the settings file of one part of CortexKit in the policy review.
 # $module: the part that owns the file, e.g. Usage Limits, or an unrecognized service.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 policy_file = { $module ->
     [aft] The settings file of { -agent-foundational-toolkit }
     [astrocyte] The settings file of { -spending-tracker }
@@ -355,7 +384,10 @@ policy_file = { $module ->
     [nats_hub] The settings file of { -message-bus-hub }
     [nats_server] The settings file of { -message-bus-server }
     [occipital] The settings file of { -chat-views }
-   *[other_service] The settings file of { -unnamed-service }
+   *[other_service] { $service ->
+            [unnamed] The settings file of { -unnamed-service }
+           *[other] The settings file of “{ $service }”
+        }
     [plexus] The settings file of { -service-connections }
     [prefrontal] The settings file of { -agent-coordination }
     [striatum] The settings file of { -ai-model-routing }
@@ -374,6 +406,7 @@ policy_own = CortexKit’s own settings
 
 # Heading for the changes to what a part declares it needs. Not a statement that all those needs have been granted.
 # $module: the declaring part, e.g. Usage Limits, or an unrecognized service.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 policy_permissions = { $module ->
     [aft] What { -agent-foundational-toolkit } says it needs
     [astrocyte] What { -spending-tracker } says it needs
@@ -396,7 +429,10 @@ policy_permissions = { $module ->
     [nats_hub] What { -message-bus-hub } says it needs
     [nats_server] What { -message-bus-server } says it needs
     [occipital] What { -chat-views } says it needs
-   *[other_service] What { -unnamed-service } says it needs
+   *[other_service] { $service ->
+            [unnamed] What { -unnamed-service } says it needs
+           *[other] What “{ $service }” says it needs
+        }
     [plexus] What { -service-connections } says it needs
     [prefrontal] What { -agent-coordination } says it needs
     [striatum] What { -ai-model-routing } says it needs
@@ -408,6 +444,7 @@ policy_permissions = { $module ->
 
 # Heading above the old and proposed approved program for a part.
 # $module: part whose program is reviewed, e.g. Usage Limits, or an unrecognized service.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 policy_program = { $module ->
     [aft] The approved program of { -agent-foundational-toolkit }
     [astrocyte] The approved program of { -spending-tracker }
@@ -430,7 +467,10 @@ policy_program = { $module ->
     [nats_hub] The approved program of { -message-bus-hub }
     [nats_server] The approved program of { -message-bus-server }
     [occipital] The approved program of { -chat-views }
-   *[other_service] The approved program of { -unnamed-service }
+   *[other_service] { $service ->
+            [unnamed] The approved program of { -unnamed-service }
+           *[other] The approved program of “{ $service }”
+        }
     [plexus] The approved program of { -service-connections }
     [prefrontal] The approved program of { -agent-coordination }
     [striatum] The approved program of { -ai-model-routing }
@@ -451,6 +491,7 @@ program_unreadable = Something that this app can’t show
 
 # Warning before a yes that would replace the unreadable existing settings in full, not merge with them.
 # $module: affected part, e.g. Usage Limits; $home: computer holding the settings, e.g. studio, or unnamed.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 replaces_unreadable = { $module ->
     [aft] { $home ->
         [unnamed] The settings of { -agent-foundational-toolkit } on the computer can’t be read. Approving replaces them completely.
@@ -536,10 +577,16 @@ replaces_unreadable = { $module ->
         [unnamed] The settings of { -chat-views } on the computer can’t be read. Approving replaces them completely.
        *[other] The settings of { -chat-views } on { $home } can’t be read. Approving replaces them completely.
     }
-   *[other_service] { $home ->
-        [unnamed] The settings of { -unnamed-service } on the computer can’t be read. Approving replaces them completely.
-       *[other] The settings of { -unnamed-service } on { $home } can’t be read. Approving replaces them completely.
-    }
+   *[other_service] { $service ->
+            [unnamed] { $home ->
+                [unnamed] The settings of { -unnamed-service } on the computer can’t be read. Approving replaces them completely.
+               *[other] The settings of { -unnamed-service } on { $home } can’t be read. Approving replaces them completely.
+            }
+           *[other] { $home ->
+                [unnamed] The settings of “{ $service }” on the computer can’t be read. Approving replaces them completely.
+               *[other] The settings of “{ $service }” on { $home } can’t be read. Approving replaces them completely.
+            }
+        }
     [plexus] { $home ->
         [unnamed] The settings of { -service-connections } on the computer can’t be read. Approving replaces them completely.
        *[other] The settings of { -service-connections } on { $home } can’t be read. Approving replaces them completely.
@@ -680,6 +727,7 @@ starts_changed_target = Its program changed since that version. It restarts on t
 
 # Heading naming a part in the settings change, startup or rollback list.
 # $module: the affected part, e.g. Usage Limits, or an unrecognized service; use the shared term, not its internal id.
+# $service: the name of a service that isn’t a part of CortexKit, in its maker’s words, or unnamed.
 module_title = { $module ->
     [aft] { -agent-foundational-toolkit }
     [astrocyte] { -spending-tracker }
@@ -702,7 +750,10 @@ module_title = { $module ->
     [nats_hub] { -message-bus-hub }
     [nats_server] { -message-bus-server }
     [occipital] { -chat-views }
-   *[other_service] { -unnamed-service }
+   *[other_service] { $service ->
+            [unnamed] { -unnamed-service }
+           *[other] { $service }
+        }
     [plexus] { -service-connections }
     [prefrontal] { -agent-coordination }
     [striatum] { -ai-model-routing }

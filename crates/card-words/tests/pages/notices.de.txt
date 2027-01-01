@@ -23,6 +23,7 @@ Mara bekommt keine Nachrichten
 Nachrichten an Mara werden zurückgehalten
 Mara braucht eine Anmeldung
 Mara wartet auf eine neue Prüfung der Kosten
+Mara bekommt keine neuen Anweisungen oder Werkzeuge mehr
 Mara läuft wieder, und die wartenden Nachrichten werden gesendet
 Mara kann nicht antworten: Die letzten 3 Antworten endeten mit einem Fehler
 Mara wartet schon 1 minute auf deine Antwort
@@ -305,6 +306,11 @@ Mara braucht eine Anmeldung
 --- on that computer
 Mara wartet auf eine neue Prüfung der Kosten
     Die frühere Genehmigung passt nicht mehr zu dieser Arbeit, deshalb wurde nichts gesendet. Schreib Mara, um weiterzumachen. Die Kosten werden dann neu geprüft.
+
+=== fonso-chat-takes-no-changes
+--- on that computer
+Mara bekommt keine neuen Anweisungen oder Werkzeuge mehr
+    CortexKit hat eine Einstellung geändert. Sobald der Chat läuft, lässt sie sich dort nicht mehr ändern. Mara arbeitet weiter wie bisher. Damit die Änderung wirksam wird, lass den Fonso in ein anderes Programm wechseln. Dort beginnt ein neuer Chat, und der bisherige Verlauf bleibt erhalten.
 
 === fonso-runs-again
 --- on that computer

@@ -23,6 +23,7 @@ Mara 收不到消息
 发给 Mara 的消息已暂缓
 Mara 需要你登录
 Mara 正在等待重新检查费用
+Mara 无法再接收新的指令和工具
 Mara 已恢复运行，等待中的消息正在送出
 Mara 无法回复：最近 3 次回复都因出错而结束
 Mara 在等你回答，已等待 1 minute
@@ -305,6 +306,11 @@ Mara 需要你登录
 --- on that computer
 Mara 正在等待重新检查费用
     之前批准的费用范围已无法涵盖这项工作，因此没有送出任何内容。如需继续，请给 Mara 发消息。届时会重新检查费用。
+
+=== fonso-chat-takes-no-changes
+--- on that computer
+Mara 无法再接收新的指令和工具
+    CortexKit 更改了一项设置，但聊天一旦开始，这项设置就无法再更改。Mara 仍会照常工作。要让新设置生效，请为这个 Fonso 更换程序。更换后会开始新的聊天，原有的历史记录会保留。
 
 === fonso-runs-again
 --- on that computer

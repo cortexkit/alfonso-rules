@@ -26,6 +26,7 @@ unnamed_project = Adsız proje
 project_count = { NUMBER($count) } proje
 fonso_count = { NUMBER($count) } Fonso
 counts = { $projects } · { $fonsos }
+known_by = { $names } · { $counts }
 new_workspace = Yeni çalışma alanı…
 type_name = Adını yazın
 create_workspace = “{ $name }” çalışma alanını oluştur

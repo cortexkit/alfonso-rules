@@ -182,6 +182,7 @@ fn models(out: &mut String) {
                             .map(|(provider, model)| (provider.into(), model.into())),
                     };
                     let naming = Naming {
+                        whose: transcript::Whose::Fonso,
                         computer,
                         models: None,
                     };
@@ -260,6 +261,7 @@ fn host(out: &mut String) {
         HostNote::ContinuedAfterInterruption,
         HostNote::ContinuedAfterRestart,
         HostNote::ContinuedAfterOutputLimit,
+        HostNote::AnswerCheck,
     ] {
         line(
             out,

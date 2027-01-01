@@ -30,6 +30,24 @@ looking
   text    Bilgisayar aranıyor…
   button  Vazgeç
 
+refused before there is a name: Elsewhere
+  title   Bilgisayar ekleyin
+  text    Yeni bilgisayar başka bir hesaba ait. Önce onu o hesaptan kaldırın.
+  button  Yeniden tara
+  button  Kapat
+
+refused before there is a name: Here
+  title   Bilgisayar ekleyin
+  text    Yeni bilgisayar zaten hesabınızda.
+  button  Bilgisayar listesini aç
+  button  Kapat
+
+refused before there is a name: KeyRetired
+  title   Bilgisayar ekleyin
+  text    Yeni bilgisayar bu şekilde eklenemez. Yeni bilgisayarda yeniden başlayın.
+  button  Yeniden tara
+  button  Kapat
+
 the same network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu telefonla aynı ağda.

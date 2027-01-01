@@ -58,6 +58,17 @@ fn host_notes_read_by_their_code() {
             &Part::HostNote(HostNote::ContinuedAfterOutputLimit),
         ]
     );
+    // Its text is an instruction to the model, which a person never reads.
+    let reminder: Part = serde_json::from_value(serde_json::json!({
+        "type": "injected", "host": true, "hostCode": "answer_check", "partIndex": 0, "partKey": "0",
+        "text": "The user wrote to you in this turn and hasn't got an answer: only `say` reaches them."
+    }))
+    .unwrap();
+    assert_eq!(reminder, Part::HostNote(HostNote::AnswerCheck));
+    assert_eq!(
+        HostNote::AnswerCheck.words(Language::English),
+        "The Fonso hadn\u{2019}t answered you yet, so it was reminded."
+    );
     // A code this app doesn't know, or a note not marked as the host's,
     // stays the injected text it was.
     let unknown: Part = serde_json::from_value(serde_json::json!({
@@ -799,11 +810,102 @@ fn a_reply_whose_cost_wasnt_allowed_says_so() {
             words
         );
     }
+    // The person chose that paid work stops while another computer's spending can't be read. That's no limit reached.
+    for (facts, words) in [
+        (
+            serde_json::json!({"nothingRan": true}),
+            "Not sent: what your other computers have spent can\u{2019}t be checked right now.",
+        ),
+        (
+            serde_json::json!({}),
+            "The reply stopped: what your other computers have spent can\u{2019}t be checked right now.",
+        ),
+    ] {
+        assert_eq!(end("totals_unsynced", facts).words, words);
+    }
     for other in ["limit_reached", "a_reason_newer_than_this_app"] {
         assert!(
             !end(other, serde_json::json!({"nothingRan": true}))
                 .words
                 .contains("allow")
+        );
+    }
+}
+
+/// The runner's own answers, in the form in which Chat Views passes them on: a no, a full limit and a hook all have the code of a spending limit
+/// or none, and only the reason of the limit says that the person decided it.
+#[test]
+fn a_runner_says_whether_the_person_or_the_limit_ended_a_message() {
+    let words = |recorded: &str| {
+        let recorded: Value = serde_json::from_str(recorded).unwrap();
+        let error = [&recorded["last_run_error"], &recorded["error"]]
+            .into_iter()
+            .find(|error| error.is_object())
+            .unwrap();
+        let detail = [&error["spend_limit"], &error["detail"]]
+            .into_iter()
+            .find(|detail| detail.is_object())
+            .cloned()
+            .unwrap_or_default();
+        let run: LastRun = serde_json::from_value(serde_json::json!({
+            "state": "error",
+            "runId": "example-run",
+            "error": {
+                "class": error["class"],
+                "providerCode": error["provider_code"],
+                "nothingRan": error["nothing_ran"].as_bool().unwrap_or_default(),
+                "detail": detail,
+            },
+        }))
+        .unwrap();
+        run.ending(0, Zone::Utc, Language::English).unwrap().words
+    };
+    macro_rules! said {
+        ($name:literal) => {
+            words(include_str!(concat!(
+                "../../../fixtures/broca-declined-v1-pretag/",
+                $name,
+                ".json"
+            )))
+        };
+    }
+    let not_sent = "You didn\u{2019}t allow what this message costs, so it wasn\u{2019}t sent.";
+    let stopped = "You didn\u{2019}t allow the next step\u{2019}s cost, so it stopped here.";
+    assert_eq!(
+        said!("declined-before-the-first-request.open.head"),
+        not_sent
+    );
+    assert_eq!(
+        said!("declined-before-the-first-request.reopened.head"),
+        not_sent
+    );
+    assert_eq!(said!("declined-after-a-step.open.head"), stopped);
+    assert_eq!(said!("declined-after-a-step.reopened.head"), stopped);
+    assert_eq!(said!("declined-after-a-full-account.open.head"), stopped);
+    assert_eq!(
+        said!("declined-after-a-full-account.reopened.head"),
+        stopped
+    );
+    let not_sent = "Not sent: a spending limit was reached.";
+    assert_eq!(
+        said!("ended-at-the-limit-before-the-first-request.reopened.head"),
+        not_sent
+    );
+    assert_eq!(
+        said!("ended-at-the-limit-while-waiting.reopened.run_result"),
+        not_sent
+    );
+    assert_eq!(
+        said!("ended-at-the-limit-after-a-step.reopened.head"),
+        "The reply stopped: a spending limit was reached."
+    );
+    for hook in [
+        said!("refused-by-a-hook.open.head"),
+        said!("refused-by-a-hook.reopened.head"),
+    ] {
+        assert!(
+            !hook.contains("spending") && !hook.contains("allow"),
+            "{hook}"
         );
     }
 }

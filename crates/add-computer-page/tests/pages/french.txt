@@ -30,6 +30,24 @@ looking
   text    Recherche de l’ordinateur…
   button  Annuler
 
+refused before there is a name: Elsewhere
+  title   Ajouter un ordinateur
+  text    Le nouvel ordinateur appartient à un autre compte. Retirez-le d’abord de ce compte.
+  button  Scanner à nouveau
+  button  Fermer
+
+refused before there is a name: Here
+  title   Ajouter un ordinateur
+  text    Le nouvel ordinateur est déjà dans votre compte.
+  button  Ouvrir la liste des ordinateurs
+  button  Fermer
+
+refused before there is a name: KeyRetired
+  title   Ajouter un ordinateur
+  text    Impossible d’ajouter le nouvel ordinateur de cette façon. Recommencez sur le nouvel ordinateur.
+  button  Scanner à nouveau
+  button  Fermer
+
 the same network
   title   Ajouter « Test Mac » à vos ordinateurs ?
   text    Seulement s’il est à vous et que vous êtes en train de l’installer. Il est sur le réseau de ce téléphone.

@@ -23,6 +23,7 @@ Mara no recibe mensajes
 Los mensajes para Mara están retenidos
 Mara necesita que inicies sesión
 Mara espera que se compruebe otra vez el coste
+A Mara ya no le llegan nuevas instrucciones ni herramientas
 Mara vuelve a funcionar y los mensajes en espera se están enviando
 Mara no puede responder: las últimas 3 respuestas terminaron con un error
 Mara lleva 1 minute esperando tu respuesta
@@ -305,6 +306,11 @@ Mara necesita que inicies sesión
 --- on that computer
 Mara espera que se compruebe otra vez el coste
     La aprobación anterior ya no vale para este trabajo, así que no se envió nada. Escribe a Mara para continuar. Entonces se comprobará otra vez el coste.
+
+=== fonso-chat-takes-no-changes
+--- on that computer
+A Mara ya no le llegan nuevas instrucciones ni herramientas
+    CortexKit cambió un ajuste que ya no se puede modificar una vez iniciado el chat. Mara sigue trabajando como antes. Para aplicar el cambio, traslada el Fonso a otro programa. Allí se iniciará un chat nuevo y se conservará el historial.
 
 === fonso-runs-again
 --- on that computer

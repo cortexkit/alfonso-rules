@@ -34,6 +34,7 @@ fonso_count = { $count ->
    *[other] { NUMBER($count) } Fonsos
 }
 counts = { $projects } · { $fonsos }
+known_by = { $names } · { $counts }
 new_workspace = Nouvel espace de travail…
 type_name = Saisissez le nom
 create_workspace = Créer l’espace de travail « { $name } »

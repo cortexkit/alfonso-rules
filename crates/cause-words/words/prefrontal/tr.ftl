@@ -990,6 +990,8 @@ fonso_admission_wait_notice_more = { $reason ->
     }
 fonso_chat_missing = { $fonso } için sohbet yedekte yok.
 fonso_chat_missing_more = Panosu, işleri ve mesajları burada, ama sohbeti olmadan yanıt veremez. Sohbetin içinde olduğu başka bir yedeği geri yükleyin veya işi için yeni bir Fonso işe alın.
+fonso_chat_takes_no_changes = { $fonso } artık yeni talimat ve araç alamıyor
+fonso_chat_takes_no_changes_more = CortexKit bir ayarı değiştirdi. Bu ayar sohbetin başında belirleniyor ve o sohbet için sonradan değiştirilemiyor. { $fonso } eskisi gibi çalışmaya devam ediyor. Yeni ayarın geçerli olması için bu Fonsoyu başka bir programa taşıyın. Orada yeni bir sohbet başlar ve önceki sohbetin geçmişi korunur.
 fonso_chat_not_started = { $fonso } için sohbet başlamadı
 fonso_chat_not_started_more = Bekleyen mesajlar saklanıyor. Bir saat içinde yeniden denenecek. Modeli veya proje klasörünü değiştirirseniz hemen denenir.
 fonso_chat_refuses_messages = { $fonso } için sohbet mesajları reddediyor

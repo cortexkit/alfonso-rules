@@ -247,7 +247,7 @@ embedding = Search by meaning
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 embedding---older = Embeddings
 
-# The vault credential that holds the embedding endpoint’s API key.
+# The vault credential that holds the embedding endpoint’s API key. Spending limits count only requests with such a key.
 embedding--api_key = Embedding API key
 
 # Whether there is no API key, or one from the vault.
@@ -1015,6 +1015,21 @@ mural--enabled = Show models more memories as a picture
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 mural--enabled---older = Enable memory mural
 
+# Heading. OpenCode and Pi are apps of other makers in which a person can chat with AI models themselves, without a Fonso.
+own_chats = Your own OpenCode and Pi chats
+
+# What Magic Context does in the chats that the person opens themselves in OpenCode and Pi. The choices below say it.
+own_chats--manage = Magic Context in your own chats
+
+# A choice of “Magic Context in your own chats”. It adds the person’s memories and project documents, and shortens long chats with summaries.
+own_chats--manage---choice-all = Memories and summaries
+
+# A choice of “Magic Context in your own chats”. It adds the memories and project documents, and the app shortens its chats itself.
+own_chats--manage---choice-memories = Only memories
+
+# A choice of “Magic Context in your own chats”. It stays out of these chats.
+own_chats--manage---choice-nothing = Nothing
+
 # The project documents included in chats.
 project_docs = Project documents
 
@@ -1141,7 +1156,7 @@ rerank--top_n---older = Reranking candidate count
 # Heading for the service that sorts search results again.
 rerank_backend = Reranker backend
 
-# The vault credential that holds the hosted reranker’s API key.
+# The vault credential that holds the hosted reranker’s API key. Spending limits count only requests with such a key.
 rerank_backend--api_key = Reranker API key
 
 # Whether there is no API key, or one from the vault.

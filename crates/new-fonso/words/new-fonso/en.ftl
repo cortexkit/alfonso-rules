@@ -56,6 +56,8 @@ fonso_count = { $count ->
 }
 # Joins the two before: “2 projects · 3 Fonsos”.
 counts = { $projects } · { $fonsos }
+# Small, below a workspace, only when two have the same name. $names is who works in it, and $counts are the numbers as above: “Reedling · 2 projects · 3 Fonsos”.
+known_by = { $names } · { $counts }
 # The last row while nothing is typed. The person then types a name into the search field.
 new_workspace = New workspace…
 # Small, below “New workspace…”, “New project without a folder…” and “New project…”.

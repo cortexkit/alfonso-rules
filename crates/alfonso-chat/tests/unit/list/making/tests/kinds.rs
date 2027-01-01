@@ -684,6 +684,24 @@ fn a_persons_message_shows_its_quote_its_files_and_how_it_stands() {
     );
 }
 
+/// No Fonso has a quick session, so its words don't name one.
+#[test]
+fn a_refused_message_of_a_quick_session_names_no_fonso() {
+    let mut gone = in_state(waiting("p", "Hello"), State::Refused);
+    gone.content
+        .insert("runnerCode".into(), "provider_not_signed_in".into());
+    let mut bench = Bench::of(vec![gone]);
+    bench.setting.whose = alfonso_chat_facts::transcript::Whose::Session;
+    bench.set();
+    let Item::User(user) = bench.item("p:person") else {
+        panic!("the person's bubble");
+    };
+    assert_eq!(
+        user.sending.unwrap().reason.as_deref(),
+        Some("No key or sign-in is left for this session\u{2019}s model.")
+    );
+}
+
 /// The entry names the model that is gone. What the model and the chat's computer are
 /// called can come later than the entry, and then its row is made again.
 #[test]

@@ -23,6 +23,7 @@ Mara mesajları alamıyor
 Mara için gelen mesajlar bekletiliyor
 Mara için oturum açmanız gerekiyor
 Mara, maliyetin yeniden kontrol edilmesini bekliyor
+Mara artık yeni talimat ve araç alamıyor
 Mara yeniden çalışıyor, bekleyen mesajlar gönderiliyor
 Mara yanıt veremiyor: son 3 yanıt hatayla bitti
 Mara cevabınızı bekliyor (geçen süre: 1 minute)
@@ -305,6 +306,11 @@ Mara için oturum açmanız gerekiyor
 --- on that computer
 Mara, maliyetin yeniden kontrol edilmesini bekliyor
     Önceki onay artık bu işe uymuyor, bu yüzden hiçbir şey gönderilmedi. Devam etmek için Mara ile sohbete yazın. Maliyet o zaman yeniden kontrol edilir.
+
+=== fonso-chat-takes-no-changes
+--- on that computer
+Mara artık yeni talimat ve araç alamıyor
+    CortexKit bir ayarı değiştirdi. Bu ayar sohbetin başında belirleniyor ve o sohbet için sonradan değiştirilemiyor. Mara eskisi gibi çalışmaya devam ediyor. Yeni ayarın geçerli olması için bu Fonsoyu başka bir programa taşıyın. Orada yeni bir sohbet başlar ve önceki sohbetin geçmişi korunur.
 
 === fonso-runs-again
 --- on that computer

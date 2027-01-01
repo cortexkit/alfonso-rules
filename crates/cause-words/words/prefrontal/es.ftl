@@ -1006,6 +1006,8 @@ fonso_admission_wait_notice_more = { $reason ->
     }
 fonso_chat_missing = El chat de { $fonso } no está en la copia de seguridad.
 fonso_chat_missing_more = El tablero, las tareas y los mensajes están aquí, pero sin el chat no puede responder. Restaura otra copia de seguridad que tenga el chat o contrata a un nuevo Fonso para su trabajo.
+fonso_chat_takes_no_changes = A { $fonso } ya no le llegan nuevas instrucciones ni herramientas
+fonso_chat_takes_no_changes_more = CortexKit cambió un ajuste que ya no se puede modificar una vez iniciado el chat. { $fonso } sigue trabajando como antes. Para aplicar el cambio, traslada el Fonso a otro programa. Allí se iniciará un chat nuevo y se conservará el historial.
 fonso_chat_not_started = El chat de { $fonso } no se inició
 fonso_chat_not_started_more = Los mensajes en espera se conservan. El próximo intento será dentro de una hora como máximo, o enseguida si cambias el modelo o la carpeta del proyecto.
 fonso_chat_refuses_messages = El chat de { $fonso } rechaza los mensajes

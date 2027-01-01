@@ -170,6 +170,9 @@ host_note_continued_after_restart = The Fonso’s host restarted, so the Fonso w
 # In a chat transcript after a reply reached its length limit. The app has already asked the Fonso to continue.
 host_note_continued_after_output_limit = The reply reached its length limit, so the Fonso was asked to go on.
 
+# In a chat transcript after the Fonso ended its turn without answering the person. The program the Fonso runs in has already reminded it, once.
+host_note_answer_check = The Fonso hadn’t answered you yet, so it was reminded.
+
 # A short label identifying who wrote an explanation of a failed or paused reply.
 explanation_runner = its runner
 explanation_plugin = its sign-in plugin
@@ -696,11 +699,23 @@ spend_send_changed = The spending check was for a different key or cost. Send it
 # Line below a message of the person that was never sent: they answered “Don’t allow” on the card that asked about its cost. “It” is the message. They can send it again, and are asked again then.
 spend_send_declined = You didn’t allow what this message costs, so it wasn’t sent.
 
+# Line below a message of the person that was never sent. It was sent in a way that ends at a full spending limit instead of waiting for room, so nothing goes on by itself. Nobody has said no: that’s spend_send_declined.
+spend_send_limit = Not sent: a spending limit was reached.
+
+# Line below a message of the person that was never sent, because what their other computers spent couldn’t be read and they chose that paid work stops then. No limit has to be reached.
+spend_send_offline = Not sent: what your other computers have spent can’t be checked right now.
+
 # A reply failed to start because its spending check was for a different key or amount.
 spend_run_changed = No answer: the spending check was for a different key or cost. Send a new message to check the current cost.
 
 # Line at a chat’s end. The person answered “Don’t allow” on the card that asked about the next paid step. “It” is the Fonso’s reply, and what it did before stands above.
 spend_run_declined = You didn’t allow the next step’s cost, so it stopped here.
+
+# Line at a chat’s end. The reply ended at a full spending limit instead of waiting for room, so nothing goes on by itself. What the Fonso did before stands above.
+spend_run_limit = The reply stopped: a spending limit was reached.
+
+# Line at a chat’s end: the reply ended for the same reason. What the Fonso did before stands above.
+spend_run_offline = The reply stopped: what your other computers have spent can’t be checked right now.
 
 # The reply ended because the Fonso's model account is at a limit, by the kind of limit the runner reported.
 account_limit = { $window ->

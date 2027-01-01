@@ -92,6 +92,7 @@ const NOON: i64 = 1_797_249_600_000;
 pub(in crate::list) fn setting() -> Setting {
     Setting {
         speaker: "Alma".into(),
+        whose: alfonso_chat_facts::transcript::Whose::Fonso,
         waits_for: "Alma".into(),
         takes_back: true,
         withdraws_waiting: false,

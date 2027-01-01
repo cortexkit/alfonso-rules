@@ -163,6 +163,27 @@ fn another_account() {
     .assert_reads(line);
 }
 
+/// The code alone names nobody, so the sentence says which computer it means in another way.
+#[test]
+fn what_is_wrong_with_a_computer_whose_name_nobody_knows_yet() {
+    for (refusal, line) in [
+        (
+            Refusal::Elsewhere,
+            "The new computer belongs to another account. Take it out there first.",
+        ),
+        (
+            Refusal::Here,
+            "The new computer is in your account already.",
+        ),
+        (
+            Refusal::KeyRetired,
+            "The new computer can’t be added like this. Start again there.",
+        ),
+    ] {
+        looked(Found::Refused(refusal)).assert_reads(line);
+    }
+}
+
 #[test]
 fn an_account_that_is_being_deleted() {
     looked(Found::Refused(Refusal::Deleting))
@@ -369,7 +390,9 @@ fn a_final_refusal_after_restart_ends_approval() {
     let (approving, orders) = app.approve();
     let added = kept(&app.give(Event::Approved(number!(orders, Approve), added(600_000))));
     for saved in [approving, added] {
-        let (mut resumed, orders) = App::restarted(COMPUTER, &saved);
+        let (mut resumed, mut orders) = App::restarted(COMPUTER, &saved);
+        // The approval follows the statements, and once it's known to be added, both only repeat.
+        orders.extend(resumed.wait(5_000));
         let approve = number!(orders, Approve);
         assert!(
             orders

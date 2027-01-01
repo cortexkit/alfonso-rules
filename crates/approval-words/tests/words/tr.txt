@@ -951,7 +951,8 @@ settings/applies_next
   $module=nats_hub → Mesaj Yolu Merkezi bölümünün bir sonraki açılışında geçerli olur
   $module=nats_server → Mesaj Yolu Sunucusu bölümünün bir sonraki açılışında geçerli olur
   $module=occipital → Sohbet Görünümleri bölümünün bir sonraki açılışında geçerli olur
-  $module=other_service → Adsız hizmetin bir sonraki açılışında geçerli olur
+  $module=other_service, $service=[unnamed] → Adsız hizmetin bir sonraki açılışında geçerli olur
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmetinin bir sonraki açılışında geçerli olur
   $module=plexus → Hizmet Bağlantıları bölümünün bir sonraki açılışında geçerli olur
   $module=prefrontal → Ajan Koordinasyonu bölümünün bir sonraki açılışında geçerli olur
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün bir sonraki açılışında geçerli olur
@@ -985,7 +986,8 @@ settings/applies_reconnect
   $module=nats_hub → Mesaj Yolu Merkezi bölümü yeniden bağlanınca geçerli olur
   $module=nats_server → Mesaj Yolu Sunucusu bölümü yeniden bağlanınca geçerli olur
   $module=occipital → Sohbet Görünümleri bölümü yeniden bağlanınca geçerli olur
-  $module=other_service → Adsız hizmet yeniden bağlanınca geçerli olur
+  $module=other_service, $service=[unnamed] → Adsız hizmet yeniden bağlanınca geçerli olur
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmeti yeniden bağlanınca geçerli olur
   $module=plexus → Hizmet Bağlantıları bölümü yeniden bağlanınca geçerli olur
   $module=prefrontal → Ajan Koordinasyonu bölümü yeniden bağlanınca geçerli olur
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü yeniden bağlanınca geçerli olur
@@ -1016,7 +1018,8 @@ settings/applies_restart
   $module=nats_hub → Mesaj Yolu Merkezi bölümü yeniden başlayınca geçerli olur
   $module=nats_server → Mesaj Yolu Sunucusu bölümü yeniden başlayınca geçerli olur
   $module=occipital → Sohbet Görünümleri bölümü yeniden başlayınca geçerli olur
-  $module=other_service → Adsız hizmet yeniden başlayınca geçerli olur
+  $module=other_service, $service=[unnamed] → Adsız hizmet yeniden başlayınca geçerli olur
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmeti yeniden başlayınca geçerli olur
   $module=plexus → Hizmet Bağlantıları bölümü yeniden başlayınca geçerli olur
   $module=prefrontal → Ajan Koordinasyonu bölümü yeniden başlayınca geçerli olur
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü yeniden başlayınca geçerli olur
@@ -1122,7 +1125,8 @@ settings/effect_reconnect
   $module=nats_hub → Mesaj Yolu Merkezi bölümünün açık bağlantıları kapanıp yeniden açılır.
   $module=nats_server → Mesaj Yolu Sunucusu bölümünün açık bağlantıları kapanıp yeniden açılır.
   $module=occipital → Sohbet Görünümleri bölümünün açık bağlantıları kapanıp yeniden açılır.
-  $module=other_service → Adsız hizmetin açık bağlantıları kapanıp yeniden açılır.
+  $module=other_service, $service=[unnamed] → Adsız hizmetin açık bağlantıları kapanıp yeniden açılır.
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmetinin açık bağlantıları kapanıp yeniden açılır.
   $module=plexus → Hizmet Bağlantıları bölümünün açık bağlantıları kapanıp yeniden açılır.
   $module=prefrontal → Ajan Koordinasyonu bölümünün açık bağlantıları kapanıp yeniden açılır.
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün açık bağlantıları kapanıp yeniden açılır.
@@ -1153,7 +1157,8 @@ settings/effect_restart
   $module=nats_hub → Mesaj Yolu Merkezi bölümü yeniden başlatılır
   $module=nats_server → Mesaj Yolu Sunucusu bölümü yeniden başlatılır
   $module=occipital → Sohbet Görünümleri bölümü yeniden başlatılır
-  $module=other_service → Adsız hizmet yeniden başlatılır
+  $module=other_service, $service=[unnamed] → Adsız hizmet yeniden başlatılır
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmeti yeniden başlatılır
   $module=plexus → Hizmet Bağlantıları bölümü yeniden başlatılır
   $module=prefrontal → Ajan Koordinasyonu bölümü yeniden başlatılır
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü yeniden başlatılır
@@ -1184,7 +1189,8 @@ settings/effect_together
   $module=nats_hub → Mesaj Yolu Merkezi bölümünün tüm yeni ayarları aynı anda geçerli olur.
   $module=nats_server → Mesaj Yolu Sunucusu bölümünün tüm yeni ayarları aynı anda geçerli olur.
   $module=occipital → Sohbet Görünümleri bölümünün tüm yeni ayarları aynı anda geçerli olur.
-  $module=other_service → Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+  $module=other_service, $service=[unnamed] → Adsız hizmetin tüm yeni ayarları aynı anda geçerli olur.
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmetinin tüm yeni ayarları aynı anda geçerli olur.
   $module=plexus → Hizmet Bağlantıları bölümünün tüm yeni ayarları aynı anda geçerli olur.
   $module=prefrontal → Ajan Koordinasyonu bölümünün tüm yeni ayarları aynı anda geçerli olur.
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün tüm yeni ayarları aynı anda geçerli olur.
@@ -1219,7 +1225,8 @@ settings/effect_waits_start
   $module=nats_hub → Mesaj Yolu Merkezi bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
   $module=nats_server → Mesaj Yolu Sunucusu bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
   $module=occipital → Sohbet Görünümleri bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
-  $module=other_service → Adsız hizmet çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=other_service, $service=[unnamed] → Adsız hizmet çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmeti çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
   $module=plexus → Hizmet Bağlantıları bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
   $module=prefrontal → Ajan Koordinasyonu bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümü çalışmıyor, bu yüzden değişiklik o başlayana kadar bekler.
@@ -1262,7 +1269,8 @@ settings/policy_file
   $module=nats_hub → Mesaj Yolu Merkezi bölümünün ayar dosyası
   $module=nats_server → Mesaj Yolu Sunucusu bölümünün ayar dosyası
   $module=occipital → Sohbet Görünümleri bölümünün ayar dosyası
-  $module=other_service → Adsız hizmetin ayar dosyası
+  $module=other_service, $service=[unnamed] → Adsız hizmetin ayar dosyası
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmetinin ayar dosyası
   $module=plexus → Hizmet Bağlantıları bölümünün ayar dosyası
   $module=prefrontal → Ajan Koordinasyonu bölümünün ayar dosyası
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün ayar dosyası
@@ -1299,7 +1307,8 @@ settings/policy_permissions
   $module=nats_hub → Mesaj Yolu Merkezi bölümünün bildirdiği ihtiyaçlar
   $module=nats_server → Mesaj Yolu Sunucusu bölümünün bildirdiği ihtiyaçlar
   $module=occipital → Sohbet Görünümleri bölümünün bildirdiği ihtiyaçlar
-  $module=other_service → Adsız hizmetin bildirdiği ihtiyaçlar
+  $module=other_service, $service=[unnamed] → Adsız hizmetin bildirdiği ihtiyaçlar
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmetinin bildirdiği ihtiyaçlar
   $module=plexus → Hizmet Bağlantıları bölümünün bildirdiği ihtiyaçlar
   $module=prefrontal → Ajan Koordinasyonu bölümünün bildirdiği ihtiyaçlar
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün bildirdiği ihtiyaçlar
@@ -1330,7 +1339,8 @@ settings/policy_program
   $module=nats_hub → Mesaj Yolu Merkezi bölümünün onaylı programı
   $module=nats_server → Mesaj Yolu Sunucusu bölümünün onaylı programı
   $module=occipital → Sohbet Görünümleri bölümünün onaylı programı
-  $module=other_service → Adsız hizmetin onaylı programı
+  $module=other_service, $service=[unnamed] → Adsız hizmetin onaylı programı
+  $module=other_service, $service=Harbour Studio → “Harbour Studio” hizmetinin onaylı programı
   $module=plexus → Hizmet Bağlantıları bölümünün onaylı programı
   $module=prefrontal → Ajan Koordinasyonu bölümünün onaylı programı
   $module=striatum → Yapay Zekâ Modeli Yönlendirme bölümünün onaylı programı
@@ -1370,7 +1380,8 @@ settings/replaces_unreadable
   $home=[unnamed], $module=nats_hub → Bilgisayardaki Mesaj Yolu Merkezi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=[unnamed], $module=nats_server → Bilgisayardaki Mesaj Yolu Sunucusu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=[unnamed], $module=occipital → Bilgisayardaki Sohbet Görünümleri bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
-  $home=[unnamed], $module=other_service → Bilgisayardaki adsız hizmetin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=other_service, $service=[unnamed] → Bilgisayardaki adsız hizmetin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=[unnamed], $module=other_service, $service=Harbour Studio → Bilgisayardaki “Harbour Studio” hizmetinin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=[unnamed], $module=plexus → Bilgisayardaki Hizmet Bağlantıları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=[unnamed], $module=prefrontal → Bilgisayardaki Ajan Koordinasyonu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=[unnamed], $module=striatum → Bilgisayardaki Yapay Zekâ Modeli Yönlendirme bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
@@ -1399,7 +1410,8 @@ settings/replaces_unreadable
   $home=studio, $module=nats_hub → studio bilgisayarındaki Mesaj Yolu Merkezi bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=studio, $module=nats_server → studio bilgisayarındaki Mesaj Yolu Sunucusu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=studio, $module=occipital → studio bilgisayarındaki Sohbet Görünümleri bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
-  $home=studio, $module=other_service → studio bilgisayarındaki adsız hizmetin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=other_service, $service=[unnamed] → studio bilgisayarındaki adsız hizmetin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
+  $home=studio, $module=other_service, $service=Harbour Studio → studio bilgisayarındaki “Harbour Studio” hizmetinin ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=studio, $module=plexus → studio bilgisayarındaki Hizmet Bağlantıları bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=studio, $module=prefrontal → studio bilgisayarındaki Ajan Koordinasyonu bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
   $home=studio, $module=striatum → studio bilgisayarındaki Yapay Zekâ Modeli Yönlendirme bölümünün ayarları okunamıyor. Onaylarsanız bu ayarların tamamı yenileriyle değiştirilir.
@@ -1560,7 +1572,8 @@ settings/module_title
   $module=nats_hub → Mesaj Yolu Merkezi
   $module=nats_server → Mesaj Yolu Sunucusu
   $module=occipital → Sohbet Görünümleri
-  $module=other_service → Adsız hizmet
+  $module=other_service, $service=[unnamed] → Adsız hizmet
+  $module=other_service, $service=Harbour Studio → Harbour Studio
   $module=plexus → Hizmet Bağlantıları
   $module=prefrontal → Ajan Koordinasyonu
   $module=striatum → Yapay Zekâ Modeli Yönlendirme

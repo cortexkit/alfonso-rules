@@ -1579,6 +1579,12 @@ fonso_chat_missing = { $fonso }’s chat isn’t in the backup.
 # The text below that title.
 fonso_chat_missing_more = Its board, tasks and messages are here, but it can’t answer without its chat. Bring back another backup that has the chat, or hire a new Fonso for its work.
 
+# A Fonso's chat can't take new instructions and tools, because something changed that is fixed when a chat begins. It goes on working as before.
+fonso_chat_takes_no_changes = New instructions and tools don’t reach { $fonso } any more.
+
+# The text below the title of `fonso_chat_takes_no_changes`.
+fonso_chat_takes_no_changes_more = CortexKit changed something that is fixed when a chat begins. { $fonso } still works as before. To bring it up to date, move it to another program: that begins a new chat and keeps its history.
+
 # The first message that starts a Fonso's chat was refused. It's tried again in an hour, or when the model or the folder changes.
 fonso_chat_not_started = { $fonso }’s chat didn’t start.
 

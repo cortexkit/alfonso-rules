@@ -86,7 +86,8 @@ pub enum Do {
         /// The request.
         request: String,
     },
-    /// Send the signed approval to the service. Every time with exactly the stored bytes. Then [`Event::Approved`](crate::Event::Approved).
+    /// Send the signed approval to the service. It comes once [`Do::HandOut`] has its first answer, or after five seconds. Every time with exactly
+    /// the stored bytes. Then [`Event::Approved`](crate::Event::Approved).
     ///
     /// It also comes when the service has the approval already: after a restart, and once more when the time is over until which the others
     /// don't let the new computer in. Then the same bytes only tell how it stands. So keep them until [`Do::Forget`], and give the answer of

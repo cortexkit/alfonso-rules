@@ -19,9 +19,9 @@ Changed: Changed while a command of one of a Fonso’s workers ran.
 Written: The worker wrote: “Tidy the settings”
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 
 === own-file-with-decline-does.json/answers/1/answer/reply/result/elicitation ===
 Who: Approval needed
@@ -43,9 +43,9 @@ Changed: Changed while a command of one of a Fonso’s workers ran.
 Written: The worker wrote: “Tidy the settings”
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 
 === own-file-with-decline-does.json/app_without_config_plan_files/reply/result ===
 Who: Approval needed
@@ -67,9 +67,9 @@ Changed: Changed while a command of one of a Fonso’s workers ran.
 Written: The worker wrote: “Tidy the settings”
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 Yes: Approve with your fingerprint
 
 === own-file.json/answers/0/answer/reply/result/elicitation ===
@@ -93,9 +93,9 @@ Changed: Changed while a command of one of a Fonso’s workers ran.
 Written: The worker wrote: “Tidy the settings”
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 
 === own-file.json/answers/1/answer/reply/result/elicitation ===
 Who: Approval needed
@@ -117,9 +117,9 @@ Changed: Changed while a command of one of a Fonso’s workers ran.
 Written: The worker wrote: “Tidy the settings”
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 
 === own-file.json/app_without_config_plan_files/reply/result ===
 Who: Approval needed
@@ -141,9 +141,9 @@ Changed: Changed while a command of one of a Fonso’s workers ran.
 Written: The worker wrote: “Tidy the settings”
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 Yes: Approve with your fingerprint
 
 === program-before-write.json/answers/0/answer/reply/result/elicitation ===
@@ -164,9 +164,9 @@ New source: Your setting
 Applies: Applies right away
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 
 === program-before-write.json/answers/1/answer/reply/result/elicitation ===
 Who: Approval needed
@@ -185,9 +185,9 @@ New source: Your setting
 Applies: Applies right away
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 
 === program-before-write.json/app_without_config_plan_files/reply/result ===
 Who: Approval needed
@@ -206,9 +206,9 @@ New source: Your setting
 Applies: Applies right away
 Details: Exact values
 Effects: When it takes effect
-Module: Unnamed service
+Module: a
 Effect: Applies right away
-Effect: All new settings of Unnamed service take effect together.
+Effect: All new settings of “a” take effect together.
 Yes: Approve with your fingerprint
 
 === project-file-with-decline-does.json/answers/0/answer/reply/result/elicitation ===

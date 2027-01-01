@@ -105,6 +105,7 @@ host_note_tool_interrupted = Du hast die Antwort während eines Werkzeugaufrufs 
 host_note_continued_after_interruption = Die Antwort ist abgebrochen. Deshalb wurde der Fonso gebeten, weiterzumachen.
 host_note_continued_after_restart = Das Agentenprogramm des Fonsos wurde neu gestartet. Deshalb wurde der Fonso gebeten, weiterzumachen.
 host_note_continued_after_output_limit = Die Antwort hat ihr Längenlimit erreicht. Deshalb wurde der Fonso gebeten, weiterzumachen.
+host_note_answer_check = Der Fonso hatte dir noch nicht geantwortet. Deshalb wurde er daran erinnert.
 explanation_runner = das Agentenprogramm
 explanation_plugin = das Plugin für die Anmeldung
 explanation_host = das Programm, in dem der Fonso läuft
@@ -354,8 +355,12 @@ spend_dictation_unknown = Diktat abgebrochen: Wegen eines Ausgabenlimits ist wei
 spend_dictation_declined = Diktat abgebrochen: Du hast der Ausgabe dafür nicht zugestimmt.
 spend_send_changed = Die Prüfung der Kosten galt für einen anderen Schlüssel oder Betrag. Sende die Nachricht noch einmal, um die aktuellen Kosten zu prüfen.
 spend_send_declined = Du hast der Ausgabe für diese Nachricht nicht zugestimmt. Deshalb wurde sie nicht gesendet.
+spend_send_limit = Nicht gesendet: Ein Ausgabenlimit wurde erreicht.
+spend_send_offline = Nicht gesendet: Was deine anderen Computer ausgegeben haben, kann gerade nicht geprüft werden.
 spend_run_changed = Keine Antwort: Die Prüfung der Kosten galt für einen anderen Schlüssel oder Betrag. Sende eine neue Nachricht, um die aktuellen Kosten zu prüfen.
 spend_run_declined = Du hast der Ausgabe für den nächsten Schritt nicht zugestimmt. Deshalb hört die Antwort hier auf.
+spend_run_limit = Die Antwort wurde gestoppt: Ein Ausgabenlimit wurde erreicht.
+spend_run_offline = Die Antwort wurde gestoppt: Was deine anderen Computer ausgegeben haben, kann gerade nicht geprüft werden.
 
 account_limit = { $window ->
     [five_hour] Keine Antwort: Das Konto des Fonsos hat sein 5-Stunden-Limit erreicht.

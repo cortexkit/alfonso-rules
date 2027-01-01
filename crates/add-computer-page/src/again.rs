@@ -5,6 +5,9 @@ use crate::Steady;
 /// After that an order without an answer counts as lost.
 const ANSWERS: Steady = 30_000;
 
+/// So long another order waits for this one's answer.
+const GOES_FIRST: Steady = 5_000;
+
 /// When the same order goes out the next time.
 #[derive(Clone, Debug)]
 pub(crate) struct Again {
@@ -33,6 +36,12 @@ impl Again {
 
     pub(crate) fn is_out(&self) -> bool {
         self.is_out
+    }
+
+    /// Until when an order waits that has to arrive after this one. `None` once this one has an answer, whatever it says.
+    pub(crate) fn goes_first_until(&self) -> Option<Steady> {
+        self.is_out
+            .then(|| self.at.saturating_sub(ANSWERS).saturating_add(GOES_FIRST))
     }
 
     /// Whether this is the answer that is awaited.

@@ -16,7 +16,7 @@ The contract is in the Approvals [requester](https://github.com/cortexkit/cingul
 
 `returned-computer-card-v2/` is from Connected Devices: the requests of a computer that is back in the account, and the answers to them.
 
-`notice-words-v1/` contains recordings of Agent Coordination: 58 rows from the notice list of 0.1.20, and from 0.1.11 two alerts with their opened contents, and the notices of a room. Its README explains how they were recorded. `tests/notices.rs` compares the recorded English with the text rendered from the supplied facts.
+`notice-words-v1/` contains recordings of Agent Coordination: 59 rows from the notice list of 0.1.21, and from 0.1.11 two alerts with their opened contents, and the notices of a room. Its README explains how they were recorded. `tests/notices.rs` compares the recorded English with the text rendered from the supplied facts.
 
 `approvals-cards-v1/` has 12 whole cards that Approvals writes itself, as an app gets them: a file, a folder or a command that somebody asks for, a folder that macOS keeps closed, and a command outside the sandbox. They come from the same generator as `card-words-v1/cards.json`, in its later version for Approvals 0.89.0. The reason and the text for no answer belong to the module that asks and are `"as_written"` here. The words are in `cause-words/words/cingulate`, and `tests/pages/approvals-cards.*.txt` has each card as a person reads it. Invented cards for what isn't recorded are in `tests/filings/approvals-cards.json`.
 

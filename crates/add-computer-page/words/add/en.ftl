@@ -153,9 +153,13 @@ update_here = Update Alfonso on { WORDS($device, -add-this-device) }. Then use t
 update_there = The new computer needs a newer CortexKit.
 full = Your account has as many computers as it can have. Remove one first.
 elsewhere = “{ $name }” belongs to another account. Take it out there first.
+# The next ones with “_unnamed” stand there when only the code was typed, so nobody knows the new computer’s name yet.
+elsewhere_unnamed = The new computer belongs to another account. Take it out there first.
 in_account = “{ $name }” is in your account already.
+in_account_unnamed = The new computer is in your account already.
 # The new computer needs new keys, which it makes when somebody begins again there.
 key_retired = “{ $name }” can’t be added like this. Start again there.
+key_retired_unnamed = The new computer can’t be added like this. Start again there.
 deleting = Your account is being deleted. Cancel that first.
 signed_out = Sign in first. Then use the code once more.
 no_key = { WORDS($device, -add-this-device-first) } can’t approve anything for your account yet.

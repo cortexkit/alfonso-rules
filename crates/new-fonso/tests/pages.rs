@@ -38,6 +38,7 @@ fn workspace(
         name: name.into(),
         projects,
         fonsos,
+        known_by: Vec::new(),
     }
 }
 

@@ -171,6 +171,7 @@ fn a_model_is_named_by_its_provider_and_id_together() {
             ),
         ] {
             let naming = Naming {
+                whose: crate::transcript::Whose::Fonso,
                 computer: None,
                 models: Some(&names),
             };

@@ -25,7 +25,10 @@ applies_next = { $module ->
     [nats_hub] “{ -message-bus-hub }”下次启动时生效
     [nats_server] “{ -message-bus-server }”下次启动时生效
     [occipital] “{ -chat-views }”下次启动时生效
-   *[other_service] “{ -unnamed-service }”下次启动时生效
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”下次启动时生效
+           *[other] “{ $service }”下次启动时生效
+        }
     [plexus] “{ -service-connections }”下次启动时生效
     [prefrontal] “{ -agent-coordination }”下次启动时生效
     [striatum] “{ -ai-model-routing }”下次启动时生效
@@ -57,7 +60,10 @@ applies_reconnect = { $module ->
     [nats_hub] “{ -message-bus-hub }”重新连接后生效
     [nats_server] “{ -message-bus-server }”重新连接后生效
     [occipital] “{ -chat-views }”重新连接后生效
-   *[other_service] “{ -unnamed-service }”重新连接后生效
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”重新连接后生效
+           *[other] “{ $service }”重新连接后生效
+        }
     [plexus] “{ -service-connections }”重新连接后生效
     [prefrontal] “{ -agent-coordination }”重新连接后生效
     [striatum] “{ -ai-model-routing }”重新连接后生效
@@ -88,7 +94,10 @@ applies_restart = { $module ->
     [nats_hub] “{ -message-bus-hub }”重新启动后生效
     [nats_server] “{ -message-bus-server }”重新启动后生效
     [occipital] “{ -chat-views }”重新启动后生效
-   *[other_service] “{ -unnamed-service }”重新启动后生效
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”重新启动后生效
+           *[other] “{ $service }”重新启动后生效
+        }
     [plexus] “{ -service-connections }”重新启动后生效
     [prefrontal] “{ -agent-coordination }”重新启动后生效
     [striatum] “{ -ai-model-routing }”重新启动后生效
@@ -158,7 +167,10 @@ effect_reconnect = { $module ->
     [nats_hub] “{ -message-bus-hub }”现有的连接会断开，然后重新建立。
     [nats_server] “{ -message-bus-server }”现有的连接会断开，然后重新建立。
     [occipital] “{ -chat-views }”现有的连接会断开，然后重新建立。
-   *[other_service] “{ -unnamed-service }”现有的连接会断开，然后重新建立。
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”现有的连接会断开，然后重新建立。
+           *[other] “{ $service }”现有的连接会断开，然后重新建立。
+        }
     [plexus] “{ -service-connections }”现有的连接会断开，然后重新建立。
     [prefrontal] “{ -agent-coordination }”现有的连接会断开，然后重新建立。
     [striatum] “{ -ai-model-routing }”现有的连接会断开，然后重新建立。
@@ -189,7 +201,10 @@ effect_restart = { $module ->
     [nats_hub] 重新启动“{ -message-bus-hub }”
     [nats_server] 重新启动“{ -message-bus-server }”
     [occipital] 重新启动“{ -chat-views }”
-   *[other_service] 重新启动“{ -unnamed-service }”
+   *[other_service] { $service ->
+            [unnamed] 重新启动“{ -unnamed-service }”
+           *[other] 重新启动“{ $service }”
+        }
     [plexus] 重新启动“{ -service-connections }”
     [prefrontal] 重新启动“{ -agent-coordination }”
     [striatum] 重新启动“{ -ai-model-routing }”
@@ -220,7 +235,10 @@ effect_together = { $module ->
     [nats_hub] “{ -message-bus-hub }”的所有新设置会同时生效。
     [nats_server] “{ -message-bus-server }”的所有新设置会同时生效。
     [occipital] “{ -chat-views }”的所有新设置会同时生效。
-   *[other_service] “{ -unnamed-service }”的所有新设置会同时生效。
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”的所有新设置会同时生效。
+           *[other] “{ $service }”的所有新设置会同时生效。
+        }
     [plexus] “{ -service-connections }”的所有新设置会同时生效。
     [prefrontal] “{ -agent-coordination }”的所有新设置会同时生效。
     [striatum] “{ -ai-model-routing }”的所有新设置会同时生效。
@@ -255,7 +273,10 @@ effect_waits_start = { $module ->
     [nats_hub] “{ -message-bus-hub }”没有运行，要等它启动后才会生效。
     [nats_server] “{ -message-bus-server }”没有运行，要等它启动后才会生效。
     [occipital] “{ -chat-views }”没有运行，要等它启动后才会生效。
-   *[other_service] “{ -unnamed-service }”没有运行，要等它启动后才会生效。
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”没有运行，要等它启动后才会生效。
+           *[other] “{ $service }”没有运行，要等它启动后才会生效。
+        }
     [plexus] “{ -service-connections }”没有运行，要等它启动后才会生效。
     [prefrontal] “{ -agent-coordination }”没有运行，要等它启动后才会生效。
     [striatum] “{ -ai-model-routing }”没有运行，要等它启动后才会生效。
@@ -290,7 +311,10 @@ policy_file = { $module ->
     [nats_hub] “{ -message-bus-hub }”的设置文件
     [nats_server] “{ -message-bus-server }”的设置文件
     [occipital] “{ -chat-views }”的设置文件
-   *[other_service] “{ -unnamed-service }”的设置文件
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”的设置文件
+           *[other] “{ $service }”的设置文件
+        }
     [plexus] “{ -service-connections }”的设置文件
     [prefrontal] “{ -agent-coordination }”的设置文件
     [striatum] “{ -ai-model-routing }”的设置文件
@@ -323,7 +347,10 @@ policy_permissions = { $module ->
     [nats_hub] “{ -message-bus-hub }”声明的需求
     [nats_server] “{ -message-bus-server }”声明的需求
     [occipital] “{ -chat-views }”声明的需求
-   *[other_service] “{ -unnamed-service }”声明的需求
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”声明的需求
+           *[other] “{ $service }”声明的需求
+        }
     [plexus] “{ -service-connections }”声明的需求
     [prefrontal] “{ -agent-coordination }”声明的需求
     [striatum] “{ -ai-model-routing }”声明的需求
@@ -354,7 +381,10 @@ policy_program = { $module ->
     [nats_hub] 为“{ -message-bus-hub }”批准的程序
     [nats_server] 为“{ -message-bus-server }”批准的程序
     [occipital] 为“{ -chat-views }”批准的程序
-   *[other_service] 为“{ -unnamed-service }”批准的程序
+   *[other_service] { $service ->
+            [unnamed] 为“{ -unnamed-service }”批准的程序
+           *[other] 为“{ $service }”批准的程序
+        }
     [plexus] 为“{ -service-connections }”批准的程序
     [prefrontal] 为“{ -agent-coordination }”批准的程序
     [striatum] 为“{ -ai-model-routing }”批准的程序
@@ -451,10 +481,16 @@ replaces_unreadable = { $module ->
         [unnamed] 无法读取电脑上“{ -chat-views }”的设置。如果批准，这些设置会被全部取代。
        *[other] 无法读取 { $home } 上“{ -chat-views }”的设置。如果批准，这些设置会被全部取代。
     }
-   *[other_service] { $home ->
-        [unnamed] 无法读取电脑上“{ -unnamed-service }”的设置。如果批准，这些设置会被全部取代。
-       *[other] 无法读取 { $home } 上“{ -unnamed-service }”的设置。如果批准，这些设置会被全部取代。
-    }
+   *[other_service] { $service ->
+            [unnamed] { $home ->
+                [unnamed] 无法读取电脑上“{ -unnamed-service }”的设置。如果批准，这些设置会被全部取代。
+               *[other] 无法读取 { $home } 上“{ -unnamed-service }”的设置。如果批准，这些设置会被全部取代。
+            }
+           *[other] { $home ->
+                [unnamed] 无法读取电脑上“{ $service }”的设置。如果批准，这些设置会被全部取代。
+               *[other] 无法读取 { $home } 上“{ $service }”的设置。如果批准，这些设置会被全部取代。
+            }
+        }
     [plexus] { $home ->
         [unnamed] 无法读取电脑上“{ -service-connections }”的设置。如果批准，这些设置会被全部取代。
        *[other] 无法读取 { $home } 上“{ -service-connections }”的设置。如果批准，这些设置会被全部取代。
@@ -546,7 +582,10 @@ module_title = { $module ->
     [nats_hub] “{ -message-bus-hub }”
     [nats_server] “{ -message-bus-server }”
     [occipital] “{ -chat-views }”
-   *[other_service] “{ -unnamed-service }”
+   *[other_service] { $service ->
+            [unnamed] “{ -unnamed-service }”
+           *[other] “{ $service }”
+        }
     [plexus] “{ -service-connections }”
     [prefrontal] “{ -agent-coordination }”
     [striatum] “{ -ai-model-routing }”

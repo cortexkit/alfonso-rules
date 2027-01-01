@@ -948,7 +948,8 @@ settings/applies_next
   $module=nats_hub → “消息总线中心”下次启动时生效
   $module=nats_server → “消息总线服务器”下次启动时生效
   $module=occipital → “聊天视图”下次启动时生效
-  $module=other_service → “未命名的服务”下次启动时生效
+  $module=other_service, $service=[unnamed] → “未命名的服务”下次启动时生效
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”下次启动时生效
   $module=plexus → “服务连接”下次启动时生效
   $module=prefrontal → “智能体协调”下次启动时生效
   $module=striatum → “AI 模型路由”下次启动时生效
@@ -982,7 +983,8 @@ settings/applies_reconnect
   $module=nats_hub → “消息总线中心”重新连接后生效
   $module=nats_server → “消息总线服务器”重新连接后生效
   $module=occipital → “聊天视图”重新连接后生效
-  $module=other_service → “未命名的服务”重新连接后生效
+  $module=other_service, $service=[unnamed] → “未命名的服务”重新连接后生效
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”重新连接后生效
   $module=plexus → “服务连接”重新连接后生效
   $module=prefrontal → “智能体协调”重新连接后生效
   $module=striatum → “AI 模型路由”重新连接后生效
@@ -1013,7 +1015,8 @@ settings/applies_restart
   $module=nats_hub → “消息总线中心”重新启动后生效
   $module=nats_server → “消息总线服务器”重新启动后生效
   $module=occipital → “聊天视图”重新启动后生效
-  $module=other_service → “未命名的服务”重新启动后生效
+  $module=other_service, $service=[unnamed] → “未命名的服务”重新启动后生效
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”重新启动后生效
   $module=plexus → “服务连接”重新启动后生效
   $module=prefrontal → “智能体协调”重新启动后生效
   $module=striatum → “AI 模型路由”重新启动后生效
@@ -1119,7 +1122,8 @@ settings/effect_reconnect
   $module=nats_hub → “消息总线中心”现有的连接会断开，然后重新建立。
   $module=nats_server → “消息总线服务器”现有的连接会断开，然后重新建立。
   $module=occipital → “聊天视图”现有的连接会断开，然后重新建立。
-  $module=other_service → “未命名的服务”现有的连接会断开，然后重新建立。
+  $module=other_service, $service=[unnamed] → “未命名的服务”现有的连接会断开，然后重新建立。
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”现有的连接会断开，然后重新建立。
   $module=plexus → “服务连接”现有的连接会断开，然后重新建立。
   $module=prefrontal → “智能体协调”现有的连接会断开，然后重新建立。
   $module=striatum → “AI 模型路由”现有的连接会断开，然后重新建立。
@@ -1150,7 +1154,8 @@ settings/effect_restart
   $module=nats_hub → 重新启动“消息总线中心”
   $module=nats_server → 重新启动“消息总线服务器”
   $module=occipital → 重新启动“聊天视图”
-  $module=other_service → 重新启动“未命名的服务”
+  $module=other_service, $service=[unnamed] → 重新启动“未命名的服务”
+  $module=other_service, $service=Harbour Studio → 重新启动“Harbour Studio”
   $module=plexus → 重新启动“服务连接”
   $module=prefrontal → 重新启动“智能体协调”
   $module=striatum → 重新启动“AI 模型路由”
@@ -1181,7 +1186,8 @@ settings/effect_together
   $module=nats_hub → “消息总线中心”的所有新设置会同时生效。
   $module=nats_server → “消息总线服务器”的所有新设置会同时生效。
   $module=occipital → “聊天视图”的所有新设置会同时生效。
-  $module=other_service → “未命名的服务”的所有新设置会同时生效。
+  $module=other_service, $service=[unnamed] → “未命名的服务”的所有新设置会同时生效。
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”的所有新设置会同时生效。
   $module=plexus → “服务连接”的所有新设置会同时生效。
   $module=prefrontal → “智能体协调”的所有新设置会同时生效。
   $module=striatum → “AI 模型路由”的所有新设置会同时生效。
@@ -1216,7 +1222,8 @@ settings/effect_waits_start
   $module=nats_hub → “消息总线中心”没有运行，要等它启动后才会生效。
   $module=nats_server → “消息总线服务器”没有运行，要等它启动后才会生效。
   $module=occipital → “聊天视图”没有运行，要等它启动后才会生效。
-  $module=other_service → “未命名的服务”没有运行，要等它启动后才会生效。
+  $module=other_service, $service=[unnamed] → “未命名的服务”没有运行，要等它启动后才会生效。
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”没有运行，要等它启动后才会生效。
   $module=plexus → “服务连接”没有运行，要等它启动后才会生效。
   $module=prefrontal → “智能体协调”没有运行，要等它启动后才会生效。
   $module=striatum → “AI 模型路由”没有运行，要等它启动后才会生效。
@@ -1259,7 +1266,8 @@ settings/policy_file
   $module=nats_hub → “消息总线中心”的设置文件
   $module=nats_server → “消息总线服务器”的设置文件
   $module=occipital → “聊天视图”的设置文件
-  $module=other_service → “未命名的服务”的设置文件
+  $module=other_service, $service=[unnamed] → “未命名的服务”的设置文件
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”的设置文件
   $module=plexus → “服务连接”的设置文件
   $module=prefrontal → “智能体协调”的设置文件
   $module=striatum → “AI 模型路由”的设置文件
@@ -1296,7 +1304,8 @@ settings/policy_permissions
   $module=nats_hub → “消息总线中心”声明的需求
   $module=nats_server → “消息总线服务器”声明的需求
   $module=occipital → “聊天视图”声明的需求
-  $module=other_service → “未命名的服务”声明的需求
+  $module=other_service, $service=[unnamed] → “未命名的服务”声明的需求
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”声明的需求
   $module=plexus → “服务连接”声明的需求
   $module=prefrontal → “智能体协调”声明的需求
   $module=striatum → “AI 模型路由”声明的需求
@@ -1327,7 +1336,8 @@ settings/policy_program
   $module=nats_hub → 为“消息总线中心”批准的程序
   $module=nats_server → 为“消息总线服务器”批准的程序
   $module=occipital → 为“聊天视图”批准的程序
-  $module=other_service → 为“未命名的服务”批准的程序
+  $module=other_service, $service=[unnamed] → 为“未命名的服务”批准的程序
+  $module=other_service, $service=Harbour Studio → 为“Harbour Studio”批准的程序
   $module=plexus → 为“服务连接”批准的程序
   $module=prefrontal → 为“智能体协调”批准的程序
   $module=striatum → 为“AI 模型路由”批准的程序
@@ -1367,7 +1377,8 @@ settings/replaces_unreadable
   $home=[unnamed], $module=nats_hub → 无法读取电脑上“消息总线中心”的设置。如果批准，这些设置会被全部取代。
   $home=[unnamed], $module=nats_server → 无法读取电脑上“消息总线服务器”的设置。如果批准，这些设置会被全部取代。
   $home=[unnamed], $module=occipital → 无法读取电脑上“聊天视图”的设置。如果批准，这些设置会被全部取代。
-  $home=[unnamed], $module=other_service → 无法读取电脑上“未命名的服务”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=other_service, $service=[unnamed] → 无法读取电脑上“未命名的服务”的设置。如果批准，这些设置会被全部取代。
+  $home=[unnamed], $module=other_service, $service=Harbour Studio → 无法读取电脑上“Harbour Studio”的设置。如果批准，这些设置会被全部取代。
   $home=[unnamed], $module=plexus → 无法读取电脑上“服务连接”的设置。如果批准，这些设置会被全部取代。
   $home=[unnamed], $module=prefrontal → 无法读取电脑上“智能体协调”的设置。如果批准，这些设置会被全部取代。
   $home=[unnamed], $module=striatum → 无法读取电脑上“AI 模型路由”的设置。如果批准，这些设置会被全部取代。
@@ -1396,7 +1407,8 @@ settings/replaces_unreadable
   $home=studio, $module=nats_hub → 无法读取 studio 上“消息总线中心”的设置。如果批准，这些设置会被全部取代。
   $home=studio, $module=nats_server → 无法读取 studio 上“消息总线服务器”的设置。如果批准，这些设置会被全部取代。
   $home=studio, $module=occipital → 无法读取 studio 上“聊天视图”的设置。如果批准，这些设置会被全部取代。
-  $home=studio, $module=other_service → 无法读取 studio 上“未命名的服务”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=other_service, $service=[unnamed] → 无法读取 studio 上“未命名的服务”的设置。如果批准，这些设置会被全部取代。
+  $home=studio, $module=other_service, $service=Harbour Studio → 无法读取 studio 上“Harbour Studio”的设置。如果批准，这些设置会被全部取代。
   $home=studio, $module=plexus → 无法读取 studio 上“服务连接”的设置。如果批准，这些设置会被全部取代。
   $home=studio, $module=prefrontal → 无法读取 studio 上“智能体协调”的设置。如果批准，这些设置会被全部取代。
   $home=studio, $module=striatum → 无法读取 studio 上“AI 模型路由”的设置。如果批准，这些设置会被全部取代。
@@ -1557,7 +1569,8 @@ settings/module_title
   $module=nats_hub → “消息总线中心”
   $module=nats_server → “消息总线服务器”
   $module=occipital → “聊天视图”
-  $module=other_service → “未命名的服务”
+  $module=other_service, $service=[unnamed] → “未命名的服务”
+  $module=other_service, $service=Harbour Studio → “Harbour Studio”
   $module=plexus → “服务连接”
   $module=prefrontal → “智能体协调”
   $module=striatum → “AI 模型路由”

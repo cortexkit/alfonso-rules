@@ -103,6 +103,7 @@ host_note_tool_interrupted = Vous avez arrêté la réponse pendant un appel d�
 host_note_continued_after_interruption = La réponse a été coupée. Le Fonso a donc reçu une demande de continuer.
 host_note_continued_after_restart = Le programme hôte du Fonso a redémarré. Le Fonso a donc reçu une demande de continuer.
 host_note_continued_after_output_limit = La réponse a atteint sa limite de longueur. Le Fonso a donc reçu une demande de continuer.
+host_note_answer_check = Le Fonso ne vous avait pas encore répondu. Un rappel lui a donc été envoyé.
 explanation_runner = le programme qui exécute le Fonso
 explanation_plugin = son extension de connexion
 explanation_host = son programme hôte
@@ -346,8 +347,12 @@ spend_dictation_unknown = Dictée arrêtée : une limite de dépenses la bloque
 spend_dictation_declined = Dictée arrêtée : vous n’avez pas autorisé cette dépense.
 spend_send_changed = La vérification des dépenses portait sur une autre clé ou un autre coût. Renvoyez le message pour vérifier le coût actuel.
 spend_send_declined = Vous n’avez pas autorisé la dépense liée à ce message. Il n’a donc pas été envoyé.
+spend_send_limit = Message non envoyé : une limite de dépenses a été atteinte.
+spend_send_offline = Message non envoyé : les dépenses de vos autres ordinateurs ne peuvent pas être vérifiées pour le moment.
 spend_run_changed = Pas de réponse : la vérification des dépenses portait sur une autre clé ou un autre coût. Envoyez un nouveau message pour vérifier le coût actuel.
 spend_run_declined = Vous n’avez pas autorisé la dépense liée à l’étape suivante. La réponse s’est donc arrêtée ici.
+spend_run_limit = La réponse s’est arrêtée : une limite de dépenses a été atteinte.
+spend_run_offline = La réponse s’est arrêtée : les dépenses de vos autres ordinateurs ne peuvent pas être vérifiées pour le moment.
 account_limit = { $window ->
     [five_hour] Pas de réponse : le compte du Fonso a atteint sa limite de 5 heures.
     [seven_day] Pas de réponse : le compte du Fonso a atteint sa limite hebdomadaire.

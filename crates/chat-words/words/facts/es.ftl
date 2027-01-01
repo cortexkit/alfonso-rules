@@ -103,6 +103,7 @@ host_note_tool_interrupted = Detuviste la respuesta durante una llamada a una he
 host_note_continued_after_interruption = La respuesta se cortó, así que se le pidió al Fonso que continuara.
 host_note_continued_after_restart = El programa anfitrión del Fonso se reinició, así que se le pidió al Fonso que continuara.
 host_note_continued_after_output_limit = La respuesta alcanzó su límite de longitud, así que se le pidió al Fonso que continuara.
+host_note_answer_check = El Fonso aún no te había respondido, así que se le recordó que lo hiciera.
 explanation_runner = su programa de agentes
 explanation_plugin = su complemento de inicio de sesión
 explanation_host = su programa anfitrión
@@ -346,8 +347,12 @@ spend_dictation_unknown = El dictado se detuvo: un límite de gasto lo impide po
 spend_dictation_declined = El dictado se detuvo: no autorizaste el gasto.
 spend_send_changed = La comprobación del gasto era para otra clave de API u otro coste. Envía el mensaje de nuevo para comprobar el coste actual.
 spend_send_declined = No autorizaste el gasto de este mensaje, así que no se envió.
+spend_send_limit = No se envió: se alcanzó un límite de gasto.
+spend_send_offline = No se envió: en este momento no se puede comprobar lo que han gastado tus otros equipos.
 spend_run_changed = Sin respuesta: la comprobación del gasto era para otra clave de API u otro coste. Envía un mensaje nuevo para comprobar el coste actual.
 spend_run_declined = No autorizaste el gasto del siguiente paso, así que la respuesta se detuvo aquí.
+spend_run_limit = La respuesta se detuvo: se alcanzó un límite de gasto.
+spend_run_offline = La respuesta se detuvo: en este momento no se puede comprobar lo que han gastado tus otros equipos.
 account_limit = { $window ->
     [five_hour] Sin respuesta: la cuenta del Fonso ha alcanzado su límite de 5 horas.
     [seven_day] Sin respuesta: la cuenta del Fonso ha alcanzado su límite semanal.

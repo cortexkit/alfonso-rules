@@ -507,6 +507,11 @@ facts/full_message_missing
     Fonsoyu çalıştıran programdan gelen yanıtta bu mesaj yoktu.
 
 
+facts/host_note_answer_check
+    The Fonso hadn’t answered you yet, so it was reminded.
+    Fonso size henüz yanıt vermediği için ona bir hatırlatma gönderildi.
+
+
 facts/host_note_continued_after_interruption
     The reply was cut off, so the Fonso was asked to go on.
     Yanıt yarıda kesildi, bu yüzden Fonsodan devam etmesi istendi.
@@ -1621,6 +1626,16 @@ facts/spend_run_declined
     Sonraki adım için harcama yapılmasına izin vermediğinizden yanıt burada durdu.
 
 
+facts/spend_run_limit
+    The reply stopped: a spending limit was reached.
+    Yanıt burada sona erdi: bir harcama sınırına ulaşıldı.
+
+
+facts/spend_run_offline
+    The reply stopped: what your other computers have spent can’t be checked right now.
+    Yanıt burada sona erdi: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
+
+
 facts/spend_send_changed
     The spending check was for a different key or cost. Send it again to check the current cost.
     Harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için mesajı yeniden gönderin.
@@ -1629,6 +1644,16 @@ facts/spend_send_changed
 facts/spend_send_declined
     You didn’t allow what this message costs, so it wasn’t sent.
     Bu mesajı göndermek için harcama yapılmasına izin vermediğinizden mesaj gönderilmedi.
+
+
+facts/spend_send_limit
+    Not sent: a spending limit was reached.
+    Mesaj gönderilmedi: bir harcama sınırına ulaşıldı.
+
+
+facts/spend_send_offline
+    Not sent: what your other computers have spent can’t be checked right now.
+    Mesaj gönderilmedi: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
 
 
 facts/spend_sign_in_daily_reached

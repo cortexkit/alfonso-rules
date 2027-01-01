@@ -103,6 +103,7 @@ host_note_tool_interrupted = Yanıtı bir araç çağrısı sırasında durdurdu
 host_note_continued_after_interruption = Yanıt yarıda kesildi, bu yüzden Fonsodan devam etmesi istendi.
 host_note_continued_after_restart = Fonsoyu çalıştıran program yeniden başladı, bu yüzden Fonsodan devam etmesi istendi.
 host_note_continued_after_output_limit = Yanıt uzunluk sınırına ulaştı, bu yüzden Fonsodan devam etmesi istendi.
+host_note_answer_check = Fonso size henüz yanıt vermediği için ona bir hatırlatma gönderildi.
 explanation_runner = Fonsonun modelini çalıştıran program
 explanation_plugin = oturum açma eklentisi
 explanation_host = Fonsoyu çalıştıran program
@@ -342,8 +343,12 @@ spend_dictation_unknown = Dikte durdu: bir harcama sınırı şimdilik buna izin
 spend_dictation_declined = Dikte için harcama yapılmasına izin vermediğinizden dikte durdu.
 spend_send_changed = Harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için mesajı yeniden gönderin.
 spend_send_declined = Bu mesajı göndermek için harcama yapılmasına izin vermediğinizden mesaj gönderilmedi.
+spend_send_limit = Mesaj gönderilmedi: bir harcama sınırına ulaşıldı.
+spend_send_offline = Mesaj gönderilmedi: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
 spend_run_changed = Yanıt gelmedi: harcama kontrolü başka bir anahtar veya tutar için yapılmıştı. Güncel tutarın kontrol edilmesi için yeni bir mesaj gönderin.
 spend_run_declined = Sonraki adım için harcama yapılmasına izin vermediğinizden yanıt burada durdu.
+spend_run_limit = Yanıt burada sona erdi: bir harcama sınırına ulaşıldı.
+spend_run_offline = Yanıt burada sona erdi: diğer bilgisayarlarınızın ne kadar harcadığı şu anda kontrol edilemiyor.
 account_limit = { $window ->
     [five_hour] Yanıt gelmedi: Fonsonun kullandığı hesap 5 saatlik sınırına ulaştı.
     [seven_day] Yanıt gelmedi: Fonsonun kullandığı hesap haftalık sınırına ulaştı.

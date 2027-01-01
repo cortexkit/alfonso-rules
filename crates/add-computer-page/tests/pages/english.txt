@@ -30,6 +30,24 @@ looking
   text    Looking for the computer…
   button  Cancel
 
+refused before there is a name: Elsewhere
+  title   Add a computer
+  text    The new computer belongs to another account. Take it out there first.
+  button  Scan again
+  button  Close
+
+refused before there is a name: Here
+  title   Add a computer
+  text    The new computer is in your account already.
+  button  Open the list of computers
+  button  Close
+
+refused before there is a name: KeyRetired
+  title   Add a computer
+  text    The new computer can’t be added like this. Start again there.
+  button  Scan again
+  button  Close
+
 the same network
   title   Add “Test Mac” to your computers?
   text    Only if it’s yours and you’re setting it up right now. It’s in this phone’s network.

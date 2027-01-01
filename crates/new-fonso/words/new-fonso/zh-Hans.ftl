@@ -26,6 +26,7 @@ unnamed_project = 未命名的项目
 project_count = { NUMBER($count) } 个项目
 fonso_count = { NUMBER($count) } 个 Fonso
 counts = { $projects } · { $fonsos }
+known_by = { $names } · { $counts }
 new_workspace = 新建工作区…
 type_name = 输入名称
 create_workspace = 创建工作区“{ $name }”

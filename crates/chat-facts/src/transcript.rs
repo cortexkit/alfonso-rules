@@ -338,7 +338,7 @@ impl SayMessage {
 
 /// A note the chat's host program wrote into the chat, by the `hostCode`
 /// Occipital serves on it: why the reply stopped, or why the agent was asked
-/// to go on. The same codes may come from any runner, so the words name the
+/// to go on or to answer. The same codes may come from any runner, so the words name the
 /// agent and its host, never one program, as the phone's do.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum HostNote {
@@ -352,6 +352,8 @@ pub enum HostNote {
     ContinuedAfterRestart,
     /// The reply stopped at its length limit.
     ContinuedAfterOutputLimit,
+    /// The agent ended its turn without answering the person, and was reminded.
+    AnswerCheck,
 }
 
 impl HostNote {
@@ -364,6 +366,7 @@ impl HostNote {
             "continued_after_interruption" => Some(Self::ContinuedAfterInterruption),
             "continued_after_restart" => Some(Self::ContinuedAfterRestart),
             "continued_after_output_limit" => Some(Self::ContinuedAfterOutputLimit),
+            "answer_check" => Some(Self::AnswerCheck),
             _ => None,
         }
     }
@@ -376,6 +379,7 @@ impl HostNote {
             Self::ContinuedAfterInterruption => "continued_after_interruption",
             Self::ContinuedAfterRestart => "continued_after_restart",
             Self::ContinuedAfterOutputLimit => "continued_after_output_limit",
+            Self::AnswerCheck => "answer_check",
         }
     }
 
@@ -391,6 +395,7 @@ impl HostNote {
             Self::ContinuedAfterOutputLimit => {
                 facts::host_note_continued_after_output_limit(language)
             }
+            Self::AnswerCheck => facts::host_note_answer_check(language),
         })
     }
 }
@@ -1271,6 +1276,13 @@ impl RunError {
     /// The run ended because the person didn't allow its next step's cost.
     pub fn cost_was_declined(&self) -> bool {
         service_answers::cost_was_declined([self.provider_code.as_deref()], self.detail.as_ref())
+    }
+
+    /// The line of a run that the Spending Tracker ended, if the runner says why.
+    fn at_limit(&self, language: Language) -> Option<String> {
+        let limit = self.detail.as_ref()?.get("limit")?;
+        let reason = limit.get("reason").and_then(Value::as_str);
+        crate::spend_pause::ended(reason, self.nothing_ran, language)
     }
 
     /// The run ended because its program couldn't use the chosen effort.

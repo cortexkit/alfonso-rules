@@ -251,12 +251,25 @@ impl App {
         (kept, receipt)
     }
 
-    /// Up to the running approval. Gives what was stored, and the orders.
+    /// Up to the running approval, with the signed statements on their way, too. Gives what was stored, and the orders.
     pub fn approve(&mut self) -> (Kept, Vec<Do>) {
         let (_, receipt) = self.send();
         let orders = self.give(Event::Receipt(receipt, Receipt::Stored));
         let kept = kept(&orders);
-        (kept, self.give(Event::Stored(number!(orders, Store), true)))
+        let orders = self.give(Event::Stored(number!(orders, Store), true));
+        (kept, self.and_the_approval(orders))
+    }
+
+    /// Nothing answers to the signed statements in these orders, so the approval follows after its five seconds.
+    pub fn and_the_approval(&mut self, mut orders: Vec<Do>) -> Vec<Do> {
+        number!(orders, HandOut);
+        assert!(
+            !orders
+                .iter()
+                .any(|order| matches!(order, Do::Approve { .. }))
+        );
+        orders.extend(self.wait(5_000));
+        orders
     }
 
     /// Up to “Done”. Gives the orders of the last step.

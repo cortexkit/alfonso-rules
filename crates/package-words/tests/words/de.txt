@@ -1414,6 +1414,13 @@ Installing · What an automation could do after an update
   Kann den erlaubten Betrag schon früher noch einmal ausgeben.
   Die Einstellungen der Vorlage haben sich geändert.
   Die Vorlage der Automatisierung hat sich geändert.
+  Die Vorlage der Automatisierung hat sich geändert.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  Ein Fonso kann bis zu 5 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 2.
+  Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei 1 Kopie.
+  Einträge im Board, die auf diese Automatisierung warten, zeigen deren Zeitpunkt jetzt als Fälligkeit an.
+  Die Vorlage der Automatisierung hat sich geändert.
+    ‹Fonsos can now start copies of it themselves. Something new.›
   Kann eine neue Funktion verwenden: plexus.post_forecast
     ‹plexus.post_forecast›
   Kann jetzt mit plexus.post_forecast Daten ändern

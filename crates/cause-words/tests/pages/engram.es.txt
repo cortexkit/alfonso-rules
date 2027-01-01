@@ -478,7 +478,7 @@ recovery_key_wrong
         help: Comprueba que la clave corresponda a esta copia de seguridad.
 
 recovery_lock_wrong
-    here: La entrada de tu clave de recuperación en la copia de seguridad en la nube no es tuya. Es posible que alguien controle uno de tus equipos.
+    here: El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos.
         help: Revisa los equipos de tu copia de seguridad y quita los que no conozcas.
 
 restore_database_check_problem

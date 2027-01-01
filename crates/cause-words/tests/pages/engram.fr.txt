@@ -478,7 +478,7 @@ recovery_key_wrong
         help: Vérifiez que la clé correspond à cette sauvegarde.
 
 recovery_lock_wrong
-    here: L’entrée de votre clé de récupération dans la sauvegarde dans le cloud n’est pas la vôtre. Quelqu’un contrôle peut-être l’un de vos ordinateurs.
+    here: Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs.
         help: Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
 
 restore_database_check_problem

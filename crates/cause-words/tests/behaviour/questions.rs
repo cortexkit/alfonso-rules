@@ -11,7 +11,14 @@ use serde_json::{Map, Value, json};
 
 /// Phrase, value, choice, words: the value is there with these words of the choice, and with no other. If a choice is itself brought by
 /// another one, it stands before the values that it brings.
-const COMES_WITH: [(&str, &str, &str, &[&str]); 18] = [
+const COMES_WITH: [(&str, &str, &str, &[&str]); 22] = [
+    ("add_computer_to_account", "others", "scope", &["more"]),
+    (
+        "add_computer_to_account",
+        "replaces",
+        "replacement",
+        &["yes"],
+    ),
     (
         "allow_device_actions",
         "actions",
@@ -73,7 +80,19 @@ const COMES_WITH: [(&str, &str, &str, &[&str]); 18] = [
         &["listed"],
     ),
     (
+        "pair_approved_computer",
+        "local_computer",
+        "here",
+        &["named"],
+    ),
+    (
         "pair_introduced_computer",
+        "local_computer",
+        "here",
+        &["named"],
+    ),
+    (
+        "pair_introduced_computer_with_alfonso",
         "local_computer",
         "here",
         &["named"],
@@ -192,7 +211,8 @@ fn forms(value: &ValueSpec, language: Language) -> Option<Vec<Value>> {
         "key" => "4f7k",
         "left" => "studio",
         "local_computer" => "garden",
-        "old" => "old studio",
+        "name" => "workshop",
+        "old" | "replaces" => "old studio",
         "operation" => "Read files",
         "platform" => "Android",
         "right" => "attic",

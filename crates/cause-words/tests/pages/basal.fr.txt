@@ -292,3 +292,52 @@ worker_start_failed
     all: Le programme qui exécute vos automatisations n’a pas pu démarrer.
         help: CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
         command: ck doctor
+
+Phrases
+
+template_copies_allowed (sentence)
+    all: Les Fonsos peuvent désormais lancer eux-mêmes des copies de cette automatisation.
+
+template_copies_in_all (sentence)
+    all: Jusqu’à 2 copies peuvent fonctionner au total, contre 2 auparavant.
+    after 0: Aucune copie ne peut fonctionner. Auparavant, la limite totale était de 2.
+    after 1: Jusqu’à 1 copie peut fonctionner au total, contre 2 auparavant.
+    after 5: Jusqu’à 5 copies peuvent fonctionner au total, contre 2 auparavant.
+    after 1000000: Jusqu’à 1000000 copies peuvent fonctionner au total, contre 2 auparavant.
+    before 0: Jusqu’à 2 copies peuvent fonctionner au total, contre 0 auparavant.
+    before 1: Jusqu’à 2 copies peuvent fonctionner au total, contre 1 auparavant.
+    before 5: Jusqu’à 2 copies peuvent fonctionner au total, contre 5 auparavant.
+    before 1000000: Jusqu’à 2 copies peuvent fonctionner au total, contre 1000000 auparavant.
+
+template_copies_no_total_limit (sentence)
+    all: Le nombre total de copies n’est plus limité. La limite était auparavant de 2 copies.
+    before 0: Le nombre total de copies n’est plus limité. La limite était auparavant de 0 copie.
+    before 1: Le nombre total de copies n’est plus limité. La limite était auparavant de 1 copie.
+    before 5: Le nombre total de copies n’est plus limité. La limite était auparavant de 5 copies.
+    before 1000000: Le nombre total de copies n’est plus limité. La limite était auparavant de 1000000 copies.
+
+template_copies_per_fonso (sentence)
+    all: Un Fonso peut avoir jusqu’à 2 copies de cette automatisation, contre 2 auparavant.
+    after 0: Un Fonso ne peut avoir aucune copie de cette automatisation. Auparavant, la limite par Fonso était de 2.
+    after 1: Un Fonso peut avoir jusqu’à 1 copie de cette automatisation, contre 2 auparavant.
+    after 5: Un Fonso peut avoir jusqu’à 5 copies de cette automatisation, contre 2 auparavant.
+    after 1000000: Un Fonso peut avoir jusqu’à 1000000 copies de cette automatisation, contre 2 auparavant.
+    before 0: Un Fonso peut avoir jusqu’à 2 copies de cette automatisation, contre 0 auparavant.
+    before 1: Un Fonso peut avoir jusqu’à 2 copies de cette automatisation, contre 1 auparavant.
+    before 5: Un Fonso peut avoir jusqu’à 2 copies de cette automatisation, contre 5 auparavant.
+    before 1000000: Un Fonso peut avoir jusqu’à 2 copies de cette automatisation, contre 1000000 auparavant.
+
+template_due_date_not_shown (sentence)
+    all: L’heure prévue pour cette automatisation ne s’affiche plus comme échéance sur les éléments du tableau qui l’attendent.
+
+template_due_date_shown (sentence)
+    all: L’heure prévue pour cette automatisation s’affiche désormais comme échéance sur les éléments du tableau qui l’attendent.
+
+template_no_longer_copied (sentence)
+    all: Cette automatisation ne s’exécute plus sous forme de copies lancées par les Fonsos eux-mêmes.
+
+template_rule_changed (sentence)
+    all: Une règle du modèle a changé et autorise peut-être plus qu’avant.
+
+template_setting_wider (sentence)
+    all: Le réglage « Not today. » autorise plus qu’avant.

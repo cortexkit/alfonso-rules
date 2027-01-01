@@ -1414,6 +1414,13 @@ Installing · What an automation could do after an update
   Puede volver a gastar antes el importe permitido.
   Cambiaron los ajustes de la plantilla.
   Cambió la plantilla de la automatización.
+  Cambió la plantilla de la automatización.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  Un Fonso puede tener hasta 5 copias de esta automatización; antes, el límite era de 2.
+  Ya no hay límite para el número total de copias. Antes podía funcionar hasta 1 copia en total.
+  La hora programada de esta automatización aparece ahora como fecha límite en los elementos del tablero que la esperan.
+  Cambió la plantilla de la automatización.
+    ‹Fonsos can now start copies of it themselves. Something new.›
   Puede usar una operación nueva: plexus.post_forecast
     ‹plexus.post_forecast›
   Ahora puede modificar datos con plexus.post_forecast

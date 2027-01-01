@@ -103,6 +103,11 @@ recovery_key_differs_from_fleet = { $computer ->
        *[other] Der Wiederherstellungsschlüssel auf { $computer } ist ein anderer als auf deinen anderen Computern.
     }
     .help = Verwende auf allen denselben Wiederherstellungsschlüssel. Deine Sicherungen in der Cloud brauchen den ersetzten vielleicht noch.
+recovery_key_earlier = Die Anmeldungen und Schlüssel in dieser Sicherung lassen sich nur mit einem früheren Wiederherstellungsschlüssel öffnen.
+    .help = { $needs_key_id ->
+        [missing] Gib zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein. Ein falscher Schlüssel ändert nichts, und du kannst danach einen anderen eingeben.
+       *[other] Gib zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein. Falls du dir Schlüssel-IDs notiert hast, such nach { $needs_key_id }. Ein falscher Schlüssel ändert nichts, und du kannst danach einen anderen eingeben.
+    }
 recovery_key_elsewhere = Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
     .help = { $computer ->
         [here] Verwende hier denselben Wiederherstellungsschlüssel.
@@ -119,6 +124,28 @@ recovery_key_unreadable = Der Tresor kann seinen gespeicherten Wiederherstellung
     .help = Prüfe den Wiederherstellungsschlüssel, bevor du dich auf ihn verlässt.
 recovery_key_wrong = Dieser Wiederherstellungsschlüssel öffnet die Sicherung nicht.
     .help = Gib den ein, den du hattest, als diese Sicherung gemacht wurde. Vielleicht ist er älter als der, den du jetzt verwendest.
+recovery_lock_mismatch = { $computer ->
+        [here] Der Eintrag in deiner Cloud-Sicherung passt nicht zu dem Wiederherstellungsschlüssel, der darin angegeben ist. Deshalb kann dieser Computer den Schlüssel nicht verwenden. Auf diesem Computer ändert sich nichts.
+        [unnamed] Der Eintrag in deiner Cloud-Sicherung passt nicht zu dem Wiederherstellungsschlüssel, der darin angegeben ist. Deshalb kann der andere Computer den Schlüssel nicht verwenden. Dort ändert sich nichts.
+       *[other] Der Eintrag in deiner Cloud-Sicherung passt nicht zu dem Wiederherstellungsschlüssel, der darin angegeben ist. Deshalb kann { $computer } den Schlüssel nicht verwenden. Dort ändert sich nichts.
+    }
+    .help = Wenn das Problem bestehen bleibt, prüfe, ob in deiner Sicherung ein Computer steht, den du nicht kennst.
+recovery_lock_needs_person = { $computer ->
+        [here] Der Wiederherstellungsschlüssel für dein Konto öffnet die Anmeldungen und Schlüssel dieses Computers in der Cloud-Sicherung noch nicht.
+        [unnamed] Der Wiederherstellungsschlüssel für dein Konto öffnet die Anmeldungen und Schlüssel des anderen Computers in der Cloud-Sicherung noch nicht.
+       *[other] Der Wiederherstellungsschlüssel für dein Konto öffnet die Anmeldungen und Schlüssel von { $computer } in der Cloud-Sicherung noch nicht.
+    }
+    .help = Wenn dir dieser Wiederherstellungsschlüssel gehört, bitte den Tresor, ihn zuzulassen, und bestätige deine Identität. Deine Wiederherstellungswörter brauchst du dafür nicht.
+recovery_lock_wrong_entry = { $own_words ->
+        [open] Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer. { $computer ->
+                [here] Mit deinen 24 Wörtern kannst du die Sicherung dieses Computers weiterhin öffnen.
+                [unnamed] Mit deinen 24 Wörtern kannst du die Sicherung des anderen Computers weiterhin öffnen.
+               *[other] Mit deinen 24 Wörtern kannst du die Sicherung von { $computer } weiterhin öffnen.
+            }
+        [missing] Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer.
+       *[other] Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer.
+    }
+    .help = Prüfe die Computer in deiner Sicherung und entferne jeden, den du nicht kennst.
 recovery_write_failed = Der Tresor konnte seine Wiederherstellungsdaten nicht fertig prüfen oder speichern.
     .help = Prüfe den freien Speicherplatz und die Zugriffsrechte des Ordners. Starte dann den „{ -credential-vault }“ neu.
 renewal_delayed = Das Erneuern einer Anmeldung dauert zu lange.
@@ -132,6 +159,11 @@ restore_chat_key_conflict = { $count ->
        *[other] Einige ältere Chats lassen sich vielleicht nicht öffnen, weil { $count } ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
     }
     .help = Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+restore_earlier_recovery_key = Die Anmeldungen und Schlüssel in dieser Sicherung wurden nicht wiederhergestellt, weil sie sich nur mit einem früheren Wiederherstellungsschlüssel öffnen lassen.
+    .help = { $needs_key_id ->
+        [missing] Stell diese Sicherung noch einmal wieder her und gib dabei zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein.
+       *[other] Stell diese Sicherung noch einmal wieder her und gib dabei zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein. Falls du dir Schlüssel-IDs notiert hast, such nach { $needs_key_id }.
+    }
 restore_not_accepted = { $count ->
         [one] Der Tresor konnte einen gespeicherten Eintrag aus der Sicherung nicht übernehmen.
        *[other] Der Tresor konnte { $count } gespeicherte Einträge aus der Sicherung nicht übernehmen.

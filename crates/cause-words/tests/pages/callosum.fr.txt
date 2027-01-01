@@ -32,6 +32,47 @@ account_unreachable
     without since: Votre compte CortexKit n’est pas joignable en ce moment. Sur un même réseau, vos appareils se connectent toujours entre eux.
         help: Vérifiez si un pare-feu ou un proxy bloque rdv.cortexkit.io.
 
+add_computer_already_connected
+    all: Cet ordinateur est déjà dans votre compte et fonctionne avec vos autres ordinateurs.
+    on studio: studio est déjà dans votre compte et fonctionne avec vos autres ordinateurs.
+    on one without a name: L’ordinateur est déjà dans votre compte et fonctionne avec vos autres ordinateurs.
+
+add_computer_in_other_account
+    all: Cet ordinateur est déjà dans un compte.
+        help: Pour l’utiliser dans un autre compte, retirez-le d’abord du compte auquel il appartient.
+    on studio: studio est déjà dans un compte.
+        help: Pour l’utiliser dans un autre compte, retirez-le d’abord du compte auquel il appartient.
+    on one without a name: L’ordinateur est déjà dans un compte.
+        help: Pour l’utiliser dans un autre compte, retirez-le d’abord du compte auquel il appartient.
+
+add_computer_not_confirmed
+    all: Personne n’a confirmé sur cet ordinateur, donc il n’affiche aucun code.
+    on studio: Personne n’a confirmé sur studio, donc l’ordinateur n’affiche aucun code.
+    on one without a name: Personne n’a confirmé sur l’ordinateur, donc il n’affiche aucun code.
+
+add_computer_over
+    all: Ce code n’est plus valable.
+        help: Affichez-en un nouveau.
+
+add_computer_too_many_codes
+    all: Trop de codes ont été utilisés sans que cet ordinateur soit ajouté.
+        help: Attendez un moment, puis affichez-en un nouveau.
+    on studio: Trop de codes ont été utilisés sans que l’ordinateur studio soit ajouté.
+        help: Attendez un moment, puis affichez-en un nouveau.
+    on one without a name: Trop de codes ont été utilisés sans que l’ordinateur soit ajouté.
+        help: Attendez un moment, puis affichez-en un nouveau.
+
+add_computer_waiting
+    all: L’ajout de cet ordinateur est déjà autorisé, mais il n’est pas encore terminé.
+        help: Terminez d’abord l’ajout. Pour l’annuler, exécutez la commande.
+        command: ck account devices leave
+    on studio: L’ajout de l’ordinateur studio est déjà autorisé, mais il n’est pas encore terminé.
+        help: Terminez d’abord l’ajout. Pour l’annuler, exécutez la commande.
+        command: ck account devices leave
+    on one without a name: L’ajout de l’ordinateur est déjà autorisé, mais il n’est pas encore terminé.
+        help: Terminez d’abord l’ajout. Pour l’annuler, exécutez la commande.
+        command: ck account devices leave
+
 address_unusable
     all: Un autre programme utilise model.json, donc les appareils se connectent via votre compte et non directement.
         help: Libérez le port ou changez l’adresse, puis redémarrez « Appareils connectés ».
@@ -91,6 +132,70 @@ codes_differ
     all: Les codes des deux appareils ne correspondent pas, donc rien n’a été associé. Quelqu’un s’est peut-être glissé entre les deux.
         help: Réessayez sur un réseau de confiance.
 
+companion_not_accepted
+    all: L’ajout de cet ordinateur n’est pas encore terminé.
+        help: Appuyez d’abord sur « Continuer ».
+    on studio: L’ajout de l’ordinateur studio n’est pas encore terminé.
+        help: Appuyez d’abord sur « Continuer ».
+    on one without a name: L’ajout de l’ordinateur n’est pas encore terminé.
+        help: Appuyez d’abord sur « Continuer ».
+
+companion_not_added_by_code
+    all: Cet ordinateur n’a pas été ajouté avec un code, donc Alfonso ne peut pas être ajouté automatiquement en même temps.
+        help: Connectez-vous à Alfonso.
+    on studio: L’ordinateur studio n’a pas été ajouté avec un code, donc Alfonso ne peut pas être ajouté automatiquement en même temps.
+        help: Connectez-vous à Alfonso sur ce même ordinateur.
+    on one without a name: L’ordinateur n’a pas été ajouté avec un code, donc Alfonso ne peut pas être ajouté automatiquement en même temps.
+        help: Connectez-vous à Alfonso sur ce même ordinateur.
+
+companion_not_allowed
+    all: Alfonso sur cet ordinateur n’a pas pu être ajouté automatiquement à votre compte.
+        help: Connectez-vous à Alfonso.
+    on studio: Alfonso sur studio n’a pas pu être ajouté automatiquement à votre compte.
+        help: Connectez-vous à Alfonso sur ce même ordinateur.
+    on one without a name: Alfonso sur l’ordinateur n’a pas pu être ajouté automatiquement à votre compte.
+        help: Connectez-vous à Alfonso sur ce même ordinateur.
+
+computer_add_unfinished
+    all: Ce n’est pas un code pour ajouter un ordinateur. Saisissez les 12 chiffres que le nouvel ordinateur affiche, ou scannez son code.
+    reason wrong_code: Le code ne correspond pas. Le nouvel ordinateur en affiche un autre maintenant : utilisez celui-là.
+    reason too_many_codes: Trop de codes ne correspondaient pas. Attendez un moment avant de réessayer.
+    reason no_answer: Le nouvel ordinateur n’a pas répondu à temps. Vérifiez qu’il est allumé et qu’il affiche encore un code.
+    reason update_here: La version de « Appareils connectés » sur cet ordinateur est trop ancienne pour cela. Mettez-la à jour sur cet ordinateur, puis réessayez.
+    reason update_there: La version de « Appareils connectés » sur le nouvel ordinateur est trop ancienne pour cela. Mettez-la à jour sur le nouvel ordinateur, puis réessayez.
+    reason in_other_account: Le nouvel ordinateur est déjà dans un autre compte. Retirez-le d’abord de ce compte.
+    reason this_computer: C’est le code de cet ordinateur lui-même. Saisissez-le sur un appareil qui est déjà dans votre compte.
+    reason not_enrolled: Cet ordinateur n’est pas dans votre compte CortexKit, donc il ne peut pas en ajouter un autre.
+    reason not_offered: Il n’est pas encore possible d’ajouter des ordinateurs à votre compte avec un code.
+    reason not_connected: Votre compte n’est pas joignable pour le moment. Vérifiez la connexion à Internet.
+    reason busy: Cet ordinateur est déjà en train d’en ajouter un autre. Terminez d’abord cet ajout.
+    reason changed: Quelque chose a changé entre-temps sur le nouvel ordinateur. Vérifiez-le à nouveau avant d’autoriser son ajout.
+    reason over: Cette demande a déjà reçu une réponse ou a expiré.
+    reason already_joined: Le nouvel ordinateur est déjà dans votre compte. Pour revenir en arrière, retirez-le de votre compte.
+    reason declined: Vous n’avez pas autorisé l’ajout du nouvel ordinateur. Il n’a donc pas été ajouté.
+    reason not_stored: Le nouvel ordinateur n’a pas pu enregistrer votre réponse, donc il n’a pas été ajouté. Réessayez avec un nouveau code.
+    reason interrupted: Cet ordinateur a redémarré trop tôt, donc le nouveau n’a pas été ajouté. Réessayez avec un nouveau code.
+    reason ended: Le nouvel ordinateur n’a pas rejoint votre compte à temps, donc il n’a pas été ajouté. Réessayez avec un nouveau code.
+    reason add_not_found: Plus aucun ordinateur n’attend avec ce code. Affichez un nouveau code sur le nouvel ordinateur.
+    reason enroll_limit: Votre compte a atteint son nombre maximal d’appareils. Retirez-en d’abord un.
+    reason account_deletion_pending: Votre compte est sur le point d’être supprimé, donc aucun ordinateur ne peut être ajouté.
+    reason approval_unavailable: Votre compte n’accepte pas d’approbations pour le moment. Réessayez plus tard.
+    reason add_limit: Votre compte vous demande d’attendre avant d’ajouter un autre ordinateur.
+    reason rate_limited: Votre compte vous demande d’attendre avant de réessayer.
+    reason enroll_conflict: Le nouvel ordinateur est déjà dans votre compte.
+    reason key_retired: Le nouvel ordinateur a besoin d’une nouvelle clé pour votre compte. Recommencez sur le nouvel ordinateur.
+    reason service_refused: Le nouvel ordinateur n’a pas pu être ajouté. Réessayez avec un nouveau code.
+    reason update_here, on studio: La version de « Appareils connectés » sur studio est trop ancienne pour cela. Mettez-la à jour sur ce même ordinateur, puis réessayez.
+    reason update_here, on one without a name: La version de « Appareils connectés » sur l’ordinateur qui doit ajouter le nouveau est trop ancienne pour cela. Mettez-la à jour sur ce même ordinateur, puis réessayez.
+    reason this_computer, on studio: C’est le code de studio lui-même. Saisissez-le sur un appareil qui est déjà dans votre compte.
+    reason this_computer, on one without a name: C’est le code de l’ordinateur sur lequel vous l’avez saisi. Saisissez-le sur un appareil qui est déjà dans votre compte.
+    reason not_enrolled, on studio: studio n’est pas dans votre compte CortexKit, donc cet ordinateur ne peut pas en ajouter un autre.
+    reason not_enrolled, on one without a name: L’ordinateur qui doit ajouter le nouveau n’est pas dans votre compte CortexKit, donc il ne peut pas en ajouter un autre.
+    reason busy, on studio: studio est déjà en train d’en ajouter un autre. Terminez d’abord cet ajout.
+    reason busy, on one without a name: L’ordinateur est déjà en train d’en ajouter un autre. Terminez d’abord cet ajout.
+    reason interrupted, on studio: studio a redémarré trop tôt, donc le nouvel ordinateur n’a pas été ajouté. Réessayez avec un nouveau code.
+    reason interrupted, on one without a name: L’ordinateur qui devait ajouter le nouveau a redémarré trop tôt, donc le nouveau n’a pas été ajouté. Réessayez avec un nouveau code.
+
 computer_away
     all: studio n’est pas joignable depuis ce moment : 09:00. Il est peut-être éteint, en veille ou hors ligne.
     without since: studio n’est pas joignable. Il est peut-être éteint, en veille ou hors ligne.
@@ -147,6 +252,10 @@ computer_restarting
         help: Réessayez dans une minute.
     target without a name: CortexKit redémarre sur l’ordinateur.
         help: Réessayez dans une minute.
+
+computer_waiting_for_continue
+    all: Pour terminer l’ajout, appuyez sur « Continuer » sur studio.
+    target without a name: Pour terminer l’ajout, appuyez sur « Continuer » sur l’ordinateur en attente.
 
 connection_lost
     all: La connexion à studio a été perdue avant l’arrivée de la réponse.
@@ -631,6 +740,62 @@ accept_new_account_key (sentence)
     all, on Laptop: Accepter la nouvelle clé de signature de votre compte CortexKit sur Laptop ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
     all, on one without a name: Accepter la nouvelle clé de signature de votre compte CortexKit sur l’un de vos ordinateurs ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
 
+add_computer_to_account (sentence)
+    network same, replacement no, scope this_only: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur.
+    network same, replacement no, scope this_only, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop.
+    network same, replacement no, scope this_only, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord.
+    network same, others 1, replacement no, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre.
+    network same, others 1, replacement no, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et un autre.
+    network same, others 1, replacement no, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre.
+    network same, replacement yes, scope this_only: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il remplace l’ancienne entrée « old studio ».
+    network same, replacement yes, scope this_only, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop. Il remplace l’ancienne entrée « old studio ».
+    network same, replacement yes, scope this_only, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il remplace l’ancienne entrée « old studio ».
+    network same, others 1, replacement yes, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il remplace l’ancienne entrée « old studio ».
+    network same, others 1, replacement yes, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et un autre. Il remplace l’ancienne entrée « old studio ».
+    network same, others 1, replacement yes, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il remplace l’ancienne entrée « old studio ».
+    network same, others 5, replacement no, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres.
+    network same, others 5, replacement no, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 5 autres.
+    network same, others 5, replacement no, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres.
+    network same, others 5, replacement yes, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres. Il remplace l’ancienne entrée « old studio ».
+    network same, others 5, replacement yes, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 5 autres. Il remplace l’ancienne entrée « old studio ».
+    network same, others 5, replacement yes, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres. Il remplace l’ancienne entrée « old studio ».
+    network same, others 1000000, replacement no, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 1000000 autres.
+    network same, others 1000000, replacement no, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 1000000 autres.
+    network same, others 1000000, replacement no, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 1000000 autres.
+    network same, others 1000000, replacement yes, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 1000000 autres. Il remplace l’ancienne entrée « old studio ».
+    network same, others 1000000, replacement yes, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 1000000 autres. Il remplace l’ancienne entrée « old studio ».
+    network same, others 1000000, replacement yes, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 1000000 autres. Il remplace l’ancienne entrée « old studio ».
+    network other, replacement no, scope this_only: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, replacement no, scope this_only, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, replacement no, scope this_only, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 1, replacement no, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 1, replacement no, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et un autre. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 1, replacement no, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, replacement yes, scope this_only: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, replacement yes, scope this_only, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, replacement yes, scope this_only, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 1, replacement yes, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 1, replacement yes, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et un autre. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 1, replacement yes, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 5, replacement no, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 5, replacement no, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 5 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 5, replacement no, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 5, replacement yes, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 5, replacement yes, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 5 autres. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 5, replacement yes, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 1000000, replacement no, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 1000000 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 1000000, replacement no, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 1000000 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 1000000, replacement no, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 1000000 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    network other, others 1000000, replacement yes, scope more: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 1000000 autres. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 1000000, replacement yes, scope more, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et 1000000 autres. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network other, others 1000000, replacement yes, scope more, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 1000000 autres. Il est hors de votre réseau : attente 10 min. Il remplace « old studio ».
+    network same, replacement no, scope more, but no others: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et d’autres.
+    network same, replacement no, scope more, but no others, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop et d’autres.
+    network same, replacement no, scope more, but no others, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et d’autres.
+    network same, replacement yes, scope this_only, but no replaces: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il remplace une ancienne entrée.
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Laptop. Il remplace une ancienne entrée.
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: Ajouter « workshop » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il remplace une ancienne entrée.
+
 allow_alfonso_to_answer_approvals (sentence)
     all: Autoriser Alfonso sur cet ordinateur à répondre aux demandes d’approbation de « studio » ?
     all, on Laptop: Autoriser Alfonso sur Laptop à répondre aux demandes d’approbation de « studio » ?
@@ -849,6 +1014,18 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
     all, on one without a name: L’ordinateur qui demande votre accord était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
 
+leave_account_on_this_computer (sentence)
+    last_approver yes, main yes: Retirer « studio » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
+    last_approver yes, main no: Retirer « studio » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. Aucun appareil ne pourra en autoriser d’autre.
+    last_approver no, main yes: Retirer « studio » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres.
+    last_approver no, main no: Retirer « studio » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent.
+
+pair_approved_computer (sentence)
+    here named: Associer « studio » (clé 4f7k) à « garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » l’a autorisé.
+    here this_computer: Associer « studio » (clé 4f7k) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » l’a autorisé.
+    here this_computer, on Laptop: Associer « studio » (clé 4f7k) à Laptop ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » l’a autorisé.
+    here this_computer, on one without a name: Associer « studio » (clé 4f7k) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » l’a autorisé.
+
 pair_computer (sentence)
     access pair_only, introduces none: Associer cet ordinateur à « studio » (clé 4f7k) ? Confirmez seulement si les deux ordinateurs affichent le code 482913.
     access pair_only, introduces none, on Laptop: Associer Laptop à « studio » (clé 4f7k) ? Confirmez seulement si les deux ordinateurs affichent le code 482913.
@@ -1066,6 +1243,12 @@ pair_introduced_computer (sentence)
     here named: Associer « garden » à « studio » (clé 4f7k) ? L’ordinateur « attic » se porte garant de « studio ». « studio » partagera comme un ordinateur que vous associez à la main.
     here this_computer: Associer cet ordinateur à « studio » (clé 4f7k) ? L’ordinateur « attic » se porte garant de « studio ». « studio » partagera comme un ordinateur que vous associez à la main.
 
+pair_introduced_computer_with_alfonso (sentence)
+    here named: Associer « studio » (clé 4f7k) à « garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » s’en porte garant.
+    here this_computer: Associer « studio » (clé 4f7k) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » s’en porte garant.
+    here this_computer, on Laptop: Associer « studio » (clé 4f7k) à Laptop ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » s’en porte garant.
+    here this_computer, on one without a name: Associer « studio » (clé 4f7k) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « attic » s’en porte garant.
+
 pair_qr_device (sentence)
     access group, approves no, class phone, proof none: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? L’appareil aura l’accès du groupe « Family ».
     access group, approves no, class phone, proof verified: Associer « Pixel 9 » (clé 4f7k) en tant que téléphone ? Il a été vérifié que l’application est une version publiée. L’appareil aura l’accès du groupe « Family ».
@@ -1190,6 +1373,11 @@ set_local_approval_key_on_computers (sentence)
     all: Autoriser Alfonso à utiliser une nouvelle clé d’approbation ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
     all, on Laptop: Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur Laptop ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
     all, on one without a name: Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur l’un de vos ordinateurs ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+
+show_add_computer_code (sentence)
+    all: Afficher le code qui permet d’ajouter cet ordinateur à un compte ?
+    all, on Laptop: Afficher le code qui permet d’ajouter Laptop à un compte ?
+    all, on one without a name: Afficher le code qui permet d’ajouter l’ordinateur qui demande votre accord à un compte ?
 
 start_as_new_computer (sentence)
     all: Donner à cet ordinateur une nouvelle identité dans « Appareils connectés » ? Toutes ses associations prendront fin.

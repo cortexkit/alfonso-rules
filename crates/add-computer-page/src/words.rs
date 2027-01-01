@@ -6,8 +6,7 @@
 //! most, and a sign that nobody can see stands there as its code, such as `\u202e`. It's never in the sentence about the networks.
 
 use approval_words::CheckBy;
-use chat_words::{digits, times};
-use chrono::{NaiveDate, TimeZone, Timelike as _};
+use chrono::{NaiveDate, TimeZone};
 use sentences::{Filling, Language, Millis, Of, Sentence, outside_up_to};
 
 use crate::{
@@ -24,7 +23,7 @@ use generated::add as w;
 /// More of a stranger's name isn't shown.
 const LONGEST: usize = 64;
 
-/// Now, and where the person is. A moment is written for the day and the time zone of the person.
+/// Now, and where the person is. They decide whether a moment is today. The time of day is a piece that the app writes, as the device is set.
 #[derive(Debug)]
 pub struct Clock<'a, Zone> {
     /// The moment on the clock that shows the time of day.
@@ -115,18 +114,17 @@ pub struct Notice {
 
 /// The notice about a new computer. `name` is what it calls itself, `by` the name of the device that approved it, and `works_at` the moment
 /// from which it works with the others, if that isn't over yet.
-pub fn notice<Zone: TimeZone>(
+pub fn notice(
     language: Language,
     name: &TheirName,
     by: Option<&TheirName>,
     works_at: Option<Millis>,
-    zone: &Zone,
 ) -> Notice {
     let new = stranger(language, name);
     Notice {
         title: w::notice_title(language),
         text: in_account(language, new, by),
-        later: works_at.map(|at| w::works_from_only(language, time(language, at, zone))),
+        later: works_at.map(|at| w::works_from_only(language, Filling::clock(at))),
         remove: w::notice_remove(language),
     }
 }
@@ -162,20 +160,6 @@ fn known(named: &Named) -> Filling {
         Filling::name(mark, Of::Address, None)
     })
     .unwrap_or_else(unnamed)
-}
-
-fn time<Zone: TimeZone>(language: Language, at: Millis, zone: &Zone) -> Filling {
-    let two = |number: u32| digits(format_args!("{number:02}"));
-    let time = zone
-        .timestamp_millis_opt(at)
-        .earliest()
-        .map(|at| at.naive_local().time())
-        .unwrap_or_default();
-    Filling::words(times::clock_minute(
-        language,
-        two(time.hour()),
-        two(time.minute()),
-    ))
 }
 
 fn day<Zone: TimeZone>(at: Millis, zone: &Zone) -> Option<NaiveDate> {
@@ -225,10 +209,6 @@ impl<Zone: TimeZone> Say<'_, Zone> {
             .map_or_else(unnamed, |name| stranger(self.l, name))
     }
 
-    fn time(&self, at: Millis) -> Filling {
-        time(self.l, at, self.clock.zone)
-    }
-
     fn title(&self, title: Title) -> Sentence {
         let l = self.l;
         match title {
@@ -241,6 +221,7 @@ impl<Zone: TimeZone> Say<'_, Zone> {
             Title::CanConnect => w::title_can_connect(l, self.name()),
             Title::Removing => w::title_removing(l, self.name()),
             Title::Removed => w::title_removed(l, self.name()),
+            Title::Remove => w::title_remove(l, self.name()),
             Title::WasAdded => w::notice_title(l),
         }
     }
@@ -294,7 +275,7 @@ impl<Zone: TimeZone> Say<'_, Zone> {
                 can_remove,
                 others,
             } => {
-                let time = self.time(*at);
+                let time = Filling::clock(*at);
                 match (others, can_remove) {
                     (true, true) => w::works_from(l, time),
                     (true, false) => w::works_from_only(l, time),
@@ -304,7 +285,11 @@ impl<Zone: TimeZone> Say<'_, Zone> {
             }
             Text::InAccount(by) => in_account(l, self.name(), by.as_ref()),
             Text::NothingHappened => w::nothing_happened(l),
+            Text::NotAdded => w::not_added(l, self.name()),
+            Text::NotRemovedYet => w::not_removed_yet(l, device),
+            Text::MaybeRemoved => w::maybe_removed(l),
             Text::Failed(why) => self.failed(*why),
+            Text::UseNewCode => w::use_new_code(l),
             Text::TryAgain(at) => self.try_again(*at),
             Text::OrSameNetwork => w::or_same_network(l),
         }
@@ -343,9 +328,9 @@ impl<Zone: TimeZone> Say<'_, Zone> {
             return w::try_later(l);
         };
         if then == today {
-            w::try_at(l, self.time(at))
+            w::try_at(l, Filling::clock(at))
         } else if today.succ_opt() == Some(then) {
-            w::try_tomorrow(l, self.time(at))
+            w::try_tomorrow(l, Filling::clock(at))
         } else {
             w::try_later(l)
         }
@@ -358,6 +343,7 @@ impl<Zone: TimeZone> Say<'_, Zone> {
             Failure::CodeOver => w::code_over(l),
             Failure::NoCode => w::no_code(l),
             Failure::OtherUse => w::other_use(l),
+            Failure::ThisComputer => w::this_computer(l),
             Failure::NoAnswer => w::no_answer(l),
             Failure::TooManyWrong => w::too_many_wrong(l),
             Failure::TooOften => w::too_often(l),
@@ -408,7 +394,7 @@ impl<Zone: TimeZone> Say<'_, Zone> {
                 Says::WhenOnAgain => w::when_on_again(l),
                 Says::Connected => w::connected(l),
                 Says::ConnectsWhenOn => w::connects_when_on(l),
-                Says::LetsInAt(at) => w::lets_in_at(l, self.time(at)),
+                Says::LetsInAt(at) => w::lets_in_at(l, Filling::clock(at)),
                 Says::AsksThere => w::asks_there(l),
                 Says::NotTaken => w::didnt_take(l),
                 Says::NeedsUpdate => w::needs_update(l),

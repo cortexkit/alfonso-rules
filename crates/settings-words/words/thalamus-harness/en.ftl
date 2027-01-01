@@ -70,8 +70,9 @@ payer = Counting costs
 # The name before Third-Party Harnesses 0.1.9. Remove it when nobody has an older version any more.
 payer---older = Session billing declarations
 
-# The chats of these programs count in Spending Tracker. It doesn’t turn a program on or off.
-payer--declare = Programs whose costs are counted
+# Programs that tell which account paid for a chat. Spending Tracker waits up to ten minutes for that. The costs of other programs are
+# counted, too, and at once, so don’t say that only these count.
+payer--declare = Programs that report which account pays
 
 # The name before Third-Party Harnesses 0.1.9. Remove it when nobody has an older version any more.
 payer--declare---older = Declared billing hosts

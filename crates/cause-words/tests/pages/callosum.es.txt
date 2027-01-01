@@ -32,6 +32,47 @@ account_unreachable
     without since: No hay conexión con tu cuenta de CortexKit en este momento. En la misma red, tus dispositivos se siguen conectando.
         help: Comprueba si un cortafuegos o un proxy bloquea rdv.cortexkit.io.
 
+add_computer_already_connected
+    all: Este equipo ya está en tu cuenta y funciona junto con tus otros equipos.
+    on studio: studio ya está en tu cuenta y funciona junto con tus otros equipos.
+    on one without a name: Ese equipo ya está en tu cuenta y funciona junto con tus otros equipos.
+
+add_computer_in_other_account
+    all: Este equipo ya está en una cuenta.
+        help: Antes de usarlo en otra cuenta, quítalo de la cuenta en la que está.
+    on studio: studio ya está en una cuenta.
+        help: Antes de usarlo en otra cuenta, quítalo de la cuenta en la que está.
+    on one without a name: Ese equipo ya está en una cuenta.
+        help: Antes de usarlo en otra cuenta, quítalo de la cuenta en la que está.
+
+add_computer_not_confirmed
+    all: Nadie confirmó en este equipo, así que no muestra ningún código.
+    on studio: Nadie confirmó en studio, así que el equipo no muestra ningún código.
+    on one without a name: Nadie confirmó en ese equipo, así que no muestra ningún código.
+
+add_computer_over
+    all: Este código ya no sirve.
+        help: Muestra uno nuevo.
+
+add_computer_too_many_codes
+    all: Se gastaron demasiados códigos sin que se añadiera este equipo.
+        help: Espera un rato y después muestra uno nuevo.
+    on studio: Se gastaron demasiados códigos sin que se añadiera el equipo studio.
+        help: Espera un rato y después muestra uno nuevo.
+    on one without a name: Se gastaron demasiados códigos sin que se añadiera ese equipo.
+        help: Espera un rato y después muestra uno nuevo.
+
+add_computer_waiting
+    all: Ya está permitido añadir este equipo, pero todavía no se ha terminado de añadir.
+        help: Primero termina de añadirlo. Para deshacerlo, ejecuta el comando.
+        command: ck account devices leave
+    on studio: Ya está permitido añadir studio, pero todavía no se ha terminado de añadir.
+        help: Primero termina de añadirlo. Para deshacerlo, ejecuta el comando.
+        command: ck account devices leave
+    on one without a name: Ya está permitido añadir ese equipo, pero todavía no se ha terminado de añadir.
+        help: Primero termina de añadirlo. Para deshacerlo, ejecuta el comando.
+        command: ck account devices leave
+
 address_unusable
     all: Otro programa usa model.json, así que los dispositivos se conectan a través de tu cuenta y no directamente.
         help: Libera el puerto o cambia la dirección y reinicia «Dispositivos conectados».
@@ -91,6 +132,70 @@ codes_differ
     all: Los códigos de los dos dispositivos no coinciden, así que no se vinculó nada. Es posible que alguien se haya interpuesto entre ellos.
         help: Vuelve a intentarlo en una red de confianza.
 
+companion_not_accepted
+    all: Este equipo todavía no se ha añadido del todo.
+        help: Pulsa primero «Continuar».
+    on studio: studio todavía no se ha añadido del todo.
+        help: Pulsa primero «Continuar».
+    on one without a name: Ese equipo todavía no se ha añadido del todo.
+        help: Pulsa primero «Continuar».
+
+companion_not_added_by_code
+    all: Este equipo no se añadió con un código, así que Alfonso no se puede añadir automáticamente junto con el equipo.
+        help: Inicia sesión en Alfonso.
+    on studio: studio no se añadió con un código, así que Alfonso no se puede añadir automáticamente junto con el equipo.
+        help: Inicia sesión en Alfonso en ese equipo.
+    on one without a name: Ese equipo no se añadió con un código, así que Alfonso no se puede añadir automáticamente junto con el equipo.
+        help: Inicia sesión en Alfonso en ese equipo.
+
+companion_not_allowed
+    all: El Alfonso de este equipo no se pudo añadir automáticamente a tu cuenta.
+        help: Inicia sesión en Alfonso.
+    on studio: El Alfonso de studio no se pudo añadir automáticamente a tu cuenta.
+        help: Inicia sesión en Alfonso en ese equipo.
+    on one without a name: El Alfonso de ese equipo no se pudo añadir automáticamente a tu cuenta.
+        help: Inicia sesión en Alfonso en ese equipo.
+
+computer_add_unfinished
+    all: Esto no es un código para añadir un equipo. Escribe los 12 dígitos que muestra el equipo nuevo o escanea su código.
+    reason wrong_code: El código no coincide. El equipo nuevo muestra ahora otro; usa ese.
+    reason too_many_codes: Demasiados códigos no sirvieron. Espera un rato antes de volver a intentarlo.
+    reason no_answer: El equipo nuevo no respondió a tiempo. Comprueba que esté encendido y que siga mostrando un código.
+    reason update_here: La versión de «Dispositivos conectados» de este equipo es demasiado antigua para esto. Actualízala en este equipo y vuelve a intentarlo.
+    reason update_there: La versión de «Dispositivos conectados» del equipo nuevo es demasiado antigua para esto. Actualízala en el equipo nuevo y vuelve a intentarlo.
+    reason in_other_account: El equipo nuevo ya está en otra cuenta. Quítalo primero de esa cuenta.
+    reason this_computer: Este es el código de este mismo equipo. Escríbelo en un dispositivo que ya tengas en tu cuenta.
+    reason not_enrolled: Este equipo no está en tu cuenta de CortexKit, así que no puede añadir otro.
+    reason not_offered: Todavía no se pueden añadir equipos a tu cuenta con un código.
+    reason not_connected: No hay conexión con tu cuenta en este momento. Comprueba la conexión a internet.
+    reason busy: Este equipo ya está añadiendo otro. Termina eso primero.
+    reason changed: Mientras tanto, algo cambió en el equipo nuevo. Vuelve a mirarlo antes de permitir que se añada.
+    reason over: Esta solicitud ya se respondió o caducó.
+    reason already_joined: El equipo nuevo ya está en tu cuenta. Si quieres deshacerlo, quítalo de tu cuenta.
+    reason declined: No permitiste añadir el equipo nuevo, así que no se añadió.
+    reason not_stored: El equipo nuevo no pudo guardar tu respuesta, así que no se añadió. Vuelve a intentarlo con un código nuevo.
+    reason interrupted: Este equipo se reinició demasiado pronto, así que el nuevo no se añadió. Vuelve a intentarlo con un código nuevo.
+    reason ended: El equipo nuevo no se unió a tu cuenta a tiempo, así que no se añadió. Vuelve a intentarlo con un código nuevo.
+    reason add_not_found: Ya no hay ningún equipo esperando con este código. Muestra uno nuevo en el equipo nuevo.
+    reason enroll_limit: Tu cuenta ha alcanzado el límite de dispositivos. Quita uno primero.
+    reason account_deletion_pending: Tu cuenta está a punto de eliminarse, así que no se puede añadir ningún equipo.
+    reason approval_unavailable: Tu cuenta no acepta aprobaciones en este momento. Vuelve a intentarlo más tarde.
+    reason add_limit: Tu cuenta te pide que esperes antes de añadir otro equipo.
+    reason rate_limited: Tu cuenta te pide que esperes antes de volver a intentarlo.
+    reason enroll_conflict: El equipo nuevo ya está en tu cuenta.
+    reason key_retired: El equipo nuevo necesita una clave nueva para tu cuenta. Vuelve a empezar en el equipo nuevo.
+    reason service_refused: No se pudo añadir el equipo nuevo. Vuelve a intentarlo con un código nuevo.
+    reason update_here, on studio: La versión de «Dispositivos conectados» de studio es demasiado antigua para esto. Actualízala allí y vuelve a intentarlo.
+    reason update_here, on one without a name: La versión de «Dispositivos conectados» del equipo que debe añadir el nuevo es demasiado antigua para esto. Actualízala allí y vuelve a intentarlo.
+    reason this_computer, on studio: Este es el código del propio equipo studio. Escríbelo en un dispositivo que ya tengas en tu cuenta.
+    reason this_computer, on one without a name: Este es el código del mismo equipo en el que lo escribiste. Escríbelo en un dispositivo que ya tengas en tu cuenta.
+    reason not_enrolled, on studio: studio no está en tu cuenta de CortexKit, así que no puede añadir otro equipo.
+    reason not_enrolled, on one without a name: El equipo que debe añadir el nuevo no está en tu cuenta de CortexKit, así que no puede añadir otro.
+    reason busy, on studio: studio ya está añadiendo otro. Termina eso primero.
+    reason busy, on one without a name: Ese equipo ya está añadiendo otro. Termina eso primero.
+    reason interrupted, on studio: studio se reinició demasiado pronto, así que el equipo nuevo no se añadió. Vuelve a intentarlo con un código nuevo.
+    reason interrupted, on one without a name: El equipo que debía añadir el nuevo se reinició demasiado pronto, así que el nuevo no se añadió. Vuelve a intentarlo con un código nuevo.
+
 computer_away
     all: No hay conexión con studio desde: 09:00. Es posible que esté apagado, en reposo o sin conexión.
     without since: No se puede conectar con studio. Es posible que esté apagado, en reposo o sin conexión.
@@ -147,6 +252,10 @@ computer_restarting
         help: Vuelve a intentarlo en un minuto.
     target without a name: CortexKit se está reiniciando en ese equipo.
         help: Vuelve a intentarlo en un minuto.
+
+computer_waiting_for_continue
+    all: studio espera a que alguien pulse allí «Continuar».
+    target without a name: Ese equipo espera a que alguien pulse allí «Continuar».
 
 connection_lost
     all: La conexión con studio se perdió antes de que llegara la respuesta.
@@ -631,6 +740,62 @@ accept_new_account_key (sentence)
     all, on Laptop: ¿Aceptar en Laptop la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
     all, on one without a name: ¿Aceptar en uno de tus equipos la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
 
+add_computer_to_account (sentence)
+    network same, replacement no, scope this_only: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo.
+    network same, replacement no, scope this_only, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop.
+    network same, replacement no, scope this_only, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso.
+    network same, others 1, replacement no, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro.
+    network same, others 1, replacement no, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y otro.
+    network same, others 1, replacement no, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro.
+    network same, replacement yes, scope this_only: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Sustituye la entrada anterior «old studio».
+    network same, replacement yes, scope this_only, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop. Sustituye la entrada anterior «old studio».
+    network same, replacement yes, scope this_only, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Sustituye la entrada anterior «old studio».
+    network same, others 1, replacement yes, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. Sustituye la entrada anterior «old studio».
+    network same, others 1, replacement yes, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y otro. Sustituye la entrada anterior «old studio».
+    network same, others 1, replacement yes, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. Sustituye la entrada anterior «old studio».
+    network same, others 5, replacement no, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más.
+    network same, others 5, replacement no, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 5 más.
+    network same, others 5, replacement no, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más.
+    network same, others 5, replacement yes, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más. Sustituye la entrada anterior «old studio».
+    network same, others 5, replacement yes, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 5 más. Sustituye la entrada anterior «old studio».
+    network same, others 5, replacement yes, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más. Sustituye la entrada anterior «old studio».
+    network same, others 1000000, replacement no, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 1000000 más.
+    network same, others 1000000, replacement no, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 1000000 más.
+    network same, others 1000000, replacement no, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 1000000 más.
+    network same, others 1000000, replacement yes, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 1000000 más. Sustituye la entrada anterior «old studio».
+    network same, others 1000000, replacement yes, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 1000000 más. Sustituye la entrada anterior «old studio».
+    network same, others 1000000, replacement yes, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 1000000 más. Sustituye la entrada anterior «old studio».
+    network other, replacement no, scope this_only: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. No está en tu red, así que debe esperar diez minutos.
+    network other, replacement no, scope this_only, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop. No está en tu red, así que debe esperar diez minutos.
+    network other, replacement no, scope this_only, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. No está en tu red, así que debe esperar diez minutos.
+    network other, others 1, replacement no, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. No está en tu red, así que debe esperar diez minutos.
+    network other, others 1, replacement no, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y otro. No está en tu red, así que debe esperar diez minutos.
+    network other, others 1, replacement no, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. No está en tu red, así que debe esperar diez minutos.
+    network other, replacement yes, scope this_only: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, replacement yes, scope this_only, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, replacement yes, scope this_only, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 1, replacement yes, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 1, replacement yes, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y otro. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 1, replacement yes, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 5, replacement no, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más. No está en tu red, así que debe esperar diez minutos.
+    network other, others 5, replacement no, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 5 más. No está en tu red, así que debe esperar diez minutos.
+    network other, others 5, replacement no, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más. No está en tu red, así que debe esperar diez minutos.
+    network other, others 5, replacement yes, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 5, replacement yes, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 5 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 5, replacement yes, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 1000000, replacement no, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 1000000 más. No está en tu red, así que debe esperar diez minutos.
+    network other, others 1000000, replacement no, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 1000000 más. No está en tu red, así que debe esperar diez minutos.
+    network other, others 1000000, replacement no, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 1000000 más. No está en tu red, así que debe esperar diez minutos.
+    network other, others 1000000, replacement yes, scope more: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 1000000 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 1000000, replacement yes, scope more, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y 1000000 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network other, others 1000000, replacement yes, scope more, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 1000000 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «old studio».
+    network same, replacement no, scope more, but no others: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros.
+    network same, replacement no, scope more, but no others, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop y otros.
+    network same, replacement no, scope more, but no others, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros.
+    network same, replacement yes, scope this_only, but no replaces: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Sustituye una entrada anterior.
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con Laptop. Sustituye una entrada anterior.
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: ¿Añadir «workshop»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Sustituye una entrada anterior.
+
 allow_alfonso_to_answer_approvals (sentence)
     all: ¿Permitir que el Alfonso de este equipo responda a las solicitudes de aprobación de «studio»?
     all, on Laptop: ¿Permitir que el Alfonso de Laptop responda a las solicitudes de aprobación de «studio»?
@@ -849,6 +1014,18 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
     all, on one without a name: El equipo que pide la confirmación estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
 
+leave_account_on_this_computer (sentence)
+    last_approver yes, main yes: ¿Quitar «studio» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+    last_approver yes, main no: ¿Quitar «studio» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Ningún dispositivo podrá aprobar otro nuevo.
+    last_approver no, main yes: ¿Quitar «studio» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás.
+    last_approver no, main no: ¿Quitar «studio» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones.
+
+pair_approved_computer (sentence)
+    here named: ¿Vincular «studio» (clave 4f7k) con «garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo autorizó.
+    here this_computer: ¿Vincular «studio» (clave 4f7k) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo autorizó.
+    here this_computer, on Laptop: ¿Vincular «studio» (clave 4f7k) con Laptop? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo autorizó.
+    here this_computer, on one without a name: ¿Vincular «studio» (clave 4f7k) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo autorizó.
+
 pair_computer (sentence)
     access pair_only, introduces none: ¿Vincular este equipo con «studio» (clave 4f7k)? Confirma solo si los dos equipos muestran el código 482913.
     access pair_only, introduces none, on Laptop: ¿Vincular Laptop con «studio» (clave 4f7k)? Confirma solo si los dos equipos muestran el código 482913.
@@ -1066,6 +1243,12 @@ pair_introduced_computer (sentence)
     here named: ¿Vincular «garden» con «studio» (clave 4f7k)? «attic» responde por «studio». «studio» compartirá igual que un equipo que vinculas a mano.
     here this_computer: ¿Vincular este equipo con «studio» (clave 4f7k)? «attic» responde por «studio». «studio» compartirá igual que un equipo que vinculas a mano.
 
+pair_introduced_computer_with_alfonso (sentence)
+    here named: ¿Vincular «studio» (clave 4f7k) con «garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo avala.
+    here this_computer: ¿Vincular «studio» (clave 4f7k) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo avala.
+    here this_computer, on Laptop: ¿Vincular «studio» (clave 4f7k) con Laptop? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo avala.
+    here this_computer, on one without a name: ¿Vincular «studio» (clave 4f7k) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «attic» lo avala.
+
 pair_qr_device (sentence)
     access group, approves no, class phone, proof none: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? El dispositivo tendrá el acceso del grupo «Family».
     access group, approves no, class phone, proof verified: ¿Vincular «Pixel 9» (clave 4f7k) como teléfono? Se ha verificado que la aplicación es una versión publicada. El dispositivo tendrá el acceso del grupo «Family».
@@ -1190,6 +1373,11 @@ set_local_approval_key_on_computers (sentence)
     all: ¿Permitir que Alfonso use una clave de aprobación nueva? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
     all, on Laptop: ¿Permitir que Alfonso use una clave de aprobación nueva en Laptop? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
     all, on one without a name: ¿Permitir que Alfonso use una clave de aprobación nueva en uno de tus equipos? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+
+show_add_computer_code (sentence)
+    all: ¿Mostrar el código para añadir este equipo a una cuenta?
+    all, on Laptop: ¿Mostrar el código para añadir Laptop a una cuenta?
+    all, on one without a name: ¿Mostrar el código para añadir el equipo que pide permiso a una cuenta?
 
 start_as_new_computer (sentence)
     all: ¿Dar a este equipo una identidad nueva en «Dispositivos conectados»? Todas sus vinculaciones terminarán.

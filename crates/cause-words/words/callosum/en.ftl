@@ -43,6 +43,49 @@ account_unreachable = { $computer ->
             }
     }
     .help = Check whether a firewall or a proxy blocks rdv.cortexkit.io.
+# On a computer where somebody wanted to show a code for adding it. Nothing is wrong and nothing has to be done, so it must not sound like an
+# error. “This computer” is the one that would have shown the code.
+add_computer_already_connected = { $computer ->
+        [here] This computer is already in your account and works with your other computers.
+        [unnamed] That computer is already in your account and works with your other computers.
+       *[other] { $computer } is already in your account and works with your other computers.
+    }
+# On a computer where somebody wanted to show a code for adding it. The account can be another one of the person's own or somebody else's, and
+# nobody knows which, so the sentence accuses nobody. The help has to be clear about which account the computer leaves: the one it's in now.
+add_computer_in_other_account = { $computer ->
+        [here] This computer is already in an account.
+        [unnamed] That computer is already in an account.
+       *[other] { $computer } is already in an account.
+    }
+    .help = To use it in another one, take it out of that account first.
+# On a computer where somebody wanted to show a code for adding it. The question whether to show it was closed there or got no answer. Must not
+# sound as if a code had been refused or the computer were locked.
+add_computer_not_confirmed = { $computer ->
+        [here] Nobody confirmed on this computer, so it shows no code.
+        [unnamed] Nobody confirmed on that computer, so it shows no code.
+       *[other] Nobody confirmed on { $computer }, so it shows no code.
+    }
+# Where the code for adding a computer stood, when that code no longer counts. It's harmless. In the help, “one” is a code, and it's shown on
+# the same computer.
+add_computer_over = This code isn’t in use any more.
+    .help = Show a new one.
+# On the computer that should be added, when it may not show another code for now. Somebody may have guessed codes, so it must not sound as if it
+# were surely the person's own mistake, and the wait must not sound optional.
+add_computer_too_many_codes = { $computer ->
+        [here] Too many codes were used up without adding this computer.
+        [unnamed] Too many codes were used up without adding that computer.
+       *[other] Too many codes were used up without adding { $computer }.
+    }
+    .help = Wait a while, then show a new one.
+# On a computer that somebody has allowed already, when a new code is asked for before the adding is complete. In the help, “that” is this
+# adding. Must not sound as if the computer were ready, or as if it went on by itself.
+add_computer_waiting = { $computer ->
+        [here] This computer is already allowed and is still being added.
+        [unnamed] That computer is already allowed and is still being added.
+       *[other] { $computer } is already allowed and is still being added.
+    }
+    .help = Finish that first. To undo it, run the command.
+    .command = ck account devices leave
 # Connected Devices can't accept direct connections at the address in its settings. Devices connect through the account meanwhile.
 # $address is an address with a port, for example 0.0.0.0:7841.
 address_unusable = { $why ->
@@ -100,6 +143,99 @@ code_unknown = This isn’t a pairing code.
 # The two devices computed different codes. Somebody may have got in between. Nothing was paired. Never softer than this.
 codes_differ = The codes on the two devices don’t match, so nothing was paired. Somebody may have got in between them.
     .help = Try it again on a network that you trust.
+# On the new computer itself, when Alfonso there should get into the account before somebody has pressed “Continue” on that same computer.
+# In a translation the button has quotation marks and the same word as on its page (`button_continue` in `add-computer-page`).
+companion_not_accepted = { $computer ->
+        [here] This computer isn’t added completely yet.
+        [unnamed] That computer isn’t added completely yet.
+       *[other] { $computer } isn’t added completely yet.
+    }
+    .help = Press Continue first.
+# In Alfonso on a computer that came into the account without a code, such as by signing in. With a code, Alfonso is added together with the
+# computer, and here it isn't. Nothing is wrong, and it must not sound as if the computer had to be added again.
+companion_not_added_by_code = { $computer ->
+        [here] This computer wasn’t added with a code, so Alfonso can’t come along by itself.
+        [unnamed] That computer wasn’t added with a code, so Alfonso can’t come along by itself.
+       *[other] { $computer } wasn’t added with a code, so Alfonso can’t come along by itself.
+    }
+    .help = { $computer ->
+        [here] Sign in to Alfonso.
+        [unnamed] Sign in to Alfonso there.
+       *[other] Sign in to Alfonso there.
+    }
+# In Alfonso on a new computer: the computer is in the account, but the account wants somebody to sign in for Alfonso. Must not sound as if the
+# computer itself had been refused.
+companion_not_allowed = { $computer ->
+        [here] Alfonso on this computer couldn’t be added to your account by itself.
+        [unnamed] Alfonso on that computer couldn’t be added to your account by itself.
+       *[other] Alfonso on { $computer } couldn’t be added to your account by itself.
+    }
+    .help = { $computer ->
+        [here] Sign in to Alfonso.
+        [unnamed] Sign in to Alfonso there.
+       *[other] Sign in to Alfonso there.
+    }
+# On the computer that should add a new one, after somebody entered the new computer's code there. A phone can show it, too. Two machines are in
+# these sentences: “this computer” adds, and “the new computer” shows the code. Say each time which one is meant, and never just “the computer”
+# or “it” where both fit. The words are those of the page on which a computer is added (`add-computer-page`). None of the sentences may sound
+# as if the new computer were in the account when it isn't.
+# changed: what the person was shown about the new computer is no longer so. That can be an attack, so the person has to look again.
+# not_stored, interrupted, ended: somebody had said yes already, and the yes came to nothing.
+# For add_not_found and key_retired, show the code or start again on the new computer.
+# enroll_limit and key_limit read the same, because each device has a key, and removing a device is what a person can do about both.
+computer_add_unfinished = { $reason ->
+        [code_unreadable] This isn’t a code for adding a computer. Enter the twelve digits that the new computer shows, or scan its code.
+        [wrong_code] The code didn’t match. The new computer shows another one now; use that.
+        [too_many_codes] Too many codes didn’t work. Wait a while before you try again.
+        [no_answer] The new computer didn’t answer in time. Check that it’s on and still shows a code.
+        [update_here] { $computer ->
+                [here] This computer’s { -connected-devices } is too old for this. Update it, then try again.
+                [unnamed] { -connected-devices } on the computer that adds the new one is too old for this. Update it there, then try again.
+               *[other] { -connected-devices } on { $computer } is too old for this. Update it there, then try again.
+            }
+        [update_there] { -connected-devices } on the new computer is too old for this. Update it there, then try again.
+        [in_other_account] The new computer is already in another account. Take it out of that account first.
+        [this_computer] { $computer ->
+                [here] This is the code of this computer. Enter it on a device that you already have in your account.
+                [unnamed] This is the code of the same computer on which you entered it. Enter it on a device that you already have in your account.
+               *[other] This is the code of { $computer } itself. Enter it on a device that you already have in your account.
+            }
+        [not_enrolled] { $computer ->
+                [here] This computer isn’t in your CortexKit account, so it can’t add another one.
+                [unnamed] The computer that should add the new one isn’t in your CortexKit account, so it can’t add another one.
+               *[other] { $computer } isn’t in your CortexKit account, so it can’t add another one.
+            }
+        [not_offered] Your account can’t add computers with a code yet.
+        [not_connected] Your account can’t be reached at the moment. Check the internet connection.
+        [busy] { $computer ->
+                [here] This computer is already adding another one. Finish that first.
+                [unnamed] That computer is already adding another one. Finish that first.
+               *[other] { $computer } is already adding another one. Finish that first.
+            }
+        [changed] Something about the new computer changed in the meantime. Look at it again before you allow it.
+        [over] This was already answered, or the time for it ran out.
+        [already_joined] The new computer is in your account already. To take it out again, remove it from your account.
+        [declined] You didn’t allow the new computer, so it wasn’t added.
+        [not_stored] The new computer couldn’t save your answer, so it wasn’t added. Try again with a new code.
+        [interrupted] { $computer ->
+                [here] This computer restarted too early, so the new one wasn’t added. Try again with a new code.
+                [unnamed] The computer that should add the new one restarted too early, so the new one wasn’t added. Try again with a new code.
+               *[other] { $computer } restarted too early, so the new one wasn’t added. Try again with a new code.
+            }
+        [ended] The new computer didn’t join in time, so it wasn’t added. Try again with a new code.
+        [add_not_found] No computer waits with this code any more. Show a new one there.
+        [enroll_limit] Your account has as many devices as it can hold. Remove one first.
+        [key_limit] Your account has as many devices as it can hold. Remove one first.
+        [account_deletion_pending] Your account is about to be deleted, so no computer can be added.
+        [approval_unavailable] Your account doesn’t take approvals at the moment. Try again later.
+        [add_limit] Your account asks you to wait before you add another computer.
+        [rate_limited] Your account asks you to wait before you try again.
+        [challenge_limit] Your account asks you to wait before you try again.
+        [enrolled_elsewhere] The new computer is already in another account. Take it out of that account first.
+        [enroll_conflict] The new computer is in your account already.
+        [key_retired] The new computer needs a new key for your account. Start again there.
+       *[other] The new computer couldn’t be added. Try again with a new code.
+    }
 # The computer can't be reached. Whether it's off, asleep or offline can't be known from here.
 computer_away = { $target ->
         [unnamed] { $since ->
@@ -175,6 +311,13 @@ computer_restarting = { $target ->
        *[other] CortexKit is restarting on { $target }.
     }
     .help = Try again in a minute.
+# On the person's other devices, about a computer that was allowed but isn't connected yet. Somebody has to go to that computer and press the
+# button there. Must not sound as if it went on by itself, or as if the button were on the device that shows this.
+# In a translation the button has quotation marks and the same word as on its page (`button_continue` in `add-computer-page`).
+computer_waiting_for_continue = { $target ->
+        [unnamed] That computer waits for somebody to press Continue there.
+       *[other] { $target } waits for somebody to press Continue there.
+    }
 # The connection ended before the answer came. The work may have happened; the app says so below.
 connection_lost = { $target ->
         [unnamed] The connection to that computer was lost before the answer came.
@@ -714,6 +857,123 @@ accept_new_account_key = { $computer ->
        *[other] Accept the new signing key of your CortexKit account on { $computer }? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
     }
 
+# Asked on a device that the person has already, after the code of a new computer was entered there. Yes puts that computer into the account and
+# pairs it. A wrong yes lets a stranger use everything, so what it gets stands right after the question and is never softened.
+# $name: what the new computer calls itself. Whoever sits there chose that name, so it stands in quotation marks. “It” is always the new
+# computer. $scope and $others: whether it works only with the computer that asks, or also with so many others.
+# $network: a computer from another network has to wait for ten minutes, and this is a warning. “Your network” is the one of the asking computer.
+# $replaces: the computer whose pairing ends with this yes. It can have the same name as the new one.
+# A window of the system shows no more than 200 characters, so the form with every addition may be shorter than the others, but it leaves
+# nothing out. A test counts.
+add_computer_to_account = { $network ->
+        [other] { $replacement ->
+                [yes] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }.
+                            }
+                    } It isn’t on your network, so it has to wait ten minutes. { $replaces ->
+                        [missing] It replaces an earlier entry.
+                       *[other] It replaces “{ $replaces }”.
+                    }
+               *[no] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }.
+                            }
+                    } It isn’t on your network, so it has to wait ten minutes.
+            }
+       *[same] { $replacement ->
+                [yes] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }.
+                            }
+                    } { $replaces ->
+                        [missing] It replaces an earlier entry.
+                       *[other] It replaces “{ $replaces }”.
+                    }
+               *[no] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }.
+                            }
+                    }
+            }
+    }
+
 # Asked before Alfonso can answer another computer's approval requests. Yes lets Alfonso on this computer answer them; target is the name of the computer that sends the requests.
 allow_alfonso_to_answer_approvals = { $computer ->
         [here] Let Alfonso on this computer answer approvals from “{ $target }”?
@@ -1071,6 +1331,42 @@ keep_work_in_new_account = { $computer ->
        *[other] { $computer } was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
     }
 
+# Asked on the computer that leaves the account; $target is its own name. Must not sound like signing out for a while: the computer loses what it
+# shares through the account, and its pairings end. $main: the other computers use this one as their main computer, and lose it.
+# $last_approver: after this yes, no device is left that can let a new one into the account. “A new one” is a new device. Both are warnings, and
+# neither may be left out or sound like a note. A test counts the characters, because a window of the system shows no more than 200.
+leave_account_on_this_computer = { $main ->
+        [yes] { $last_approver ->
+                [yes] Take “{ $target }” out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.
+               *[no] Take “{ $target }” out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others.
+            }
+       *[no] { $last_approver ->
+                [yes] Take “{ $target }” out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.
+               *[no] Take “{ $target }” out of your account? It loses the shared sign-ins and keys, and its pairings end.
+            }
+    }
+
+# Asked on a computer that had declined or unpaired the computer $target before, when the person's phone has now allowed it. $introducer is that
+# phone. “The new one” is $target. It shares and may bring its Alfonso; the phone only allowed it.
+# “Allowed” says what happened on the phone and doesn't promise that the computer is safe. $key: the short fingerprint of $target, such
+# as “ab12 cd34”. “By hand”: a pairing that the person makes, without another device that speaks for the computer. $local_computer: the computer
+# that asks. A test counts the characters, because a window of the system shows no more than 200.
+pair_approved_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] Pair this computer with “{ $target }” (key { $key })? “{ $introducer }” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                        [unnamed] Pair one of your computers with “{ $target }” (key { $key })? “{ $introducer }” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                       *[other] Pair { $computer } with “{ $target }” (key { $key })? “{ $introducer }” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                    }
+               *[other] Pair “{ $local_computer }” with “{ $target }” (key { $key })? “{ $introducer }” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+            }
+       *[this_computer] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key })? “{ $introducer }” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key })? “{ $introducer }” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+               *[other] Pair { $computer } with “{ $target }” (key { $key })? “{ $introducer }” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+            }
+    }
+
 # Asked before two computers pair. Yes pairs with the named target computer and short fingerprint key, only if the digits shown match. Access says what else the pairing allows; answers says whether Alfonso can answer confirmations there. Introduces says whether others, the number of the person's other computers paired along with this one, is shown.
 pair_computer = { $access ->
         [add_devices] { $computer ->
@@ -1265,6 +1561,7 @@ pair_device_with_listed_computers = { $class ->
        *[app] Give desktop app “{ $device }” (key { $key }) standard access to: { $computers }? Each may still have to confirm sign-ins and keys.
     }
 
+# Only versions before 0.1.19 ask this. Newer ones ask `pair_introduced_computer_with_alfonso`.
 # Asked on receiving a request from a computer that vouches for another one. Yes pairs with target, the new computer's name, whose short fingerprint is key. Introducer is the name of the computer vouching for it. Here says whether local_computer, this computer's name, is supplied.
 pair_introduced_computer = { $here ->
         [named] { $local_computer ->
@@ -1272,6 +1569,27 @@ pair_introduced_computer = { $here ->
                *[other] Pair “{ $local_computer }” with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. It shares like a computer you pair by hand.
             }
        *[this_computer] Pair this computer with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. It shares like a computer you pair by hand.
+    }
+
+# Asked when one computer, $introducer, vouches for another one, $target. Versions before 0.1.19 ask `pair_introduced_computer` in its place.
+# Both are computers. “The new one” is $target, which shares and may bring its Alfonso. Only $introducer
+# vouches, so this must not sound as if $target had been checked. “Its own Alfonso” is the app on $target. $key: the short fingerprint of
+# $target, such as “ab12 cd34”. “By hand”: a pairing that the person makes, without another computer that vouches. $local_computer: the computer
+# that asks. A test counts the characters, because a window of the system shows no more than 200.
+pair_introduced_computer_with_alfonso = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] Pair this computer with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                        [unnamed] Pair one of your computers with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                       *[other] Pair { $computer } with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                    }
+               *[other] Pair “{ $local_computer }” with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+            }
+       *[this_computer] { $computer ->
+                [here] Pair this computer with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+                [unnamed] Pair one of your computers with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+               *[other] Pair { $computer } with “{ $target }” (key { $key })? “{ $introducer }” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+            }
     }
 
 # Asked before pairing a device by QR code. Yes pairs device, its name, with the displayed short fingerprint key. Class says what kind of device it is; access says where its permissions come from, and group names that group when used. Proof describes the app's release verification; approves says whether the device can also use sign-ins and keys and confirm things here.
@@ -1413,6 +1731,14 @@ set_local_approval_key_on_computers = { $computer ->
         [here] Let Alfonso use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
         [unnamed] Let Alfonso on one of your computers use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
        *[other] Let Alfonso on { $computer } use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+    }
+
+# Asked on a computer that may have been used before. Whoever sees the code can add this computer to an account, so it must not sound as if
+# nothing could happen. “An account”: nobody knows yet whose.
+show_add_computer_code = { $computer ->
+        [here] Show the code for adding this computer to an account?
+        [unnamed] Show the code for adding the computer asking for approval to an account?
+       *[other] Show the code for adding { $computer } to an account?
     }
 
 # Asked when starting over and the vault no longer has the identity of the computer. Yes gives the computer a new identity and ends its pairings with phones and other computers.

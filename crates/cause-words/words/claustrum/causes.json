@@ -173,6 +173,19 @@
       "about": "Your other computers keep a different recovery key. Use the same recovery key on all of them."
     },
     {
+      "code": "recovery_key_earlier",
+      "group": "input",
+      "about": "The sign-ins and keys in this backup open with an earlier recovery key.",
+      "values": [
+        {
+          "name": "needs_key_id",
+          "type": "thing",
+          "of": "recovery_key",
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "recovery_key_elsewhere",
       "group": "settings",
       "about": "Another computer has a recovery key this vault doesn’t use yet. Use the same recovery key here."
@@ -191,6 +204,29 @@
       "code": "recovery_key_wrong",
       "group": "input",
       "about": "This recovery key doesn’t open the backup. Check that the key belongs to the selected backup."
+    },
+    {
+      "code": "recovery_lock_mismatch",
+      "group": "settings",
+      "about": "The entry in your cloud backup doesn't match the recovery key that it names, so this computer can't use it. Nothing changes on this computer."
+    },
+    {
+      "code": "recovery_lock_needs_person",
+      "group": "settings",
+      "about": "Your account's recovery key doesn't open this computer's sign-ins and keys in the cloud backup yet. If the key is yours, let it."
+    },
+    {
+      "code": "recovery_lock_wrong_entry",
+      "group": "settings",
+      "about": "The entry for your recovery key in the cloud backup isn't yours. Somebody may control one of your computers. Check the computers in your backup, and remove any that you don't know.",
+      "values": [
+        {
+          "name": "own_words",
+          "type": "choice",
+          "options": ["open"],
+          "optional": true
+        }
+      ]
     },
     {
       "code": "recovery_write_failed",
@@ -220,6 +256,19 @@
         {
           "name": "count",
           "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "restore_earlier_recovery_key",
+      "group": "sign_in",
+      "about": "To bring these sign-ins and keys back, restore this backup with the earlier recovery key.",
+      "values": [
+        {
+          "name": "needs_key_id",
+          "type": "thing",
+          "of": "recovery_key",
+          "optional": true
         }
       ]
     },

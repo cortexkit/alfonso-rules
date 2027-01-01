@@ -292,3 +292,52 @@ worker_start_failed
     all: 未能启动运行你的自动化的程序。
         help: CortexKit 会再次尝试启动它。如果仍然失败，请让 CortexKit 自行检查。
         command: ck doctor
+
+Phrases
+
+template_copies_allowed (sentence)
+    all: Fonso 现在可以自行启动此自动化的副本。
+
+template_copies_in_all (sentence)
+    all: 总共最多可以运行 2 个副本，之前最多 2 个。
+    after 0: 总共最多可以运行 0 个副本，之前最多 2 个。
+    after 1: 总共最多可以运行 1 个副本，之前最多 2 个。
+    after 5: 总共最多可以运行 5 个副本，之前最多 2 个。
+    after 1000000: 总共最多可以运行 1000000 个副本，之前最多 2 个。
+    before 0: 总共最多可以运行 2 个副本，之前最多 0 个。
+    before 1: 总共最多可以运行 2 个副本，之前最多 1 个。
+    before 5: 总共最多可以运行 2 个副本，之前最多 5 个。
+    before 1000000: 总共最多可以运行 2 个副本，之前最多 1000000 个。
+
+template_copies_no_total_limit (sentence)
+    all: 副本总数不再有限制。之前总共最多可以运行 2 个。
+    before 0: 副本总数不再有限制。之前总共最多可以运行 0 个。
+    before 1: 副本总数不再有限制。之前总共最多可以运行 1 个。
+    before 5: 副本总数不再有限制。之前总共最多可以运行 5 个。
+    before 1000000: 副本总数不再有限制。之前总共最多可以运行 1000000 个。
+
+template_copies_per_fonso (sentence)
+    all: 此自动化的副本，每个 Fonso 最多可以有 2 个，之前最多 2 个。
+    after 0: 此自动化的副本，每个 Fonso 最多可以有 0 个，之前最多 2 个。
+    after 1: 此自动化的副本，每个 Fonso 最多可以有 1 个，之前最多 2 个。
+    after 5: 此自动化的副本，每个 Fonso 最多可以有 5 个，之前最多 2 个。
+    after 1000000: 此自动化的副本，每个 Fonso 最多可以有 1000000 个，之前最多 2 个。
+    before 0: 此自动化的副本，每个 Fonso 最多可以有 2 个，之前最多 0 个。
+    before 1: 此自动化的副本，每个 Fonso 最多可以有 2 个，之前最多 1 个。
+    before 5: 此自动化的副本，每个 Fonso 最多可以有 2 个，之前最多 5 个。
+    before 1000000: 此自动化的副本，每个 Fonso 最多可以有 2 个，之前最多 1000000 个。
+
+template_due_date_not_shown (sentence)
+    all: 等待此自动化的看板事项不再将自动化的预定运行时间显示为截止时间。
+
+template_due_date_shown (sentence)
+    all: 等待此自动化的看板事项现在会将自动化的预定运行时间显示为截止时间。
+
+template_no_longer_copied (sentence)
+    all: 此自动化不再以 Fonso 自行启动的副本形式运行。
+
+template_rule_changed (sentence)
+    all: 模板的一条规则已更改，允许的范围可能比以前更大。
+
+template_setting_wider (sentence)
+    all: 设置“Not today.”允许的范围比以前更大。

@@ -178,6 +178,12 @@ recovery_key_differs_from_fleet
     on one without a name: La clé de récupération de l’un de vos ordinateurs est différente de celle des autres.
         help: Utilisez la même clé de récupération sur tous. Vos sauvegardes dans le cloud ont peut-être encore besoin de celle que vous remplacez.
 
+recovery_key_earlier
+    all: Les sessions et les clés de cette sauvegarde ne s’ouvrent qu’avec une clé de récupération que vous aviez auparavant.
+        help: Saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant. Si vous avez noté les identifiants de vos clés, cherchez aec4dddd678f50f442f2948f835c09d8. Une mauvaise clé ne change rien, et vous pouvez en saisir une autre.
+    without needs_key_id: Les sessions et les clés de cette sauvegarde ne s’ouvrent qu’avec une clé de récupération que vous aviez auparavant.
+        help: Saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant. Une mauvaise clé ne change rien, et vous pouvez en saisir une autre.
+
 recovery_key_elsewhere
     all: Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
         help: Utilisez la même clé de récupération ici.
@@ -201,6 +207,35 @@ recovery_key_unreadable
 recovery_key_wrong
     all: Cette clé de récupération n’ouvre pas la sauvegarde.
         help: Saisissez celle que vous aviez quand cette sauvegarde a été faite. Elle est peut-être plus ancienne que celle que vous utilisez maintenant.
+
+recovery_lock_mismatch
+    all: Les informations enregistrées dans votre sauvegarde dans le cloud ne correspondent pas à la clé de récupération qui y est indiquée. Cet ordinateur ne peut donc pas utiliser cette clé. Rien ne change sur cet ordinateur.
+        help: Si le problème persiste, vérifiez si votre sauvegarde contient un ordinateur que vous ne reconnaissez pas.
+    on studio: Les informations enregistrées dans votre sauvegarde dans le cloud ne correspondent pas à la clé de récupération qui y est indiquée. Cette clé ne peut donc pas être utilisée sur studio. Rien ne change sur cet ordinateur.
+        help: Si le problème persiste, vérifiez si votre sauvegarde contient un ordinateur que vous ne reconnaissez pas.
+    on one without a name: Les informations enregistrées dans votre sauvegarde dans le cloud ne correspondent pas à la clé de récupération qui y est indiquée. L’autre ordinateur ne peut donc pas utiliser cette clé. Rien ne change sur l’autre ordinateur.
+        help: Si le problème persiste, vérifiez si votre sauvegarde contient un ordinateur que vous ne reconnaissez pas.
+
+recovery_lock_needs_person
+    all: La clé de récupération de votre compte n’ouvre pas encore les sessions et les clés sauvegardées dans le cloud pour cet ordinateur.
+        help: Si cette clé de récupération est la vôtre, demandez au coffre de l’accepter et confirmez que c’est vous. Vous n’avez pas besoin de vos mots de récupération pour cela.
+        command: ck auth recovery-key cover
+    on studio: La clé de récupération de votre compte n’ouvre pas encore les sessions et les clés sauvegardées dans le cloud pour studio.
+        help: Si cette clé de récupération est la vôtre, demandez au coffre de l’accepter et confirmez que c’est vous. Vous n’avez pas besoin de vos mots de récupération pour cela.
+        command: ck auth recovery-key cover
+    on one without a name: La clé de récupération de votre compte n’ouvre pas encore les sessions et les clés sauvegardées dans le cloud pour l’autre ordinateur.
+        help: Si cette clé de récupération est la vôtre, demandez au coffre de l’accepter et confirmez que c’est vous. Vous n’avez pas besoin de vos mots de récupération pour cela.
+        command: ck auth recovery-key cover
+
+recovery_lock_wrong_entry
+    all: Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs. Vos 24 mots permettent toujours d’ouvrir la sauvegarde de cet ordinateur.
+        help: Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
+    on studio: Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs. Vos 24 mots permettent toujours d’ouvrir la sauvegarde de studio.
+        help: Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
+    on one without a name: Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs. Vos 24 mots permettent toujours d’ouvrir la sauvegarde de l’autre ordinateur.
+        help: Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
+    without own_words: Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs.
+        help: Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
 
 recovery_write_failed
     all: Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
@@ -229,6 +264,12 @@ restore_chat_key_conflict
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
     count 1000000: Certaines anciennes discussions ne s’ouvriront peut-être pas, car 1000000 de leurs clés n’ont pas pu être reprises de la sauvegarde.
         help: Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+
+restore_earlier_recovery_key
+    all: Les sessions et les clés de cette sauvegarde n’ont pas été restaurées, car elles ne s’ouvrent qu’avec une clé de récupération que vous aviez auparavant.
+        help: Restaurez de nouveau cette sauvegarde et saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant. Si vous avez noté les identifiants de vos clés, cherchez aec4dddd678f50f442f2948f835c09d8.
+    without needs_key_id: Les sessions et les clés de cette sauvegarde n’ont pas été restaurées, car elles ne s’ouvrent qu’avec une clé de récupération que vous aviez auparavant.
+        help: Restaurez de nouveau cette sauvegarde et saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant.
 
 restore_no_recovery_key
     all: Le coffre de cette sauvegarde n’a jamais eu de clé de récupération. Personne ne peut donc en ouvrir la copie. Vos autres données peuvent quand même être restaurées.

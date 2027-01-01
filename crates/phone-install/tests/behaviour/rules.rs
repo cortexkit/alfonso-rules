@@ -632,6 +632,8 @@ fn a_review_for_a_newer_app_stays_refused() {
             "picks.packages",
             "picks.grant",
             "flow.growth_text",
+            "flow.template_text",
+            "flow.template_words",
             "package.changelog"
         ])
     );

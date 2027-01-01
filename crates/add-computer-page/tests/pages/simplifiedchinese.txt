@@ -18,6 +18,13 @@ the digits
   button  继续
   button  取消
 
+the digits, after the code of this computer itself
+  title   添加电脑
+  text    你输入的是这台电脑的代码。请使用新电脑显示的代码。
+  field   Digits
+  button  继续
+  button  取消
+
 looking
   title   添加电脑
   text    正在查找电脑…
@@ -61,6 +68,31 @@ the same network, on a computer
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   添加，随后请验证身份
   button  不添加
+
+one that asks somebody there first
+  title   要将“Test Mac”添加到你的电脑中吗？
+  text    仅当它是你的电脑，并且你正在设置它时才添加。它与这台电脑在同一网络中。
+  heading 它将与以下设备协同工作
+     -    mac-studio
+             会先询问那边的人
+     -    Test VM
+             再次开机时
+     -    这台电脑
+  below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  check   添加，随后请验证身份
+  button  不添加
+
+done, and one asks somebody there first
+  title   “Test Mac”已添加
+  text    现在请在“Test Mac”上按“继续”。之后它就会与你的电脑协同工作。
+  heading 它将与以下设备协同工作
+     -    mac-studio
+             会先询问那边的人
+     -    Test VM
+             再次开机时连接
+     -    这台电脑
+  below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  button  完成
 
 another network
   title   要将“Test Mac”添加到你的电脑中吗？
@@ -724,6 +756,86 @@ removed
   text    你的电脑上什么也没发生。
   button  关闭
 
+removing wasn’t possible, and the page was closed
+  title   要移除“Test Mac”吗？
+  text    这部手机还没有移除新电脑。你可以再试一次。
+  heading 它将与以下设备协同工作
+     -    mac-studio
+             已开机
+     -    Test VM
+             再次开机时连接
+     -    这部手机
+  below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  below   它将从 18:42 起与你的其他电脑协同工作。
+  note    这部手机没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
+  button  关闭
+  button  移除
+
+removing wasn’t possible, and the page was closed
+  title   要移除“Test Mac”吗？
+  text    这台平板电脑还没有移除新电脑。你可以再试一次。
+  heading 它将与以下设备协同工作
+     -    mac-studio
+             已开机
+     -    Test VM
+             再次开机时连接
+     -    这台平板电脑
+  below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台平板电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  below   它将从 18:42 起与你的其他电脑协同工作。
+  note    这台平板电脑没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
+  button  关闭
+  button  移除
+
+removing wasn’t possible, and the page was closed
+  title   要移除“Test Mac”吗？
+  text    这台电脑还没有移除新电脑。你可以再试一次。
+  heading 它将与以下设备协同工作
+     -    mac-studio
+             已开机
+     -    Test VM
+             再次开机时连接
+     -    这台电脑
+  below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  below   它将从 18:42 起与你的其他电脑协同工作。
+  note    这台电脑没有设定密码，因此无法验证你的身份。请先设定。
+  button  关闭
+  button  移除
+
+removing was stopped after a lost answer
+  title   要移除“Test Mac”吗？
+  text    还无法确定新电脑是否已被移除。你可以再试一次。
+  heading 它将与以下设备协同工作
+     -    mac-studio
+             已开机
+     -    Test VM
+             再次开机时连接
+     -    这部手机
+  below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  below   它将从 18:42 起与你的其他电脑协同工作。
+  button  关闭
+  button  移除
+
+the ten minutes are over, and nobody answers
+  title   “Test Mac”已添加
+  text    现在请在“Test Mac”上按“继续”。
+  heading 它将与以下设备协同工作
+     -    mac-studio
+             已开机
+     -    Test VM
+             再次开机时连接
+     -    这部手机
+  below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
+  below   即将完成。这部手机还需要连接到 CortexKit。
+  button  完成
+  button  移除
+
+the ten minutes of the first computer are over, and nobody answers
+  title   “Test Mac”已添加
+  text    现在请在“Test Mac”上按“继续”。
+  below   即将完成。这部手机还需要连接到 CortexKit。
+  button  完成
+  button  移除
+
 NoMatch
   title   添加电脑
   text    代码不匹配。请使用新电脑现在显示的代码。
@@ -745,6 +857,12 @@ NoCode
 OtherUse
   title   添加电脑
   text    这个代码用于其他用途。请使用新电脑显示的代码。
+  button  重新扫描
+  button  关闭
+
+ThisComputer
+  title   添加电脑
+  text    你输入的是这台电脑的代码。请使用新电脑显示的代码。
   button  重新扫描
   button  关闭
 
@@ -962,6 +1080,131 @@ not reached, on a computer
   button  重新输入
   button  关闭
 
+a final refusal: NoRequest
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    这个代码已失效。新电脑已显示新代码。
+  button  重新输入
+  button  关闭
+
+a final refusal: Full
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    你的账户中的电脑数量已达上限。请先移除一台。
+  text    请使用新的代码重新开始。
+  button  打开电脑列表
+  button  关闭
+
+a final refusal: Deleting
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    你的账户正在被删除。请先停止删除。
+  text    请使用新的代码重新开始。
+  button  关闭
+
+a final refusal: NoKey
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    这台电脑暂时还不能为你的账户批准任何操作。
+  text    请使用新的代码重新开始。
+  button  关闭
+
+a final refusal: TooOften { until: Some(1798738920000) }
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    短时间内尝试次数过多。
+  text    请使用新的代码重新开始。
+  button  关闭
+
+a final refusal: Busy
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    CortexKit 目前无法添加电脑。
+  text    请使用新的代码重新开始。
+  button  重新输入
+  button  关闭
+
+a final refusal: NetworkDiffers
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    它与这台电脑不在同一网络中。
+  text    请使用新的代码重新开始。
+  button  重新输入
+  button  关闭
+
+a final refusal: Elsewhere
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    “Test Mac”属于另一个账户。请先将它从那个账户中移除。
+  text    请使用新的代码重新开始。
+  button  重新输入
+  button  关闭
+
+a final refusal: Here
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    “Test Mac”已在你的账户中。
+  button  打开电脑列表
+  button  关闭
+
+a final refusal: KeyRetired
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    无法以这种方式添加“Test Mac”。请在那台电脑上重新开始。
+  button  重新输入
+  button  关闭
+
+a final refusal: ThreeFar { until: Some(1798738920000) }
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    过去 24 小时内，你已从其他网络添加了三台电脑。
+  text    请使用新的代码重新开始。
+  button  关闭
+
+a final refusal: ChallengeOver
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    用时太长。新电脑已显示新代码。
+  button  重新输入
+  button  关闭
+
+a final refusal: SignedOut
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    请先登录。
+  text    请使用新的代码重新开始。
+  button  登录
+  button  关闭
+
+a final refusal: SwitchedOff
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    暂时还不能以这种方式向你的账户添加电脑。
+  text    请使用新的代码重新开始。
+  button  关闭
+
+a final refusal: Mistake
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    CortexKit 拒绝了这个操作。请使用新的代码重新开始。
+  button  重新输入
+  button  关闭
+
+a final refusal: ThisComputer
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    你输入的是这台电脑的代码。请使用新电脑显示的代码。
+  text    请使用新的代码重新开始。
+  button  重新输入
+  button  关闭
+
+a final refusal: Unknown
+  title   添加电脑
+  text    “Test Mac”未添加。
+  text    CortexKit 拒绝了这个操作。请使用新的代码重新开始。
+  button  重新输入
+  button  关闭
+
 Icon: [添加] [再按一次以添加] [连接] [再按一次以连接]
 Fingerprint: [添加，用指纹验证] [再按一次以添加，用指纹验证] [连接，用指纹验证] [再按一次以连接，用指纹验证]
 Face: [添加，用面容验证] [再按一次以添加，用面容验证] [连接，用面容验证] [再按一次以连接，用面容验证]
@@ -982,6 +1225,32 @@ the card on another device
 the card, nobody knows where
   title   已添加一台电脑
   text    “Test Mac”已在你的账户中。
+  button  不是我：移除它
+  button  完成
+
+the card, nothing was sent
+  title   已添加一台电脑
+  text    “Test Mac”已在你的账户中。
+  text    它将从 18:42 起与你的其他电脑协同工作。
+  note    这部手机还没有移除新电脑。你可以再试一次。
+  button  不是我：移除它
+  button  完成
+
+the card, the answer got lost
+  title   已添加一台电脑
+  text    “Test Mac”已在你的账户中。
+  text    它将从 18:42 起与你的其他电脑协同工作。
+  text    还无法确定新电脑是否已被移除。你可以再试一次。
+  note    这部手机无法连接到 CortexKit。
+  button  不是我：移除它
+  button  完成
+
+the card, a day later
+  title   已添加一台电脑
+  text    “Test Mac”已在你的账户中。
+  text    它将从 18:42 起与你的其他电脑协同工作。
+  text    无法确定“Test Mac”是否已移除。请查看你的电脑列表。
+  note    这部手机无法连接到 CortexKit。
   button  不是我：移除它
   button  完成
 

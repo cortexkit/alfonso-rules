@@ -1,0 +1,84 @@
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla birlikte çalışır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It replaces "Studio".
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It replaces "Studio".
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It replaces "Studio".
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Önceki “Studio” kaydının yerini alır.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    “Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, Workshop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+    “Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “Studio” yerine geçer.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Artık hiçbir cihaz yenisini onaylayamaz.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    “Ada's MacBook” (anahtar ab12 cd34) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.
+    “Ada's MacBook” (anahtar ab12 cd34) Workshop bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.
+    “Ada's MacBook” (anahtar ab12 cd34) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    “Ada's MacBook” (anahtar ab12 cd34) “Garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.
+    “Ada's MacBook” (anahtar ab12 cd34) “Garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.
+    “Ada's MacBook” (anahtar ab12 cd34) “Garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    “Ada's MacBook” (anahtar ab12 cd34) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “Attic”.
+    “Ada's MacBook” (anahtar ab12 cd34) Workshop bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “Attic”.
+    “Ada's MacBook” (anahtar ab12 cd34) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “Attic”.
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    “Ada's MacBook” (anahtar ab12 cd34) “Garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “Attic”.
+    “Ada's MacBook” (anahtar ab12 cd34) “Garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “Attic”.
+    “Ada's MacBook” (anahtar ab12 cd34) “Garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “Attic”.
+Show the code for adding this computer to an account?
+    Bu bilgisayarı bir hesaba eklemek için kullanılan kod gösterilsin mi?
+    Workshop bilgisayarını bir hesaba eklemek için kullanılan kod gösterilsin mi?
+    Onay isteyen bilgisayarı bir hesaba eklemek için kullanılan kod gösterilsin mi?

@@ -34,6 +34,36 @@ account_unreachable = { $computer ->
             }
     }
     .help = 请检查防火墙或代理服务器是否阻止了 rdv.cortexkit.io。
+add_computer_already_connected = { $computer ->
+        [here] 这台电脑已在你的账户中，并与你的其他电脑协同工作。
+        [unnamed] 那台电脑已在你的账户中，并与你的其他电脑协同工作。
+       *[other] { $computer } 已在你的账户中，并与你的其他电脑协同工作。
+    }
+add_computer_in_other_account = { $computer ->
+        [here] 这台电脑已在一个账户中。
+        [unnamed] 那台电脑已在一个账户中。
+       *[other] { $computer } 已在一个账户中。
+    }
+    .help = 要换用另一个账户，请先把电脑从当前所在的账户中移除。
+add_computer_not_confirmed = { $computer ->
+        [here] 这台电脑上没有人确认，因此它没有显示代码。
+        [unnamed] 那台电脑上没有人确认，因此它没有显示代码。
+       *[other] { $computer } 上没有人确认，因此它没有显示代码。
+    }
+add_computer_over = 这个代码已失效。
+    .help = 请显示一个新代码。
+add_computer_too_many_codes = { $computer ->
+        [here] 已用掉太多代码，这台电脑仍未添加。
+        [unnamed] 已用掉太多代码，那台电脑仍未添加。
+       *[other] 已用掉太多代码，但 { $computer } 仍未添加。
+    }
+    .help = 请等待一段时间，然后显示一个新代码。
+add_computer_waiting = { $computer ->
+        [here] 这台电脑已获准添加，但添加尚未完成。
+        [unnamed] 那台电脑已获准添加，但添加尚未完成。
+       *[other] { $computer } 已获准添加，但添加尚未完成。
+    }
+    .help = 请先完成添加。要撤销添加，请运行命令。
 address_unusable = { $why ->
         [in_use] 另一个程序正在使用 { $address }，因此设备通过你的账户连接，而不是直接连接。
         [not_here] { $computer ->
@@ -75,6 +105,85 @@ code_unknown = 这不是配对码。
     .help = 请扫描电脑上显示的配对码。
 codes_differ = 两台设备上显示的代码不一致，因此没有配对。可能有人介入了两台设备之间的通信。
     .help = 请在你信任的网络中重试。
+companion_not_accepted = { $computer ->
+        [here] 这台电脑的添加尚未完成。
+        [unnamed] 那台电脑的添加尚未完成。
+       *[other] { $computer } 的添加尚未完成。
+    }
+    .help = 请先按“继续”。
+companion_not_added_by_code = { $computer ->
+        [here] 这台电脑不是用代码添加的，因此 Alfonso 无法随电脑一起自动添加。
+        [unnamed] 那台电脑不是用代码添加的，因此 Alfonso 无法随电脑一起自动添加。
+       *[other] { $computer } 不是用代码添加的，因此 Alfonso 无法随电脑一起自动添加。
+    }
+    .help = { $computer ->
+        [here] 请登录 Alfonso。
+        [unnamed] 请在那台电脑上登录 Alfonso。
+       *[other] 请在那台电脑上登录 Alfonso。
+    }
+companion_not_allowed = { $computer ->
+        [here] 这台电脑上的 Alfonso 未能自动添加到你的账户。
+        [unnamed] 那台电脑上的 Alfonso 未能自动添加到你的账户。
+       *[other] { $computer } 上的 Alfonso 未能自动添加到你的账户。
+    }
+    .help = { $computer ->
+        [here] 请登录 Alfonso。
+        [unnamed] 请在那台电脑上登录 Alfonso。
+       *[other] 请在那台电脑上登录 Alfonso。
+    }
+computer_add_unfinished = { $reason ->
+        [code_unreadable] 这不是用于添加电脑的代码。请输入新电脑上显示的 12 位数字，或扫描它的代码。
+        [wrong_code] 代码不匹配。新电脑现在显示的是另一个代码，请使用那个代码。
+        [too_many_codes] 不匹配的代码过多。请等待一段时间再试。
+        [no_answer] 新电脑没有及时回应。请检查它是否已开机，并且仍在显示代码。
+        [update_here] { $computer ->
+                [here] 这台电脑上的“{ -connected-devices }”版本太旧，无法这样做。请在这台电脑上更新，然后再试一次。
+                [unnamed] 负责添加新电脑的那台电脑上的“{ -connected-devices }”版本太旧，无法这样做。请在负责添加的那台电脑上更新，然后再试一次。
+               *[other] { $computer } 上的“{ -connected-devices }”版本太旧，无法这样做。请在 { $computer } 上更新，然后再试一次。
+            }
+        [update_there] 新电脑上的“{ -connected-devices }”版本太旧，无法这样做。请在新电脑上更新，然后再试一次。
+        [in_other_account] 新电脑已在另一个账户中。请先将它从那个账户中移除。
+        [this_computer] { $computer ->
+                [here] 这是这台电脑自己的代码。请在已加入你账户的设备上输入它。
+                [unnamed] 这是你输入代码的那台电脑自己的代码。请在已加入你账户的设备上输入它。
+               *[other] 这是 { $computer } 自己的代码。请在已加入你账户的设备上输入它。
+            }
+        [not_enrolled] { $computer ->
+                [here] 这台电脑不在你的 CortexKit 账户中，因此无法添加另一台电脑。
+                [unnamed] 负责添加新电脑的那台电脑不在你的 CortexKit 账户中，因此无法添加新电脑。
+               *[other] { $computer } 不在你的 CortexKit 账户中，因此无法添加另一台电脑。
+            }
+        [not_offered] 暂时还不能用代码向你的账户添加电脑。
+        [not_connected] 目前连接不上你的账户。请检查互联网连接。
+        [busy] { $computer ->
+                [here] 这台电脑已在添加另一台电脑。请先完成那次添加。
+                [unnamed] 那台电脑已在添加另一台电脑。请先完成那次添加。
+               *[other] { $computer } 已在添加另一台电脑。请先完成那次添加。
+            }
+        [changed] 在此期间，新电脑的某些情况发生了变化。请重新查看，再决定是否允许添加它。
+        [over] 此请求已有人答复，或已超时。
+        [already_joined] 新电脑已在你的账户中。要撤销添加，请将它从你的账户中移除。
+        [declined] 你没有允许添加新电脑，因此它未被添加。
+        [not_stored] 新电脑未能保存你的回答，因此它未被添加。请使用新的代码再试一次。
+        [interrupted] { $computer ->
+                [here] 这台电脑过早重新启动，因此新电脑未被添加。请使用新的代码再试一次。
+                [unnamed] 负责添加新电脑的那台电脑过早重新启动，因此新电脑未被添加。请使用新的代码再试一次。
+               *[other] { $computer } 过早重新启动，因此新电脑未被添加。请使用新的代码再试一次。
+            }
+        [ended] 新电脑没有及时加入你的账户，因此它未被添加。请使用新的代码再试一次。
+        [add_not_found] 已没有电脑在用这个代码等待添加。请在新电脑上显示一个新代码。
+        [enroll_limit] 你的账户中的设备数量已达上限。请先移除一台。
+        [key_limit] 你的账户中的设备数量已达上限。请先移除一台。
+        [account_deletion_pending] 你的账户即将被删除，因此无法添加电脑。
+        [approval_unavailable] 你的账户目前不接受批准。请稍后再试一次。
+        [add_limit] 你的账户要求你等待一段时间，再添加另一台电脑。
+        [rate_limited] 你的账户要求你等待一段时间，再重试。
+        [challenge_limit] 你的账户要求你等待一段时间，再重试。
+        [enrolled_elsewhere] 新电脑已在另一个账户中。请先将它从那个账户中移除。
+        [enroll_conflict] 新电脑已在你的账户中。
+        [key_retired] 新电脑需要一个用于你账户的新密钥。请在新电脑上重新开始。
+       *[other] 无法添加新电脑。请使用新的代码再试一次。
+    }
 computer_away = { $target ->
         [unnamed] { $since ->
                 [missing] 那台电脑连接不上。它可能已关机、处于睡眠状态或离线。
@@ -139,6 +248,10 @@ computer_restarting = { $target ->
        *[other] { $target } 上的 CortexKit 正在重新启动。
     }
     .help = 请一分钟后重试。
+computer_waiting_for_continue = { $target ->
+        [unnamed] 请在那台电脑上按“继续”，才能完成添加。
+       *[other] 请在 { $target } 上按“继续”，才能完成添加。
+    }
 connection_lost = { $target ->
         [unnamed] 与那台电脑的连接在收到回应之前中断了。
        *[other] 与 { $target } 的连接在收到回应之前中断了。
@@ -523,6 +636,94 @@ accept_new_account_key = { $computer ->
         [unnamed] 要在你的一台电脑上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
        *[other] 要在 { $computer } 上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
     }
+add_computer_to_account = { $network ->
+        [other] { $replacement ->
+                [yes] 要将“{ $name }”添加到你的账户吗？{ $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及其他电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及其他电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及其他电脑协同工作。
+                                    }
+                               *[other] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及另外 { $others } 台电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 { $others } 台电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及另外 { $others } 台电脑协同工作。
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] 它可以使用你的登录状态和密钥，并与这台电脑协同工作。
+                                [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。
+                               *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 协同工作。
+                            }
+                    }它不在你的网络中，因此必须等待 10 分钟。{ $replaces ->
+                        [missing] 它将替换之前的一个条目。
+                       *[other] 它将替换之前的条目“{ $replaces }”。
+                    }
+               *[no] 要将“{ $name }”添加到你的账户吗？{ $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及其他电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及其他电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及其他电脑协同工作。
+                                    }
+                               *[other] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及另外 { $others } 台电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 { $others } 台电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及另外 { $others } 台电脑协同工作。
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] 它可以使用你的登录状态和密钥，并与这台电脑协同工作。
+                                [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。
+                               *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 协同工作。
+                            }
+                    }它不在你的网络中，因此必须等待 10 分钟。
+            }
+       *[same] { $replacement ->
+                [yes] 要将“{ $name }”添加到你的账户吗？{ $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及其他电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及其他电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及其他电脑协同工作。
+                                    }
+                               *[other] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及另外 { $others } 台电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 { $others } 台电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及另外 { $others } 台电脑协同工作。
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] 它可以使用你的登录状态和密钥，并与这台电脑协同工作。
+                                [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。
+                               *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 协同工作。
+                            }
+                    }{ $replaces ->
+                        [missing] 它将替换之前的一个条目。
+                       *[other] 它将替换之前的条目“{ $replaces }”。
+                    }
+               *[no] 要将“{ $name }”添加到你的账户吗？{ $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及其他电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及其他电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及其他电脑协同工作。
+                                    }
+                               *[other] { $computer ->
+                                        [here] 它可以使用你的登录状态和密钥，并与这台电脑以及另外 { $others } 台电脑协同工作。
+                                        [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 { $others } 台电脑协同工作。
+                                       *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 以及另外 { $others } 台电脑协同工作。
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] 它可以使用你的登录状态和密钥，并与这台电脑协同工作。
+                                [unnamed] 它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。
+                               *[other] 它可以使用你的登录状态和密钥，并与 { $computer } 协同工作。
+                            }
+                    }
+            }
+    }
 allow_alfonso_to_answer_approvals = { $computer ->
         [here] 要允许这台电脑上的 Alfonso 回答来自“{ $target }”的批准请求吗？
         [unnamed] 要允许你的一台电脑上的 Alfonso 回答来自“{ $target }”的批准请求吗？
@@ -828,6 +1029,31 @@ keep_work_in_new_account = { $computer ->
         [unnamed] 请求批准的电脑之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
        *[other] { $computer } 之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
     }
+leave_account_on_this_computer = { $main ->
+        [yes] { $last_approver ->
+                [yes] 要将“{ $target }”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。此后，没有任何设备可以批准新设备。
+               *[no] 要将“{ $target }”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。
+            }
+       *[no] { $last_approver ->
+                [yes] 要将“{ $target }”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。此后，没有任何设备可以批准新设备。
+               *[no] 要将“{ $target }”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。
+            }
+    }
+pair_approved_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”已同意添加“{ $target }”。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                        [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”已同意添加“{ $target }”。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                       *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”已同意添加“{ $target }”。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                    }
+               *[other] 要把“{ $local_computer }”与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”已同意添加“{ $target }”。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+            }
+       *[this_computer] { $computer ->
+                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”已同意添加“{ $target }”。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”已同意添加“{ $target }”。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”已同意添加“{ $target }”。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+            }
+    }
 pair_computer = { $access ->
         [add_devices] { $computer ->
                 [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？之后，“{ $target }”可以添加你的手机和 Alfonso。手机和 Alfonso 可以在这里使用登录凭据和密钥，并进行确认。
@@ -987,6 +1213,21 @@ pair_introduced_computer = { $here ->
             }
        *[this_computer] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。“{ $target }”的共享方式与你手动配对的电脑相同。
     }
+pair_introduced_computer_with_alfonso = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                        [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                       *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                    }
+               *[other] 要把“{ $local_computer }”与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+            }
+       *[this_computer] { $computer ->
+                [here] 要把这台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+                [unnamed] 要把你的一台电脑与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+               *[other] 要把 { $computer } 与“{ $target }”（密钥 { $key }）配对吗？“{ $introducer }”为“{ $target }”担保。新电脑“{ $target }”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+            }
+    }
 pair_qr_device = { $proof ->
         [verified] { $class ->
                 [app] 要把“{ $device }”（密钥 { $key }）作为应用配对吗？
@@ -1122,6 +1363,11 @@ set_local_approval_key_on_computers = { $computer ->
         [here] 要允许 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
         [unnamed] 要允许你的一台电脑上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
        *[other] 要允许 { $computer } 上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+    }
+show_add_computer_code = { $computer ->
+        [here] 要显示用于将这台电脑添加到一个账户的代码吗？
+        [unnamed] 要显示用于将请求批准的电脑添加到一个账户的代码吗？
+       *[other] 要显示用于将 { $computer } 添加到一个账户的代码吗？
     }
 start_as_new_computer = { $computer ->
         [here] 要在“{ -connected-devices }”中为这台电脑设置新的身份吗？它的所有配对都会结束。

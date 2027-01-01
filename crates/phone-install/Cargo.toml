@@ -11,6 +11,7 @@ publish.workspace = true
 base64 = "0.22"
 # For the canonical JSON over which a computer makes the digest of a comparison.
 cingulate-grant = "0.6.5"
+cortexkit-causes.workspace = true
 # For its strict reader of JSON, and for characters that nobody can see. A review and an approval mustn't differ in either.
 phone-approval.workspace = true
 phone-catalog.workspace = true

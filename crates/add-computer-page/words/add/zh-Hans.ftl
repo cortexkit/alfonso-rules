@@ -7,6 +7,7 @@ title_added = “{ $name }”已添加
 title_can_connect = “{ $name }”现在可以连接了
 title_removing = 正在移除“{ $name }”…
 title_removed = “{ $name }”已移除
+title_remove = 要移除“{ $name }”吗？
 
 point_camera = 将相机对准新电脑上的代码。
 camera_forbidden = Alfonso 没有使用相机的权限。请在“设置”中允许使用相机，或输入代码。
@@ -65,6 +66,7 @@ no_match = 代码不匹配。请使用新电脑现在显示的代码。
 code_over = 这个代码已失效。新电脑已显示新代码。
 no_code = 这不是用于添加电脑的代码。请使用新电脑显示的代码。
 other_use = 这个代码用于其他用途。请使用新电脑显示的代码。
+this_computer = 你输入的是这台电脑的代码。请使用新电脑显示的代码。
 no_answer = 新电脑没有回应。请使用它现在显示的代码。
 too_many_wrong = 不匹配的代码过多。
 too_often = 短时间内尝试次数过多。
@@ -95,12 +97,16 @@ no_screen_lock = { $secured ->
    *[password] { WORDS($device, -add-this-device) }没有设定密码，因此无法验证你的身份。请先设定。
 }
 too_long = 用时太长。新电脑已显示新代码。
+not_added = “{ $name }”未添加。
+use_new_code = 请使用新的代码重新开始。
 not_confirmed = “{ $name }”未添加。它没有及时确认。
 not_confirmed_connect = “{ $name }”未连接。它没有及时确认。
 added_unknown = 无法确定“{ $name }”是否已添加。请查看你的电脑列表。
 connected_unknown = 无法确定“{ $name }”是否可以连接。请查看你的电脑列表。
 removed_unknown = 无法确定“{ $name }”是否已移除。请查看你的电脑列表。
 joined = “{ $name }”现已在你的账户中。请在你的电脑列表中移除它。
+not_removed_yet = { WORDS($device, -add-this-device) }还没有移除新电脑。你可以再试一次。
+maybe_removed = 还无法确定新电脑是否已被移除。你可以再试一次。
 
 button_type_instead = 改为输入代码
 button_type = 输入代码

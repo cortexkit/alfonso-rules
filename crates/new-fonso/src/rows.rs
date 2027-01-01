@@ -2,7 +2,7 @@
 
 use std::collections::HashMap;
 
-use sentences::{Filling, Language, Sentence, outside, outside_up_to, text};
+use sentences::{Filling, Language, Sentence, outside_up_to, text};
 
 use crate::{
     Pick, Space, Step,
@@ -186,8 +186,7 @@ pub fn rows(
         language,
         abilities,
         query: Query::new(typed),
-        // Nobody could read a name of which nothing can be seen.
-        name: Some(typed.trim()).filter(|name| outside(name).is_some()),
+        name: new_name(typed),
     };
     let mut sections = match (step, &lists.workspaces, &lists.projects) {
         (Step::Workspace, List::Read(workspaces), _) => picker.workspaces(workspaces, None, None),
@@ -288,12 +287,12 @@ pub fn above(lists: &Lists, abilities: Abilities, step: &Step, language: Languag
 }
 
 /// Everything about a list but its entries.
-struct Picker<'a> {
+struct Picker {
     language: Language,
     abilities: Abilities,
     query: Query,
     /// What is typed, as the name of something new. `None` while nothing is.
-    name: Option<&'a str>,
+    name: Option<String>,
 }
 
 /// A row before the search, with words that find it although it doesn't show them.
@@ -313,7 +312,7 @@ impl From<Row> for Candidate {
 
 type Group = ((SectionKind, Option<Sentence>), Vec<Candidate>);
 
-impl Picker<'_> {
+impl Picker {
     /// `project`: the one for which a workspace is asked, if that is the question. `chosen`: the one whose head can be picked here.
     fn workspaces(
         &self,
@@ -354,7 +353,7 @@ impl Picker<'_> {
                 pick: Pick::Space(Space::Unassigned),
             }));
         }
-        let new = match self.name {
+        let new = match &self.name {
             _ if !self.abilities.makes_workspace(project.is_some()) => None,
             None => Some(new(
                 w::new_workspace(l),
@@ -581,7 +580,7 @@ impl Picker<'_> {
             Pick::FromFolder,
         ));
         let has_from_folder = self.abilities.from_folder && self.rank(&from_folder).is_some();
-        let without_folder = match self.name {
+        let without_folder = match &self.name {
             None => {
                 // The two rows for a new project differ by the folder. Where only one is there, a folder says nothing.
                 let title = if self.abilities.from_folder {
@@ -678,6 +677,20 @@ fn section(kind: SectionKind, title: Option<Sentence>, rows: Vec<Row>) -> Option
 /// By name without capitals. Names that are equal so far have a fixed order, too, so that no row moves between two readings.
 fn order(name: &str, id: &str) -> (String, String, String) {
     (name.to_lowercase(), name.to_owned(), id.to_owned())
+}
+
+/// The longest name that a new project or workspace can get here, in characters. The registry has no limit, and no list has room for more, so
+/// let the field take no more than that.
+pub const LONGEST_NAME: usize = 100;
+
+/// What is typed as the name of something new: what a person sees of it, and nothing that nobody sees. So the row shows exactly the name that
+/// will be made. `None` if nothing of it can be seen.
+fn new_name(typed: &str) -> Option<String> {
+    let seen = outside_up_to(typed, usize::MAX)?;
+    // These two only keep the direction of a sentence around the name. They aren't part of it.
+    let seen = seen.trim_matches(['\u{2068}', '\u{2069}']);
+    let name: String = seen.chars().take(LONGEST_NAME).collect();
+    Some(name.trim_end().to_owned())
 }
 
 /// A name as it's compared: what a person sees of it, whole and without capitals.

@@ -290,3 +290,52 @@ worker_start_failed
     all: Das Programm, das deine Automatisierungen ausführt, konnte nicht gestartet werden.
         help: CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
         command: ck doctor
+
+Phrases
+
+template_copies_allowed (sentence)
+    all: Fonsos können jetzt selbst Kopien dieser Automatisierung starten.
+
+template_copies_in_all (sentence)
+    all: Insgesamt können bis zu 2 Kopien laufen. Die bisherige Obergrenze lag bei 2.
+    after 0: Insgesamt können bis zu 0 Kopien laufen. Die bisherige Obergrenze lag bei 2.
+    after 1: Insgesamt kann bis zu 1 Kopie laufen. Die bisherige Obergrenze lag bei 2.
+    after 5: Insgesamt können bis zu 5 Kopien laufen. Die bisherige Obergrenze lag bei 2.
+    after 1000000: Insgesamt können bis zu 1000000 Kopien laufen. Die bisherige Obergrenze lag bei 2.
+    before 0: Insgesamt können bis zu 2 Kopien laufen. Die bisherige Obergrenze lag bei 0.
+    before 1: Insgesamt können bis zu 2 Kopien laufen. Die bisherige Obergrenze lag bei 1.
+    before 5: Insgesamt können bis zu 2 Kopien laufen. Die bisherige Obergrenze lag bei 5.
+    before 1000000: Insgesamt können bis zu 2 Kopien laufen. Die bisherige Obergrenze lag bei 1000000.
+
+template_copies_no_total_limit (sentence)
+    all: Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei 2 Kopien.
+    before 0: Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei 0 Kopien.
+    before 1: Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei 1 Kopie.
+    before 5: Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei 5 Kopien.
+    before 1000000: Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei 1000000 Kopien.
+
+template_copies_per_fonso (sentence)
+    all: Ein Fonso kann bis zu 2 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 2.
+    after 0: Ein Fonso kann bis zu 0 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 2.
+    after 1: Ein Fonso kann bis zu 1 Kopie dieser Automatisierung haben. Die bisherige Obergrenze lag bei 2.
+    after 5: Ein Fonso kann bis zu 5 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 2.
+    after 1000000: Ein Fonso kann bis zu 1000000 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 2.
+    before 0: Ein Fonso kann bis zu 2 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 0.
+    before 1: Ein Fonso kann bis zu 2 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 1.
+    before 5: Ein Fonso kann bis zu 2 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 5.
+    before 1000000: Ein Fonso kann bis zu 2 Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei 1000000.
+
+template_due_date_not_shown (sentence)
+    all: Einträge im Board, die auf diese Automatisierung warten, zeigen deren Zeitpunkt nicht mehr als Fälligkeit an.
+
+template_due_date_shown (sentence)
+    all: Einträge im Board, die auf diese Automatisierung warten, zeigen deren Zeitpunkt jetzt als Fälligkeit an.
+
+template_no_longer_copied (sentence)
+    all: Diese Automatisierung läuft nicht mehr in Kopien, die Fonsos selbst starten.
+
+template_rule_changed (sentence)
+    all: Eine Regel der Vorlage hat sich geändert und erlaubt möglicherweise mehr als bisher.
+
+template_setting_wider (sentence)
+    all: Die Einstellung „Not today.“ erlaubt mehr als bisher.

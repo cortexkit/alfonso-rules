@@ -28,7 +28,7 @@ pub use review::{
     PackageSays, PluginSays, ReviewSays, ScopeSays, ScopesSays, SectionSays, ServiceSays,
     SignInsSays, UsedBySays, review, way_of_use,
 };
-pub use rights::{RightSays, right};
+pub use rights::{RightSays, rights};
 pub use texts::{FileSays, TextSays, text};
 
 /// What the app knows besides the page.
@@ -478,7 +478,9 @@ fn access(one: &AccessBox, around: &Around<'_>) -> AccessSays {
     AccessSays {
         package: one.package.clone(),
         title: w::pkg_flow_can_more(l, title()),
-        rights: one.more.iter().map(|more| right(more, around)).collect(),
+        rights: (one.more.iter())
+            .flat_map(|more| rights(more, around))
+            .collect(),
         allow: w::pkg_flow_allow_more(l, title()),
     }
 }

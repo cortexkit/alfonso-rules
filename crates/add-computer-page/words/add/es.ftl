@@ -7,6 +7,7 @@ title_added = Se añadió «{ $name }»
 title_can_connect = «{ $name }» ya puede conectarse
 title_removing = Quitando «{ $name }»…
 title_removed = Se quitó «{ $name }»
+title_remove = ¿Quitar «{ $name }»?
 
 point_camera = Apunta la cámara al código del equipo nuevo.
 camera_forbidden = Alfonso no puede usar la cámara. Permítelo en Ajustes o escribe el código.
@@ -65,6 +66,7 @@ no_match = Ese código no coincide. Usa el que muestra ahora el equipo nuevo.
 code_over = Ese código ya no sirve. El equipo nuevo muestra otro.
 no_code = Eso no es un código para añadir un equipo. Usa el que muestra el equipo nuevo.
 other_use = Ese código es para otra cosa. Usa el que muestra el equipo nuevo.
+this_computer = Ese código es de este mismo equipo. Usa el que muestra el equipo nuevo.
 no_answer = El equipo nuevo no respondió. Usa el código que muestra ahora.
 too_many_wrong = Demasiados códigos no coincidieron.
 too_often = Demasiados intentos en poco tiempo.
@@ -95,12 +97,16 @@ no_screen_lock = { $secured ->
    *[password] { WORDS($device, -add-this-device-first) } no tiene contraseña, así que no puede verificar que eres tú. Configura antes una.
 }
 too_long = Tardó demasiado. El equipo nuevo muestra otro código.
+not_added = «{ $name }» no se añadió.
+use_new_code = Empieza de nuevo con otro código.
 not_confirmed = «{ $name }» no se añadió. El equipo nuevo no lo confirmó a tiempo.
 not_confirmed_connect = «{ $name }» no se conectó. El equipo nuevo no lo confirmó a tiempo.
 added_unknown = No se sabe si se añadió «{ $name }». Mira la lista de tus equipos.
 connected_unknown = No se sabe si «{ $name }» puede conectarse. Mira la lista de tus equipos.
 removed_unknown = No se sabe si se quitó «{ $name }». Mira la lista de tus equipos.
 joined = «{ $name }» ya está en tu cuenta. Quítalo en la lista de tus equipos.
+not_removed_yet = { WORDS($device, -add-this-device-first) } todavía no lo ha quitado. Puedes volver a intentarlo.
+maybe_removed = Todavía no se sabe si se quitó. Puedes volver a intentarlo.
 
 button_type_instead = Escribir el código en vez de escanearlo
 button_type = Escribir el código

@@ -32,6 +32,47 @@ account_unreachable
     without since: CortexKit hesabınıza şu anda ulaşılamıyor. Aynı ağdaki cihazlarınız yine de birbirine bağlanır.
         help: Bir güvenlik duvarının veya proxy sunucusunun rdv.cortexkit.io adresini engelleyip engellemediğine bakın.
 
+add_computer_already_connected
+    all: Bu bilgisayar zaten hesabınızda ve diğer bilgisayarlarınızla birlikte çalışıyor.
+    on studio: studio bilgisayarı zaten hesabınızda ve diğer bilgisayarlarınızla birlikte çalışıyor.
+    on one without a name: O bilgisayar zaten hesabınızda ve diğer bilgisayarlarınızla birlikte çalışıyor.
+
+add_computer_in_other_account
+    all: Bu bilgisayar zaten bir hesapta.
+        help: Başka bir hesapta kullanmak için önce bilgisayarı bulunduğu hesaptan kaldırın.
+    on studio: studio bilgisayarı zaten bir hesapta.
+        help: Başka bir hesapta kullanmak için önce bilgisayarı bulunduğu hesaptan kaldırın.
+    on one without a name: O bilgisayar zaten bir hesapta.
+        help: Başka bir hesapta kullanmak için önce bilgisayarı bulunduğu hesaptan kaldırın.
+
+add_computer_not_confirmed
+    all: Bu bilgisayarda kimse onay vermedi, bu yüzden bilgisayar kod göstermiyor.
+    on studio: studio bilgisayarında kimse onay vermedi, bu yüzden bilgisayar kod göstermiyor.
+    on one without a name: O bilgisayarda kimse onay vermedi, bu yüzden bilgisayar kod göstermiyor.
+
+add_computer_over
+    all: Bu kod artık geçerli değil.
+        help: Yeni bir kod gösterin.
+
+add_computer_too_many_codes
+    all: Çok fazla kod kullanıldı, ancak bu bilgisayar eklenmedi.
+        help: Bir süre bekleyin, ardından yeni bir kod gösterin.
+    on studio: Çok fazla kod kullanıldı, ancak studio bilgisayarı eklenmedi.
+        help: Bir süre bekleyin, ardından yeni bir kod gösterin.
+    on one without a name: Çok fazla kod kullanıldı, ancak o bilgisayar eklenmedi.
+        help: Bir süre bekleyin, ardından yeni bir kod gösterin.
+
+add_computer_waiting
+    all: Bu bilgisayarın eklenmesine zaten izin verildi, ancak ekleme henüz tamamlanmadı.
+        help: Önce eklemeyi tamamlayın. Geri almak için komutu çalıştırın.
+        command: ck account devices leave
+    on studio: studio bilgisayarının eklenmesine zaten izin verildi, ancak ekleme henüz tamamlanmadı.
+        help: Önce eklemeyi tamamlayın. Geri almak için komutu çalıştırın.
+        command: ck account devices leave
+    on one without a name: O bilgisayarın eklenmesine zaten izin verildi, ancak ekleme henüz tamamlanmadı.
+        help: Önce eklemeyi tamamlayın. Geri almak için komutu çalıştırın.
+        command: ck account devices leave
+
 address_unusable
     all: model.json adresini başka bir program kullanıyor. Bu yüzden cihazlar doğrudan değil, hesabınız üzerinden bağlanıyor.
         help: Bağlantı noktasını boşaltın veya adresi değiştirin, ardından Bağlı Cihazlar bölümünü yeniden başlatın.
@@ -91,6 +132,70 @@ codes_differ
     all: İki cihazdaki kodlar birbirini tutmuyor, bu yüzden eşleştirme yapılmadı. Araya biri girmiş olabilir.
         help: Güvendiğiniz bir ağda yeniden deneyin.
 
+companion_not_accepted
+    all: Bu bilgisayarın eklenmesi henüz tamamlanmadı.
+        help: Önce “Devam et” düğmesine basın.
+    on studio: studio bilgisayarının eklenmesi henüz tamamlanmadı.
+        help: Önce “Devam et” düğmesine basın.
+    on one without a name: O bilgisayarın eklenmesi henüz tamamlanmadı.
+        help: Önce “Devam et” düğmesine basın.
+
+companion_not_added_by_code
+    all: Bu bilgisayar bir kodla eklenmedi, bu yüzden Alfonso onunla birlikte otomatik olarak eklenemiyor.
+        help: Alfonso uygulamasında oturum açın.
+    on studio: studio bilgisayarı bir kodla eklenmedi, bu yüzden Alfonso onunla birlikte otomatik olarak eklenemiyor.
+        help: Oradaki Alfonso uygulamasında oturum açın.
+    on one without a name: O bilgisayar bir kodla eklenmedi, bu yüzden Alfonso onunla birlikte otomatik olarak eklenemiyor.
+        help: Oradaki Alfonso uygulamasında oturum açın.
+
+companion_not_allowed
+    all: Bu bilgisayardaki Alfonso, hesabınıza otomatik olarak eklenemedi.
+        help: Alfonso uygulamasında oturum açın.
+    on studio: studio bilgisayarındaki Alfonso, hesabınıza otomatik olarak eklenemedi.
+        help: Oradaki Alfonso uygulamasında oturum açın.
+    on one without a name: O bilgisayardaki Alfonso, hesabınıza otomatik olarak eklenemedi.
+        help: Oradaki Alfonso uygulamasında oturum açın.
+
+computer_add_unfinished
+    all: Bu, bilgisayar eklemek için bir kod değil. Yeni bilgisayarın gösterdiği 12 rakamı yazın veya onun kodunu tarayın.
+    reason wrong_code: Kod uymadı. Yeni bilgisayar şimdi başka bir kod gösteriyor. Onu kullanın.
+    reason too_many_codes: Çok fazla kod uymadı. Yeniden denemeden önce bir süre bekleyin.
+    reason no_answer: Yeni bilgisayar zamanında yanıt vermedi. Açık olduğundan ve hâlâ bir kod gösterdiğinden emin olun.
+    reason update_here: Bu bilgisayardaki Bağlı Cihazlar bunun için çok eski. Onu bu bilgisayarda güncelleyin, ardından yeniden deneyin.
+    reason update_there: Yeni bilgisayardaki Bağlı Cihazlar bunun için çok eski. Onu yeni bilgisayarda güncelleyin, ardından yeniden deneyin.
+    reason in_other_account: Yeni bilgisayar zaten başka bir hesapta. Önce onu o hesaptan kaldırın.
+    reason this_computer: Bu, kullandığınız bu bilgisayarın kendi kodu. Onu zaten hesabınızda olan bir cihaza yazın.
+    reason not_enrolled: Bu bilgisayar CortexKit hesabınızda değil, bu yüzden başka bir bilgisayar ekleyemez.
+    reason not_offered: Hesabınıza henüz kodla bilgisayar eklenemiyor.
+    reason not_connected: Hesabınıza şu anda ulaşılamıyor. İnternet bağlantısını kontrol edin.
+    reason busy: Bu bilgisayar zaten başka bir bilgisayar ekliyor. Önce o eklemeyi tamamlayın.
+    reason changed: Bu arada yeni bilgisayarda bir şey değişti. Eklemeye izin vermeden önce yeni bilgisayarı tekrar kontrol edin.
+    reason over: Bu istek zaten yanıtlandı ya da süresi doldu.
+    reason already_joined: Yeni bilgisayar zaten hesabınızda. Bunu geri almak için onu hesabınızdan kaldırın.
+    reason declined: Yeni bilgisayarın eklenmesine izin vermediniz, bu yüzden eklenmedi.
+    reason not_stored: Yeni bilgisayar yanıtınızı kaydedemedi, bu yüzden eklenmedi. Yeni bir kodla yeniden deneyin.
+    reason interrupted: Bu bilgisayar çok erken yeniden başladı, bu yüzden yeni bilgisayar eklenmedi. Yeni bir kodla yeniden deneyin.
+    reason ended: Yeni bilgisayar hesabınıza zamanında katılmadı, bu yüzden eklenmedi. Yeni bir kodla yeniden deneyin.
+    reason add_not_found: Artık bu kodla bekleyen bir bilgisayar yok. Yeni bilgisayarda yeni bir kod gösterin.
+    reason enroll_limit: Hesabınızda olabilecek en fazla sayıda cihaz var. Önce birini kaldırın.
+    reason account_deletion_pending: Hesabınız silinmek üzere, bu yüzden bilgisayar eklenemez.
+    reason approval_unavailable: Hesabınız şu anda onay kabul etmiyor. Daha sonra yeniden deneyin.
+    reason add_limit: Hesabınız, başka bir bilgisayar eklemeden önce beklemenizi istiyor.
+    reason rate_limited: Hesabınız, yeniden denemeden önce beklemenizi istiyor.
+    reason enroll_conflict: Yeni bilgisayar zaten hesabınızda.
+    reason key_retired: Yeni bilgisayara hesabınız için yeni bir anahtar gerekiyor. Yeni bilgisayarda yeniden başlayın.
+    reason service_refused: Yeni bilgisayar eklenemedi. Yeni bir kodla yeniden deneyin.
+    reason update_here, on studio: studio bilgisayarındaki Bağlı Cihazlar bunun için çok eski. Onu orada güncelleyin, ardından yeniden deneyin.
+    reason update_here, on one without a name: Yeni bilgisayarı ekleyecek olan bilgisayardaki Bağlı Cihazlar bunun için çok eski. Onu orada güncelleyin, ardından yeniden deneyin.
+    reason this_computer, on studio: Bu, studio bilgisayarının kendi kodu. Onu zaten hesabınızda olan bir cihaza yazın.
+    reason this_computer, on one without a name: Bu, kodu yazdığınız bilgisayarın kendi kodu. Onu zaten hesabınızda olan bir cihaza yazın.
+    reason not_enrolled, on studio: studio bilgisayarı CortexKit hesabınızda değil, bu yüzden başka bir bilgisayar ekleyemez.
+    reason not_enrolled, on one without a name: Yeni bilgisayarı ekleyecek olan bilgisayar CortexKit hesabınızda değil, bu yüzden onu ekleyemez.
+    reason busy, on studio: studio bilgisayarı zaten başka bir bilgisayar ekliyor. Önce o eklemeyi tamamlayın.
+    reason busy, on one without a name: O bilgisayar zaten başka bir bilgisayar ekliyor. Önce o eklemeyi tamamlayın.
+    reason interrupted, on studio: studio bilgisayarı çok erken yeniden başladı, bu yüzden yeni bilgisayar eklenmedi. Yeni bir kodla yeniden deneyin.
+    reason interrupted, on one without a name: Yeni bilgisayarı ekleyecek olan bilgisayar çok erken yeniden başladı, bu yüzden yeni bilgisayar eklenmedi. Yeni bir kodla yeniden deneyin.
+
 computer_away
     all: studio bilgisayarına şu zamandan beri ulaşılamıyor: 09:00. Kapalı, uykuda veya çevrim dışı olabilir.
     without since: studio bilgisayarına ulaşılamıyor. Kapalı, uykuda veya çevrim dışı olabilir.
@@ -147,6 +252,10 @@ computer_restarting
         help: Bir dakika sonra yeniden deneyin.
     target without a name: CortexKit o bilgisayarda yeniden başlatılıyor.
         help: Bir dakika sonra yeniden deneyin.
+
+computer_waiting_for_continue
+    all: studio bilgisayarı, orada birinin “Devam et” düğmesine basmasını bekliyor.
+    target without a name: O bilgisayar, orada birinin “Devam et” düğmesine basmasını bekliyor.
 
 connection_lost
     all: studio bilgisayarıyla bağlantı, yanıt gelmeden koptu.
@@ -631,6 +740,50 @@ accept_new_account_key (sentence)
     all, on Laptop: CortexKit hesabınızın yeni imza anahtarı Laptop bilgisayarında kabul edilsin mi? Yalnızca CortexKit destek ekibi sizden bunu istediyse onaylayın. Aksi hâlde biri kendini hesap hizmeti gibi gösteriyor olabilir.
     all, on one without a name: CortexKit hesabınızın yeni imza anahtarı bilgisayarlarınızdan birinde kabul edilsin mi? Yalnızca CortexKit destek ekibi sizden bunu istediyse onaylayın. Aksi hâlde biri kendini hesap hizmeti gibi gösteriyor olabilir.
 
+add_computer_to_account (sentence)
+    network same, replacement no, scope this_only: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır.
+    network same, replacement no, scope this_only, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla birlikte çalışır.
+    network same, replacement no, scope this_only, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır.
+    network same, others 1, replacement no, scope more: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+    network same, others 1, replacement no, scope more, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır.
+    network same, others 1, replacement no, scope more, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+    network same, replacement yes, scope this_only: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, replacement yes, scope this_only, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, replacement yes, scope this_only, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, others 1, replacement yes, scope more: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, others 1, replacement yes, scope more, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, others 1, replacement yes, scope more, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, others 5, replacement no, scope more: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır.
+    network same, others 5, replacement no, scope more, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır.
+    network same, others 5, replacement no, scope more, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır.
+    network same, others 5, replacement yes, scope more: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, others 5, replacement yes, scope more, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network same, others 5, replacement yes, scope more, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Önceki “old studio” kaydının yerini alır.
+    network other, replacement no, scope this_only: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, replacement no, scope this_only, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, replacement no, scope this_only, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, others 1, replacement no, scope more: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, others 1, replacement no, scope more, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, others 1, replacement no, scope more, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, replacement yes, scope this_only: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, replacement yes, scope this_only, on Laptop: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, replacement yes, scope this_only, on one without a name: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, others 1, replacement yes, scope more: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, others 1, replacement yes, scope more, on Laptop: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, others 1, replacement yes, scope more, on one without a name: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, others 5, replacement no, scope more: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, others 5, replacement no, scope more, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, others 5, replacement no, scope more, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda olmadığı için on dakika beklemeli.
+    network other, others 5, replacement yes, scope more: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, others 5, replacement yes, scope more, on Laptop: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network other, others 5, replacement yes, scope more, on one without a name: “workshop” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Ağınızda değil, 10 dk. beklemeli. “old studio” yerine geçer.
+    network same, replacement no, scope more, but no others: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+    network same, replacement no, scope more, but no others, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla ve diğer bilgisayarlarla birlikte çalışır.
+    network same, replacement no, scope more, but no others, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+    network same, replacement yes, scope this_only, but no replaces: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Önceki bir kaydın yerini alır.
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, Laptop bilgisayarıyla birlikte çalışır. Önceki bir kaydın yerini alır.
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: “workshop” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Önceki bir kaydın yerini alır.
+
 allow_alfonso_to_answer_approvals (sentence)
     all: Bu bilgisayardaki Alfonso, “studio” bilgisayarından gelen onay isteklerini cevaplayabilsin mi?
     all, on Laptop: Laptop bilgisayarındaki Alfonso, “studio” bilgisayarından gelen onay isteklerini cevaplayabilsin mi?
@@ -833,6 +986,18 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop bilgisayarı daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
     all, on one without a name: Onay isteyen bilgisayar daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
 
+leave_account_on_this_computer (sentence)
+    last_approver yes, main yes: “studio” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+    last_approver yes, main no: “studio” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Artık hiçbir cihaz yenisini onaylayamaz.
+    last_approver no, main yes: “studio” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır.
+    last_approver no, main no: “studio” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer.
+
+pair_approved_computer (sentence)
+    here named: “studio” (anahtar 4f7k) “garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “attic” izin verdi.
+    here this_computer: “studio” (anahtar 4f7k) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “attic” izin verdi.
+    here this_computer, on Laptop: “studio” (anahtar 4f7k) Laptop bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “attic” izin verdi.
+    here this_computer, on one without a name: “studio” (anahtar 4f7k) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “attic” izin verdi.
+
 pair_computer (sentence)
     access pair_only, introduces none: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
     access pair_only, introduces none, on Laptop: Laptop bilgisayarı “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? Yalnızca iki bilgisayarda da 482913 kodu görünüyorsa onaylayın.
@@ -1005,6 +1170,12 @@ pair_introduced_computer (sentence)
     here named: “garden” bilgisayarı “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “attic”, “studio” bilgisayarına kefil oluyor. “studio”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.
     here this_computer: Bu bilgisayar “studio” bilgisayarıyla (anahtarı: 4f7k) eşleştirilsin mi? “attic”, “studio” bilgisayarına kefil oluyor. “studio”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.
 
+pair_introduced_computer_with_alfonso (sentence)
+    here named: “studio” (anahtar 4f7k) “garden” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “attic”.
+    here this_computer: “studio” (anahtar 4f7k) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “attic”.
+    here this_computer, on Laptop: “studio” (anahtar 4f7k) Laptop bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “attic”.
+    here this_computer, on one without a name: “studio” (anahtar 4f7k) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “attic”.
+
 pair_qr_device (sentence)
     access group, approves no, class phone, proof none: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Cihaz “Family” grubunun erişimini alır.
     access group, approves no, class phone, proof verified: “Pixel 9” (anahtarı: 4f7k) telefon olarak eşleştirilsin mi? Uygulamanın yayımlanmış bir sürüm olduğu doğrulandı. Cihaz “Family” grubunun erişimini alır.
@@ -1124,6 +1295,11 @@ set_local_approval_key_on_computers (sentence)
     all: Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
     all, on Laptop: Laptop bilgisayarındaki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
     all, on one without a name: Bilgisayarlarınızdan birindeki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+
+show_add_computer_code (sentence)
+    all: Bu bilgisayarı bir hesaba eklemek için kullanılan kod gösterilsin mi?
+    all, on Laptop: Laptop bilgisayarını bir hesaba eklemek için kullanılan kod gösterilsin mi?
+    all, on one without a name: Onay isteyen bilgisayarı bir hesaba eklemek için kullanılan kod gösterilsin mi?
 
 start_as_new_computer (sentence)
     all: Bağlı Cihazlar bölümünde bu bilgisayara yeni bir kimlik verilsin mi? Bu bilgisayarın tüm eşleştirmeleri sona erer.

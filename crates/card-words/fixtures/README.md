@@ -63,6 +63,8 @@ Other v0.98.0 cards are shared from `phone-approval/fixtures`; the v0.98.0 histo
 
 `operator-questions-v1/` has the 23 questions of “Verify it’s you” that Service Connections 0.1.23 asks with `words`, one request for each, recorded before the release tag for them. Their own checksums are kept unchanged. `tests/beside.rs` reads each one as a phone does, and `tests/pages/operator-questions.*.txt` has them as a person reads them. The words are in `cause-words/words/plexus`. A question with a name that had to be cut comes without `words` and stays in English.
 
+`adding-questions-v1/` has the questions of “Verify it’s you” that Connected Devices asks from version 0.1.19 on when a computer is added to an account, is paired with the person’s others, or leaves. `tests/beside.rs` reads each one, and `tests/pages/adding-questions.*.txt` has them as a person reads them, first on the computer itself and then on a phone. The words are in `cause-words/words/callosum`.
+
 `pairing-questions-v1/` has the questions of “Verify it’s you” with which Connected Devices from version 0.1.17 on pairs a computer that was set up again and ends the pairing with its old entry. `tests/beside.rs` reads each one, and `tests/pages/pairing-questions.*.txt` has them as a person reads them, first on the computer itself and then on a phone. The words are in `cause-words/words/callosum`.
 
 `github-vocabulary-v1.7/` and `secret-vocabulary-v1.1/` are the published lists of what a signed permission can allow, from the Credential Vault. `tests/actions.rs` compares each English name with ours, because the name is part of what a person signs.

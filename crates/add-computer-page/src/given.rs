@@ -74,7 +74,8 @@ impl fmt::Debug for TheirName {
 pub struct Place {
     /// The city, as the service names it.
     pub city: Option<TheirName>,
-    /// The country's name in the person's language. The service sends a code such as `DE`, and the app looks up its name.
+    /// The country's name in the person's language. The service sends a code such as `DE`, and the app looks up its name: a phone or a tablet
+    /// asks its system, and an app on a computer asks the crate `country-names`. If there's no name for the code, this is `None`.
     pub country: Option<TheirName>,
 }
 
@@ -113,6 +114,29 @@ pub struct Computer {
     /// Whether it can take the person's yes from this device: it knows this device's approval key, and lets it change something. One that
     /// can't is named apart from the others and gets no connection.
     pub takes_yes: bool,
+    /// Whether it asks somebody there before it takes the new computer, as far as the app knows that before the yes. Its row says so from the
+    /// start of the question, and it's still one of the computers that get the new one. If `takes_yes` is `false`, this changes nothing.
+    /// Only the app on a computer can know it, from its own data. A phone or a tablet doesn't, and gives `false`.
+    pub asks_there: bool,
+}
+
+/// A new computer that is known already, with everything that its question says. An [`Adding`](crate::Adding) can begin with it, without a
+/// code: [`Adding::question`](crate::Adding::question).
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Asked {
+    /// Its request.
+    pub request: String,
+    /// How long the request still lives.
+    pub ends_in_ms: u64,
+    /// What it calls itself.
+    pub name: TheirName,
+    /// Whether it's in an account.
+    pub member: Member,
+    /// What the service says about the networks. `None` if it says nothing, and then it's another network. Give [`Network::Same`] only if
+    /// nobody has ever said anything else about this request: another network once is another network for good.
+    pub network: Option<Network>,
+    /// What [`Event::Paired`] says: all computers with which this device is paired now, itself not among them.
+    pub computers: Vec<Computer>,
 }
 
 /// Which of the account's devices the new computer is already.
@@ -140,6 +164,11 @@ pub enum TooOld {
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Link {
     /// The connection stands. Never say this because a statement is on its way or was taken (`granted`).
+    ///
+    /// **Only a connection that began after the yes counts.** With “Connect with your other computers” a computer can be paired with the new
+    /// one already, and that earlier connection may still stand. This crate can't tell the two apart. It takes this as the sign that somebody
+    /// has pressed “Continue” on the new computer, and then it doesn't ask for that press any more. For an earlier connection say
+    /// [`Link::Waiting`].
     Connected,
     /// Nothing that a person has to know: it has taken the yes (`granted`), or it waits for the new computer to be in the account (`waiting`
     /// with `account`).
@@ -186,7 +215,7 @@ impl Link {
     }
 }
 
-/// Why the service refused something.
+/// Why the service refused something, or the computer on which the page stands.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum Refusal {
     /// There's no such request, or not any more (`add_not_found`).
@@ -205,7 +234,7 @@ pub enum Refusal {
     },
     /// The service can't do it at the moment (`approval_unavailable`, `add_busy`).
     Busy,
-    /// The service doesn't see the two in the same network (`network_differs`). No page says it: the question becomes that of another network.
+    /// The service doesn't see the two in the same network (`network_differs`). Before the yes, the question becomes that of another network.
     NetworkDiffers,
     /// The new computer is in another account (`enrolled_elsewhere`).
     Elsewhere,
@@ -226,7 +255,12 @@ pub enum Refusal {
     SwitchedOff,
     /// The service found a mistake in the request (`add_conflict`, `signature_invalid`, `bad_request`, `companion_not_allowed`).
     Mistake,
-    /// A code that this version doesn't know.
+    /// The code is that of the computer on which the person has entered it (`this_computer`). That computer says so itself, as the answer to
+    /// [`Do::LookUp`](crate::Do::LookUp) or to [`Do::Exchange`](crate::Do::Exchange), and after
+    /// [`Adding::question`](crate::Adding::question) to [`Do::Prepare`](crate::Do::Prepare). Nobody has tried to guess anything, so it isn't
+    /// one of the codes for [`tries::wait_until`](crate::tries::wait_until).
+    ThisComputer,
+    /// A name that this version doesn't know.
     Unknown,
 }
 
@@ -251,6 +285,7 @@ impl Refusal {
             "add_conflict" | "signature_invalid" | "bad_request" | "companion_not_allowed" => {
                 Self::Mistake
             }
+            "this_computer" => Self::ThisComputer,
             _ => Self::Unknown,
         }
     }
@@ -374,6 +409,9 @@ pub enum Approved {
     Expired,
     /// The service said no.
     Refused(Refusal),
+    /// The program behind the app on a computer has ended the addition and will not try again. It knows the computer wasn't added.
+    /// An app that sends the approval itself must not use this for a refusal that leaves any doubt about whether the approval counted.
+    Ended(Refusal),
     /// The request never left this device.
     NotSent,
     /// Nobody knows whether it arrived. An answer that can't be read is this, too.
@@ -387,13 +425,17 @@ pub enum TakenBack {
     Done,
     /// The computer has joined already, so this way is over.
     Joined,
-    /// The person stopped the check before anything was sent.
+    /// The person stopped the check, and nothing was sent. Only the person's own no is this. If the system put the check away because the app
+    /// went into the background, or couldn't show it at all, it's [`TakenBack::NotSent`].
     Stopped,
     /// The device has no lock with which it could check the person. Nothing was sent.
     NoScreenLock,
+    /// Nothing was signed and nothing left the device, and it wasn't the person who stopped it: there was no network while the list was read,
+    /// or the check couldn't be shown because the app is in the background. It's tried again.
+    NotSent,
     /// The service said no.
     Refused(Refusal),
-    /// No answer came.
+    /// It may have been sent, and no answer came. An answer that can't be read is this, too.
     NoAnswer,
 }
 
@@ -455,7 +497,7 @@ pub enum Event {
     /// The answer to [`Do::Exchange`](crate::Do::Exchange).
     Exchanged(u64, Exchanged),
     /// The service says something new about the networks. The number is that of [`Do::Exchange`](crate::Do::Exchange), so that nothing about an
-    /// earlier computer counts.
+    /// earlier computer counts. After [`Adding::question`](crate::Adding::question) there was no such order, and the number is `0`.
     Network(u64, Network),
     /// All computers with which this device is paired now, itself not among them. Give it once before the question and at each change.
     Paired(Vec<Computer>),
@@ -486,12 +528,12 @@ pub enum Event {
         /// What is known. A row that's missing here has nothing to say.
         links: Vec<(Option<String>, Link)>,
     },
-    /// Somebody has pressed “Continue” on the new computer.
+    /// Somebody has pressed “Continue” on the new computer, after the person's yes here.
     Continued {
         /// Its request.
         request: String,
     },
-    /// Another device took the approval back.
+    /// Another device took the approval back. The service has to have said so, also if it's the account's list.
     RemovedElsewhere {
         /// The request.
         request: String,

@@ -20,6 +20,8 @@ title_can_connect = “{ $name }” can connect now
 title_removing = Removing “{ $name }”…
 # The service has confirmed that it’s taken back.
 title_removed = “{ $name }” was removed
+# The person had pressed “Remove”, and then the check was stopped or wasn’t possible. Nothing is under way now, and the button “Remove” stands below.
+title_remove = Remove “{ $name }”?
 
 ## Before the question.
 
@@ -67,7 +69,7 @@ connected = connected
 connects_when_on = connects when it’s on again
 # After the yes, beside a computer that waits until a moment. $time: a time of day, such as 18:42.
 lets_in_at = lets it in at { $time }
-# After the yes, beside a computer where somebody has to say yes, too.
+# Beside a computer where somebody has to say yes, too, before it takes the new one. It stands there in the question if that’s known already, and after the yes. So it has to be right before the yes and after it.
 asks_there = asks somebody there first
 # After the yes, beside a computer that refused. The reason stands below the list.
 didnt_take = didn’t take it
@@ -132,6 +134,8 @@ code_over = That code is no longer good. The new computer shows a new one.
 no_code = That isn’t a code for adding a computer. Use the one that the new computer shows.
 # The camera read the code of another app or a link.
 other_use = That code is for something else. Use the one that the new computer shows.
+# Above the field for the digits, and only on a computer. That computer shows a code itself, because somebody could add it elsewhere, and the person has typed that code instead of the one on the other screen.
+this_computer = That code belongs to this computer itself. Use the one that the new computer shows.
 no_answer = The new computer didn’t answer. Use the code that it shows now.
 # One of the three sentences with “Try again” follows on the next ones.
 too_many_wrong = Too many codes that didn’t match.
@@ -169,6 +173,10 @@ no_screen_lock = { $secured ->
    *[password] { WORDS($device, -add-this-device-first) } has no password, so it can’t check that it’s you. Set one up first.
 }
 too_long = It took too long. The new computer shows a new code.
+# After the program that sends the approval has given a final refusal. This sentence is followed by the reason. $name: the new computer.
+not_added = “{ $name }” wasn’t added.
+# After the reason, when it doesn’t already say how to begin anew. The old code is used up and can’t be retried.
+use_new_code = Use a new code to start again.
 # After the yes the new computer’s receipt didn’t come within a minute.
 not_confirmed = “{ $name }” wasn’t added. It didn’t confirm in time.
 not_confirmed_connect = “{ $name }” wasn’t connected. It didn’t confirm in time.
@@ -178,6 +186,10 @@ connected_unknown = It isn’t known whether “{ $name }” can connect. Look a
 removed_unknown = It isn’t known whether “{ $name }” was removed. Look at the list of your computers.
 # “Remove” came too late: the computer has joined the account meanwhile.
 joined = “{ $name }” is in your account by now. Remove it in the list of your computers.
+# The next two stand below “Remove …?”, and on the card of another device after somebody pressed “That wasn’t me: remove it”. “It” is the new computer, and the title has its name. A button to remove it stands below. Nothing was sent from here, so this device hasn’t removed it.
+not_removed_yet = { WORDS($device, -add-this-device-first) } hasn’t removed it yet. You can try again.
+# It was sent, and no answer came. So it may be removed already.
+maybe_removed = It isn’t known yet whether it was removed. You can try again.
 
 ## Buttons.
 
@@ -215,7 +227,7 @@ button_connect_again = { $check_by ->
     [then_verify] Press again, then verify it’s you
    *[other] Press again: connect with { WORDS($check_by, -check-method) }
 }
-# The no.
+# The no. It stands right below “Add” or beside it, so the two must not look alike: don’t use a word that differs from “Add” only by an ending. The word with which every other question in the apps is declined is good.
 button_dont_add = Don’t add
 # The no for a computer that is in the account already.
 button_not_now = Not now

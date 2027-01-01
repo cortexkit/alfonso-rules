@@ -11,7 +11,7 @@ caveman_text_compression.min_chars
     older: Minimum text length
 
 clock_note
-    Tell Fonsos and workers the time every
+    How often Fonsos and workers are told the time
     older: Clock note interval
 
 commit_cluster_trigger
@@ -60,19 +60,19 @@ dreamer.tasks
     Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    Rate memories
+    Rate how important memories are
     older: Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    Rate memories: schedule
+    Rate how important memories are: schedule
     older: Memory classification schedule
 
 dreamer.tasks.compress-cues
-    Write short notes for the picture of memories
+    Write notes for the picture of memories
     older: Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    Write short notes for the picture of memories: schedule
+    Write notes for the picture of memories: schedule
     older: Memory cue compression schedule
 
 dreamer.tasks.curate
@@ -121,11 +121,11 @@ dreamer.tasks.lift-workspace.schedule
     older: Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    Suggest changes to documents
+    Suggest changes to project documents
     older: Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    Suggest changes to documents: schedule
+    Suggest changes to project documents: schedule
     older: Documentation maintenance schedule
 
 dreamer.tasks.map-memories
@@ -159,10 +159,10 @@ dreamer.tasks.review-user-memories.schedule
     older: User memory review schedule
 
 dreamer.tasks.verify
-    Check memories against the project
+    Check new and changed memories
 
 dreamer.tasks.verify.schedule
-    Check memories against the project: schedule
+    Check new and changed memories: schedule
 
 dreamer.tasks.verify-broad
     Check all memories against the project
@@ -212,7 +212,7 @@ embedding.module
     Embedding module
 
 embedding.provider
-    Search by meaning uses
+    Service for search by meaning
     - Local AI Engine
     - OpenAI-compatible service
     - Off
@@ -250,7 +250,7 @@ execute_threshold_tokens.*
     older: Model execute threshold in tokens
 
 history_budget_percentage
-    Share for summaries of older history
+    Share of the context for summaries of older history
     older: History budget
 
 keep_reasoning_tokens
@@ -262,7 +262,7 @@ keep_reasoning_tokens.*
     older: Reasoning tokens kept per model
 
 keep_subagents
-    Keep the chats that write summaries
+    Keep the chats in which summaries are written
     older: Keep summary sessions
 
 language
@@ -493,7 +493,7 @@ memory.git_commit_indexing.enabled
     older: Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    Searchable commits per project
+    Most searchable commits per project
     older: Maximum indexed commits
 
 memory.git_commit_indexing.since_days
@@ -501,7 +501,7 @@ memory.git_commit_indexing.since_days
     older: Commit indexing lookback
 
 memory.injection_budget_tokens
-    Memories in a chat (tokens)
+    Room for memories in a chat (tokens)
     older: Memory injection budget
 
 mural
@@ -509,7 +509,7 @@ mural
     older: Memory mural
 
 mural.enabled
-    Show more memories as a picture
+    Show models more memories as a picture
     older: Enable memory mural
 
 project_docs
@@ -600,7 +600,7 @@ rerank.timeout_ms
     older: Reranking timeout
 
 rerank.top_n
-    Results that are sorted
+    Most results that are sorted
     older: Reranking candidate count
 
 rerank_backend

@@ -342,7 +342,7 @@ quota_above_account_limit = { $maximum ->
 
 quota_below_used = 新的存储上限低于已用空间。
 
-recovery_lock_wrong = 云备份中你的恢复密钥记录不属于你。可能有人控制了你的某台电脑。
+recovery_lock_wrong = 云备份中与你的恢复密钥关联的那条记录不属于你。可能有人控制了你的某台电脑。
     .help = 请检查备份中的电脑，并移除你不认识的电脑。
 
 recovery_key_none = 这台电脑没有恢复密钥。如果电脑丢失，这台电脑上的登录和已保存的密钥就无法从备份中恢复。

@@ -54,6 +54,9 @@ pub(crate) struct Listed {
     #[serde(with = "text")]
     pub name: TheirName,
     pub on_now: bool,
+    /// Missing in what an older version has stored.
+    #[serde(default)]
+    pub asks_there: bool,
 }
 
 /// The question as it stood when the person said yes.

@@ -1414,6 +1414,13 @@ Installing · What an automation could do after an update
   İzin verilen tutarı daha kısa süre sonra yeniden harcayabilir.
   Şablon ayarları değişti.
   Otomasyon şablonu değişti.
+  Otomasyon şablonu değişti.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  Bir Fonsonun bu otomasyondan en fazla 5 kopyası olabilir. Önceki sınır: 2.
+  Toplam kopya sayısında artık sınır yok. Önceki sınır: 1.
+  Bu otomasyonu bekleyen pano maddelerinde artık otomasyonun planlanan çalışma zamanı bitiş tarihi olarak gösterilir.
+  Otomasyon şablonu değişti.
+    ‹Fonsos can now start copies of it themselves. Something new.›
   Yeni bir işlem kullanabilir: plexus.post_forecast
     ‹plexus.post_forecast›
   Artık şu işlemle veri değiştirebilir: plexus.post_forecast

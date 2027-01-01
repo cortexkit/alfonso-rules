@@ -1414,6 +1414,13 @@ Installing · What an automation could do after an update
   可以更早再次按同样的额度支出。
   模板设置有更改。
   自动化模板有更改。
+  自动化模板有更改。
+    ‹A Fonso can have up to 5 copies, before 2.›
+  此自动化的副本，每个 Fonso 最多可以有 5 个，之前最多 2 个。
+  副本总数不再有限制。之前总共最多可以运行 1 个。
+  等待此自动化的看板事项现在会将自动化的预定运行时间显示为截止时间。
+  自动化模板有更改。
+    ‹Fonsos can now start copies of it themselves. Something new.›
   可以使用一项新操作：plexus.post_forecast
     ‹plexus.post_forecast›
   现在可以通过 plexus.post_forecast 更改数据

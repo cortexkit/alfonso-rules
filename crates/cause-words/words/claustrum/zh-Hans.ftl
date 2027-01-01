@@ -103,6 +103,11 @@ recovery_key_differs_from_fleet = { $computer ->
        *[other] { $computer } 上的恢复密钥与你其他电脑上的不同。
     }
     .help = 请在所有电脑上使用同一个恢复密钥。你在云端的备份可能仍然需要被替换的那个密钥。
+recovery_key_earlier = 这份备份中的登录和密钥只能用你以前的恢复密钥打开。
+    .help = { $needs_key_id ->
+        [missing] 请另外输入你以前的恢复密钥所对应的恢复词。输入错误的密钥不会改变任何内容，你可以再输入另一个。
+       *[other] 请另外输入你以前的恢复密钥所对应的恢复词。如果你记下了密钥 ID，请查找 { $needs_key_id }。输入错误的密钥不会改变任何内容，你可以再输入另一个。
+    }
 recovery_key_elsewhere = 另一台电脑有一个恢复密钥，这个保险库还没有使用。
     .help = { $computer ->
         [here] 请在这里也使用同一个恢复密钥。
@@ -119,6 +124,28 @@ recovery_key_unreadable = 保险库读不出它保存的恢复密钥。
     .help = 在依靠恢复密钥之前，请先检查它。
 recovery_key_wrong = 这个恢复密钥打不开这份备份。
     .help = 请输入创建这份备份时你持有的恢复密钥。它可能比你现在用的更旧。
+recovery_lock_mismatch = { $computer ->
+        [here] 你的云备份中有一条记录与它注明的恢复密钥不符，因此这台电脑无法使用该密钥。这台电脑上没有任何变化。
+        [unnamed] 你的云备份中有一条记录与它注明的恢复密钥不符，因此那台电脑无法使用该密钥。那台电脑上没有任何变化。
+       *[other] 你的云备份中有一条记录与它注明的恢复密钥不符，因此 { $computer } 无法使用该密钥。那台电脑上没有任何变化。
+    }
+    .help = 如果这种情况持续存在，请检查备份中有没有你不认识的电脑。
+recovery_lock_needs_person = { $computer ->
+        [here] 你账户的恢复密钥还不能打开云备份中这台电脑的登录和密钥。
+        [unnamed] 你账户的恢复密钥还不能打开云备份中那台电脑的登录和密钥。
+       *[other] 你账户的恢复密钥还不能打开云备份中 { $computer } 的登录和密钥。
+    }
+    .help = 如果这个恢复密钥是你的，可以请求保险库接受它，然后验证身份。你不需要输入恢复词。
+recovery_lock_wrong_entry = { $own_words ->
+        [open] 云备份中与你的恢复密钥关联的那条记录不属于你。可能有人控制了你的某台电脑。{ $computer ->
+                [here] 你仍然可以用那 24 个词打开这台电脑的备份。
+                [unnamed] 你仍然可以用那 24 个词打开那台电脑的备份。
+               *[other] 你仍然可以用那 24 个词打开 { $computer } 的备份。
+            }
+        [missing] 云备份中与你的恢复密钥关联的那条记录不属于你。可能有人控制了你的某台电脑。
+       *[other] 云备份中与你的恢复密钥关联的那条记录不属于你。可能有人控制了你的某台电脑。
+    }
+    .help = 请检查备份中的电脑，并移除你不认识的电脑。
 recovery_write_failed = 保险库未能完成恢复数据的检查或保存。
     .help = 请检查磁盘空间和文件夹权限，然后重新启动“{ -credential-vault }”。
 renewal_delayed = 有一个登录的续期时间过长。
@@ -129,6 +156,11 @@ renewal_interrupted = “{ -credential-vault }”在为一个登录续期时停�
     .help = 请重新登录。服务可能已经替换了旧的登录。
 restore_chat_key_conflict = 一些较早的聊天可能无法打开，因为有 { $count } 个用来打开它们的密钥未能从备份中恢复。
     .help = 请保留备份。缺少的密钥可能在别处都找不到。
+restore_earlier_recovery_key = 这份备份中的登录和密钥没有恢复，因为它们只能用你以前的恢复密钥打开。
+    .help = { $needs_key_id ->
+        [missing] 请用这份备份再恢复一次，并另外输入你以前的恢复密钥所对应的恢复词。
+       *[other] 请用这份备份再恢复一次，并另外输入你以前的恢复密钥所对应的恢复词。如果你记下了密钥 ID，请查找 { $needs_key_id }。
+    }
 restore_not_accepted = 保险库未能从备份中恢复 { $count } 项已保存的内容。
     .help = 请保留备份。如果某项服务无法再使用，请检查它的设置，或前往 cortexkit.io/support 寻求帮助。
 restore_sign_in_again = 为安全起见，备份中有 { $count } 个登录未能恢复，因为备份之后它们可能已失效或有了变化。

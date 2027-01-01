@@ -52,7 +52,7 @@ payer
     older: Déclarations de facturation | Session billing declarations
 
 payer.declare
-    Programmes dont les coûts sont comptés | Programs whose costs are counted
+    Programmes qui indiquent quel compte paie | Programs that report which account pays
     older: Programmes qui déclarent la facturation | Declared billing hosts
 
 personal_apps

@@ -63,6 +63,8 @@ pub enum Do {
     },
     /// Store this under its request, in the place of what is stored there, so that it survives a restart. The bytes that belong to it go
     /// with it in the same step: message 3, the signed approval, and the statements. Then [`Event::Stored`](crate::Event::Stored).
+    ///
+    /// That the person takes a computer back is stored again until it has worked, because a restart would take that computer in otherwise.
     Store {
         /// Return it with the answer.
         number: u64,
@@ -85,6 +87,10 @@ pub enum Do {
         request: String,
     },
     /// Send the signed approval to the service. Every time with exactly the stored bytes. Then [`Event::Approved`](crate::Event::Approved).
+    ///
+    /// It also comes when the service has the approval already: after a restart, and once more when the time is over until which the others
+    /// don't let the new computer in. Then the same bytes only tell how it stands. So keep them until [`Do::Forget`], and give the answer of
+    /// that moment, never one from before.
     Approve {
         /// Return it with the answer.
         number: u64,
@@ -101,6 +107,11 @@ pub enum Do {
     },
     /// Take the approval back at the service. It needs a signature of its own, for which the system may check the person. After an answer that
     /// got lost, send the same bytes as long as the service takes them. Then [`Event::TakenBack`](crate::Event::TakenBack).
+    ///
+    /// **It can come while the app isn't in front:** after a restart, or for a page that was closed. An app that can't show the check at the
+    /// moment answers [`TakenBack::NotSent`](crate::TakenBack::NotSent), or keeps the order until it's in front again. Never `Stopped`, which
+    /// is only the person's own no. After `NotSent` the order comes again by itself after a pause, and at once after
+    /// [`Event::Online`](crate::Event::Online), which an app can also give when it comes to the front.
     TakeBack {
         /// Return it with the answer.
         number: u64,
@@ -126,12 +137,16 @@ pub enum Do {
     /// The new computer is one of this device's own from now on: take it into the list of computers and connect with it. It comes once the
     /// service has the approval and the computer isn't held back any more. **It can come twice,** also after a restart, and the second time
     /// there's nothing to do.
+    ///
+    /// Other devices can still take it back. So keep three facts about it, and ask [`afterwards()`](crate::afterwards()) each time that you
+    /// have read the account's list.
     TakeIn {
         /// The request.
         request: String,
     },
     /// The new computer isn't one of this device's own: end everything that this device has stored about it. It comes after it was taken back,
-    /// here or elsewhere, and when it never came for its approval. **It can come twice,** and also without a [`Do::TakeIn`] before it.
+    /// here or elsewhere, when it never came for its approval, or when the program behind the app ended the approval. **It can come twice,**
+    /// and also without a [`Do::TakeIn`] before it.
     TakeOut {
         /// The request.
         request: String,

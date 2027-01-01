@@ -1,5 +1,6 @@
 //! What an automation could do after an update that it can't now.
 
+use cause_words::Reader;
 use phone_install::{AccessOperation, More, Recipient};
 
 use super::{Around, fonso, review::plain};
@@ -19,8 +20,31 @@ pub struct RightSays {
     pub exact: Vec<String>,
 }
 
-/// The words for one right.
-pub fn right(more: &More, around: &Around<'_>) -> RightSays {
+/// The words for one entry of the review. Mostly that's one right. A template can allow more in several ways at once, and each is a right of
+/// its own. If one of them can't be said in the person's language, the general sentence stands there, with all of the computer's English below it.
+pub fn rights(more: &More, around: &Around<'_>) -> Vec<RightSays> {
+    let (More::TemplateSettingsChanged(says) | More::TemplateChanged(says)) = more else {
+        return vec![right(more, around)];
+    };
+    let reader = Reader {
+        language: around.app.language,
+        names: &(),
+    };
+    let said: Result<Vec<_>, _> = (says.words.iter())
+        .map(|one| cause_words::phrase(one, "basal", None, &reader))
+        .collect();
+    match said {
+        Ok(said) if !said.is_empty() => (said.into_iter())
+            .map(|words| RightSays {
+                words,
+                exact: Vec::new(),
+            })
+            .collect(),
+        _ => vec![right(more, around)],
+    }
+}
+
+fn right(more: &More, around: &Around<'_>) -> RightSays {
     let l = around.app.language;
     let value = |text: &str| exact(l, text);
     let words = match more {
@@ -86,8 +110,8 @@ pub fn right(more: &More, around: &Around<'_>) -> RightSays {
         More::MoreSpending => w::pkg_more_cap_usd(l),
         More::ShorterSpendingWindow => w::pkg_more_cap_window(l),
         More::EventTrigger { source } => w::pkg_grows_event(l, value(source)),
-        More::TemplateSettingsChanged => w::pkg_more_template_params(l),
-        More::TemplateChanged => w::pkg_more_template_body(l),
+        More::TemplateSettingsChanged(_) => w::pkg_more_template_params(l),
+        More::TemplateChanged(_) => w::pkg_more_template_body(l),
     };
     RightSays {
         words,
@@ -126,6 +150,9 @@ fn exact_names(more: &More, around: &Around<'_>) -> Vec<String> {
         | More::OperationMutates(operation)
         | More::OperationSpends(operation)
         | More::DelegateAdded(operation) => vec![name(operation)],
+        More::TemplateSettingsChanged(says) | More::TemplateChanged(says) => {
+            says.text.iter().map(plain).collect()
+        }
         More::ModelSpend { text } => text
             .as_ref()
             .map(plain)
@@ -169,8 +196,6 @@ fn exact_names(more: &More, around: &Around<'_>) -> Vec<String> {
         | More::SpendingLimitRemoved
         | More::MoreSpendingPerRun
         | More::MoreSpending
-        | More::ShorterSpendingWindow
-        | More::TemplateSettingsChanged
-        | More::TemplateChanged => Vec::new(),
+        | More::ShorterSpendingWindow => Vec::new(),
     }
 }

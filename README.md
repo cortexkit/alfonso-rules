@@ -29,6 +29,7 @@
 | [`restore-words`](crates/restore-words) | The words for those restore views in six languages; it decides nothing and sends nothing | Connected Devices and Automations on iPhone and Android |
 | [`remove-computer`](crates/remove-computer) | How a phone removes a lost, sold or given away computer from the person’s account: what to ask, sign and send next, the page in six languages, and the list of keys and passwords that it had. The signature and its check stay with the app | The account’s push service (`removals-other`) on iPhone and Android |
 | [`add-computer-page`](crates/add-computer-page) | The page on which a person adds a new computer by the code that it shows: which page stands there, when a yes counts, what the app does next, also after a restart, and the card about it on the other devices. With its words in six languages. The exchange, the signatures and the check stay with the app | iPhone, Android, computers |
+| [`country-names`](crates/country-names) | The names of countries in six languages, by their two letters, for an app whose system has none to ask. They are from Unicode's CLDR | computers |
 | [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
 | [`devices-page`](crates/devices-page) | The rows, questions and results of that page in six languages. It decides nothing | iPhone, Android |
 | [`presence-results`](crates/presence-results) | Whether a computer accepted a signed answer to “Verify it’s you”, and what to say if it didn’t | iPhone, Android |
@@ -150,6 +151,102 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.56.0
+
+**Once a person has pressed “Remove”, taking a computer back is never forgotten.** In `add-computer-page` only three things end it: the service's word (taken back, joined, or a clear no), the person who stops
+the check while they look at the page, or the end of the day. An app has to do some things differently:
+
+- **Answer `Do::TakeBack` with `TakenBack::NotSent`, which is new, if nothing was signed and nothing left the device, and it wasn't the person who stopped it:** there was no network while the list was read, or
+  the check can't be shown because the app is in the background. Or keep the order until the app is in front again. `Stopped` is only the person's own no, so a check that the system puts away when the app
+  goes into the background is `NotSent`, too. The order comes again by itself after growing pauses, and at once after `Event::Online`, which you can also give when the app comes to the front.
+- **Keep the `Adding` until `is_over()`, and show its page when the person comes back.** After `Stopped` or `NoScreenLock` behind a closed page, or after a lost answer, nothing is under way and it still isn't over:
+  the page asks “Remove “…”?”, says what is known, and has its button again. `Event::Closed` has to come each time that the page goes away without a button, because a check that is stopped behind a closed page
+  doesn't count as the person's no. The page counts as open again with the next press on “Remove”.
+- **`Do::Store` for a removal comes again until it has worked.** So answer `Event::Stored` truthfully. There are no new steps in what is stored, and everything from 0.55.0 is still read.
+
+**When the ten minutes are over, `Do::Approve` comes once more, and `Do::TakeIn` only after its answer.** Another device may have taken the computer back while this one slept. Keep the signed approval until `Do::Forget`, send the same
+bytes, and give the answer of that moment, with `works_in_ms: 0` once the time is over. Without an answer it's tried again. Meanwhile the page keeps its button “Remove”, and it doesn't say that the computer works now. A computer
+that only gets connected was never approved, so nothing changes for it.
+
+**A computer can still be taken back elsewhere after it was taken in,** by any device and for up to a day, until it has joined the account. Call the new `add_computer_page::afterwards(standing, taken_in_ms_ago)` for each such
+computer whenever you have read the account's list. It says `KeepLooking`, `LetGo` (it has joined, or the day is over) or `TakeOut` (it's gone).
+
+- **Store three facts when you carry out `TakeIn`:** the request, which of this device's computers it is, and when that was, by the time of day. Delete them after `LetGo` and `TakeOut`. `TakeIn` can come twice: the first time counts.
+  A computer that only got connected needs none of this.
+- **If the day is over and the list has no row for it, look into the account's signed list of devices first.** The list of additions goes back seven days, so a device that was off for longer never
+  reads there that the computer was taken back. A computer that has joined stands in the list of devices, with the request as its enrollment id: then give `Standing::Joined`. If it isn't there, give
+  `Standing::Gone`. If that list can't be read, ask again the next time.
+- **No network and a refusal never mean that it's gone.** They don't end the looking either, also after the day, because it may have been taken back while this device was offline.
+
+**The card on the other devices comes back.** After “That wasn’t me: remove it” only a known end puts it away for good: taken back, joined, or not in the list any more.
+
+- **Ask the new `Added::is_shown()` after each call of `handle`, before you carry out its orders, and show or hide the card by it.** A card that was closed is only hidden while it's still being taken back. It comes back when it needs the
+  person: a check comes next, one was stopped or wasn't possible, the service has refused it, or a day has passed without an answer. So no check appears without the card that says what it's for.
+- **Keep the `Added` and its timer until `is_over()`, and give it `Event::Online`.** After `NotSent` and `NoAnswer` it tries again by itself. It reads the list first, so a lost answer needs no second check.
+- **Closing it is the person's own end** only when nothing is tried any more, and nothing may have gone out without an answer or the day is over.
+- **The card stores nothing.** Keep its `News` until `is_over()`, and after a restart make the card anew with `Added::new`.
+
+**One `Adding` can take up several codes, one after the other.** What your app keeps beside it for one code, such as the service's challenge, the exchange or a signature that isn't stored yet, has to be
+dropped at each `Do::LookUp`. Otherwise it would sign for the second computer what the service has prepared for the first.
+
+**Only a connection that began after the yes is `Link::Connected`.** With “Connect with your other computers” this device can be paired with the new computer already, and the earlier session may still stand. The page takes `Connected` as the sign that
+somebody has pressed “Continue” there. For an earlier connection say `Link::Waiting`.
+
+**A `match` of your own** has new cases: `Title::Remove`, `Text::NotRemovedYet`, `Text::MaybeRemoved` and `TakenBack::NotSent`.
+
+**The vault has five new recovery-key reasons in six languages.** There's nothing to do in an app that already shows a cause's `help` and `command`.
+
+- `recovery_key_earlier` and `restore_earlier_recovery_key`: the recovery key that the person entered for a restore was right, but the sign-ins and keys in the backup need an earlier one as
+  well. If the vault knows the Key ID of that one, `help` has all its 32 characters. Never shorten it.
+- `recovery_lock_needs_person`: the account's recovery key doesn't open a computer's sign-ins and keys in the cloud backup yet. If it's the person's key, they can ask the vault to accept it with the
+  `command` in a terminal on that computer, but it doesn't always succeed. No app has a button for it yet.
+- `recovery_lock_mismatch`: the entry in the cloud backup doesn't match the key it names. Nothing changes on that computer. Older vaults report this as `recovery_lock_needs_person` instead.
+- `recovery_lock_wrong_entry` is a warning: somebody may control one of the person's computers. The vault and the backup say it with the same words. If the vault sends `own_words: open`,
+  its warning also says that the person's 24 words still open that computer's backup. A missing value means the vault doesn't know, so the warning says nothing about the words.
+
+**The program behind the app on a computer can say that an approval ended for good.** Answer `Do::Approve` with `Event::Approved(number, Approved::Ended(reason))` when that program knows that the
+computer wasn't added and won't try again. The page says why, drops the stored approval and doesn't send it again. After `Adding::kept`, and when it asks once more after the ten minutes, give the same answer to the new `Do::Approve`. A phone or tablet
+sends the approval itself and keeps using `Approved::Refused` for a service's refusal, and `Approved::NoAnswer` when it can't tell whether the approval arrived. Don't turn a doubt into `Ended`.
+
+**The times on the page that adds a computer are pieces that the app writes.** They come as `Piece::Time` with `TimeForm::Clock`, like those on the page of automations, so somebody
+who has set 12 hours reads 12 hours. `add_computer_page::words::notice` no longer takes a time zone. `words::page` still does, because the zone decides whether a moment is today.
+
+**The review of an automation’s update says in the person's language what exactly it allows more,** for example “A Fonso can have up to 5 copies, before 2.” instead of “The automation
+template changed.” It works with Automations 0.1.7 and an Agents and Projects that passes it on. Until then nothing changes, because older computers skip what they don't know in `accepts`.
+
+- `package_words::install::page` does it by itself: there can be several `RightSays` for one entry. If you call `right` yourself, call `rights` now.
+- `phone_install::More::TemplateSettingsChanged` and `TemplateChanged` have a value, `TemplateSays`.
+
+**What Connected Devices 0.1.19 says when a computer is added is there in six languages:** eleven reasons, and five questions of “Verify it’s you”. There's nothing to do in an app that already shows a
+question's `words`. Each question fits into the 200 characters of a system window with names of 16 characters. With longer names a translation can be longer than that, so show the filed English then, as before,
+and never cut a text. `pair_introduced_computer` stays, because older versions still ask it.
+
+**A code belongs to the computer on which somebody types it, and the page says so.** That computer shows a code of its own, and the person has typed that one. Give
+`Refusal::ThisComputer`, which `Refusal::named` reads from `this_computer`, in `Found::Refused` or in `Exchanged::Refused`. The sentence stands above the field, the field is empty
+again, and the next code works at once. It isn't one of the codes that didn't match: if you have added a moment to the list for `tries::wait_until`, take it out again.
+
+**The page that adds a computer can say before the yes that one of the computers asks somebody there first.** `add_computer_page::Computer` has one more member for that, `asks_there`.
+Set it on a computer, from the app's own data. Phones and tablets don't know it and give `false`. That computer still gets the new one. After the yes its row
+goes on saying it until `Event::Links` says something about that computer, and from then on that counts, as before. If `takes_yes` is `false`, that wins. `Failure::ThisComputer` is new, too.
+
+**The page that adds a computer can begin at the question, without a code: `Adding::question(on, Asked { … })`.** Use it when the code is used up already, and give the facts as they are
+now. Like after `Adding::kept`, give it `Event::Woke` at once. Its first order is `Prepare`, and from there everything is as after `Event::Exchanged`.
+
+- **Something about the new computer has changed,** and the program that keeps the state of the addition refuses the yes with the new facts: drop the open `Adding` and begin with this one. Don't give the
+  old one `Event::Closed` and carry out nothing more of it, because that would be a no and would end the request. No button and no answer of the old one counts in the new one.
+  The old one may still have been declining a computer before this one: if something is stored under another request, go on with that by `Adding::kept`.
+- **The app was closed while the question stood,** and opens again: begin with it instead of `Adding::new`.
+- **Only if that program says that no yes for this request counts:** after a clear refusal because something has changed, or while its own state is still the question. After a yes whose end nobody
+  knows, never, because that one may still count: go on with the open `Adding`, or with `Adding::kept` after a restart. If the refused yes is stored, delete what is stored before you begin.
+- **`Network::Same` only if nobody has ever said anything else about this request.** Later news about the networks come with the number `0`, because there was no `Exchange`.
+
+**The names of countries have a crate of their own, `country-names`.** `country_names::name("US", language)` gives “United States” in the six languages, for the guess about where a new
+computer is. Use it on a computer, and put what it gives into `Place::country`. Phones and tablets go on asking their system. The names are from Unicode's CLDR, so an app with this crate lists the
+Unicode License among its licences; the text is in `crates/country-names/LICENSE-UNICODE`.
+
+**The name of a new project or workspace is what a person sees of it.** `new_fonso` leaves out what nobody sees and keeps at most `LONGEST_NAME` characters (100), so the row shows exactly the name that
+will be made. Let the field take no more than that.
+
 ### Moving to 0.55.0
 
 **New and older names of settings are both translated.** Most parts of CortexKit give their settings clearer names these days, and computers get their updates on different days.
@@ -166,7 +263,8 @@ is set, with 12 or 24 hours, like every other time on the page.
 computer somebody scans or types it, sees what the new computer will be connected with, and says yes.
 
 - **The loop:** make one `Adding::new(on)` for each time that the page opens. Give everything that happens to `handle`, with a steady clock, and carry out the orders that it gives, one after the other. After each call
-  draw `page()` with `words::page`, and set one timer to `wakes_at()`, which gives `Event::Woke`. Keep the `Adding` until `is_over()`, also when the page is closed.
+  draw `page()` with `words::page`, and set one timer to `wakes_at()`, which gives `Event::Woke`. Keep the `Adding` until `is_over()`, also when the page is closed. It can be over
+  while its page is still open, and the buttons of that page still work: let it go only when it’s over and the page is closed.
 - **After sleep, first the answers, then `Event::Woke`.** Only that event lets a time run out. When the device has a network again, give `Event::Online`: what waits for its next try goes at once.
 - **Each order with a number wants an answer with the same number,** also `NoAnswer`. While a person stands before the system's check (`Check`, `TakeBack`) nothing runs out.
 - **Buttons:** hand back `button.key` with `Event::Pressed`. A key belongs to the page on which it stood, so don't build or keep one. Draw the sign of the check only where `button.checks` is true. “Continue” is

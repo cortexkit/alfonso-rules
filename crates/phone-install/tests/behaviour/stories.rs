@@ -343,6 +343,8 @@ fn only_a_request_that_never_arrived_goes_again_and_only_with_a_new_yes() {
         "picks.packages",
         "picks.grant",
         "flow.growth_text",
+        "flow.template_text",
+        "flow.template_words",
         "package.changelog",
     ];
     assert_eq!(
@@ -788,6 +790,8 @@ fn plain(mut params: Value) -> Value {
             "picks.packages",
             "picks.grant",
             "flow.growth_text",
+            "flow.template_text",
+            "flow.template_words",
             "package.changelog"
         ]))
     );

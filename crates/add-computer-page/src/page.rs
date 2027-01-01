@@ -84,6 +84,8 @@ pub enum Title {
     Removing,
     /// It was taken back.
     Removed,
+    /// The person wanted to take it back, and the check was stopped or wasn't possible. Nothing is under way, and “Remove” works again.
+    Remove,
     /// On the card of another device: a computer was added.
     WasAdded,
 }
@@ -153,8 +155,16 @@ pub enum Text {
     InAccount(Option<TheirName>),
     /// Nothing happened on the person's computers.
     NothingHappened,
+    /// The program behind the app has ended the approval without adding the computer.
+    NotAdded,
+    /// The person wanted to take it back, and nothing has left this device yet. They can try again.
+    NotRemovedYet,
+    /// The person wanted to take it back, and it may have arrived without an answer. They can try again.
+    MaybeRemoved,
     /// Why it didn't work, or what isn't known.
     Failed(Failure),
+    /// The old code is used up: only a new one can start another addition.
+    UseNewCode,
     /// When to try again.
     TryAgain(Option<Millis>),
     /// Or do it in the same network.
@@ -181,6 +191,8 @@ pub enum Failure {
     NoCode,
     /// The camera read a code for something else.
     OtherUse,
+    /// The code is that of this computer itself. It happens only on a computer, and the sentence says “this computer” on every device.
+    ThisComputer,
     /// The new computer didn't answer.
     NoAnswer,
     /// Too many codes that didn't match.
@@ -278,7 +290,7 @@ pub enum Says {
     ConnectsWhenOn,
     /// It lets the new computer in at this moment.
     LetsInAt(Millis),
-    /// It asks somebody there first.
+    /// It asks somebody there first. That can be known before the yes or only after it.
     AsksThere,
     /// It didn't take it. The reason stands below the rows, so that no row gets higher.
     NotTaken,

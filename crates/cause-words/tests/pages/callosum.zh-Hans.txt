@@ -32,6 +32,47 @@ account_unreachable
     without since: 目前连接不上你的 CortexKit 账户。在同一网络中，你的设备仍然可以相互连接。
         help: 请检查防火墙或代理服务器是否阻止了 rdv.cortexkit.io。
 
+add_computer_already_connected
+    all: 这台电脑已在你的账户中，并与你的其他电脑协同工作。
+    on studio: studio 已在你的账户中，并与你的其他电脑协同工作。
+    on one without a name: 那台电脑已在你的账户中，并与你的其他电脑协同工作。
+
+add_computer_in_other_account
+    all: 这台电脑已在一个账户中。
+        help: 要换用另一个账户，请先把电脑从当前所在的账户中移除。
+    on studio: studio 已在一个账户中。
+        help: 要换用另一个账户，请先把电脑从当前所在的账户中移除。
+    on one without a name: 那台电脑已在一个账户中。
+        help: 要换用另一个账户，请先把电脑从当前所在的账户中移除。
+
+add_computer_not_confirmed
+    all: 这台电脑上没有人确认，因此它没有显示代码。
+    on studio: studio 上没有人确认，因此它没有显示代码。
+    on one without a name: 那台电脑上没有人确认，因此它没有显示代码。
+
+add_computer_over
+    all: 这个代码已失效。
+        help: 请显示一个新代码。
+
+add_computer_too_many_codes
+    all: 已用掉太多代码，这台电脑仍未添加。
+        help: 请等待一段时间，然后显示一个新代码。
+    on studio: 已用掉太多代码，但 studio 仍未添加。
+        help: 请等待一段时间，然后显示一个新代码。
+    on one without a name: 已用掉太多代码，那台电脑仍未添加。
+        help: 请等待一段时间，然后显示一个新代码。
+
+add_computer_waiting
+    all: 这台电脑已获准添加，但添加尚未完成。
+        help: 请先完成添加。要撤销添加，请运行命令。
+        command: ck account devices leave
+    on studio: studio 已获准添加，但添加尚未完成。
+        help: 请先完成添加。要撤销添加，请运行命令。
+        command: ck account devices leave
+    on one without a name: 那台电脑已获准添加，但添加尚未完成。
+        help: 请先完成添加。要撤销添加，请运行命令。
+        command: ck account devices leave
+
 address_unusable
     all: 另一个程序正在使用 model.json，因此设备通过你的账户连接，而不是直接连接。
         help: 请释放该端口或更改地址，然后重新启动“已连接的设备”。
@@ -91,6 +132,70 @@ codes_differ
     all: 两台设备上显示的代码不一致，因此没有配对。可能有人介入了两台设备之间的通信。
         help: 请在你信任的网络中重试。
 
+companion_not_accepted
+    all: 这台电脑的添加尚未完成。
+        help: 请先按“继续”。
+    on studio: studio 的添加尚未完成。
+        help: 请先按“继续”。
+    on one without a name: 那台电脑的添加尚未完成。
+        help: 请先按“继续”。
+
+companion_not_added_by_code
+    all: 这台电脑不是用代码添加的，因此 Alfonso 无法随电脑一起自动添加。
+        help: 请登录 Alfonso。
+    on studio: studio 不是用代码添加的，因此 Alfonso 无法随电脑一起自动添加。
+        help: 请在那台电脑上登录 Alfonso。
+    on one without a name: 那台电脑不是用代码添加的，因此 Alfonso 无法随电脑一起自动添加。
+        help: 请在那台电脑上登录 Alfonso。
+
+companion_not_allowed
+    all: 这台电脑上的 Alfonso 未能自动添加到你的账户。
+        help: 请登录 Alfonso。
+    on studio: studio 上的 Alfonso 未能自动添加到你的账户。
+        help: 请在那台电脑上登录 Alfonso。
+    on one without a name: 那台电脑上的 Alfonso 未能自动添加到你的账户。
+        help: 请在那台电脑上登录 Alfonso。
+
+computer_add_unfinished
+    all: 这不是用于添加电脑的代码。请输入新电脑上显示的 12 位数字，或扫描它的代码。
+    reason wrong_code: 代码不匹配。新电脑现在显示的是另一个代码，请使用那个代码。
+    reason too_many_codes: 不匹配的代码过多。请等待一段时间再试。
+    reason no_answer: 新电脑没有及时回应。请检查它是否已开机，并且仍在显示代码。
+    reason update_here: 这台电脑上的“已连接的设备”版本太旧，无法这样做。请在这台电脑上更新，然后再试一次。
+    reason update_there: 新电脑上的“已连接的设备”版本太旧，无法这样做。请在新电脑上更新，然后再试一次。
+    reason in_other_account: 新电脑已在另一个账户中。请先将它从那个账户中移除。
+    reason this_computer: 这是这台电脑自己的代码。请在已加入你账户的设备上输入它。
+    reason not_enrolled: 这台电脑不在你的 CortexKit 账户中，因此无法添加另一台电脑。
+    reason not_offered: 暂时还不能用代码向你的账户添加电脑。
+    reason not_connected: 目前连接不上你的账户。请检查互联网连接。
+    reason busy: 这台电脑已在添加另一台电脑。请先完成那次添加。
+    reason changed: 在此期间，新电脑的某些情况发生了变化。请重新查看，再决定是否允许添加它。
+    reason over: 此请求已有人答复，或已超时。
+    reason already_joined: 新电脑已在你的账户中。要撤销添加，请将它从你的账户中移除。
+    reason declined: 你没有允许添加新电脑，因此它未被添加。
+    reason not_stored: 新电脑未能保存你的回答，因此它未被添加。请使用新的代码再试一次。
+    reason interrupted: 这台电脑过早重新启动，因此新电脑未被添加。请使用新的代码再试一次。
+    reason ended: 新电脑没有及时加入你的账户，因此它未被添加。请使用新的代码再试一次。
+    reason add_not_found: 已没有电脑在用这个代码等待添加。请在新电脑上显示一个新代码。
+    reason enroll_limit: 你的账户中的设备数量已达上限。请先移除一台。
+    reason account_deletion_pending: 你的账户即将被删除，因此无法添加电脑。
+    reason approval_unavailable: 你的账户目前不接受批准。请稍后再试一次。
+    reason add_limit: 你的账户要求你等待一段时间，再添加另一台电脑。
+    reason rate_limited: 你的账户要求你等待一段时间，再重试。
+    reason enroll_conflict: 新电脑已在你的账户中。
+    reason key_retired: 新电脑需要一个用于你账户的新密钥。请在新电脑上重新开始。
+    reason service_refused: 无法添加新电脑。请使用新的代码再试一次。
+    reason update_here, on studio: studio 上的“已连接的设备”版本太旧，无法这样做。请在 studio 上更新，然后再试一次。
+    reason update_here, on one without a name: 负责添加新电脑的那台电脑上的“已连接的设备”版本太旧，无法这样做。请在负责添加的那台电脑上更新，然后再试一次。
+    reason this_computer, on studio: 这是 studio 自己的代码。请在已加入你账户的设备上输入它。
+    reason this_computer, on one without a name: 这是你输入代码的那台电脑自己的代码。请在已加入你账户的设备上输入它。
+    reason not_enrolled, on studio: studio 不在你的 CortexKit 账户中，因此无法添加另一台电脑。
+    reason not_enrolled, on one without a name: 负责添加新电脑的那台电脑不在你的 CortexKit 账户中，因此无法添加新电脑。
+    reason busy, on studio: studio 已在添加另一台电脑。请先完成那次添加。
+    reason busy, on one without a name: 那台电脑已在添加另一台电脑。请先完成那次添加。
+    reason interrupted, on studio: studio 过早重新启动，因此新电脑未被添加。请使用新的代码再试一次。
+    reason interrupted, on one without a name: 负责添加新电脑的那台电脑过早重新启动，因此新电脑未被添加。请使用新的代码再试一次。
+
 computer_away
     all: studio 自 09:00 起一直连接不上。它可能已关机、处于睡眠状态或离线。
     without since: studio 连接不上。它可能已关机、处于睡眠状态或离线。
@@ -147,6 +252,10 @@ computer_restarting
         help: 请一分钟后重试。
     target without a name: 那台电脑上的 CortexKit 正在重新启动。
         help: 请一分钟后重试。
+
+computer_waiting_for_continue
+    all: 请在 studio 上按“继续”，才能完成添加。
+    target without a name: 请在那台电脑上按“继续”，才能完成添加。
 
 connection_lost
     all: 与 studio 的连接在收到回应之前中断了。
@@ -631,6 +740,50 @@ accept_new_account_key (sentence)
     all, on Laptop: 要在 Laptop 上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
     all, on one without a name: 要在你的一台电脑上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
 
+add_computer_to_account (sentence)
+    network same, replacement no, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。
+    network same, replacement no, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。
+    network same, replacement no, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。
+    network same, others 1, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。
+    network same, others 1, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。
+    network same, others 1, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。
+    network same, replacement yes, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。它将替换之前的条目“old studio”。
+    network same, replacement yes, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。它将替换之前的条目“old studio”。
+    network same, replacement yes, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。它将替换之前的条目“old studio”。
+    network same, others 1, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。它将替换之前的条目“old studio”。
+    network same, others 1, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。它将替换之前的条目“old studio”。
+    network same, others 1, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。它将替换之前的条目“old studio”。
+    network same, others 5, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。
+    network same, others 5, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。
+    network same, others 5, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。
+    network same, others 5, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。它将替换之前的条目“old studio”。
+    network same, others 5, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。它将替换之前的条目“old studio”。
+    network same, others 5, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。它将替换之前的条目“old studio”。
+    network other, replacement no, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, replacement no, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, replacement no, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, others 1, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, others 1, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, others 1, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, replacement yes, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, replacement yes, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, replacement yes, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 1, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 1, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 1, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 5, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, others 5, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, others 5, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    network other, others 5, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 5, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 5, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“old studio”。
+    network same, replacement no, scope more, but no others: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及其他电脑协同工作。
+    network same, replacement no, scope more, but no others, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及其他电脑协同工作。
+    network same, replacement no, scope more, but no others, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及其他电脑协同工作。
+    network same, replacement yes, scope this_only, but no replaces: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。它将替换之前的一个条目。
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。它将替换之前的一个条目。
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。它将替换之前的一个条目。
+
 allow_alfonso_to_answer_approvals (sentence)
     all: 要允许这台电脑上的 Alfonso 回答来自“studio”的批准请求吗？
     all, on Laptop: 要允许 Laptop 上的 Alfonso 回答来自“studio”的批准请求吗？
@@ -833,6 +986,18 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop 之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
     all, on one without a name: 请求批准的电脑之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
 
+leave_account_on_this_computer (sentence)
+    last_approver yes, main yes: 要将“studio”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。此后，没有任何设备可以批准新设备。
+    last_approver yes, main no: 要将“studio”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。此后，没有任何设备可以批准新设备。
+    last_approver no, main yes: 要将“studio”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。
+    last_approver no, main no: 要将“studio”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。
+
+pair_approved_computer (sentence)
+    here named: 要把“garden”与“studio”（密钥 4f7k）配对吗？“attic”已同意添加“studio”。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    here this_computer: 要把这台电脑与“studio”（密钥 4f7k）配对吗？“attic”已同意添加“studio”。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    here this_computer, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？“attic”已同意添加“studio”。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    here this_computer, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？“attic”已同意添加“studio”。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+
 pair_computer (sentence)
     access pair_only, introduces none: 要把这台电脑与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示代码 482913 时确认。
     access pair_only, introduces none, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？请仅在两台电脑都显示代码 482913 时确认。
@@ -1005,6 +1170,12 @@ pair_introduced_computer (sentence)
     here named: 要把“garden”与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。“studio”的共享方式与你手动配对的电脑相同。
     here this_computer: 要把这台电脑与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。“studio”的共享方式与你手动配对的电脑相同。
 
+pair_introduced_computer_with_alfonso (sentence)
+    here named: 要把“garden”与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    here this_computer: 要把这台电脑与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    here this_computer, on Laptop: 要把 Laptop 与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    here this_computer, on one without a name: 要把你的一台电脑与“studio”（密钥 4f7k）配对吗？“attic”为“studio”担保。新电脑“studio”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+
 pair_qr_device (sentence)
     access group, approves no, class phone, proof none: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？该设备会获得“Family”组的访问权限。
     access group, approves no, class phone, proof verified: 要把“Pixel 9”（密钥 4f7k）作为手机配对吗？已验证该应用是正式发布版本。该设备会获得“Family”组的访问权限。
@@ -1124,6 +1295,11 @@ set_local_approval_key_on_computers (sentence)
     all: 要允许 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
     all, on Laptop: 要允许 Laptop 上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
     all, on one without a name: 要允许你的一台电脑上的 Alfonso 使用新的批准密钥吗？你用它允许的内容，在你的其他电脑上也可能有效。你可以在其他电脑上逐台关闭这项功能。
+
+show_add_computer_code (sentence)
+    all: 要显示用于将这台电脑添加到一个账户的代码吗？
+    all, on Laptop: 要显示用于将 Laptop 添加到一个账户的代码吗？
+    all, on one without a name: 要显示用于将请求批准的电脑添加到一个账户的代码吗？
 
 start_as_new_computer (sentence)
     all: 要在“已连接的设备”中为这台电脑设置新的身份吗？它的所有配对都会结束。

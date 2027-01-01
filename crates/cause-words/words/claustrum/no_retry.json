@@ -2,6 +2,7 @@
   "connected_devices_update_needed",
   "needs_recovery_key",
   "recovery_key_changed",
+  "recovery_key_earlier",
   "recovery_key_exists",
   "recovery_key_wrong",
   "shared_login_update_needed",

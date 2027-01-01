@@ -1,7 +1,11 @@
 [
   "account_deleted",
   "account_key_changed",
+  "add_computer_already_connected",
+  "add_computer_in_other_account",
+  "add_computer_over",
   "code_too_new",
+  "companion_not_added_by_code",
   "computer_needs_update",
   "device_needs_update",
   "not_from_this_program",

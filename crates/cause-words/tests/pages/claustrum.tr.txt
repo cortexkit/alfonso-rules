@@ -178,6 +178,12 @@ recovery_key_differs_from_fleet
     on one without a name: Bilgisayarlarınızdan birindeki kurtarma anahtarı, diğerlerindekinden farklı.
         help: Hepsinde aynı kurtarma anahtarını kullanın. Buluttaki yedekleriniz için değiştirdiğiniz anahtara hâlâ ihtiyaç olabilir.
 
+recovery_key_earlier
+    all: Bu yedekteki oturumlar ve anahtarlar yalnızca daha önceki bir kurtarma anahtarınızla açılabilir.
+        help: Daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin. Anahtar kimliklerini not ettiyseniz aec4dddd678f50f442f2948f835c09d8 kimliğini arayın. Yanlış bir anahtar hiçbir şeyi değiştirmez ve başka bir anahtar girebilirsiniz.
+    without needs_key_id: Bu yedekteki oturumlar ve anahtarlar yalnızca daha önceki bir kurtarma anahtarınızla açılabilir.
+        help: Daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin. Yanlış bir anahtar hiçbir şeyi değiştirmez ve başka bir anahtar girebilirsiniz.
+
 recovery_key_elsewhere
     all: Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
         help: Aynı kurtarma anahtarını burada da kullanın.
@@ -201,6 +207,35 @@ recovery_key_unreadable
 recovery_key_wrong
     all: Bu kurtarma anahtarı yedeği açmıyor.
         help: Bu yedek alındığında kullandığınız anahtarı girin. Şimdi kullandığınızdan daha eski olabilir.
+
+recovery_lock_mismatch
+    all: Bulut yedeğinizdeki kayıt, belirttiği kurtarma anahtarıyla eşleşmiyor. Bu yüzden bu bilgisayar o anahtarı kullanamıyor. Bu bilgisayarda hiçbir şey değişmiyor.
+        help: Bu durum devam ederse yedeğinizde tanımadığınız bir bilgisayar olup olmadığına bakın.
+    on studio: Bulut yedeğinizdeki kayıt, belirttiği kurtarma anahtarıyla eşleşmiyor. Bu yüzden studio bilgisayarı o anahtarı kullanamıyor. O bilgisayarda hiçbir şey değişmiyor.
+        help: Bu durum devam ederse yedeğinizde tanımadığınız bir bilgisayar olup olmadığına bakın.
+    on one without a name: Bulut yedeğinizdeki kayıt, belirttiği kurtarma anahtarıyla eşleşmiyor. Bu yüzden o bilgisayar o anahtarı kullanamıyor. O bilgisayarda hiçbir şey değişmiyor.
+        help: Bu durum devam ederse yedeğinizde tanımadığınız bir bilgisayar olup olmadığına bakın.
+
+recovery_lock_needs_person
+    all: Bu bilgisayarın bulut yedeğindeki oturumlar ve anahtarlar, hesabınızın kurtarma anahtarıyla henüz açılamıyor.
+        help: Bu kurtarma anahtarı size aitse kasadan anahtarı kabul etmesini isteyin ve kimliğinizi doğrulayın. Bunun için kurtarma kelimeleriniz gerekmez.
+        command: ck auth recovery-key cover
+    on studio: Bulut yedeğinde studio bilgisayarına ait oturumlar ve anahtarlar, hesabınızın kurtarma anahtarıyla henüz açılamıyor.
+        help: Bu kurtarma anahtarı size aitse kasadan anahtarı kabul etmesini isteyin ve kimliğinizi doğrulayın. Bunun için kurtarma kelimeleriniz gerekmez.
+        command: ck auth recovery-key cover
+    on one without a name: O bilgisayarın bulut yedeğindeki oturumlar ve anahtarlar, hesabınızın kurtarma anahtarıyla henüz açılamıyor.
+        help: Bu kurtarma anahtarı size aitse kasadan anahtarı kabul etmesini isteyin ve kimliğinizi doğrulayın. Bunun için kurtarma kelimeleriniz gerekmez.
+        command: ck auth recovery-key cover
+
+recovery_lock_wrong_entry
+    all: Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir. 24 kelimenizle bu bilgisayarın yedeğini hâlâ açabilirsiniz.
+        help: Yedeğinizdeki bilgisayarlara bakın ve tanımadıklarınızı kaldırın.
+    on studio: Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir. 24 kelimenizle studio bilgisayarının yedeğini hâlâ açabilirsiniz.
+        help: Yedeğinizdeki bilgisayarlara bakın ve tanımadıklarınızı kaldırın.
+    on one without a name: Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir. 24 kelimenizle o bilgisayarın yedeğini hâlâ açabilirsiniz.
+        help: Yedeğinizdeki bilgisayarlara bakın ve tanımadıklarınızı kaldırın.
+    without own_words: Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir.
+        help: Yedeğinizdeki bilgisayarlara bakın ve tanımadıklarınızı kaldırın.
 
 recovery_write_failed
     all: Kasa, kurtarma verilerini kontrol etmeyi veya kaydetmeyi tamamlayamadı.
@@ -229,6 +264,12 @@ restore_chat_key_conflict
         help: Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
     count 1000000: Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından 1000000 tanesi yedekten alınamadı.
         help: Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+
+restore_earlier_recovery_key
+    all: Bu yedekteki oturumlar ve anahtarlar geri yüklenmedi. Bunlar yalnızca daha önceki bir kurtarma anahtarınızla açılabilir.
+        help: Bu yedeği bir kez daha geri yükleyin ve daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin. Anahtar kimliklerini not ettiyseniz aec4dddd678f50f442f2948f835c09d8 kimliğini arayın.
+    without needs_key_id: Bu yedekteki oturumlar ve anahtarlar geri yüklenmedi. Bunlar yalnızca daha önceki bir kurtarma anahtarınızla açılabilir.
+        help: Bu yedeği bir kez daha geri yükleyin ve daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin.
 
 restore_no_recovery_key
     all: Bu yedekteki kasanın hiç kurtarma anahtarı olmamış. Bu yüzden kasanın kopyasını kimse açamaz. Diğer verileriniz yine de geri yüklenebilir.

@@ -152,8 +152,12 @@ fn another_network_approved_on_a_phone() {
             .any(|order| matches!(order, Do::TakeIn { .. }))
     );
     assert!(app.wait(599_999).is_empty());
+    // Another device may have taken it back by now, so the same approval goes out once more and only tells how it stands.
+    let look = number!(app.wait(1), Approve);
+    let add = &step(&run, "the device approves")["reply"];
+    let now = ms(&add["body"]["add"]["works_at_ms"]);
     assert!(
-        app.wait(1)
+        app.give(Event::Approved(look, approved(add, now)))
             .iter()
             .any(|order| matches!(order, Do::TakeIn { .. }))
     );

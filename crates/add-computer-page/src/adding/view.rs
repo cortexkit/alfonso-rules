@@ -1,11 +1,11 @@
 //! The page that belongs to how far it is.
 
 use crate::{
-    Button, ButtonKey, Device, Failure, Field, Ground, Link, Look, Named, On, Page, Press, Row,
-    RowKey, Says, Text, Title, kept::Listed,
+    Button, ButtonKey, Device, Failure, Field, Ground, Link, Look, Named, On, Page, Press, Refusal,
+    Row, RowKey, Says, Text, TheirName, Title, kept::Listed,
 };
 
-use super::{Adding, Asked, Done, Stage};
+use super::{Adding, Asked, Done, Stage, failure};
 
 /// Which words the rows have on the right.
 #[derive(Clone, Copy, PartialEq, Eq)]
@@ -30,13 +30,26 @@ impl Adding {
                 busy,
                 note,
                 ..
-            } => self.question(asked, armed.is_some(), busy.is_some(), note.clone()),
+            } => self.asking(asked, armed.is_some(), busy.is_some(), note.clone()),
             Stage::StoringDecision { asked, .. }
             | Stage::Sending { asked, .. }
             | Stage::StoringReceipt { asked, .. } => self.adding(asked, false),
             Stage::Approving { asked, slow, .. } => self.adding(asked, *slow),
             Stage::Done(done) => self.done(done),
-            Stage::Removing { done, .. } => self.removing(done),
+            Stage::Removing { done, again, .. } if again.is_some() => self.removing(done),
+            Stage::Removing {
+                done, unsure, note, ..
+            } => Page {
+                title: Title::Remove,
+                texts: vec![if *unsure {
+                    Text::MaybeRemoved
+                } else {
+                    Text::NotRemovedYet
+                }],
+                note: note.clone(),
+                second: self.button(Press::Remove, Look::Red),
+                ..self.removing(done)
+            },
             Stage::Removed(asked) => Page {
                 name: Some(asked.ask.name.clone()),
                 title: Title::Removed,
@@ -44,6 +57,7 @@ impl Adding {
                 main: self.button(Press::Close, Look::Strong),
                 ..self.empty()
             },
+            Stage::ApprovalEnded { reason, name } => self.ended(*reason, name),
             Stage::Failed { why, until, name } => {
                 let mut page = self.failed(*why);
                 page.name.clone_from(name);
@@ -155,6 +169,37 @@ impl Adding {
         }
     }
 
+    fn ended(&self, reason: Refusal, name: &TheirName) -> Page {
+        let (why, _) = failure(reason);
+        let mut page = self.failed(why);
+        page.name = Some(name.clone());
+        let (explanation, needs_new_code) = match reason {
+            Refusal::SignedOut => (Text::Failed(Failure::SignInFirst), true),
+            Refusal::NetworkDiffers => (Text::OtherNetwork, true),
+            // These already tell the person to begin anew, or say it's already in the account.
+            Refusal::NoRequest
+            | Refusal::ChallengeOver
+            | Refusal::KeyRetired
+            | Refusal::Mistake
+            | Refusal::Unknown
+            | Refusal::Here => (Text::Failed(why), false),
+            Refusal::Full
+            | Refusal::Deleting
+            | Refusal::NoKey
+            | Refusal::TooOften { .. }
+            | Refusal::Busy
+            | Refusal::Elsewhere
+            | Refusal::ThreeFar { .. }
+            | Refusal::SwitchedOff
+            | Refusal::ThisComputer => (Text::Failed(why), true),
+        };
+        page.texts = vec![Text::NotAdded, explanation];
+        if needs_new_code {
+            page.texts.push(Text::UseNewCode);
+        }
+        page
+    }
+
     /// What the question, “Adding…” and “Done” have in common, so that nothing moves between them.
     fn asked(&self, asked: &Asked, rows: Rows, later: Later) -> Page {
         let ask = &asked.ask;
@@ -181,7 +226,7 @@ impl Adding {
         }
     }
 
-    fn question(&self, asked: &Asked, is_armed: bool, is_busy: bool, note: Option<Text>) -> Page {
+    fn asking(&self, asked: &Asked, is_armed: bool, is_busy: bool, note: Option<Text>) -> Page {
         let mut page = self.asked(asked, Rows::Asked, Later::asked(asked));
         self.card(asked, &mut page);
         let only_connects = asked.ask.only_connects;
@@ -230,8 +275,11 @@ impl Adding {
 
     fn done(&self, done: &Done) -> Page {
         let asked = &done.asked;
-        let can_remove = done.waits_until.is_some() && !asked.ask.only_connects;
+        // The service takes it back until the new computer has joined, and not only until the ten minutes are over.
+        let can_remove =
+            (done.waits_until.is_some() || done.is_time_over) && !asked.ask.only_connects;
         let later = match (done.works_at, done.waits_until) {
+            _ if done.is_slow => Later::Asked,
             (Some(at), _) => Later::From { at, can_remove },
             (None, Some(_)) => Later::InTenMinutes { can_remove },
             (None, None) => Later::Now,
@@ -262,10 +310,14 @@ impl Adding {
     }
 
     fn removing(&self, done: &Done) -> Page {
-        let later = done.works_at.map_or(Later::Now, |at| Later::From {
-            at,
-            can_remove: false,
-        });
+        let later = match done.works_at {
+            _ if done.is_slow => Later::Asked,
+            Some(at) => Later::From {
+                at,
+                can_remove: false,
+            },
+            None => Later::Now,
+        };
         Page {
             title: Title::Removing,
             main: self.button(Press::Close, Look::Strong),
@@ -294,14 +346,20 @@ impl Adding {
                 Link::Waiting => return None,
             })
         };
-        let others = computers.iter().map(|one| Row {
-            key: RowKey::Computer(one.key.clone()),
-            named: Some(named(one, asked)),
-            says: says(link(Some(&one.key))).or(Some(match (one.on_now, rows) {
-                (true, _) => Says::OnNow,
-                (false, Rows::Asked) => Says::WhenOnAgain,
-                (false, Rows::Done) => Says::ConnectsWhenOn,
-            })),
+        let others = computers.iter().map(|one| {
+            let link = link(Some(&one.key));
+            // Once something is known about the connection, that counts: somebody there may have said yes by now.
+            let asks_there = one.asks_there && link.is_none();
+            Row {
+                key: RowKey::Computer(one.key.clone()),
+                named: Some(named(one, asked)),
+                says: says(link).or(Some(match (one.on_now, rows) {
+                    _ if asks_there => Says::AsksThere,
+                    (true, _) => Says::OnNow,
+                    (false, Rows::Asked) => Says::WhenOnAgain,
+                    (false, Rows::Done) => Says::ConnectsWhenOn,
+                })),
+            }
         });
         let this = Row {
             key: RowKey::ThisDevice,
@@ -323,6 +381,7 @@ impl Adding {
             Later::Now if has_list => None,
             Later::Now if is_first => Some(Text::First),
             Later::Now => Some(Text::OnlyThisDevice),
+            Later::Asked => Some(Text::AlmostDone),
             Later::InTenMinutes { can_remove } if has_list => Some(Text::LetInLater { can_remove }),
             Later::InTenMinutes { can_remove } if is_first => Some(Text::FirstLater { can_remove }),
             Later::InTenMinutes { can_remove } => Some(Text::OnlyThisDeviceLater { can_remove }),
@@ -380,8 +439,15 @@ pub(crate) fn empty(on: On) -> Page {
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Later {
     Now,
-    InTenMinutes { can_remove: bool },
-    From { at: i64, can_remove: bool },
+    InTenMinutes {
+        can_remove: bool,
+    },
+    From {
+        at: i64,
+        can_remove: bool,
+    },
+    /// The service has to say it first.
+    Asked,
 }
 
 impl Later {

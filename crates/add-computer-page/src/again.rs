@@ -7,7 +7,7 @@ const ANSWERS: Steady = 30_000;
 
 /// When the same order goes out the next time.
 #[derive(Clone, Debug)]
-pub(super) struct Again {
+pub(crate) struct Again {
     /// The order whose answer counts. `None` until the first one went out.
     number: Option<u64>,
     is_out: bool,
@@ -18,7 +18,7 @@ pub(super) struct Again {
 
 impl Again {
     /// It goes out with the next orders, whatever has happened.
-    pub(super) fn at_once(now: Steady) -> Self {
+    pub(crate) fn at_once(now: Steady) -> Self {
         Self {
             number: None,
             is_out: false,
@@ -27,38 +27,38 @@ impl Again {
         }
     }
 
-    pub(super) fn at(&self) -> Steady {
+    pub(crate) fn at(&self) -> Steady {
         self.at
     }
 
-    pub(super) fn is_out(&self) -> bool {
+    pub(crate) fn is_out(&self) -> bool {
         self.is_out
     }
 
     /// Whether this is the answer that is awaited.
-    pub(super) fn is(&self, number: u64) -> bool {
+    pub(crate) fn is(&self, number: u64) -> bool {
         self.is_out && self.number == Some(number)
     }
 
     /// Whether it goes out now. Only an order that was never out goes without the app having asked what the time brings.
-    pub(super) fn is_due(&self, now: Steady, woke: bool) -> bool {
+    pub(crate) fn is_due(&self, now: Steady, woke: bool) -> bool {
         self.number.is_none() || (woke && now >= self.at)
     }
 
-    pub(super) fn goes(&mut self, number: u64, now: Steady) {
+    pub(crate) fn goes(&mut self, number: u64, now: Steady) {
         self.number = Some(number);
         self.is_out = true;
         self.at = now.saturating_add(ANSWERS);
     }
 
     /// The same for an order during which a person stands before the system's check. That takes as long as it takes.
-    pub(super) fn goes_without_end(&mut self, number: u64) {
+    pub(crate) fn goes_without_end(&mut self, number: u64) {
         self.goes(number, 0);
         self.at = Steady::MAX;
     }
 
     /// The device has a network again. A try that waits goes at once, and the pauses begin anew.
-    pub(super) fn is_online(&mut self, now: Steady) {
+    pub(crate) fn is_online(&mut self, now: Steady) {
         self.tries = 0;
         if !self.is_out {
             self.number = None;
@@ -67,7 +67,7 @@ impl Again {
     }
 
     /// No answer came, or one that can be another one later. It goes out again, first soon and then ever later.
-    pub(super) fn failed(&mut self, now: Steady) {
+    pub(crate) fn failed(&mut self, now: Steady) {
         let pause = match self.tries {
             0..=4 => 1_000 << self.tries,
             5..=20 => 30_000,

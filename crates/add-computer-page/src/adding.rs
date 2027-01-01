@@ -1,21 +1,22 @@
 //! What comes next, from the code to the end.
 
+use std::sync::atomic::{AtomicU64, Ordering};
+
 use sentences::Millis;
 
 use crate::{
     Approved, ButtonKey, Checked, Code, Computer, Do, Event, Exchanged, Failure, Field, Found,
     Kept, Link, Member, Network, On, Page, Place, Prepared, Press, Receipt, Refusal, Secret, Sent,
     Steady, TakenBack, Text, TheirName, TooOld,
+    again::Again,
     code::{self, Foreign, Trace},
+    given,
     kept::{Ask, Listed, MOST, Record, Step},
 };
 
-mod again;
 mod view;
 
 pub(crate) use view::empty;
-
-use again::Again;
 
 /// How long the look-up and the service's preparation may take.
 const LOOKS: Steady = 30_000;
@@ -31,6 +32,8 @@ const RECEIPT: Steady = 60_000;
 const TEN_MINUTES: Steady = 600_000;
 /// After that nobody waits any more for the end of something that isn't known.
 const A_DAY: Steady = 86_400_000;
+/// The exchange of an adding that begins at the question. No order has this number.
+const NO_EXCHANGE: u64 = 0;
 
 /// Numbers that never come twice.
 #[derive(Debug, Default)]
@@ -40,6 +43,13 @@ impl Numbers {
     fn next(&mut self) -> u64 {
         self.0 += 1;
         self.0
+    }
+
+    /// Where the numbers of an adding begin that replaces an open one. No other adding comes to these numbers, so a button or an answer of the
+    /// one before fits nothing in it.
+    fn apart() -> u64 {
+        static LAST: AtomicU64 = AtomicU64::new(0);
+        (LAST.fetch_add(1, Ordering::Relaxed) + 1) << 32
     }
 }
 
@@ -123,15 +133,26 @@ enum Stage {
         gives_up: Steady,
     },
     Done(Box<Done>),
+    /// The person has pressed “Remove”. Only three things lead out of here: the service's word, a check that the person stops while they look
+    /// at the page and nothing has left this device, and the end of the day.
     Removing {
         done: Box<Done>,
-        again: Again,
+        /// `None` once a check was stopped or wasn't possible. Then none comes by itself, and the page has its button again.
+        again: Option<Again>,
+        /// As long as it isn't stored. A restart would find it among the added ones and take it in.
+        store: Option<Again>,
         /// It may have been taken back already.
         unsure: bool,
+        /// Why the last press led to nothing.
+        note: Option<Text>,
         gives_up: Steady,
     },
     /// It was taken back.
     Removed(Box<Asked>),
+    ApprovalEnded {
+        reason: Refusal,
+        name: TheirName,
+    },
     Failed {
         why: Failure,
         until: Option<Millis>,
@@ -149,8 +170,13 @@ struct Done {
     works_at: Option<Millis>,
     /// The same on the steady clock. Missing after a restart, until the service has said it again.
     waits_until: Option<Steady>,
-    /// Hears from the service how it stands, after a restart.
+    /// Hears from the service how it stands: after a restart, and once more when the time until the others let it in is over, because another
+    /// device may have taken it back meanwhile. As long as this is here it isn't taken in.
     look: Option<Again>,
+    /// That time is over, and the service hasn't said since how it stands.
+    is_time_over: bool,
+    /// The service was asked how it stands, and that has led to nothing so far.
+    is_slow: bool,
     hand_out: Option<Again>,
     gives_up: Steady,
     /// Why the last press led to nothing.
@@ -198,9 +224,13 @@ pub struct Adding {
     links: Vec<(Option<String>, Link)>,
     /// Somebody has pressed “Continue” on the new computer.
     continued: bool,
+    /// The page was closed, and nobody has pressed “Remove” on it since. What a check behind a closed page comes to isn't the person's word.
+    closed: bool,
     declining: Vec<Declining>,
     /// What was stored, until the first event says what time it is.
     kept: Option<Record>,
+    /// The computer with which it begins at the question, until the first event says what time it is.
+    begins: Option<Box<given::Asked>>,
 }
 
 /// Whether the same request can succeed a little later.
@@ -237,6 +267,7 @@ fn failure(refusal: Refusal) -> (Failure, Option<Millis>) {
         Refusal::ChallengeOver => Failure::TooLong,
         Refusal::SignedOut => Failure::SignedOut,
         Refusal::SwitchedOff => Failure::SwitchedOff,
+        Refusal::ThisComputer => Failure::ThisComputer,
         Refusal::NetworkDiffers | Refusal::Mistake | Refusal::Unknown => Failure::Refused,
     };
     (why, None)
@@ -265,8 +296,10 @@ impl Adding {
             paired: None,
             links: Vec::new(),
             continued: false,
+            closed: false,
             declining: Vec::new(),
             kept: None,
+            begins: None,
         }
     }
 
@@ -290,6 +323,32 @@ impl Adding {
         adding
     }
 
+    /// Begins at the question, for a new computer whose code is used up already. Call [`Adding::handle`] with [`Event::Woke`] at once: that
+    /// gives the first order, [`Do::Prepare`]. From there everything is as after [`Event::Exchanged`], so nothing is pressed yet, a computer
+    /// from another network needs both presses, and facts that lead to no question there lead to none here.
+    ///
+    /// There are two occasions for it:
+    ///
+    /// - **Something about the new computer has changed.** Whoever keeps the state of the addition has refused the person's yes and has sent
+    ///   the new facts. Drop the open `Adding` and begin with this one. Don't give the old one [`Event::Closed`] and carry out nothing more of
+    ///   it: in a question that's a no, and it ends the request. No button and no answer of the old one counts here. The old one may still have
+    ///   been declining a computer before this one. If something is stored under another request, go on with that by [`Adding::kept`].
+    /// - **The app was closed while the question stood,** and opens again.
+    ///
+    /// **Only if whoever keeps the state of the addition says that no yes for this request counts:** after a clear refusal because something
+    /// has changed, or while that state itself is still the question. After a yes whose end nobody knows, never: that yes may still count, and
+    /// a second one would be another decision for the same request. Go on with the open `Adding` then, or with [`Adding::kept`] after a restart.
+    /// If the refused yes is stored here, delete what is stored under its request before you begin, or a restart would go on with it.
+    pub fn question(on: On, asked: given::Asked) -> Self {
+        let mut adding = Self::new(on);
+        let apart = Numbers::apart();
+        adding.numbers = Numbers(apart);
+        (adding.page, adding.first_page) = (apart, apart);
+        adding.stage = adding.exchanging(NO_EXCHANGE, asked.request.clone(), asked.ends_in_ms);
+        adding.begins = Some(Box::new(asked));
+        adding
+    }
+
     /// Something happened. Gives what to do now, in this order. `now` is the device's steady clock.
     pub fn handle(&mut self, now: Steady, event: Event) -> Vec<Do> {
         self.now = self.now.max(now);
@@ -306,6 +365,9 @@ impl Adding {
             }
             self.go_on(&record);
         }
+        if let Some(asked) = self.begins.take() {
+            self.meets(*asked, &mut out);
+        }
         let woke = matches!(event, Event::Woke);
         self.take(event, &mut out);
         self.pass(woke, &mut out);
@@ -314,7 +376,7 @@ impl Adding {
 
     /// When to call [`Adding::handle`] with [`Event::Woke`], at the latest. It can be over already: then at once. Ask again after every call.
     pub fn wakes_at(&self) -> Option<Steady> {
-        if self.kept.is_some() {
+        if self.kept.is_some() || self.begins.is_some() {
             return Some(0);
         }
         let again = |again: &Option<Again>| again.as_ref().map(Again::at);
@@ -324,7 +386,11 @@ impl Adding {
             .map(|one| one.again.at().min(one.gives_up))
             .min();
         let stage = match &self.stage {
-            Stage::Entry(_) | Stage::Removed(_) | Stage::Failed { .. } | Stage::Shut(_) => None,
+            Stage::Entry(_)
+            | Stage::Removed(_)
+            | Stage::ApprovalEnded { .. }
+            | Stage::Failed { .. }
+            | Stage::Shut(_) => None,
             Stage::Looking { until, .. }
             | Stage::StoringDecision { until, .. }
             | Stage::StoringReceipt { until, .. } => Some(*until),
@@ -361,17 +427,32 @@ impl Adding {
                     .min()
             }
             Stage::Removing {
-                again, gives_up, ..
-            } => Some(again.at().min(*gives_up)),
+                again: take_back,
+                store,
+                gives_up,
+                ..
+            } => [again(take_back), again(store), Some(*gives_up)]
+                .into_iter()
+                .flatten()
+                .min(),
         };
         stage.into_iter().chain(declining).min()
     }
 
-    /// Whether nothing is left to do, also in the background. After the page is closed the app keeps this until then.
+    /// Whether nothing is left to do, also in the background. After the page is closed the app keeps this until then. A computer that the
+    /// person wants to take back is never over before the service has answered or the day has ended, also when nothing is under way: then the
+    /// page has its button “Remove” again, so show that page when the person comes back.
+    ///
+    /// It can be true while the last page is still open, and that page has buttons that work, such as “Done” and “Type again”. So keep giving
+    /// it events, and let it go only when it’s over and the page is closed.
     pub fn is_over(&self) -> bool {
         let is_end = matches!(
             self.stage,
-            Stage::Done(_) | Stage::Removed(_) | Stage::Failed { .. } | Stage::Shut(_)
+            Stage::Done(_)
+                | Stage::Removed(_)
+                | Stage::ApprovalEnded { .. }
+                | Stage::Failed { .. }
+                | Stage::Shut(_)
         );
         is_end && self.wakes_at().is_none()
     }
@@ -475,6 +556,8 @@ impl Adding {
             waits_until: (ask.only_connects && ask.far)
                 .then(|| self.now.saturating_add(TEN_MINUTES)),
             look: (!asked.ask.only_connects).then(|| Again::at_once(self.now)),
+            is_time_over: false,
+            is_slow: false,
             hand_out: (!handed_out).then(|| Again::at_once(self.now)),
             gives_up,
             note: None,
@@ -506,12 +589,36 @@ impl Adding {
             } => Stage::Done(Box::new(done(*works_at, *handed_out))),
             Step::Removing { works_at } => Stage::Removing {
                 done: Box::new(done(*works_at, true)),
-                again: Again::at_once(self.now),
+                again: Some(Again::at_once(self.now)),
+                store: None,
                 unsure: true,
+                note: None,
                 gives_up,
             },
         };
         self.turn();
+    }
+
+    /// Goes the way of [`Event::Exchanged`] with a computer that is known already.
+    fn meets(&mut self, asked: given::Asked, out: &mut Vec<Do>) {
+        self.stage = self.exchanging(NO_EXCHANGE, asked.request, asked.ends_in_ms);
+        self.exchange = Some(NO_EXCHANGE);
+        self.paired = Some(asked.computers);
+        let met = Exchanged::Met {
+            name: asked.name,
+            member: asked.member,
+            network: asked.network,
+        };
+        self.exchanged(NO_EXCHANGE, met, out);
+    }
+
+    fn exchanging(&self, number: u64, request: String, ends_in_ms: u64) -> Stage {
+        Stage::Exchanging {
+            number,
+            until: self.now.saturating_add(EXCHANGES),
+            request,
+            ends: self.now.saturating_add(ends_in_ms.min(TEN_MINUTES)),
+        }
     }
 
     /// Sends what is ready, and does what follows from the time if the app has asked for it.
@@ -520,7 +627,11 @@ impl Adding {
         let now = self.now;
         let is_over = |until: Steady| woke && now >= until;
         match &mut self.stage {
-            Stage::Entry(_) | Stage::Removed(_) | Stage::Failed { .. } | Stage::Shut(_) => {}
+            Stage::Entry(_)
+            | Stage::Removed(_)
+            | Stage::ApprovalEnded { .. }
+            | Stage::Failed { .. }
+            | Stage::Shut(_) => {}
             Stage::Looking { until, .. } => {
                 if is_over(*until) {
                     self.decline(out, None, false);
@@ -585,6 +696,7 @@ impl Adding {
             Stage::Removing {
                 done,
                 again,
+                store,
                 gives_up,
                 ..
             } => {
@@ -592,7 +704,24 @@ impl Adding {
                     let ask = done.asked.ask.clone();
                     self.forget(out, &ask.request);
                     self.fail((Failure::RemovedUnknown, None), Some(ask.name));
-                } else if again.is_due(now, woke) {
+                    return;
+                }
+                if let Some(store) = store
+                    && store.is_due(now, woke)
+                {
+                    let number = self.numbers.next();
+                    store.goes_without_end(number);
+                    let step = Step::Removing {
+                        works_at: done.works_at,
+                    };
+                    out.push(Do::Store {
+                        number,
+                        kept: Kept::new(done.asked.ask.clone(), step),
+                    });
+                }
+                if let Some(again) = again
+                    && again.is_due(now, woke)
+                {
                     let number = self.numbers.next();
                     again.goes_without_end(number);
                     out.push(Do::TakeBack {
@@ -699,11 +828,24 @@ impl Adding {
         if woke && now >= done.gives_up {
             done.hand_out = None;
         }
+        let is_over = woke && done.waits_until.is_some_and(|until| now >= until);
+        if is_over {
+            done.waits_until = None;
+            // One that only gets connected was never approved, so there are no bytes that the service would answer.
+            if done.asked.ask.only_connects {
+                done.works_at = None;
+            } else {
+                // The page keeps its look for this moment.
+                done.is_time_over = true;
+                done.look = Some(Again::at_once(now));
+            }
+        }
         let request = done.asked.ask.request.clone();
         for (again, is_approval) in [(&mut done.hand_out, false), (&mut done.look, true)] {
             if let Some(again) = again
                 && again.is_due(now, woke)
             {
+                done.is_slow |= is_approval && again.is_out();
                 let number = self.numbers.next();
                 again.goes(number, now);
                 let request = request.clone();
@@ -713,10 +855,6 @@ impl Adding {
                     Do::HandOut { number, request }
                 });
             }
-        }
-        let is_over = woke && done.waits_until.is_some_and(|until| now >= until);
-        if is_over {
-            (done.waits_until, done.works_at) = (None, None);
         }
         let works = done.look.is_none() && done.waits_until.is_none();
         if works && !done.taken_in {
@@ -729,7 +867,7 @@ impl Adding {
             done.settled = true;
             out.push(Do::Forget { request });
         }
-        if is_over {
+        if is_over && works {
             self.turn();
         }
     }
@@ -807,7 +945,7 @@ impl Adding {
                 approve, hand_out, ..
             } => [approve.as_mut(), hand_out.as_mut()],
             Stage::Done(done) => [done.look.as_mut(), done.hand_out.as_mut()],
-            Stage::Removing { again, .. } => [Some(again), None],
+            Stage::Removing { again, store, .. } => [again.as_mut(), store.as_mut()],
             _ => [None, None],
         };
         for again in waiting.into_iter().flatten() {
@@ -901,12 +1039,7 @@ impl Adding {
                 let number = self.numbers.next();
                 self.exchange = Some(number);
                 out.push(Do::Exchange { number, code });
-                self.go(Stage::Exchanging {
-                    number,
-                    until: self.now.saturating_add(EXCHANGES),
-                    request,
-                    ends: self.now.saturating_add(ends_in_ms.min(TEN_MINUTES)),
-                });
+                self.go(self.exchanging(number, request, ends_in_ms));
             }
             Found::TooOld(who) => {
                 self.used = code.trace().or(self.used);
@@ -917,6 +1050,10 @@ impl Adding {
             Found::Refused(Refusal::NoRequest) => {
                 self.used = code.trace().or(self.used);
                 self.begin(Some(Failure::CodeOver));
+            }
+            Found::Refused(Refusal::ThisComputer) => {
+                self.used = code.trace().or(self.used);
+                self.begin(Some(Failure::ThisComputer));
             }
             Found::Refused(refusal) => self.fail(failure(refusal), None),
             Found::NoAnswer => self.fail((Failure::NotReached, None), None),
@@ -952,6 +1089,10 @@ impl Adding {
             Exchanged::NoMatch => {
                 self.decline(out, Some(request), false);
                 return self.begin(Some(Failure::NoMatch));
+            }
+            Exchanged::Refused(Refusal::ThisComputer) => {
+                self.decline(out, Some(request), false);
+                return self.begin(Some(Failure::ThisComputer));
             }
             Exchanged::NoAnswer => {
                 self.decline(out, Some(request), false);
@@ -1038,6 +1179,7 @@ impl Adding {
                 key: one.key.clone(),
                 name: one.name.clone(),
                 on_now: one.on_now,
+                asks_there: one.asks_there,
             };
             let ask = &mut asked.ask;
             let is_there = |list: &[Listed]| list.iter().any(|other| other.key == one.key);
@@ -1142,11 +1284,11 @@ impl Adding {
                 self.turn();
             }
         }
-        self.set_on_now();
+        self.set_says();
     }
 
-    /// Whether one is on changes only the words beside its name.
-    fn set_on_now(&mut self) {
+    /// Whether one is on, and whether it asks somebody there first, changes only the words beside its name.
+    fn set_says(&mut self) {
         let Some(paired) = self.paired.take() else {
             return;
         };
@@ -1156,7 +1298,9 @@ impl Adding {
         };
         if let Some(asked) = asked {
             for listed in &mut asked.ask.computers {
-                listed.on_now = paired.iter().any(|one| one.key == listed.key && one.on_now);
+                let now = paired.iter().find(|one| one.key == listed.key);
+                listed.on_now = now.is_some_and(|one| one.on_now);
+                listed.asks_there = now.is_some_and(|one| one.asks_there);
             }
         }
         self.paired = Some(paired);
@@ -1215,6 +1359,9 @@ impl Adding {
             self.turns_far(Place::default(), out);
         } else if refusal == Refusal::NoRequest {
             self.fail((Failure::TooLong, None), None);
+        } else if refusal == Refusal::ThisComputer {
+            self.decline(out, Some(ask.request.clone()), false);
+            self.begin(Some(Failure::ThisComputer));
         } else {
             self.refuse(out, ask, failure(refusal));
         }
@@ -1311,6 +1458,17 @@ impl Adding {
         for one in &mut self.declining {
             one.unstored
                 .take_if(|(awaited, _)| worked && *awaited == number);
+        }
+        let now = self.now;
+        if let Stage::Removing { store, .. } = &mut self.stage
+            && let Some(again) = store.as_mut().filter(|again| again.is(number))
+        {
+            if worked {
+                *store = None;
+            } else {
+                again.failed(now);
+            }
+            return;
         }
         match &self.stage {
             Stage::StoringDecision {
@@ -1422,7 +1580,23 @@ impl Adding {
 
     fn approved(&mut self, number: u64, approved: Approved, out: &mut Vec<Do>) {
         let now = self.now;
-        // After a restart the same bytes only tell how it stands.
+        // A last look that was under way when the person pressed “Remove”. An end is the service's word, and everything else waits for the
+        // answer about taking it back.
+        if let Stage::Removing { done, .. } = &self.stage {
+            if done.look.as_ref().is_some_and(|look| look.is(number)) {
+                match approved {
+                    Approved::TakenBack => self.removed(out),
+                    Approved::Expired => self.never_came(out),
+                    Approved::Ended(reason) => self.approval_ended(reason, out),
+                    Approved::Added { .. }
+                    | Approved::Refused(_)
+                    | Approved::NotSent
+                    | Approved::NoAnswer => {}
+                }
+            }
+            return;
+        }
+        // After a restart, and when the ten minutes are over, the same bytes only tell how it stands.
         if let Stage::Done(done) = &mut self.stage {
             let Some(again) = done.look.as_mut().filter(|again| again.is(number)) else {
                 return;
@@ -1438,7 +1612,11 @@ impl Adding {
                 }
                 Approved::TakenBack => self.removed(out),
                 Approved::Expired => self.never_came(out),
-                Approved::Refused(_) | Approved::NotSent | Approved::NoAnswer => again.failed(now),
+                Approved::Ended(reason) => self.approval_ended(reason, out),
+                Approved::Refused(_) | Approved::NotSent | Approved::NoAnswer => {
+                    again.failed(now);
+                    done.is_slow = true;
+                }
             }
             return;
         }
@@ -1466,6 +1644,8 @@ impl Adding {
                     works_at: None,
                     waits_until: None,
                     look: None,
+                    is_time_over: false,
+                    is_slow: false,
                     hand_out: hand_out.take(),
                     gives_up: *gives_up,
                     note: None,
@@ -1477,6 +1657,7 @@ impl Adding {
             }
             Approved::TakenBack => self.removed(out),
             Approved::Expired => self.never_came(out),
+            Approved::Ended(reason) => self.approval_ended(reason, out),
             Approved::NotSent => {
                 again.failed(now);
                 *slow = true;
@@ -1561,6 +1742,8 @@ impl Adding {
                     works_at: None,
                     waits_until: asked.ask.far.then(|| now.saturating_add(TEN_MINUTES)),
                     look: None,
+                    is_time_over: false,
+                    is_slow: false,
                     hand_out: None,
                     gives_up: *gives_up,
                     note: None,
@@ -1620,6 +1803,13 @@ impl Adding {
         self.fail((Failure::TooLong, None), Some(ask.name));
     }
 
+    fn approval_ended(&mut self, reason: Refusal, out: &mut Vec<Do>) {
+        let Some(asked) = self.agreed() else { return };
+        self.leaves(out, &asked.ask.request);
+        let name = asked.ask.name.clone();
+        self.go(Stage::ApprovalEnded { reason, name });
+    }
+
     fn leaves(&self, out: &mut Vec<Do>, request: &str) {
         out.push(Do::TakeOut {
             request: request.to_owned(),
@@ -1631,16 +1821,17 @@ impl Adding {
         let now = self.now;
         let Stage::Removing {
             done,
-            again,
+            again: waits,
             unsure,
+            note,
             ..
         } = &mut self.stage
         else {
             return;
         };
-        if !again.is(number) {
+        let Some(again) = waits.as_mut().filter(|again| again.is(number)) else {
             return;
-        }
+        };
         let ask = done.asked.ask.clone();
         let why = match answer {
             TakenBack::Done => return self.removed(out),
@@ -1650,13 +1841,19 @@ impl Adding {
                 });
                 Failure::Joined
             }
-            // Nothing has left this device, so everything is as it was.
-            TakenBack::Stopped | TakenBack::NoScreenLock if !*unsure => {
-                let mut done = (**done).clone();
-                done.note = (answer == TakenBack::NoScreenLock)
+            TakenBack::Stopped | TakenBack::NoScreenLock => {
+                let why = (answer == TakenBack::NoScreenLock)
                     .then_some(Text::Failed(Failure::NoScreenLock));
-                return self.is_done(done, out);
+                if !*unsure && !self.closed {
+                    // Nothing has left this device, and the person looks at the page. So everything is as it was.
+                    let mut done = (**done).clone();
+                    done.note = why;
+                    return self.is_done(done, out);
+                }
+                (*waits, *note) = (None, why);
+                return self.turn();
             }
+            TakenBack::NotSent => return again.failed(now),
             TakenBack::NoAnswer => {
                 *unsure = true;
                 return again.failed(now);
@@ -1667,9 +1864,7 @@ impl Adding {
                 *unsure |= is_unclear(refusal);
                 return again.failed(now);
             }
-            TakenBack::Stopped | TakenBack::NoScreenLock | TakenBack::Refused(_) => {
-                Failure::RemovedUnknown
-            }
+            TakenBack::Refused(_) => Failure::RemovedUnknown,
         };
         self.forget(out, &ask.request);
         self.fail((why, None), Some(ask.name));
@@ -1718,7 +1913,7 @@ impl Adding {
         };
         // Only for the page that stands there: a yes that was meant for another one doesn't count, and neither does taking back.
         let is_exact = key.page == self.page;
-        if !(stands || leaves) || key.page < self.first_page {
+        if !(stands || leaves) || !(self.first_page..=self.page).contains(&key.page) {
             return;
         }
         match key.press {
@@ -1741,7 +1936,7 @@ impl Adding {
             }
             // It stands where “Close” stood a moment ago.
             Press::Remove if is_exact && self.now.saturating_sub(self.since) >= APART => {
-                self.take_back(out);
+                self.take_back();
             }
             Press::NotMe
             | Press::Add
@@ -1774,28 +1969,33 @@ impl Adding {
         }
     }
 
-    fn take_back(&mut self, out: &mut Vec<Do>) {
-        let Stage::Done(done) = &self.stage else {
-            return;
+    fn take_back(&mut self) {
+        let (done, store, unsure) = match &self.stage {
+            Stage::Done(done) => (done.clone(), Some(Again::at_once(self.now)), false),
+            // Once more, after a check that was stopped or wasn't possible.
+            Stage::Removing {
+                done,
+                store,
+                unsure,
+                ..
+            } => (done.clone(), store.clone(), *unsure),
+            _ => return,
         };
-        let done = done.clone();
-        self.store(
-            out,
-            &done.asked.ask,
-            Step::Removing {
-                works_at: done.works_at,
-            },
-        );
+        self.closed = false;
+        // The orders to store it and to take it back follow at the end of this call.
         self.go(Stage::Removing {
             done,
-            again: Again::at_once(self.now),
-            unsure: false,
+            again: Some(Again::at_once(self.now)),
+            store,
+            unsure,
+            note: None,
             gives_up: self.now.saturating_add(A_DAY),
         });
     }
 
     /// The page goes away. Before the yes that's a no, and after it nothing changes.
     fn leave(&mut self, out: &mut Vec<Do>) {
+        self.closed = true;
         let request = match &self.stage {
             Stage::Entry(_) => None,
             Stage::Looking { .. } => Some(None),
@@ -1822,6 +2022,7 @@ impl Done {
         let waits = works_in_ms > 0;
         self.works_at = waits.then_some(works_at);
         self.waits_until = waits.then(|| now.saturating_add(works_in_ms.min(TEN_MINUTES)));
+        (self.is_time_over, self.is_slow) = (false, false);
     }
 }
 

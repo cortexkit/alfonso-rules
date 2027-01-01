@@ -178,6 +178,12 @@ recovery_key_differs_from_fleet
     on one without a name: The recovery key on one of your computers differs from the one on the others.
         help: Use the same recovery key on all of them. Your backups in the cloud may still need the one that you replace.
 
+recovery_key_earlier
+    all: The sign-ins and keys in this backup open only with an earlier recovery key.
+        help: Also enter the recovery words of an earlier recovery key. If you wrote down Key IDs, look for aec4dddd678f50f442f2948f835c09d8. A wrong key changes nothing, and you can enter another.
+    without needs_key_id: The sign-ins and keys in this backup open only with an earlier recovery key.
+        help: Also enter the recovery words of an earlier recovery key. A wrong key changes nothing, and you can enter another.
+
 recovery_key_elsewhere
     all: Another computer has a recovery key this vault doesn’t use yet.
         help: Use the same recovery key here.
@@ -201,6 +207,35 @@ recovery_key_unreadable
 recovery_key_wrong
     all: This recovery key doesn’t open the backup.
         help: Enter the one that you had when this backup was made. It may be older than the one you use now.
+
+recovery_lock_mismatch
+    all: The entry in your cloud backup doesn’t match the recovery key that it names, so this computer can’t use it. Nothing changes on this computer.
+        help: If this stays, check the computers in your backup for one that you don’t know.
+    on studio: The entry in your cloud backup doesn’t match the recovery key that it names, so studio can’t use it. Nothing changes on that computer.
+        help: If this stays, check the computers in your backup for one that you don’t know.
+    on one without a name: The entry in your cloud backup doesn’t match the recovery key that it names, so that computer can’t use it. Nothing changes on that computer.
+        help: If this stays, check the computers in your backup for one that you don’t know.
+
+recovery_lock_needs_person
+    all: Your account’s recovery key doesn’t open the sign-ins and keys of this computer in the cloud backup yet.
+        help: If this recovery key is yours, ask the vault to accept it and verify it’s you. You don’t need your recovery words for that.
+        command: ck auth recovery-key cover
+    on studio: Your account’s recovery key doesn’t open the sign-ins and keys of studio in the cloud backup yet.
+        help: If this recovery key is yours, ask the vault to accept it and verify it’s you. You don’t need your recovery words for that.
+        command: ck auth recovery-key cover
+    on one without a name: Your account’s recovery key doesn’t open the sign-ins and keys of that computer in the cloud backup yet.
+        help: If this recovery key is yours, ask the vault to accept it and verify it’s you. You don’t need your recovery words for that.
+        command: ck auth recovery-key cover
+
+recovery_lock_wrong_entry
+    all: The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers. Your 24 words still open this computer’s backup.
+        help: Check the computers in your backup, and remove any that you don’t know.
+    on studio: The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers. Your 24 words still open the backup of studio.
+        help: Check the computers in your backup, and remove any that you don’t know.
+    on one without a name: The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers. Your 24 words still open that computer’s backup.
+        help: Check the computers in your backup, and remove any that you don’t know.
+    without own_words: The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers.
+        help: Check the computers in your backup, and remove any that you don’t know.
 
 recovery_write_failed
     all: The vault couldn’t finish checking or saving its recovery data.
@@ -229,6 +264,12 @@ restore_chat_key_conflict
         help: Keep the backup. What’s missing may be nowhere else.
     count 1000000: Some older chats may not open, because 1000000 of their keys couldn’t be taken over from the backup.
         help: Keep the backup. What’s missing may be nowhere else.
+
+restore_earlier_recovery_key
+    all: The sign-ins and keys in this backup weren’t restored, because they open only with an earlier recovery key.
+        help: Restore this backup again, and also enter the recovery words of an earlier recovery key. If you wrote down Key IDs, look for aec4dddd678f50f442f2948f835c09d8.
+    without needs_key_id: The sign-ins and keys in this backup weren’t restored, because they open only with an earlier recovery key.
+        help: Restore this backup again, and also enter the recovery words of an earlier recovery key.
 
 restore_no_recovery_key
     all: The vault in this backup never had a recovery key, so nobody can open its copy. Your other data can still come back.

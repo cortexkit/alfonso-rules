@@ -1,0 +1,84 @@
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y otro.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y 5 más.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It replaces "Studio".
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Sustituye la entrada anterior «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop. Sustituye la entrada anterior «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Sustituye la entrada anterior «Studio».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It replaces "Studio".
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. Sustituye la entrada anterior «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y otro. Sustituye la entrada anterior «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. Sustituye la entrada anterior «Studio».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It replaces "Studio".
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más. Sustituye la entrada anterior «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y 5 más. Sustituye la entrada anterior «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más. Sustituye la entrada anterior «Studio».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. No está en tu red, así que debe esperar diez minutos.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop. No está en tu red, así que debe esperar diez minutos.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. No está en tu red, así que debe esperar diez minutos.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. No está en tu red, así que debe esperar diez minutos.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y otro. No está en tu red, así que debe esperar diez minutos.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. No está en tu red, así que debe esperar diez minutos.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más. No está en tu red, así que debe esperar diez minutos.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y 5 más. No está en tu red, así que debe esperar diez minutos.
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más. No está en tu red, así que debe esperar diez minutos.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y otro. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y 5 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con Workshop y 5 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+    ¿Añadir «Ada's MacBook»? Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y 5 más. Al estar fuera de tu red, debe esperar 10 min. Sustituye la entrada «Studio».
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Ningún dispositivo podrá aprobar otro nuevo.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con Workshop? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con «Garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con «Garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con «Garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Attic» lo avala.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con Workshop? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Attic» lo avala.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Attic» lo avala.
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con «Garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Attic» lo avala.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con «Garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Attic» lo avala.
+    ¿Vincular «Ada's MacBook» (clave ab12 cd34) con «Garden»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Attic» lo avala.
+Show the code for adding this computer to an account?
+    ¿Mostrar el código para añadir este equipo a una cuenta?
+    ¿Mostrar el código para añadir Workshop a una cuenta?
+    ¿Mostrar el código para añadir el equipo que pide permiso a una cuenta?

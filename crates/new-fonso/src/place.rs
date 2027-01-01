@@ -19,7 +19,7 @@ pub enum Space {
     Unassigned,
     /// One that the last press makes, together with its first project.
     New {
-        /// Its name, as it was typed.
+        /// Its name: what a person sees of what was typed, at most [`LONGEST_NAME`](crate::LONGEST_NAME) characters.
         name: String,
     },
 }
@@ -135,7 +135,7 @@ pub enum Pick {
     NameProject,
     /// Go on with a new project without a folder.
     WithoutFolder {
-        /// Its name, as it was typed.
+        /// Its name: what a person sees of what was typed, at most [`LONGEST_NAME`](crate::LONGEST_NAME) characters.
         name: String,
     },
     /// Go on with this project. One that belongs to no workspace needs one first, by [`Step::WorkspaceFor`]. After [`Step::AnyProject`] the app

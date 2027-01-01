@@ -34,6 +34,36 @@ account_unreachable = { $computer ->
             }
     }
     .help = Comprueba si un cortafuegos o un proxy bloquea rdv.cortexkit.io.
+add_computer_already_connected = { $computer ->
+        [here] Este equipo ya está en tu cuenta y funciona junto con tus otros equipos.
+        [unnamed] Ese equipo ya está en tu cuenta y funciona junto con tus otros equipos.
+       *[other] { $computer } ya está en tu cuenta y funciona junto con tus otros equipos.
+    }
+add_computer_in_other_account = { $computer ->
+        [here] Este equipo ya está en una cuenta.
+        [unnamed] Ese equipo ya está en una cuenta.
+       *[other] { $computer } ya está en una cuenta.
+    }
+    .help = Antes de usarlo en otra cuenta, quítalo de la cuenta en la que está.
+add_computer_not_confirmed = { $computer ->
+        [here] Nadie confirmó en este equipo, así que no muestra ningún código.
+        [unnamed] Nadie confirmó en ese equipo, así que no muestra ningún código.
+       *[other] Nadie confirmó en { $computer }, así que el equipo no muestra ningún código.
+    }
+add_computer_over = Este código ya no sirve.
+    .help = Muestra uno nuevo.
+add_computer_too_many_codes = { $computer ->
+        [here] Se gastaron demasiados códigos sin que se añadiera este equipo.
+        [unnamed] Se gastaron demasiados códigos sin que se añadiera ese equipo.
+       *[other] Se gastaron demasiados códigos sin que se añadiera el equipo { $computer }.
+    }
+    .help = Espera un rato y después muestra uno nuevo.
+add_computer_waiting = { $computer ->
+        [here] Ya está permitido añadir este equipo, pero todavía no se ha terminado de añadir.
+        [unnamed] Ya está permitido añadir ese equipo, pero todavía no se ha terminado de añadir.
+       *[other] Ya está permitido añadir { $computer }, pero todavía no se ha terminado de añadir.
+    }
+    .help = Primero termina de añadirlo. Para deshacerlo, ejecuta el comando.
 address_unusable = { $why ->
         [in_use] Otro programa usa { $address }, así que los dispositivos se conectan a través de tu cuenta y no directamente.
         [not_here] { $computer ->
@@ -75,6 +105,85 @@ code_unknown = Esto no es un código de vinculación.
     .help = Escanea el que muestra el equipo.
 codes_differ = Los códigos de los dos dispositivos no coinciden, así que no se vinculó nada. Es posible que alguien se haya interpuesto entre ellos.
     .help = Vuelve a intentarlo en una red de confianza.
+companion_not_accepted = { $computer ->
+        [here] Este equipo todavía no se ha añadido del todo.
+        [unnamed] Ese equipo todavía no se ha añadido del todo.
+       *[other] { $computer } todavía no se ha añadido del todo.
+    }
+    .help = Pulsa primero «Continuar».
+companion_not_added_by_code = { $computer ->
+        [here] Este equipo no se añadió con un código, así que Alfonso no se puede añadir automáticamente junto con el equipo.
+        [unnamed] Ese equipo no se añadió con un código, así que Alfonso no se puede añadir automáticamente junto con el equipo.
+       *[other] { $computer } no se añadió con un código, así que Alfonso no se puede añadir automáticamente junto con el equipo.
+    }
+    .help = { $computer ->
+        [here] Inicia sesión en Alfonso.
+        [unnamed] Inicia sesión en Alfonso en ese equipo.
+       *[other] Inicia sesión en Alfonso en ese equipo.
+    }
+companion_not_allowed = { $computer ->
+        [here] El Alfonso de este equipo no se pudo añadir automáticamente a tu cuenta.
+        [unnamed] El Alfonso de ese equipo no se pudo añadir automáticamente a tu cuenta.
+       *[other] El Alfonso de { $computer } no se pudo añadir automáticamente a tu cuenta.
+    }
+    .help = { $computer ->
+        [here] Inicia sesión en Alfonso.
+        [unnamed] Inicia sesión en Alfonso en ese equipo.
+       *[other] Inicia sesión en Alfonso en ese equipo.
+    }
+computer_add_unfinished = { $reason ->
+        [code_unreadable] Esto no es un código para añadir un equipo. Escribe los 12 dígitos que muestra el equipo nuevo o escanea su código.
+        [wrong_code] El código no coincide. El equipo nuevo muestra ahora otro; usa ese.
+        [too_many_codes] Demasiados códigos no sirvieron. Espera un rato antes de volver a intentarlo.
+        [no_answer] El equipo nuevo no respondió a tiempo. Comprueba que esté encendido y que siga mostrando un código.
+        [update_here] { $computer ->
+                [here] La versión de «{ -connected-devices }» de este equipo es demasiado antigua para esto. Actualízala en este equipo y vuelve a intentarlo.
+                [unnamed] La versión de «{ -connected-devices }» del equipo que debe añadir el nuevo es demasiado antigua para esto. Actualízala allí y vuelve a intentarlo.
+               *[other] La versión de «{ -connected-devices }» de { $computer } es demasiado antigua para esto. Actualízala allí y vuelve a intentarlo.
+            }
+        [update_there] La versión de «{ -connected-devices }» del equipo nuevo es demasiado antigua para esto. Actualízala en el equipo nuevo y vuelve a intentarlo.
+        [in_other_account] El equipo nuevo ya está en otra cuenta. Quítalo primero de esa cuenta.
+        [this_computer] { $computer ->
+                [here] Este es el código de este mismo equipo. Escríbelo en un dispositivo que ya tengas en tu cuenta.
+                [unnamed] Este es el código del mismo equipo en el que lo escribiste. Escríbelo en un dispositivo que ya tengas en tu cuenta.
+               *[other] Este es el código del propio equipo { $computer }. Escríbelo en un dispositivo que ya tengas en tu cuenta.
+            }
+        [not_enrolled] { $computer ->
+                [here] Este equipo no está en tu cuenta de CortexKit, así que no puede añadir otro.
+                [unnamed] El equipo que debe añadir el nuevo no está en tu cuenta de CortexKit, así que no puede añadir otro.
+               *[other] { $computer } no está en tu cuenta de CortexKit, así que no puede añadir otro equipo.
+            }
+        [not_offered] Todavía no se pueden añadir equipos a tu cuenta con un código.
+        [not_connected] No hay conexión con tu cuenta en este momento. Comprueba la conexión a internet.
+        [busy] { $computer ->
+                [here] Este equipo ya está añadiendo otro. Termina eso primero.
+                [unnamed] Ese equipo ya está añadiendo otro. Termina eso primero.
+               *[other] { $computer } ya está añadiendo otro. Termina eso primero.
+            }
+        [changed] Mientras tanto, algo cambió en el equipo nuevo. Vuelve a mirarlo antes de permitir que se añada.
+        [over] Esta solicitud ya se respondió o caducó.
+        [already_joined] El equipo nuevo ya está en tu cuenta. Si quieres deshacerlo, quítalo de tu cuenta.
+        [declined] No permitiste añadir el equipo nuevo, así que no se añadió.
+        [not_stored] El equipo nuevo no pudo guardar tu respuesta, así que no se añadió. Vuelve a intentarlo con un código nuevo.
+        [interrupted] { $computer ->
+                [here] Este equipo se reinició demasiado pronto, así que el nuevo no se añadió. Vuelve a intentarlo con un código nuevo.
+                [unnamed] El equipo que debía añadir el nuevo se reinició demasiado pronto, así que el nuevo no se añadió. Vuelve a intentarlo con un código nuevo.
+               *[other] { $computer } se reinició demasiado pronto, así que el equipo nuevo no se añadió. Vuelve a intentarlo con un código nuevo.
+            }
+        [ended] El equipo nuevo no se unió a tu cuenta a tiempo, así que no se añadió. Vuelve a intentarlo con un código nuevo.
+        [add_not_found] Ya no hay ningún equipo esperando con este código. Muestra uno nuevo en el equipo nuevo.
+        [enroll_limit] Tu cuenta ha alcanzado el límite de dispositivos. Quita uno primero.
+        [key_limit] Tu cuenta ha alcanzado el límite de dispositivos. Quita uno primero.
+        [account_deletion_pending] Tu cuenta está a punto de eliminarse, así que no se puede añadir ningún equipo.
+        [approval_unavailable] Tu cuenta no acepta aprobaciones en este momento. Vuelve a intentarlo más tarde.
+        [add_limit] Tu cuenta te pide que esperes antes de añadir otro equipo.
+        [rate_limited] Tu cuenta te pide que esperes antes de volver a intentarlo.
+        [challenge_limit] Tu cuenta te pide que esperes antes de volver a intentarlo.
+        [enrolled_elsewhere] El equipo nuevo ya está en otra cuenta. Quítalo primero de esa cuenta.
+        [enroll_conflict] El equipo nuevo ya está en tu cuenta.
+        [key_retired] El equipo nuevo necesita una clave nueva para tu cuenta. Vuelve a empezar en el equipo nuevo.
+       *[other] No se pudo añadir el equipo nuevo. Vuelve a intentarlo con un código nuevo.
+    }
 computer_away = { $target ->
         [unnamed] { $since ->
                 [missing] No se puede conectar con ese equipo. Es posible que esté apagado, en reposo o sin conexión.
@@ -139,6 +248,10 @@ computer_restarting = { $target ->
        *[other] CortexKit se está reiniciando en { $target }.
     }
     .help = Vuelve a intentarlo en un minuto.
+computer_waiting_for_continue = { $target ->
+        [unnamed] Ese equipo espera a que alguien pulse allí «Continuar».
+       *[other] { $target } espera a que alguien pulse allí «Continuar».
+    }
 connection_lost = { $target ->
         [unnamed] La conexión con ese equipo se perdió antes de que llegara la respuesta.
        *[other] La conexión con { $target } se perdió antes de que llegara la respuesta.
@@ -533,6 +646,114 @@ accept_new_account_key = { $computer ->
         [unnamed] ¿Aceptar en uno de tus equipos la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
        *[other] ¿Aceptar en { $computer } la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
     }
+add_computer_to_account = { $network ->
+        [other] { $replacement ->
+                [yes] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otros.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otro.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y { $others } más.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y { $others } más.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y { $others } más.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo.
+                                [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso.
+                               *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer }.
+                            }
+                    } Al estar fuera de tu red, debe esperar 10 min. { $replaces ->
+                        [missing] Sustituye una entrada anterior.
+                       *[other] Sustituye la entrada «{ $replaces }».
+                    }
+               *[no] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otros.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otro.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y { $others } más.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y { $others } más.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y { $others } más.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo.
+                                [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso.
+                               *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer }.
+                            }
+                    } No está en tu red, así que debe esperar diez minutos.
+            }
+       *[same] { $replacement ->
+                [yes] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otros.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otro.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y { $others } más.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y { $others } más.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y { $others } más.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo.
+                                [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso.
+                               *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer }.
+                            }
+                    } { $replaces ->
+                        [missing] Sustituye una entrada anterior.
+                       *[other] Sustituye la entrada anterior «{ $replaces }».
+                    }
+               *[no] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otros.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otro.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y { $others } más.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y { $others } más.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y { $others } más.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo.
+                                [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso.
+                               *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer }.
+                            }
+                    }
+            }
+    }
 allow_alfonso_to_answer_approvals = { $computer ->
         [here] ¿Permitir que el Alfonso de este equipo responda a las solicitudes de aprobación de «{ $target }»?
         [unnamed] ¿Permitir que el Alfonso de uno de tus equipos responda a las solicitudes de aprobación de «{ $target }»?
@@ -866,6 +1087,31 @@ keep_work_in_new_account = { $computer ->
         [unnamed] El equipo que pide la confirmación estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
        *[other] { $computer } estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
     }
+leave_account_on_this_computer = { $main ->
+        [yes] { $last_approver ->
+                [yes] ¿Quitar «{ $target }» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+               *[no] ¿Quitar «{ $target }» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás.
+            }
+       *[no] { $last_approver ->
+                [yes] ¿Quitar «{ $target }» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Ningún dispositivo podrá aprobar otro nuevo.
+               *[no] ¿Quitar «{ $target }» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones.
+            }
+    }
+pair_approved_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] ¿Vincular «{ $target }» (clave { $key }) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo autorizó.
+                        [unnamed] ¿Vincular «{ $target }» (clave { $key }) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo autorizó.
+                       *[other] ¿Vincular «{ $target }» (clave { $key }) con { $computer }? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo autorizó.
+                    }
+               *[other] ¿Vincular «{ $target }» (clave { $key }) con «{ $local_computer }»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo autorizó.
+            }
+       *[this_computer] { $computer ->
+                [here] ¿Vincular «{ $target }» (clave { $key }) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo autorizó.
+                [unnamed] ¿Vincular «{ $target }» (clave { $key }) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo autorizó.
+               *[other] ¿Vincular «{ $target }» (clave { $key }) con { $computer }? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo autorizó.
+            }
+    }
 pair_computer = { $access ->
         [add_devices] { $computer ->
                 [here] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $target }» podrá entonces añadir tus teléfonos y Alfonso. Los teléfonos y Alfonso podrán usar aquí las sesiones y las claves de API, y confirmar cosas.
@@ -1067,6 +1313,21 @@ pair_introduced_computer = { $here ->
             }
        *[this_computer] ¿Vincular este equipo con «{ $target }» (clave { $key })? «{ $introducer }» responde por «{ $target }». «{ $target }» compartirá igual que un equipo que vinculas a mano.
     }
+pair_introduced_computer_with_alfonso = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] ¿Vincular «{ $target }» (clave { $key }) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo avala.
+                        [unnamed] ¿Vincular «{ $target }» (clave { $key }) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo avala.
+                       *[other] ¿Vincular «{ $target }» (clave { $key }) con { $computer }? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo avala.
+                    }
+               *[other] ¿Vincular «{ $target }» (clave { $key }) con «{ $local_computer }»? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo avala.
+            }
+       *[this_computer] { $computer ->
+                [here] ¿Vincular «{ $target }» (clave { $key }) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo avala.
+                [unnamed] ¿Vincular «{ $target }» (clave { $key }) con uno de tus equipos? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo avala.
+               *[other] ¿Vincular «{ $target }» (clave { $key }) con { $computer }? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «{ $introducer }» lo avala.
+            }
+    }
 pair_qr_device = { $proof ->
         [verified] { $class ->
                 [app] ¿Vincular «{ $device }» (clave { $key }) como aplicación?
@@ -1220,6 +1481,11 @@ set_local_approval_key_on_computers = { $computer ->
         [here] ¿Permitir que Alfonso use una clave de aprobación nueva? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
         [unnamed] ¿Permitir que Alfonso use una clave de aprobación nueva en uno de tus equipos? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
        *[other] ¿Permitir que Alfonso use una clave de aprobación nueva en { $computer }? Lo que permitas con ella también puede valer en tus otros equipos. Puedes desactivarlo en cada uno de ellos.
+    }
+show_add_computer_code = { $computer ->
+        [here] ¿Mostrar el código para añadir este equipo a una cuenta?
+        [unnamed] ¿Mostrar el código para añadir el equipo que pide permiso a una cuenta?
+       *[other] ¿Mostrar el código para añadir { $computer } a una cuenta?
     }
 start_as_new_computer = { $computer ->
         [here] ¿Dar a este equipo una identidad nueva en «{ -connected-devices }»? Todas sus vinculaciones terminarán.

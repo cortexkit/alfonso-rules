@@ -11,7 +11,7 @@ caveman_text_compression.min_chars
     older: 文本最短长度 | Minimum text length
 
 clock_note
-    多久向 Fonso 和辅助智能体报一次时间 | Tell Fonsos and workers the time every
+    多久向 Fonso 和辅助智能体报一次时间 | How often Fonsos and workers are told the time
     older: 时间提示的间隔 | Clock note interval
 
 commit_cluster_trigger
@@ -60,19 +60,19 @@ dreamer.tasks
     维护任务的定时计划 | Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    评估每条记忆的重要程度 | Rate memories
+    评估每条记忆的重要程度 | Rate how important memories are
     older: 记忆分类 | Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    评估每条记忆的重要程度：定时计划 | Rate memories: schedule
+    评估每条记忆的重要程度：定时计划 | Rate how important memories are: schedule
     older: 记忆分类的定时计划 | Memory classification schedule
 
 dreamer.tasks.compress-cues
-    为记忆图片撰写简短笔记 | Write short notes for the picture of memories
+    为记忆图片撰写笔记 | Write notes for the picture of memories
     older: 记忆线索压缩 | Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    为记忆图片撰写简短笔记：定时计划 | Write short notes for the picture of memories: schedule
+    为记忆图片撰写笔记：定时计划 | Write notes for the picture of memories: schedule
     older: 记忆线索压缩的定时计划 | Memory cue compression schedule
 
 dreamer.tasks.curate
@@ -121,11 +121,11 @@ dreamer.tasks.lift-workspace.schedule
     older: 提升为工作区记忆的定时计划 | Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    为项目文档提出修改建议 | Suggest changes to documents
+    为项目文档提出修改建议 | Suggest changes to project documents
     older: 文档维护 | Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    为项目文档提出修改建议：定时计划 | Suggest changes to documents: schedule
+    为项目文档提出修改建议：定时计划 | Suggest changes to project documents: schedule
     older: 文档维护的定时计划 | Documentation maintenance schedule
 
 dreamer.tasks.map-memories
@@ -159,10 +159,10 @@ dreamer.tasks.review-user-memories.schedule
     older: 用户记忆回顾的定时计划 | User memory review schedule
 
 dreamer.tasks.verify
-    对照项目核对记忆 | Check memories against the project
+    核对新增和更改的记忆 | Check new and changed memories
 
 dreamer.tasks.verify.schedule
-    对照项目核对记忆：定时计划 | Check memories against the project: schedule
+    核对新增和更改的记忆：定时计划 | Check new and changed memories: schedule
 
 dreamer.tasks.verify-broad
     对照项目核对所有记忆 | Check all memories against the project
@@ -212,7 +212,7 @@ embedding.module
     嵌入模块 | Embedding module
 
 embedding.provider
-    语义搜索使用的服务 | Search by meaning uses
+    语义搜索使用的服务 | Service for search by meaning
     - 本地 AI 引擎 | Local AI Engine
     - 兼容 OpenAI 的服务 | OpenAI-compatible service
     - 关闭 | Off
@@ -250,7 +250,7 @@ execute_threshold_tokens.*
     older: 模型缩减上下文的阈值（token） | Model execute threshold in tokens
 
 history_budget_percentage
-    上下文中留给较早聊天摘要的比例 | Share for summaries of older history
+    上下文中留给较早聊天摘要的比例 | Share of the context for summaries of older history
     older: 历史记录预算 | History budget
 
 keep_reasoning_tokens
@@ -262,7 +262,7 @@ keep_reasoning_tokens.*
     older: 每个模型保留的推理 token | Reasoning tokens kept per model
 
 keep_subagents
-    保留撰写摘要的聊天 | Keep the chats that write summaries
+    保留撰写摘要时使用的聊天 | Keep the chats in which summaries are written
     older: 保留生成摘要的会话 | Keep summary sessions
 
 language
@@ -493,7 +493,7 @@ memory.git_commit_indexing.enabled
     older: 启用提交索引 | Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    每个项目可搜索的提交数上限 | Searchable commits per project
+    每个项目可搜索的提交数上限 | Most searchable commits per project
     older: 索引的提交数上限 | Maximum indexed commits
 
 memory.git_commit_indexing.since_days
@@ -501,7 +501,7 @@ memory.git_commit_indexing.since_days
     older: 提交索引的回溯时长 | Commit indexing lookback
 
 memory.injection_budget_tokens
-    聊天中留给记忆的空间（token） | Memories in a chat (tokens)
+    聊天中留给记忆的空间（token） | Room for memories in a chat (tokens)
     older: 加入上下文的记忆预算 | Memory injection budget
 
 mural
@@ -509,7 +509,7 @@ mural
     older: 记忆图像 | Memory mural
 
 mural.enabled
-    用图片向模型展示更多记忆 | Show more memories as a picture
+    用图片向模型展示更多记忆 | Show models more memories as a picture
     older: 启用记忆图像 | Enable memory mural
 
 project_docs
@@ -600,7 +600,7 @@ rerank.timeout_ms
     older: 重新排序时限 | Reranking timeout
 
 rerank.top_n
-    参与排列的结果数 | Results that are sorted
+    参与排列的结果数上限 | Most results that are sorted
     older: 重新排序的候选数量 | Reranking candidate count
 
 rerank_backend

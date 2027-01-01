@@ -1,0 +1,15 @@
+[package]
+name = "country-names"
+description = "The names of countries in the six languages of the apps, by their two letters"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Only for the languages.
+sentences.workspace = true

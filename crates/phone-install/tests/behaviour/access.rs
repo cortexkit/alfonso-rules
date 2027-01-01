@@ -306,3 +306,41 @@ fn publisher_prose_never_replaces_the_operations_exact_name() {
         Some(NoYes::UpdateTheApp { places: 1 })
     );
 }
+
+/// Automations says what exactly a template allows more, as phrases and as an English text. Only the phrases can be said in the person's language.
+#[test]
+fn what_a_template_allows_more_comes_as_phrases_and_as_a_text() {
+    let mut review = recorded_review();
+    let text = "A Fonso can have up to 5 copies, before 2.";
+    let copies = json!({"code": "template_copies_per_fonso", "module": "basal", "values": {"after": 5, "before": 2}});
+    let shown = json!({"code": "template_due_date_shown", "module": "basal"});
+    let read = |review: &Value| {
+        let mut phone = Phone::with(review);
+        tick(&mut phone, PACKAGE, true);
+        let page = phone.page();
+        assert!(page.can_say_yes, "{:?}", page.no_yes);
+        let [More::TemplateChanged(says)] = page.access[0].more.as_slice() else {
+            panic!("{:?}", page.access)
+        };
+        let codes = says.words.iter().map(|one| one.code.clone());
+        (codes.collect::<Vec<_>>(), says.text.as_ref().map(words))
+    };
+
+    // An older computer says only that something changed, and a newer one can leave out the phrases.
+    let growth = json!({"kind": "template_changed", "item": "template"});
+    *review.pointer_mut(GROWTH).unwrap() = growth;
+    assert_eq!(read(&review), (vec![], None));
+    review.pointer_mut(GROWTH).unwrap()["text"] = json!(text);
+    assert_eq!(read(&review), (vec![], Some(text.to_owned())));
+
+    review.pointer_mut(GROWTH).unwrap()["words"] = json!([copies, shown]);
+    let both = ["template_copies_per_fonso", "template_due_date_shown"];
+    assert_eq!(
+        read(&review),
+        (both.map(String::from).to_vec(), Some(text.to_owned()))
+    );
+
+    // With one that can't be read, none counts. Otherwise the page would name less than what is allowed.
+    review.pointer_mut(GROWTH).unwrap()["words"] = json!([copies, {"module": "basal"}]);
+    assert_eq!(read(&review), (vec![], Some(text.to_owned())));
+}

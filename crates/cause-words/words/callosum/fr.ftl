@@ -34,6 +34,36 @@ account_unreachable = { $computer ->
             }
     }
     .help = Vérifiez si un pare-feu ou un proxy bloque rdv.cortexkit.io.
+add_computer_already_connected = { $computer ->
+        [here] Cet ordinateur est déjà dans votre compte et fonctionne avec vos autres ordinateurs.
+        [unnamed] L’ordinateur est déjà dans votre compte et fonctionne avec vos autres ordinateurs.
+       *[other] { $computer } est déjà dans votre compte et fonctionne avec vos autres ordinateurs.
+    }
+add_computer_in_other_account = { $computer ->
+        [here] Cet ordinateur est déjà dans un compte.
+        [unnamed] L’ordinateur est déjà dans un compte.
+       *[other] { $computer } est déjà dans un compte.
+    }
+    .help = Pour l’utiliser dans un autre compte, retirez-le d’abord du compte auquel il appartient.
+add_computer_not_confirmed = { $computer ->
+        [here] Personne n’a confirmé sur cet ordinateur, donc il n’affiche aucun code.
+        [unnamed] Personne n’a confirmé sur l’ordinateur, donc il n’affiche aucun code.
+       *[other] Personne n’a confirmé sur { $computer }, donc l’ordinateur n’affiche aucun code.
+    }
+add_computer_over = Ce code n’est plus valable.
+    .help = Affichez-en un nouveau.
+add_computer_too_many_codes = { $computer ->
+        [here] Trop de codes ont été utilisés sans que cet ordinateur soit ajouté.
+        [unnamed] Trop de codes ont été utilisés sans que l’ordinateur soit ajouté.
+       *[other] Trop de codes ont été utilisés sans que l’ordinateur { $computer } soit ajouté.
+    }
+    .help = Attendez un moment, puis affichez-en un nouveau.
+add_computer_waiting = { $computer ->
+        [here] L’ajout de cet ordinateur est déjà autorisé, mais il n’est pas encore terminé.
+        [unnamed] L’ajout de l’ordinateur est déjà autorisé, mais il n’est pas encore terminé.
+       *[other] L’ajout de l’ordinateur { $computer } est déjà autorisé, mais il n’est pas encore terminé.
+    }
+    .help = Terminez d’abord l’ajout. Pour l’annuler, exécutez la commande.
 address_unusable = { $why ->
         [in_use] Un autre programme utilise { $address }, donc les appareils se connectent via votre compte et non directement.
         [not_here] { $computer ->
@@ -75,6 +105,85 @@ code_unknown = Ce n’est pas un code d’association.
     .help = Scannez celui que l’ordinateur affiche.
 codes_differ = Les codes des deux appareils ne correspondent pas, donc rien n’a été associé. Quelqu’un s’est peut-être glissé entre les deux.
     .help = Réessayez sur un réseau de confiance.
+companion_not_accepted = { $computer ->
+        [here] L’ajout de cet ordinateur n’est pas encore terminé.
+        [unnamed] L’ajout de l’ordinateur n’est pas encore terminé.
+       *[other] L’ajout de l’ordinateur { $computer } n’est pas encore terminé.
+    }
+    .help = Appuyez d’abord sur « Continuer ».
+companion_not_added_by_code = { $computer ->
+        [here] Cet ordinateur n’a pas été ajouté avec un code, donc Alfonso ne peut pas être ajouté automatiquement en même temps.
+        [unnamed] L’ordinateur n’a pas été ajouté avec un code, donc Alfonso ne peut pas être ajouté automatiquement en même temps.
+       *[other] L’ordinateur { $computer } n’a pas été ajouté avec un code, donc Alfonso ne peut pas être ajouté automatiquement en même temps.
+    }
+    .help = { $computer ->
+        [here] Connectez-vous à Alfonso.
+        [unnamed] Connectez-vous à Alfonso sur ce même ordinateur.
+       *[other] Connectez-vous à Alfonso sur ce même ordinateur.
+    }
+companion_not_allowed = { $computer ->
+        [here] Alfonso sur cet ordinateur n’a pas pu être ajouté automatiquement à votre compte.
+        [unnamed] Alfonso sur l’ordinateur n’a pas pu être ajouté automatiquement à votre compte.
+       *[other] Alfonso sur { $computer } n’a pas pu être ajouté automatiquement à votre compte.
+    }
+    .help = { $computer ->
+        [here] Connectez-vous à Alfonso.
+        [unnamed] Connectez-vous à Alfonso sur ce même ordinateur.
+       *[other] Connectez-vous à Alfonso sur ce même ordinateur.
+    }
+computer_add_unfinished = { $reason ->
+        [code_unreadable] Ce n’est pas un code pour ajouter un ordinateur. Saisissez les 12 chiffres que le nouvel ordinateur affiche, ou scannez son code.
+        [wrong_code] Le code ne correspond pas. Le nouvel ordinateur en affiche un autre maintenant : utilisez celui-là.
+        [too_many_codes] Trop de codes ne correspondaient pas. Attendez un moment avant de réessayer.
+        [no_answer] Le nouvel ordinateur n’a pas répondu à temps. Vérifiez qu’il est allumé et qu’il affiche encore un code.
+        [update_here] { $computer ->
+                [here] La version de « { -connected-devices } » sur cet ordinateur est trop ancienne pour cela. Mettez-la à jour sur cet ordinateur, puis réessayez.
+                [unnamed] La version de « { -connected-devices } » sur l’ordinateur qui doit ajouter le nouveau est trop ancienne pour cela. Mettez-la à jour sur ce même ordinateur, puis réessayez.
+               *[other] La version de « { -connected-devices } » sur { $computer } est trop ancienne pour cela. Mettez-la à jour sur ce même ordinateur, puis réessayez.
+            }
+        [update_there] La version de « { -connected-devices } » sur le nouvel ordinateur est trop ancienne pour cela. Mettez-la à jour sur le nouvel ordinateur, puis réessayez.
+        [in_other_account] Le nouvel ordinateur est déjà dans un autre compte. Retirez-le d’abord de ce compte.
+        [this_computer] { $computer ->
+                [here] C’est le code de cet ordinateur lui-même. Saisissez-le sur un appareil qui est déjà dans votre compte.
+                [unnamed] C’est le code de l’ordinateur sur lequel vous l’avez saisi. Saisissez-le sur un appareil qui est déjà dans votre compte.
+               *[other] C’est le code de { $computer } lui-même. Saisissez-le sur un appareil qui est déjà dans votre compte.
+            }
+        [not_enrolled] { $computer ->
+                [here] Cet ordinateur n’est pas dans votre compte CortexKit, donc il ne peut pas en ajouter un autre.
+                [unnamed] L’ordinateur qui doit ajouter le nouveau n’est pas dans votre compte CortexKit, donc il ne peut pas en ajouter un autre.
+               *[other] { $computer } n’est pas dans votre compte CortexKit, donc cet ordinateur ne peut pas en ajouter un autre.
+            }
+        [not_offered] Il n’est pas encore possible d’ajouter des ordinateurs à votre compte avec un code.
+        [not_connected] Votre compte n’est pas joignable pour le moment. Vérifiez la connexion à Internet.
+        [busy] { $computer ->
+                [here] Cet ordinateur est déjà en train d’en ajouter un autre. Terminez d’abord cet ajout.
+                [unnamed] L’ordinateur est déjà en train d’en ajouter un autre. Terminez d’abord cet ajout.
+               *[other] { $computer } est déjà en train d’en ajouter un autre. Terminez d’abord cet ajout.
+            }
+        [changed] Quelque chose a changé entre-temps sur le nouvel ordinateur. Vérifiez-le à nouveau avant d’autoriser son ajout.
+        [over] Cette demande a déjà reçu une réponse ou a expiré.
+        [already_joined] Le nouvel ordinateur est déjà dans votre compte. Pour revenir en arrière, retirez-le de votre compte.
+        [declined] Vous n’avez pas autorisé l’ajout du nouvel ordinateur. Il n’a donc pas été ajouté.
+        [not_stored] Le nouvel ordinateur n’a pas pu enregistrer votre réponse, donc il n’a pas été ajouté. Réessayez avec un nouveau code.
+        [interrupted] { $computer ->
+                [here] Cet ordinateur a redémarré trop tôt, donc le nouveau n’a pas été ajouté. Réessayez avec un nouveau code.
+                [unnamed] L’ordinateur qui devait ajouter le nouveau a redémarré trop tôt, donc le nouveau n’a pas été ajouté. Réessayez avec un nouveau code.
+               *[other] { $computer } a redémarré trop tôt, donc le nouvel ordinateur n’a pas été ajouté. Réessayez avec un nouveau code.
+            }
+        [ended] Le nouvel ordinateur n’a pas rejoint votre compte à temps, donc il n’a pas été ajouté. Réessayez avec un nouveau code.
+        [add_not_found] Plus aucun ordinateur n’attend avec ce code. Affichez un nouveau code sur le nouvel ordinateur.
+        [enroll_limit] Votre compte a atteint son nombre maximal d’appareils. Retirez-en d’abord un.
+        [key_limit] Votre compte a atteint son nombre maximal d’appareils. Retirez-en d’abord un.
+        [account_deletion_pending] Votre compte est sur le point d’être supprimé, donc aucun ordinateur ne peut être ajouté.
+        [approval_unavailable] Votre compte n’accepte pas d’approbations pour le moment. Réessayez plus tard.
+        [add_limit] Votre compte vous demande d’attendre avant d’ajouter un autre ordinateur.
+        [rate_limited] Votre compte vous demande d’attendre avant de réessayer.
+        [challenge_limit] Votre compte vous demande d’attendre avant de réessayer.
+        [enrolled_elsewhere] Le nouvel ordinateur est déjà dans un autre compte. Retirez-le d’abord de ce compte.
+        [enroll_conflict] Le nouvel ordinateur est déjà dans votre compte.
+        [key_retired] Le nouvel ordinateur a besoin d’une nouvelle clé pour votre compte. Recommencez sur le nouvel ordinateur.
+       *[other] Le nouvel ordinateur n’a pas pu être ajouté. Réessayez avec un nouveau code.
+    }
 computer_away = { $target ->
         [unnamed] { $since ->
                 [missing] L’ordinateur n’est pas joignable. Il est peut-être éteint, en veille ou hors ligne.
@@ -139,6 +248,10 @@ computer_restarting = { $target ->
        *[other] CortexKit redémarre sur { $target }.
     }
     .help = Réessayez dans une minute.
+computer_waiting_for_continue = { $target ->
+        [unnamed] Pour terminer l’ajout, appuyez sur « Continuer » sur l’ordinateur en attente.
+       *[other] Pour terminer l’ajout, appuyez sur « Continuer » sur { $target }.
+    }
 connection_lost = { $target ->
         [unnamed] La connexion à l’ordinateur a été perdue avant l’arrivée de la réponse.
        *[other] La connexion à { $target } a été perdue avant l’arrivée de la réponse.
@@ -538,6 +651,134 @@ accept_new_account_key = { $computer ->
         [unnamed] Accepter la nouvelle clé de signature de votre compte CortexKit sur l’un de vos ordinateurs ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
        *[other] Accepter la nouvelle clé de signature de votre compte CortexKit sur { $computer } ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
     }
+add_computer_to_account = { $network ->
+        [other] { $replacement ->
+                [yes] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et d’autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et d’autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et d’autres.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et un autre.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur.
+                                [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord.
+                               *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer }.
+                            }
+                    } Il est hors de votre réseau : attente 10 min. { $replaces ->
+                        [missing] Il remplace une ancienne entrée.
+                       *[other] Il remplace « { $replaces } ».
+                    }
+               *[no] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et d’autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et d’autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et d’autres.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et un autre.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur.
+                                [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord.
+                               *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer }.
+                            }
+                    } Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+            }
+       *[same] { $replacement ->
+                [yes] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et d’autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et d’autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et d’autres.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et un autre.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur.
+                                [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord.
+                               *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer }.
+                            }
+                    } { $replaces ->
+                        [missing] Il remplace une ancienne entrée.
+                       *[other] Il remplace l’ancienne entrée « { $replaces } ».
+                    }
+               *[no] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et d’autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et d’autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et d’autres.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et un autre.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur.
+                                [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord.
+                               *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer }.
+                            }
+                    }
+            }
+    }
 allow_alfonso_to_answer_approvals = { $computer ->
         [here] Autoriser Alfonso sur cet ordinateur à répondre aux demandes d’approbation de « { $target } » ?
         [unnamed] Autoriser Alfonso sur l’un de vos ordinateurs à répondre aux demandes d’approbation de « { $target } » ?
@@ -891,6 +1132,31 @@ keep_work_in_new_account = { $computer ->
         [unnamed] L’ordinateur qui demande votre accord était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
        *[other] { $computer } était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
     }
+leave_account_on_this_computer = { $main ->
+        [yes] { $last_approver ->
+                [yes] Retirer « { $target } » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
+               *[no] Retirer « { $target } » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres.
+            }
+       *[no] { $last_approver ->
+                [yes] Retirer « { $target } » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. Aucun appareil ne pourra en autoriser d’autre.
+               *[no] Retirer « { $target } » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent.
+            }
+    }
+pair_approved_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] Associer « { $target } » (clé { $key }) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » l’a autorisé.
+                        [unnamed] Associer « { $target } » (clé { $key }) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » l’a autorisé.
+                       *[other] Associer « { $target } » (clé { $key }) à { $computer } ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » l’a autorisé.
+                    }
+               *[other] Associer « { $target } » (clé { $key }) à « { $local_computer } » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » l’a autorisé.
+            }
+       *[this_computer] { $computer ->
+                [here] Associer « { $target } » (clé { $key }) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » l’a autorisé.
+                [unnamed] Associer « { $target } » (clé { $key }) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » l’a autorisé.
+               *[other] Associer « { $target } » (clé { $key }) à { $computer } ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » l’a autorisé.
+            }
+    }
 pair_computer = { $access ->
         [add_devices] { $computer ->
                 [here] Associer cet ordinateur à « { $target } » (clé { $key }) ? « { $target } » pourra alors ajouter vos téléphones et Alfonso. Les téléphones et Alfonso pourront utiliser les sessions et les clés ici, et donner des confirmations.
@@ -1087,6 +1353,21 @@ pair_introduced_computer = { $here ->
             }
        *[this_computer] Associer cet ordinateur à « { $target } » (clé { $key }) ? L’ordinateur « { $introducer } » se porte garant de « { $target } ». « { $target } » partagera comme un ordinateur que vous associez à la main.
     }
+pair_introduced_computer_with_alfonso = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] Associer « { $target } » (clé { $key }) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » s’en porte garant.
+                        [unnamed] Associer « { $target } » (clé { $key }) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » s’en porte garant.
+                       *[other] Associer « { $target } » (clé { $key }) à { $computer } ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » s’en porte garant.
+                    }
+               *[other] Associer « { $target } » (clé { $key }) à « { $local_computer } » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » s’en porte garant.
+            }
+       *[this_computer] { $computer ->
+                [here] Associer « { $target } » (clé { $key }) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » s’en porte garant.
+                [unnamed] Associer « { $target } » (clé { $key }) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » s’en porte garant.
+               *[other] Associer « { $target } » (clé { $key }) à { $computer } ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « { $introducer } » s’en porte garant.
+            }
+    }
 pair_qr_device = { $proof ->
         [verified] { $class ->
                 [app] Associer « { $device } » (clé { $key }) en tant qu’application ?
@@ -1240,6 +1521,11 @@ set_local_approval_key_on_computers = { $computer ->
         [here] Autoriser Alfonso à utiliser une nouvelle clé d’approbation ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
         [unnamed] Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur l’un de vos ordinateurs ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
        *[other] Autoriser Alfonso à utiliser une nouvelle clé d’approbation sur { $computer } ? Ce que vous autorisez avec cette clé peut aussi valoir sur vos autres ordinateurs. Vous pouvez désactiver cela sur chacun d’eux.
+    }
+show_add_computer_code = { $computer ->
+        [here] Afficher le code qui permet d’ajouter cet ordinateur à un compte ?
+        [unnamed] Afficher le code qui permet d’ajouter l’ordinateur qui demande votre accord à un compte ?
+       *[other] Afficher le code qui permet d’ajouter { $computer } à un compte ?
     }
 start_as_new_computer = { $computer ->
         [here] Donner à cet ordinateur une nouvelle identité dans « { -connected-devices } » ? Toutes ses associations prendront fin.

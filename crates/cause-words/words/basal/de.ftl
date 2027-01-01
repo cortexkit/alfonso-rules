@@ -150,6 +150,24 @@ start_failed = „{ -automations }“ konnte nicht starten.
     .help = CortexKit versucht, es noch einmal zu starten. Falls das nicht klappt, lass CortexKit sich selbst prüfen.
 starting = „{ -automations }“ startet gerade.
 stopping = „{ -automations }“ wird gerade beendet.
+template_copies_allowed = Fonsos können jetzt selbst Kopien dieser Automatisierung starten.
+template_copies_in_all = { $after ->
+        [one] Insgesamt kann bis zu { $after } Kopie laufen. Die bisherige Obergrenze lag bei { $before }.
+       *[other] Insgesamt können bis zu { $after } Kopien laufen. Die bisherige Obergrenze lag bei { $before }.
+    }
+template_copies_no_total_limit = { $before ->
+        [one] Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei { $before } Kopie.
+       *[other] Die Gesamtzahl der Kopien ist nicht mehr begrenzt. Die Obergrenze lag bisher bei { $before } Kopien.
+    }
+template_copies_per_fonso = { $after ->
+        [one] Ein Fonso kann bis zu { $after } Kopie dieser Automatisierung haben. Die bisherige Obergrenze lag bei { $before }.
+       *[other] Ein Fonso kann bis zu { $after } Kopien dieser Automatisierung haben. Die bisherige Obergrenze lag bei { $before }.
+    }
+template_due_date_not_shown = Einträge im Board, die auf diese Automatisierung warten, zeigen deren Zeitpunkt nicht mehr als Fälligkeit an.
+template_due_date_shown = Einträge im Board, die auf diese Automatisierung warten, zeigen deren Zeitpunkt jetzt als Fälligkeit an.
+template_no_longer_copied = Diese Automatisierung läuft nicht mehr in Kopien, die Fonsos selbst starten.
+template_rule_changed = Eine Regel der Vorlage hat sich geändert und erlaubt möglicherweise mehr als bisher.
+template_setting_wider = Die Einstellung „{ $setting }“ erlaubt mehr als bisher.
 waiting_for_card = Diese Automatisierung braucht deine Genehmigung.
     .help = Sieh dir die Anfrage an.
 waiting_for_key = Ein Schlüssel, den diese Automatisierung braucht, ist noch nicht bestätigt.

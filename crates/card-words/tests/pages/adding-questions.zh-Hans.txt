@@ -1,0 +1,84 @@
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer.
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 协同工作。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other.
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 1 台电脑协同工作。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others.
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 5 台电脑协同工作。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It replaces "Studio".
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 协同工作。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。它将替换之前的条目“Studio”。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It replaces "Studio".
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 1 台电脑协同工作。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。它将替换之前的条目“Studio”。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It replaces "Studio".
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 5 台电脑协同工作。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。它将替换之前的条目“Studio”。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes.
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes.
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes.
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Workshop 以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+    要将“Ada's MacBook”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。它不在你的网络中，因此必须等待 10 分钟。它将替换之前的条目“Studio”。
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end.
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。此后，没有任何设备可以批准新设备。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。此后，没有任何设备可以批准新设备。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。此后，没有任何设备可以批准新设备。
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others.
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。此后，没有任何设备可以批准新设备。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。此后，没有任何设备可以批准新设备。
+    要将“Ada's MacBook”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。此后，没有任何设备可以批准新设备。
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    要把这台电脑与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Pixel 9”已同意添加“Ada's MacBook”。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把 Workshop 与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Pixel 9”已同意添加“Ada's MacBook”。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把你的一台电脑与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Pixel 9”已同意添加“Ada's MacBook”。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    要把“Garden”与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Pixel 9”已同意添加“Ada's MacBook”。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把“Garden”与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Pixel 9”已同意添加“Ada's MacBook”。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把“Garden”与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Pixel 9”已同意添加“Ada's MacBook”。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    要把这台电脑与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Attic”为“Ada's MacBook”担保。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把 Workshop 与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Attic”为“Ada's MacBook”担保。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把你的一台电脑与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Attic”为“Ada's MacBook”担保。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    要把“Garden”与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Attic”为“Ada's MacBook”担保。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把“Garden”与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Attic”为“Ada's MacBook”担保。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+    要把“Garden”与“Ada's MacBook”（密钥 ab12 cd34）配对吗？“Attic”为“Ada's MacBook”担保。新电脑“Ada's MacBook”会像手动配对的电脑一样共享，也可以带上自己的 Alfonso 应用。
+Show the code for adding this computer to an account?
+    要显示用于将这台电脑添加到一个账户的代码吗？
+    要显示用于将 Workshop 添加到一个账户的代码吗？
+    要显示用于将请求批准的电脑添加到一个账户的代码吗？

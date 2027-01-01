@@ -7,6 +7,7 @@ title_added = „{ $name }“ wurde hinzugefügt
 title_can_connect = „{ $name }“ kann sich jetzt verbinden
 title_removing = „{ $name }“ wird entfernt…
 title_removed = „{ $name }“ wurde entfernt
+title_remove = „{ $name }“ entfernen?
 
 point_camera = Richte die Kamera auf den Code auf dem neuen Computer.
 camera_forbidden = Alfonso darf die Kamera nicht verwenden. Erlaube es in den Einstellungen oder gib den Code ein.
@@ -65,6 +66,7 @@ no_match = Der Code hat nicht gepasst. Verwende den, den der neue Computer jetzt
 code_over = Dieser Code gilt nicht mehr. Der neue Computer zeigt einen neuen an.
 no_code = Das ist kein Code zum Hinzufügen eines Computers. Verwende den, den der neue Computer anzeigt.
 other_use = Dieser Code ist für etwas anderes. Verwende den, den der neue Computer anzeigt.
+this_computer = Das ist der Code dieses Computers. Verwende den Code, den der neue Computer anzeigt.
 no_answer = Der neue Computer hat nicht geantwortet. Verwende den Code, den er jetzt anzeigt.
 too_many_wrong = Zu viele Codes haben nicht gepasst.
 too_often = Das waren zu viele Versuche in kurzer Zeit.
@@ -95,12 +97,16 @@ no_screen_lock = { $secured ->
    *[password] { WORDS($device, -add-this-device-first) } hat kein Passwort und kann deshalb nicht prüfen, ob du es bist. Richte zuerst eins ein.
 }
 too_long = Es hat zu lange gedauert. Der neue Computer zeigt einen neuen Code an.
+not_added = „{ $name }“ wurde nicht hinzugefügt.
+use_new_code = Fang mit einem neuen Code noch einmal an.
 not_confirmed = „{ $name }“ wurde nicht hinzugefügt. Die Bestätigung vom neuen Computer kam nicht rechtzeitig.
 not_confirmed_connect = „{ $name }“ wurde nicht verbunden. Die Bestätigung vom neuen Computer kam nicht rechtzeitig.
 added_unknown = Es ist nicht bekannt, ob „{ $name }“ hinzugefügt wurde. Sieh in der Liste deiner Computer nach.
 connected_unknown = Es ist nicht bekannt, ob „{ $name }“ sich verbinden kann. Sieh in der Liste deiner Computer nach.
 removed_unknown = Es ist nicht bekannt, ob „{ $name }“ entfernt wurde. Sieh in der Liste deiner Computer nach.
 joined = „{ $name }“ ist inzwischen in deinem Konto. Entferne ihn in der Liste deiner Computer.
+not_removed_yet = { WORDS($device, -add-this-device-first) } hat ihn noch nicht entfernt. Du kannst es noch einmal versuchen.
+maybe_removed = Es ist noch nicht bekannt, ob er entfernt wurde. Du kannst es noch einmal versuchen.
 
 button_type_instead = Code stattdessen eingeben
 button_type = Code eingeben

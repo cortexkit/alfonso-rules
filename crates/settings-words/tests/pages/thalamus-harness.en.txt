@@ -52,7 +52,7 @@ payer
     older: Session billing declarations
 
 payer.declare
-    Programs whose costs are counted
+    Programs that report which account pays
     older: Declared billing hosts
 
 personal_apps

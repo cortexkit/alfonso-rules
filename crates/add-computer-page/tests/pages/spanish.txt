@@ -18,6 +18,13 @@ the digits
   button  Continuar
   button  Cancelar
 
+the digits, after the code of this computer itself
+  title   Añadir un equipo
+  text    Ese código es de este mismo equipo. Usa el que muestra el equipo nuevo.
+  field   Digits
+  button  Continuar
+  button  Cancelar
+
 looking
   title   Añadir un equipo
   text    Buscando el equipo…
@@ -61,6 +68,31 @@ the same network, on a computer
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Añadir y luego verificar que eres tú
   button  No añadir
+
+one that asks somebody there first
+  title   ¿Añadir «Test Mac» a tus equipos?
+  text    Solo si es tuyo y lo estás configurando ahora mismo. Está en la red de este equipo.
+  heading Funciona junto con
+     -    mac-studio
+             antes pregunta a alguien allí
+     -    Test VM
+             cuando vuelva a encenderse
+     -    Este equipo
+  below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  check   Añadir y luego verificar que eres tú
+  button  No añadir
+
+done, and one asks somebody there first
+  title   Se añadió «Test Mac»
+  text    Ahora pulsa «Continuar» en «Test Mac». Después funciona junto con tus equipos.
+  heading Funciona junto con
+     -    mac-studio
+             antes pregunta a alguien allí
+     -    Test VM
+             se conecta cuando vuelva a encenderse
+     -    Este equipo
+  below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  button  Listo
 
 another network
   title   ¿Añadir «Test Mac» a tus equipos?
@@ -724,6 +756,86 @@ removed
   text    No ha pasado nada en tus equipos.
   button  Cerrar
 
+removing wasn’t possible, and the page was closed
+  title   ¿Quitar «Test Mac»?
+  text    Este teléfono todavía no lo ha quitado. Puedes volver a intentarlo.
+  heading Funciona junto con
+     -    mac-studio
+             encendido ahora
+     -    Test VM
+             se conecta cuando vuelva a encenderse
+     -    Este teléfono
+  below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  below   Funciona con tus otros equipos a partir de las 18:42.
+  note    Este teléfono no tiene código, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
+  button  Cerrar
+  button  Quitar
+
+removing wasn’t possible, and the page was closed
+  title   ¿Quitar «Test Mac»?
+  text    Esta tableta todavía no lo ha quitado. Puedes volver a intentarlo.
+  heading Funciona junto con
+     -    mac-studio
+             encendido ahora
+     -    Test VM
+             se conecta cuando vuelva a encenderse
+     -    Esta tableta
+  below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Esta tableta puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  below   Funciona con tus otros equipos a partir de las 18:42.
+  note    Esta tableta no tiene bloqueo de pantalla, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
+  button  Cerrar
+  button  Quitar
+
+removing wasn’t possible, and the page was closed
+  title   ¿Quitar «Test Mac»?
+  text    Este equipo todavía no lo ha quitado. Puedes volver a intentarlo.
+  heading Funciona junto con
+     -    mac-studio
+             encendido ahora
+     -    Test VM
+             se conecta cuando vuelva a encenderse
+     -    Este equipo
+  below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  below   Funciona con tus otros equipos a partir de las 18:42.
+  note    Este equipo no tiene contraseña, así que no puede verificar que eres tú. Configura antes una.
+  button  Cerrar
+  button  Quitar
+
+removing was stopped after a lost answer
+  title   ¿Quitar «Test Mac»?
+  text    Todavía no se sabe si se quitó. Puedes volver a intentarlo.
+  heading Funciona junto con
+     -    mac-studio
+             encendido ahora
+     -    Test VM
+             se conecta cuando vuelva a encenderse
+     -    Este teléfono
+  below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  below   Funciona con tus otros equipos a partir de las 18:42.
+  button  Cerrar
+  button  Quitar
+
+the ten minutes are over, and nobody answers
+  title   Se añadió «Test Mac»
+  text    Ahora pulsa «Continuar» en «Test Mac».
+  heading Funciona junto con
+     -    mac-studio
+             encendido ahora
+     -    Test VM
+             se conecta cuando vuelva a encenderse
+     -    Este teléfono
+  below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
+  below   Ya casi está. Este teléfono todavía tiene que conectar con CortexKit.
+  button  Listo
+  button  Quitar
+
+the ten minutes of the first computer are over, and nobody answers
+  title   Se añadió «Test Mac»
+  text    Ahora pulsa «Continuar» en «Test Mac».
+  below   Ya casi está. Este teléfono todavía tiene que conectar con CortexKit.
+  button  Listo
+  button  Quitar
+
 NoMatch
   title   Añadir un equipo
   text    Ese código no coincide. Usa el que muestra ahora el equipo nuevo.
@@ -745,6 +857,12 @@ NoCode
 OtherUse
   title   Añadir un equipo
   text    Ese código es para otra cosa. Usa el que muestra el equipo nuevo.
+  button  Escanear otra vez
+  button  Cerrar
+
+ThisComputer
+  title   Añadir un equipo
+  text    Ese código es de este mismo equipo. Usa el que muestra el equipo nuevo.
   button  Escanear otra vez
   button  Cerrar
 
@@ -962,6 +1080,131 @@ not reached, on a computer
   button  Escribir otra vez
   button  Cerrar
 
+a final refusal: NoRequest
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Ese código ya no sirve. El equipo nuevo muestra otro.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: Full
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Tu cuenta tiene todos los equipos que puede tener. Quita uno primero.
+  text    Empieza de nuevo con otro código.
+  button  Abrir la lista de equipos
+  button  Cerrar
+
+a final refusal: Deleting
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Tu cuenta se está eliminando. Detén primero la eliminación.
+  text    Empieza de nuevo con otro código.
+  button  Cerrar
+
+a final refusal: NoKey
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Este equipo todavía no puede aprobar nada en tu cuenta.
+  text    Empieza de nuevo con otro código.
+  button  Cerrar
+
+a final refusal: TooOften { until: Some(1798738920000) }
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Demasiados intentos en poco tiempo.
+  text    Empieza de nuevo con otro código.
+  button  Cerrar
+
+a final refusal: Busy
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    CortexKit no puede añadir un equipo en este momento.
+  text    Empieza de nuevo con otro código.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: NetworkDiffers
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    No está en la red de este equipo.
+  text    Empieza de nuevo con otro código.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: Elsewhere
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    «Test Mac» pertenece a otra cuenta. Quítalo primero de allí.
+  text    Empieza de nuevo con otro código.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: Here
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    «Test Mac» ya está en tu cuenta.
+  button  Abrir la lista de equipos
+  button  Cerrar
+
+a final refusal: KeyRetired
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    «Test Mac» no se puede añadir así. Empieza allí de nuevo.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: ThreeFar { until: Some(1798738920000) }
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Has añadido tres equipos de otras redes en las últimas 24 horas.
+  text    Empieza de nuevo con otro código.
+  button  Cerrar
+
+a final refusal: ChallengeOver
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Tardó demasiado. El equipo nuevo muestra otro código.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: SignedOut
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Primero inicia sesión.
+  text    Empieza de nuevo con otro código.
+  button  Iniciar sesión
+  button  Cerrar
+
+a final refusal: SwitchedOff
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Todavía no se pueden añadir equipos a tu cuenta de esta forma.
+  text    Empieza de nuevo con otro código.
+  button  Cerrar
+
+a final refusal: Mistake
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    CortexKit lo rechazó. Empieza de nuevo con otro código.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: ThisComputer
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    Ese código es de este mismo equipo. Usa el que muestra el equipo nuevo.
+  text    Empieza de nuevo con otro código.
+  button  Escribir otra vez
+  button  Cerrar
+
+a final refusal: Unknown
+  title   Añadir un equipo
+  text    «Test Mac» no se añadió.
+  text    CortexKit lo rechazó. Empieza de nuevo con otro código.
+  button  Escribir otra vez
+  button  Cerrar
+
 Icon: [Añadir] [Pulsar otra vez para añadirlo] [Conectar] [Pulsar otra vez para conectarlo]
 Fingerprint: [Añadir con tu huella] [Pulsar otra vez: añadir con tu huella] [Conectar con tu huella] [Pulsar otra vez: conectar con tu huella]
 Face: [Añadir con tu rostro] [Pulsar otra vez: añadir con tu rostro] [Conectar con tu rostro] [Pulsar otra vez: conectar con tu rostro]
@@ -982,6 +1225,32 @@ the card on another device
 the card, nobody knows where
   title   Se añadió un equipo
   text    «Test Mac» está en tu cuenta.
+  button  No fui yo: quitarlo
+  button  Listo
+
+the card, nothing was sent
+  title   Se añadió un equipo
+  text    «Test Mac» está en tu cuenta.
+  text    Funciona con tus otros equipos a partir de las 18:42.
+  note    Este teléfono todavía no lo ha quitado. Puedes volver a intentarlo.
+  button  No fui yo: quitarlo
+  button  Listo
+
+the card, the answer got lost
+  title   Se añadió un equipo
+  text    «Test Mac» está en tu cuenta.
+  text    Funciona con tus otros equipos a partir de las 18:42.
+  text    Todavía no se sabe si se quitó. Puedes volver a intentarlo.
+  note    Este teléfono no puede conectar con CortexKit.
+  button  No fui yo: quitarlo
+  button  Listo
+
+the card, a day later
+  title   Se añadió un equipo
+  text    «Test Mac» está en tu cuenta.
+  text    Funciona con tus otros equipos a partir de las 18:42.
+  text    No se sabe si se quitó «Test Mac». Mira la lista de tus equipos.
+  note    Este teléfono no puede conectar con CortexKit.
   button  No fui yo: quitarlo
   button  Listo
 

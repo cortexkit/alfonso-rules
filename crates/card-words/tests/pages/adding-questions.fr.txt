@@ -1,0 +1,84 @@
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et un autre.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et 5 autres.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It replaces "Studio".
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il remplace l’ancienne entrée « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop. Il remplace l’ancienne entrée « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il remplace l’ancienne entrée « Studio ».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It replaces "Studio".
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il remplace l’ancienne entrée « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et un autre. Il remplace l’ancienne entrée « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il remplace l’ancienne entrée « Studio ».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It replaces "Studio".
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres. Il remplace l’ancienne entrée « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et 5 autres. Il remplace l’ancienne entrée « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres. Il remplace l’ancienne entrée « Studio ».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et un autre. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et 5 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres. Il n’est pas sur votre réseau et doit donc attendre dix minutes.
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et un autre. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces "Studio".
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et 5 autres. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec Workshop et 5 autres. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+    Ajouter « Ada's MacBook » ? Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et 5 autres. Il est hors de votre réseau : attente 10 min. Il remplace « Studio ».
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. Aucun appareil ne pourra en autoriser d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. Aucun appareil ne pourra en autoriser d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. Aucun appareil ne pourra en autoriser d’autre.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres.
+Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    Associer « Ada's MacBook » (clé ab12 cd34) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.
+    Associer « Ada's MacBook » (clé ab12 cd34) à Workshop ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.
+    Associer « Ada's MacBook » (clé ab12 cd34) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    Associer « Ada's MacBook » (clé ab12 cd34) à « Garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.
+    Associer « Ada's MacBook » (clé ab12 cd34) à « Garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.
+    Associer « Ada's MacBook » (clé ab12 cd34) à « Garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.
+Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    Associer « Ada's MacBook » (clé ab12 cd34) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Attic » s’en porte garant.
+    Associer « Ada's MacBook » (clé ab12 cd34) à Workshop ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Attic » s’en porte garant.
+    Associer « Ada's MacBook » (clé ab12 cd34) à l’un de vos ordinateurs ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Attic » s’en porte garant.
+Pair "Garden" with "Ada's MacBook" (key ab12 cd34)? "Attic" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    Associer « Ada's MacBook » (clé ab12 cd34) à « Garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Attic » s’en porte garant.
+    Associer « Ada's MacBook » (clé ab12 cd34) à « Garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Attic » s’en porte garant.
+    Associer « Ada's MacBook » (clé ab12 cd34) à « Garden » ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Attic » s’en porte garant.
+Show the code for adding this computer to an account?
+    Afficher le code qui permet d’ajouter cet ordinateur à un compte ?
+    Afficher le code qui permet d’ajouter Workshop à un compte ?
+    Afficher le code qui permet d’ajouter l’ordinateur qui demande votre accord à un compte ?

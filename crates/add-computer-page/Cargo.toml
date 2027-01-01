@@ -14,7 +14,6 @@ workspace = true
 # Only how the system checks the person.
 approval-words = { path = "../approval-words" }
 # For the look of a time.
-chat-words.workspace = true
 # Only the calendar. The moment and the time zone come from the app.
 chrono.workspace = true
 # For a sign that nobody can see in a name that somebody else wrote.

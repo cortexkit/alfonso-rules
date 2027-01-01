@@ -13,6 +13,20 @@ fn prose(text: &str) -> Prose {
     }
 }
 
+fn phrase(code: &str, counts: &[(&str, u64)]) -> cause_words::Phrase {
+    let mut phrase = cause_words::Phrase::new(code);
+    phrase.module = Some("basal".into());
+    phrase.values = (counts.iter())
+        .map(|(name, count)| {
+            (
+                (*name).to_owned(),
+                cause_words::Value::from_json(&(*count).into()),
+            )
+        })
+        .collect();
+    phrase
+}
+
 fn operation(name: &str, text: Option<&str>) -> AccessOperation {
     AccessOperation {
         service: "plexus".into(),
@@ -52,8 +66,32 @@ pub(crate) fn rights() -> Vec<More> {
         More::MoreSpendingPerRun,
         More::MoreSpending,
         More::ShorterSpendingWindow,
-        More::TemplateSettingsChanged,
-        More::TemplateChanged,
+        More::TemplateSettingsChanged(TemplateSays::default()),
+        More::TemplateChanged(TemplateSays::default()),
+        More::TemplateChanged(TemplateSays {
+            words: Vec::new(),
+            text: Some(prose("A Fonso can have up to 5 copies, before 2.")),
+        }),
+        More::TemplateChanged(TemplateSays {
+            words: vec![
+                phrase("template_copies_per_fonso", &[("after", 5), ("before", 2)]),
+                phrase("template_copies_no_total_limit", &[("before", 1)]),
+                phrase("template_due_date_shown", &[]),
+            ],
+            text: Some(prose(
+                "A Fonso can have up to 5 copies, before 2. And more.",
+            )),
+        }),
+        // One of them is newer than these words. So none is said, and the English has all of them.
+        More::TemplateChanged(TemplateSays {
+            words: vec![
+                phrase("template_copies_allowed", &[]),
+                phrase("template_of_a_later_version", &[]),
+            ],
+            text: Some(prose(
+                "Fonsos can now start copies of it themselves. Something new.",
+            )),
+        }),
     ];
     let text = Some("Weather: Post a forecast");
     for one in [
@@ -120,7 +158,7 @@ pub(crate) fn rights() -> Vec<More> {
         More::ReadFacts, More::FactsAbout(_), More::ReadFactsText, More::Claim { .. }, More::FolderAdded { .. }, More::FolderWider { .. },
         More::FolderWrite { .. }, More::SiteAdded { .. }, More::SiteMethod { .. }, More::KeyAdded, More::KeyWider, More::PrivateProvider { .. },
         More::SpendingLimitRemoved, More::MoreSpendingPerRun, More::MoreSpending, More::ShorterSpendingWindow, More::EventTrigger { .. },
-        More::TemplateSettingsChanged, More::TemplateChanged)
+        More::TemplateSettingsChanged(_), More::TemplateChanged(_))
 }
 
 pub(crate) fn a_computer(at: usize) -> Computer {

@@ -1121,9 +1121,11 @@ fn each_other_run_ending_reads_in_words() {
 /// day otherwise, in the computer's time zone.
 #[test]
 fn a_later_moment_names_its_day_only_when_it_isnt_today() {
-    use chrono::{Local, NaiveTime, TimeZone as _};
+    use chrono::{Local, NaiveDate, NaiveTime, TimeZone as _};
+    // A fixed day: tomorrow would have another year on the last one of a year.
+    let today = NaiveDate::from_ymd_opt(2026, 12, 4).unwrap();
     let at = |days: i64, hour: u32| {
-        let date = Local::now().date_naive() + chrono::Duration::days(days);
+        let date = today + chrono::Duration::days(days);
         let time = NaiveTime::from_hms_opt(hour, 0, 0).unwrap();
         Local
             .from_local_datetime(&date.and_time(time))

@@ -192,7 +192,14 @@ fn every_right_of_a_package_stands_on_the_page() {
             computer: &by_id,
         };
         let says = install::page(&page, &around);
-        assert_eq!(says.access[0].rights.len(), page.access[0].more.len());
+        let each = page.access[0].more.iter().map(|one| match one {
+            // A template says each change of its own, if all of them can be said.
+            More::TemplateChanged(its) if install::rights(one, &around).len() > 1 => {
+                its.words.len()
+            }
+            _ => 1,
+        });
+        assert_eq!(says.access[0].rights.len(), each.sum::<usize>());
     }
     assert!(rights_seen > 1_000, "{rights_seen}");
 }
@@ -209,8 +216,11 @@ fn two_different_rights_never_give_the_same_words() {
         let says: Vec<_> = rights
             .iter()
             .map(|one| {
-                let says = install::right(one, &around);
-                (text(&says.words), says.exact)
+                let says = install::rights(one, &around);
+                let says = says
+                    .iter()
+                    .map(|says| (text(&says.words), says.exact.clone()));
+                says.collect::<Vec<_>>()
             })
             .collect();
         for (at, one) in says.iter().enumerate() {
@@ -237,8 +247,9 @@ fn an_operation_always_has_its_exact_name() {
         | More::OperationSpends(its)
         | More::DelegateAdded(its) = &right
         {
-            let says = install::right(&right, &around);
-            assert_eq!(says.exact, [format!("{}.{}", its.service, its.name)]);
+            let says = install::rights(&right, &around);
+            assert_eq!(says.len(), 1);
+            assert_eq!(says[0].exact, [format!("{}.{}", its.service, its.name)]);
         }
     }
 }

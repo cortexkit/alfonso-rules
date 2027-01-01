@@ -103,6 +103,11 @@ recovery_key_differs_from_fleet = { $computer ->
        *[other] La clave de recuperación de { $computer } es distinta de la de tus otros equipos.
     }
     .help = Usa la misma clave de recuperación en todos ellos. Es posible que tus copias de seguridad en la nube aún necesiten la que reemplaces.
+recovery_key_earlier = Las sesiones y claves de esta copia de seguridad solo se abren con una clave de recuperación anterior.
+    .help = { $needs_key_id ->
+        [missing] Introduce también las palabras de recuperación de una clave de recuperación anterior. Una clave equivocada no cambia nada, y puedes introducir otra.
+       *[other] Introduce también las palabras de recuperación de una clave de recuperación anterior. Si anotaste los ID de tus claves, busca { $needs_key_id }. Una clave equivocada no cambia nada, y puedes introducir otra.
+    }
 recovery_key_elsewhere = Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
     .help = { $computer ->
         [here] Usa aquí la misma clave de recuperación.
@@ -119,6 +124,28 @@ recovery_key_unreadable = La bóveda no puede leer la clave de recuperación que
     .help = Comprueba la clave de recuperación antes de confiar en ella.
 recovery_key_wrong = Esta clave de recuperación no abre la copia de seguridad.
     .help = Introduce la que tenías cuando se hizo esta copia de seguridad. Es posible que sea más antigua que la que usas ahora.
+recovery_lock_mismatch = { $computer ->
+        [here] El registro de tu copia de seguridad en la nube no coincide con la clave de recuperación que indica. Por eso, este equipo no puede usar esa clave. Nada cambia en este equipo.
+        [unnamed] El registro de tu copia de seguridad en la nube no coincide con la clave de recuperación que indica. Por eso, ese equipo no puede usar esa clave. Nada cambia en ese equipo.
+       *[other] El registro de tu copia de seguridad en la nube no coincide con la clave de recuperación que indica. Por eso, { $computer } no puede usar esa clave. Nada cambia en ese equipo.
+    }
+    .help = Si el problema persiste, comprueba si hay algún equipo que no reconozcas en tu copia de seguridad.
+recovery_lock_needs_person = { $computer ->
+        [here] La clave de recuperación de tu cuenta aún no abre las sesiones y claves de este equipo en la copia de seguridad en la nube.
+        [unnamed] La clave de recuperación de tu cuenta aún no abre las sesiones y claves de ese equipo en la copia de seguridad en la nube.
+       *[other] La clave de recuperación de tu cuenta aún no abre las sesiones y claves de { $computer } en la copia de seguridad en la nube.
+    }
+    .help = Si esta clave de recuperación es tuya, pide a la bóveda que la acepte y confirma que eres tú. Para eso no necesitas tus palabras de recuperación.
+recovery_lock_wrong_entry = { $own_words ->
+        [open] El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos. { $computer ->
+                [here] Tus 24 palabras siguen abriendo la copia de seguridad de este equipo.
+                [unnamed] Tus 24 palabras siguen abriendo la copia de seguridad de ese equipo.
+               *[other] Tus 24 palabras siguen abriendo la copia de seguridad de { $computer }.
+            }
+        [missing] El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos.
+       *[other] El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos.
+    }
+    .help = Revisa los equipos de tu copia de seguridad y quita los que no conozcas.
 recovery_write_failed = La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
     .help = Comprueba el espacio en el disco y los permisos de la carpeta. Después, reinicia «{ -credential-vault }».
 renewal_delayed = La renovación de una sesión está tardando demasiado.
@@ -132,6 +159,11 @@ restore_chat_key_conflict = { $count ->
        *[other] Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar { $count } de sus claves desde la copia de seguridad.
     }
     .help = Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+restore_earlier_recovery_key = Las sesiones y claves de esta copia de seguridad no se restauraron, porque solo se abren con una clave de recuperación anterior.
+    .help = { $needs_key_id ->
+        [missing] Vuelve a restaurar esta copia de seguridad e introduce también las palabras de recuperación de una clave de recuperación anterior.
+       *[other] Vuelve a restaurar esta copia de seguridad e introduce también las palabras de recuperación de una clave de recuperación anterior. Si anotaste los ID de tus claves, busca { $needs_key_id }.
+    }
 restore_not_accepted = { $count ->
         [one] La bóveda no pudo recuperar un elemento guardado de la copia de seguridad.
         [many] La bóveda no pudo recuperar { $count } de elementos guardados de la copia de seguridad.

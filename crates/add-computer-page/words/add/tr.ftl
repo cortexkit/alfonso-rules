@@ -7,6 +7,7 @@ title_added = “{ $name }” eklendi
 title_can_connect = “{ $name }” artık bağlanabilir
 title_removing = “{ $name }” kaldırılıyor…
 title_removed = “{ $name }” kaldırıldı
+title_remove = “{ $name }” kaldırılsın mı?
 
 point_camera = Kamerayı yeni bilgisayardaki koda doğrultun.
 camera_forbidden = Alfonso’nun kamerayı kullanma izni yok. Ayarlar’dan izin verin ya da kodu yazın.
@@ -65,6 +66,7 @@ no_match = Kod uymadı. Yeni bilgisayarın şimdi gösterdiği kodu kullanın.
 code_over = Bu kod artık geçerli değil. Yeni bilgisayar yeni bir kod gösteriyor.
 no_code = Bu, bilgisayar eklemek için bir kod değil. Yeni bilgisayarın gösterdiği kodu kullanın.
 other_use = Bu kod başka bir şey için. Yeni bilgisayarın gösterdiği kodu kullanın.
+this_computer = Girdiğiniz kod bu bilgisayara ait. Yeni bilgisayarın gösterdiği kodu kullanın.
 no_answer = Yeni bilgisayar yanıt vermedi. Şimdi gösterdiği kodu kullanın.
 too_many_wrong = Çok fazla kod uymadı.
 too_often = Kısa sürede çok fazla deneme yapıldı.
@@ -95,12 +97,16 @@ no_screen_lock = { $secured ->
    *[password] { WORDS($device, -add-on-this-device-first) } parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce bir parola belirleyin.
 }
 too_long = Çok uzun sürdü. Yeni bilgisayar yeni bir kod gösteriyor.
+not_added = “{ $name }” eklenmedi.
+use_new_code = Yeni bir kodla yeniden başlayın.
 not_confirmed = “{ $name }” eklenmedi. Yeni bilgisayardan zamanında teyit gelmedi.
 not_confirmed_connect = “{ $name }” bağlanmadı. Yeni bilgisayardan zamanında teyit gelmedi.
 added_unknown = “{ $name }” bilgisayarının eklenip eklenmediği bilinmiyor. Bilgisayarlarınızın listesine bakın.
 connected_unknown = “{ $name }” bilgisayarının bağlanıp bağlanamayacağı bilinmiyor. Bilgisayarlarınızın listesine bakın.
 removed_unknown = “{ $name }” bilgisayarının kaldırılıp kaldırılmadığı bilinmiyor. Bilgisayarlarınızın listesine bakın.
 joined = “{ $name }” artık hesabınızda. Onu bilgisayarlarınızın listesinden kaldırın.
+not_removed_yet = { WORDS($device, -add-this-device-first) } yeni bilgisayarı henüz kaldırmadı. Yeniden deneyebilirsiniz.
+maybe_removed = Kaldırılıp kaldırılmadığı henüz bilinmiyor. Yeniden deneyebilirsiniz.
 
 button_type_instead = Bunun yerine kodu yaz
 button_type = Kodu yaz
@@ -129,7 +135,7 @@ button_connect_again = { $check_by ->
     [then_verify] Yeniden bas: kimlik doğrulamasıyla bağla
    *[other] Yeniden bas: { WORDS($check_by, -check-method) } bağla
 }
-button_dont_add = Ekleme
+button_dont_add = Reddet
 button_not_now = Şimdi değil
 button_close = Kapat
 button_done = Bitti

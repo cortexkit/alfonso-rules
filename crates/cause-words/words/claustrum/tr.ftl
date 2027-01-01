@@ -103,6 +103,11 @@ recovery_key_differs_from_fleet = { $computer ->
        *[other] { $computer } bilgisayarındaki kurtarma anahtarı, diğer bilgisayarlarınızdakinden farklı.
     }
     .help = Hepsinde aynı kurtarma anahtarını kullanın. Buluttaki yedekleriniz için değiştirdiğiniz anahtara hâlâ ihtiyaç olabilir.
+recovery_key_earlier = Bu yedekteki oturumlar ve anahtarlar yalnızca daha önceki bir kurtarma anahtarınızla açılabilir.
+    .help = { $needs_key_id ->
+        [missing] Daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin. Yanlış bir anahtar hiçbir şeyi değiştirmez ve başka bir anahtar girebilirsiniz.
+       *[other] Daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin. Anahtar kimliklerini not ettiyseniz { $needs_key_id } kimliğini arayın. Yanlış bir anahtar hiçbir şeyi değiştirmez ve başka bir anahtar girebilirsiniz.
+    }
 recovery_key_elsewhere = Başka bir bilgisayarda, bu kasanın henüz kullanmadığı bir kurtarma anahtarı var.
     .help = { $computer ->
         [here] Aynı kurtarma anahtarını burada da kullanın.
@@ -119,6 +124,28 @@ recovery_key_unreadable = Kasa, kayıtlı kurtarma anahtarını okuyamıyor.
     .help = Kurtarma anahtarına güvenmeden önce onu kontrol edin.
 recovery_key_wrong = Bu kurtarma anahtarı yedeği açmıyor.
     .help = Bu yedek alındığında kullandığınız anahtarı girin. Şimdi kullandığınızdan daha eski olabilir.
+recovery_lock_mismatch = { $computer ->
+        [here] Bulut yedeğinizdeki kayıt, belirttiği kurtarma anahtarıyla eşleşmiyor. Bu yüzden bu bilgisayar o anahtarı kullanamıyor. Bu bilgisayarda hiçbir şey değişmiyor.
+        [unnamed] Bulut yedeğinizdeki kayıt, belirttiği kurtarma anahtarıyla eşleşmiyor. Bu yüzden o bilgisayar o anahtarı kullanamıyor. O bilgisayarda hiçbir şey değişmiyor.
+       *[other] Bulut yedeğinizdeki kayıt, belirttiği kurtarma anahtarıyla eşleşmiyor. Bu yüzden { $computer } bilgisayarı o anahtarı kullanamıyor. O bilgisayarda hiçbir şey değişmiyor.
+    }
+    .help = Bu durum devam ederse yedeğinizde tanımadığınız bir bilgisayar olup olmadığına bakın.
+recovery_lock_needs_person = { $computer ->
+        [here] Bu bilgisayarın bulut yedeğindeki oturumlar ve anahtarlar, hesabınızın kurtarma anahtarıyla henüz açılamıyor.
+        [unnamed] O bilgisayarın bulut yedeğindeki oturumlar ve anahtarlar, hesabınızın kurtarma anahtarıyla henüz açılamıyor.
+       *[other] Bulut yedeğinde { $computer } bilgisayarına ait oturumlar ve anahtarlar, hesabınızın kurtarma anahtarıyla henüz açılamıyor.
+    }
+    .help = Bu kurtarma anahtarı size aitse kasadan anahtarı kabul etmesini isteyin ve kimliğinizi doğrulayın. Bunun için kurtarma kelimeleriniz gerekmez.
+recovery_lock_wrong_entry = { $own_words ->
+        [open] Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir. { $computer ->
+                [here] 24 kelimenizle bu bilgisayarın yedeğini hâlâ açabilirsiniz.
+                [unnamed] 24 kelimenizle o bilgisayarın yedeğini hâlâ açabilirsiniz.
+               *[other] 24 kelimenizle { $computer } bilgisayarının yedeğini hâlâ açabilirsiniz.
+            }
+        [missing] Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir.
+       *[other] Bulut yedeğindeki kurtarma anahtarı kaydı size ait değil. Biri bilgisayarlarınızdan birinin denetimini ele geçirmiş olabilir.
+    }
+    .help = Yedeğinizdeki bilgisayarlara bakın ve tanımadıklarınızı kaldırın.
 recovery_write_failed = Kasa, kurtarma verilerini kontrol etmeyi veya kaydetmeyi tamamlayamadı.
     .help = Diskteki boş yeri ve klasör izinlerini kontrol edin, ardından { -credential-vault } bölümünü yeniden başlatın.
 renewal_delayed = Bir oturumun yenilenmesi çok uzun sürüyor.
@@ -132,6 +159,11 @@ restore_chat_key_conflict = { $count ->
        *[other] Bazı eski sohbetler açılmayabilir, çünkü anahtarlarından { $count } tanesi yedekten alınamadı.
     }
     .help = Yedeği saklayın. Eksik olanlar başka hiçbir yerde olmayabilir.
+restore_earlier_recovery_key = Bu yedekteki oturumlar ve anahtarlar geri yüklenmedi. Bunlar yalnızca daha önceki bir kurtarma anahtarınızla açılabilir.
+    .help = { $needs_key_id ->
+        [missing] Bu yedeği bir kez daha geri yükleyin ve daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin.
+       *[other] Bu yedeği bir kez daha geri yükleyin ve daha önceki bir kurtarma anahtarınızın kurtarma kelimelerini de girin. Anahtar kimliklerini not ettiyseniz { $needs_key_id } kimliğini arayın.
+    }
 restore_not_accepted = { $count ->
         [one] Kasa, yedekteki kayıtlı bir öğeyi alamadı.
        *[other] Kasa, yedekteki { $count } kayıtlı öğeyi alamadı.

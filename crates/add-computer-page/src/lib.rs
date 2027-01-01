@@ -17,6 +17,7 @@
 //!     on_now: true,
 //!     same_machine: false,
 //!     takes_yes: true,
+//!     asks_there: false,
 //! }]));
 //!
 //! // “Continue” works from twelve digits on, and then the crate says what to do.
@@ -50,6 +51,10 @@
 //! - **The other network is the default.** A missing, unclear or late answer never makes it the same one.
 //! - **Nothing is said that isn't known.** “Added” needs the service's word. As long as an approval may have arrived, no page says that the
 //!   computer wasn't added.
+//! - **After “Remove” only three things end it:** the service's word, the person themselves while they look at the page, or the end of the
+//!   day. A closed page, a missing network, a restart or a check that couldn't be shown never do.
+//! - **Nothing is taken in on a guess.** When the time is over until which the others don't let it in, the service is asked once more, because
+//!   another device may have taken it back.
 //! - **A receipt has a minute.** Without one nothing is approved, and after a restart nothing any more.
 //! - **No code comes out again.** It goes into one order for the exchange. It's in no page, no error and no `Debug`, and its memory is wiped.
 //! - **Nothing jumps.** From the question to “Done” the rows and the two buttons keep their places. See [`Page`].
@@ -62,6 +67,10 @@
 //! # The card on the other devices
 //!
 //! [`Added`] is what the person's other devices show about a new computer, with its button “That wasn't me: remove it”.
+//!
+//! # After it was taken in
+//!
+//! Any device can still take it back until it has joined the account. [`afterwards()`] says what follows from each reading of the list.
 
 #![forbid(unsafe_code)]
 // A panic in this crate would end the whole app on a phone.
@@ -80,6 +89,8 @@
 
 mod added;
 mod adding;
+mod afterwards;
+mod again;
 mod code;
 mod given;
 mod kept;
@@ -90,12 +101,13 @@ pub mod words;
 
 pub use added::{Added, News};
 pub use adding::Adding;
+pub use afterwards::{Afterwards, afterwards};
 pub use approval_words::CheckBy;
 pub use code::{Code, Find, Secret, Typed, typed};
 pub use given::{
-    Approved, Checked, Computer, Device, Event, Exchanged, Found, Link, Member, Network, NotTaken,
-    On, Place, Prepared, Receipt, Refusal, Sent, Standing, Steady, System, TakenBack, TheirName,
-    TooOld,
+    Approved, Asked, Checked, Computer, Device, Event, Exchanged, Found, Link, Member, Network,
+    NotTaken, On, Place, Prepared, Receipt, Refusal, Sent, Standing, Steady, System, TakenBack,
+    TheirName, TooOld,
 };
 pub use kept::{Kept, Phase};
 pub use orders::{Decision, Do};

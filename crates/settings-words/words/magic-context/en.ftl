@@ -20,7 +20,7 @@ caveman_text_compression--min_chars = Shortest text that is shortened (character
 caveman_text_compression--min_chars---older = Minimum text length
 
 # How often Fonsos and workers are told the time: “off”, or a whole number of minutes or hours such as “30m” or “1h”.
-clock_note = Tell Fonsos and workers the time every
+clock_note = How often Fonsos and workers are told the time
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 clock_note---older = Clock note interval
@@ -89,25 +89,25 @@ dreamer--project_settings--any--maintenance---choice-off = Off
 dreamer--tasks = Maintenance task schedules
 
 # A task at night: rate how important each new memory is and mark safety rules, so that the most important ones stay when there isn’t room for all. A “memory” is one thing that a Fonso remembers.
-dreamer--tasks--classify-memories = Rate memories
+dreamer--tasks--classify-memories = Rate how important memories are
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 dreamer--tasks--classify-memories---older = Memory classification
 
 # When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
-dreamer--tasks--classify-memories--schedule = Rate memories: schedule
+dreamer--tasks--classify-memories--schedule = Rate how important memories are: schedule
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 dreamer--tasks--classify-memories--schedule---older = Memory classification schedule
 
 # A task at night: write the short notes that the picture for models shows. See “Picture of memories”.
-dreamer--tasks--compress-cues = Write short notes for the picture of memories
+dreamer--tasks--compress-cues = Write notes for the picture of memories
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 dreamer--tasks--compress-cues---older = Memory cue compression
 
 # When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
-dreamer--tasks--compress-cues--schedule = Write short notes for the picture of memories: schedule
+dreamer--tasks--compress-cues--schedule = Write notes for the picture of memories: schedule
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 dreamer--tasks--compress-cues--schedule---older = Memory cue compression schedule
@@ -176,13 +176,13 @@ dreamer--tasks--lift-workspace--schedule = Share memories with the workspace: sc
 dreamer--tasks--lift-workspace--schedule---older = Workspace memory promotion schedule
 
 # A task at night: suggest changes to the project’s ARCHITECTURE.md and STRUCTURE.md when the code has moved on.
-dreamer--tasks--maintain-docs = Suggest changes to documents
+dreamer--tasks--maintain-docs = Suggest changes to project documents
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 dreamer--tasks--maintain-docs---older = Documentation maintenance
 
 # When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
-dreamer--tasks--maintain-docs--schedule = Suggest changes to documents: schedule
+dreamer--tasks--maintain-docs--schedule = Suggest changes to project documents: schedule
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 dreamer--tasks--maintain-docs--schedule---older = Documentation maintenance schedule
@@ -230,10 +230,10 @@ dreamer--tasks--review-user-memories--schedule = Review what is known about you:
 dreamer--tasks--review-user-memories--schedule---older = User memory review schedule
 
 # A task at night: read the code behind memories that are new or whose files changed, and correct or archive those that are no longer true.
-dreamer--tasks--verify = Check memories against the project
+dreamer--tasks--verify = Check new and changed memories
 
 # When this task runs: a five-field cron expression in the computer’s time zone. Empty switches the task off.
-dreamer--tasks--verify--schedule = Check memories against the project: schedule
+dreamer--tasks--verify--schedule = Check new and changed memories: schedule
 
 # The full check at night: every memory is compared with the project, not only those that are new or whose files changed.
 dreamer--tasks--verify-broad = Check all memories against the project
@@ -287,18 +287,18 @@ embedding--model = Embedding model
 embedding--module = Embedding module
 
 # Who makes search by meaning possible: the Local AI Engine, a service on the internet, or nobody (search by words only).
-embedding--provider = Search by meaning uses
+embedding--provider = Service for search by meaning
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 embedding--provider---older = Embedding provider
 
-# A choice of “Search by meaning uses”. Runs on this computer.
+# A choice of “Service for search by meaning”. Runs on this computer.
 embedding--provider---choice-synapse = { -local-ai-engine }
 
-# A choice of “Search by meaning uses”. A remote endpoint with the OpenAI embeddings API.
+# A choice of “Service for search by meaning”. A remote endpoint with the OpenAI embeddings API.
 embedding--provider---choice-openai-compatible = OpenAI-compatible service
 
-# A choice of “Search by meaning uses”. Search by words only.
+# A choice of “Service for search by meaning”. Search by words only.
 embedding--provider---choice-off = Off
 
 # What the endpoint is told a search is, for services that ask for it. Empty tells it nothing.
@@ -341,7 +341,7 @@ execute_threshold_tokens--any = Reduce context for these models at (tokens)
 execute_threshold_tokens--any---older = Model execute threshold in tokens
 
 # How much of the context the summaries of the older part of the chat may take. The value is a number from 0.05 to 0.5, so 0.1 is a tenth.
-history_budget_percentage = Share for summaries of older history
+history_budget_percentage = Share of the context for summaries of older history
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 history_budget_percentage---older = History budget
@@ -359,7 +359,7 @@ keep_reasoning_tokens--any = Reasoning that stays for these models (tokens)
 keep_reasoning_tokens--any---older = Reasoning tokens kept per model
 
 # The side chats in which summaries were written stay, so that the person can look at them. Otherwise they’re deleted when they’re no longer needed.
-keep_subagents = Keep the chats that write summaries
+keep_subagents = Keep the chats in which summaries are written
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 keep_subagents---older = Keep summary sessions
@@ -986,7 +986,7 @@ memory--git_commit_indexing--enabled = Make commits searchable
 memory--git_commit_indexing--enabled---older = Enable commit indexing
 
 # At most this many commits of a project are kept for the search, 100 to 20,000. When there are more, the oldest ones go.
-memory--git_commit_indexing--max_commits = Searchable commits per project
+memory--git_commit_indexing--max_commits = Most searchable commits per project
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 memory--git_commit_indexing--max_commits---older = Maximum indexed commits
@@ -998,7 +998,7 @@ memory--git_commit_indexing--since_days = How far back commits are searchable (d
 memory--git_commit_indexing--since_days---older = Commit indexing lookback
 
 # How much room memories get at the start of a chat, 500 to 1,000,000 tokens. What is known about the person gets 4,000 more.
-memory--injection_budget_tokens = Memories in a chat (tokens)
+memory--injection_budget_tokens = Room for memories in a chat (tokens)
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 memory--injection_budget_tokens---older = Memory injection budget
@@ -1010,7 +1010,7 @@ mural = Picture of memories
 mural---older = Memory mural
 
 # Models that can read images get this picture. The person never sees it, so say who it’s for.
-mural--enabled = Show more memories as a picture
+mural--enabled = Show models more memories as a picture
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 mural--enabled---older = Enable memory mural
@@ -1133,7 +1133,7 @@ rerank--timeout_ms = Time limit for sorting (milliseconds)
 rerank--timeout_ms---older = Reranking timeout
 
 # How many of the best results of a search the hosted service gets at most, 1 to 20.
-rerank--top_n = Results that are sorted
+rerank--top_n = Most results that are sorted
 
 # The name before Context and Memory Manager 1.0.0-beta.1. Remove it when nobody has an older version any more.
 rerank--top_n---older = Reranking candidate count

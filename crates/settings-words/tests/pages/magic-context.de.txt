@@ -11,7 +11,7 @@ caveman_text_compression.min_chars
     older: Mindestlänge des Texts | Minimum text length
 
 clock_note
-    Wie oft Fonsos und Hilfsagenten die Uhrzeit erfahren | Tell Fonsos and workers the time every
+    Wie oft Fonsos und Hilfsagenten die Uhrzeit erfahren | How often Fonsos and workers are told the time
     older: Abstand der Zeithinweise | Clock note interval
 
 commit_cluster_trigger
@@ -60,19 +60,19 @@ dreamer.tasks
     Zeitpläne der Pflegeaufgaben | Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    Gedächtniseinträge nach Wichtigkeit bewerten | Rate memories
+    Gedächtniseinträge nach Wichtigkeit bewerten | Rate how important memories are
     older: Einordnen der Gedächtniseinträge | Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    Gedächtniseinträge nach Wichtigkeit bewerten: Zeitplan | Rate memories: schedule
+    Gedächtniseinträge nach Wichtigkeit bewerten: Zeitplan | Rate how important memories are: schedule
     older: Zeitplan: Einordnen des Gedächtnisses | Memory classification schedule
 
 dreamer.tasks.compress-cues
-    Kurznotizen für das Gedächtnisbild | Write short notes for the picture of memories
+    Notizen für das Gedächtnisbild | Write notes for the picture of memories
     older: Kürzen der Gedächtnishinweise | Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    Kurznotizen für das Gedächtnisbild: Zeitplan | Write short notes for the picture of memories: schedule
+    Notizen für das Gedächtnisbild: Zeitplan | Write notes for the picture of memories: schedule
     older: Zeitplan: Kürzen der Gedächtnishinweise | Memory cue compression schedule
 
 dreamer.tasks.curate
@@ -121,11 +121,11 @@ dreamer.tasks.lift-workspace.schedule
     older: Zeitplan: Übernahme ins Arbeitsbereich-Gedächtnis | Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    Änderungen an Projektdokumenten vorschlagen | Suggest changes to documents
+    Änderungen an Projektdokumenten vorschlagen | Suggest changes to project documents
     older: Pflege der Dokumentation | Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    Änderungen an Projektdokumenten vorschlagen: Zeitplan | Suggest changes to documents: schedule
+    Änderungen an Projektdokumenten vorschlagen: Zeitplan | Suggest changes to project documents: schedule
     older: Zeitplan: Pflege der Dokumentation | Documentation maintenance schedule
 
 dreamer.tasks.map-memories
@@ -159,10 +159,10 @@ dreamer.tasks.review-user-memories.schedule
     older: Zeitplan: Prüfung des Nutzergedächtnisses | User memory review schedule
 
 dreamer.tasks.verify
-    Gedächtniseinträge mit dem Projekt abgleichen | Check memories against the project
+    Neue und geänderte Gedächtniseinträge prüfen | Check new and changed memories
 
 dreamer.tasks.verify.schedule
-    Gedächtniseinträge mit dem Projekt abgleichen: Zeitplan | Check memories against the project: schedule
+    Neue und geänderte Gedächtniseinträge prüfen: Zeitplan | Check new and changed memories: schedule
 
 dreamer.tasks.verify-broad
     Alle Gedächtniseinträge mit dem Projekt abgleichen | Check all memories against the project
@@ -212,7 +212,7 @@ embedding.module
     Modul für Embeddings | Embedding module
 
 embedding.provider
-    Dienst für die Suche nach Bedeutung | Search by meaning uses
+    Dienst für die Suche nach Bedeutung | Service for search by meaning
     - Lokale KI-Engine | Local AI Engine
     - OpenAI-kompatibler Dienst | OpenAI-compatible service
     - Aus | Off
@@ -250,7 +250,7 @@ execute_threshold_tokens.*
     older: Schwelle zum Verkleinern beim Modell (Token) | Model execute threshold in tokens
 
 history_budget_percentage
-    Kontextanteil für Zusammenfassungen des älteren Verlaufs | Share for summaries of older history
+    Kontextanteil für Zusammenfassungen des älteren Verlaufs | Share of the context for summaries of older history
     older: Budget für den Verlauf | History budget
 
 keep_reasoning_tokens
@@ -262,7 +262,7 @@ keep_reasoning_tokens.*
     older: Behaltene Denk-Token je Modell | Reasoning tokens kept per model
 
 keep_subagents
-    Chats der Hilfsagenten für Zusammenfassungen behalten | Keep the chats that write summaries
+    Chats behalten, in denen Zusammenfassungen geschrieben werden | Keep the chats in which summaries are written
     older: Chats der Zusammenfassung behalten | Keep summary sessions
 
 language
@@ -493,7 +493,7 @@ memory.git_commit_indexing.enabled
     older: Indizierung von Commits einschalten | Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    Höchstzahl durchsuchbarer Commits je Projekt | Searchable commits per project
+    Höchstzahl durchsuchbarer Commits je Projekt | Most searchable commits per project
     older: Maximal indizierte Commits | Maximum indexed commits
 
 memory.git_commit_indexing.since_days
@@ -501,7 +501,7 @@ memory.git_commit_indexing.since_days
     older: Rückblick bei der Indizierung | Commit indexing lookback
 
 memory.injection_budget_tokens
-    Platz für Gedächtniseinträge im Chat (Token) | Memories in a chat (tokens)
+    Platz für Gedächtniseinträge im Chat (Token) | Room for memories in a chat (tokens)
     older: Budget für das Gedächtnis im Kontext | Memory injection budget
 
 mural
@@ -509,7 +509,7 @@ mural
     older: Gedächtnisbild | Memory mural
 
 mural.enabled
-    Modellen weitere Gedächtniseinträge als Bild zeigen | Show more memories as a picture
+    Modellen weitere Gedächtniseinträge als Bild zeigen | Show models more memories as a picture
     older: Gedächtnisbild verwenden | Enable memory mural
 
 project_docs
@@ -600,7 +600,7 @@ rerank.timeout_ms
     older: Zeitlimit für die Neusortierung | Reranking timeout
 
 rerank.top_n
-    Anzahl der Ergebnisse, die sortiert werden | Results that are sorted
+    Höchstzahl der zu sortierenden Ergebnisse | Most results that are sorted
     older: Anzahl der Kandidaten | Reranking candidate count
 
 rerank_backend

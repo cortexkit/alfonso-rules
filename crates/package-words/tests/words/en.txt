@@ -1414,6 +1414,13 @@ Installing · What an automation could do after an update
   Can spend the allowed amount again sooner.
   The template settings changed.
   The automation template changed.
+  The automation template changed.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  A Fonso can have up to 5 copies. The previous limit was 2.
+  There is no longer a total limit on copies. Before, up to 1 could run in all.
+  Board items that wait for it now show its time as their due date.
+  The automation template changed.
+    ‹Fonsos can now start copies of it themselves. Something new.›
   Can use a new operation: plexus.post_forecast
     ‹plexus.post_forecast›
   Can now change data with plexus.post_forecast

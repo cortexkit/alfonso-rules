@@ -18,6 +18,13 @@ the digits
   button  Weiter
   button  Abbrechen
 
+the digits, after the code of this computer itself
+  title   Computer hinzufügen
+  text    Das ist der Code dieses Computers. Verwende den Code, den der neue Computer anzeigt.
+  field   Digits
+  button  Weiter
+  button  Abbrechen
+
 looking
   title   Computer hinzufügen
   text    Der Computer wird gesucht…
@@ -61,6 +68,31 @@ the same network, on a computer
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Hinzufügen, dann bestätigen, dass du es bist
   button  Nicht hinzufügen
+
+one that asks somebody there first
+  title   „Test Mac“ zu deinen Computern hinzufügen?
+  text    Nur wenn er dir gehört und du ihn gerade einrichtest. Er ist im Netzwerk dieses Computers.
+  heading Er arbeitet zusammen mit
+     -    mac-studio
+             fragt dort erst nach
+     -    Test VM
+             sobald er wieder an ist
+     -    Dieser Computer
+  below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  check   Hinzufügen, dann bestätigen, dass du es bist
+  button  Nicht hinzufügen
+
+done, and one asks somebody there first
+  title   „Test Mac“ wurde hinzugefügt
+  text    Drücke jetzt „Weiter“ auf dem Computer „Test Mac“. Danach arbeitet er mit deinen Computern zusammen.
+  heading Er arbeitet zusammen mit
+     -    mac-studio
+             fragt dort erst nach
+     -    Test VM
+             verbindet sich, sobald er wieder an ist
+     -    Dieser Computer
+  below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  button  Fertig
 
 another network
   title   „Test Mac“ zu deinen Computern hinzufügen?
@@ -724,6 +756,86 @@ removed
   text    Auf deinen Computern ist nichts passiert.
   button  Schließen
 
+removing wasn’t possible, and the page was closed
+  title   „Test Mac“ entfernen?
+  text    Dieses Telefon hat ihn noch nicht entfernt. Du kannst es noch einmal versuchen.
+  heading Er arbeitet zusammen mit
+     -    mac-studio
+             jetzt an
+     -    Test VM
+             verbindet sich, sobald er wieder an ist
+     -    Dieses Telefon
+  below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
+  note    Dieses Telefon hat keinen Code und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen einen ein.
+  button  Schließen
+  button  Entfernen
+
+removing wasn’t possible, and the page was closed
+  title   „Test Mac“ entfernen?
+  text    Dieses Tablet hat ihn noch nicht entfernt. Du kannst es noch einmal versuchen.
+  heading Er arbeitet zusammen mit
+     -    mac-studio
+             jetzt an
+     -    Test VM
+             verbindet sich, sobald er wieder an ist
+     -    Dieses Tablet
+  below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Tablet kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
+  note    Dieses Tablet hat keine Bildschirmsperre und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen eine ein.
+  button  Schließen
+  button  Entfernen
+
+removing wasn’t possible, and the page was closed
+  title   „Test Mac“ entfernen?
+  text    Dieser Computer hat ihn noch nicht entfernt. Du kannst es noch einmal versuchen.
+  heading Er arbeitet zusammen mit
+     -    mac-studio
+             jetzt an
+     -    Test VM
+             verbindet sich, sobald er wieder an ist
+     -    Dieser Computer
+  below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
+  note    Dieser Computer hat kein Passwort und kann deshalb nicht prüfen, ob du es bist. Richte zuerst eins ein.
+  button  Schließen
+  button  Entfernen
+
+removing was stopped after a lost answer
+  title   „Test Mac“ entfernen?
+  text    Es ist noch nicht bekannt, ob er entfernt wurde. Du kannst es noch einmal versuchen.
+  heading Er arbeitet zusammen mit
+     -    mac-studio
+             jetzt an
+     -    Test VM
+             verbindet sich, sobald er wieder an ist
+     -    Dieses Telefon
+  below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
+  button  Schließen
+  button  Entfernen
+
+the ten minutes are over, and nobody answers
+  title   „Test Mac“ wurde hinzugefügt
+  text    Drücke jetzt „Weiter“ auf dem Computer „Test Mac“.
+  heading Er arbeitet zusammen mit
+     -    mac-studio
+             jetzt an
+     -    Test VM
+             verbindet sich, sobald er wieder an ist
+     -    Dieses Telefon
+  below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
+  below   Fast fertig. Dieses Telefon muss noch CortexKit erreichen.
+  button  Fertig
+  button  Entfernen
+
+the ten minutes of the first computer are over, and nobody answers
+  title   „Test Mac“ wurde hinzugefügt
+  text    Drücke jetzt „Weiter“ auf dem Computer „Test Mac“.
+  below   Fast fertig. Dieses Telefon muss noch CortexKit erreichen.
+  button  Fertig
+  button  Entfernen
+
 NoMatch
   title   Computer hinzufügen
   text    Der Code hat nicht gepasst. Verwende den, den der neue Computer jetzt anzeigt.
@@ -745,6 +857,12 @@ NoCode
 OtherUse
   title   Computer hinzufügen
   text    Dieser Code ist für etwas anderes. Verwende den, den der neue Computer anzeigt.
+  button  Noch einmal scannen
+  button  Schließen
+
+ThisComputer
+  title   Computer hinzufügen
+  text    Das ist der Code dieses Computers. Verwende den Code, den der neue Computer anzeigt.
   button  Noch einmal scannen
   button  Schließen
 
@@ -962,6 +1080,131 @@ not reached, on a computer
   button  Noch einmal eingeben
   button  Schließen
 
+a final refusal: NoRequest
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Dieser Code gilt nicht mehr. Der neue Computer zeigt einen neuen an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: Full
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Dein Konto hat so viele Computer, wie es haben kann. Entferne erst einen.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Liste der Computer öffnen
+  button  Schließen
+
+a final refusal: Deleting
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Dein Konto wird gerade gelöscht. Stoppe zuerst die Löschung.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Schließen
+
+a final refusal: NoKey
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Dieser Computer kann für dein Konto noch nichts genehmigen.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Schließen
+
+a final refusal: TooOften { until: Some(1798738920000) }
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Das waren zu viele Versuche in kurzer Zeit.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Schließen
+
+a final refusal: Busy
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    CortexKit kann gerade keinen Computer hinzufügen.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: NetworkDiffers
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Er ist nicht im Netzwerk dieses Computers.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: Elsewhere
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    „Test Mac“ gehört zu einem anderen Konto. Entferne ihn zuerst dort.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: Here
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    „Test Mac“ ist schon in deinem Konto.
+  button  Liste der Computer öffnen
+  button  Schließen
+
+a final refusal: KeyRetired
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    „Test Mac“ kann so nicht hinzugefügt werden. Fang dort noch einmal an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: ThreeFar { until: Some(1798738920000) }
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Du hast in den letzten 24 Stunden drei Computer aus anderen Netzwerken hinzugefügt.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Schließen
+
+a final refusal: ChallengeOver
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Es hat zu lange gedauert. Der neue Computer zeigt einen neuen Code an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: SignedOut
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Melde dich zuerst an.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Anmelden
+  button  Schließen
+
+a final refusal: SwitchedOff
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Computer können deinem Konto noch nicht auf diese Weise hinzugefügt werden.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Schließen
+
+a final refusal: Mistake
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    CortexKit hat das abgelehnt. Fang mit einem neuen Code noch einmal an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: ThisComputer
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    Das ist der Code dieses Computers. Verwende den Code, den der neue Computer anzeigt.
+  text    Fang mit einem neuen Code noch einmal an.
+  button  Noch einmal eingeben
+  button  Schließen
+
+a final refusal: Unknown
+  title   Computer hinzufügen
+  text    „Test Mac“ wurde nicht hinzugefügt.
+  text    CortexKit hat das abgelehnt. Fang mit einem neuen Code noch einmal an.
+  button  Noch einmal eingeben
+  button  Schließen
+
 Icon: [Hinzufügen] [Zum Hinzufügen noch einmal drücken] [Verbinden] [Zum Verbinden noch einmal drücken]
 Fingerprint: [Mit deinem Fingerabdruck hinzufügen] [Noch einmal drücken: mit deinem Fingerabdruck hinzufügen] [Mit deinem Fingerabdruck verbinden] [Noch einmal drücken: mit deinem Fingerabdruck verbinden]
 Face: [Mit deinem Gesicht hinzufügen] [Noch einmal drücken: mit deinem Gesicht hinzufügen] [Mit deinem Gesicht verbinden] [Noch einmal drücken: mit deinem Gesicht verbinden]
@@ -982,6 +1225,32 @@ the card on another device
 the card, nobody knows where
   title   Ein Computer wurde hinzugefügt
   text    „Test Mac“ ist in deinem Konto.
+  button  Das war ich nicht: entfernen
+  button  Fertig
+
+the card, nothing was sent
+  title   Ein Computer wurde hinzugefügt
+  text    „Test Mac“ ist in deinem Konto.
+  text    Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
+  note    Dieses Telefon hat ihn noch nicht entfernt. Du kannst es noch einmal versuchen.
+  button  Das war ich nicht: entfernen
+  button  Fertig
+
+the card, the answer got lost
+  title   Ein Computer wurde hinzugefügt
+  text    „Test Mac“ ist in deinem Konto.
+  text    Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
+  text    Es ist noch nicht bekannt, ob er entfernt wurde. Du kannst es noch einmal versuchen.
+  note    Dieses Telefon erreicht CortexKit nicht.
+  button  Das war ich nicht: entfernen
+  button  Fertig
+
+the card, a day later
+  title   Ein Computer wurde hinzugefügt
+  text    „Test Mac“ ist in deinem Konto.
+  text    Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
+  text    Es ist nicht bekannt, ob „Test Mac“ entfernt wurde. Sieh in der Liste deiner Computer nach.
+  note    Dieses Telefon erreicht CortexKit nicht.
   button  Das war ich nicht: entfernen
   button  Fertig
 

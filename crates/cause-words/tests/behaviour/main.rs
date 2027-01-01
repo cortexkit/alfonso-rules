@@ -1,12 +1,14 @@
 //! What the crate promises, one file for each part.
 
 mod account_move;
+mod added_computer;
 mod details;
 mod goes_on;
 mod history;
 mod hostile;
 mod pages;
 mod questions;
+mod recovery_key;
 mod recovery_transfer;
 mod refused;
 mod replaced_computer;

@@ -79,8 +79,8 @@ mod words {
 
 pub use place::{Pick, Space, Spot, Step};
 pub use rows::{
-    Abilities, Above, Head, Lead, List, Lists, Project, Row, Section, SectionKind, Workspace,
-    above, rows,
+    Abilities, Above, Head, LONGEST_NAME, Lead, List, Lists, Project, Row, Section, SectionKind,
+    Workspace, above, rows,
 };
 
 /// The words around the lists. Each takes the language.

@@ -18,6 +18,13 @@ the digits
   button  Continue
   button  Cancel
 
+the digits, after the code of this computer itself
+  title   Add a computer
+  text    That code belongs to this computer itself. Use the one that the new computer shows.
+  field   Digits
+  button  Continue
+  button  Cancel
+
 looking
   title   Add a computer
   text    Looking for the computer…
@@ -61,6 +68,31 @@ the same network, on a computer
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Add, then verify it’s you
   button  Don’t add
+
+one that asks somebody there first
+  title   Add “Test Mac” to your computers?
+  text    Only if it’s yours and you’re setting it up right now. It’s in this computer’s network.
+  heading It works together with
+     -    mac-studio
+             asks somebody there first
+     -    Test VM
+             when it’s on again
+     -    This computer
+  below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
+  check   Add, then verify it’s you
+  button  Don’t add
+
+done, and one asks somebody there first
+  title   “Test Mac” is added
+  text    Now press Continue on “Test Mac”. It works together with your computers after that.
+  heading It works together with
+     -    mac-studio
+             asks somebody there first
+     -    Test VM
+             connects when it’s on again
+     -    This computer
+  below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
+  button  Done
 
 another network
   title   Add “Test Mac” to your computers?
@@ -724,6 +756,86 @@ removed
   text    Nothing has happened on your computers.
   button  Close
 
+removing wasn’t possible, and the page was closed
+  title   Remove “Test Mac”?
+  text    This phone hasn’t removed it yet. You can try again.
+  heading It works together with
+     -    mac-studio
+             on now
+     -    Test VM
+             connects when it’s on again
+     -    This phone
+  below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
+  below   It works with your other computers from 18:42.
+  note    This phone has no passcode, so it can’t check that it’s you. Set one up in Settings first.
+  button  Close
+  button  Remove
+
+removing wasn’t possible, and the page was closed
+  title   Remove “Test Mac”?
+  text    This tablet hasn’t removed it yet. You can try again.
+  heading It works together with
+     -    mac-studio
+             on now
+     -    Test VM
+             connects when it’s on again
+     -    This tablet
+  below   It can then use your sign-ins, your saved keys and your Fonsos. This tablet can use it and answer its questions, and Alfonso there shows your Fonsos.
+  below   It works with your other computers from 18:42.
+  note    This tablet has no screen lock, so it can’t check that it’s you. Set one up in Settings first.
+  button  Close
+  button  Remove
+
+removing wasn’t possible, and the page was closed
+  title   Remove “Test Mac”?
+  text    This computer hasn’t removed it yet. You can try again.
+  heading It works together with
+     -    mac-studio
+             on now
+     -    Test VM
+             connects when it’s on again
+     -    This computer
+  below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
+  below   It works with your other computers from 18:42.
+  note    This computer has no password, so it can’t check that it’s you. Set one up first.
+  button  Close
+  button  Remove
+
+removing was stopped after a lost answer
+  title   Remove “Test Mac”?
+  text    It isn’t known yet whether it was removed. You can try again.
+  heading It works together with
+     -    mac-studio
+             on now
+     -    Test VM
+             connects when it’s on again
+     -    This phone
+  below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
+  below   It works with your other computers from 18:42.
+  button  Close
+  button  Remove
+
+the ten minutes are over, and nobody answers
+  title   “Test Mac” is added
+  text    Now press Continue on “Test Mac”.
+  heading It works together with
+     -    mac-studio
+             on now
+     -    Test VM
+             connects when it’s on again
+     -    This phone
+  below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
+  below   Almost done. This phone still has to reach CortexKit.
+  button  Done
+  button  Remove
+
+the ten minutes of the first computer are over, and nobody answers
+  title   “Test Mac” is added
+  text    Now press Continue on “Test Mac”.
+  below   Almost done. This phone still has to reach CortexKit.
+  button  Done
+  button  Remove
+
 NoMatch
   title   Add a computer
   text    That code didn’t match. Use the one that the new computer shows now.
@@ -745,6 +857,12 @@ NoCode
 OtherUse
   title   Add a computer
   text    That code is for something else. Use the one that the new computer shows.
+  button  Scan again
+  button  Close
+
+ThisComputer
+  title   Add a computer
+  text    That code belongs to this computer itself. Use the one that the new computer shows.
   button  Scan again
   button  Close
 
@@ -962,6 +1080,131 @@ not reached, on a computer
   button  Type again
   button  Close
 
+a final refusal: NoRequest
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    That code is no longer good. The new computer shows a new one.
+  button  Type again
+  button  Close
+
+a final refusal: Full
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    Your account has as many computers as it can have. Remove one first.
+  text    Use a new code to start again.
+  button  Open the list of computers
+  button  Close
+
+a final refusal: Deleting
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    Your account is being deleted. Cancel that first.
+  text    Use a new code to start again.
+  button  Close
+
+a final refusal: NoKey
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    This computer can’t approve anything for your account yet.
+  text    Use a new code to start again.
+  button  Close
+
+a final refusal: TooOften { until: Some(1798738920000) }
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    Too many tries in a short time.
+  text    Use a new code to start again.
+  button  Close
+
+a final refusal: Busy
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    CortexKit can’t add a computer at the moment.
+  text    Use a new code to start again.
+  button  Type again
+  button  Close
+
+a final refusal: NetworkDiffers
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    It isn’t in this computer’s network.
+  text    Use a new code to start again.
+  button  Type again
+  button  Close
+
+a final refusal: Elsewhere
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    “Test Mac” belongs to another account. Take it out there first.
+  text    Use a new code to start again.
+  button  Type again
+  button  Close
+
+a final refusal: Here
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    “Test Mac” is in your account already.
+  button  Open the list of computers
+  button  Close
+
+a final refusal: KeyRetired
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    “Test Mac” can’t be added like this. Start again there.
+  button  Type again
+  button  Close
+
+a final refusal: ThreeFar { until: Some(1798738920000) }
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    You have added three computers from other networks in the last 24 hours.
+  text    Use a new code to start again.
+  button  Close
+
+a final refusal: ChallengeOver
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    It took too long. The new computer shows a new code.
+  button  Type again
+  button  Close
+
+a final refusal: SignedOut
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    Sign in first.
+  text    Use a new code to start again.
+  button  Sign in
+  button  Close
+
+a final refusal: SwitchedOff
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    Computers can’t be added to your account like this yet.
+  text    Use a new code to start again.
+  button  Close
+
+a final refusal: Mistake
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    CortexKit refused this. Start again with a new code.
+  button  Type again
+  button  Close
+
+a final refusal: ThisComputer
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    That code belongs to this computer itself. Use the one that the new computer shows.
+  text    Use a new code to start again.
+  button  Type again
+  button  Close
+
+a final refusal: Unknown
+  title   Add a computer
+  text    “Test Mac” wasn’t added.
+  text    CortexKit refused this. Start again with a new code.
+  button  Type again
+  button  Close
+
 Icon: [Add] [Press again to add it] [Connect] [Press again to connect it]
 Fingerprint: [Add with your fingerprint] [Press again: add with your fingerprint] [Connect with your fingerprint] [Press again: connect with your fingerprint]
 Face: [Add with your face] [Press again: add with your face] [Connect with your face] [Press again: connect with your face]
@@ -982,6 +1225,32 @@ the card on another device
 the card, nobody knows where
   title   A computer was added
   text    “Test Mac” is in your account.
+  button  That wasn’t me: remove it
+  button  Done
+
+the card, nothing was sent
+  title   A computer was added
+  text    “Test Mac” is in your account.
+  text    It works with your other computers from 18:42.
+  note    This phone hasn’t removed it yet. You can try again.
+  button  That wasn’t me: remove it
+  button  Done
+
+the card, the answer got lost
+  title   A computer was added
+  text    “Test Mac” is in your account.
+  text    It works with your other computers from 18:42.
+  text    It isn’t known yet whether it was removed. You can try again.
+  note    This phone can’t reach CortexKit.
+  button  That wasn’t me: remove it
+  button  Done
+
+the card, a day later
+  title   A computer was added
+  text    “Test Mac” is in your account.
+  text    It works with your other computers from 18:42.
+  text    It isn’t known whether “Test Mac” was removed. Look at the list of your computers.
+  note    This phone can’t reach CortexKit.
   button  That wasn’t me: remove it
   button  Done
 

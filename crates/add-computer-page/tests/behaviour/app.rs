@@ -1,13 +1,13 @@
 //! An app that does what it's told, and the values that the tests use.
 
 use add_computer_page::{
-    Adding, Approved, Button, CheckBy, Checked, Computer, Device, Do, Event, Exchanged, Found,
-    Kept, Member, Network, On, Page, Place, Prepared, Press, Receipt, Sent, Steady, System,
+    Adding, Approved, Asked, Button, CheckBy, Checked, Computer, Device, Do, Event, Exchanged,
+    Found, Kept, Member, Network, On, Page, Place, Prepared, Press, Receipt, Sent, Steady, System,
     TheirName,
     words::{self, Clock},
 };
-use chrono::{FixedOffset, Utc};
-use sentences::{Language, text};
+use chrono::{FixedOffset, TimeZone as _, Utc};
+use sentences::{Language, Piece, Sentence, TimeForm};
 
 pub const PHONE: On = On {
     device: Device::Phone,
@@ -29,6 +29,19 @@ pub const SCANNED: &str =
 /// 18:42 in Madrid, in winter.
 pub const AT_1842: i64 = 1_798_738_920_000;
 
+/// The sentence as an app shows it that writes 24 hours, for somebody in Madrid.
+pub fn shown(sentence: &Sentence) -> String {
+    let mut sentence = sentence.clone();
+    for piece in &mut sentence.pieces {
+        if let Piece::Time { at, form } = piece {
+            assert_eq!(*form, TimeForm::Clock);
+            let at = madrid().timestamp_millis_opt(*at).unwrap();
+            *piece = Piece::Words(at.naive_local().format("%H:%M").to_string());
+        }
+    }
+    sentences::text(&sentence)
+}
+
 pub fn madrid() -> FixedOffset {
     FixedOffset::east_opt(3_600).unwrap()
 }
@@ -40,6 +53,7 @@ pub fn computer(key: &str, name: &str, on_now: bool) -> Computer {
         on_now,
         same_machine: false,
         takes_yes: true,
+        asks_there: false,
     }
 }
 
@@ -64,20 +78,20 @@ pub fn read(page: &Page) -> Vec<String> {
         zone: &madrid(),
     };
     let words = words::page(Language::English, page, &clock);
-    let mut out = vec![text(&words.title)];
-    out.extend(words.strong.iter().map(text));
-    out.extend(words.texts.iter().map(text));
-    out.extend(words.heading.iter().map(text));
+    let mut out = vec![shown(&words.title)];
+    out.extend(words.strong.iter().map(shown));
+    out.extend(words.texts.iter().map(shown));
+    out.extend(words.heading.iter().map(shown));
     for row in &words.rows {
-        let says = row.says.as_ref().map(text).unwrap_or_default();
-        out.push(format!("- {} | {says}", text(&row.name)));
+        let says = row.says.as_ref().map(shown).unwrap_or_default();
+        out.push(format!("- {} | {says}", shown(&row.name)));
     }
-    out.extend(words.below.iter().map(text));
-    out.extend(words.note.iter().map(text));
+    out.extend(words.below.iter().map(shown));
+    out.extend(words.note.iter().map(shown));
     let button = |words: &Option<sentences::Sentence>, button: Option<Button>| {
         let (words, button) = (words.as_ref()?, button?);
         let gray = if button.works { "" } else { " (gray)" };
-        Some(format!("[{}]{gray}", text(words)))
+        Some(format!("[{}]{gray}", shown(words)))
     };
     out.extend(button(&words.main, page.main));
     out.extend(button(&words.second, page.second));
@@ -112,6 +126,17 @@ impl App {
             adding: Adding::new(on),
             now: 1_000_000,
         }
+    }
+
+    /// An app that begins at the question, with the orders of the first moment.
+    pub fn begun(on: On, asked: Asked) -> (Self, Vec<Do>) {
+        let mut app = Self {
+            adding: Adding::question(on, asked),
+            now: 1_000_000,
+        };
+        assert_eq!(app.adding.wakes_at(), Some(0));
+        let orders = app.give(Event::Woke);
+        (app, orders)
     }
 
     /// An app that begins with what was stored, on a clock that begins anew.
@@ -242,6 +267,18 @@ impl App {
             number!(orders, Approve),
             added(works_in_ms),
         ))
+    }
+}
+
+/// What is known of a new computer whose question stood already.
+pub fn asked(network: Option<Network>) -> Asked {
+    Asked {
+        request: REQUEST.into(),
+        ends_in_ms: 400_000,
+        name: "Test Mac".into(),
+        member: Member::New,
+        network,
+        computers: two(),
     }
 }
 

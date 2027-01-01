@@ -6,7 +6,8 @@ use add_computer_page::{
 };
 
 use crate::app::{
-    AT_1842, App, COMPUTER, DIGITS, PHONE, SCANNED, added, frankfurt, number, request, two,
+    AT_1842, App, COMPUTER, DIGITS, PHONE, SCANNED, added, frankfurt, kept, number, request, taken,
+    two,
 };
 
 /// Up to a look-up that ends in this way.
@@ -47,6 +48,69 @@ fn a_code_that_nobody_has() {
     let app = looked(Found::Refused(Refusal::NoRequest));
     app.assert_reads("That code is no longer good. The new computer shows a new one.");
     assert_eq!(app.adding.page().field, Some(Field::Scanner));
+}
+
+const OWN: [&str; 4] = [
+    "Add a computer",
+    "That code belongs to this computer itself. Use the one that the new computer shows.",
+    "[Continue]",
+    "[Cancel]",
+];
+
+#[test]
+fn the_code_of_this_computer_itself_when_it_is_looked_up() {
+    let mut app = App::new(COMPUTER);
+    let own = || Found::Refused(Refusal::named("this_computer", None));
+    let number = number!(app.give(Event::Typed(DIGITS.into())), LookUp);
+    let orders = app.give(Event::Found(number, own()));
+    assert!(orders.is_empty(), "nothing was begun: {orders:?}");
+    assert_eq!(app.adding.page().field, Some(Field::Digits));
+    assert_eq!(app.reads(), OWN);
+    assert!(app.button(Press::Continue).works);
+    assert_eq!(app.adding.wakes_at(), None, "no time has to go by");
+    // The right code works at once, and a second answer about the first one changes nothing.
+    let number = number!(app.give(Event::Typed(DIGITS.into())), LookUp);
+    app.give(Event::Found(number - 1, own()));
+    app.assert_reads("Looking for the computer…");
+    number!(app.give(Event::Found(number, taken())), Exchange);
+}
+
+#[test]
+fn the_code_of_this_computer_itself_when_the_exchange_has_begun() {
+    let mut app = App::new(COMPUTER);
+    let first = app.exchange();
+    let own = || Exchanged::Refused(Refusal::ThisComputer);
+    let orders = app.give(Event::Exchanged(first, own()));
+    assert!(
+        matches!(&orders[..], [Do::Decline { request: Some(ended), .. }] if *ended == request()),
+        "the exchange that was begun is over: {orders:?}"
+    );
+    assert_eq!(app.adding.page().field, Some(Field::Digits));
+    assert_eq!(app.reads(), OWN);
+    let second = app.exchange();
+    assert!(app.give(Event::Exchanged(first, own())).is_empty());
+    app.assert_reads("Looking for the computer…");
+    let orders = app.give(Event::Exchanged(second, Exchanged::NoMatch));
+    number!(orders, Decline);
+    app.assert_reads("That code didn’t match. Use the one that the new computer shows now.");
+}
+
+/// A computer with a camera still sees the same code after the answer.
+#[test]
+fn a_scanned_code_of_this_computer_itself_is_not_looked_up_again_and_again() {
+    let mut app = App::new(add_computer_page::On {
+        camera: true,
+        ..COMPUTER
+    });
+    let number = number!(app.give(Event::Scanned(SCANNED.into())), LookUp);
+    let own = Found::Refused(Refusal::ThisComputer);
+    app.give(Event::Found(number, own));
+    assert_eq!(app.adding.page().field, Some(Field::Scanner));
+    app.assert_reads(OWN[1]);
+    assert!(app.give(Event::Scanned(SCANNED.into())).is_empty());
+    app.assert_reads(OWN[1]);
+    let other = SCANNED.replace("4711", "4712");
+    number!(app.give(Event::Scanned(other.into())), LookUp);
 }
 
 #[test]
@@ -249,7 +313,108 @@ fn a_clear_answer_ends_an_unclear_approval() {
     }
 }
 
-/// Every name in the service's contract. A new one there has to be read here first.
+#[test]
+fn a_final_refusal_ends_an_unclear_approval() {
+    let mut app = App::new(COMPUTER);
+    app.ask(Some(Network::Same), two());
+    let yes = app.button(Press::Add).key;
+    let (_, orders) = app.approve();
+    let first = number!(orders, Approve);
+    let hand_out = number!(orders, HandOut);
+    assert!(
+        app.give(Event::Approved(first, Approved::NoAnswer))
+            .is_empty()
+    );
+    let orders = app.wait(1_000);
+    let approve = number!(orders, Approve);
+    let ended = Approved::Ended(Refusal::Busy);
+    assert!(app.give(Event::Approved(first, ended)).is_empty());
+    assert_eq!(app.give(Event::Approved(approve, ended)), end_orders());
+    assert_eq!(
+        app.reads(),
+        [
+            "Add a computer",
+            "“Test Mac” wasn’t added.",
+            "CortexKit can’t add a computer at the moment.",
+            "Use a new code to start again.",
+            "[Type again]",
+            "[Close]",
+        ]
+    );
+    assert!(app.adding.is_over());
+    assert!(app.give(Event::Approved(approve, ended)).is_empty());
+    assert!(app.give(Event::Approved(approve, added(0))).is_empty());
+    assert!(
+        app.give(Event::HandedOut(hand_out, Sent::NoAnswer))
+            .is_empty()
+    );
+    assert!(app.give(Event::Pressed(yes)).is_empty());
+    assert!(app.give(Event::Online).is_empty());
+    assert!(app.wait(86_400_000).is_empty());
+    assert!(app.press(Press::TypeAgain).is_empty());
+    assert_eq!(app.adding.page().field, Some(Field::Digits));
+}
+
+fn end_orders() -> [Do; 2] {
+    [
+        Do::TakeOut { request: request() },
+        Do::Forget { request: request() },
+    ]
+}
+
+#[test]
+fn a_final_refusal_after_restart_ends_approval() {
+    let mut app = App::new(COMPUTER);
+    app.ask(Some(Network::Same), two());
+    let (approving, orders) = app.approve();
+    let added = kept(&app.give(Event::Approved(number!(orders, Approve), added(600_000))));
+    for saved in [approving, added] {
+        let (mut resumed, orders) = App::restarted(COMPUTER, &saved);
+        let approve = number!(orders, Approve);
+        assert!(
+            orders
+                .iter()
+                .all(|order| matches!(order, Do::Approve { .. } | Do::HandOut { .. }))
+        );
+        let ended = Approved::Ended(Refusal::SignedOut);
+        assert_eq!(resumed.give(Event::Approved(approve, ended)), end_orders());
+        resumed.assert_reads("“Test Mac” wasn’t added.");
+        resumed.assert_reads("Sign in first.");
+        resumed.assert_reads("Use a new code to start again.");
+        assert_eq!(resumed.press(Press::SignIn), [Do::SignIn]);
+        assert!(resumed.adding.is_over());
+        assert!(resumed.give(Event::Online).is_empty());
+    }
+}
+
+#[test]
+fn refusals_of_a_direct_approval_that_may_pass_still_retry() {
+    for refusal in [
+        Refusal::Busy,
+        Refusal::TooOften {
+            until: Some(AT_1842),
+        },
+        Refusal::SignedOut,
+        Refusal::NoKey,
+        Refusal::SwitchedOff,
+        Refusal::Unknown,
+    ] {
+        let mut app = App::new(PHONE);
+        app.ask(Some(Network::Same), two());
+        let (_, orders) = app.approve();
+        let first = number!(orders, Approve);
+        assert!(
+            app.give(Event::Approved(first, Approved::Refused(refusal)))
+                .is_empty()
+        );
+        assert!(!app.adding.is_over());
+        app.assert_reads("Almost done. This phone still has to reach CortexKit.");
+        let orders = app.wait(1_000);
+        assert_ne!(number!(orders, Approve), first);
+    }
+}
+
+/// Every name in the service's contract, and `this_computer`, which a computer says itself. A new one there has to be read here first.
 #[test]
 fn every_refusal_has_a_sentence_or_cannot_reach_a_person() {
     let names = [
@@ -273,6 +438,7 @@ fn every_refusal_has_a_sentence_or_cannot_reach_a_person() {
         "signature_invalid",
         "challenge_expired",
         "companion_not_allowed",
+        "this_computer",
         "a_name_from_next_year",
     ];
     let mut lines = Vec::new();
@@ -304,6 +470,7 @@ fn every_refusal_has_a_sentence_or_cannot_reach_a_person() {
             "signature_invalid: CortexKit refused this. Start again with a new code.",
             "challenge_expired: It took too long. The new computer shows a new code.",
             "companion_not_allowed: CortexKit refused this. Start again with a new code.",
+            "this_computer: That code belongs to this computer itself. Use the one that the new computer shows.",
             "a_name_from_next_year: CortexKit refused this. Start again with a new code.",
         ]
     );

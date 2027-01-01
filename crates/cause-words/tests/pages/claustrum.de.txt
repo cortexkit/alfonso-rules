@@ -178,6 +178,12 @@ recovery_key_differs_from_fleet
     on one without a name: Der Wiederherstellungsschlüssel auf einem deiner Computer ist ein anderer als auf den übrigen.
         help: Verwende auf allen denselben Wiederherstellungsschlüssel. Deine Sicherungen in der Cloud brauchen den ersetzten vielleicht noch.
 
+recovery_key_earlier
+    all: Die Anmeldungen und Schlüssel in dieser Sicherung lassen sich nur mit einem früheren Wiederherstellungsschlüssel öffnen.
+        help: Gib zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein. Falls du dir Schlüssel-IDs notiert hast, such nach aec4dddd678f50f442f2948f835c09d8. Ein falscher Schlüssel ändert nichts, und du kannst danach einen anderen eingeben.
+    without needs_key_id: Die Anmeldungen und Schlüssel in dieser Sicherung lassen sich nur mit einem früheren Wiederherstellungsschlüssel öffnen.
+        help: Gib zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein. Ein falscher Schlüssel ändert nichts, und du kannst danach einen anderen eingeben.
+
 recovery_key_elsewhere
     all: Ein anderer Computer hat einen Wiederherstellungsschlüssel, den dieser Tresor noch nicht verwendet.
         help: Verwende hier denselben Wiederherstellungsschlüssel.
@@ -201,6 +207,35 @@ recovery_key_unreadable
 recovery_key_wrong
     all: Dieser Wiederherstellungsschlüssel öffnet die Sicherung nicht.
         help: Gib den ein, den du hattest, als diese Sicherung gemacht wurde. Vielleicht ist er älter als der, den du jetzt verwendest.
+
+recovery_lock_mismatch
+    all: Der Eintrag in deiner Cloud-Sicherung passt nicht zu dem Wiederherstellungsschlüssel, der darin angegeben ist. Deshalb kann dieser Computer den Schlüssel nicht verwenden. Auf diesem Computer ändert sich nichts.
+        help: Wenn das Problem bestehen bleibt, prüfe, ob in deiner Sicherung ein Computer steht, den du nicht kennst.
+    on studio: Der Eintrag in deiner Cloud-Sicherung passt nicht zu dem Wiederherstellungsschlüssel, der darin angegeben ist. Deshalb kann studio den Schlüssel nicht verwenden. Dort ändert sich nichts.
+        help: Wenn das Problem bestehen bleibt, prüfe, ob in deiner Sicherung ein Computer steht, den du nicht kennst.
+    on one without a name: Der Eintrag in deiner Cloud-Sicherung passt nicht zu dem Wiederherstellungsschlüssel, der darin angegeben ist. Deshalb kann der andere Computer den Schlüssel nicht verwenden. Dort ändert sich nichts.
+        help: Wenn das Problem bestehen bleibt, prüfe, ob in deiner Sicherung ein Computer steht, den du nicht kennst.
+
+recovery_lock_needs_person
+    all: Der Wiederherstellungsschlüssel für dein Konto öffnet die Anmeldungen und Schlüssel dieses Computers in der Cloud-Sicherung noch nicht.
+        help: Wenn dir dieser Wiederherstellungsschlüssel gehört, bitte den Tresor, ihn zuzulassen, und bestätige deine Identität. Deine Wiederherstellungswörter brauchst du dafür nicht.
+        command: ck auth recovery-key cover
+    on studio: Der Wiederherstellungsschlüssel für dein Konto öffnet die Anmeldungen und Schlüssel von studio in der Cloud-Sicherung noch nicht.
+        help: Wenn dir dieser Wiederherstellungsschlüssel gehört, bitte den Tresor, ihn zuzulassen, und bestätige deine Identität. Deine Wiederherstellungswörter brauchst du dafür nicht.
+        command: ck auth recovery-key cover
+    on one without a name: Der Wiederherstellungsschlüssel für dein Konto öffnet die Anmeldungen und Schlüssel des anderen Computers in der Cloud-Sicherung noch nicht.
+        help: Wenn dir dieser Wiederherstellungsschlüssel gehört, bitte den Tresor, ihn zuzulassen, und bestätige deine Identität. Deine Wiederherstellungswörter brauchst du dafür nicht.
+        command: ck auth recovery-key cover
+
+recovery_lock_wrong_entry
+    all: Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer. Mit deinen 24 Wörtern kannst du die Sicherung dieses Computers weiterhin öffnen.
+        help: Prüfe die Computer in deiner Sicherung und entferne jeden, den du nicht kennst.
+    on studio: Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer. Mit deinen 24 Wörtern kannst du die Sicherung von studio weiterhin öffnen.
+        help: Prüfe die Computer in deiner Sicherung und entferne jeden, den du nicht kennst.
+    on one without a name: Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer. Mit deinen 24 Wörtern kannst du die Sicherung des anderen Computers weiterhin öffnen.
+        help: Prüfe die Computer in deiner Sicherung und entferne jeden, den du nicht kennst.
+    without own_words: Der Eintrag für deinen Wiederherstellungsschlüssel in der Cloud-Sicherung stammt nicht von dir. Vielleicht hat jemand die Kontrolle über einen deiner Computer.
+        help: Prüfe die Computer in deiner Sicherung und entferne jeden, den du nicht kennst.
 
 recovery_write_failed
     all: Der Tresor konnte seine Wiederherstellungsdaten nicht fertig prüfen oder speichern.
@@ -229,6 +264,12 @@ restore_chat_key_conflict
         help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
     count 1000000: Einige ältere Chats lassen sich vielleicht nicht öffnen, weil 1000000 ihrer Schlüssel nicht aus der Sicherung übernommen werden konnten.
         help: Behalte die Sicherung. Was fehlt, gibt es vielleicht nirgendwo sonst.
+
+restore_earlier_recovery_key
+    all: Die Anmeldungen und Schlüssel in dieser Sicherung wurden nicht wiederhergestellt, weil sie sich nur mit einem früheren Wiederherstellungsschlüssel öffnen lassen.
+        help: Stell diese Sicherung noch einmal wieder her und gib dabei zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein. Falls du dir Schlüssel-IDs notiert hast, such nach aec4dddd678f50f442f2948f835c09d8.
+    without needs_key_id: Die Anmeldungen und Schlüssel in dieser Sicherung wurden nicht wiederhergestellt, weil sie sich nur mit einem früheren Wiederherstellungsschlüssel öffnen lassen.
+        help: Stell diese Sicherung noch einmal wieder her und gib dabei zusätzlich die Wiederherstellungswörter eines früheren Wiederherstellungsschlüssels ein.
 
 restore_no_recovery_key
     all: Der Tresor in dieser Sicherung hatte nie einen Wiederherstellungsschlüssel. Deshalb kann niemand die gesicherte Kopie des Tresors öffnen. Deine anderen Daten lassen sich trotzdem wiederherstellen.

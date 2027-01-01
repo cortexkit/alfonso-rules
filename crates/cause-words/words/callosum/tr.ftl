@@ -34,6 +34,36 @@ account_unreachable = { $computer ->
             }
     }
     .help = Bir güvenlik duvarının veya proxy sunucusunun rdv.cortexkit.io adresini engelleyip engellemediğine bakın.
+add_computer_already_connected = { $computer ->
+        [here] Bu bilgisayar zaten hesabınızda ve diğer bilgisayarlarınızla birlikte çalışıyor.
+        [unnamed] O bilgisayar zaten hesabınızda ve diğer bilgisayarlarınızla birlikte çalışıyor.
+       *[other] { $computer } bilgisayarı zaten hesabınızda ve diğer bilgisayarlarınızla birlikte çalışıyor.
+    }
+add_computer_in_other_account = { $computer ->
+        [here] Bu bilgisayar zaten bir hesapta.
+        [unnamed] O bilgisayar zaten bir hesapta.
+       *[other] { $computer } bilgisayarı zaten bir hesapta.
+    }
+    .help = Başka bir hesapta kullanmak için önce bilgisayarı bulunduğu hesaptan kaldırın.
+add_computer_not_confirmed = { $computer ->
+        [here] Bu bilgisayarda kimse onay vermedi, bu yüzden bilgisayar kod göstermiyor.
+        [unnamed] O bilgisayarda kimse onay vermedi, bu yüzden bilgisayar kod göstermiyor.
+       *[other] { $computer } bilgisayarında kimse onay vermedi, bu yüzden bilgisayar kod göstermiyor.
+    }
+add_computer_over = Bu kod artık geçerli değil.
+    .help = Yeni bir kod gösterin.
+add_computer_too_many_codes = { $computer ->
+        [here] Çok fazla kod kullanıldı, ancak bu bilgisayar eklenmedi.
+        [unnamed] Çok fazla kod kullanıldı, ancak o bilgisayar eklenmedi.
+       *[other] Çok fazla kod kullanıldı, ancak { $computer } bilgisayarı eklenmedi.
+    }
+    .help = Bir süre bekleyin, ardından yeni bir kod gösterin.
+add_computer_waiting = { $computer ->
+        [here] Bu bilgisayarın eklenmesine zaten izin verildi, ancak ekleme henüz tamamlanmadı.
+        [unnamed] O bilgisayarın eklenmesine zaten izin verildi, ancak ekleme henüz tamamlanmadı.
+       *[other] { $computer } bilgisayarının eklenmesine zaten izin verildi, ancak ekleme henüz tamamlanmadı.
+    }
+    .help = Önce eklemeyi tamamlayın. Geri almak için komutu çalıştırın.
 address_unusable = { $why ->
         [in_use] { $address } adresini başka bir program kullanıyor. Bu yüzden cihazlar doğrudan değil, hesabınız üzerinden bağlanıyor.
         [not_here] { $computer ->
@@ -75,6 +105,85 @@ code_unknown = Bu bir eşleştirme kodu değil.
     .help = Bilgisayarın gösterdiği kodu tarayın.
 codes_differ = İki cihazdaki kodlar birbirini tutmuyor, bu yüzden eşleştirme yapılmadı. Araya biri girmiş olabilir.
     .help = Güvendiğiniz bir ağda yeniden deneyin.
+companion_not_accepted = { $computer ->
+        [here] Bu bilgisayarın eklenmesi henüz tamamlanmadı.
+        [unnamed] O bilgisayarın eklenmesi henüz tamamlanmadı.
+       *[other] { $computer } bilgisayarının eklenmesi henüz tamamlanmadı.
+    }
+    .help = Önce “Devam et” düğmesine basın.
+companion_not_added_by_code = { $computer ->
+        [here] Bu bilgisayar bir kodla eklenmedi, bu yüzden Alfonso onunla birlikte otomatik olarak eklenemiyor.
+        [unnamed] O bilgisayar bir kodla eklenmedi, bu yüzden Alfonso onunla birlikte otomatik olarak eklenemiyor.
+       *[other] { $computer } bilgisayarı bir kodla eklenmedi, bu yüzden Alfonso onunla birlikte otomatik olarak eklenemiyor.
+    }
+    .help = { $computer ->
+        [here] Alfonso uygulamasında oturum açın.
+        [unnamed] Oradaki Alfonso uygulamasında oturum açın.
+       *[other] Oradaki Alfonso uygulamasında oturum açın.
+    }
+companion_not_allowed = { $computer ->
+        [here] Bu bilgisayardaki Alfonso, hesabınıza otomatik olarak eklenemedi.
+        [unnamed] O bilgisayardaki Alfonso, hesabınıza otomatik olarak eklenemedi.
+       *[other] { $computer } bilgisayarındaki Alfonso, hesabınıza otomatik olarak eklenemedi.
+    }
+    .help = { $computer ->
+        [here] Alfonso uygulamasında oturum açın.
+        [unnamed] Oradaki Alfonso uygulamasında oturum açın.
+       *[other] Oradaki Alfonso uygulamasında oturum açın.
+    }
+computer_add_unfinished = { $reason ->
+        [code_unreadable] Bu, bilgisayar eklemek için bir kod değil. Yeni bilgisayarın gösterdiği 12 rakamı yazın veya onun kodunu tarayın.
+        [wrong_code] Kod uymadı. Yeni bilgisayar şimdi başka bir kod gösteriyor. Onu kullanın.
+        [too_many_codes] Çok fazla kod uymadı. Yeniden denemeden önce bir süre bekleyin.
+        [no_answer] Yeni bilgisayar zamanında yanıt vermedi. Açık olduğundan ve hâlâ bir kod gösterdiğinden emin olun.
+        [update_here] { $computer ->
+                [here] Bu bilgisayardaki { -connected-devices } bunun için çok eski. Onu bu bilgisayarda güncelleyin, ardından yeniden deneyin.
+                [unnamed] Yeni bilgisayarı ekleyecek olan bilgisayardaki { -connected-devices } bunun için çok eski. Onu orada güncelleyin, ardından yeniden deneyin.
+               *[other] { $computer } bilgisayarındaki { -connected-devices } bunun için çok eski. Onu orada güncelleyin, ardından yeniden deneyin.
+            }
+        [update_there] Yeni bilgisayardaki { -connected-devices } bunun için çok eski. Onu yeni bilgisayarda güncelleyin, ardından yeniden deneyin.
+        [in_other_account] Yeni bilgisayar zaten başka bir hesapta. Önce onu o hesaptan kaldırın.
+        [this_computer] { $computer ->
+                [here] Bu, kullandığınız bu bilgisayarın kendi kodu. Onu zaten hesabınızda olan bir cihaza yazın.
+                [unnamed] Bu, kodu yazdığınız bilgisayarın kendi kodu. Onu zaten hesabınızda olan bir cihaza yazın.
+               *[other] Bu, { $computer } bilgisayarının kendi kodu. Onu zaten hesabınızda olan bir cihaza yazın.
+            }
+        [not_enrolled] { $computer ->
+                [here] Bu bilgisayar CortexKit hesabınızda değil, bu yüzden başka bir bilgisayar ekleyemez.
+                [unnamed] Yeni bilgisayarı ekleyecek olan bilgisayar CortexKit hesabınızda değil, bu yüzden onu ekleyemez.
+               *[other] { $computer } bilgisayarı CortexKit hesabınızda değil, bu yüzden başka bir bilgisayar ekleyemez.
+            }
+        [not_offered] Hesabınıza henüz kodla bilgisayar eklenemiyor.
+        [not_connected] Hesabınıza şu anda ulaşılamıyor. İnternet bağlantısını kontrol edin.
+        [busy] { $computer ->
+                [here] Bu bilgisayar zaten başka bir bilgisayar ekliyor. Önce o eklemeyi tamamlayın.
+                [unnamed] O bilgisayar zaten başka bir bilgisayar ekliyor. Önce o eklemeyi tamamlayın.
+               *[other] { $computer } bilgisayarı zaten başka bir bilgisayar ekliyor. Önce o eklemeyi tamamlayın.
+            }
+        [changed] Bu arada yeni bilgisayarda bir şey değişti. Eklemeye izin vermeden önce yeni bilgisayarı tekrar kontrol edin.
+        [over] Bu istek zaten yanıtlandı ya da süresi doldu.
+        [already_joined] Yeni bilgisayar zaten hesabınızda. Bunu geri almak için onu hesabınızdan kaldırın.
+        [declined] Yeni bilgisayarın eklenmesine izin vermediniz, bu yüzden eklenmedi.
+        [not_stored] Yeni bilgisayar yanıtınızı kaydedemedi, bu yüzden eklenmedi. Yeni bir kodla yeniden deneyin.
+        [interrupted] { $computer ->
+                [here] Bu bilgisayar çok erken yeniden başladı, bu yüzden yeni bilgisayar eklenmedi. Yeni bir kodla yeniden deneyin.
+                [unnamed] Yeni bilgisayarı ekleyecek olan bilgisayar çok erken yeniden başladı, bu yüzden yeni bilgisayar eklenmedi. Yeni bir kodla yeniden deneyin.
+               *[other] { $computer } bilgisayarı çok erken yeniden başladı, bu yüzden yeni bilgisayar eklenmedi. Yeni bir kodla yeniden deneyin.
+            }
+        [ended] Yeni bilgisayar hesabınıza zamanında katılmadı, bu yüzden eklenmedi. Yeni bir kodla yeniden deneyin.
+        [add_not_found] Artık bu kodla bekleyen bir bilgisayar yok. Yeni bilgisayarda yeni bir kod gösterin.
+        [enroll_limit] Hesabınızda olabilecek en fazla sayıda cihaz var. Önce birini kaldırın.
+        [key_limit] Hesabınızda olabilecek en fazla sayıda cihaz var. Önce birini kaldırın.
+        [account_deletion_pending] Hesabınız silinmek üzere, bu yüzden bilgisayar eklenemez.
+        [approval_unavailable] Hesabınız şu anda onay kabul etmiyor. Daha sonra yeniden deneyin.
+        [add_limit] Hesabınız, başka bir bilgisayar eklemeden önce beklemenizi istiyor.
+        [rate_limited] Hesabınız, yeniden denemeden önce beklemenizi istiyor.
+        [challenge_limit] Hesabınız, yeniden denemeden önce beklemenizi istiyor.
+        [enrolled_elsewhere] Yeni bilgisayar zaten başka bir hesapta. Önce onu o hesaptan kaldırın.
+        [enroll_conflict] Yeni bilgisayar zaten hesabınızda.
+        [key_retired] Yeni bilgisayara hesabınız için yeni bir anahtar gerekiyor. Yeni bilgisayarda yeniden başlayın.
+       *[other] Yeni bilgisayar eklenemedi. Yeni bir kodla yeniden deneyin.
+    }
 computer_away = { $target ->
         [unnamed] { $since ->
                 [missing] O bilgisayara ulaşılamıyor. Kapalı, uykuda veya çevrim dışı olabilir.
@@ -139,6 +248,10 @@ computer_restarting = { $target ->
        *[other] CortexKit { $target } bilgisayarında yeniden başlatılıyor.
     }
     .help = Bir dakika sonra yeniden deneyin.
+computer_waiting_for_continue = { $target ->
+        [unnamed] O bilgisayar, orada birinin “Devam et” düğmesine basmasını bekliyor.
+       *[other] { $target } bilgisayarı, orada birinin “Devam et” düğmesine basmasını bekliyor.
+    }
 connection_lost = { $target ->
         [unnamed] O bilgisayarla bağlantı, yanıt gelmeden koptu.
        *[other] { $target } bilgisayarıyla bağlantı, yanıt gelmeden koptu.
@@ -532,6 +645,114 @@ accept_new_account_key = { $computer ->
         [unnamed] CortexKit hesabınızın yeni imza anahtarı bilgisayarlarınızdan birinde kabul edilsin mi? Yalnızca CortexKit destek ekibi sizden bunu istediyse onaylayın. Aksi hâlde biri kendini hesap hizmeti gibi gösteriyor olabilir.
        *[other] CortexKit hesabınızın yeni imza anahtarı { $computer } bilgisayarında kabul edilsin mi? Yalnızca CortexKit destek ekibi sizden bunu istediyse onaylayın. Aksi hâlde biri kendini hesap hizmeti gibi gösteriyor olabilir.
     }
+add_computer_to_account = { $network ->
+        [other] { $replacement ->
+                [yes] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla birlikte çalışır.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır.
+                                [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır.
+                               *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla birlikte çalışır.
+                            }
+                    } Ağınızda değil, 10 dk. beklemeli. { $replaces ->
+                        [missing] Önceki bir kaydın yerini alır.
+                       *[other] “{ $replaces }” yerine geçer.
+                    }
+               *[no] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla birlikte çalışır.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır.
+                                [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır.
+                               *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla birlikte çalışır.
+                            }
+                    } Ağınızda olmadığı için on dakika beklemeli.
+            }
+       *[same] { $replacement ->
+                [yes] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla birlikte çalışır.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır.
+                                [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır.
+                               *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla birlikte çalışır.
+                            }
+                    } { $replaces ->
+                        [missing] Önceki bir kaydın yerini alır.
+                       *[other] Önceki “{ $replaces }” kaydının yerini alır.
+                    }
+               *[no] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla birlikte çalışır.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla birlikte çalışır.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır.
+                                [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır.
+                               *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla birlikte çalışır.
+                            }
+                    }
+            }
+    }
 allow_alfonso_to_answer_approvals = { $computer ->
         [here] Bu bilgisayardaki Alfonso, “{ $target }” bilgisayarından gelen onay isteklerini cevaplayabilsin mi?
         [unnamed] Bilgisayarlarınızdan birindeki Alfonso, “{ $target }” bilgisayarından gelen onay isteklerini cevaplayabilsin mi?
@@ -837,6 +1058,31 @@ keep_work_in_new_account = { $computer ->
         [unnamed] Onay isteyen bilgisayar daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
        *[other] { $computer } bilgisayarı daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
     }
+leave_account_on_this_computer = { $main ->
+        [yes] { $last_approver ->
+                [yes] “{ $target }” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+               *[no] “{ $target }” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır.
+            }
+       *[no] { $last_approver ->
+                [yes] “{ $target }” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Artık hiçbir cihaz yenisini onaylayamaz.
+               *[no] “{ $target }” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer.
+            }
+    }
+pair_approved_computer = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] “{ $target }” (anahtar { $key }) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “{ $introducer }” izin verdi.
+                        [unnamed] “{ $target }” (anahtar { $key }) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “{ $introducer }” izin verdi.
+                       *[other] “{ $target }” (anahtar { $key }) { $computer } bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “{ $introducer }” izin verdi.
+                    }
+               *[other] “{ $target }” (anahtar { $key }) “{ $local_computer }” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “{ $introducer }” izin verdi.
+            }
+       *[this_computer] { $computer ->
+                [here] “{ $target }” (anahtar { $key }) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “{ $introducer }” izin verdi.
+                [unnamed] “{ $target }” (anahtar { $key }) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “{ $introducer }” izin verdi.
+               *[other] “{ $target }” (anahtar { $key }) { $computer } bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “{ $introducer }” izin verdi.
+            }
+    }
 pair_computer = { $access ->
         [add_devices] { $computer ->
                 [here] Bu bilgisayar “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin mi? “{ $target }” bundan sonra telefonlarınızı ve Alfonso uygulamasını ekleyebilir. Telefonlar ve Alfonso burada oturumları ve anahtarları kullanabilir ve buradaki işlemleri onaylayabilir.
@@ -1035,6 +1281,21 @@ pair_introduced_computer = { $here ->
             }
        *[this_computer] Bu bilgisayar “{ $target }” bilgisayarıyla (anahtarı: { $key }) eşleştirilsin mi? “{ $introducer }”, “{ $target }” bilgisayarına kefil oluyor. “{ $target }”, elle eşleştirdiğiniz bir bilgisayar gibi paylaşım yapar.
     }
+pair_introduced_computer_with_alfonso = { $here ->
+        [named] { $local_computer ->
+                [missing] { $computer ->
+                        [here] “{ $target }” (anahtar { $key }) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “{ $introducer }”.
+                        [unnamed] “{ $target }” (anahtar { $key }) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “{ $introducer }”.
+                       *[other] “{ $target }” (anahtar { $key }) { $computer } bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “{ $introducer }”.
+                    }
+               *[other] “{ $target }” (anahtar { $key }) “{ $local_computer }” ile eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “{ $introducer }”.
+            }
+       *[this_computer] { $computer ->
+                [here] “{ $target }” (anahtar { $key }) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “{ $introducer }”.
+                [unnamed] “{ $target }” (anahtar { $key }) bilgisayarlarınızdan biriyle eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “{ $introducer }”.
+               *[other] “{ $target }” (anahtar { $key }) { $computer } bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. Kefili “{ $introducer }”.
+            }
+    }
 pair_qr_device = { $proof ->
         [verified] { $class ->
                 [app] “{ $device }” (anahtarı: { $key }) uygulama olarak eşleştirilsin mi?
@@ -1170,6 +1431,11 @@ set_local_approval_key_on_computers = { $computer ->
         [here] Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
         [unnamed] Bilgisayarlarınızdan birindeki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
        *[other] { $computer } bilgisayarındaki Alfonso yeni bir onay anahtarı kullanabilsin mi? Bu anahtarla verdiğiniz izinler diğer bilgisayarlarınızda da geçerli olabilir. Bunu her birinde kapatabilirsiniz.
+    }
+show_add_computer_code = { $computer ->
+        [here] Bu bilgisayarı bir hesaba eklemek için kullanılan kod gösterilsin mi?
+        [unnamed] Onay isteyen bilgisayarı bir hesaba eklemek için kullanılan kod gösterilsin mi?
+       *[other] { $computer } bilgisayarını bir hesaba eklemek için kullanılan kod gösterilsin mi?
     }
 start_as_new_computer = { $computer ->
         [here] { -connected-devices } bölümünde bu bilgisayara yeni bir kimlik verilsin mi? Bu bilgisayarın tüm eşleştirmeleri sona erer.

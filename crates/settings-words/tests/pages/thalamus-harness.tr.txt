@@ -52,7 +52,7 @@ payer
     older: Sohbetlerin faturalama bildirimleri | Session billing declarations
 
 payer.declare
-    Maliyeti hesaba katılan programlar | Programs whose costs are counted
+    Ödemenin hangi hesaptan yapıldığını bildiren programlar | Programs that report which account pays
     older: Faturalama bilgisi bildiren programlar | Declared billing hosts
 
 personal_apps

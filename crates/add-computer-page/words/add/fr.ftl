@@ -7,6 +7,7 @@ title_added = L’ordinateur « { $name } » a été ajouté
 title_can_connect = « { $name } » peut maintenant se connecter
 title_removing = Retrait de « { $name } »…
 title_removed = L’ordinateur « { $name } » a été retiré
+title_remove = Retirer « { $name } » ?
 
 point_camera = Dirigez l’appareil photo vers le code affiché sur le nouvel ordinateur.
 camera_forbidden = Alfonso ne peut pas utiliser l’appareil photo. Autorisez l’accès à l’appareil photo dans Réglages ou saisissez le code.
@@ -65,6 +66,7 @@ no_match = Ce code ne correspond pas. Utilisez celui que le nouvel ordinateur af
 code_over = Ce code n’est plus valable. Le nouvel ordinateur en affiche un autre.
 no_code = Ce n’est pas un code pour ajouter un ordinateur. Utilisez celui que le nouvel ordinateur affiche.
 other_use = Ce code sert à autre chose. Utilisez celui que le nouvel ordinateur affiche.
+this_computer = C’est le code de cet ordinateur. Utilisez celui que le nouvel ordinateur affiche.
 no_answer = Le nouvel ordinateur n’a pas répondu. Utilisez le code qu’il affiche maintenant.
 too_many_wrong = Trop de codes ne correspondaient pas.
 too_often = Il y a eu trop de tentatives en peu de temps.
@@ -95,12 +97,16 @@ no_screen_lock = { $secured ->
    *[password] { WORDS($device, -add-this-device-first) } n’a pas de mot de passe et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un.
 }
 too_long = Cela a pris trop de temps. Le nouvel ordinateur affiche un nouveau code.
+not_added = L’ordinateur « { $name } » n’a pas été ajouté.
+use_new_code = Recommencez avec un nouveau code.
 not_confirmed = L’ordinateur « { $name } » n’a pas été ajouté. Sa confirmation n’est pas arrivée à temps.
 not_confirmed_connect = L’ordinateur « { $name } » n’a pas été connecté. Sa confirmation n’est pas arrivée à temps.
 added_unknown = On ignore si l’ordinateur « { $name } » a été ajouté. Regardez la liste de vos ordinateurs.
 connected_unknown = On ignore si « { $name } » peut se connecter. Regardez la liste de vos ordinateurs.
 removed_unknown = On ignore si l’ordinateur « { $name } » a été retiré. Regardez la liste de vos ordinateurs.
 joined = « { $name } » est maintenant dans votre compte. Retirez-le dans la liste de vos ordinateurs.
+not_removed_yet = { WORDS($device, -add-this-device-first) } ne l’a pas encore retiré. Vous pouvez réessayer.
+maybe_removed = On ignore encore s’il a été retiré. Vous pouvez réessayer.
 
 button_type_instead = Saisir plutôt le code
 button_type = Saisir le code

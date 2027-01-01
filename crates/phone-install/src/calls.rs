@@ -35,6 +35,8 @@ impl ForReview {
             "picks.packages",
             "picks.grant",
             "flow.growth_text",
+            "flow.template_text",
+            "flow.template_words",
             "package.changelog"
         ]);
         Self {

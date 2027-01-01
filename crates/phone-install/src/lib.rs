@@ -156,7 +156,7 @@ pub use events::{
     InstalledPackage, Millis, Now, RecordText, Reply, SignId, SignedBytes, TextId, What, Yes,
 };
 pub use flow::{AccessChange, Changed, Flow, FlowUpdate, Row, Source};
-pub use growth::{AccessOperation, More, Recipient};
+pub use growth::{AccessOperation, More, Recipient, TemplateSays};
 pub use limits::SIGNED_ROOM;
 pub use machine::{Install, UnderWay};
 pub use page::{

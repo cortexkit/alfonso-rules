@@ -32,6 +32,47 @@ account_unreachable
     without since: Dein CortexKit-Konto ist im Moment nicht erreichbar. Im selben Netzwerk verbinden sich deine Geräte weiterhin.
         help: Prüfe, ob eine Firewall oder ein Proxy rdv.cortexkit.io blockiert.
 
+add_computer_already_connected
+    all: Dieser Computer ist schon in deinem Konto und arbeitet mit deinen anderen Computern zusammen.
+    on studio: studio ist schon in deinem Konto und arbeitet mit deinen anderen Computern zusammen.
+    on one without a name: Der Computer ist schon in deinem Konto und arbeitet mit deinen anderen Computern zusammen.
+
+add_computer_in_other_account
+    all: Dieser Computer ist schon in einem Konto.
+        help: Entferne den Computer zuerst aus seinem aktuellen Konto, wenn du ihn in einem anderen verwenden willst.
+    on studio: studio ist schon in einem Konto.
+        help: Entferne den Computer zuerst aus seinem aktuellen Konto, wenn du ihn in einem anderen verwenden willst.
+    on one without a name: Der Computer ist schon in einem Konto.
+        help: Entferne den Computer zuerst aus seinem aktuellen Konto, wenn du ihn in einem anderen verwenden willst.
+
+add_computer_not_confirmed
+    all: Auf diesem Computer hat niemand bestätigt, deshalb zeigt er keinen Code an.
+    on studio: Auf studio hat niemand bestätigt, deshalb zeigt der Computer keinen Code an.
+    on one without a name: Auf dem Computer hat niemand bestätigt, deshalb zeigt er keinen Code an.
+
+add_computer_over
+    all: Dieser Code gilt nicht mehr.
+        help: Lass dir einen neuen anzeigen.
+
+add_computer_too_many_codes
+    all: Zu viele Codes wurden verbraucht, ohne dass dieser Computer hinzugefügt wurde.
+        help: Warte eine Weile und lass dir dann einen neuen anzeigen.
+    on studio: Zu viele Codes wurden verbraucht, ohne dass studio hinzugefügt wurde.
+        help: Warte eine Weile und lass dir dann einen neuen anzeigen.
+    on one without a name: Zu viele Codes wurden verbraucht, ohne dass der Computer hinzugefügt wurde.
+        help: Warte eine Weile und lass dir dann einen neuen anzeigen.
+
+add_computer_waiting
+    all: Das Hinzufügen dieses Computers ist schon erlaubt, aber noch nicht abgeschlossen.
+        help: Schließe das Hinzufügen zuerst ab. Wenn du es rückgängig machen willst, führe den Befehl aus.
+        command: ck account devices leave
+    on studio: Das Hinzufügen von studio ist schon erlaubt, aber noch nicht abgeschlossen.
+        help: Schließe das Hinzufügen zuerst ab. Wenn du es rückgängig machen willst, führe den Befehl aus.
+        command: ck account devices leave
+    on one without a name: Das Hinzufügen des Computers ist schon erlaubt, aber noch nicht abgeschlossen.
+        help: Schließe das Hinzufügen zuerst ab. Wenn du es rückgängig machen willst, führe den Befehl aus.
+        command: ck account devices leave
+
 address_unusable
     all: Ein anderes Programm verwendet model.json, deshalb verbinden sich Geräte über dein Konto und nicht direkt.
         help: Gib den Port frei oder ändere die Adresse. Starte dann „Verbundene Geräte“ neu.
@@ -91,6 +132,70 @@ codes_differ
     all: Die Codes auf den beiden Geräten stimmen nicht überein, deshalb wurde nichts gekoppelt. Vielleicht hat sich jemand dazwischengeschaltet.
         help: Versuch es noch einmal in einem Netzwerk, dem du vertraust.
 
+companion_not_accepted
+    all: Dieser Computer ist noch nicht vollständig hinzugefügt.
+        help: Drücke zuerst „Weiter“.
+    on studio: studio ist noch nicht vollständig hinzugefügt.
+        help: Drücke zuerst „Weiter“.
+    on one without a name: Der Computer ist noch nicht vollständig hinzugefügt.
+        help: Drücke zuerst „Weiter“.
+
+companion_not_added_by_code
+    all: Dieser Computer wurde nicht mit einem Code hinzugefügt. Deshalb kann Alfonso nicht automatisch mit hinzugefügt werden.
+        help: Melde dich bei Alfonso an.
+    on studio: studio wurde nicht mit einem Code hinzugefügt. Deshalb kann Alfonso nicht automatisch mit hinzugefügt werden.
+        help: Melde dich dort bei Alfonso an.
+    on one without a name: Der Computer wurde nicht mit einem Code hinzugefügt. Deshalb kann Alfonso nicht automatisch mit hinzugefügt werden.
+        help: Melde dich dort bei Alfonso an.
+
+companion_not_allowed
+    all: Alfonso auf diesem Computer konnte deinem Konto nicht automatisch hinzugefügt werden.
+        help: Melde dich bei Alfonso an.
+    on studio: Alfonso auf studio konnte deinem Konto nicht automatisch hinzugefügt werden.
+        help: Melde dich dort bei Alfonso an.
+    on one without a name: Alfonso auf dem Computer konnte deinem Konto nicht automatisch hinzugefügt werden.
+        help: Melde dich dort bei Alfonso an.
+
+computer_add_unfinished
+    all: Das ist kein Code zum Hinzufügen eines Computers. Gib die 12 Ziffern ein, die der neue Computer anzeigt, oder scanne seinen Code.
+    reason wrong_code: Der Code hat nicht gepasst. Der neue Computer zeigt jetzt einen anderen an. Verwende diesen.
+    reason too_many_codes: Zu viele Codes haben nicht gepasst. Warte eine Weile, bevor du es noch einmal versuchst.
+    reason no_answer: Der neue Computer hat nicht rechtzeitig geantwortet. Prüfe, ob er eingeschaltet ist und noch einen Code anzeigt.
+    reason update_here: „Verbundene Geräte“ ist auf diesem Computer zu alt dafür. Installiere das Update auf diesem Computer und versuch es dann noch einmal.
+    reason update_there: „Verbundene Geräte“ ist auf dem neuen Computer zu alt dafür. Installiere das Update auf dem neuen Computer und versuch es dann noch einmal.
+    reason in_other_account: Der neue Computer ist schon in einem anderen Konto. Entferne ihn zuerst aus dem anderen Konto.
+    reason this_computer: Das ist der Code dieses Computers. Gib ihn auf einem Gerät ein, das schon in deinem Konto ist.
+    reason not_enrolled: Dieser Computer ist nicht in deinem CortexKit-Konto, deshalb kann er keinen anderen hinzufügen.
+    reason not_offered: Deinem Konto können Computer noch nicht mit einem Code hinzugefügt werden.
+    reason not_connected: Dein Konto ist im Moment nicht erreichbar. Prüfe die Internetverbindung.
+    reason busy: Dieser Computer fügt schon einen anderen hinzu. Schließe das zuerst ab.
+    reason changed: Am neuen Computer hat sich inzwischen etwas geändert. Sieh ihn dir noch einmal an, bevor du das Hinzufügen erlaubst.
+    reason over: Diese Anfrage wurde schon beantwortet oder ist abgelaufen.
+    reason already_joined: Der neue Computer ist schon in deinem Konto. Um das rückgängig zu machen, entferne ihn aus deinem Konto.
+    reason declined: Du hast das Hinzufügen nicht erlaubt. Deshalb wurde der neue Computer nicht hinzugefügt.
+    reason not_stored: Der neue Computer konnte deine Antwort nicht speichern, deshalb wurde er nicht hinzugefügt. Versuch es mit einem neuen Code noch einmal.
+    reason interrupted: Dieser Computer wurde zu früh neu gestartet, deshalb wurde der neue nicht hinzugefügt. Versuch es mit einem neuen Code noch einmal.
+    reason ended: Der neue Computer ist deinem Konto nicht rechtzeitig beigetreten, deshalb wurde er nicht hinzugefügt. Versuch es mit einem neuen Code noch einmal.
+    reason add_not_found: Kein Computer wartet mehr mit diesem Code. Lass dir auf dem neuen Computer einen neuen Code anzeigen.
+    reason enroll_limit: Dein Konto hat die Höchstzahl an Geräten erreicht. Entferne zuerst eins.
+    reason account_deletion_pending: Dein Konto wird bald gelöscht, deshalb kann kein Computer hinzugefügt werden.
+    reason approval_unavailable: Dein Konto nimmt im Moment keine Genehmigungen an. Versuch es später noch einmal.
+    reason add_limit: Warte, bevor du deinem Konto einen weiteren Computer hinzufügst. Dein Konto verlangt diese Pause.
+    reason rate_limited: Warte, bevor du es noch einmal versuchst. Dein Konto verlangt diese Pause.
+    reason enroll_conflict: Der neue Computer ist schon in deinem Konto.
+    reason key_retired: Der neue Computer braucht einen neuen Schlüssel für dein Konto. Fang auf dem neuen Computer noch einmal an.
+    reason service_refused: Der neue Computer konnte nicht hinzugefügt werden. Versuch es mit einem neuen Code noch einmal.
+    reason update_here, on studio: „Verbundene Geräte“ ist auf studio zu alt dafür. Installiere dort das Update und versuch es dann noch einmal.
+    reason update_here, on one without a name: „Verbundene Geräte“ ist auf dem Computer, der den neuen hinzufügen soll, zu alt dafür. Installiere dort das Update und versuch es dann noch einmal.
+    reason this_computer, on studio: Das ist der Code von studio selbst. Gib ihn auf einem Gerät ein, das schon in deinem Konto ist.
+    reason this_computer, on one without a name: Das ist der Code des Computers, auf dem du ihn eingegeben hast. Gib ihn auf einem Gerät ein, das schon in deinem Konto ist.
+    reason not_enrolled, on studio: studio ist nicht in deinem CortexKit-Konto, deshalb kann der Computer keinen anderen hinzufügen.
+    reason not_enrolled, on one without a name: Der Computer, der den neuen hinzufügen soll, ist nicht in deinem CortexKit-Konto. Deshalb kann er keinen anderen hinzufügen.
+    reason busy, on studio: studio fügt schon einen anderen hinzu. Schließe das zuerst ab.
+    reason busy, on one without a name: Der Computer fügt schon einen anderen hinzu. Schließe das zuerst ab.
+    reason interrupted, on studio: studio wurde zu früh neu gestartet, deshalb wurde der neue Computer nicht hinzugefügt. Versuch es mit einem neuen Code noch einmal.
+    reason interrupted, on one without a name: Der Computer, der den neuen hinzufügen sollte, wurde zu früh neu gestartet. Deshalb wurde der neue nicht hinzugefügt. Versuch es mit einem neuen Code noch einmal.
+
 computer_away
     all: studio ist seit 09:00 nicht erreichbar. Vielleicht ist der Computer ausgeschaltet, im Ruhezustand oder offline.
     without since: studio ist nicht erreichbar. Vielleicht ist der Computer ausgeschaltet, im Ruhezustand oder offline.
@@ -147,6 +252,10 @@ computer_restarting
         help: Versuch es in einer Minute noch einmal.
     target without a name: CortexKit startet auf dem Computer gerade neu.
         help: Versuch es in einer Minute noch einmal.
+
+computer_waiting_for_continue
+    all: studio wartet darauf, dass dort jemand „Weiter“ drückt.
+    target without a name: Der Computer wartet darauf, dass dort jemand „Weiter“ drückt.
 
 connection_lost
     all: Die Verbindung zu studio ist abgebrochen, bevor die Antwort da war.
@@ -631,6 +740,50 @@ accept_new_account_key (sentence)
     all, on Laptop: Den neuen Signaturschlüssel deines CortexKit-Kontos auf Laptop akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
     all, on one without a name: Den neuen Signaturschlüssel deines CortexKit-Kontos auf einem deiner Computer akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
 
+add_computer_to_account (sentence)
+    network same, replacement no, scope this_only: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen.
+    network same, replacement no, scope this_only, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop zusammen.
+    network same, replacement no, scope this_only, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer zusammen.
+    network same, others 1, replacement no, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und einem anderen zusammen.
+    network same, others 1, replacement no, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und einem anderen zusammen.
+    network same, others 1, replacement no, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und einem anderen zusammen.
+    network same, replacement yes, scope this_only: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, replacement yes, scope this_only, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, replacement yes, scope this_only, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, others 1, replacement yes, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und einem anderen zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, others 1, replacement yes, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und einem anderen zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, others 1, replacement yes, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und einem anderen zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, others 5, replacement no, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und 5 anderen zusammen.
+    network same, others 5, replacement no, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und 5 anderen zusammen.
+    network same, others 5, replacement no, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und 5 anderen zusammen.
+    network same, others 5, replacement yes, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und 5 anderen zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, others 5, replacement yes, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und 5 anderen zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network same, others 5, replacement yes, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und 5 anderen zusammen. Er ersetzt den früheren Eintrag „old studio“.
+    network other, replacement no, scope this_only: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, replacement no, scope this_only, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, replacement no, scope this_only, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, others 1, replacement no, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und einem anderen zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, others 1, replacement no, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und einem anderen zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, others 1, replacement no, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und einem anderen zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, replacement yes, scope this_only: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, replacement yes, scope this_only, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, replacement yes, scope this_only, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, others 1, replacement yes, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem und noch einem zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, others 1, replacement yes, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und noch einem zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, others 1, replacement yes, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden und noch einem Computer zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, others 5, replacement no, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und 5 anderen zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, others 5, replacement no, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und 5 anderen zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, others 5, replacement no, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und 5 anderen zusammen. Er ist nicht in deinem Netz und muss 10 Minuten warten.
+    network other, others 5, replacement yes, scope more: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem und 5 weiteren zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, others 5, replacement yes, scope more, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und 5 weiteren zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network other, others 5, replacement yes, scope more, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden und 5 weiteren Computern zusammen. Nicht in deinem Netz: Er wartet 10 Min. Er ersetzt „old studio“.
+    network same, replacement no, scope more, but no others: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und anderen zusammen.
+    network same, replacement no, scope more, but no others, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop und anderen zusammen.
+    network same, replacement no, scope more, but no others, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und anderen zusammen.
+    network same, replacement yes, scope this_only, but no replaces: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Er ersetzt einen früheren Eintrag.
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit Laptop zusammen. Er ersetzt einen früheren Eintrag.
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: „workshop“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer zusammen. Er ersetzt einen früheren Eintrag.
+
 allow_alfonso_to_answer_approvals (sentence)
     all: Darf Alfonso auf diesem Computer Genehmigungsanfragen von „studio“ beantworten?
     all, on Laptop: Darf Alfonso auf Laptop Genehmigungsanfragen von „studio“ beantworten?
@@ -833,6 +986,18 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
     all, on one without a name: Der anfragende Computer war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
 
+leave_account_on_this_computer (sentence)
+    last_approver yes, main yes: „studio“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Er ist der Hauptcomputer der anderen. Kein Gerät kann mehr neue Geräte zulassen.
+    last_approver yes, main no: „studio“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Kein Gerät kann mehr neue Geräte zulassen.
+    last_approver no, main yes: „studio“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Er ist der Hauptcomputer der anderen.
+    last_approver no, main no: „studio“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden.
+
+pair_approved_computer (sentence)
+    here named: „studio“ (Schlüssel 4f7k) mit „garden“ koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ gab ihn frei.
+    here this_computer: „studio“ (Schlüssel 4f7k) mit diesem Computer koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ gab ihn frei.
+    here this_computer, on Laptop: „studio“ (Schlüssel 4f7k) mit Laptop koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ gab ihn frei.
+    here this_computer, on one without a name: „studio“ (Schlüssel 4f7k) mit einem deiner Computer koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ gab ihn frei.
+
 pair_computer (sentence)
     access pair_only, introduces none: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
     access pair_only, introduces none, on Laptop: Laptop mit „studio“ (Schlüssel 4f7k) koppeln? Bestätige nur, wenn beide Computer den Code 482913 anzeigen.
@@ -1005,6 +1170,12 @@ pair_introduced_computer (sentence)
     here named: „garden“ mit „studio“ (Schlüssel 4f7k) koppeln? „attic“ bürgt für „studio“. „studio“ teilt dann genauso viel wie ein Computer, den du von Hand koppelst.
     here this_computer: Diesen Computer mit „studio“ (Schlüssel 4f7k) koppeln? „attic“ bürgt für „studio“. „studio“ teilt dann genauso viel wie ein Computer, den du von Hand koppelst.
 
+pair_introduced_computer_with_alfonso (sentence)
+    here named: „studio“ (Schlüssel 4f7k) mit „garden“ koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ bürgt für ihn.
+    here this_computer: „studio“ (Schlüssel 4f7k) mit diesem Computer koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ bürgt für ihn.
+    here this_computer, on Laptop: „studio“ (Schlüssel 4f7k) mit Laptop koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ bürgt für ihn.
+    here this_computer, on one without a name: „studio“ (Schlüssel 4f7k) mit einem deiner Computer koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „attic“ bürgt für ihn.
+
 pair_qr_device (sentence)
     access group, approves no, class phone, proof none: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Das Gerät bekommt den Zugriff der Gruppe „Family“.
     access group, approves no, class phone, proof verified: „Pixel 9“ (Schlüssel 4f7k) als Telefon koppeln? Die veröffentlichte Version der App ist überprüft. Das Gerät bekommt den Zugriff der Gruppe „Family“.
@@ -1124,6 +1295,11 @@ set_local_approval_key_on_computers (sentence)
     all: Darf Alfonso einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
     all, on Laptop: Darf Alfonso auf Laptop einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
     all, on one without a name: Darf Alfonso auf einem deiner Computer einen neuen Genehmigungsschlüssel nutzen? Was du damit erlaubst, kann auch auf deinen anderen Computern gelten. Du kannst das auf jedem von ihnen ausschalten.
+
+show_add_computer_code (sentence)
+    all: Soll der Code angezeigt werden, mit dem man diesen Computer zu einem Konto hinzufügen kann?
+    all, on Laptop: Soll der Code angezeigt werden, mit dem man Laptop zu einem Konto hinzufügen kann?
+    all, on one without a name: Soll der Code angezeigt werden, mit dem man den anfragenden Computer zu einem Konto hinzufügen kann?
 
 start_as_new_computer (sentence)
     all: Diesem Computer in „Verbundene Geräte“ eine neue Identität geben? Alle seine Kopplungen enden damit.

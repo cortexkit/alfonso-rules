@@ -1,0 +1,260 @@
+[
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer.",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "same",
+        "replacement": "no",
+        "scope": "this_only"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and one other.",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "same",
+        "others": 1,
+        "replacement": "no",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and 5 others.",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "same",
+        "others": 5,
+        "replacement": "no",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer. It replaces \"Studio\".",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "same",
+        "replacement": "yes",
+        "replaces": "Studio",
+        "scope": "this_only"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and one other. It replaces \"Studio\".",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "same",
+        "others": 1,
+        "replacement": "yes",
+        "replaces": "Studio",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and 5 others. It replaces \"Studio\".",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "same",
+        "others": 5,
+        "replacement": "yes",
+        "replaces": "Studio",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes.",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "other",
+        "replacement": "no",
+        "scope": "this_only"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes.",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "other",
+        "others": 1,
+        "replacement": "no",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes.",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "other",
+        "others": 5,
+        "replacement": "no",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes. It replaces \"Studio\".",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "other",
+        "replacement": "yes",
+        "replaces": "Studio",
+        "scope": "this_only"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes. It replaces \"Studio\".",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "other",
+        "others": 1,
+        "replacement": "yes",
+        "replaces": "Studio",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Add \"Ada's MacBook\"? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces \"Studio\".",
+    "words": {
+      "code": "add_computer_to_account",
+      "values": {
+        "name": "Ada's MacBook",
+        "network": "other",
+        "others": 5,
+        "replacement": "yes",
+        "replaces": "Studio",
+        "scope": "more"
+      }
+    }
+  },
+  {
+    "summary": "Take \"Ada's MacBook\" out of your account? It loses the shared sign-ins and keys, and its pairings end.",
+    "words": {
+      "code": "leave_account_on_this_computer",
+      "values": {
+        "last_approver": "no",
+        "main": "no",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Take \"Ada's MacBook\" out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.",
+    "words": {
+      "code": "leave_account_on_this_computer",
+      "values": {
+        "last_approver": "yes",
+        "main": "no",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Take \"Ada's MacBook\" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others.",
+    "words": {
+      "code": "leave_account_on_this_computer",
+      "values": {
+        "last_approver": "no",
+        "main": "yes",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Take \"Ada's MacBook\" out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.",
+    "words": {
+      "code": "leave_account_on_this_computer",
+      "values": {
+        "last_approver": "yes",
+        "main": "yes",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Ada's MacBook\" (key ab12 cd34)? \"Pixel 9\" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.",
+    "words": {
+      "code": "pair_approved_computer",
+      "values": {
+        "here": "this_computer",
+        "introducer": "Pixel 9",
+        "key": "ab12 cd34",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Pair \"Garden\" with \"Ada's MacBook\" (key ab12 cd34)? \"Pixel 9\" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.",
+    "words": {
+      "code": "pair_approved_computer",
+      "values": {
+        "here": "named",
+        "introducer": "Pixel 9",
+        "key": "ab12 cd34",
+        "local_computer": "Garden",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Pair this computer with \"Ada's MacBook\" (key ab12 cd34)? \"Attic\" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.",
+    "words": {
+      "code": "pair_introduced_computer_with_alfonso",
+      "values": {
+        "here": "this_computer",
+        "introducer": "Attic",
+        "key": "ab12 cd34",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Pair \"Garden\" with \"Ada's MacBook\" (key ab12 cd34)? \"Attic\" vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.",
+    "words": {
+      "code": "pair_introduced_computer_with_alfonso",
+      "values": {
+        "here": "named",
+        "introducer": "Attic",
+        "key": "ab12 cd34",
+        "local_computer": "Garden",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Show the code for adding this computer to an account?",
+    "words": {
+      "code": "show_add_computer_code"
+    }
+  }
+]

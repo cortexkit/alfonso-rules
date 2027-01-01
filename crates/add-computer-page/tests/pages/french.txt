@@ -18,6 +18,13 @@ the digits
   button  Continuer
   button  Annuler
 
+the digits, after the code of this computer itself
+  title   Ajouter un ordinateur
+  text    C’est le code de cet ordinateur. Utilisez celui que le nouvel ordinateur affiche.
+  field   Digits
+  button  Continuer
+  button  Annuler
+
 looking
   title   Ajouter un ordinateur
   text    Recherche de l’ordinateur…
@@ -61,6 +68,31 @@ the same network, on a computer
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Ajouter, puis confirmer que c’est vous
   button  Ne pas ajouter
+
+one that asks somebody there first
+  title   Ajouter « Test Mac » à vos ordinateurs ?
+  text    Seulement s’il est à vous et que vous êtes en train de l’installer. Il est sur le réseau de cet ordinateur.
+  heading Il fonctionne avec
+     -    mac-studio
+             demande d’abord à quelqu’un sur place
+     -    Test VM
+             quand il sera rallumé
+     -    Cet ordinateur
+  below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  check   Ajouter, puis confirmer que c’est vous
+  button  Ne pas ajouter
+
+done, and one asks somebody there first
+  title   L’ordinateur « Test Mac » a été ajouté
+  text    Sur l’ordinateur « Test Mac », appuyez maintenant sur « Continuer ». Il fonctionnera ensuite avec vos ordinateurs.
+  heading Il fonctionne avec
+     -    mac-studio
+             demande d’abord à quelqu’un sur place
+     -    Test VM
+             se connecte quand il sera rallumé
+     -    Cet ordinateur
+  below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  button  Terminé
 
 another network
   title   Ajouter « Test Mac » à vos ordinateurs ?
@@ -724,6 +756,86 @@ removed
   text    Rien ne s’est passé sur vos ordinateurs.
   button  Fermer
 
+removing wasn’t possible, and the page was closed
+  title   Retirer « Test Mac » ?
+  text    Ce téléphone ne l’a pas encore retiré. Vous pouvez réessayer.
+  heading Il fonctionne avec
+     -    mac-studio
+             allumé
+     -    Test VM
+             se connecte quand il sera rallumé
+     -    Ce téléphone
+  below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
+  note    Ce téléphone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans Réglages.
+  button  Fermer
+  button  Retirer
+
+removing wasn’t possible, and the page was closed
+  title   Retirer « Test Mac » ?
+  text    Cette tablette ne l’a pas encore retiré. Vous pouvez réessayer.
+  heading Il fonctionne avec
+     -    mac-studio
+             allumé
+     -    Test VM
+             se connecte quand il sera rallumé
+     -    Cette tablette
+  below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cette tablette peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
+  note    Cette tablette n’a pas de verrouillage de l’écran et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans les paramètres.
+  button  Fermer
+  button  Retirer
+
+removing wasn’t possible, and the page was closed
+  title   Retirer « Test Mac » ?
+  text    Cet ordinateur ne l’a pas encore retiré. Vous pouvez réessayer.
+  heading Il fonctionne avec
+     -    mac-studio
+             allumé
+     -    Test VM
+             se connecte quand il sera rallumé
+     -    Cet ordinateur
+  below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
+  note    Cet ordinateur n’a pas de mot de passe et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un.
+  button  Fermer
+  button  Retirer
+
+removing was stopped after a lost answer
+  title   Retirer « Test Mac » ?
+  text    On ignore encore s’il a été retiré. Vous pouvez réessayer.
+  heading Il fonctionne avec
+     -    mac-studio
+             allumé
+     -    Test VM
+             se connecte quand il sera rallumé
+     -    Ce téléphone
+  below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
+  button  Fermer
+  button  Retirer
+
+the ten minutes are over, and nobody answers
+  title   L’ordinateur « Test Mac » a été ajouté
+  text    Sur l’ordinateur « Test Mac », appuyez maintenant sur « Continuer ».
+  heading Il fonctionne avec
+     -    mac-studio
+             allumé
+     -    Test VM
+             se connecte quand il sera rallumé
+     -    Ce téléphone
+  below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
+  below   C’est presque terminé. Ce téléphone doit encore joindre CortexKit.
+  button  Terminé
+  button  Retirer
+
+the ten minutes of the first computer are over, and nobody answers
+  title   L’ordinateur « Test Mac » a été ajouté
+  text    Sur l’ordinateur « Test Mac », appuyez maintenant sur « Continuer ».
+  below   C’est presque terminé. Ce téléphone doit encore joindre CortexKit.
+  button  Terminé
+  button  Retirer
+
 NoMatch
   title   Ajouter un ordinateur
   text    Ce code ne correspond pas. Utilisez celui que le nouvel ordinateur affiche maintenant.
@@ -745,6 +857,12 @@ NoCode
 OtherUse
   title   Ajouter un ordinateur
   text    Ce code sert à autre chose. Utilisez celui que le nouvel ordinateur affiche.
+  button  Scanner à nouveau
+  button  Fermer
+
+ThisComputer
+  title   Ajouter un ordinateur
+  text    C’est le code de cet ordinateur. Utilisez celui que le nouvel ordinateur affiche.
   button  Scanner à nouveau
   button  Fermer
 
@@ -962,6 +1080,131 @@ not reached, on a computer
   button  Saisir à nouveau
   button  Fermer
 
+a final refusal: NoRequest
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Ce code n’est plus valable. Le nouvel ordinateur en affiche un autre.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: Full
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Votre compte a atteint son nombre maximal d’ordinateurs. Retirez-en d’abord un.
+  text    Recommencez avec un nouveau code.
+  button  Ouvrir la liste des ordinateurs
+  button  Fermer
+
+a final refusal: Deleting
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Votre compte est en cours de suppression. Arrêtez d’abord la suppression.
+  text    Recommencez avec un nouveau code.
+  button  Fermer
+
+a final refusal: NoKey
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Cet ordinateur ne peut encore rien approuver pour votre compte.
+  text    Recommencez avec un nouveau code.
+  button  Fermer
+
+a final refusal: TooOften { until: Some(1798738920000) }
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Il y a eu trop de tentatives en peu de temps.
+  text    Recommencez avec un nouveau code.
+  button  Fermer
+
+a final refusal: Busy
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    CortexKit ne peut pas ajouter d’ordinateur pour le moment.
+  text    Recommencez avec un nouveau code.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: NetworkDiffers
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Il n’est pas sur le réseau de cet ordinateur.
+  text    Recommencez avec un nouveau code.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: Elsewhere
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    « Test Mac » appartient à un autre compte. Retirez-le d’abord de ce compte.
+  text    Recommencez avec un nouveau code.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: Here
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    « Test Mac » est déjà dans votre compte.
+  button  Ouvrir la liste des ordinateurs
+  button  Fermer
+
+a final refusal: KeyRetired
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Impossible d’ajouter l’ordinateur « Test Mac » de cette façon. Recommencez sur le nouvel ordinateur.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: ThreeFar { until: Some(1798738920000) }
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Vous avez ajouté trois ordinateurs d’autres réseaux au cours des dernières 24 heures.
+  text    Recommencez avec un nouveau code.
+  button  Fermer
+
+a final refusal: ChallengeOver
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Cela a pris trop de temps. Le nouvel ordinateur affiche un nouveau code.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: SignedOut
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Connectez-vous d’abord.
+  text    Recommencez avec un nouveau code.
+  button  Se connecter
+  button  Fermer
+
+a final refusal: SwitchedOff
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    Il n’est pas encore possible d’ajouter ainsi des ordinateurs à votre compte.
+  text    Recommencez avec un nouveau code.
+  button  Fermer
+
+a final refusal: Mistake
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    CortexKit a refusé. Recommencez avec un nouveau code.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: ThisComputer
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    C’est le code de cet ordinateur. Utilisez celui que le nouvel ordinateur affiche.
+  text    Recommencez avec un nouveau code.
+  button  Saisir à nouveau
+  button  Fermer
+
+a final refusal: Unknown
+  title   Ajouter un ordinateur
+  text    L’ordinateur « Test Mac » n’a pas été ajouté.
+  text    CortexKit a refusé. Recommencez avec un nouveau code.
+  button  Saisir à nouveau
+  button  Fermer
+
 Icon: [Ajouter] [Appuyer encore pour l’ajouter] [Connecter] [Appuyer encore pour le connecter]
 Fingerprint: [Ajouter avec votre empreinte] [Appuyer encore : ajouter avec votre empreinte] [Connecter avec votre empreinte] [Appuyer encore : connecter avec votre empreinte]
 Face: [Ajouter avec votre visage] [Appuyer encore : ajouter avec votre visage] [Connecter avec votre visage] [Appuyer encore : connecter avec votre visage]
@@ -982,6 +1225,32 @@ the card on another device
 the card, nobody knows where
   title   Un ordinateur a été ajouté
   text    « Test Mac » est dans votre compte.
+  button  Ce n’était pas moi : le retirer
+  button  Terminé
+
+the card, nothing was sent
+  title   Un ordinateur a été ajouté
+  text    « Test Mac » est dans votre compte.
+  text    Il fonctionne avec vos autres ordinateurs à partir de 18:42.
+  note    Ce téléphone ne l’a pas encore retiré. Vous pouvez réessayer.
+  button  Ce n’était pas moi : le retirer
+  button  Terminé
+
+the card, the answer got lost
+  title   Un ordinateur a été ajouté
+  text    « Test Mac » est dans votre compte.
+  text    Il fonctionne avec vos autres ordinateurs à partir de 18:42.
+  text    On ignore encore s’il a été retiré. Vous pouvez réessayer.
+  note    Ce téléphone ne peut pas joindre CortexKit.
+  button  Ce n’était pas moi : le retirer
+  button  Terminé
+
+the card, a day later
+  title   Un ordinateur a été ajouté
+  text    « Test Mac » est dans votre compte.
+  text    Il fonctionne avec vos autres ordinateurs à partir de 18:42.
+  text    On ignore si l’ordinateur « Test Mac » a été retiré. Regardez la liste de vos ordinateurs.
+  note    Ce téléphone ne peut pas joindre CortexKit.
   button  Ce n’était pas moi : le retirer
   button  Terminé
 

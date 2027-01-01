@@ -3,19 +3,20 @@
 use std::{fmt::Write as _, fs, path::Path};
 
 use add_computer_page::{
-    Added, CheckBy, Checked, Computer, Device, Event, Failure, Link, Member, Network, News,
-    NotTaken, On, Page, Place, Prepared, Press, Sent, System, TakenBack, Text, words,
+    Added, Approved, CheckBy, Checked, Computer, Device, Event, Exchanged, Failure, Link, Member,
+    Network, News, NotTaken, On, Page, Place, Prepared, Press, Refusal, Sent, Standing, System,
+    TakenBack, Text, words,
 };
-use sentences::{Language, Sentence, text};
+use sentences::{Language, Sentence};
 
 use crate::app::{
-    AT_1842, App, COMPUTER, PHONE, computer, frankfurt, madrid, number, request, two,
+    AT_1842, App, COMPUTER, PHONE, computer, frankfurt, madrid, number, request, shown, two,
 };
 
 const LONG: &str = "The big old computer from the office on the second floor by the window";
 
 fn put(out: &mut String, mark: &str, sentence: &Sentence) {
-    writeln!(out, "  {mark} {}", text(sentence)).unwrap();
+    writeln!(out, "  {mark} {}", shown(sentence)).unwrap();
 }
 
 fn write(out: &mut String, name: &str, page: &Page, language: Language) {
@@ -77,6 +78,7 @@ fn failures() -> Vec<Failure> {
         CodeOver,
         NoCode,
         OtherUse,
+        ThisComputer,
         NoAnswer,
         TooManyWrong,
         TooOften,
@@ -125,6 +127,11 @@ fn pages(language: Language) -> String {
     app.give(Event::CameraForbidden);
     show("the camera is forbidden", &app);
     show("the digits", &App::new(COMPUTER));
+    let mut app = App::new(COMPUTER);
+    let exchange = app.exchange();
+    let own = Exchanged::Refused(Refusal::ThisComputer);
+    app.give(Event::Exchanged(exchange, own));
+    show("the digits, after the code of this computer itself", &app);
     let mut app = App::new(PHONE);
     app.exchange();
     show("looking", &app);
@@ -144,6 +151,12 @@ fn pages(language: Language) -> String {
         "the same network, on a computer",
         &asks(COMPUTER, "Test Mac", new, near(), two()),
     );
+    let mut one_asks = two();
+    one_asks[0].asks_there = true;
+    let mut app = asks(COMPUTER, "Test Mac", new, near(), one_asks);
+    show("one that asks somebody there first", &app);
+    app.done(0);
+    show("done, and one asks somebody there first", &app);
     show(
         "another network",
         &asks(PHONE, "Test Mac", new, far(), two()),
@@ -336,6 +349,40 @@ fn pages(language: Language) -> String {
     show("removing", &app);
     app.give(Event::TakenBack(number!(orders, TakeBack), TakenBack::Done));
     show("removed", &app);
+    for on in [PHONE, tablet, COMPUTER] {
+        let mut app = asks(on, "Test Mac", new, far(), two());
+        app.done(600_000);
+        app.now += 500;
+        let orders = app.press(Press::Remove);
+        app.give(Event::Closed);
+        let lock = TakenBack::NoScreenLock;
+        app.give(Event::TakenBack(number!(orders, TakeBack), lock));
+        show("removing wasn’t possible, and the page was closed", &app);
+    }
+    let mut app = asks(PHONE, "Test Mac", new, far(), two());
+    app.done(600_000);
+    app.now += 500;
+    let orders = app.press(Press::Remove);
+    let lost = TakenBack::NoAnswer;
+    app.give(Event::TakenBack(number!(orders, TakeBack), lost));
+    let orders = app.wait(1_000);
+    let stopped = TakenBack::Stopped;
+    app.give(Event::TakenBack(number!(orders, TakeBack), stopped));
+    show("removing was stopped after a lost answer", &app);
+    for (name, paired) in [
+        ("the ten minutes are over, and nobody answers", two()),
+        (
+            "the ten minutes of the first computer are over, and nobody answers",
+            Vec::new(),
+        ),
+    ] {
+        let mut app = asks(PHONE, "Test Mac", new, far(), paired);
+        app.done(600_000);
+        let orders = app.wait(600_000);
+        let look = number!(orders, Approve);
+        app.give(Event::Approved(look, Approved::NoAnswer));
+        show(name, &app);
+    }
 
     // Everything that can go wrong, on a page that has the new computer's name.
     let mut app = asks(PHONE, "Test Mac", new, near(), two());
@@ -379,6 +426,43 @@ fn pages(language: Language) -> String {
         language,
     );
 
+    for reason in [
+        Refusal::NoRequest,
+        Refusal::Full,
+        Refusal::Deleting,
+        Refusal::NoKey,
+        Refusal::TooOften {
+            until: Some(AT_1842),
+        },
+        Refusal::Busy,
+        Refusal::NetworkDiffers,
+        Refusal::Elsewhere,
+        Refusal::Here,
+        Refusal::KeyRetired,
+        Refusal::ThreeFar {
+            until: Some(AT_1842),
+        },
+        Refusal::ChallengeOver,
+        Refusal::SignedOut,
+        Refusal::SwitchedOff,
+        Refusal::Mistake,
+        Refusal::ThisComputer,
+        Refusal::Unknown,
+    ] {
+        let mut app = asks(COMPUTER, "Test Mac", new, near(), two());
+        let (_, orders) = app.approve();
+        app.give(Event::Approved(
+            number!(orders, Approve),
+            Approved::Ended(reason),
+        ));
+        write(
+            &mut out,
+            &format!("a final refusal: {reason:?}"),
+            &app.adding.page(),
+            language,
+        );
+    }
+
     for check in [
         CheckBy::Icon,
         CheckBy::Fingerprint,
@@ -406,7 +490,7 @@ fn pages(language: Language) -> String {
                 let main = words::page(language, &app.adding.page(), &clock)
                     .main
                     .unwrap();
-                write!(out, " [{}]", text(&main)).unwrap();
+                write!(out, " [{}]", shown(&main)).unwrap();
             }
         }
         out.push('\n');
@@ -429,15 +513,40 @@ fn pages(language: Language) -> String {
         };
         write(&mut out, name, &Added::new(PHONE, news).page(), language);
     }
-    writeln!(out, "{}", text(&words::press_continue_there(language))).unwrap();
-    let notice = words::notice(language, &"Test Mac".into(), None, Some(AT_1842), &madrid());
+    for (name, answer) in [
+        ("the card, nothing was sent", TakenBack::NotSent),
+        ("the card, the answer got lost", TakenBack::NoAnswer),
+    ] {
+        let news = News {
+            request: request(),
+            name: "Test Mac".into(),
+            by: None,
+            works_at: Some(AT_1842),
+        };
+        let mut card = Added::new(PHONE, news);
+        let press = Event::Pressed(card.page().main.unwrap().key);
+        let read = number!(card.handle(0, press), ReadAdds);
+        let orders = card.handle(0, Event::Standing(read, Standing::Waiting));
+        card.handle(0, Event::TakenBack(number!(orders, TakeBack), answer));
+        write(&mut out, name, &card.page(), language);
+        if answer == TakenBack::NoAnswer {
+            let mut now = 0;
+            while let Some(at) = card.wakes_at() {
+                now = at.max(now);
+                card.handle(now, Event::Woke);
+            }
+            write(&mut out, "the card, a day later", &card.page(), language);
+        }
+    }
+    writeln!(out, "{}", shown(&words::press_continue_there(language))).unwrap();
+    let notice = words::notice(language, &"Test Mac".into(), None, Some(AT_1842));
     for sentence in [
         Some(notice.title),
         Some(notice.text),
         notice.later,
         Some(notice.remove),
     ] {
-        writeln!(out, "{}", text(&sentence.unwrap())).unwrap();
+        writeln!(out, "{}", shown(&sentence.unwrap())).unwrap();
     }
     out
 }

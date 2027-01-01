@@ -32,6 +32,47 @@ account_unreachable
     without since: Your CortexKit account can’t be reached at the moment. On the same network, your devices still connect.
         help: Check whether a firewall or a proxy blocks rdv.cortexkit.io.
 
+add_computer_already_connected
+    all: This computer is already in your account and works with your other computers.
+    on studio: studio is already in your account and works with your other computers.
+    on one without a name: That computer is already in your account and works with your other computers.
+
+add_computer_in_other_account
+    all: This computer is already in an account.
+        help: To use it in another one, take it out of that account first.
+    on studio: studio is already in an account.
+        help: To use it in another one, take it out of that account first.
+    on one without a name: That computer is already in an account.
+        help: To use it in another one, take it out of that account first.
+
+add_computer_not_confirmed
+    all: Nobody confirmed on this computer, so it shows no code.
+    on studio: Nobody confirmed on studio, so it shows no code.
+    on one without a name: Nobody confirmed on that computer, so it shows no code.
+
+add_computer_over
+    all: This code isn’t in use any more.
+        help: Show a new one.
+
+add_computer_too_many_codes
+    all: Too many codes were used up without adding this computer.
+        help: Wait a while, then show a new one.
+    on studio: Too many codes were used up without adding studio.
+        help: Wait a while, then show a new one.
+    on one without a name: Too many codes were used up without adding that computer.
+        help: Wait a while, then show a new one.
+
+add_computer_waiting
+    all: This computer is already allowed and is still being added.
+        help: Finish that first. To undo it, run the command.
+        command: ck account devices leave
+    on studio: studio is already allowed and is still being added.
+        help: Finish that first. To undo it, run the command.
+        command: ck account devices leave
+    on one without a name: That computer is already allowed and is still being added.
+        help: Finish that first. To undo it, run the command.
+        command: ck account devices leave
+
 address_unusable
     all: Another program uses model.json, so devices connect through your account and not directly.
         help: Free the port or change the address, then restart Connected Devices.
@@ -91,6 +132,70 @@ codes_differ
     all: The codes on the two devices don’t match, so nothing was paired. Somebody may have got in between them.
         help: Try it again on a network that you trust.
 
+companion_not_accepted
+    all: This computer isn’t added completely yet.
+        help: Press Continue first.
+    on studio: studio isn’t added completely yet.
+        help: Press Continue first.
+    on one without a name: That computer isn’t added completely yet.
+        help: Press Continue first.
+
+companion_not_added_by_code
+    all: This computer wasn’t added with a code, so Alfonso can’t come along by itself.
+        help: Sign in to Alfonso.
+    on studio: studio wasn’t added with a code, so Alfonso can’t come along by itself.
+        help: Sign in to Alfonso there.
+    on one without a name: That computer wasn’t added with a code, so Alfonso can’t come along by itself.
+        help: Sign in to Alfonso there.
+
+companion_not_allowed
+    all: Alfonso on this computer couldn’t be added to your account by itself.
+        help: Sign in to Alfonso.
+    on studio: Alfonso on studio couldn’t be added to your account by itself.
+        help: Sign in to Alfonso there.
+    on one without a name: Alfonso on that computer couldn’t be added to your account by itself.
+        help: Sign in to Alfonso there.
+
+computer_add_unfinished
+    all: This isn’t a code for adding a computer. Enter the twelve digits that the new computer shows, or scan its code.
+    reason wrong_code: The code didn’t match. The new computer shows another one now; use that.
+    reason too_many_codes: Too many codes didn’t work. Wait a while before you try again.
+    reason no_answer: The new computer didn’t answer in time. Check that it’s on and still shows a code.
+    reason update_here: This computer’s Connected Devices is too old for this. Update it, then try again.
+    reason update_there: Connected Devices on the new computer is too old for this. Update it there, then try again.
+    reason in_other_account: The new computer is already in another account. Take it out of that account first.
+    reason this_computer: This is the code of this computer. Enter it on a device that you already have in your account.
+    reason not_enrolled: This computer isn’t in your CortexKit account, so it can’t add another one.
+    reason not_offered: Your account can’t add computers with a code yet.
+    reason not_connected: Your account can’t be reached at the moment. Check the internet connection.
+    reason busy: This computer is already adding another one. Finish that first.
+    reason changed: Something about the new computer changed in the meantime. Look at it again before you allow it.
+    reason over: This was already answered, or the time for it ran out.
+    reason already_joined: The new computer is in your account already. To take it out again, remove it from your account.
+    reason declined: You didn’t allow the new computer, so it wasn’t added.
+    reason not_stored: The new computer couldn’t save your answer, so it wasn’t added. Try again with a new code.
+    reason interrupted: This computer restarted too early, so the new one wasn’t added. Try again with a new code.
+    reason ended: The new computer didn’t join in time, so it wasn’t added. Try again with a new code.
+    reason add_not_found: No computer waits with this code any more. Show a new one there.
+    reason enroll_limit: Your account has as many devices as it can hold. Remove one first.
+    reason account_deletion_pending: Your account is about to be deleted, so no computer can be added.
+    reason approval_unavailable: Your account doesn’t take approvals at the moment. Try again later.
+    reason add_limit: Your account asks you to wait before you add another computer.
+    reason rate_limited: Your account asks you to wait before you try again.
+    reason enroll_conflict: The new computer is in your account already.
+    reason key_retired: The new computer needs a new key for your account. Start again there.
+    reason service_refused: The new computer couldn’t be added. Try again with a new code.
+    reason update_here, on studio: Connected Devices on studio is too old for this. Update it there, then try again.
+    reason update_here, on one without a name: Connected Devices on the computer that adds the new one is too old for this. Update it there, then try again.
+    reason this_computer, on studio: This is the code of studio itself. Enter it on a device that you already have in your account.
+    reason this_computer, on one without a name: This is the code of the same computer on which you entered it. Enter it on a device that you already have in your account.
+    reason not_enrolled, on studio: studio isn’t in your CortexKit account, so it can’t add another one.
+    reason not_enrolled, on one without a name: The computer that should add the new one isn’t in your CortexKit account, so it can’t add another one.
+    reason busy, on studio: studio is already adding another one. Finish that first.
+    reason busy, on one without a name: That computer is already adding another one. Finish that first.
+    reason interrupted, on studio: studio restarted too early, so the new one wasn’t added. Try again with a new code.
+    reason interrupted, on one without a name: The computer that should add the new one restarted too early, so the new one wasn’t added. Try again with a new code.
+
 computer_away
     all: studio hasn’t been reached since 09:00. It may be off, asleep or offline.
     without since: studio can’t be reached. It may be off, asleep or offline.
@@ -147,6 +252,10 @@ computer_restarting
         help: Try again in a minute.
     target without a name: CortexKit is restarting on that computer.
         help: Try again in a minute.
+
+computer_waiting_for_continue
+    all: studio waits for somebody to press Continue there.
+    target without a name: That computer waits for somebody to press Continue there.
 
 connection_lost
     all: The connection to studio was lost before the answer came.
@@ -631,6 +740,50 @@ accept_new_account_key (sentence)
     all, on Laptop: Accept the new signing key of your CortexKit account on Laptop? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
     all, on one without a name: Accept the new signing key of your CortexKit account on one of your computers? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
 
+add_computer_to_account (sentence)
+    network same, replacement no, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer.
+    network same, replacement no, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop.
+    network same, replacement no, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval.
+    network same, others 1, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other.
+    network same, others 1, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other.
+    network same, others 1, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other.
+    network same, replacement yes, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It replaces “old studio”.
+    network same, replacement yes, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It replaces “old studio”.
+    network same, replacement yes, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It replaces “old studio”.
+    network same, others 1, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other. It replaces “old studio”.
+    network same, others 1, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other. It replaces “old studio”.
+    network same, others 1, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other. It replaces “old studio”.
+    network same, others 5, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others.
+    network same, others 5, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others.
+    network same, others 5, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others.
+    network same, others 5, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others. It replaces “old studio”.
+    network same, others 5, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others. It replaces “old studio”.
+    network same, others 5, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others. It replaces “old studio”.
+    network other, replacement no, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes.
+    network other, replacement no, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It isn’t on your network, so it has to wait ten minutes.
+    network other, replacement no, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It isn’t on your network, so it has to wait ten minutes.
+    network other, others 1, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes.
+    network other, others 1, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other. It isn’t on your network, so it has to wait ten minutes.
+    network other, others 1, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other. It isn’t on your network, so it has to wait ten minutes.
+    network other, replacement yes, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, replacement yes, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, replacement yes, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, others 1, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, others 1, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, others 1, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, others 5, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes.
+    network other, others 5, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others. It isn’t on your network, so it has to wait ten minutes.
+    network other, others 5, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others. It isn’t on your network, so it has to wait ten minutes.
+    network other, others 5, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, others 5, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network other, others 5, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others. It isn’t on your network, so it has to wait ten minutes. It replaces “old studio”.
+    network same, replacement no, scope more, but no others: Add “workshop”? It can use your sign-ins and keys, and works with this computer and others.
+    network same, replacement no, scope more, but no others, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and others.
+    network same, replacement no, scope more, but no others, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and others.
+    network same, replacement yes, scope this_only, but no replaces: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It replaces an earlier entry.
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It replaces an earlier entry.
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It replaces an earlier entry.
+
 allow_alfonso_to_answer_approvals (sentence)
     all: Let Alfonso on this computer answer approvals from “studio”?
     all, on Laptop: Let Alfonso on Laptop answer approvals from “studio”?
@@ -833,6 +986,18 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
     all, on one without a name: The computer asking for approval was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
 
+leave_account_on_this_computer (sentence)
+    last_approver yes, main yes: Take “studio” out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    last_approver yes, main no: Take “studio” out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.
+    last_approver no, main yes: Take “studio” out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others.
+    last_approver no, main no: Take “studio” out of your account? It loses the shared sign-ins and keys, and its pairings end.
+
+pair_approved_computer (sentence)
+    here named: Pair “garden” with “studio” (key 4f7k)? “attic” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    here this_computer: Pair this computer with “studio” (key 4f7k)? “attic” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    here this_computer, on Laptop: Pair Laptop with “studio” (key 4f7k)? “attic” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    here this_computer, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “attic” allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+
 pair_computer (sentence)
     access pair_only, introduces none: Pair this computer with “studio” (key 4f7k)? Only if both computers show the code 482913.
     access pair_only, introduces none, on Laptop: Pair Laptop with “studio” (key 4f7k)? Only if both computers show the code 482913.
@@ -1005,6 +1170,12 @@ pair_introduced_computer (sentence)
     here named: Pair “garden” with “studio” (key 4f7k)? “attic” vouches for it. It shares like a computer you pair by hand.
     here this_computer: Pair this computer with “studio” (key 4f7k)? “attic” vouches for it. It shares like a computer you pair by hand.
 
+pair_introduced_computer_with_alfonso (sentence)
+    here named: Pair “garden” with “studio” (key 4f7k)? “attic” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    here this_computer: Pair this computer with “studio” (key 4f7k)? “attic” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    here this_computer, on Laptop: Pair Laptop with “studio” (key 4f7k)? “attic” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+    here this_computer, on one without a name: Pair one of your computers with “studio” (key 4f7k)? “attic” vouches for it. The new one shares like one you pair by hand, and may bring its own Alfonso.
+
 pair_qr_device (sentence)
     access group, approves no, class phone, proof none: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access?
     access group, approves no, class phone, proof verified: Pair “Pixel 9” (key 4f7k) as a phone with “Family” access (release build verified)?
@@ -1124,6 +1295,11 @@ set_local_approval_key_on_computers (sentence)
     all: Let Alfonso use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
     all, on Laptop: Let Alfonso on Laptop use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
     all, on one without a name: Let Alfonso on one of your computers use a new approval key? What you allow with it can count on your other computers, too. You can switch that off on each of them.
+
+show_add_computer_code (sentence)
+    all: Show the code for adding this computer to an account?
+    all, on Laptop: Show the code for adding Laptop to an account?
+    all, on one without a name: Show the code for adding the computer asking for approval to an account?
 
 start_as_new_computer (sentence)
     all: Give this computer a new identity in Connected Devices? Every pairing on it ends.

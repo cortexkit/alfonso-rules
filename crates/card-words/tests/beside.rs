@@ -242,6 +242,141 @@ fn a_question_for_a_computer_that_was_set_up_again_is_only_translated_if_every_w
     }
 }
 
+/// The questions that come with a new computer: the English as the service writes it, and its words.
+fn adding_questions() -> Vec<(String, Value)> {
+    let all: Value = serde_json::from_str(include_str!(
+        "../fixtures/adding-questions-v1/questions.json"
+    ))
+    .unwrap();
+    let all: Vec<_> = (all.as_array().unwrap().iter())
+        .map(|one| {
+            (
+                one["summary"].as_str().unwrap().to_owned(),
+                one["words"].clone(),
+            )
+        })
+        .collect();
+    assert_eq!(all.len(), 21);
+    all
+}
+
+#[test]
+fn the_questions_for_a_new_computer_are_said_in_each_language() {
+    for language in Language::ALL {
+        let mut page = String::new();
+        for (filed, words) in adding_questions() {
+            let read = |on: &Where| read_from(&filed, &words, "callosum", on, language);
+            // On the computer itself the English is there already.
+            let here = read(&Where::Here);
+            assert_eq!(here.is_none(), language == Language::English, "{filed}");
+            let here = here.unwrap_or_else(|| filed.clone());
+            let named = read(&on_computer("Workshop", Some("c1"), language)).unwrap();
+            let unnamed = read(&on_computer("", None, language)).unwrap();
+            let values = &words["values"];
+            let has_own_name = words["code"] == "leave_account_on_this_computer"
+                || values.get("local_computer").is_some();
+            assert_eq!(named.contains("Workshop"), !has_own_name, "{named}");
+            for line in [&here, &named, &unnamed] {
+                for value in [
+                    "introducer",
+                    "key",
+                    "local_computer",
+                    "name",
+                    "replaces",
+                    "target",
+                ] {
+                    if let Some(name) = values.get(value).and_then(Value::as_str) {
+                        assert!(line.contains(name), "{line} has no {name}");
+                    }
+                }
+            }
+            for there in [&named, &unnamed] {
+                // “where” and “there” have “here” in them, so a word has to begin with it.
+                let line = format!(" {}", there.to_lowercase());
+                for word in on_the_computer(language) {
+                    let word = if language == Language::SimplifiedChinese {
+                        word.to_owned()
+                    } else {
+                        format!(" {word}")
+                    };
+                    assert!(!line.contains(&word), "{there}");
+                }
+                assert!(!line.contains(" diese"), "{there}");
+            }
+            page.push_str(&format!(
+                "{filed}\n    {here}\n    {named}\n    {unnamed}\n"
+            ));
+        }
+        whole_cards::compare("adding-questions", language, &page);
+    }
+}
+
+/// The service writes straight quotation marks and ours are typographic, and that's the only difference that may be there. A yes to another
+/// English would be a yes to something else, so then no translation stands beside it.
+#[test]
+fn a_question_for_a_new_computer_is_only_translated_if_every_word_is_the_same() {
+    for (filed, words) in adding_questions() {
+        for language in Language::ALL {
+            let on = on_computer("Workshop", Some("c1"), language);
+            let is_read = |text: &str| read_from(text, &words, "callosum", &on, language).is_some();
+            assert!(is_read(&filed), "{filed}");
+            let all: Vec<&str> = filed.split(' ').collect();
+            for at in 0..all.len() {
+                let mut other = all.clone();
+                other[at] = "never";
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+                other.remove(at);
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+                other.splice(at..at, [all[at], all[at]]);
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+            }
+        }
+        // The other way round, the same English with words that say something else.
+        let Some(values) = words["values"].as_object() else {
+            continue;
+        };
+        for (name, value) in values {
+            let mut wrong = words.clone();
+            if value == "this_computer" {
+                wrong["values"]["local_computer"] = json!("Loft");
+            }
+            wrong["values"][name] = match value.as_str() {
+                Some("yes") => json!("no"),
+                Some("no") => json!("yes"),
+                Some("same") => json!("other"),
+                Some("other") => json!("same"),
+                Some("this_only") => json!("more"),
+                Some("more") => json!("this_only"),
+                Some("this_computer") => json!("named"),
+                Some("named") => json!("this_computer"),
+                Some(_) => json!("Loft"),
+                None => json!(value.as_u64().unwrap() + 1),
+            };
+            let read = read_from(&filed, &wrong, "callosum", &Where::Here, Language::German);
+            assert_eq!(read, None, "{filed}: {name}");
+        }
+    }
+}
+
+#[test]
+fn straight_and_typographic_marks_of_the_service_are_the_same_question() {
+    for (filed, words) in adding_questions() {
+        let on = on_computer("Workshop", Some("c1"), Language::German);
+        let read = |text: &str| read_from(text, &words, "callosum", &on, Language::German);
+        let straight = read(&filed);
+        assert!(straight.is_some());
+        // Ours: every other mark opens.
+        let parts: Vec<&str> = filed.split('"').collect();
+        let mut typographic = parts[0].to_owned();
+        for (at, part) in parts[1..].iter().enumerate() {
+            typographic.push(if at % 2 == 0 { '“' } else { '”' });
+            typographic.push_str(part);
+        }
+        assert_eq!(read(&typographic), straight, "{typographic}");
+        assert_eq!(read(&filed.replace('’', "'")), straight, "{filed}");
+    }
+}
+
 /// On a phone, “this computer” and “here” would be the phone, so the question about another account names the computer that asks.
 #[test]
 fn the_question_about_another_account_never_takes_the_phone_for_the_computer() {

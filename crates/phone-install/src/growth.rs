@@ -1,10 +1,11 @@
 //! The new access a review says an automation would gain. Only the access comparison identifies permissions;
 //! the other rows describe changes like a new schedule or script, not access the person must explicitly allow.
 
+use cortexkit_causes::{Phrase, Text};
 use phone_approval::hidden::{is_blank, is_faithful};
 use phone_approval::unseen::line;
 use serde::Deserialize;
-use serde_json::value::RawValue;
+use serde_json::{Value, value::RawValue};
 
 use crate::reading::{Notes, Reader, Wrong};
 use crate::review::Prose;
@@ -153,10 +154,22 @@ pub enum More {
         source: String,
     },
     /// The template settings changed.
-    TemplateSettingsChanged,
+    TemplateSettingsChanged(TemplateSays),
     /// The flow template changed.
-    TemplateChanged,
+    TemplateChanged(TemplateSays),
 }
+
+/// What exactly a template allows more, as Automations says it. An older computer says neither.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct TemplateSays {
+    /// One phrase for each change, for a page in the person's language. They are all there, also when the text was cut.
+    pub words: Vec<Phrase>,
+    /// The same as an English text.
+    pub text: Option<Prose>,
+}
+
+/// They come from JSON, which has no number that isn't equal to itself.
+impl Eq for TemplateSays {}
 
 impl Recipient {
     fn read(item: &str) -> Self {
@@ -177,7 +190,7 @@ struct Claim {
 
 impl More {
     pub(crate) fn read(raw: &RawValue, place: String, notes: &Notes) -> Option<Self> {
-        let mut row = Reader::of(raw, place, &["kind", "item", "text"], notes)?;
+        let mut row = Reader::of(raw, place, &["kind", "item", "text", "words"], notes)?;
         let kind = growth_word(&mut row, "kind")?;
         let item = growth_word(&mut row, "item")?;
         if !is_faithful(&item, false) {
@@ -197,6 +210,10 @@ impl More {
             | Self::OperationSpends(op)
             | Self::DelegateAdded(op) => op.text = row.maybe_prose("text"),
             Self::ModelSpend { text } => *text = row.maybe_prose("text"),
+            Self::TemplateSettingsChanged(says) | Self::TemplateChanged(says) => {
+                says.text = row.maybe_prose("text");
+                says.words = row.maybe("words").map_or_else(Vec::new, phrases);
+            }
             _ if row.has("text") => row.wrong("text", Wrong::NotKnown { word: None }),
             _ => {}
         }
@@ -301,13 +318,25 @@ impl More {
             },
             "event_trigger_added" => Self::EventTrigger { source: line(item) },
             "template_changed" => match item {
-                "params" => Self::TemplateSettingsChanged,
-                "template" => Self::TemplateChanged,
+                "params" => Self::TemplateSettingsChanged(TemplateSays::default()),
+                "template" => Self::TemplateChanged(TemplateSays::default()),
                 _ => return Err("item"),
             },
             _ => return Err("kind"),
         })
     }
+}
+
+/// All of them, or none: a list with a part missing would sound like less than what is allowed.
+fn phrases(all: Vec<Value>) -> Vec<Phrase> {
+    let phrase = |one: &Value| match Text::from_json(one) {
+        Ok(Text::Phrase(phrase)) => Some(phrase),
+        _ => None,
+    };
+    all.iter()
+        .map(phrase)
+        .collect::<Option<_>>()
+        .unwrap_or_default()
 }
 
 fn growth_word(row: &mut Reader<'_, '_>, name: &str) -> Option<String> {

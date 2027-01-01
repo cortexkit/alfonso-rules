@@ -103,6 +103,11 @@ recovery_key_differs_from_fleet = { $computer ->
        *[other] La clé de récupération sur { $computer } est différente de celle de vos autres ordinateurs.
     }
     .help = Utilisez la même clé de récupération sur tous. Vos sauvegardes dans le cloud ont peut-être encore besoin de celle que vous remplacez.
+recovery_key_earlier = Les sessions et les clés de cette sauvegarde ne s’ouvrent qu’avec une clé de récupération que vous aviez auparavant.
+    .help = { $needs_key_id ->
+        [missing] Saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant. Une mauvaise clé ne change rien, et vous pouvez en saisir une autre.
+       *[other] Saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant. Si vous avez noté les identifiants de vos clés, cherchez { $needs_key_id }. Une mauvaise clé ne change rien, et vous pouvez en saisir une autre.
+    }
 recovery_key_elsewhere = Un autre ordinateur a une clé de récupération que ce coffre n’utilise pas encore.
     .help = { $computer ->
         [here] Utilisez la même clé de récupération ici.
@@ -119,6 +124,28 @@ recovery_key_unreadable = Le coffre ne peut pas lire sa clé de récupération e
     .help = Vérifiez la clé de récupération avant de compter dessus.
 recovery_key_wrong = Cette clé de récupération n’ouvre pas la sauvegarde.
     .help = Saisissez celle que vous aviez quand cette sauvegarde a été faite. Elle est peut-être plus ancienne que celle que vous utilisez maintenant.
+recovery_lock_mismatch = { $computer ->
+        [here] Les informations enregistrées dans votre sauvegarde dans le cloud ne correspondent pas à la clé de récupération qui y est indiquée. Cet ordinateur ne peut donc pas utiliser cette clé. Rien ne change sur cet ordinateur.
+        [unnamed] Les informations enregistrées dans votre sauvegarde dans le cloud ne correspondent pas à la clé de récupération qui y est indiquée. L’autre ordinateur ne peut donc pas utiliser cette clé. Rien ne change sur l’autre ordinateur.
+       *[other] Les informations enregistrées dans votre sauvegarde dans le cloud ne correspondent pas à la clé de récupération qui y est indiquée. Cette clé ne peut donc pas être utilisée sur { $computer }. Rien ne change sur cet ordinateur.
+    }
+    .help = Si le problème persiste, vérifiez si votre sauvegarde contient un ordinateur que vous ne reconnaissez pas.
+recovery_lock_needs_person = { $computer ->
+        [here] La clé de récupération de votre compte n’ouvre pas encore les sessions et les clés sauvegardées dans le cloud pour cet ordinateur.
+        [unnamed] La clé de récupération de votre compte n’ouvre pas encore les sessions et les clés sauvegardées dans le cloud pour l’autre ordinateur.
+       *[other] La clé de récupération de votre compte n’ouvre pas encore les sessions et les clés sauvegardées dans le cloud pour { $computer }.
+    }
+    .help = Si cette clé de récupération est la vôtre, demandez au coffre de l’accepter et confirmez que c’est vous. Vous n’avez pas besoin de vos mots de récupération pour cela.
+recovery_lock_wrong_entry = { $own_words ->
+        [open] Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs. { $computer ->
+                [here] Vos 24 mots permettent toujours d’ouvrir la sauvegarde de cet ordinateur.
+                [unnamed] Vos 24 mots permettent toujours d’ouvrir la sauvegarde de l’autre ordinateur.
+               *[other] Vos 24 mots permettent toujours d’ouvrir la sauvegarde de { $computer }.
+            }
+        [missing] Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs.
+       *[other] Les informations enregistrées pour votre clé de récupération dans la sauvegarde dans le cloud ne vous appartiennent pas. Quelqu’un contrôle peut-être l’un de vos ordinateurs.
+    }
+    .help = Vérifiez les ordinateurs de votre sauvegarde et retirez ceux que vous ne connaissez pas.
 recovery_write_failed = Le coffre n’a pas pu finir de vérifier ou d’enregistrer ses données de récupération.
     .help = Vérifiez l’espace disque et les droits d’accès au dossier, puis redémarrez « { -credential-vault } ».
 renewal_delayed = Le renouvellement d’une session prend trop de temps.
@@ -133,6 +160,11 @@ restore_chat_key_conflict = { $count ->
        *[other] Certaines anciennes discussions ne s’ouvriront peut-être pas, car { $count } de leurs clés n’ont pas pu être reprises de la sauvegarde.
     }
     .help = Gardez la sauvegarde. Ce qui manque n’existe peut-être nulle part ailleurs.
+restore_earlier_recovery_key = Les sessions et les clés de cette sauvegarde n’ont pas été restaurées, car elles ne s’ouvrent qu’avec une clé de récupération que vous aviez auparavant.
+    .help = { $needs_key_id ->
+        [missing] Restaurez de nouveau cette sauvegarde et saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant.
+       *[other] Restaurez de nouveau cette sauvegarde et saisissez aussi les mots de récupération d’une clé de récupération que vous aviez auparavant. Si vous avez noté les identifiants de vos clés, cherchez { $needs_key_id }.
+    }
 restore_not_accepted = { $count ->
         [0] Le coffre n’a pas pu reprendre des éléments enregistrés de la sauvegarde.
         [1] Le coffre n’a pas pu reprendre un élément enregistré de la sauvegarde.

@@ -18,6 +18,13 @@ the digits
   button  Devam et
   button  Vazgeç
 
+the digits, after the code of this computer itself
+  title   Bilgisayar ekleyin
+  text    Girdiğiniz kod bu bilgisayara ait. Yeni bilgisayarın gösterdiği kodu kullanın.
+  field   Digits
+  button  Devam et
+  button  Vazgeç
+
 looking
   title   Bilgisayar ekleyin
   text    Bilgisayar aranıyor…
@@ -34,7 +41,7 @@ the same network
      -    Bu telefon
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 the same network, on a tablet
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -47,7 +54,7 @@ the same network, on a tablet
      -    Bu tablet
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 the same network, on a computer
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -60,7 +67,32 @@ the same network, on a computer
      -    Bu bilgisayar
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Kimlik doğrulamasıyla ekle
-  button  Ekleme
+  button  Reddet
+
+one that asks somebody there first
+  title   “Test Mac” bilgisayarlarınıza eklensin mi?
+  text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu bilgisayarla aynı ağda.
+  heading Birlikte çalışacağı cihazlar
+     -    mac-studio
+             önce oradaki kişiye sorar
+     -    Test VM
+             yeniden açılınca
+     -    Bu bilgisayar
+  below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  check   Kimlik doğrulamasıyla ekle
+  button  Reddet
+
+done, and one asks somebody there first
+  title   “Test Mac” eklendi
+  text    Şimdi “Test Mac” bilgisayarında “Devam et” düğmesine basın. Ardından bilgisayarlarınızla birlikte çalışır.
+  heading Birlikte çalışacağı cihazlar
+     -    mac-studio
+             önce oradaki kişiye sorar
+     -    Test VM
+             yeniden açılınca bağlanır
+     -    Bu bilgisayar
+  below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  button  Bitti
 
 another network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -75,7 +107,7 @@ another network
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 another network, on a tablet
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -90,7 +122,7 @@ another network, on a tablet
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 another network, on a computer
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -105,7 +137,7 @@ another network, on a computer
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 another network, no place
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -120,7 +152,7 @@ another network, no place
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 another network, only the country
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -135,7 +167,7 @@ another network, only the country
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 another network, after the first press
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -150,14 +182,14 @@ another network, after the first press
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   check   Eklemek için yeniden bas
-  button  Ekleme
+  button  Reddet
 
 the first computer of a phone, the same network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu telefonla aynı ağda.
   below   Bu telefonun ilk bilgisayarı. Bu telefon onu hemen kullanabilir ve sorularını cevaplayabilir.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 the first computer of a phone, another network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -165,14 +197,14 @@ the first computer of a phone, another network
   text    Yalnızca onu kendiniz kuruyorsanız ekleyin. Bu kodu size biri gönderdiyse eklemeyin.
   below   Bu telefonun ilk bilgisayarı. Bu telefon onu on dakika sonra kullanabilir ve sorularını cevaplayabilir. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 the first computer of a tablet, the same network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu tabletle aynı ağda.
   below   Bu tabletin ilk bilgisayarı. Bu tablet onu hemen kullanabilir ve sorularını cevaplayabilir.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 the first computer of a tablet, another network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -180,7 +212,7 @@ the first computer of a tablet, another network
   text    Yalnızca onu kendiniz kuruyorsanız ekleyin. Bu kodu size biri gönderdiyse eklemeyin.
   below   Bu tabletin ilk bilgisayarı. Bu tablet onu on dakika sonra kullanabilir ve sorularını cevaplayabilir. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 the first computer of a computer, the same network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -189,7 +221,7 @@ the first computer of a computer, the same network
      -    Bu bilgisayar
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Kimlik doğrulamasıyla ekle
-  button  Ekleme
+  button  Reddet
 
 the first computer of a computer, another network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -200,7 +232,7 @@ the first computer of a computer, another network
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 a very long name
   title   “The big old computer from the office on the second floor by the…” bilgisayarlarınıza eklensin mi?
@@ -211,7 +243,7 @@ a very long name
      -    Bu telefon
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 a very long name, 50 computers
   title   “The big old computer from the office on the second floor by the…” bilgisayarlarınıza eklensin mi?
@@ -322,7 +354,7 @@ a very long name, 50 computers
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 one computer
   title   “M” bilgisayarlarınıza eklensin mi?
@@ -333,7 +365,7 @@ one computer
      -    Bu telefon
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 one that can’t take the yes
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -349,7 +381,7 @@ one that can’t take the yes
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Şu bilgisayarla bağlantı yok: server. Bağlantıyı daha sonra orada kurabilirsiniz.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 two that can’t take the yes
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -363,7 +395,7 @@ two that can’t take the yes
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Şu bilgisayarlarla bağlantı yok: server ve den. Bağlantıyı daha sonra her birinde kurabilirsiniz.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 none can take the yes
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -371,7 +403,7 @@ none can take the yes
   below   Bu telefon onu hemen kullanabilir ve sorularını cevaplayabilir.
   below   Şu bilgisayarlarla bağlantı yok: mac-studio, Test VM, server ve den. Bağlantıyı daha sonra her birinde kurabilirsiniz.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 none can take the yes, another network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -380,7 +412,7 @@ none can take the yes, another network
   below   Bu telefon onu on dakika sonra kullanabilir ve sorularını cevaplayabilir. O zamana kadar onu kaldırabilirsiniz.
   below   Şu bilgisayarlarla bağlantı yok: mac-studio, Test VM, server ve den. Bağlantıyı daha sonra her birinde kurabilirsiniz.
   button  Yine de ekle
-  button  Ekleme
+  button  Reddet
 
 none can take the yes, it only gets connected
   title   “Test Mac” bilgisayarlarınıza bağlansın mı?
@@ -401,7 +433,7 @@ an earlier entry
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Önceki “Test VM” kaydının yerini alır.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 only connect
   title   “Test Mac” bilgisayarlarınıza bağlansın mı?
@@ -480,7 +512,7 @@ the check is open
      -    Bu telefon
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   gray    Ekle
-  button  Ekleme
+  button  Reddet
 
 the check couldn’t reach the service
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -494,7 +526,7 @@ the check couldn’t reach the service
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu telefon CortexKit’e ulaşamıyor.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 the device has no lock
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -508,7 +540,7 @@ the device has no lock
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu telefonda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir parola belirleyin.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 the device has no lock
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -522,7 +554,7 @@ the device has no lock
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu tablette ekran kilidi yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir ekran kilidi ayarlayın.
   check   Ekle
-  button  Ekleme
+  button  Reddet
 
 the device has no lock
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
@@ -536,7 +568,7 @@ the device has no lock
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu bilgisayarda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce bir parola belirleyin.
   check   Kimlik doğrulamasıyla ekle
-  button  Ekleme
+  button  Reddet
 
 adding
   title   “Test Mac” ekleniyor…
@@ -724,6 +756,86 @@ removed
   text    Bilgisayarlarınızda hiçbir şey olmadı.
   button  Kapat
 
+removing wasn’t possible, and the page was closed
+  title   “Test Mac” kaldırılsın mı?
+  text    Bu telefon yeni bilgisayarı henüz kaldırmadı. Yeniden deneyebilirsiniz.
+  heading Birlikte çalışacağı cihazlar
+     -    mac-studio
+             şu anda açık
+     -    Test VM
+             yeniden açılınca bağlanır
+     -    Bu telefon
+  below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
+  note    Bu telefonda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir parola belirleyin.
+  button  Kapat
+  button  Kaldır
+
+removing wasn’t possible, and the page was closed
+  title   “Test Mac” kaldırılsın mı?
+  text    Bu tablet yeni bilgisayarı henüz kaldırmadı. Yeniden deneyebilirsiniz.
+  heading Birlikte çalışacağı cihazlar
+     -    mac-studio
+             şu anda açık
+     -    Test VM
+             yeniden açılınca bağlanır
+     -    Bu tablet
+  below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
+  note    Bu tablette ekran kilidi yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir ekran kilidi ayarlayın.
+  button  Kapat
+  button  Kaldır
+
+removing wasn’t possible, and the page was closed
+  title   “Test Mac” kaldırılsın mı?
+  text    Bu bilgisayar yeni bilgisayarı henüz kaldırmadı. Yeniden deneyebilirsiniz.
+  heading Birlikte çalışacağı cihazlar
+     -    mac-studio
+             şu anda açık
+     -    Test VM
+             yeniden açılınca bağlanır
+     -    Bu bilgisayar
+  below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
+  note    Bu bilgisayarda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce bir parola belirleyin.
+  button  Kapat
+  button  Kaldır
+
+removing was stopped after a lost answer
+  title   “Test Mac” kaldırılsın mı?
+  text    Kaldırılıp kaldırılmadığı henüz bilinmiyor. Yeniden deneyebilirsiniz.
+  heading Birlikte çalışacağı cihazlar
+     -    mac-studio
+             şu anda açık
+     -    Test VM
+             yeniden açılınca bağlanır
+     -    Bu telefon
+  below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
+  button  Kapat
+  button  Kaldır
+
+the ten minutes are over, and nobody answers
+  title   “Test Mac” eklendi
+  text    Şimdi “Test Mac” bilgisayarında “Devam et” düğmesine basın.
+  heading Birlikte çalışacağı cihazlar
+     -    mac-studio
+             şu anda açık
+     -    Test VM
+             yeniden açılınca bağlanır
+     -    Bu telefon
+  below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
+  below   Neredeyse bitti. Bu telefonun hâlâ CortexKit’e ulaşması gerekiyor.
+  button  Bitti
+  button  Kaldır
+
+the ten minutes of the first computer are over, and nobody answers
+  title   “Test Mac” eklendi
+  text    Şimdi “Test Mac” bilgisayarında “Devam et” düğmesine basın.
+  below   Neredeyse bitti. Bu telefonun hâlâ CortexKit’e ulaşması gerekiyor.
+  button  Bitti
+  button  Kaldır
+
 NoMatch
   title   Bilgisayar ekleyin
   text    Kod uymadı. Yeni bilgisayarın şimdi gösterdiği kodu kullanın.
@@ -745,6 +857,12 @@ NoCode
 OtherUse
   title   Bilgisayar ekleyin
   text    Bu kod başka bir şey için. Yeni bilgisayarın gösterdiği kodu kullanın.
+  button  Yeniden tara
+  button  Kapat
+
+ThisComputer
+  title   Bilgisayar ekleyin
+  text    Girdiğiniz kod bu bilgisayara ait. Yeni bilgisayarın gösterdiği kodu kullanın.
   button  Yeniden tara
   button  Kapat
 
@@ -962,6 +1080,131 @@ not reached, on a computer
   button  Yeniden yaz
   button  Kapat
 
+a final refusal: NoRequest
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Bu kod artık geçerli değil. Yeni bilgisayar yeni bir kod gösteriyor.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: Full
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Hesabınızda olabilecek en fazla sayıda bilgisayar var. Önce birini kaldırın.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Bilgisayar listesini aç
+  button  Kapat
+
+a final refusal: Deleting
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Hesabınız siliniyor. Önce silmeyi durdurun.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Kapat
+
+a final refusal: NoKey
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Bu bilgisayar henüz hesabınız için hiçbir şeyi onaylayamıyor.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Kapat
+
+a final refusal: TooOften { until: Some(1798738920000) }
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Kısa sürede çok fazla deneme yapıldı.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Kapat
+
+a final refusal: Busy
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    CortexKit şu anda bilgisayar ekleyemiyor.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: NetworkDiffers
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Bilgisayar bu bilgisayarla aynı ağda değil.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: Elsewhere
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    “Test Mac” başka bir hesaba ait. Önce onu o hesaptan kaldırın.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: Here
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    “Test Mac” zaten hesabınızda.
+  button  Bilgisayar listesini aç
+  button  Kapat
+
+a final refusal: KeyRetired
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    “Test Mac” bu şekilde eklenemez. Orada yeniden başlayın.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: ThreeFar { until: Some(1798738920000) }
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Son 24 saatte başka ağlardan üç bilgisayar eklediniz.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Kapat
+
+a final refusal: ChallengeOver
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Çok uzun sürdü. Yeni bilgisayar yeni bir kod gösteriyor.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: SignedOut
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Önce oturum açın.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Oturum aç
+  button  Kapat
+
+a final refusal: SwitchedOff
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Hesabınıza henüz bu şekilde bilgisayar eklenemiyor.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Kapat
+
+a final refusal: Mistake
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    CortexKit bunu reddetti. Yeni bir kodla yeniden başlayın.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: ThisComputer
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    Girdiğiniz kod bu bilgisayara ait. Yeni bilgisayarın gösterdiği kodu kullanın.
+  text    Yeni bir kodla yeniden başlayın.
+  button  Yeniden yaz
+  button  Kapat
+
+a final refusal: Unknown
+  title   Bilgisayar ekleyin
+  text    “Test Mac” eklenmedi.
+  text    CortexKit bunu reddetti. Yeni bir kodla yeniden başlayın.
+  button  Yeniden yaz
+  button  Kapat
+
 Icon: [Ekle] [Eklemek için yeniden bas] [Bağla] [Bağlamak için yeniden bas]
 Fingerprint: [Parmak iziyle ekle] [Yeniden bas: parmak iziyle ekle] [Parmak iziyle bağla] [Yeniden bas: parmak iziyle bağla]
 Face: [Yüz tanımayla ekle] [Yeniden bas: yüz tanımayla ekle] [Yüz tanımayla bağla] [Yeniden bas: yüz tanımayla bağla]
@@ -982,6 +1225,32 @@ the card on another device
 the card, nobody knows where
   title   Bir bilgisayar eklendi
   text    “Test Mac” hesabınızda.
+  button  Ben değildim: kaldır
+  button  Bitti
+
+the card, nothing was sent
+  title   Bir bilgisayar eklendi
+  text    “Test Mac” hesabınızda.
+  text    Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
+  note    Bu telefon yeni bilgisayarı henüz kaldırmadı. Yeniden deneyebilirsiniz.
+  button  Ben değildim: kaldır
+  button  Bitti
+
+the card, the answer got lost
+  title   Bir bilgisayar eklendi
+  text    “Test Mac” hesabınızda.
+  text    Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
+  text    Kaldırılıp kaldırılmadığı henüz bilinmiyor. Yeniden deneyebilirsiniz.
+  note    Bu telefon CortexKit’e ulaşamıyor.
+  button  Ben değildim: kaldır
+  button  Bitti
+
+the card, a day later
+  title   Bir bilgisayar eklendi
+  text    “Test Mac” hesabınızda.
+  text    Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
+  text    “Test Mac” bilgisayarının kaldırılıp kaldırılmadığı bilinmiyor. Bilgisayarlarınızın listesine bakın.
+  note    Bu telefon CortexKit’e ulaşamıyor.
   button  Ben değildim: kaldır
   button  Bitti
 

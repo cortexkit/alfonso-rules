@@ -11,7 +11,7 @@ caveman_text_compression.min_chars
     older: En az metin uzunluğu | Minimum text length
 
 clock_note
-    Fonsolara ve yardımcı ajanlara saat bildirme sıklığı | Tell Fonsos and workers the time every
+    Fonsolara ve yardımcı ajanlara saat bildirme sıklığı | How often Fonsos and workers are told the time
     older: Saat notu aralığı | Clock note interval
 
 commit_cluster_trigger
@@ -60,19 +60,19 @@ dreamer.tasks
     Bakım görevlerinin zamanlaması | Maintenance task schedules
 
 dreamer.tasks.classify-memories
-    Bellek kayıtlarının öneminin değerlendirilmesi | Rate memories
+    Bellek kayıtlarının öneminin değerlendirilmesi | Rate how important memories are
     older: Bellek kayıtlarının sınıflandırılması | Memory classification
 
 dreamer.tasks.classify-memories.schedule
-    Zamanlama: bellek kayıtlarının öneminin değerlendirilmesi | Rate memories: schedule
+    Zamanlama: bellek kayıtlarının öneminin değerlendirilmesi | Rate how important memories are: schedule
     older: Bellek sınıflandırmasının zamanlaması | Memory classification schedule
 
 dreamer.tasks.compress-cues
-    Bellek görseli için kısa notların yazılması | Write short notes for the picture of memories
+    Bellek görseli için notların yazılması | Write notes for the picture of memories
     older: Bellek ipuçlarının sıkıştırılması | Memory cue compression
 
 dreamer.tasks.compress-cues.schedule
-    Zamanlama: bellek görseli için kısa notların yazılması | Write short notes for the picture of memories: schedule
+    Zamanlama: bellek görseli için notların yazılması | Write notes for the picture of memories: schedule
     older: Bellek ipucu sıkıştırmasının zamanlaması | Memory cue compression schedule
 
 dreamer.tasks.curate
@@ -121,11 +121,11 @@ dreamer.tasks.lift-workspace.schedule
     older: Çalışma alanı belleğine almanın zamanlaması | Workspace memory promotion schedule
 
 dreamer.tasks.maintain-docs
-    Proje belgeleri için değişiklik önerilmesi | Suggest changes to documents
+    Proje belgeleri için değişiklik önerilmesi | Suggest changes to project documents
     older: Belgelerin bakımı | Documentation maintenance
 
 dreamer.tasks.maintain-docs.schedule
-    Zamanlama: proje belgeleri için değişiklik önerilmesi | Suggest changes to documents: schedule
+    Zamanlama: proje belgeleri için değişiklik önerilmesi | Suggest changes to project documents: schedule
     older: Belge bakımının zamanlaması | Documentation maintenance schedule
 
 dreamer.tasks.map-memories
@@ -159,10 +159,10 @@ dreamer.tasks.review-user-memories.schedule
     older: Kullanıcı belleği incelemesinin zamanlaması | User memory review schedule
 
 dreamer.tasks.verify
-    Bellek kayıtlarının projeyle karşılaştırılması | Check memories against the project
+    Yeni ve değişen bellek kayıtlarının denetlenmesi | Check new and changed memories
 
 dreamer.tasks.verify.schedule
-    Zamanlama: bellek kayıtlarının projeyle karşılaştırılması | Check memories against the project: schedule
+    Zamanlama: yeni ve değişen bellek kayıtlarının denetlenmesi | Check new and changed memories: schedule
 
 dreamer.tasks.verify-broad
     Tüm bellek kayıtlarının projeyle karşılaştırılması | Check all memories against the project
@@ -212,7 +212,7 @@ embedding.module
     Embedding bölümü | Embedding module
 
 embedding.provider
-    Anlama göre arama için kullanılan hizmet | Search by meaning uses
+    Anlama göre arama için kullanılan hizmet | Service for search by meaning
     - Yerel Yapay Zekâ Motoru | Local AI Engine
     - OpenAI uyumlu hizmet | OpenAI-compatible service
     - Kapalı | Off
@@ -250,7 +250,7 @@ execute_threshold_tokens.*
     older: Modelin bağlam küçültme eşiği (token) | Model execute threshold in tokens
 
 history_budget_percentage
-    Sohbetin önceki bölümünün özetlerine ayrılan pay | Share for summaries of older history
+    Sohbetin önceki bölümünün özetlerine ayrılan bağlam payı | Share of the context for summaries of older history
     older: Geçmiş için bütçe | History budget
 
 keep_reasoning_tokens
@@ -262,7 +262,7 @@ keep_reasoning_tokens.*
     older: Model başına saklanan düşünme token’ları | Reasoning tokens kept per model
 
 keep_subagents
-    Özetlerin yazıldığı sohbetlerin saklanması | Keep the chats that write summaries
+    Özetlerin yazıldığı sohbetlerin saklanması | Keep the chats in which summaries are written
     older: Özetleme sohbetlerini sakla | Keep summary sessions
 
 language
@@ -493,7 +493,7 @@ memory.git_commit_indexing.enabled
     older: Commit dizinini aç | Enable commit indexing
 
 memory.git_commit_indexing.max_commits
-    Proje başına aranabilir en fazla commit sayısı | Searchable commits per project
+    Proje başına aranabilir commit sayısının üst sınırı | Most searchable commits per project
     older: Dizinde en fazla commit | Maximum indexed commits
 
 memory.git_commit_indexing.since_days
@@ -501,7 +501,7 @@ memory.git_commit_indexing.since_days
     older: Dizindeki commit geçmişi | Commit indexing lookback
 
 memory.injection_budget_tokens
-    Sohbette bellek kayıtlarına ayrılan yer (token) | Memories in a chat (tokens)
+    Sohbette bellek kayıtlarına ayrılan yer (token) | Room for memories in a chat (tokens)
     older: Bağlama eklenen bellek bütçesi | Memory injection budget
 
 mural
@@ -509,7 +509,7 @@ mural
     older: Bellek görseli | Memory mural
 
 mural.enabled
-    Modellere ek bellek kayıtlarının görsel olarak sunulması | Show more memories as a picture
+    Modellere ek bellek kayıtlarının görsel olarak sunulması | Show models more memories as a picture
     older: Bellek görselini kullan | Enable memory mural
 
 project_docs
@@ -600,7 +600,7 @@ rerank.timeout_ms
     older: Yeniden sıralama için süre sınırı | Reranking timeout
 
 rerank.top_n
-    Sıralanacak sonuç sayısı | Results that are sorted
+    Sıralanacak sonuç sayısının üst sınırı | Most results that are sorted
     older: Yeniden sıralanacak aday sayısı | Reranking candidate count
 
 rerank_backend

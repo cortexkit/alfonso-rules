@@ -84,6 +84,96 @@ fn a_computer_that_is_paired_meanwhile_is_not_in_it() {
     number!(app.give(Event::Checked(check, Checked::Passed)), Store);
 }
 
+fn asking() -> Vec<Computer> {
+    let mut paired = two();
+    paired.iter_mut().for_each(|one| one.asks_there = true);
+    paired
+}
+
+#[test]
+fn a_computer_that_asks_somebody_there_says_so_before_the_yes() {
+    let mut app = App::new(COMPUTER);
+    app.ask(Some(Network::Same), asking());
+    let lines = [
+        "- mac-studio | asks somebody there first",
+        "- Test VM | asks somebody there first",
+    ];
+    assert_eq!(app.reads()[3..5], lines, "whether it's on or not");
+    // It's one of the computers that get the new one.
+    let orders = app.press(Press::Add);
+    let [Do::Check { number, decision }] = &orders[..] else {
+        panic!("{orders:?}")
+    };
+    assert_eq!(decision.computers, ["aaaa1111", "bbbb2222"]);
+    let orders = app.give(Event::Checked(*number, Checked::Passed));
+    assert_eq!(app.adding.page().title, Title::Adding);
+    assert_eq!(app.reads()[3..5], lines);
+    let orders = app.give(Event::Stored(number!(orders, Store), true));
+    let receipt = number!(orders, AwaitReceipt);
+    let orders = app.give(Event::Receipt(receipt, Receipt::Stored));
+    let orders = app.give(Event::Stored(number!(orders, Store), true));
+    app.give(Event::Approved(number!(orders, Approve), added(0)));
+    assert_eq!(app.adding.page().title, Title::Added);
+    assert_eq!(app.reads()[3..5], lines, "nobody has said anything else");
+    // From here on what the computers say counts.
+    app.give(Event::Links {
+        request: request(),
+        links: vec![
+            (Some("aaaa1111".into()), Link::Waiting),
+            (Some("bbbb2222".into()), Link::Connected),
+        ],
+    });
+    app.assert_reads("- mac-studio | on now");
+    app.assert_reads("- Test VM | connected");
+}
+
+#[test]
+fn whether_it_asks_somebody_there_is_only_a_word_beside_its_name() {
+    let mut app = near();
+    let check = app.say_yes();
+    app.give(Event::Paired(asking()));
+    app.assert_reads("- mac-studio | asks somebody there first");
+    app.give(Event::Paired(two()));
+    app.assert_reads("- mac-studio | on now");
+    app.assert_reads("- Test VM | when it’s on again");
+    number!(app.give(Event::Checked(check, Checked::Passed)), Store);
+}
+
+#[test]
+fn a_computer_that_cannot_take_the_yes_does_not_ask_either() {
+    let mut paired = asking();
+    paired[0].takes_yes = false;
+    let mut app = near();
+    app.give(Event::Paired(paired.clone()));
+    let mut begun = App::new(PHONE);
+    begun.ask(Some(Network::Same), paired);
+    for app in [&mut app, &mut begun] {
+        app.assert_reads("Not connected with mac-studio. You can do that there later.");
+        assert_eq!(app.adding.page().rows.len(), 2);
+        app.assert_reads("- Test VM | asks somebody there first");
+        let orders = app.press(Press::Add);
+        let [Do::Check { decision, .. }] = &orders[..] else {
+            panic!("{orders:?}")
+        };
+        assert_eq!(decision.computers, ["bbbb2222"]);
+    }
+}
+
+#[test]
+fn a_restart_still_knows_who_asks_somebody_there() {
+    let mut app = App::new(COMPUTER);
+    app.ask(Some(Network::Same), asking());
+    let (stored, _) = app.approve();
+    let (app, _) = App::restarted(COMPUTER, &stored);
+    app.assert_reads("- mac-studio | asks somebody there first");
+    // An older version has stored nothing about it.
+    let text = stored.to_text().replace(",\"asks_there\":true", "");
+    assert!(!text.contains("asks_there"));
+    let (app, _) = App::restarted(COMPUTER, &Kept::from_text(&text));
+    app.assert_reads("Almost done. This computer still has to reach CortexKit.");
+    app.assert_reads("- mac-studio | on now");
+}
+
 #[test]
 fn far_wins_and_stays() {
     let mut app = App::new(PHONE);
@@ -398,8 +488,9 @@ fn a_restart_during_the_ten_minutes_takes_it_in_only_after_them() {
     let orders = app.give(Event::Approved(number!(orders, Approve), added(1_000)));
     assert!(orders.is_empty());
     app.assert_reads("[Remove]");
+    let look = number!(app.wait(1_000), Approve);
     assert_eq!(
-        app.wait(1_000),
+        app.give(Event::Approved(look, added(0))),
         [
             Do::TakeIn { request: request() },
             Do::Forget { request: request() }
@@ -605,11 +696,13 @@ fn taking_back_never_becomes_added_again_by_itself() {
         assert_eq!(app.adding.page().title, Title::Removing);
         assert!(!app.button(Press::Remove).works);
     }
-    let orders = app.give(Event::TakenBack(number, TakenBack::Stopped));
-    assert_eq!(orders, [Do::Forget { request: request() }]);
-    app.assert_reads(
-        "It isn’t known whether “Test Mac” was removed. Look at the list of your computers.",
+    // A check that is stopped now doesn't say what became of the tries before it.
+    assert!(
+        app.give(Event::TakenBack(number, TakenBack::Stopped))
+            .is_empty()
     );
+    assert_ne!(app.adding.page().title, Title::Added);
+    assert!(app.button(Press::Remove).works);
 
     let (mut app, orders) = App::restarted(PHONE, &stored);
     assert_eq!(app.adding.page().title, Title::Removing);

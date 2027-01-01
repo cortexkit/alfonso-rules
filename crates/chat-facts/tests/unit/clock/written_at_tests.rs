@@ -1,50 +1,17 @@
-use super::{clock, day, written_at};
+use super::written_at;
 
 #[test]
 fn today_reads_as_the_time_and_other_days_name_the_day() {
-    let day_ms = 86_400_000;
-    // Noon local time, so a day either side stays on its own date
-    // whatever the computer's time zone.
-    let now = chrono::Local::now()
-        .date_naive()
-        .and_hms_opt(12, 0, 0)
-        .unwrap()
-        .and_local_timezone(chrono::Local)
-        .unwrap()
-        .timestamp_millis();
+    let said = |then, now| written_at(then, now, super::Zone::Utc, crate::Language::English);
+    let noon = utc(2026, 12, 4, 12, 0, 0);
+    assert_eq!(said(utc(2026, 12, 4, 11, 59, 0), noon), "11:59");
+    assert_eq!(said(utc(2026, 12, 3, 12, 0, 0), noon), "3 Dec 12:00");
+    assert_eq!(said(utc(2025, 10, 30, 12, 0, 0), noon), "30 Oct 2025 12:00");
+    // At the turn of a year yesterday has another year, and says it.
+    let new_year = utc(2027, 1, 1, 12, 0, 0);
     assert_eq!(
-        written_at(
-            now - 60_000,
-            now,
-            super::Zone::Local,
-            crate::Language::English
-        ),
-        clock(now - 60_000, super::Zone::Local, crate::Language::English)
-    );
-    let yesterday = now - day_ms;
-    assert_eq!(
-        written_at(yesterday, now, super::Zone::Local, crate::Language::English),
-        format!(
-            "{} {}",
-            day(yesterday, super::Zone::Local, crate::Language::English),
-            clock(yesterday, super::Zone::Local, crate::Language::English)
-        )
-    );
-    let long_ago = now - 400 * day_ms;
-    let said = written_at(long_ago, now, super::Zone::Local, crate::Language::English);
-    let year = chrono::DateTime::from_timestamp_millis(long_ago)
-        .unwrap()
-        .with_timezone(&chrono::Local)
-        .format("%Y")
-        .to_string();
-    assert!(said.contains(&year), "{said} doesn't name its year");
-    assert!(
-        said.ends_with(&clock(
-            long_ago,
-            super::Zone::Local,
-            crate::Language::English
-        )),
-        "{said}"
+        said(utc(2026, 12, 31, 12, 0, 0), new_year),
+        "31 Dec 2026 12:00"
     );
 }
 

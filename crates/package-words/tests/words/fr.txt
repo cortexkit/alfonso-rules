@@ -1414,6 +1414,13 @@ Installing · What an automation could do after an update
   Peut dépenser à nouveau le montant autorisé plus tôt.
   Les réglages du modèle d’automatisation ont changé.
   Le modèle d’automatisation a changé.
+  Le modèle d’automatisation a changé.
+    ‹A Fonso can have up to 5 copies, before 2.›
+  Un Fonso peut avoir jusqu’à 5 copies de cette automatisation, contre 2 auparavant.
+  Le nombre total de copies n’est plus limité. La limite était auparavant de 1 copie.
+  L’heure prévue pour cette automatisation s’affiche désormais comme échéance sur les éléments du tableau qui l’attendent.
+  Le modèle d’automatisation a changé.
+    ‹Fonsos can now start copies of it themselves. Something new.›
   Peut effectuer une nouvelle action : plexus.post_forecast
     ‹plexus.post_forecast›
   Peut désormais modifier des données avec plexus.post_forecast

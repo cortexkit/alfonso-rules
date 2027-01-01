@@ -307,6 +307,15 @@ fn module(module: &str, language: Language) -> String {
             ]
         );
     }
+    let connected_devices = module == "callosum";
+    if connected_devices {
+        // Its versions before 0.1.19 still ask this one.
+        let retired = list.phrases.iter().filter(|phrase| phrase.retired);
+        assert_eq!(
+            retired.map(|one| one.code.as_str()).collect::<Vec<_>>(),
+            ["pair_introduced_computer"]
+        );
+    }
     let mut page = String::new();
     // Keep checking existing translations even after retirement. The older list-unavailable code never had one.
     for cause in list.causes.iter().filter(|cause| {
@@ -328,6 +337,24 @@ fn module(module: &str, language: Language) -> String {
                 values.insert("reason".into(), json!(reason));
                 values.insert("waits_for".into(), json!(reason));
                 samples.push((reason.to_owned(), values, Where::Here));
+            }
+        }
+        // Some of its reasons are about the computer that adds and others about the new one, so each is read beside every kind of computer.
+        if connected_devices && cause.code == "computer_add_unfinished" {
+            for (reason, form) in forms(&cause.values[0]) {
+                let values = Map::from_iter([("reason".to_owned(), form)]);
+                for (place, on) in [
+                    (
+                        "on studio",
+                        cause_words::on_computer("studio", Some("c1"), language),
+                    ),
+                    (
+                        "on one without a name",
+                        cause_words::on_computer("", None, language),
+                    ),
+                ] {
+                    samples.push((format!("reason {reason}, {place}"), values.clone(), on));
+                }
             }
         }
         let ck_updated = module == "ck"
@@ -394,7 +421,8 @@ fn module(module: &str, language: Language) -> String {
         page.push_str("Phrases\n\n");
     }
     let phrases = list.phrases.iter();
-    for definition in phrases.filter(|phrase| !phrase.retired || browser_and_computer_use) {
+    let keeps_retired = browser_and_computer_use || connected_devices;
+    for definition in phrases.filter(|phrase| !phrase.retired || keeps_retired) {
         let _ = writeln!(page, "{} ({})", definition.code, definition.r#as.as_str());
         let mut before = BTreeSet::new();
         let questions = (module == "callosum")
@@ -993,6 +1021,8 @@ fn forms(value: &ValueSpec) -> Vec<(String, Value)> {
                 "program" => ("claude-code", "newer-than-this"),
                 "module" => ("claustrum", "newer-than-this"),
                 "plugin" => return one(json!({"id": "bike-rides", "name": "Bike Rides"})),
+                // Nobody names a recovery key, so its id is shown.
+                "recovery_key" => return one(json!({"id": "aec4dddd678f50f442f2948f835c09d8"})),
                 _ => return one(json!({"id": "opus-5", "name": "Claude Opus 5"})),
             };
             vec![

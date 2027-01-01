@@ -178,6 +178,12 @@ recovery_key_differs_from_fleet
     on one without a name: La clave de recuperación de uno de tus equipos es distinta de la de los demás.
         help: Usa la misma clave de recuperación en todos ellos. Es posible que tus copias de seguridad en la nube aún necesiten la que reemplaces.
 
+recovery_key_earlier
+    all: Las sesiones y claves de esta copia de seguridad solo se abren con una clave de recuperación anterior.
+        help: Introduce también las palabras de recuperación de una clave de recuperación anterior. Si anotaste los ID de tus claves, busca aec4dddd678f50f442f2948f835c09d8. Una clave equivocada no cambia nada, y puedes introducir otra.
+    without needs_key_id: Las sesiones y claves de esta copia de seguridad solo se abren con una clave de recuperación anterior.
+        help: Introduce también las palabras de recuperación de una clave de recuperación anterior. Una clave equivocada no cambia nada, y puedes introducir otra.
+
 recovery_key_elsewhere
     all: Otro equipo tiene una clave de recuperación que esta bóveda aún no usa.
         help: Usa aquí la misma clave de recuperación.
@@ -201,6 +207,35 @@ recovery_key_unreadable
 recovery_key_wrong
     all: Esta clave de recuperación no abre la copia de seguridad.
         help: Introduce la que tenías cuando se hizo esta copia de seguridad. Es posible que sea más antigua que la que usas ahora.
+
+recovery_lock_mismatch
+    all: El registro de tu copia de seguridad en la nube no coincide con la clave de recuperación que indica. Por eso, este equipo no puede usar esa clave. Nada cambia en este equipo.
+        help: Si el problema persiste, comprueba si hay algún equipo que no reconozcas en tu copia de seguridad.
+    on studio: El registro de tu copia de seguridad en la nube no coincide con la clave de recuperación que indica. Por eso, studio no puede usar esa clave. Nada cambia en ese equipo.
+        help: Si el problema persiste, comprueba si hay algún equipo que no reconozcas en tu copia de seguridad.
+    on one without a name: El registro de tu copia de seguridad en la nube no coincide con la clave de recuperación que indica. Por eso, ese equipo no puede usar esa clave. Nada cambia en ese equipo.
+        help: Si el problema persiste, comprueba si hay algún equipo que no reconozcas en tu copia de seguridad.
+
+recovery_lock_needs_person
+    all: La clave de recuperación de tu cuenta aún no abre las sesiones y claves de este equipo en la copia de seguridad en la nube.
+        help: Si esta clave de recuperación es tuya, pide a la bóveda que la acepte y confirma que eres tú. Para eso no necesitas tus palabras de recuperación.
+        command: ck auth recovery-key cover
+    on studio: La clave de recuperación de tu cuenta aún no abre las sesiones y claves de studio en la copia de seguridad en la nube.
+        help: Si esta clave de recuperación es tuya, pide a la bóveda que la acepte y confirma que eres tú. Para eso no necesitas tus palabras de recuperación.
+        command: ck auth recovery-key cover
+    on one without a name: La clave de recuperación de tu cuenta aún no abre las sesiones y claves de ese equipo en la copia de seguridad en la nube.
+        help: Si esta clave de recuperación es tuya, pide a la bóveda que la acepte y confirma que eres tú. Para eso no necesitas tus palabras de recuperación.
+        command: ck auth recovery-key cover
+
+recovery_lock_wrong_entry
+    all: El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos. Tus 24 palabras siguen abriendo la copia de seguridad de este equipo.
+        help: Revisa los equipos de tu copia de seguridad y quita los que no conozcas.
+    on studio: El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos. Tus 24 palabras siguen abriendo la copia de seguridad de studio.
+        help: Revisa los equipos de tu copia de seguridad y quita los que no conozcas.
+    on one without a name: El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos. Tus 24 palabras siguen abriendo la copia de seguridad de ese equipo.
+        help: Revisa los equipos de tu copia de seguridad y quita los que no conozcas.
+    without own_words: El registro de tu clave de recuperación en la copia de seguridad en la nube no es tuyo. Es posible que alguien controle uno de tus equipos.
+        help: Revisa los equipos de tu copia de seguridad y quita los que no conozcas.
 
 recovery_write_failed
     all: La bóveda no pudo terminar de comprobar o guardar sus datos de recuperación.
@@ -229,6 +264,12 @@ restore_chat_key_conflict
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
     count 1000000: Es posible que algunos chats antiguos no se abran, porque no se pudieron incorporar 1000000 de sus claves desde la copia de seguridad.
         help: Conserva la copia de seguridad. Es posible que lo que falta no esté en ningún otro sitio.
+
+restore_earlier_recovery_key
+    all: Las sesiones y claves de esta copia de seguridad no se restauraron, porque solo se abren con una clave de recuperación anterior.
+        help: Vuelve a restaurar esta copia de seguridad e introduce también las palabras de recuperación de una clave de recuperación anterior. Si anotaste los ID de tus claves, busca aec4dddd678f50f442f2948f835c09d8.
+    without needs_key_id: Las sesiones y claves de esta copia de seguridad no se restauraron, porque solo se abren con una clave de recuperación anterior.
+        help: Vuelve a restaurar esta copia de seguridad e introduce también las palabras de recuperación de una clave de recuperación anterior.
 
 restore_no_recovery_key
     all: La bóveda de esta copia de seguridad nunca tuvo una clave de recuperación, así que nadie puede abrirla. Tus demás datos sí se pueden recuperar.

@@ -292,3 +292,52 @@ worker_start_failed
     all: Automations couldn’t start the program that runs your automations.
         help: CortexKit will try to start it again. If it keeps failing, let CortexKit check itself.
         command: ck doctor
+
+Phrases
+
+template_copies_allowed (sentence)
+    all: Fonsos can now start copies of it themselves.
+
+template_copies_in_all (sentence)
+    all: Up to 2 copies can run in all. The previous limit was 2.
+    after 0: Up to 0 copies can run in all. The previous limit was 2.
+    after 1: Up to 1 copy can run in all. The previous limit was 2.
+    after 5: Up to 5 copies can run in all. The previous limit was 2.
+    after 1000000: Up to 1000000 copies can run in all. The previous limit was 2.
+    before 0: Up to 2 copies can run in all. The previous limit was 0.
+    before 1: Up to 2 copies can run in all. The previous limit was 1.
+    before 5: Up to 2 copies can run in all. The previous limit was 5.
+    before 1000000: Up to 2 copies can run in all. The previous limit was 1000000.
+
+template_copies_no_total_limit (sentence)
+    all: There is no longer a total limit on copies. Before, up to 2 could run in all.
+    before 0: There is no longer a total limit on copies. Before, up to 0 could run in all.
+    before 1: There is no longer a total limit on copies. Before, up to 1 could run in all.
+    before 5: There is no longer a total limit on copies. Before, up to 5 could run in all.
+    before 1000000: There is no longer a total limit on copies. Before, up to 1000000 could run in all.
+
+template_copies_per_fonso (sentence)
+    all: A Fonso can have up to 2 copies. The previous limit was 2.
+    after 0: A Fonso can have up to 0 copies. The previous limit was 2.
+    after 1: A Fonso can have up to 1 copy. The previous limit was 2.
+    after 5: A Fonso can have up to 5 copies. The previous limit was 2.
+    after 1000000: A Fonso can have up to 1000000 copies. The previous limit was 2.
+    before 0: A Fonso can have up to 2 copies. The previous limit was 0.
+    before 1: A Fonso can have up to 2 copies. The previous limit was 1.
+    before 5: A Fonso can have up to 2 copies. The previous limit was 5.
+    before 1000000: A Fonso can have up to 2 copies. The previous limit was 1000000.
+
+template_due_date_not_shown (sentence)
+    all: Board items that wait for it no longer show its time as their due date.
+
+template_due_date_shown (sentence)
+    all: Board items that wait for it now show its time as their due date.
+
+template_no_longer_copied (sentence)
+    all: It no longer runs as copies that Fonsos start themselves.
+
+template_rule_changed (sentence)
+    all: A template rule changed and may allow more than before.
+
+template_setting_wider (sentence)
+    all: The setting “Not today.” allows more than before.

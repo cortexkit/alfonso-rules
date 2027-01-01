@@ -52,7 +52,7 @@ payer
     older: 会话的计费声明 | Session billing declarations
 
 payer.declare
-    纳入费用统计的程序 | Programs whose costs are counted
+    报告费用由哪个账户支付的程序 | Programs that report which account pays
     older: 声明计费信息的程序 | Declared billing hosts
 
 personal_apps

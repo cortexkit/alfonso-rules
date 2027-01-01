@@ -3724,8 +3724,8 @@
     },
     {
      "path": "clock_note",
-     "title": "Tell Fonsos and workers the time every",
-     "description": "How often they are told the time: \"off\", or a whole number of minutes or hours such as \"30m\" or \"1h\"."
+     "title": "How often Fonsos and workers are told the time",
+     "description": "A whole number of minutes or hours such as \"30m\" or \"1h\", or \"off\" for never."
     },
     {
      "path": "commit_cluster_trigger",
@@ -3818,22 +3818,22 @@
     },
     {
      "path": "dreamer.tasks.classify-memories",
-     "title": "Rate memories",
+     "title": "Rate how important memories are",
      "description": "Rates how important each new memory is and marks safety rules, so that the most important ones stay when there isn't room for all."
     },
     {
      "path": "dreamer.tasks.classify-memories.schedule",
-     "title": "Rate memories: schedule",
+     "title": "Rate how important memories are: schedule",
      "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
      "path": "dreamer.tasks.compress-cues",
-     "title": "Write short notes for the picture of memories",
-     "description": "Writes the short notes that the picture shows."
+     "title": "Write notes for the picture of memories",
+     "description": "Writes a short note on each memory, for the picture of the memories that didn't fit into the chat."
     },
     {
      "path": "dreamer.tasks.compress-cues.schedule",
-     "title": "Write short notes for the picture of memories: schedule",
+     "title": "Write notes for the picture of memories: schedule",
      "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
@@ -3849,7 +3849,7 @@
     {
      "path": "dreamer.tasks.curate-workspace",
      "title": "Tidy up workspace memories",
-     "description": "The same tidy-up for the memories that all projects of a workspace share."
+     "description": "Tidies the memories that all projects of a workspace share: merges repeats, shortens long ones and archives those that add nothing."
     },
     {
      "path": "dreamer.tasks.curate-workspace.schedule",
@@ -3859,7 +3859,7 @@
     {
      "path": "dreamer.tasks.keeper",
      "title": "Memory keeper",
-     "description": "Review eligible project memories against current evidence."
+     "description": "Checks the project's memories against its code, its history and each other, and corrects, merges or archives what is out of date. Changes it isn't very sure of become proposals."
     },
     {
      "path": "dreamer.tasks.keeper.apply",
@@ -3910,12 +3910,12 @@
     },
     {
      "path": "dreamer.tasks.maintain-docs",
-     "title": "Suggest changes to documents",
+     "title": "Suggest changes to project documents",
      "description": "Suggests changes to the project's ARCHITECTURE.md and STRUCTURE.md when the code has moved on."
     },
     {
      "path": "dreamer.tasks.maintain-docs.schedule",
-     "title": "Suggest changes to documents: schedule",
+     "title": "Suggest changes to project documents: schedule",
      "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
@@ -3941,7 +3941,7 @@
     {
      "path": "dreamer.tasks.refresh-primers",
      "title": "Update answers to repeated questions",
-     "description": "Checks the stored answers to repeated questions against the project and rewrites the ones that are out of date."
+     "description": "Collects questions that keep coming up, writes their answers from the project and updates the ones that are out of date."
     },
     {
      "path": "dreamer.tasks.refresh-primers.schedule",
@@ -3960,12 +3960,12 @@
     },
     {
      "path": "dreamer.tasks.verify",
-     "title": "Check memories against the project",
+     "title": "Check new and changed memories",
      "description": "Reads the code behind memories that are new or whose files changed, and corrects or archives the ones that are no longer true."
     },
     {
      "path": "dreamer.tasks.verify.schedule",
-     "title": "Check memories against the project: schedule",
+     "title": "Check new and changed memories: schedule",
      "description": "A five-field cron expression in the computer's time zone; empty switches the task off."
     },
     {
@@ -4045,7 +4045,7 @@
     },
     {
      "path": "embedding.provider",
-     "title": "Search by meaning uses",
+     "title": "Service for search by meaning",
      "description": "Who makes search by meaning possible: the Local AI Engine, an OpenAI-compatible endpoint, or off (search by words only).",
      "options": [
       {
@@ -4112,7 +4112,7 @@
     },
     {
      "path": "history_budget_percentage",
-     "title": "Share for summaries of older history",
+     "title": "Share of the context for summaries of older history",
      "description": "How much room the summaries of older history get, as a share of the window up to the point where context is reduced, 0.05 to 0.5."
     },
     {
@@ -4127,7 +4127,7 @@
     },
     {
      "path": "keep_subagents",
-     "title": "Keep the chats that write summaries",
+     "title": "Keep the chats in which summaries are written",
      "description": "Keep the side chats in which summaries were written, so that you can look at them, instead of deleting them when they are no longer needed."
     },
     {
@@ -5139,7 +5139,7 @@
     },
     {
      "path": "memory.git_commit_indexing.max_commits",
-     "title": "Searchable commits per project",
+     "title": "Most searchable commits per project",
      "description": "Commits kept per project, oldest evicted first, 100 to 20,000."
     },
     {
@@ -5149,8 +5149,8 @@
     },
     {
      "path": "memory.injection_budget_tokens",
-     "title": "Memories in a chat (tokens)",
-     "description": "How much room memories get at the start of a chat, 500 to 1,000,000 tokens. What is known about you gets a fixed 4,000 on top. Your own, the workspace's and the project's memories share the total, which never takes more than the share for summaries of older history."
+     "title": "Room for memories in a chat (tokens)",
+     "description": "How much room memories get at the start of a chat, 500 to 1,000,000 tokens. What is known about you gets a fixed 4,000 on top. Your own, the workspace's and the project's memories share the total, which never takes more than the share of the context for summaries of older history."
     },
     {
      "path": "mural",
@@ -5159,7 +5159,7 @@
     },
     {
      "path": "mural.enabled",
-     "title": "Show more memories as a picture",
+     "title": "Show models more memories as a picture",
      "description": "Models that read images get a picture with short notes on the project memories that didn't fit into the chat as text."
     },
     {
@@ -5285,7 +5285,7 @@
     },
     {
      "path": "rerank.top_n",
-     "title": "Results that are sorted",
+     "title": "Most results that are sorted",
      "description": "How many of a search's best results the hosted service gets at most, 1 to 20."
     },
     {
@@ -7572,7 +7572,7 @@
     },
     {
      "path": "payer.declare",
-     "title": "Programs whose costs are counted",
+     "title": "Programs that report which account pays",
      "description": "Third-Party Harnesses tells Spending Tracker about the chats of these programs. This doesn't switch a program on or off."
     },
     {

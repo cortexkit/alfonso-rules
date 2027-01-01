@@ -2,8 +2,8 @@
 //! bakery-web; and Field Notes, which belongs to no workspace.
 
 use new_fonso::{
-    Abilities, Head, Lead, List, Lists, Pick, Project, Row, Section, SectionKind, Space, Spot,
-    Step, Workspace, above,
+    Abilities, Head, LONGEST_NAME, Lead, List, Lists, Pick, Project, Row, Section, SectionKind,
+    Space, Spot, Step, Workspace, above,
 };
 use sentences::{Language, text};
 
@@ -204,6 +204,31 @@ fn a_name_no_workspace_has_gives_one_row_that_makes_it() {
 }
 
 /// Letters outside of English have capitals, too, so “GÄRTNEREI” must not offer a second “Gärtnerei”.
+/// The registry takes every name as it comes, so what nobody sees is left out here, and the row shows exactly what will be made.
+#[test]
+fn a_new_name_is_what_a_person_sees_of_it() {
+    let made = |typed: &str| {
+        let found = all(rows(&lists(), &Step::Workspace, typed));
+        found.into_iter().find_map(|row| match row.pick {
+            Pick::Space(Space::New { name, .. }) => Some(name),
+            _ => None,
+        })
+    };
+    assert_eq!(
+        made("  Green\n\thouse \u{202e}"),
+        Some("Green house".to_owned())
+    );
+    assert_eq!(made("\u{200b}\u{2066}"), None);
+    // Letters from right to left stay as they were typed, without the marks for a sentence around them.
+    assert_eq!(made("גינה"), Some("גינה".to_owned()));
+    let long = "a ".repeat(LONGEST_NAME);
+    let name = made(&long).unwrap();
+    assert!(
+        name.chars().count() <= LONGEST_NAME && !name.ends_with(' '),
+        "{name:?}"
+    );
+}
+
 #[test]
 fn a_name_is_the_same_whatever_its_capitals_and_spaces() {
     let mut lists = lists();

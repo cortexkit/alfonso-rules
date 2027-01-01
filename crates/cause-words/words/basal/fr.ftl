@@ -159,6 +159,26 @@ start_failed = « { -automations } » n’a pas pu démarrer.
     .help = CortexKit essaiera à nouveau de le démarrer. Si cela échoue encore, laissez CortexKit se vérifier lui-même.
 starting = « { -automations } » démarre.
 stopping = « { -automations } » est en train de s’arrêter.
+template_copies_allowed = Les Fonsos peuvent désormais lancer eux-mêmes des copies de cette automatisation.
+template_copies_in_all = { $after ->
+        [0] Aucune copie ne peut fonctionner. Auparavant, la limite totale était de { $before }.
+        [one] Jusqu’à { $after } copie peut fonctionner au total, contre { $before } auparavant.
+       *[other] Jusqu’à { $after } copies peuvent fonctionner au total, contre { $before } auparavant.
+    }
+template_copies_no_total_limit = { $before ->
+        [one] Le nombre total de copies n’est plus limité. La limite était auparavant de { $before } copie.
+       *[other] Le nombre total de copies n’est plus limité. La limite était auparavant de { $before } copies.
+    }
+template_copies_per_fonso = { $after ->
+        [0] Un Fonso ne peut avoir aucune copie de cette automatisation. Auparavant, la limite par Fonso était de { $before }.
+        [one] Un Fonso peut avoir jusqu’à { $after } copie de cette automatisation, contre { $before } auparavant.
+       *[other] Un Fonso peut avoir jusqu’à { $after } copies de cette automatisation, contre { $before } auparavant.
+    }
+template_due_date_not_shown = L’heure prévue pour cette automatisation ne s’affiche plus comme échéance sur les éléments du tableau qui l’attendent.
+template_due_date_shown = L’heure prévue pour cette automatisation s’affiche désormais comme échéance sur les éléments du tableau qui l’attendent.
+template_no_longer_copied = Cette automatisation ne s’exécute plus sous forme de copies lancées par les Fonsos eux-mêmes.
+template_rule_changed = Une règle du modèle a changé et autorise peut-être plus qu’avant.
+template_setting_wider = Le réglage « { $setting } » autorise plus qu’avant.
 waiting_for_card = Cette automatisation a besoin de votre approbation.
     .help = Regardez la demande d’approbation.
 waiting_for_key = Une clé dont cette automatisation a besoin n’est pas encore confirmée.

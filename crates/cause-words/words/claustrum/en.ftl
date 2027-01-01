@@ -127,6 +127,16 @@ recovery_key_differs_from_fleet = { $computer ->
        *[other] The recovery key on { $computer } differs from the one on your other computers.
     }
     .help = Use the same recovery key on all of them. Your backups in the cloud may still need the one that you replace.
+# During a restore. The person has entered the recovery key of the account, and that was right, but the vault’s part of the backup needs an earlier
+# one as well. So it must not sound as if the key or its words were wrong: that is recovery_key_wrong. In needs_recovery_key none has been entered
+# yet, and earlier_recovery_key isn’t about a restore. What the person can do is try the 24 words of an earlier key. The Key ID is a public code
+# of 32 letters and digits. It stands below the words where they were written down, and nobody can read it off the words themselves, so it’s only a
+# help for those who have it. Without the id, the vault doesn’t know which earlier key it is.
+recovery_key_earlier = The sign-ins and keys in this backup open only with an earlier recovery key.
+    .help = { $needs_key_id ->
+        [missing] Also enter the recovery words of an earlier recovery key. A wrong key changes nothing, and you can enter another.
+       *[other] Also enter the recovery words of an earlier recovery key. If you wrote down Key IDs, look for { $needs_key_id }. A wrong key changes nothing, and you can enter another.
+    }
 recovery_key_elsewhere = Another computer has a recovery key this vault doesn’t use yet.
     .help = { $computer ->
         [here] Use the same recovery key here.
@@ -144,6 +154,39 @@ recovery_key_unreadable = The vault can’t read its saved recovery key.
     .help = Check the recovery key before relying on it.
 recovery_key_wrong = This recovery key doesn’t open the backup.
     .help = Enter the one that you had when this backup was made. It may be older than the one you use now.
+# The entry names a recovery key but doesn’t match it. Nothing changes on the affected computer. This needs checking if it persists, but unlike
+# recovery_lock_wrong_entry it is not a warning that somebody may control a computer. There is no command to offer.
+recovery_lock_mismatch = { $computer ->
+        [here] The entry in your cloud backup doesn’t match the recovery key that it names, so this computer can’t use it. Nothing changes on this computer.
+        [unnamed] The entry in your cloud backup doesn’t match the recovery key that it names, so that computer can’t use it. Nothing changes on that computer.
+       *[other] The entry in your cloud backup doesn’t match the recovery key that it names, so { $computer } can’t use it. Nothing changes on that computer.
+    }
+    .help = If this stays, check the computers in your backup for one that you don’t know.
+# The account’s recovery key doesn’t open the saved sign-ins and keys for this computer in the cloud backup yet. The person can ask the vault to
+# accept the key only if it’s theirs. Older vaults also use this reason when the key doesn’t match its entry; then the command changes nothing.
+# Don’t promise that the key will be accepted or make this sound like a warning about someone taking control of a computer.
+recovery_lock_needs_person = { $computer ->
+        [here] Your account’s recovery key doesn’t open the sign-ins and keys of this computer in the cloud backup yet.
+        [unnamed] Your account’s recovery key doesn’t open the sign-ins and keys of that computer in the cloud backup yet.
+       *[other] Your account’s recovery key doesn’t open the sign-ins and keys of { $computer } in the cloud backup yet.
+    }
+    .help = If this recovery key is yours, ask the vault to accept it and verify it’s you. You don’t need your recovery words for that.
+    .command = ck auth recovery-key cover
+# A warning. The entry in the cloud backup names the person’s recovery key, but the vault has found that it doesn’t belong to that key. So somebody
+# may have put it there from one of the person’s computers. Plain and serious: don’t make it sound harmless or like a mistake of the person, and don’t
+# make it sound certain that somebody is in. The backup warns with the same words, so keep the main warning and help in sync with it.
+# Only [open] means the vault knows the person’s 24 words still open the affected computer’s backup. Put that fact after the warning. When the
+# value is absent, whether the words open the backup is unknown; say nothing about them.
+recovery_lock_wrong_entry = { $own_words ->
+        [open] The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers. { $computer ->
+                [here] Your 24 words still open this computer’s backup.
+                [unnamed] Your 24 words still open that computer’s backup.
+               *[other] Your 24 words still open the backup of { $computer }.
+            }
+        [missing] The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers.
+       *[other] The entry for your recovery key in the cloud backup isn’t yours. Somebody may control one of your computers.
+    }
+    .help = Check the computers in your backup, and remove any that you don’t know.
 recovery_write_failed = The vault couldn’t finish checking or saving its recovery data.
     .help = Check disk space and folder permissions, then restart the { -credential-vault }.
 # The vault renews a sign-in by itself, without the person.
@@ -159,6 +202,14 @@ restore_chat_key_conflict = { $count ->
        *[other] Some older chats may not open, because { $count } of their keys couldn’t be taken over from the backup.
     }
     .help = Keep the backup. What’s missing may be nowhere else.
+# A line on the list after a restore. The person went on without the earlier recovery key, so the sign-ins and keys are missing now and the other
+# data could come back. They aren’t lost: another restore of the same backup can still bring them. Don’t make it sound final, as in
+# restore_no_recovery_key, and don’t blame the person.
+restore_earlier_recovery_key = The sign-ins and keys in this backup weren’t restored, because they open only with an earlier recovery key.
+    .help = { $needs_key_id ->
+        [missing] Restore this backup again, and also enter the recovery words of an earlier recovery key.
+       *[other] Restore this backup again, and also enter the recovery words of an earlier recovery key. If you wrote down Key IDs, look for { $needs_key_id }.
+    }
 restore_not_accepted = { $count ->
         [one] The vault couldn’t take over one saved item from the backup.
        *[other] The vault couldn’t take over { $count } saved items from the backup.

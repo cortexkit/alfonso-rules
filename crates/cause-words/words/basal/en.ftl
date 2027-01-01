@@ -166,6 +166,31 @@ start_failed = { -automations } couldn’t start.
     .command = ck doctor
 starting = { -automations } is starting.
 stopping = { -automations } is stopping.
+# The next nine stand on the page on which somebody decides whether an automation’s update may do more. A template is a pattern of an automation:
+# Fonsos start copies of it by themselves. “It” is the automation with this template. Each sentence protects the person, so it mustn’t sound like less.
+template_copies_allowed = Fonsos can now start copies of it themselves.
+# $after: how many copies of all Fonsos together, from now on. $before: how many until now.
+template_copies_in_all = { $after ->
+        [one] Up to { $after } copy can run in all. The previous limit was { $before }.
+       *[other] Up to { $after } copies can run in all. The previous limit was { $before }.
+    }
+# $before: how many copies of all Fonsos together until now. A limit for each single Fonso can still be there, so don’t say that nothing is limited.
+template_copies_no_total_limit = There is no longer a total limit on copies. Before, up to { $before } could run in all.
+# $after: how many copies one Fonso can have from now on. $before: how many until now.
+template_copies_per_fonso = { $after ->
+        [one] A Fonso can have up to { $after } copy. The previous limit was { $before }.
+       *[other] A Fonso can have up to { $after } copies. The previous limit was { $before }.
+    }
+# A Fonso’s board lists what it works on. An item there can wait for an automation that comes at a certain time.
+template_due_date_not_shown = Board items that wait for it no longer show its time as their due date.
+# The same the other way round.
+template_due_date_shown = Board items that wait for it now show its time as their due date.
+# It may still run in another way.
+template_no_longer_copied = It no longer runs as copies that Fonsos start themselves.
+# Which rule it was isn’t known here.
+template_rule_changed = A template rule changed and may allow more than before.
+# $setting: the title of the setting as the author wrote it, for example “Count”.
+template_setting_wider = The setting “{ $setting }” allows more than before.
 waiting_for_card = This automation needs your approval.
     .help = Review the approval request.
 waiting_for_key = A key this automation needs hasn’t been confirmed yet.

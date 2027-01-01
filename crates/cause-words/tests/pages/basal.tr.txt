@@ -292,3 +292,52 @@ worker_start_failed
     all: Otomasyonlarınızı çalıştıran program başlatılamadı.
         help: CortexKit onu yeniden başlatmayı deneyecek. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
+
+Phrases
+
+template_copies_allowed (sentence)
+    all: Fonsolar artık bu otomasyonun kopyalarını kendileri başlatabilir.
+
+template_copies_in_all (sentence)
+    all: Toplamda en fazla 2 kopya çalışabilir. Önceki sınır: 2.
+    after 0: Toplamda en fazla 0 kopya çalışabilir. Önceki sınır: 2.
+    after 1: Toplamda en fazla 1 kopya çalışabilir. Önceki sınır: 2.
+    after 5: Toplamda en fazla 5 kopya çalışabilir. Önceki sınır: 2.
+    after 1000000: Toplamda en fazla 1000000 kopya çalışabilir. Önceki sınır: 2.
+    before 0: Toplamda en fazla 2 kopya çalışabilir. Önceki sınır: 0.
+    before 1: Toplamda en fazla 2 kopya çalışabilir. Önceki sınır: 1.
+    before 5: Toplamda en fazla 2 kopya çalışabilir. Önceki sınır: 5.
+    before 1000000: Toplamda en fazla 2 kopya çalışabilir. Önceki sınır: 1000000.
+
+template_copies_no_total_limit (sentence)
+    all: Toplam kopya sayısında artık sınır yok. Önceki sınır: 2.
+    before 0: Toplam kopya sayısında artık sınır yok. Önceki sınır: 0.
+    before 1: Toplam kopya sayısında artık sınır yok. Önceki sınır: 1.
+    before 5: Toplam kopya sayısında artık sınır yok. Önceki sınır: 5.
+    before 1000000: Toplam kopya sayısında artık sınır yok. Önceki sınır: 1000000.
+
+template_copies_per_fonso (sentence)
+    all: Bir Fonsonun bu otomasyondan en fazla 2 kopyası olabilir. Önceki sınır: 2.
+    after 0: Bir Fonsonun bu otomasyondan en fazla 0 kopyası olabilir. Önceki sınır: 2.
+    after 1: Bir Fonsonun bu otomasyondan en fazla 1 kopyası olabilir. Önceki sınır: 2.
+    after 5: Bir Fonsonun bu otomasyondan en fazla 5 kopyası olabilir. Önceki sınır: 2.
+    after 1000000: Bir Fonsonun bu otomasyondan en fazla 1000000 kopyası olabilir. Önceki sınır: 2.
+    before 0: Bir Fonsonun bu otomasyondan en fazla 2 kopyası olabilir. Önceki sınır: 0.
+    before 1: Bir Fonsonun bu otomasyondan en fazla 2 kopyası olabilir. Önceki sınır: 1.
+    before 5: Bir Fonsonun bu otomasyondan en fazla 2 kopyası olabilir. Önceki sınır: 5.
+    before 1000000: Bir Fonsonun bu otomasyondan en fazla 2 kopyası olabilir. Önceki sınır: 1000000.
+
+template_due_date_not_shown (sentence)
+    all: Bu otomasyonu bekleyen pano maddelerinde artık otomasyonun planlanan çalışma zamanı bitiş tarihi olarak gösterilmez.
+
+template_due_date_shown (sentence)
+    all: Bu otomasyonu bekleyen pano maddelerinde artık otomasyonun planlanan çalışma zamanı bitiş tarihi olarak gösterilir.
+
+template_no_longer_copied (sentence)
+    all: Bu otomasyon artık Fonsoların kendi başlattığı kopyalar hâlinde çalışmaz.
+
+template_rule_changed (sentence)
+    all: Şablonun bir kuralı değişti ve eskisinden fazlasına izin veriyor olabilir.
+
+template_setting_wider (sentence)
+    all: “Not today.” ayarı artık eskisinden fazlasına izin veriyor.

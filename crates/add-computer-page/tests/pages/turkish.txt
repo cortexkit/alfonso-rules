@@ -1275,6 +1275,8 @@ the card, a day later
   button  Bitti
 
 Orada “Devam et” düğmesine basın
+Yeni bilgisayarda Alfonso henüz kurulu değilse Alfonso’yu kurun. Kurulum sırasında bilgisayar tarayabileceğiniz bir kod ve aynı kodun 12 rakamlı hâlini gösterir. Alfonso zaten kuruluysa o bilgisayarda Alfonso’yu açıp “Bilgisayarlar” sayfasına gidin ve “Telefon ekle” düğmesine basın.
+Kodu tara ya da yaz
 Bir bilgisayar eklendi
 “Test Mac” hesabınızda.
 Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.

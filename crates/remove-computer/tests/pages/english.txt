@@ -222,6 +222,32 @@ seven keys
   keys   Open the list
   close  Done
 
+it wasn’t me
+  title  Remove Test Mac from your account?
+  text   It was added to your account, allowed on Juniper’s iPhone.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   After this, none of your devices can approve a new one.
+  button Remove it
+  close  Keep it
+
+it wasn’t me, and the other device has no name
+  title  Remove Test Mac from your account?
+  text   It was added to your account, allowed on another device.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   After this, none of your devices can approve a new one.
+  button Remove it
+  close  Keep it
+
 the list
   title  Keys and passwords to change
   text   Laptop had these. Whoever has the computer may be able to use them. Change each one at the company that gave it to you, then save the new one in Sign-ins & keys.

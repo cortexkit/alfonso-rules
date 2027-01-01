@@ -1246,6 +1246,10 @@ impl World {
                 );
             }
             Do::Close => self.runs[at].is_closed = true,
+            Do::PairInstead(_) => {
+                self.runs[at].is_closed = true;
+                self.reached.insert("went on with the older pairing");
+            }
             Do::OpenSettings | Do::OpenComputers | Do::SignIn => {}
             Do::ReadAdds { .. } | Do::OpenRemoval { .. } => {
                 panic!("world {world}: that's for the card of another device")
@@ -1374,6 +1378,8 @@ impl World {
         let code = SCANNED.replace("4711", &format!("{:04}", self.count % 10_000));
         let event = if self.runs[at].adding.page().field == Some(Field::Digits) {
             Event::Typed("4711 8302 5519".into())
+        } else if self.dice.once_in(12) {
+            Event::Scanned("ckpair:AAQx12".into())
         } else {
             Event::Scanned(code.into())
         };
@@ -1536,6 +1542,7 @@ fn whatever_happens_only_what_is_true_stands_there() {
             "joined",
             "taken in",
             "restarted",
+            "went on with the older pairing",
             "unknown",
             "asks there",
             "this computer",

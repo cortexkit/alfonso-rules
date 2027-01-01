@@ -160,3 +160,8 @@ notice_remove = No fui yo: quitarlo
 not_listed = No se sabe en qué estado está «{ $name }». Mira la lista de tus equipos.
 sign_in_first = Primero inicia sesión.
 not_now = CortexKit no puede hacerlo en este momento. Vuelve a intentarlo más tarde.
+
+before_text = Si aún no tienes Alfonso en el equipo nuevo, configúralo allí. Durante la configuración, el equipo muestra un código para escanear y el mismo código en 12 dígitos. Si Alfonso ya está instalado, abre en ese equipo la página «Equipos» de Alfonso y pulsa «Añadir un teléfono».
+before_computers = Equipos
+before_add_phone = Añadir un teléfono
+before_button = Escanear o escribir el código

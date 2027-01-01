@@ -1,6 +1,10 @@
 # Removing a computer from the person’s CortexKit account, on a phone: a computer that was lost, sold or given away. $name is what the app calls that computer.
 question = Remove { $name } from your account?
 for_whom = For a computer that you lost, sold or gave away.
+# In its place, when the person has pressed “That wasn’t me: remove it” on the notice that a new computer was added. “It” is that computer. $by: the name of the device on which somebody allowed it, such as “Juniper’s iPhone”.
+added_on = It was added to your account, allowed on { $by }.
+# The same when that device has no name.
+added_elsewhere = It was added to your account, allowed on another device.
 
 # The first card. “Its” is the computer.
 loses = What it loses

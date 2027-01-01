@@ -271,3 +271,14 @@ notice_remove = That wasn’t me: remove it
 not_listed = It isn’t known how it stands with “{ $name }”. Look at the list of your computers.
 sign_in_first = Sign in first.
 not_now = CortexKit can’t do that at the moment. Try again later.
+
+## The page before it, from which a button leads here.
+
+# The first two sentences: on a computer without Alfonso, its setup shows the code. The other two: on a computer that has Alfonso, the person opens the page “Computers” there and presses the button “Add a phone”, and it shows a code. Use the two names exactly as the next two messages have them, in the quotation marks that buttons have elsewhere in this language.
+before_text = Set up Alfonso on the new computer. It then shows a code to scan, and the same code as 12 digits. Is Alfonso there already? Open it there, choose Computers, then Add a phone.
+# The name of a page in Alfonso on a computer.
+before_computers = Computers
+# The name of a button on that page.
+before_add_phone = Add a phone
+# The button that opens the scanner. “Its” is the new computer.
+before_button = Scan or type its code

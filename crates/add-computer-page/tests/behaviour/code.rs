@@ -17,6 +17,10 @@ fn the_digits_stand_in_three_groups() {
         ("4711 8302 551", "4711 8302 551", false),
         ("code 4711 8302 5519", "code 4711 8302 5519", false),
         ("٤٧١١ ٨٣٠٢ ٥٥١٩", "٤٧١١ ٨٣٠٢ ٥٥١٩", false),
+        ("ckpair:AAQx12", "ckpair:AAQx12", true),
+        ("ckpair:AAQx12\n", "ckpair:AAQx12\n", true),
+        ("ckpair:", "ckpair:", false),
+        ("a ckpair:AAQx12", "a ckpair:AAQx12", false),
     ] {
         let seen = typed(text);
         assert_eq!(
@@ -190,4 +194,37 @@ fn the_code_is_nowhere() {
             "a name isn't logged"
         );
     }
+}
+
+/// A computer that has Alfonso already shows another code under “Add a phone”. It's the right one for it, so the person goes on with it.
+#[test]
+fn the_code_of_a_pairing_goes_to_the_pairing_and_ends_the_page() {
+    const PAIRS: &str = "ckpair:AAQx12_4711-8302-5519";
+    for by_keys in [false, true] {
+        let give = |app: &mut App, text: &str| {
+            app.give(if by_keys {
+                Event::Typed(text.into())
+            } else {
+                Event::Scanned(text.into())
+            })
+        };
+        let mut app = App::new(PHONE);
+        if by_keys {
+            app.press(Press::TypeInstead);
+        }
+        let mut orders = give(&mut app, &format!(" {PAIRS}\n"));
+        assert_eq!(format!("{orders:?}"), "[PairInstead(PairingCode)]");
+        let Some(Do::PairInstead(code)) = orders.pop() else {
+            panic!("it's the only order")
+        };
+        assert_eq!(*code.into_pairing(), PAIRS);
+        // The camera still reads it, and nothing comes of this page any more.
+        assert!(give(&mut app, PAIRS).is_empty());
+        assert!(give(&mut app, if by_keys { DIGITS } else { SCANNED }).is_empty());
+    }
+
+    // Once a code was taken, the page belongs to that computer.
+    let mut app = App::new(PHONE);
+    number!(app.give(Event::Scanned(SCANNED.into())), LookUp);
+    assert!(app.give(Event::Scanned(PAIRS.into())).is_empty());
 }

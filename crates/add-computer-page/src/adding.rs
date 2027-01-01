@@ -9,7 +9,7 @@ use crate::{
     Kept, Link, Member, Network, On, Page, Place, Prepared, Press, Receipt, Refusal, Secret, Sent,
     Steady, TakenBack, Text, TheirName, TooOld,
     again::Again,
-    code::{self, Foreign, Trace},
+    code::{self, Foreign, PairingCode, Trace},
     given,
     kept::{Ask, Listed, MOST, Record, Step},
 };
@@ -884,11 +884,12 @@ impl Adding {
             Event::Online => self.online(),
             Event::Scanned(text) => self.scanned(text, out),
             Event::Typed(text) => {
-                if matches!(self.stage, Stage::Entry(_))
-                    && self.field == Field::Digits
-                    && let Some(code) = code::typed_code(&text)
-                {
-                    self.look_up(code, out);
+                if matches!(self.stage, Stage::Entry(_)) && self.field == Field::Digits {
+                    if let Some(code) = code::of_a_pairing(&text) {
+                        self.pair_instead(code, out);
+                    } else if let Some(code) = code::typed_code(&text) {
+                        self.look_up(code, out);
+                    }
                 }
             }
             Event::CameraForbidden => self.camera_forbidden = true,
@@ -990,6 +991,9 @@ impl Adding {
         if !is_scanning {
             return;
         }
+        if let Some(code) = code::of_a_pairing(&text) {
+            return self.pair_instead(code, out);
+        }
         let why = match code::scanned(text) {
             Ok(code) => {
                 // A code that was used up still lies before the camera. It isn't another input of the person.
@@ -1006,6 +1010,12 @@ impl Adding {
         if !matches!(self.stage, Stage::Entry(Some(note)) if note == why) {
             self.go(Stage::Entry(Some(why)));
         }
+    }
+
+    /// The code of a computer that has Alfonso already. This page is over, and the app's own pairing goes on with it.
+    fn pair_instead(&mut self, code: PairingCode, out: &mut Vec<Do>) {
+        self.leave(out);
+        out.push(Do::PairInstead(code));
     }
 
     fn look_up(&mut self, code: Code, out: &mut Vec<Do>) {

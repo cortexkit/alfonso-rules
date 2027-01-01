@@ -1275,6 +1275,8 @@ the card, a day later
   button  Listo
 
 Pulsa «Continuar» allí
+Si aún no tienes Alfonso en el equipo nuevo, configúralo allí. Durante la configuración, el equipo muestra un código para escanear y el mismo código en 12 dígitos. Si Alfonso ya está instalado, abre en ese equipo la página «Equipos» de Alfonso y pulsa «Añadir un teléfono».
+Escanear o escribir el código
 Se añadió un equipo
 «Test Mac» está en tu cuenta.
 Funciona con tus otros equipos a partir de las 18:42.

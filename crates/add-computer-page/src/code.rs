@@ -26,6 +26,37 @@ impl fmt::Debug for Secret {
     }
 }
 
+/// What stands before the code by which a phone is paired with a computer that has Alfonso already.
+const PAIRING: &str = "ckpair:";
+
+/// The code of a computer on which somebody has chosen “Add a phone”. It isn't for this page, but for the app's own pairing, which has existed
+/// before. Its `Debug` shows nothing, and its memory is wiped when it goes away.
+#[derive(PartialEq, Eq)]
+pub struct PairingCode(Zeroizing<String>);
+
+impl PairingCode {
+    /// The whole code, only for the app's own pairing. Nobody has checked more than how it begins.
+    pub fn into_pairing(self) -> Zeroizing<String> {
+        self.0
+    }
+}
+
+impl fmt::Debug for PairingCode {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.write_str("PairingCode")
+    }
+}
+
+pub(crate) fn of_a_pairing(text: &Secret) -> Option<PairingCode> {
+    let text = text.0.trim();
+    is_of_a_pairing(text).then(|| PairingCode(Zeroizing::new(text.to_owned())))
+}
+
+fn is_of_a_pairing(text: &str) -> bool {
+    text.strip_prefix(PAIRING)
+        .is_some_and(|rest| !rest.is_empty())
+}
+
 /// The four digits by which the account's service finds the new computer's request. Only these go to the service.
 #[derive(PartialEq, Eq)]
 pub struct Find(Zeroizing<String>);
@@ -158,7 +189,8 @@ pub(crate) fn typed_code(text: &Secret) -> Option<Code> {
 /// What stands in the field while the person types. It has the digits, so it isn't kept or logged, and its `Debug` shows none of them.
 #[derive(Clone, PartialEq, Eq)]
 pub struct Typed {
-    /// Whether “Continue” can be pressed: there are exactly twelve digits, with nothing but spaces and hyphens between them.
+    /// Whether “Continue” can be pressed: there are exactly twelve digits, with nothing but spaces and hyphens between them, or it's the
+    /// pasted code of a computer that has Alfonso already.
     pub can_continue: bool,
     /// The digits in groups of four, as the new computer shows them. A text with anything else in it stays as it is.
     pub in_groups: String,
@@ -176,7 +208,7 @@ impl fmt::Debug for Typed {
 pub fn typed(text: &str) -> Typed {
     let Some(digits) = only_digits(text) else {
         return Typed {
-            can_continue: false,
+            can_continue: is_of_a_pairing(text.trim()),
             in_groups: text.to_owned(),
         };
     };

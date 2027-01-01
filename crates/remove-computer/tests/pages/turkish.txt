@@ -222,6 +222,32 @@ seven keys
   keys   Listeyi aç
   close  Bitti
 
+it wasn’t me
+  title  Test Mac hesabınızdan kaldırılsın mı?
+  text   Bu bilgisayar, “Juniper’s iPhone” adlı cihazda verilen izinle hesabınıza eklendi.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  button Kaldır
+  close  Kalsın
+
+it wasn’t me, and the other device has no name
+  title  Test Mac hesabınızdan kaldırılsın mı?
+  text   Bu bilgisayar, başka bir cihazda verilen izinle hesabınıza eklendi.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Bundan sonra hiçbir cihazınız yeni bir cihazı onaylayamaz.
+  button Kaldır
+  close  Kalsın
+
 the list
   title  Değiştirilecek anahtarlar ve parolalar
   text   Bunlar Laptop bilgisayarındaydı. Bilgisayarı elinde bulunduran kişi bunları kullanabilir. Her birini size veren şirkette değiştirin, sonra yenisini “Oturumlar ve anahtarlar” sayfasına kaydedin.

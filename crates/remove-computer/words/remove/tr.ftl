@@ -1,5 +1,7 @@
 question = { $name } hesabınızdan kaldırılsın mı?
 for_whom = Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+added_on = Bu bilgisayar, “{ $by }” adlı cihazda verilen izinle hesabınıza eklendi.
+added_elsewhere = Bu bilgisayar, başka bir cihazda verilen izinle hesabınıza eklendi.
 
 loses = Neleri kaybeder
 loses_place = Hesabınızdaki yerini

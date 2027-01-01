@@ -1,5 +1,7 @@
 question = Retirer { $name } de votre compte ?
 for_whom = Pour un ordinateur que vous avez perdu, vendu ou donné.
+added_on = Cet ordinateur a été ajouté à votre compte après autorisation sur « { $by } ».
+added_elsewhere = Cet ordinateur a été ajouté à votre compte après autorisation sur un autre appareil.
 
 loses = Ce qui est perdu
 loses_place = Sa place dans votre compte

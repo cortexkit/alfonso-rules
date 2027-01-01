@@ -1275,6 +1275,8 @@ the card, a day later
   button  Done
 
 Press Continue there
+Set up Alfonso on the new computer. It then shows a code to scan, and the same code as 12 digits. Is Alfonso there already? Open it there, choose Computers, then Add a phone.
+Scan or type its code
 A computer was added
 “Test Mac” is in your account.
 It works with your other computers from 18:42.

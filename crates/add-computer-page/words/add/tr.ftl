@@ -160,3 +160,8 @@ notice_remove = Ben değildim: kaldır
 not_listed = “{ $name }” bilgisayarının durumu bilinmiyor. Bilgisayarlarınızın listesine bakın.
 sign_in_first = Önce oturum açın.
 not_now = CortexKit bunu şu anda yapamıyor. Daha sonra yeniden deneyin.
+
+before_text = Yeni bilgisayarda Alfonso henüz kurulu değilse Alfonso’yu kurun. Kurulum sırasında bilgisayar tarayabileceğiniz bir kod ve aynı kodun 12 rakamlı hâlini gösterir. Alfonso zaten kuruluysa o bilgisayarda Alfonso’yu açıp “Bilgisayarlar” sayfasına gidin ve “Telefon ekle” düğmesine basın.
+before_computers = Bilgisayarlar
+before_add_phone = Telefon ekle
+before_button = Kodu tara ya da yaz

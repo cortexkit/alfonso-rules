@@ -222,6 +222,32 @@ seven keys
   keys   Abrir la lista
   close  Listo
 
+it wasn’t me
+  title  ¿Quitar Test Mac de tu cuenta?
+  text   Este equipo se añadió a tu cuenta con una autorización dada en «Juniper’s iPhone».
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  button Quitar
+  close  Conservar
+
+it wasn’t me, and the other device has no name
+  title  ¿Quitar Test Mac de tu cuenta?
+  text   Este equipo se añadió a tu cuenta con una autorización dada en otro dispositivo.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Después de esto, ninguno de tus dispositivos podrá aprobar uno nuevo.
+  button Quitar
+  close  Conservar
+
 the list
   title  Claves y contraseñas por cambiar
   text   Laptop tenía estas. Quien tenga el equipo quizá pueda usarlas. Cambia cada una en la empresa que te la dio y guarda después la nueva en «Sesiones y claves de API».

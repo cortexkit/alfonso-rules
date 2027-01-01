@@ -160,3 +160,8 @@ notice_remove = 不是我：移除它
 not_listed = 无法确定“{ $name }”目前的状态。请查看你的电脑列表。
 sign_in_first = 请先登录。
 not_now = CortexKit 目前无法执行这个操作。请稍后再试一次。
+
+before_text = 如果你要添加的电脑上还没有 Alfonso，请先在电脑上设置 Alfonso。设置时，电脑会显示一个二维码和对应的 12 位数字。如果电脑上已经有 Alfonso，请在电脑上打开 Alfonso 的“电脑”页面，再点击“添加手机”。
+before_computers = 电脑
+before_add_phone = 添加手机
+before_button = 扫描二维码或输入数字

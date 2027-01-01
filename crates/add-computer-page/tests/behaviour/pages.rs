@@ -550,6 +550,14 @@ fn pages(language: Language) -> String {
         }
     }
     writeln!(out, "{}", shown(&words::press_continue_there(language))).unwrap();
+    let before = words::before(language);
+    for name in &before.names {
+        // The app looks for the names in the sentence.
+        assert!(sentences::text(&before.text).contains(&sentences::text(name)));
+    }
+    for sentence in [&before.text, &before.button] {
+        writeln!(out, "{}", shown(sentence)).unwrap();
+    }
     let notice = words::notice(language, &"Test Mac".into(), None, Some(AT_1842));
     for sentence in [
         Some(notice.title),

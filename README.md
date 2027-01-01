@@ -151,6 +151,16 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.59.0
+
+**The pairing code of a computer that has Alfonso already works on the page that adds a computer.** Such a code begins with `ckpair:`. Whether it
+was scanned, typed or pasted, the page ends with `Do::PairInstead(code)`: close it, and hand `code.into_pairing()` to your own pairing as if it
+had been read there. A field that takes only digits must let such a text through as it is, and `typed()` says that “Continue” can be pressed.
+`words::before()` has the sentence and the button for the page that leads here, for accounts with this way of adding a computer.
+
+**The removal page speaks to somebody who has pressed “That wasn’t me: remove it”.** `Say` in `remove-computer` has a new field `why`. Set
+`Why::NotMine { by }` with the device's name from the notice when that button has led to the page, and `Why::Gone` everywhere else.
+
 ### Moving to 0.58.0
 
 **Adding a computer:** `Link::ConnectedWhenOn` is for a computer that knows the new one and is off at the moment. The row says “connects when it’s on again”, and it counts as the sign that somebody has pressed “Continue”, like

@@ -1,5 +1,7 @@
 question = ¿Quitar { $name } de tu cuenta?
 for_whom = Para un equipo que perdiste, vendiste o regalaste.
+added_on = Este equipo se añadió a tu cuenta con una autorización dada en «{ $by }».
+added_elsewhere = Este equipo se añadió a tu cuenta con una autorización dada en otro dispositivo.
 
 loses = Qué pierde
 loses_place = Su lugar en tu cuenta

@@ -222,6 +222,32 @@ seven keys
   keys   Ouvrir la liste
   close  Terminé
 
+it wasn’t me
+  title  Retirer Test Mac de votre compte ?
+  text   Cet ordinateur a été ajouté à votre compte après autorisation sur « Juniper’s iPhone ».
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  button Retirer
+  close  Garder
+
+it wasn’t me, and the other device has no name
+  title  Retirer Test Mac de votre compte ?
+  text   Cet ordinateur a été ajouté à votre compte après autorisation sur un autre appareil.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Après cela, aucun de vos appareils ne pourra en approuver un nouveau.
+  button Retirer
+  close  Garder
+
 the list
   title  Clés et mots de passe à changer
   text   Ils étaient sur Laptop. La personne qui a l’ordinateur peut peut-être les utiliser. Changez chacun d’eux auprès de l’entreprise qui vous l’a fourni, puis enregistrez le nouveau dans « Sessions et clés ».

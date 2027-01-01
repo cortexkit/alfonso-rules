@@ -160,3 +160,8 @@ notice_remove = Ce n’était pas moi : le retirer
 not_listed = On ignore l’état actuel de l’ordinateur « { $name } ». Regardez la liste de vos ordinateurs.
 sign_in_first = Connectez-vous d’abord.
 not_now = CortexKit ne peut pas le faire pour le moment. Réessayez plus tard.
+
+before_text = Sur un nouvel ordinateur, configurez Alfonso s’il n’est pas encore installé. Pendant la configuration, l’ordinateur affiche un code à scanner et le même code sous forme de 12 chiffres. Sur un ordinateur où Alfonso est déjà installé, ouvrez la page « Ordinateurs » dans Alfonso, puis appuyez sur « Ajouter un téléphone ».
+before_computers = Ordinateurs
+before_add_phone = Ajouter un téléphone
+before_button = Scanner ou saisir le code

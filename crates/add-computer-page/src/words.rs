@@ -94,6 +94,26 @@ pub fn page<Zone: TimeZone>(language: Language, page: &Page, clock: &Clock<'_, Z
     }
 }
 
+/// The page from which a person gets to this one, for an account that can add a computer with one code. It says how a computer shows its code.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Before {
+    /// The sentences.
+    pub text: Sentence,
+    /// The two names in it that stand on the other computer's screen, for an app that draws them in bold.
+    pub names: [Sentence; 2],
+    /// The button that opens this page.
+    pub button: Sentence,
+}
+
+/// See [`Before`].
+pub fn before(language: Language) -> Before {
+    Before {
+        text: w::before_text(language),
+        names: [w::before_computers(language), w::before_add_phone(language)],
+        button: w::before_button(language),
+    }
+}
+
 /// Below the new computer in the list of the person's computers, until somebody has pressed “Continue” on it.
 pub fn press_continue_there(language: Language) -> Sentence {
     w::press_there(language)

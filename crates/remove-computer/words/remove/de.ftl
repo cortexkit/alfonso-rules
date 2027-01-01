@@ -1,5 +1,7 @@
 question = { $name } aus deinem Konto entfernen?
 for_whom = Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+added_on = Dieser Computer wurde deinem Konto hinzugefügt, nachdem jemand das auf „{ $by }“ erlaubt hat.
+added_elsewhere = Dieser Computer wurde deinem Konto hinzugefügt, nachdem jemand das auf einem anderen Gerät erlaubt hat.
 
 loses = Was wegfällt
 loses_place = Der Platz in deinem Konto

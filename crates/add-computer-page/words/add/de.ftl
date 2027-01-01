@@ -160,3 +160,8 @@ notice_remove = Das war ich nicht: entfernen
 not_listed = Es ist nicht bekannt, wie es um „{ $name }“ steht. Sieh in der Liste deiner Computer nach.
 sign_in_first = Melde dich zuerst an.
 not_now = CortexKit kann das gerade nicht tun. Versuch es später noch einmal.
+
+before_text = Ist Alfonso auf dem neuen Computer noch nicht installiert? Richte es dort ein. Dabei zeigt der Computer einen Code zum Scannen und denselben Code als 12 Ziffern an. Läuft Alfonso auf dem Computer schon? Öffne dort in Alfonso die Seite „Computer“ und drücke auf „Telefon hinzufügen“.
+before_computers = Computer
+before_add_phone = Telefon hinzufügen
+before_button = Code scannen oder eingeben

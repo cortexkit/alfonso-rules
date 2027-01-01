@@ -1,7 +1,7 @@
 //! From the question to its end, with the replies that the service recorded.
 
 use remove_computer::{
-    Came, Card, Do, Listed, Press, Removal, Reply, Roster, Say, Signed, offered,
+    Came, Card, Do, Listed, Press, Removal, Reply, Roster, Say, Signed, Why, offered,
 };
 use remove_computer::{Decision, Entry, Managed, Operation, Preview, Refusal};
 use sentences::{Language, text};
@@ -93,6 +93,7 @@ fn say() -> Say<'static> {
     Say {
         language: Language::English,
         name: "Laptop",
+        why: Why::Gone,
         fonsos: &[],
         loses: false,
         keys: None,

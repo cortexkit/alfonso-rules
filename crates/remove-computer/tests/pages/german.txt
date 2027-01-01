@@ -222,6 +222,32 @@ seven keys
   keys   Liste öffnen
   close  Fertig
 
+it wasn’t me
+  title  Test Mac aus deinem Konto entfernen?
+  text   Dieser Computer wurde deinem Konto hinzugefügt, nachdem jemand das auf „Juniper’s iPhone“ erlaubt hat.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  button Entfernen
+  close  Behalten
+
+it wasn’t me, and the other device has no name
+  title  Test Mac aus deinem Konto entfernen?
+  text   Dieser Computer wurde deinem Konto hinzugefügt, nachdem jemand das auf einem anderen Gerät erlaubt hat.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   Danach kann keins deiner Geräte mehr ein neues genehmigen.
+  button Entfernen
+  close  Behalten
+
 the list
   title  Schlüssel und Passwörter, die du ändern solltest
   text   Diese waren auf Laptop. Wer den Computer hat, kann sie vielleicht verwenden. Ändere sie jeweils bei der Firma, von der sie stammen, und speichere die neuen dann unter „Anmeldungen und Schlüssel“.

@@ -36,7 +36,7 @@ mod words {
 }
 
 pub use keys::{CHECK, Copies, KeyList, KeyNames, KeyPage, KeyRow, KeysLeft, NAMES, copies_again};
-pub use page::{Button, Card, Offer, Page, Press, Say, offer};
+pub use page::{Button, Card, Offer, Page, Press, Say, Why, offer};
 pub use removal::{Decision, Do, Managed, Operation, Preview, Removal, Signed};
 pub use wire::{Came, Entry, Listed, Refusal, Reply, Roster, offered};
 

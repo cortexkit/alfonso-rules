@@ -16,12 +16,26 @@ pub struct Say<'a> {
     pub language: Language,
     /// What the app calls it.
     pub name: &'a str,
+    /// What brought the person here.
+    pub why: Why<'a>,
     /// The Fonsos whose home is this computer, as far as this phone knows.
     pub fonsos: &'a [&'a str],
     /// This phone keeps messages or answers that only this computer could take.
     pub loses: bool,
     /// The keys and passwords that it had, once the vault has named them.
     pub keys: Option<&'a KeyList>,
+}
+
+/// What brought the person to this page. Its first sentence speaks to them.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Why<'a> {
+    /// They have opened it themselves, for a computer that they don't have any more.
+    Gone,
+    /// They have pressed “That wasn’t me: remove it” on the notice about a new computer, and it has joined the account already.
+    NotMine {
+        /// The name of the device on which somebody said yes, as the notice has it.
+        by: Option<&'a str>,
+    },
 }
 
 /// The page, which stands in a sheet. The app draws the cards in their order, then the lines, then the buttons.
@@ -204,7 +218,12 @@ impl On<'_> {
         }
         Page {
             title: w::question(l, self.name()),
-            text: Some(w::for_whom(l)),
+            text: Some(match self.say.why {
+                Why::Gone => w::for_whom(l),
+                Why::NotMine { by } => by
+                    .and_then(|by| Filling::name(by, Of::Other, None))
+                    .map_or_else(|| w::added_elsewhere(l), |by| w::added_on(l, by)),
+            }),
             cards,
             lines,
             button: Some(button),

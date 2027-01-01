@@ -1,5 +1,7 @@
 question = 要从你的账户中移除 { $name } 吗？
 for_whom = 适用于已丢失、卖掉或送人的电脑。
+added_on = 这台电脑已添加到你的账户，有人在“{ $by }”上同意了这个操作。
+added_elsewhere = 这台电脑已添加到你的账户，有人在另一台设备上同意了这个操作。
 
 loses = 它会失去
 loses_place = 在你的账户中的位置

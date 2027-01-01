@@ -1,6 +1,6 @@
 //! What the app does next.
 
-use crate::{Code, Find, Kept, TheirName};
+use crate::{Code, Find, Kept, PairingCode, TheirName};
 
 /// What the person said yes to. It's made from the page as it stood at the press, and every order of one yes has the same.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -175,4 +175,8 @@ pub enum Do {
     },
     /// Open the page on which the person signs in.
     SignIn,
+    /// Close the page and go on with the app's own pairing: the person has scanned, typed or pasted the code of a computer on which somebody
+    /// has chosen “Add a phone”. Hand it over as if it had been read there, so that nobody is asked for the camera or the code again. That
+    /// pairing says itself if the code is no longer good.
+    PairInstead(PairingCode),
 }

@@ -2,7 +2,9 @@
 
 use std::{fmt::Write as _, fs, path::Path};
 
-use remove_computer::{Came, Card, Do, KeyList, Offer, Page, Removal, Reply, Say, Signed, offer};
+use remove_computer::{
+    Came, Card, Do, KeyList, Offer, Page, Removal, Reply, Say, Signed, Why, offer,
+};
 use sentences::{Language, Sentence, text};
 use serde_json::json;
 
@@ -180,6 +182,7 @@ fn pages(language: Language) -> String {
         let page = removal.page(&Say {
             language,
             name: "Laptop",
+            why: Why::Gone,
             fonsos,
             loses: fonsos.len() == 1,
             keys,
@@ -219,6 +222,21 @@ fn pages(language: Language) -> String {
     let removed = stored("removed", "account");
     for (name, count) in [("four keys", 4), ("seven keys", 7)] {
         show(name, &removed, &[], Some(&keys(count)));
+    }
+    for (name, by) in [
+        ("it wasn’t me", Some("Juniper’s iPhone")),
+        ("it wasn’t me, and the other device has no name", None),
+    ] {
+        let page = asked().page(&Say {
+            language,
+            name: "Test Mac",
+            why: Why::NotMine { by },
+            fonsos: &[],
+            loses: false,
+            keys: None,
+        });
+        out.push_str(&write(name, &page));
+        out.push('\n');
     }
     let mut list = keys(7);
     for changed in [0, 1] {

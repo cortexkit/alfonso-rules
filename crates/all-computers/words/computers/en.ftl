@@ -108,6 +108,10 @@ no_room = Its disk has no room for the backup before the update.
 unfinished = An earlier update or Setup has to be finished there first.
 # In a computer’s row: it looks for updates by itself, and hasn’t come to an end with that.
 not_checked = It hasn’t finished checking for updates yet.
+# In a computer’s row, before the person confirms an update: the computer would refuse it, because it couldn’t tell how old it is.
+clocks_differ = Its clock and this device’s differ too much. Check the time on both.
+# In a computer’s row, also after the person confirmed the update: that computer can’t start it for another device.
+start_there = The update couldn’t be started from here. Start it there.
 # In a computer’s row, for a reason that this version of Alfonso doesn’t know. What the computer itself says about it may stand below, in English.
 not_from_here = It can’t be updated from here at the moment.
 
@@ -157,6 +161,21 @@ on_computer = { $computer ->
 update_all = Update all computers…
 # The title of the window.
 update_all_title = Update all computers?
+# The button in place of “Update all computers…” if only one computer can be updated.
+open_one = { $computer ->
+    [unnamed] Update the computer…
+   *[other] Update { $computer }…
+}
+# The title of the window that this button opens.
+open_one_title = { $computer ->
+    [unnamed] Update the computer?
+   *[other] Update { $computer }?
+}
+# Below the title, when only this computer is ticked.
+what_happens_on_one = { $computer ->
+    [unnamed] Fonsos on the computer stop for about a minute, then go on by themselves.
+   *[other] Fonsos on { $computer } stop for about a minute, then go on by themselves.
+}
 # Below the title: what happens to the Fonsos, the person’s long-lived AI partners.
 what_happens = Fonsos on each computer stop for about a minute, then go on by themselves.
 # The same with a second sentence, when several computers are ticked.
@@ -288,6 +307,11 @@ refused_changed = { $computer ->
    *[other] { $computer } has different updates now. Look at them and confirm once more.
 }
 refused_too_late = More time has passed than one confirmation allows. Confirm once more.
+# The time on one of the two is wrong, so the computer can’t tell how old the confirmation is.
+refused_clocks = { $computer ->
+    [unnamed] The clocks of this device and the computer differ too much. Check the time on both, then confirm once more.
+   *[other] The clocks of this device and { $computer } differ too much. Check the time on both, then confirm once more.
+}
 refused_not_kept = { $computer ->
     [unnamed] The computer doesn’t have your confirmation any more. Confirm once more.
    *[other] { $computer } doesn’t have your confirmation any more. Confirm once more.

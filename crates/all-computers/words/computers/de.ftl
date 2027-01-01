@@ -68,6 +68,8 @@ asks_there = Auf dem Bildschirm des Computers erscheint „Bestätige, dass du e
 no_room = Auf seiner Festplatte ist kein Platz für die Sicherung vor dem Update.
 unfinished = Schließe dort zuerst das frühere Update oder Setup ab.
 not_checked = Er hat die Suche nach Updates noch nicht abgeschlossen.
+clocks_differ = Die Uhrzeit auf dem Computer weicht zu stark von der auf diesem Gerät ab. Prüfe die Uhrzeit auf beiden Geräten.
+start_there = Das Update ließ sich von hier aus nicht starten. Starte es direkt auf dem Computer.
 not_from_here = Er lässt sich im Moment nicht von hier aus aktualisieren.
 
 updating = Wird aktualisiert …
@@ -93,6 +95,18 @@ on_computer = { $computer ->
 
 update_all = Alle Computer aktualisieren …
 update_all_title = Alle Computer aktualisieren?
+open_one = { $computer ->
+    [unnamed] Den Computer aktualisieren …
+   *[other] { $computer } aktualisieren …
+}
+open_one_title = { $computer ->
+    [unnamed] Den Computer aktualisieren?
+   *[other] { $computer } aktualisieren?
+}
+what_happens_on_one = { $computer ->
+    [unnamed] Die Fonsos auf dem Computer pausieren etwa eine Minute und machen dann von selbst weiter.
+   *[other] Die Fonsos auf { $computer } pausieren etwa eine Minute und machen dann von selbst weiter.
+}
 what_happens = Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter.
 what_happens_in_turn = Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter. Die Computer werden nacheinander aktualisiert.
 what_happens_here_last = { $computer ->
@@ -177,6 +191,10 @@ refused_changed = { $computer ->
    *[other] Auf { $computer } stehen jetzt andere Updates an. Sieh sie dir an und bestätige noch einmal.
 }
 refused_too_late = Deine Bestätigung ist abgelaufen. Bestätige noch einmal.
+refused_clocks = { $computer ->
+    [unnamed] Die Uhrzeiten auf diesem Gerät und auf dem Computer weichen zu stark voneinander ab. Prüfe auf beiden die Uhrzeit und bestätige dann noch einmal.
+   *[other] Die Uhrzeiten auf diesem Gerät und auf { $computer } weichen zu stark voneinander ab. Prüfe auf beiden die Uhrzeit und bestätige dann noch einmal.
+}
 refused_not_kept = { $computer ->
     [unnamed] Der Computer hat deine Bestätigung nicht mehr. Bestätige noch einmal.
    *[other] { $computer } hat deine Bestätigung nicht mehr. Bestätige noch einmal.

@@ -359,6 +359,10 @@ network_metered
         short: Veri kullanımı ücretli olabilir, yüklemeler bekliyor
         help: Başka bir ağ kullanın veya veri miktarına göre ücretlendirilebilen ağlarda yüklemeye izin verin.
 
+no_backup
+    here: Bu hesabın bulutta yedeği yok.
+        help: Yedeğini istediğiniz hesaba giriş yaptığınızdan emin olun.
+
 not_enough_disk_space
     here, free, needed: Bu bilgisayarda yedek almak için yeterli boş alan yok.
         short: Yedek almak için yeterli alan yok

@@ -295,3 +295,46 @@ fn how_far_a_run_is() {
         );
     }
 }
+
+#[test]
+fn nobody_confirms_what_a_computer_would_refuse_for_its_clock() {
+    const MINUTE: i64 = 60 * 1000;
+    let waiting = read(&with_updates());
+    let at = |clock_ahead_ms, here| {
+        offer(&Seen {
+            clock_ahead_ms,
+            here,
+            ..on("oak-server", &waiting)
+        })
+    };
+    let ready = at(None, false);
+    assert!(matches!(
+        ready,
+        Offer::Updates {
+            plan_digest: Some(_),
+            ..
+        }
+    ));
+    for ahead in [0, 4 * MINUTE, -4 * MINUTE] {
+        assert_eq!(at(Some(ahead), false), ready, "{ahead}");
+    }
+    for ahead in [4 * MINUTE + 1, -4 * MINUTE - 1, i64::MIN, i64::MAX] {
+        assert_eq!(
+            at(Some(ahead), false),
+            Offer::Not(Why::ClocksDiffer),
+            "{ahead}"
+        );
+        // Nothing is sent to the computer that the app runs on.
+        assert!(matches!(at(Some(ahead), true), Offer::Updates { .. }));
+    }
+
+    // Another reason goes first, and a computer that's up to date has nothing to confirm.
+    let busy = read(&with(with_updates(), cant("no_room")));
+    let busy = Seen {
+        clock_ahead_ms: Some(HOUR_AHEAD),
+        ..on("oak-server", &busy)
+    };
+    assert_eq!(offer(&busy), Offer::Not(Why::NoRoom));
+}
+
+const HOUR_AHEAD: i64 = 60 * 60 * 1000;

@@ -14,6 +14,82 @@ agents_and_projects_too_old = Update Fonsos and Projects first
 fonsos_not_taken_over = Take over the Fonsos from the backup
     .help = The backup doesn’t say which computer it’s from, so they weren’t taken over automatically. You can do it under Computers.
 
+# A row of “What’s left to do”, or the answer when a restore can’t begin yet: a title that says what to do. The lost computer shared its Fonsos with
+# others of the person. The computer that gets the backup has to belong to them first.
+# $computer is the one of these others that it has to be connected with. Older versions don’t send it; then any of them will do.
+connect_first = { $computer ->
+        [missing] Connect the computer with one of your others first
+       *[other] Connect the computer with { $computer } first
+    }
+    .help = { $computer ->
+        [missing] The lost computer shared its Fonsos with others of yours. The computer on which you want to restore the backup has to be connected with one of them. Connect the two, then start the restore again.
+       *[other] The lost computer shared its Fonsos with others of yours. The computer on which you want to restore the backup has to be connected with { $computer }. Connect the two, then start the restore again.
+    }
+
+# The restore was refused and changed nothing. The computer shares with others that the lost one never knew, so the backup can’t take its place.
+other_group = This backup can’t be restored on a computer that already shares its Fonsos with others.
+    .help = Restore it on a computer that isn’t connected with any other.
+
+# A row of “What’s left to do” after a restore, so the first text is a title. Nothing is wrong: who lives where is settled by the main computer.
+fonsos_waiting_for_fleet = Wait until your main computer can be reached
+    .help = Then the Fonsos of the lost computer come back by themselves. If the main computer is off, turn it on.
+
+# A row of “What’s left to do” after a restore, so the first text is a title. The Fonsos of these projects are back, but the folders with the
+# projects’ files were on the lost computer. $projects is the names of one or more projects; a long list is cut, as in “A, B and 3 more”. $count
+# is how many there are. $computer is the computer that got the backup. It may not be the one on which this is read.
+projects_need_folder = { $projects ->
+        [one] Choose a folder for the project { $projects }
+       *[other] Choose folders for the projects { $projects }
+    }
+    .help = { $projects ->
+        [one] { $computer ->
+                [here] Its folder was on the lost computer. Choose where the project’s files are on this computer. If they aren’t there yet, first get them from where you keep them.
+                [unnamed] Its folder was on the lost computer. Choose where the project’s files are on the computer where the backup was restored. If they aren’t there yet, first get them from where you keep them.
+               *[other] Its folder was on the lost computer. Choose where the project’s files are on { $computer }. If they aren’t there yet, first get them from where you keep them.
+            }
+       *[other] { $computer ->
+                [here] Their folders were on the lost computer. Choose where the files of each project are on this computer. If they aren’t there yet, first get them from where you keep them.
+                [unnamed] Their folders were on the lost computer. Choose where the files of each project are on the computer where the backup was restored. If they aren’t there yet, first get them from where you keep them.
+               *[other] Their folders were on the lost computer. Choose where the files of each project are on { $computer }. If they aren’t there yet, first get them from where you keep them.
+            }
+    }
+
+# The answer when the person chooses a new main computer and it’s too early. Each computer has its own copy of the permissions that the person
+# gave for all computers, and they first make one out of these. $computers is a finished text with one or more names, such as “studio, attic”:
+# the computers that haven’t finished.
+recovery_open = You can’t choose a new main computer yet, because your computers are still bringing together the permissions that count for all of them. Computers that haven’t finished: { $computers }.
+    .help = Wait until this is finished, then choose the new main computer.
+
+# A Fonso’s move didn’t begin and it stays where it was. $part is the name of a part of CortexKit that isn’t there on the other computer, or doesn’t
+# answer. $computer is that other computer. The service doesn’t say which of the two it is.
+move_part_not_on_target = { $part } isn’t ready on { $computer }, and the Fonso needs it.
+    .help = Check in Alfonso on { $computer } that it’s installed and running. Then move the Fonso again.
+
+# A project couldn’t be moved to another workspace and stays where it was. Several of these three reasons can stand below each other. $workspace
+# is the workspace it was to go to. $name is the name of a Fonso there and of one in the moving project. $project is the project of the Fonso that
+# is there already; the service doesn’t always know it.
+name_taken_in_workspace = { $project ->
+        [missing] The workspace “{ $workspace }” already has a Fonso named { $name }.
+       *[other] The workspace “{ $workspace }” already has a Fonso named { $name }, in the project “{ $project }”.
+    }
+    .help = A Fonso in the project that you want to move has the same name. Give one of the two another name, then move the project again.
+
+# The same: “reports to” as in a company. $fonso would move with the project, and $supervisor, to whom it reports, wouldn’t. $workspace is where
+# $supervisor is, not where the project was to go; the service doesn’t always know it.
+reports_across_workspaces = { $workspace ->
+        [missing] { $fonso } reports to { $supervisor }, who stays behind.
+       *[other] { $fonso } reports to { $supervisor }, who stays in the workspace “{ $workspace }”.
+    }
+    .help = Both have to be in the same workspace. Change who { $fonso } reports to, then move the project again.
+
+# It follows one or two sentences of the kind above and has no advice of its own, because theirs says what to do. $count is how many other Fonsos
+# of the project there are for which the same is true.
+more_reports_across_workspaces = { $count ->
+        [0] More Fonsos report to somebody who stays behind.
+        [one] One more Fonso reports to somebody who stays behind.
+       *[other] { $count } more Fonsos report to somebody who stays behind.
+    }
+
 # Questions in “Verify it’s you”, asked by a paired phone’s own change. $computer is the computer on which it happens.
 # Before a new project without a folder is made. $name is the project.
 ask_create_project = Create project “{ $name }” on “{ $computer }”?
@@ -26,6 +102,9 @@ ask_create_project_and_workspace = Create project “{ $name }” in the new wor
 
 # Before a new, empty workspace is made. $name is the workspace.
 ask_create_workspace = Create workspace “{ $name }” on “{ $computer }”?
+
+# Before a project is moved into a workspace that is there already. It stays on the same computer.
+ask_move_project_to_workspace = Move project “{ $name }” into the workspace “{ $workspace }” on “{ $computer }”?
 
 # Before a Fonso gets the mail of one address. It’s limited to assigned mail already, or its other access doesn’t change.
 ask_mail_assign = Let “{ $fonso }” read the mail of “{ $address }” on “{ $computer }”?

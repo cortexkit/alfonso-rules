@@ -10,9 +10,68 @@ agents_and_projects_too_old
     all: 请先更新“Fonso 与项目”
         help: 然后重新选择项目的新文件夹。
 
+connect_first
+    all: 请先将该电脑与 model.json 连接
+        help: 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与 model.json 连接，然后重新开始恢复。
+    without computer: 请先将该电脑与你的另一台电脑连接
+        help: 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与其中一台连接，然后重新开始恢复。
+
 fonsos_not_taken_over
     all: 接管备份中的 Fonso
         help: 备份中没有注明它来自哪台电脑，因此没有自动接管其中的 Fonso。你可以在“电脑”页面中接管。
+
+fonsos_waiting_for_fleet
+    all: 等到可以连上你的主电脑
+        help: 届时，丢失的电脑上的 Fonso 会自动回来。如果主电脑已关机，请将其开机。
+
+more_reports_across_workspaces
+    all: 还有 2 个 Fonso 的汇报对象不会随项目一起移动。
+    count 0: 还有其他 Fonso 的汇报对象不会随项目一起移动。
+    count 1: 还有 1 个 Fonso 的汇报对象不会随项目一起移动。
+    count 5: 还有 5 个 Fonso 的汇报对象不会随项目一起移动。
+    count 1000000: 还有 1000000 个 Fonso 的汇报对象不会随项目一起移动。
+
+move_part_not_on_target
+    all: 这个 Fonso 需要的“model.json”在 model.json 上不可用。
+        help: 请在 model.json 上的 Alfonso 中确认这部分已安装并正在运行，然后重新迁移这个 Fonso。
+
+name_taken_in_workspace
+    all: 工作区“model.json”的项目“model.json”中已有名为 model.json 的 Fonso。
+        help: 你要移动的项目中也有同名的 Fonso。请为其中一个改名，然后再移动项目。
+    without project: 工作区“model.json”中已有名为 model.json 的 Fonso。
+        help: 你要移动的项目中也有同名的 Fonso。请为其中一个改名，然后再移动项目。
+
+other_group
+    all: 无法将此备份恢复到已与其他电脑同组的电脑上。
+        help: 请换一台未与其他电脑同组的电脑来恢复此备份。
+
+projects_need_folder
+    all: 为以下项目分别选择文件夹：a.txt、b.txt 和 c.txt
+        help: 这些项目的文件夹原来在丢失的电脑上。请在这台电脑上选择每个项目存放文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+    on studio: 为以下项目分别选择文件夹：a.txt、b.txt 和 c.txt
+        help: 这些项目的文件夹原来在丢失的电脑上。请在 studio 上选择每个项目存放文件的文件夹。如果文件还不在那台电脑上，请先从你存放文件的地方取回。
+    on one without a name: 为以下项目分别选择文件夹：a.txt、b.txt 和 c.txt
+        help: 这些项目的文件夹原来在丢失的电脑上。请在恢复这份备份的那台电脑上选择每个项目存放文件的文件夹。如果文件还不在那台电脑上，请先从你存放文件的地方取回。
+    projects 1 of 1: 为项目 a.txt 选择文件夹
+        help: 这个项目的文件夹原来在丢失的电脑上。请在这台电脑上选择存放项目文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+    projects 2 of 2: 为以下项目分别选择文件夹：a.txt 和 b.txt
+        help: 这些项目的文件夹原来在丢失的电脑上。请在这台电脑上选择每个项目存放文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+    projects 2 of 3: 为以下项目分别选择文件夹：a.txt、b.txt 以及另外 1 个
+        help: 这些项目的文件夹原来在丢失的电脑上。请在这台电脑上选择每个项目存放文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+    projects 2 of 7: 为以下项目分别选择文件夹：a.txt、b.txt 以及另外 5 个
+        help: 这些项目的文件夹原来在丢失的电脑上。请在这台电脑上选择每个项目存放文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+    projects 2 of 1000002: 为以下项目分别选择文件夹：a.txt、b.txt 以及另外 1000000 个
+        help: 这些项目的文件夹原来在丢失的电脑上。请在这台电脑上选择每个项目存放文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+
+recovery_open
+    all: 你的电脑还在汇总适用于你所有电脑的权限，因此暂时无法选择新的主电脑。尚未完成汇总的电脑：model.json。
+        help: 请等待汇总完成，然后选择新的主电脑。
+
+reports_across_workspaces
+    all: model.json 向 model.json 汇报，但 model.json 会留在工作区“model.json”中。
+        help: 这两个 Fonso 必须在同一个工作区。请更改 model.json 的汇报对象，然后再移动项目。
+    without workspace: model.json 向 model.json 汇报，但 model.json 不会随项目一起移动。
+        help: 这两个 Fonso 必须在同一个工作区。请更改 model.json 的汇报对象，然后再移动项目。
 
 Phrases
 
@@ -45,3 +104,6 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: 要允许“model.json”在“model.json”上读取发往“model.json”但它目前无法读取的邮件吗？
+
+ask_move_project_to_workspace (sentence)
+    all: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？

@@ -986,6 +986,12 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
     all, on one without a name: The computer asking for approval was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
 
+leave_account_keeps_keys (sentence)
+    last_approver yes, main yes: Take “studio” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    last_approver yes, main no: Take “studio” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. Afterwards, no device can approve a new one.
+    last_approver no, main yes: Take “studio” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others.
+    last_approver no, main no: Take “studio” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.
+
 leave_account_on_this_computer (sentence)
     last_approver yes, main yes: Take “studio” out of your account? It loses the shared sign-ins and keys, and its pairings end. It’s the main computer of your others. Afterwards, no device can approve a new one.
     last_approver yes, main no: Take “studio” out of your account? It loses the shared sign-ins and keys, and its pairings end. Afterwards, no device can approve a new one.

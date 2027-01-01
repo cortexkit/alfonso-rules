@@ -32,6 +32,10 @@ pub struct Seen<'a> {
     pub updates_from_here: FromHere,
     /// Whether what the person confirms on this device counts there. `None` if this device doesn't know it.
     pub counts_there: Option<bool>,
+    /// By how much its clock is ahead of this device's: [`Snapshot::read_at_ms`] less the time on this device when that answer came. Negative if it's
+    /// behind, `None` if nobody knows. An answer that was kept says nothing about it. A computer refuses what was confirmed by a clock that differs
+    /// by more than five minutes from its own.
+    pub clock_ahead_ms: Option<Millis>,
     /// Whether this device has sent it a [`Next::Start`](crate::Next::Start) and doesn't know yet what came of it.
     ///
     /// Set it before the start is sent, and keep it beside the last answer of this computer, also when the app is closed. Take it away when
@@ -39,6 +43,13 @@ pub struct Seen<'a> {
     /// take it away with the first answer that was asked for after the app gave up waiting. Without it, a computer whose connection is lost right after
     /// the start would seem to have done nothing, and the next one would begin while it's at work.
     pub start_sent: bool,
+    /// Whether it has refused this device's start, whatever the reason, and still has the yes that the start was for. It would refuse the next one as
+    /// well, so it's left out, and the next computer gets its turn.
+    ///
+    /// Set it with every refusal of a start but `not_ready`: with that one, Connected Devices says that it got no answer from CortexKit there, so the
+    /// update may have begun. That's a lost answer, as in [`Seen::start_sent`]. Take the mark away when this computer accepts a new yes. It needn't be
+    /// kept when the app is closed: the start is then tried once more.
+    pub start_refused: bool,
 }
 
 /// Whether another computer offers this device to update it.

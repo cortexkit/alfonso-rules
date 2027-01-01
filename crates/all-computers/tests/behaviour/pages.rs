@@ -3,7 +3,7 @@
 use std::{fmt::Write as _, fs, path::Path};
 
 use all_computers::{
-    Because, Below, Brief, Causes, Cell, ComputerName, Line, Next, Offer, OnComputer, Phase,
+    Because, Below, Brief, Causes, Cell, ComputerName, Line, Next, Offer, OnComputer, Opens, Phase,
     Progress, Reach, Refusal, RunLine, RunState, Seen, Shows, Stand, Standing, TroubledPart,
     Update, Which, Why, line, offer, parts, table, ticks, updates, with_updates,
     words::{self, Says},
@@ -222,6 +222,8 @@ fn each_sentence(out: &mut String, l: Language) {
         Offer::Not(Why::NoRoom),
         Offer::Not(Why::Unfinished),
         Offer::Not(Why::NotChecked),
+        Offer::Not(Why::ClocksDiffer),
+        Offer::Not(Why::StartThere),
         Offer::Not(Why::Other(None)),
         Offer::UpToDate,
         Offer::Unknown,
@@ -305,7 +307,13 @@ fn the_window(out: &mut String, seen: &[Seen<'_>], l: Language) {
     say(words::on_computer(l, "1", ""));
     say(words::update_all(l));
     say(words::update_all_title(l));
-    say(words::what_happens(l, &some[..1], None));
+    for one in [&birch, &named("")] {
+        let opens = Opens::One(one.clone());
+        say(words::open(l, &opens));
+        say(words::open_title(l, &opens));
+        say(words::what_happens(l, std::slice::from_ref(one), None));
+    }
+    say(words::what_happens(l, &[], None));
     say(words::what_happens(l, &some[..2], None));
     say(words::what_happens(l, &some[..2], Some(&birch)));
     say(words::what_happens(l, &some[..2], Some(&named(""))));
@@ -425,6 +433,7 @@ fn the_run(out: &mut String, l: Language) {
     for refusal in [
         Refusal::PlanChanged,
         Refusal::TooLate,
+        Refusal::ClocksDiffer,
         Refusal::NotKept,
         Refusal::UpdateRunning,
         Refusal::DoesntCount,

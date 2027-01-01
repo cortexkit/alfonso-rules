@@ -10,9 +10,68 @@ agents_and_projects_too_old
     all: Önce “Fonsolar ve Projeler”i güncelleyin
         help: Ardından projenin yeni klasörünü tekrar seçin.
 
+connect_first
+    all: Bilgisayarı önce model.json bilgisayarına bağlayın
+        help: Kaybolan bilgisayar Fonsolarını diğer bilgisayarlarınızla paylaşıyordu. Yedeğin geri yükleneceği bilgisayarı model.json bilgisayarına bağlayın, sonra geri yüklemeyi yeniden başlatın.
+    without computer: Bilgisayarı önce diğer bilgisayarlarınızdan birine bağlayın
+        help: Kaybolan bilgisayar Fonsolarını diğer bilgisayarlarınızla paylaşıyordu. Yedeğin geri yükleneceği bilgisayarı bunlardan birine bağlayın, sonra geri yüklemeyi yeniden başlatın.
+
 fonsos_not_taken_over
     all: Yedekteki Fonsoları devralmak
         help: Yedekte hangi bilgisayardan alındığı yazmıyor, bu yüzden Fonsolar otomatik olarak devralınmadı. Bunu “Bilgisayarlar” sayfasında yapabilirsiniz.
+
+fonsos_waiting_for_fleet
+    all: Ana bilgisayarınız erişilebilir olana kadar bekleyin
+        help: O zaman kaybolan bilgisayarın Fonsoları kendiliğinden geri gelir. Ana bilgisayar kapalıysa açın.
+
+more_reports_across_workspaces
+    all: Yöneticisi projeyle birlikte taşınmayan 2 Fonso daha var.
+    count 0: Yöneticisi projeyle birlikte taşınmayan başka Fonsolar da var.
+    count 1: Yöneticisi projeyle birlikte taşınmayan bir Fonso daha var.
+    count 5: Yöneticisi projeyle birlikte taşınmayan 5 Fonso daha var.
+    count 1000000: Yöneticisi projeyle birlikte taşınmayan 1000000 Fonso daha var.
+
+move_part_not_on_target
+    all: Fonsonun ihtiyaç duyduğu model.json, model.json bilgisayarında kullanılamıyor.
+        help: model.json bilgisayarında Alfonso’yu açıp bu parçanın yüklü ve çalışır durumda olduğunu kontrol edin. Sonra Fonsoyu taşımayı yeniden deneyin.
+
+name_taken_in_workspace
+    all: “model.json” adlı çalışma alanındaki “model.json” adlı projede model.json adlı bir Fonso zaten var.
+        help: Taşımak istediğiniz projede de aynı adda bir Fonso var. İkisinden birine başka bir ad verin, sonra projeyi yeniden taşıyın.
+    without project: “model.json” adlı çalışma alanında model.json adlı bir Fonso zaten var.
+        help: Taşımak istediğiniz projede de aynı adda bir Fonso var. İkisinden birine başka bir ad verin, sonra projeyi yeniden taşıyın.
+
+other_group
+    all: Bu yedek, zaten başka bilgisayarlarla aynı grupta olan bir bilgisayara geri yüklenemez.
+        help: Yedeği başka hiçbir bilgisayarla aynı grupta olmayan bir bilgisayara geri yükleyin.
+
+projects_need_folder
+    all: Her proje için bir klasör seçin: a.txt, b.txt ve c.txt
+        help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının bu bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+    on studio: Her proje için bir klasör seçin: a.txt, b.txt ve c.txt
+        help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının studio bilgisayarındaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+    on one without a name: Her proje için bir klasör seçin: a.txt, b.txt ve c.txt
+        help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının yedeğin geri yüklendiği bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+    projects 1 of 1: a.txt projesi için klasör seçin
+        help: Projenin klasörü kaybolan bilgisayardaydı. Proje dosyalarının bu bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+    projects 2 of 2: Her proje için bir klasör seçin: a.txt ve b.txt
+        help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının bu bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+    projects 2 of 3: Her proje için bir klasör seçin: a.txt, b.txt ve 1 tane daha
+        help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının bu bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+    projects 2 of 7: Her proje için bir klasör seçin: a.txt, b.txt ve 5 tane daha
+        help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının bu bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+    projects 2 of 1000002: Her proje için bir klasör seçin: a.txt, b.txt ve 1000000 tane daha
+        help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının bu bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
+
+recovery_open
+    all: Bilgisayarlarınız, hepsi için geçerli olan izinleri hâlâ birleştiriyor. Bu yüzden henüz yeni bir ana bilgisayar seçemezsiniz. Henüz bitirmeyen bilgisayarlar: model.json.
+        help: Bu işlem tamamlanana kadar bekleyin, sonra yeni ana bilgisayarı seçin.
+
+reports_across_workspaces
+    all: model.json adlı Fonsonun yöneticisi olan model.json, “model.json” adlı çalışma alanında kalıyor.
+        help: İkisinin aynı çalışma alanında olması gerekiyor. model.json için başka bir yönetici seçin, sonra projeyi yeniden taşıyın.
+    without workspace: model.json adlı Fonsonun yöneticisi olan model.json, projeyle birlikte taşınmıyor.
+        help: İkisinin aynı çalışma alanında olması gerekiyor. model.json için başka bir yönetici seçin, sonra projeyi yeniden taşıyın.
 
 Phrases
 
@@ -45,3 +104,6 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: “model.json”, “model.json” bilgisayarında “model.json” adresine gelen ve şu anda okuyamadığı e-postaları okuyabilsin mi?
+
+ask_move_project_to_workspace (sentence)
+    all: “model.json” bilgisayarında “model.json” adlı proje “model.json” çalışma alanına taşınsın mı?

@@ -223,6 +223,12 @@ The window that updates several computers
   在一台未命名的电脑上
   更新所有电脑…
   更新所有电脑？
+  更新 Birch…
+  更新 Birch？
+  Birch 上的 Fonso 会暂停约一分钟，然后自行恢复工作。
+  更新电脑…
+  更新电脑？
+  电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。
   每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。
   每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。电脑会逐台更新。
   每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。Birch 会最后更新，因为更新时 Alfonso 也会重启。
@@ -281,6 +287,8 @@ How far they are
   PlanChanged: 电脑上待安装的更新和之前不同。请查看后再确认一次。
   TooLate: 上次确认已过期。请再确认一次。
   TooLate: 上次确认已过期。请再确认一次。
+  ClocksDiffer: 此设备与 Oak server 的时间相差太大。请检查两边的时间，然后再确认一次。
+  ClocksDiffer: 此设备与电脑的时间相差太大。请检查两边的时间，然后再确认一次。
   NotKept: Oak server 上已没有你的确认。请再确认一次。
   NotKept: 电脑上已没有你的确认。请再确认一次。
   UpdateRunning: 另一项更新正在进行。
@@ -340,6 +348,8 @@ Each sentence
   Not(NoRoom): 电脑的磁盘空间不足，无法存放更新前的备份。
   Not(Unfinished): 请先在那台电脑上完成之前的更新或通过 Setup 完成安装。
   Not(NotChecked): 尚未完成更新检查。
+  Not(ClocksDiffer): 那台电脑和此设备的时间差太大。请检查两台设备的时间。
+  Not(StartThere): 未能从这里启动更新。请在那台电脑上启动。
   Not(Other(None)): 目前无法从这里更新这台电脑。
   UpToDate: 已是最新
   Unknown: 不确定是否有可用更新。

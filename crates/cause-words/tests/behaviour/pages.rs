@@ -283,7 +283,7 @@ fn module(module: &str, language: Language) -> String {
         );
         assert_eq!(
             list.causes.iter().filter(|cause| !cause.retired).count(),
-            93
+            94
         );
     }
     let browser_and_computer_use = module == "cerebellum";

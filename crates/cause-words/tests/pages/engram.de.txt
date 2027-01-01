@@ -359,6 +359,10 @@ network_metered
         short: Uploads warten: Verbindung kostet vielleicht Geld
         help: Nutze ein anderes Netz oder erlaube Uploads in Netzen, die möglicherweise nach Datenmenge abrechnen.
 
+no_backup
+    here: Dieses Konto hat keine Cloud-Sicherung.
+        help: Prüfe, ob du mit dem Konto angemeldet bist, dessen Sicherung du wiederherstellen möchtest.
+
 not_enough_disk_space
     here, free, needed: Auf diesem Computer ist nicht genug Platz für die Sicherung.
         short: Nicht genug Platz für die Sicherung

@@ -2,7 +2,7 @@
 
 use all_computers::{
     Because, FromHere, Next, Offer, Reach, Refusal, Run, RunState, Seen, Snapshot, Then, Why,
-    offer, offers_all, order, refused, run_in_sight, ticks, where_it_stands, words,
+    offer, offers_all, opens, order, refused, run_in_sight, ticks, where_it_stands, words,
 };
 use sentences::{Language, Piece, text};
 use serde_json::{Value, json};
@@ -788,6 +788,65 @@ fn a_computer_that_would_refuse_isnt_started() {
     assert_eq!(stand.next, start("oak"));
 }
 
+/// It still keeps the yes and says that an update from here is possible, so without the mark the same start would go out again and again.
+#[test]
+fn a_start_that_was_refused_isnt_sent_again_and_the_next_one_begins() {
+    let world = phone();
+    let run = world.run.as_ref().unwrap();
+    let refused = |which: &[usize]| {
+        let mut seen = world.seen();
+        for &at in which {
+            seen[at].start_refused = true;
+        }
+        where_it_stands(&seen, run, &[], world.now_ms)
+    };
+    assert_eq!(refused(&[]).next, start("birch"));
+    let stand = refused(&[0]);
+    assert_eq!(stand.lines[0].state, RunState::NotStarted);
+    assert_eq!(stand.next, start("oak"));
+    // To confirm once more would end in the same place.
+    assert_eq!(refused(&[0, 1, 2]).next, Next::Done);
+
+    // The yes is gone since, so a new one is worth asking for, also if the app still has its mark.
+    let without = read(&with_updates());
+    let mut seen = world.seen();
+    for one in &mut seen {
+        one.start_refused = true;
+    }
+    seen[0].snapshot = Some(&without);
+    let stand = where_it_stands(&seen, run, &[], world.now_ms);
+    assert!(matches!(stand.next, Next::AskAgain { ids, .. } if ids == ["birch"]));
+}
+
+#[test]
+fn one_computer_has_a_button_with_its_name() {
+    let snapshot = read(&with_updates());
+    let named = |id, name| Seen {
+        name,
+        ..on(id, &snapshot)
+    };
+    let birch = named("1", "Birch");
+    let oak = named("2", "Oak server");
+    // It can't be updated from here, so it has no button.
+    let silent = Seen {
+        counts_there: None,
+        ..named("3", "Willow")
+    };
+    let button = |seen: &[Seen<'_>]| {
+        let opens = opens(seen)?;
+        let l = Language::English;
+        Some([words::open(l, &opens), words::open_title(l, &opens)].map(|one| text(&one)))
+    };
+    let said = |one: &str, two: &str| Some([one.to_owned(), two.to_owned()]);
+    let all = said("Update all computers…", "Update all computers?");
+    assert_eq!(button(&[birch, oak]), all);
+    let one = said("Update Birch…", "Update Birch?");
+    assert_eq!(button(&[birch]), one);
+    assert_eq!(button(&[silent, birch]), one);
+    assert_eq!(button(&[silent]), None);
+    assert_eq!(button(&[]), None);
+}
+
 #[test]
 fn one_that_says_nothing_yet_is_waited_for() {
     let world = phone();
@@ -919,6 +978,7 @@ fn what_a_refusal_means() {
     for (code, refusal, then) in [
         ("plan_stale", Refusal::PlanChanged, Then::ReadAndAskAgain),
         ("approval_expired", Refusal::TooLate, Then::AskAgain),
+        ("clocks_differ", Refusal::ClocksDiffer, Then::AskAgain),
         ("not_accepted", Refusal::NotKept, Then::AskAgain),
         ("update_running", Refusal::UpdateRunning, Then::ReadAnew),
         ("not_an_approver", Refusal::DoesntCount, Then::Stop),
@@ -929,6 +989,16 @@ fn what_a_refusal_means() {
             Then::ReadAnew,
         ),
         ("no_room", Refusal::Not(Why::NoRoom), Then::ReadAnew),
+        (
+            "not_detached",
+            Refusal::Not(Why::StartThere),
+            Then::ReadAnew,
+        ),
+        (
+            "service_too_old",
+            Refusal::Not(Why::StartThere),
+            Then::ReadAnew,
+        ),
         ("tomorrow", Refusal::Not(Why::Other(None)), Then::ReadAnew),
     ] {
         assert_eq!(refused(code), refusal, "{code}");

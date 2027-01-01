@@ -47,6 +47,8 @@ asks_there = 电脑会在自己的屏幕上显示“请验证身份”。请在�
 no_room = 电脑的磁盘空间不足，无法存放更新前的备份。
 unfinished = 请先在那台电脑上完成之前的更新或通过 Setup 完成安装。
 not_checked = 尚未完成更新检查。
+clocks_differ = 那台电脑和此设备的时间差太大。请检查两台设备的时间。
+start_there = 未能从这里启动更新。请在那台电脑上启动。
 not_from_here = 目前无法从这里更新这台电脑。
 
 updating = 正在更新…
@@ -72,6 +74,18 @@ on_computer = { $computer ->
 
 update_all = 更新所有电脑…
 update_all_title = 更新所有电脑？
+open_one = { $computer ->
+    [unnamed] 更新电脑…
+   *[other] 更新 { $computer }…
+}
+open_one_title = { $computer ->
+    [unnamed] 更新电脑？
+   *[other] 更新 { $computer }？
+}
+what_happens_on_one = { $computer ->
+    [unnamed] 电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。
+   *[other] { $computer } 上的 Fonso 会暂停约一分钟，然后自行恢复工作。
+}
 what_happens = 每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。
 what_happens_in_turn = 每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。电脑会逐台更新。
 what_happens_here_last = { $computer ->
@@ -138,6 +152,10 @@ refused_changed = { $computer ->
    *[other] { $computer } 上待安装的更新和之前不同。请查看后再确认一次。
 }
 refused_too_late = 上次确认已过期。请再确认一次。
+refused_clocks = { $computer ->
+    [unnamed] 此设备与电脑的时间相差太大。请检查两边的时间，然后再确认一次。
+   *[other] 此设备与 { $computer } 的时间相差太大。请检查两边的时间，然后再确认一次。
+}
 refused_not_kept = { $computer ->
     [unnamed] 电脑上已没有你的确认。请再确认一次。
    *[other] { $computer } 上已没有你的确认。请再确认一次。

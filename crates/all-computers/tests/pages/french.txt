@@ -223,6 +223,12 @@ The window that updates several computers
   sur un ordinateur sans nom
   Mettre à jour tous les ordinateurs…
   Mettre à jour tous les ordinateurs ?
+  Mettre à jour Birch…
+  Mettre à jour Birch ?
+  Sur Birch, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes.
+  Mettre à jour l’ordinateur…
+  Mettre à jour l’ordinateur ?
+  Sur l’ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes.
   Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes.
   Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes. Les ordinateurs sont mis à jour l’un après l’autre.
   Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes. La mise à jour sur Birch passe en dernier, car elle fait redémarrer Alfonso.
@@ -281,6 +287,8 @@ How far they are
   PlanChanged: Les mises à jour disponibles sur l’ordinateur ont changé. Consultez-les et confirmez à nouveau.
   TooLate: Votre confirmation a expiré. Confirmez à nouveau.
   TooLate: Votre confirmation a expiré. Confirmez à nouveau.
+  ClocksDiffer: L’heure de cet appareil et celle de Oak server sont trop différentes. Vérifiez l’heure sur les deux, puis confirmez à nouveau.
+  ClocksDiffer: L’heure de cet appareil et celle de l’ordinateur sont trop différentes. Vérifiez l’heure sur les deux, puis confirmez à nouveau.
   NotKept: Oak server n’a plus votre confirmation. Confirmez à nouveau.
   NotKept: L’ordinateur n’a plus votre confirmation. Confirmez à nouveau.
   UpdateRunning: Une autre mise à jour est en cours sur cet ordinateur.
@@ -340,6 +348,8 @@ Each sentence
   Not(NoRoom): Son disque n’a pas assez de place pour la sauvegarde avant la mise à jour.
   Not(Unfinished): Terminez d’abord sur cet ordinateur la mise à jour précédente ou l’installation avec Setup.
   Not(NotChecked): Il n’a pas encore fini de chercher des mises à jour.
+  Not(ClocksDiffer): L’heure de l’ordinateur et celle de cet appareil diffèrent trop. Vérifiez l’heure sur les deux.
+  Not(StartThere): La mise à jour n’a pas pu être lancée depuis cet appareil. Lancez-la directement sur l’ordinateur.
   Not(Other(None)): Impossible pour le moment de mettre cet ordinateur à jour depuis cet appareil.
   UpToDate: À jour
   Unknown: On ne sait pas si des mises à jour sont disponibles.

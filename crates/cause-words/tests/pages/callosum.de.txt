@@ -986,6 +986,12 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
     all, on one without a name: Der anfragende Computer war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
 
+leave_account_keeps_keys (sentence)
+    last_approver yes, main yes: „studio“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen. Kein Gerät kann weitere Geräte zulassen.
+    last_approver yes, main no: „studio“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Kein Gerät kann weitere Geräte zulassen.
+    last_approver no, main yes: „studio“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen.
+    last_approver no, main no: „studio“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben.
+
 leave_account_on_this_computer (sentence)
     last_approver yes, main yes: „studio“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Er ist der Hauptcomputer der anderen. Kein Gerät kann mehr neue Geräte zulassen.
     last_approver yes, main no: „studio“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Kein Gerät kann mehr neue Geräte zulassen.

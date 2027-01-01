@@ -74,6 +74,8 @@ asks_there = L’ordinateur affiche « Confirmez que c’est vous » sur son
 no_room = Son disque n’a pas assez de place pour la sauvegarde avant la mise à jour.
 unfinished = Terminez d’abord sur cet ordinateur la mise à jour précédente ou l’installation avec Setup.
 not_checked = Il n’a pas encore fini de chercher des mises à jour.
+clocks_differ = L’heure de l’ordinateur et celle de cet appareil diffèrent trop. Vérifiez l’heure sur les deux.
+start_there = La mise à jour n’a pas pu être lancée depuis cet appareil. Lancez-la directement sur l’ordinateur.
 not_from_here = Impossible pour le moment de mettre cet ordinateur à jour depuis cet appareil.
 
 updating = Mise à jour…
@@ -103,6 +105,18 @@ on_computer = { $computer ->
 
 update_all = Mettre à jour tous les ordinateurs…
 update_all_title = Mettre à jour tous les ordinateurs ?
+open_one = { $computer ->
+    [unnamed] Mettre à jour l’ordinateur…
+   *[other] Mettre à jour { $computer }…
+}
+open_one_title = { $computer ->
+    [unnamed] Mettre à jour l’ordinateur ?
+   *[other] Mettre à jour { $computer } ?
+}
+what_happens_on_one = { $computer ->
+    [unnamed] Sur l’ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes.
+   *[other] Sur { $computer }, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes.
+}
 what_happens = Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes.
 what_happens_in_turn = Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes. Les ordinateurs sont mis à jour l’un après l’autre.
 what_happens_here_last = { $computer ->
@@ -203,6 +217,10 @@ refused_changed = { $computer ->
    *[other] Les mises à jour disponibles sur { $computer } ont changé. Consultez-les et confirmez à nouveau.
 }
 refused_too_late = Votre confirmation a expiré. Confirmez à nouveau.
+refused_clocks = { $computer ->
+    [unnamed] L’heure de cet appareil et celle de l’ordinateur sont trop différentes. Vérifiez l’heure sur les deux, puis confirmez à nouveau.
+   *[other] L’heure de cet appareil et celle de { $computer } sont trop différentes. Vérifiez l’heure sur les deux, puis confirmez à nouveau.
+}
 refused_not_kept = { $computer ->
     [unnamed] L’ordinateur n’a plus votre confirmation. Confirmez à nouveau.
    *[other] { $computer } n’a plus votre confirmation. Confirmez à nouveau.

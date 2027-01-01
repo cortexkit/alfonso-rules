@@ -62,6 +62,22 @@ Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys,
     „Ada's MacBook“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Er ist der Hauptcomputer der anderen. Kein Gerät kann mehr neue Geräte zulassen.
     „Ada's MacBook“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Er ist der Hauptcomputer der anderen. Kein Gerät kann mehr neue Geräte zulassen.
     „Ada's MacBook“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Er ist der Hauptcomputer der anderen. Kein Gerät kann mehr neue Geräte zulassen.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. Afterwards, no device can approve a new one.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Kein Gerät kann weitere Geräte zulassen.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Kein Gerät kann weitere Geräte zulassen.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Kein Gerät kann weitere Geräte zulassen.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen. Kein Gerät kann weitere Geräte zulassen.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen. Kein Gerät kann weitere Geräte zulassen.
+    „Ada's MacBook“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen. Kein Gerät kann weitere Geräte zulassen.
 Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
     „Ada's MacBook“ (Schlüssel ab12 cd34) mit diesem Computer koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „Pixel 9“ gab ihn frei.
     „Ada's MacBook“ (Schlüssel ab12 cd34) mit Workshop koppeln? Der neue Computer teilt wie bei manueller Kopplung und darf seine Alfonso-App mitbringen. „Pixel 9“ gab ihn frei.

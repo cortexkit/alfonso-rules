@@ -62,6 +62,22 @@ Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys,
     “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
     “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
     “Ada's MacBook” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. Afterwards, no device can approve a new one.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Artık hiçbir cihaz yenisini onaylayamaz.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+    “Ada's MacBook” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
 Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
     “Ada's MacBook” (anahtar ab12 cd34) bu bilgisayarla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.
     “Ada's MacBook” (anahtar ab12 cd34) Workshop bilgisayarıyla eşleştirilsin mi? Yeni bilgisayar elle eşleştirmedeki gibi paylaşır ve Alfonso uygulamasını getirebilir. “Pixel 9” izin verdi.

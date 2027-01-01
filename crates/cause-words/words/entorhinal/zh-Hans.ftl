@@ -10,10 +10,57 @@ agents_and_projects_too_old = 请先更新“Fonso 与项目”
 fonsos_not_taken_over = 接管备份中的 Fonso
     .help = 备份中没有注明它来自哪台电脑，因此没有自动接管其中的 Fonso。你可以在“电脑”页面中接管。
 
+connect_first = { $computer ->
+        [missing] 请先将该电脑与你的另一台电脑连接
+       *[other] 请先将该电脑与 { $computer } 连接
+    }
+    .help = { $computer ->
+        [missing] 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与其中一台连接，然后重新开始恢复。
+       *[other] 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与 { $computer } 连接，然后重新开始恢复。
+    }
+other_group = 无法将此备份恢复到已与其他电脑同组的电脑上。
+    .help = 请换一台未与其他电脑同组的电脑来恢复此备份。
+fonsos_waiting_for_fleet = 等到可以连上你的主电脑
+    .help = 届时，丢失的电脑上的 Fonso 会自动回来。如果主电脑已关机，请将其开机。
+projects_need_folder = { $projects ->
+        [1] 为项目 { $projects } 选择文件夹
+       *[other] 为以下项目分别选择文件夹：{ $projects }
+    }
+    .help = { $projects ->
+        [1] { $computer ->
+                [here] 这个项目的文件夹原来在丢失的电脑上。请在这台电脑上选择存放项目文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+                [unnamed] 这个项目的文件夹原来在丢失的电脑上。请在恢复这份备份的那台电脑上选择存放项目文件的文件夹。如果文件还不在那台电脑上，请先从你存放文件的地方取回。
+               *[other] 这个项目的文件夹原来在丢失的电脑上。请在 { $computer } 上选择存放项目文件的文件夹。如果文件还不在那台电脑上，请先从你存放文件的地方取回。
+            }
+       *[other] { $computer ->
+                [here] 这些项目的文件夹原来在丢失的电脑上。请在这台电脑上选择每个项目存放文件的文件夹。如果文件还不在这台电脑上，请先从你存放文件的地方取回。
+                [unnamed] 这些项目的文件夹原来在丢失的电脑上。请在恢复这份备份的那台电脑上选择每个项目存放文件的文件夹。如果文件还不在那台电脑上，请先从你存放文件的地方取回。
+               *[other] 这些项目的文件夹原来在丢失的电脑上。请在 { $computer } 上选择每个项目存放文件的文件夹。如果文件还不在那台电脑上，请先从你存放文件的地方取回。
+            }
+    }
+recovery_open = 你的电脑还在汇总适用于你所有电脑的权限，因此暂时无法选择新的主电脑。尚未完成汇总的电脑：{ $computers }。
+    .help = 请等待汇总完成，然后选择新的主电脑。
+move_part_not_on_target = 这个 Fonso 需要的“{ $part }”在 { $computer } 上不可用。
+    .help = 请在 { $computer } 上的 Alfonso 中确认这部分已安装并正在运行，然后重新迁移这个 Fonso。
+name_taken_in_workspace = { $project ->
+        [missing] 工作区“{ $workspace }”中已有名为 { $name } 的 Fonso。
+       *[other] 工作区“{ $workspace }”的项目“{ $project }”中已有名为 { $name } 的 Fonso。
+    }
+    .help = 你要移动的项目中也有同名的 Fonso。请为其中一个改名，然后再移动项目。
+reports_across_workspaces = { $workspace ->
+        [missing] { $fonso } 向 { $supervisor } 汇报，但 { $supervisor } 不会随项目一起移动。
+       *[other] { $fonso } 向 { $supervisor } 汇报，但 { $supervisor } 会留在工作区“{ $workspace }”中。
+    }
+    .help = 这两个 Fonso 必须在同一个工作区。请更改 { $fonso } 的汇报对象，然后再移动项目。
+more_reports_across_workspaces = { $count ->
+        [0] 还有其他 Fonso 的汇报对象不会随项目一起移动。
+       *[other] 还有 { $count } 个 Fonso 的汇报对象不会随项目一起移动。
+    }
 ask_create_project = 要在“{ $computer }”上创建项目“{ $name }”吗？
 ask_create_project_in = 要在“{ $computer }”上的工作区“{ $workspace }”中创建项目“{ $name }”吗？
 ask_create_project_and_workspace = 要在“{ $computer }”上新建工作区“{ $workspace }”，并在其中创建项目“{ $name }”吗？
 ask_create_workspace = 要在“{ $computer }”上创建工作区“{ $name }”吗？
+ask_move_project_to_workspace = 要在“{ $computer }”上将项目“{ $name }”移到工作区“{ $workspace }”吗？
 ask_mail_assign = 要允许“{ $fonso }”在“{ $computer }”上读取发送到“{ $address }”的邮件吗？
 ask_mail_assign_and_limit = 要允许“{ $fonso }”在“{ $computer }”上读取发送到“{ $address }”的邮件，并收回它在所有电脑上读取其他邮件的权限吗？
 ask_mail_move = 要在“{ $computer }”上将发往“{ $address }”的邮件重新分配给“{ $fonso }”吗？

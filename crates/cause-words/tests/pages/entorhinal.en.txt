@@ -10,9 +10,68 @@ agents_and_projects_too_old
     all: Update Fonsos and Projects first
         help: Then select the project’s new folder again.
 
+connect_first
+    all: Connect the computer with model.json first
+        help: The lost computer shared its Fonsos with others of yours. The computer on which you want to restore the backup has to be connected with model.json. Connect the two, then start the restore again.
+    without computer: Connect the computer with one of your others first
+        help: The lost computer shared its Fonsos with others of yours. The computer on which you want to restore the backup has to be connected with one of them. Connect the two, then start the restore again.
+
 fonsos_not_taken_over
     all: Take over the Fonsos from the backup
         help: The backup doesn’t say which computer it’s from, so they weren’t taken over automatically. You can do it under Computers.
+
+fonsos_waiting_for_fleet
+    all: Wait until your main computer can be reached
+        help: Then the Fonsos of the lost computer come back by themselves. If the main computer is off, turn it on.
+
+more_reports_across_workspaces
+    all: 2 more Fonsos report to somebody who stays behind.
+    count 0: More Fonsos report to somebody who stays behind.
+    count 1: One more Fonso reports to somebody who stays behind.
+    count 5: 5 more Fonsos report to somebody who stays behind.
+    count 1000000: 1000000 more Fonsos report to somebody who stays behind.
+
+move_part_not_on_target
+    all: model.json isn’t ready on model.json, and the Fonso needs it.
+        help: Check in Alfonso on model.json that it’s installed and running. Then move the Fonso again.
+
+name_taken_in_workspace
+    all: The workspace “model.json” already has a Fonso named model.json, in the project “model.json”.
+        help: A Fonso in the project that you want to move has the same name. Give one of the two another name, then move the project again.
+    without project: The workspace “model.json” already has a Fonso named model.json.
+        help: A Fonso in the project that you want to move has the same name. Give one of the two another name, then move the project again.
+
+other_group
+    all: This backup can’t be restored on a computer that already shares its Fonsos with others.
+        help: Restore it on a computer that isn’t connected with any other.
+
+projects_need_folder
+    all: Choose folders for the projects a.txt, b.txt and c.txt
+        help: Their folders were on the lost computer. Choose where the files of each project are on this computer. If they aren’t there yet, first get them from where you keep them.
+    on studio: Choose folders for the projects a.txt, b.txt and c.txt
+        help: Their folders were on the lost computer. Choose where the files of each project are on studio. If they aren’t there yet, first get them from where you keep them.
+    on one without a name: Choose folders for the projects a.txt, b.txt and c.txt
+        help: Their folders were on the lost computer. Choose where the files of each project are on the computer where the backup was restored. If they aren’t there yet, first get them from where you keep them.
+    projects 1 of 1: Choose a folder for the project a.txt
+        help: Its folder was on the lost computer. Choose where the project’s files are on this computer. If they aren’t there yet, first get them from where you keep them.
+    projects 2 of 2: Choose folders for the projects a.txt and b.txt
+        help: Their folders were on the lost computer. Choose where the files of each project are on this computer. If they aren’t there yet, first get them from where you keep them.
+    projects 2 of 3: Choose folders for the projects a.txt, b.txt and 1 more
+        help: Their folders were on the lost computer. Choose where the files of each project are on this computer. If they aren’t there yet, first get them from where you keep them.
+    projects 2 of 7: Choose folders for the projects a.txt, b.txt and 5 more
+        help: Their folders were on the lost computer. Choose where the files of each project are on this computer. If they aren’t there yet, first get them from where you keep them.
+    projects 2 of 1000002: Choose folders for the projects a.txt, b.txt and 1000000 more
+        help: Their folders were on the lost computer. Choose where the files of each project are on this computer. If they aren’t there yet, first get them from where you keep them.
+
+recovery_open
+    all: You can’t choose a new main computer yet, because your computers are still bringing together the permissions that count for all of them. Computers that haven’t finished: model.json.
+        help: Wait until this is finished, then choose the new main computer.
+
+reports_across_workspaces
+    all: model.json reports to model.json, who stays in the workspace “model.json”.
+        help: Both have to be in the same workspace. Change who model.json reports to, then move the project again.
+    without workspace: model.json reports to model.json, who stays behind.
+        help: Both have to be in the same workspace. Change who model.json reports to, then move the project again.
 
 Phrases
 
@@ -45,3 +104,6 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: Let “model.json” read mail of “model.json” on “model.json” that it can’t read today?
+
+ask_move_project_to_workspace (sentence)
+    all: Move project “model.json” into the workspace “model.json” on “model.json”?

@@ -6,3 +6,6 @@ keeps beside its list of reasons and questions (SHA-256 of the whole English fil
 
 `questions.json` has the English of `en.ftl` for every combination of the values with invented names, each with the `words` that belong to it. It's
 written from `en.ftl` and not recorded from a running service. The key has the form in which the service writes it.
+
+From version 0.1.22 on, leaving the account asks `leave_account_keeps_keys` in place of `leave_account_on_this_computer`, because saved keys stay on the
+computer. Its phrase was added to `en.ftl` by hand from the text that the service’s maintainers gave, and the older one stays for the versions that ask it.

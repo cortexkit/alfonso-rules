@@ -1087,6 +1087,16 @@ keep_work_in_new_account = { $computer ->
         [unnamed] El equipo que pide la confirmación estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
        *[other] { $computer } estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
     }
+leave_account_keeps_keys = { $main ->
+        [yes] { $last_approver ->
+                [yes] ¿Quitar «{ $target }» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+               *[no] ¿Quitar «{ $target }» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás.
+            }
+       *[no] { $last_approver ->
+                [yes] ¿Quitar «{ $target }» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Ningún dispositivo podrá aprobar otro nuevo.
+               *[no] ¿Quitar «{ $target }» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas.
+            }
+    }
 leave_account_on_this_computer = { $main ->
         [yes] { $last_approver ->
                 [yes] ¿Quitar «{ $target }» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.

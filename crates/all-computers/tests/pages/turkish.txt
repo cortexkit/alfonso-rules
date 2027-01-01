@@ -223,6 +223,12 @@ The window that updates several computers
   adsız bir bilgisayarda
   Tüm bilgisayarları güncelle…
   Tüm bilgisayarlar güncellensin mi?
+  Birch bilgisayarını güncelle…
+  Birch bilgisayarı güncellensin mi?
+  Birch bilgisayarındaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder.
+  Bilgisayarı güncelle…
+  Bilgisayar güncellensin mi?
+  Bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder.
   Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder.
   Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder. Bilgisayarlar sırayla güncellenir.
   Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder. Birch en son güncellenir, çünkü Alfonso bu sırada yeniden başlar.
@@ -281,6 +287,8 @@ How far they are
   PlanChanged: O bilgisayarda bekleyen güncellemeler değişti. Bunlara bakıp bir kez daha onay verin.
   TooLate: Onayınızın süresi doldu. Bir kez daha onay verin.
   TooLate: Onayınızın süresi doldu. Bir kez daha onay verin.
+  ClocksDiffer: Bu cihazın saati ile Oak server bilgisayarının saati birbirinden çok farklı. İkisinde de saati kontrol edin, sonra bir kez daha onay verin.
+  ClocksDiffer: Bu cihazın saati ile bilgisayarın saati birbirinden çok farklı. İkisinde de saati kontrol edin, sonra bir kez daha onay verin.
   NotKept: Oak server bilgisayarında artık onayınız yok. Bir kez daha onay verin.
   NotKept: O bilgisayarda artık onayınız yok. Bir kez daha onay verin.
   UpdateRunning: O bilgisayarda başka bir güncelleme sürüyor.
@@ -340,6 +348,8 @@ Each sentence
   Not(NoRoom): Güncelleme öncesi yedek için diskinde yer yok.
   Not(Unfinished): Yarım kalan güncellemeyi veya Setup ile kurulumu önce o bilgisayarda tamamlayın.
   Not(NotChecked): Güncelleme kontrolü henüz tamamlanmadı.
+  Not(ClocksDiffer): O bilgisayarın saati bu cihazın saatinden çok farklı. İkisinde de saati kontrol edin.
+  Not(StartThere): Güncelleme buradan başlatılamadı. O bilgisayarda başlatın.
   Not(Other(None)): Şu anda buradan güncellenemiyor.
   UpToDate: Güncel
   Unknown: Güncelleme olup olmadığı bilinmiyor.

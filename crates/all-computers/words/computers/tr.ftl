@@ -47,6 +47,8 @@ asks_there = O bilgisayarın ekranında “Siz olduğunuzu doğrulayın” yazı
 no_room = Güncelleme öncesi yedek için diskinde yer yok.
 unfinished = Yarım kalan güncellemeyi veya Setup ile kurulumu önce o bilgisayarda tamamlayın.
 not_checked = Güncelleme kontrolü henüz tamamlanmadı.
+clocks_differ = O bilgisayarın saati bu cihazın saatinden çok farklı. İkisinde de saati kontrol edin.
+start_there = Güncelleme buradan başlatılamadı. O bilgisayarda başlatın.
 not_from_here = Şu anda buradan güncellenemiyor.
 
 updating = Güncelleniyor…
@@ -72,6 +74,18 @@ on_computer = { $computer ->
 
 update_all = Tüm bilgisayarları güncelle…
 update_all_title = Tüm bilgisayarlar güncellensin mi?
+open_one = { $computer ->
+    [unnamed] Bilgisayarı güncelle…
+   *[other] { $computer } bilgisayarını güncelle…
+}
+open_one_title = { $computer ->
+    [unnamed] Bilgisayar güncellensin mi?
+   *[other] { $computer } bilgisayarı güncellensin mi?
+}
+what_happens_on_one = { $computer ->
+    [unnamed] Bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder.
+   *[other] { $computer } bilgisayarındaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder.
+}
 what_happens = Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder.
 what_happens_in_turn = Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder. Bilgisayarlar sırayla güncellenir.
 what_happens_here_last = { $computer ->
@@ -138,6 +152,10 @@ refused_changed = { $computer ->
    *[other] { $computer } bilgisayarında bekleyen güncellemeler değişti. Bunlara bakıp bir kez daha onay verin.
 }
 refused_too_late = Onayınızın süresi doldu. Bir kez daha onay verin.
+refused_clocks = { $computer ->
+    [unnamed] Bu cihazın saati ile bilgisayarın saati birbirinden çok farklı. İkisinde de saati kontrol edin, sonra bir kez daha onay verin.
+   *[other] Bu cihazın saati ile { $computer } bilgisayarının saati birbirinden çok farklı. İkisinde de saati kontrol edin, sonra bir kez daha onay verin.
+}
 refused_not_kept = { $computer ->
     [unnamed] O bilgisayarda artık onayınız yok. Bir kez daha onay verin.
    *[other] { $computer } bilgisayarında artık onayınız yok. Bir kez daha onay verin.

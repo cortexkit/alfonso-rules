@@ -265,6 +265,9 @@ network_metered = Les envois automatiques sont en attente, car cette connexion e
     .short = Envois en attente : les données sont peut-être payantes
     .help = Utilisez un autre réseau ou autorisez les envois sur les réseaux qui peuvent être facturés selon le volume de données.
 
+no_backup = Ce compte n’a aucune sauvegarde dans le cloud.
+    .help = Vérifiez que vous êtes connecté au compte dont vous voulez restaurer la sauvegarde.
+
 not_enough_disk_space = { $computer ->
         [here] Il n’y a pas assez de place sur cet ordinateur pour faire la sauvegarde.
         [unnamed] Il n’y a pas assez de place sur l’ordinateur concerné pour faire la sauvegarde.

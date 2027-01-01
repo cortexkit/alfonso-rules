@@ -22,6 +22,14 @@ leave_account_on_this_computer = Take "{ $target }" out of your account? It lose
    *[no] { "" }
     }
 
+leave_account_keeps_keys = Take "{ $target }" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.{ $main ->
+    [yes] { " " }It’s the main computer of your others.
+   *[no] { "" }
+    }{ $last_approver ->
+    [yes] { " " }Afterwards, no device can approve a new one.
+   *[no] { "" }
+    }
+
 # Asked when a phone allowed a computer that was declined or unpaired here before. Yes pairs with target, the computer's name, whose displayed short fingerprint is key, and also lets it bring its own Alfonso. Introducer is the phone's name. Here says whether local_computer, this computer's name, is supplied.
 pair_approved_computer = Pair { $here ->
     [named] "{ $local_computer }"

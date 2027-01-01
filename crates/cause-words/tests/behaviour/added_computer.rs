@@ -23,6 +23,8 @@ const KEY: &str = "ab12 cd34";
 
 const ADD: &str = "add_computer_to_account";
 const LEAVE: &str = "leave_account_on_this_computer";
+/// The same since version 0.1.22.
+const LEAVE_NOW: &str = "leave_account_keeps_keys";
 const APPROVED: &str = "pair_approved_computer";
 const INTRODUCED: &str = "pair_introduced_computer_with_alfonso";
 const SHOW: &str = "show_add_computer_code";
@@ -38,7 +40,7 @@ use Asked::{Often, Seldom};
 /// How many characters each name can have if all are equally long, in the order of `Language::ALL`. Where the question counts other computers,
 /// the room is measured with 1 and with 99 of them, and the smaller one stands here. A change of the words shows in this table how much room
 /// it has taken or given.
-const ROOM: [(&str, &str, Asked, [usize; 6]); 16] = [
+const ROOM: [(&str, &str, Asked, [usize; 6]); 20] = [
     (
         ADD,
         r#"{"network":"same","replacement":"no","scope":"this_only"}"#,
@@ -112,6 +114,30 @@ const ROOM: [(&str, &str, Asked, [usize; 6]); 16] = [
         [27, 22, 18, 17, 16, 132],
     ),
     (
+        LEAVE_NOW,
+        r#"{"last_approver":"no","main":"no"}"#,
+        Often,
+        [111, 92, 100, 95, 100, 149],
+    ),
+    (
+        LEAVE_NOW,
+        r#"{"last_approver":"no","main":"yes"}"#,
+        Seldom,
+        [72, 59, 63, 57, 59, 137],
+    ),
+    (
+        LEAVE_NOW,
+        r#"{"last_approver":"yes","main":"no"}"#,
+        Seldom,
+        [66, 51, 55, 54, 60, 132],
+    ),
+    (
+        LEAVE_NOW,
+        r#"{"last_approver":"yes","main":"yes"}"#,
+        Seldom,
+        [27, 18, 18, 16, 19, 120],
+    ),
+    (
         APPROVED,
         r#"{"here":"named"}"#,
         Seldom,
@@ -141,8 +167,10 @@ const ROOM: [(&str, &str, Asked, [usize; 6]); 16] = [
 static DEFINITIONS: LazyLock<Vec<PhraseDefinition>> = LazyLock::new(|| {
     let list = CauseList::parse(include_str!("../../words/callosum/causes.json")).unwrap();
     let mut all = list.phrases;
-    all.retain(|phrase| [ADD, LEAVE, APPROVED, INTRODUCED, SHOW].contains(&phrase.code.as_str()));
-    assert_eq!(all.len(), 5);
+    all.retain(|phrase| {
+        [ADD, LEAVE, LEAVE_NOW, APPROVED, INTRODUCED, SHOW].contains(&phrase.code.as_str())
+    });
+    assert_eq!(all.len(), 6);
     all
 });
 
@@ -231,7 +259,8 @@ fn every_question_is_whole_in_each_language_and_place() {
                         assert!(line.contains(name), "{label}: {line} has no {name}");
                     }
                     // A question that has the name of the asking computer in its values says that one.
-                    let has_own_name = code == LEAVE || values.contains_key("local_computer");
+                    let has_own_name =
+                        [LEAVE, LEAVE_NOW].contains(&code) || values.contains_key("local_computer");
                     assert_eq!(line.contains("Laptop"), at == 1 && !has_own_name, "{line}");
                     assert!(!line.contains(['{', '}', '$', '—', '–']), "{label}: {line}");
                     assert!(!line.contains("  "), "{label}: {line}");
@@ -265,8 +294,11 @@ fn every_choice_changes_the_sentence() {
 /// Each warning makes the question longer in every language, so none is lost where several come together.
 #[test]
 fn a_warning_is_never_dropped_beside_another_one() {
-    for language in Language::ALL {
-        let length = |values: Value| length(LEAVE, values.as_object().unwrap(), 1, language);
+    for (code, language) in [LEAVE, LEAVE_NOW]
+        .into_iter()
+        .flat_map(|code| Language::ALL.map(|language| (code, language)))
+    {
+        let length = |values: Value| length(code, values.as_object().unwrap(), 1, language);
         let of = |main: &str, last: &str| {
             length(json!({"last_approver": last, "main": main, "target": "a"}))
         };

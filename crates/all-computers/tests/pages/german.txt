@@ -223,6 +223,12 @@ The window that updates several computers
   auf einem unbenannten Computer
   Alle Computer aktualisieren …
   Alle Computer aktualisieren?
+  Birch aktualisieren …
+  Birch aktualisieren?
+  Die Fonsos auf Birch pausieren etwa eine Minute und machen dann von selbst weiter.
+  Den Computer aktualisieren …
+  Den Computer aktualisieren?
+  Die Fonsos auf dem Computer pausieren etwa eine Minute und machen dann von selbst weiter.
   Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter.
   Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter. Die Computer werden nacheinander aktualisiert.
   Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter. Birch wird zuletzt aktualisiert, weil Alfonso dabei neu startet.
@@ -281,6 +287,8 @@ How far they are
   PlanChanged: Auf dem Computer stehen jetzt andere Updates an. Sieh sie dir an und bestätige noch einmal.
   TooLate: Deine Bestätigung ist abgelaufen. Bestätige noch einmal.
   TooLate: Deine Bestätigung ist abgelaufen. Bestätige noch einmal.
+  ClocksDiffer: Die Uhrzeiten auf diesem Gerät und auf Oak server weichen zu stark voneinander ab. Prüfe auf beiden die Uhrzeit und bestätige dann noch einmal.
+  ClocksDiffer: Die Uhrzeiten auf diesem Gerät und auf dem Computer weichen zu stark voneinander ab. Prüfe auf beiden die Uhrzeit und bestätige dann noch einmal.
   NotKept: Oak server hat deine Bestätigung nicht mehr. Bestätige noch einmal.
   NotKept: Der Computer hat deine Bestätigung nicht mehr. Bestätige noch einmal.
   UpdateRunning: Dort läuft gerade ein anderes Update.
@@ -340,6 +348,8 @@ Each sentence
   Not(NoRoom): Auf seiner Festplatte ist kein Platz für die Sicherung vor dem Update.
   Not(Unfinished): Schließe dort zuerst das frühere Update oder Setup ab.
   Not(NotChecked): Er hat die Suche nach Updates noch nicht abgeschlossen.
+  Not(ClocksDiffer): Die Uhrzeit auf dem Computer weicht zu stark von der auf diesem Gerät ab. Prüfe die Uhrzeit auf beiden Geräten.
+  Not(StartThere): Das Update ließ sich von hier aus nicht starten. Starte es direkt auf dem Computer.
   Not(Other(None)): Er lässt sich im Moment nicht von hier aus aktualisieren.
   UpToDate: Aktuell
   Unknown: Unklar, ob es Updates gibt.

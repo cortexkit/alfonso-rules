@@ -1,0 +1,426 @@
+# Bot links in Turkish
+
+# the page
+  Bot bağlantıları
+  GitHub: clio-orchard olarak 1 depoda yazıyor
+  Slack: Clio, Orchard çalışma alanında | 1 kişi onayınızı bekliyor (!)
+  Telegram: @clio_orders_bot · bota yalnızca siz yazabilirsiniz
+  + Discord: Bir sunucuda etiketlendiğinde Clio yanıt verir | [Bağla…]
+  Henüz bağlı değil
+  Botun kendi adı vardır. Eklentiyle ise Clio sizin adınıza çalışır.
+
+# nothing can be read
+  ? GitHub şu anda okunamıyor.
+  ? Slack, Discord ve Telegram şu anda okunamıyor.
+
+# at the end of the row that leads here
+  1 kişi onayınızı bekliyor
+  Fonsonun Slack botu kapalı
+  2 bot kapalı
+
+# something can't be read
+  + Telegram: Botuna yazdığınızda Clio yanıt verir | [Bağla…]
+  ? Slack şu anda okunamıyor.
+  ? Bu sayfadaki bir şeyi göstermek için Alfonso’nun daha yeni bir sürümü gerekiyor.
+
+# no bots yet, and no vault
+  + Slack: Çalışma alanınızda etiketlendiğinde Clio yanıt verir | Kimlik Bilgileri Kasası şu anda yanıt vermiyor.
+  + Discord: Bir sunucuda etiketlendiğinde Clio yanıt verir | [Bağla…]
+  + Telegram: Botuna yazdığınızda Clio yanıt verir | [Bağla…]
+
+# a bot in a chat
+  Discord: Bağlı
+  Discord: 1 sunucuda
+  Discord: 3 sunucuda
+  Slack: Clio, çalışma alanınızda
+  Telegram: @clio_orders_bot · bota yalnızca siz yazabilirsiniz
+  Telegram: @clio_orders_bot · bota siz ve 1 kişi yazabilir
+  Telegram: @clio_orders_bot · bota siz ve 2 kişi yazabilir
+  Telegram: @clio_orders_bot · bota henüz kimse yazamıyor | Siz olduğunuzu gösterin (!)
+  Telegram: @clio_orders_bot · bota 1 kişi yazabilir | Siz olduğunuzu gösterin (!)
+  Telegram: @clio_orders_bot · bota 2 kişi yazabilir | Siz olduğunuzu gösterin (!)
+  Slack: Clio, Orchard çalışma alanında | 2 kişi onayınızı bekliyor (!)
+  Slack: Bağlanıyor
+  Slack: Slack bağlantısı koptu. Yeniden bağlanıyor.
+  Slack: Slack hizmetine şu anda ulaşılamıyor. Ulaşılabildiği anda bot kendiliğinden bağlanacak.
+  Slack: Kimlik Bilgileri Kasası şu anda yanıt vermiyor. Yanıt verdiği anda bot kendiliğinden bağlanacak.
+  Slack: Başka bir program aynı tokeni kullanıyor. O program kapanınca bot kendiliğinden bağlanacak.
+  Discord: Henüz bir sunucuda değil (!)
+  Slack: Botun Slack’e yüklenmesi gerekiyor (!)
+  Discord: Discord henüz botun mesajları okumasına izin vermiyor. Botun sayfasında “Message Content Intent” seçeneğini açın. (!)
+  Slack: Slack uygulamayı oluşturmuş olabilir. Uygulamayı Slack’te arayın ve orada silin. Ardından bu botu kaldırıp yeniden bağlayın. (!)
+  Slack: Slack botun tokenini artık kabul etmiyor. Botu kaldırıp yeniden bağlayın. (!)
+  Slack: Botun tokeni artık kasanızda değil. Botu kaldırıp yeniden bağlayın. (!)
+  Slack: Bu botun Fonsosu artık burada değil. (!)
+  Slack: Botun uygulaması Slack’te silindi. Botu kaldırıp yeniden bağlayın. (!)
+  Slack: Bot artık çalışmıyor. Kendiliğinden çalışmaya başlamazsa botu kaldırıp yeniden bağlayın. (!)
+  Slack: Geri yüklemeden beri kapalı (!)
+  Slack: Botun durumunu göstermek için Alfonso’nun daha yeni bir sürümü gerekiyor
+
+# a bot on GitHub
+  ItsComputer, computer “studio”
+  + GitHub: Clio orada kendi adıyla yazabilir. | [Bağla…]
+  GitHub: Botunun kurulumu bitmedi (!)
+  [Devam et…]
+  GitHub: Botu yanıtınızı bekliyor (!)
+    İstek birazdan gelecek.
+  GitHub: clio-orchard olarak 2 depoda yazıyor | Yanıtınızı bekliyor (!)
+  [GitHub’da aç]
+  [İsteği göster]
+  GitHub: clio-orchard henüz hiçbir yere yazamıyor (!)
+    example-org/alpha: Buna izin vermediniz.
+    example-org/alpha: Başka bir Fonsoya ait.
+    example-org/alpha: İstek zamanında yanıtlanmadı.
+    example-org/alpha: Artık izin verilemez.
+    example-org/alpha: Şu anda izin verilemiyor.
+  [Depoları seç…]
+  GitHub: Botu kapalı
+  GitHub: Botu Clio ile birlikte taşınıyor
+  ? GitHub şu anda okunamıyor.
+  GitHub: Botun durumunu göstermek için Alfonso’nun daha yeni bir sürümü gerekiyor
+  Phone, computer “studio”
+  + GitHub: Clio orada kendi adıyla yazabilir. | studio bilgisayarında, Alfonso’da kurun.
+  GitHub: Botunun kurulumu bitmedi (!)
+    studio bilgisayarında, Alfonso’da devam edin.
+  GitHub: Botu yanıtınızı bekliyor (!)
+    İstek birazdan gelecek.
+  GitHub: clio-orchard olarak 2 depoda yazıyor | Yanıtınızı bekliyor (!)
+  [GitHub’da aç]
+  [İsteği göster]
+  GitHub: clio-orchard henüz hiçbir yere yazamıyor (!)
+    Depoları studio bilgisayarında, Alfonso’da seçin.
+    example-org/alpha: Buna izin vermediniz.
+    example-org/alpha: Başka bir Fonsoya ait.
+    example-org/alpha: İstek zamanında yanıtlanmadı.
+    example-org/alpha: Artık izin verilemez.
+    example-org/alpha: Şu anda izin verilemiyor.
+  GitHub: Botu kapalı
+  GitHub: Botu Clio ile birlikte taşınıyor
+  ? GitHub şu anda okunamıyor.
+  GitHub: Botun durumunu göstermek için Alfonso’nun daha yeni bir sürümü gerekiyor
+  Phone, computer “”
+  + GitHub: Clio orada kendi adıyla yazabilir. | Fonsonun bulunduğu bilgisayarda, Alfonso’da kurun.
+  GitHub: Botunun kurulumu bitmedi (!)
+    Fonsonun bulunduğu bilgisayarda, Alfonso’da devam edin.
+  GitHub: Botu yanıtınızı bekliyor (!)
+    İstek birazdan gelecek.
+  GitHub: clio-orchard olarak 2 depoda yazıyor | Yanıtınızı bekliyor (!)
+  [GitHub’da aç]
+  [İsteği göster]
+  GitHub: clio-orchard henüz hiçbir yere yazamıyor (!)
+    Depoları Fonsonun bulunduğu bilgisayarda, Alfonso’da seçin.
+    example-org/alpha: Buna izin vermediniz.
+    example-org/alpha: Başka bir Fonsoya ait.
+    example-org/alpha: İstek zamanında yanıtlanmadı.
+    example-org/alpha: Artık izin verilemez.
+    example-org/alpha: Şu anda izin verilemiyor.
+  GitHub: Botu kapalı
+  GitHub: Botu Clio ile birlikte taşınıyor
+  ? GitHub şu anda okunamıyor.
+  GitHub: Botun durumunu göstermek için Alfonso’nun daha yeni bir sürümü gerekiyor
+  + GitHub: Sizin adınıza yazıyor | [Bağla…]
+  GitHub: Botu kuruluyor (!)
+  GitHub: clio-orchard olarak yazıyor ama yeni yorumlardan henüz haberi olmuyor | Yanıtınızı bekliyor (!)
+
+# behind Slack
+  Clio, Orchard çalışma alanında
+  Bağlı
+  Slack üzerinde Clio ile kimler yazışabilir
+  [Slack uygulamasını aç]
+  1 kişi yok sayılıyor
+  - Ada, siz | @ada | Clio, orada yazdıklarınızı sizin verdiğiniz bir iş olarak görür. Onayınız yalnızca Alfonso’da geçerlidir.
+  [Hesap benim değil…]
+      ? Bu Slack hesabı size ait değil mi? / Hesabın size ait olduğunu yeniden gösterene kadar Slack üzerindeki hiçbir Fonsonuz mesajların sizden geldiğini bilemez. Fonsoların daha önce başlattığı işler devam eder. / Hesap benim değil / Vazgeç
+  - @sam_o · Sam Ortiz | Bugün Clio adlı Fonsoya yazdı, izin bekliyor
+  [Yok say]
+  [Clio için izin ver (check)]
+  [Slack üzerindeki tüm Fonsolarım için izin ver]
+      ? Slack üzerindeki tüm Fonsolarınız için izin verilsin mi? / @sam_o · Sam Ortiz, Slack üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Slack üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  - Kim | Dün Clio adlı Fonsoya yazdı, izin bekliyor | Bu adı herkes kullanabilir.
+  [Yok say]
+  [Clio için izin ver (check)]
+  [Slack üzerindeki tüm Fonsolarım için izin ver]
+      ? Slack üzerindeki tüm Fonsolarınız için izin verilsin mi? / Kim, Slack üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Slack üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  - @ben · Ben | <day of 1798444400000> tarihinde Clio adlı Fonsoya yazdı, izin bekliyor | Başka bir şirketin Slack çalışma alanından
+  [Yok say]
+  [Clio için izin ver (check)]
+  [Slack üzerindeki tüm Fonsolarım için izin ver]
+      ? Slack üzerindeki tüm Fonsolarınız için izin verilsin mi? / @ben · Ben, Slack üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Slack üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  - Slack kullanan biri | Clio adlı Fonsoya yazdı, izin bekliyor
+  [Yok say]
+  - @kim_b · Slack kullanan biri | Clio adlı Fonsoya yazdı, izin bekliyor
+  [Yok say]
+  - @max · Max | Clio adlı Fonsoya yazdı, izin bekliyor
+  [Yok say]
+  [Clio için izin ver (check)]
+  [Slack üzerindeki tüm Fonsolarım için izin ver]
+      ? Slack üzerindeki tüm Fonsolarınız için izin verilsin mi? / @max · Max, Slack üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Slack üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  - Adı görünmeyen biri | Tüm Fonsolarınız için izin verildi
+  [Kaldır…]
+      ? Adı görünmeyen biri artık Clio ile yazışamasın mı? / Adı görünmeyen biri, Slack üzerinde şu anda botu olan diğer Fonsolarınızla yazışmaya devam edebilir. Daha sonra orada botu olacak Fonsolarınızla yazışamaz. / Kaldır / Vazgeç
+  - Lin Park | @lin | İzin verildiği tarih: <day of 1798444400000>
+  [Kaldır]
+  [Slack üzerindeki tüm Fonsolarım için izin ver]
+      ? Slack üzerindeki tüm Fonsolarınız için izin verilsin mi? / Lin Park, Slack üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Slack üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  - Noa | İzin verildi
+  [Kaldır]
+  [Slack üzerindeki tüm Fonsolarım için izin ver]
+      ? Slack üzerindeki tüm Fonsolarınız için izin verilsin mi? / Noa, Slack üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Slack üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  - Otis | Tüm Fonsolarınız için izin verildiği tarih: <day of 1798444400000>
+  [Kaldır…]
+      ? Otis artık Clio ile yazışamasın mı? / Otis, Slack üzerinde şu anda botu olan diğer Fonsolarınızla yazışmaya devam edebilir. Daha sonra orada botu olacak Fonsolarınızla yazışamaz. / Kaldır / Vazgeç
+  - Pia | Yok sayılıyor
+  [Clio için izin ver (check)]
+  [Slack üzerindeki tüm Fonsolarım için izin ver]
+      ? Slack üzerindeki tüm Fonsolarınız için izin verilsin mi? / Pia, Slack üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Slack üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  Clio, diğer herkese İngilizce olarak yalnızca izin verdiğiniz kişilerin soru sorabileceğini söyler. Onayınızı gerektiren şeyler asla Slack üzerinde yanıtlanmaz, yalnızca Alfonso’da yanıtlanır.
+  [Bu botu kaldır…]
+      ? Clio için Slack üzerindeki bot kaldırılsın mı? / Bot Slack’ten ayrılır ve tokeni silinir. Oradaki kişiler artık Clio ile yazışamaz. / Kaldır / Vazgeç
+
+# behind Telegram, only the owner can ask
+  @clio_orders_bot · bota yalnızca siz yazabilirsiniz
+  Bağlı
+  Telegram üzerinde Clio ile kimler yazışabilir
+  Burada kime izin verilmiş olursa olsun, şu anda Clio adlı Fonsoya yalnızca siz iş verebilirsiniz.
+  Bu sayfadaki bir şeyi göstermek için Alfonso’nun daha yeni bir sürümü gerekiyor.
+  [Telegram uygulamasını aç]
+  2 kişi yok sayılıyor
+  - Siz | Clio, mesajların sizden geldiğini görür.
+  [Hesap benim değil…]
+      ? Bu Telegram hesabı size ait değil mi? / Hesabın size ait olduğunu yeniden gösterene kadar Telegram üzerindeki hiçbir Fonsonuz mesajların sizden geldiğini bilemez. Fonsoların daha önce başlattığı işler devam eder. / Hesap benim değil / Vazgeç
+  - Max | Yok sayılıyor
+  [Clio için izin ver (check)]
+  [Telegram üzerindeki tüm Fonsolarım için izin ver]
+      ? Telegram üzerindeki tüm Fonsolarınız için izin verilsin mi? / Max, Telegram üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Telegram üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  - Pia | Yok sayılıyor
+  [Clio için izin ver (check)]
+  [Telegram üzerindeki tüm Fonsolarım için izin ver]
+      ? Telegram üzerindeki tüm Fonsolarınız için izin verilsin mi? / Pia, Telegram üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Telegram üzerindeki tüm Fonsolarım için izin ver / Vazgeç
+  Clio, diğer herkese İngilizce olarak yalnızca izin verdiğiniz kişilerin soru sorabileceğini söyler. Onayınızı gerektiren şeyler asla Telegram üzerinde yanıtlanmaz, yalnızca Alfonso’da yanıtlanır.
+  [Bu botu kaldır…]
+      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Botun tokeni silinir. Oradaki kişiler artık Clio ile yazışamaz. Siz orada silene kadar botun kendisi Telegram üzerinde kalır. / Kaldır / Vazgeç
+
+# behind Discord, which doesn't know the person
+  1 sunucuda
+  Bağlı
+  Discord üzerinde Clio ile kimler yazışabilir
+  Orada henüz kimse Clio ile yazışamıyor.
+  [Bu benim (check)]
+  Clio, diğer herkese İngilizce olarak yalnızca izin verdiğiniz kişilerin soru sorabileceğini söyler. Onayınızı gerektiren şeyler asla Discord üzerinde yanıtlanmaz, yalnızca Alfonso’da yanıtlanır.
+  [Bu botu kaldır…]
+      ? Clio için Discord üzerindeki bot kaldırılsın mı? / Botun tokeni silinir. Oradaki kişiler artık Clio ile yazışamaz. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kaldır / Vazgeç
+
+# not_in_a_server
+  Henüz bir sunucuda değil
+  [Sunucu seç]
+  [Kurulumu bırak…]
+      ? Clio için Discord üzerindeki botun kurulumu bırakılsın mı? / Botun tokeni silinir. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kurulumu bırak / Vazgeç
+
+# approval_in_slack
+  Botun Slack’e yüklenmesi gerekiyor
+  [Slack’te devam et]
+  [Kurulumu bırak…]
+      ? Clio için Slack üzerindeki botun kurulumu bırakılsın mı? / Bot Slack’ten ayrılır ve tokeni silinir. / Kurulumu bırak / Vazgeç
+
+# create_unknown
+  Slack uygulamayı oluşturmuş olabilir. Uygulamayı Slack’te arayın ve orada silin. Ardından bu botu kaldırıp yeniden bağlayın.
+  [Slack uygulamasını aç]
+  [Bu botu kaldır…]
+      ? Clio için Slack üzerindeki bot kaldırılsın mı? / Oradaki kişiler artık Clio ile yazışamaz. Slack uygulamayı oluşturduysa, siz silene kadar uygulama orada kalır. / Kaldır / Vazgeç
+
+# switched_off
+  Bot yedeğinizden geri yüklendi ve kapalı durumda. Botu açmadan önce eski bilgisayarın bu botu artık kullanmadığından emin olun.
+  [Botu aç (check)]
+  [Bu botu kaldır…]
+      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Bot yalnızca bu bilgisayardan kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. Botun tokeni “Oturumlar ve anahtarlar” sayfasında kalır. / Kaldır / Vazgeç
+
+# a bot that is switched off since a restore goes
+  [Bu botu kaldır…]
+      ? Clio için Slack üzerindeki bot kaldırılsın mı? / Bot yalnızca bu bilgisayardan kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. / Kaldır / Vazgeç
+  [Bu botu kaldır…]
+      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Bot yalnızca bu bilgisayardan kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. Botun tokeni “Oturumlar ve anahtarlar” sayfasında kalır. / Kaldır / Vazgeç
+  [Bu botu kaldır…]
+      ? Clio için Slack üzerindeki bot kaldırılsın mı? / Bot yalnızca studio bilgisayarından kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. / Kaldır / Vazgeç
+  [Bu botu kaldır…]
+      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Bot yalnızca studio bilgisayarından kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. Botun tokeni “Oturumlar ve anahtarlar” sayfasında kalır. / Kaldır / Vazgeç
+  [Bu botu kaldır…]
+      ? Clio için Slack üzerindeki bot kaldırılsın mı? / Bot yalnızca Fonsonun bulunduğu bilgisayardan kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. / Kaldır / Vazgeç
+  [Bu botu kaldır…]
+      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Bot yalnızca Fonsonun bulunduğu bilgisayardan kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. Botun tokeni “Oturumlar ve anahtarlar” sayfasında kalır. / Kaldır / Vazgeç
+
+# a bot gets another Fonso
+  Başka bir Fonsoya ver…
+      ? Telegram üzerindeki botun Fonsosu Clio yerine Juniper olsun mu? / Yalnızca Clio için izin verilmiş kişiler, siz yeniden izin verene kadar Juniper ile yazışamaz. / Yeni Fonsosu Juniper olsun / Vazgeç
+
+# connect Telegram
+  Telegram bağlantısı
+  1. Telegram’da bir bot oluşturun (Now)
+  Orada BotFather’a “/newbot” yazın ve bota bir ad verin. Yanıtında bir token gönderir.
+  [BotFather’ı aç]
+  2. Tokeni yapıştırın (Now)
+  Kasanızda saklanır. Hiçbir Fonso onu okuyamaz.
+  [Bağla (check)]
+  3. Siz olduğunuzu gösterin (Later)
+  Alfonso, Telegram’da Clio ile sohbeti açar, siz de orada “Start” düğmesine basarsınız. O andan itibaren Clio mesajlarınızı tanır.
+
+# connect Discord
+  Discord bağlantısı
+  1. Discord’da bir bot oluşturun (Now)
+  “New Application” düğmesine basın ve bir ad verin. “Bot” altında “Message Content Intent” seçeneğini açın, ardından “Reset Token” düğmesine basın.
+  [Discord uygulamasını aç]
+  2. Tokeni yapıştırın (Now)
+  Kasanızda saklanır. Hiçbir Fonso onu okuyamaz.
+  [Bağla (check)]
+  3. Sunucu seç (Later)
+  Orada etiketlendiğinde Clio yanıt verir.
+  4. Siz olduğunuzu gösterin (Later)
+  Bu kodu Discord üzerinde Clio ile olan özel sohbete yazın.
+
+# Discord, a server is missing
+  Discord bağlantısı
+  1. Discord’da bir bot oluşturun (Done)
+  “New Application” düğmesine basın ve bir ad verin. “Bot” altında “Message Content Intent” seçeneğini açın, ardından “Reset Token” düğmesine basın.
+  2. Tokeni yapıştırın (Done)
+  Kasanızda saklanır. Hiçbir Fonso onu okuyamaz.
+  3. Sunucu seç (Now)
+  Orada etiketlendiğinde Clio yanıt verir.
+  [Sunucu seç]
+  4. Siz olduğunuzu gösterin (Later)
+  Bu kodu Discord üzerinde Clio ile olan özel sohbete yazın.
+  [Kurulumu bırak…]
+      ? Clio için Discord üzerindeki botun kurulumu bırakılsın mı? / Botun tokeni silinir. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kurulumu bırak / Vazgeç
+
+# connect Slack
+  Slack bağlantısı
+  1. Uygulamayı Slack’te oluşturun (Now)
+  Orada her şey doldurulmuş durumda. Önce “Create”, sonra “Install to Workspace” düğmesine basın.
+  Bu, bilgisayarda daha kolaydır.
+  [Slack uygulamasını aç]
+  2. Üç tokeni yapıştırın (Now)
+  Kasanızda saklanırlar. Hiçbir Fonso onları okuyamaz.
+  Kullanıcı tokeni: “OAuth & Permissions” altında, “User OAuth Token” adıyla. xoxp- ile başlar.
+  Bot tokeni: “OAuth & Permissions” altında, “Bot User OAuth Token” adıyla. xoxb- ile başlar.
+  Uygulama tokeni: Bunu kendiniz oluşturursunuz: “Basic Information” altında “App-Level Tokens” bölümüne gidin, “Generate Token and Scopes” düğmesine basın ve “connections:write” ekleyin. xapp- ile başlar.
+  [Bağla (check)]
+  3. Orchard çalışma alanında Clio için ayrı bir bot oluşturun (Later)
+  4. Siz olduğunuzu gösterin (Later)
+  Bu kodu Slack üzerinde Clio ile olan özel sohbete yazın.
+
+# Slack took the tokens back
+  Slack bağlantısı
+  Slack, çalışma alanınızın tokenlerini artık kabul etmiyor. Yenilerini yapıştırın.
+  1. Uygulamayı Slack’te oluşturun (Now)
+  Orada her şey doldurulmuş durumda. Önce “Create”, sonra “Install to Workspace” düğmesine basın.
+  Bu, bilgisayarda daha kolaydır.
+  [Slack uygulamasını aç]
+  2. Üç tokeni yapıştırın (Now)
+  Kasanızda saklanırlar. Hiçbir Fonso onları okuyamaz.
+  Kullanıcı tokeni: “OAuth & Permissions” altında, “User OAuth Token” adıyla. xoxp- ile başlar.
+  Bot tokeni: “OAuth & Permissions” altında, “Bot User OAuth Token” adıyla. xoxb- ile başlar.
+  Uygulama tokeni: Bunu kendiniz oluşturursunuz: “Basic Information” altında “App-Level Tokens” bölümüne gidin, “Generate Token and Scopes” düğmesine basın ve “connections:write” ekleyin. xapp- ile başlar.
+  [Bağla (check)]
+  3. Orchard çalışma alanında Clio için ayrı bir bot oluşturun (Later)
+  4. Siz olduğunuzu gösterin (Later)
+  Bu kodu Slack üzerinde Clio ile olan özel sohbete yazın.
+
+# Slack without the vault
+  Slack bağlantısı
+  Kimlik Bilgileri Kasası şu anda yanıt vermiyor.
+  1. Uygulamayı Slack’te oluşturun (Later)
+  Orada her şey doldurulmuş durumda. Önce “Create”, sonra “Install to Workspace” düğmesine basın.
+  2. Üç tokeni yapıştırın (Later)
+  Kasanızda saklanırlar. Hiçbir Fonso onları okuyamaz.
+  3. Orchard çalışma alanında Clio için ayrı bir bot oluşturun (Later)
+  4. Siz olduğunuzu gösterin (Later)
+  Bu kodu Slack üzerinde Clio ile olan özel sohbete yazın.
+
+# Slack has to install it
+  Slack bağlantısı
+  1. Uygulamayı Slack’te oluşturun (Done)
+  Orada her şey doldurulmuş durumda. Önce “Create”, sonra “Install to Workspace” düğmesine basın.
+  2. Üç tokeni yapıştırın (Done)
+  Kasanızda saklanırlar. Hiçbir Fonso onları okuyamaz.
+  3. Orchard çalışma alanında Clio için ayrı bir bot oluşturun (Now)
+  Botun Slack’e yüklenmesi gerekiyor
+  [Slack’te devam et]
+  4. Siz olduğunuzu gösterin (Later)
+  Bu kodu Slack üzerinde Clio ile olan özel sohbete yazın.
+  [Kurulumu bırak…]
+      ? Clio için Slack üzerindeki botun kurulumu bırakılsın mı? / Bot Slack’ten ayrılır ve tokeni silinir. / Kurulumu bırak / Vazgeç
+
+# Telegram is switched off since a restore
+  Telegram bağlantısı
+  Bot yedeğinizden geri yüklendi ve kapalı durumda. Botu açmadan önce eski bilgisayarın bu botu artık kullanmadığından emin olun.
+  1. Telegram’da bir bot oluşturun (Done)
+  Orada BotFather’a “/newbot” yazın ve bota bir ad verin. Yanıtında bir token gönderir.
+  2. Tokeni yapıştırın (Done)
+  Kasanızda saklanır. Hiçbir Fonso onu okuyamaz.
+  3. Siz olduğunuzu gösterin (Done)
+  Alfonso, Telegram’da Clio ile sohbeti açar, siz de orada “Start” düğmesine basarsınız. O andan itibaren Clio mesajlarınızı tanır.
+  [Bu botu kaldır…]
+      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Bot yalnızca studio bilgisayarından kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder. Botun tokeni “Oturumlar ve anahtarlar” sayfasında kalır. / Kaldır / Vazgeç
+
+# a workspace without a name
+  Slack bağlantısı
+  1. Uygulamayı Slack’te oluşturun (Done)
+  Orada her şey doldurulmuş durumda. Önce “Create”, sonra “Install to Workspace” düğmesine basın.
+  2. Üç tokeni yapıştırın (Done)
+  Kasanızda saklanırlar. Hiçbir Fonso onları okuyamaz.
+  3. Çalışma alanınızda Clio için ayrı bir bot oluşturun (Now)
+  [Bağla (check)]
+  4. Siz olduğunuzu gösterin (Later)
+  Bu kodu Slack üzerinde Clio ile olan özel sohbete yazın.
+
+# done
+  Telegram bağlantısı
+  1. Telegram’da bir bot oluşturun (Done)
+  Orada BotFather’a “/newbot” yazın ve bota bir ad verin. Yanıtında bir token gönderir.
+  2. Tokeni yapıştırın (Done)
+  Kasanızda saklanır. Hiçbir Fonso onu okuyamaz.
+  3. Siz olduğunuzu gösterin (Done)
+  Alfonso, Telegram’da Clio ile sohbeti açar, siz de orada “Start” düğmesine basarsınız. O andan itibaren Clio mesajlarınızı tanır.
+  Bundan sonra bu hesap size ait sayılır: @alice
+
+# the code of “This is me”
+  Bu kodu Discord üzerinde Clio ile olan özel sohbete yazın.
+  Geçerlilik süresi: <left until 600000>
+
+# after a press
+  operator_only: Bu, yalnızca studio bilgisayarıyla eşleştirilmiş bir cihazdan değiştirilebilir.
+  verify_refused: Kimliğiniz doğrulanamadı. Hiçbir şey değişmedi.
+  bad_request: İşlem yapılamadı ve hiçbir şey değişmedi. Alfonso’nun veya CortexKit’in güncellenmesi gerekiyor olabilir.
+  not_found: Bu artık orada değil.
+  agent_unknown: Bu Fonso studio bilgisayarında değil. Hiçbir şey değişmedi.
+  already_connected: Zaten bağlı veya şu anda bağlanıyor.
+  token_refused: Telegram bu tokeni kabul etmedi. Yeniden kopyalayıp yapıştırın.
+  token_missing: Token artık kasanızda değil. Yeniden yapıştırın.
+  vault_unavailable: Kimlik Bilgileri Kasası şu anda yanıt vermiyor. Birazdan yeniden deneyin.
+  service_unreachable: Telegram hizmetine şu anda ulaşılamıyor. Birazdan yeniden deneyin.
+  one_fonso_per_app: Slack’te her Fonsonun kendi botu vardır, bu yüzden bu bot başka bir Fonsoya verilemez.
+  slack_not_connected: Çalışma alanınız henüz bağlı değil. Önce onu bağlayın.
+  person_changed: Siz baktıktan sonra ad değişti. Yeniden bakın.
+  owner_is_for_all: Bu hesap Telegram üzerindeki tüm Fonsolarınız için size ait sayılıyor. Hesap sizin değilse “Hesap benim değil…” düğmesine basın.
+  store_damaged: Sohbet Botları studio bilgisayarında verilerini okuyamıyor veya kaydedemiyor. Hiçbir şey değişmedi.
+  a_new_code: İşlem yapılamadı. Şu anki durum bu.
+  no answer: Yanıt gelmedi. Şu anki durum bu.
+  the token stays: Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfasında.
+  nobody knows: Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfasında olabilir.
+  Bot kaldırıldı. Tokeni hâlâ “Oturumlar ve anahtarlar” sayfasında.
+  token_refused: Slack bu tokenleri kabul etmedi. Yeniden kopyalayıp yapıştırın.
+  token_missing: Tokenler artık kasanızda değil. Yeniden yapıştırın.
+  still switched off: Yanıt gelmedi. Şu anki durum bu.
+  taken away: Artık Clio ile yazışamaz. Sam hakkında kayıtlı olanlar en kısa sürede silinecek. / Fonsoların daha önce başlattığı işler devam eder.
+  not me: Artık Telegram üzerindeki Fonsolarınızla yazışamaz. Sam hakkında kayıtlı olanlar en kısa sürede silinecek. / Fonsoların daha önce başlattığı işler devam eder.
+  operator_only: Bu, yalnızca o bilgisayarla eşleştirilmiş bir cihazdan değiştirilebilir.
+  agent_unknown: Bu Fonso o bilgisayarda değil. Hiçbir şey değişmedi.
+  store_damaged: Sohbet Botları o bilgisayarda verilerini okuyamıyor veya kaydedemiyor. Hiçbir şey değişmedi.
+  token_refused: Telegram botun tokenini artık kabul etmiyor. Botu kaldırıp yeniden bağlayın.
+  token_missing: Botun tokeni artık kasanızda değil. Botu kaldırıp yeniden bağlayın.
+  Vazgeç
+  Kimliğini doğrula
+
+# a Fonso moves
+  Clio taşınırken Slack üzerindeki botu taşınmaz. Taşındıktan sonra botu oak bilgisayarında yeniden bağlayın.
+  Clio taşınırken Slack üzerindeki botu taşınmaz. Taşındıktan sonra botu diğer bilgisayarda yeniden bağlayın.
+  Clio taşınırken Slack ve Telegram üzerindeki botları taşınmaz. Taşındıktan sonra botları oak bilgisayarında yeniden bağlayın.
+  Clio taşınırken Slack ve Telegram üzerindeki botları taşınmaz. Taşındıktan sonra botları diğer bilgisayarda yeniden bağlayın.

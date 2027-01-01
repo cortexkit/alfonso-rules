@@ -10,9 +10,68 @@ agents_and_projects_too_old
     all: Actualiza primero «Fonsos y proyectos»
         help: Después, vuelve a seleccionar la nueva carpeta del proyecto.
 
+connect_first
+    all: Conecta primero el equipo con model.json
+        help: El equipo perdido compartía sus Fonsos con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con model.json y vuelve a iniciar la restauración.
+    without computer: Conecta primero el equipo con otro de tus equipos
+        help: El equipo perdido compartía sus Fonsos con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con uno de ellos y vuelve a iniciar la restauración.
+
 fonsos_not_taken_over
     all: Traspasar los Fonsos de la copia de seguridad
         help: La copia de seguridad no indica de qué equipo es, así que los Fonsos no se traspasaron automáticamente. Puedes hacerlo en «Equipos».
+
+fonsos_waiting_for_fleet
+    all: Espera a que se pueda conectar con tu equipo principal
+        help: Entonces los Fonsos del equipo perdido volverán por sí solos. Si el equipo principal está apagado, enciéndelo.
+
+more_reports_across_workspaces
+    all: 2 Fonsos más dependen de alguien que no se mueve con el proyecto.
+    count 0: Hay más Fonsos que dependen de alguien que no se mueve con el proyecto.
+    count 1: Un Fonso más depende de alguien que no se mueve con el proyecto.
+    count 5: 5 Fonsos más dependen de alguien que no se mueve con el proyecto.
+    count 1000000: 1000000 de Fonsos más dependen de alguien que no se mueve con el proyecto.
+
+move_part_not_on_target
+    all: El Fonso necesita «model.json», que no está disponible en model.json.
+        help: En model.json, comprueba en Alfonso que esa parte de CortexKit esté instalada y en marcha. Después vuelve a intentar trasladar el Fonso.
+
+name_taken_in_workspace
+    all: En el espacio de trabajo «model.json» ya hay un Fonso llamado model.json, en el proyecto «model.json».
+        help: En el proyecto que quieres mover hay un Fonso con el mismo nombre. Cambia el nombre de uno de los dos y vuelve a mover el proyecto.
+    without project: En el espacio de trabajo «model.json» ya hay un Fonso llamado model.json.
+        help: En el proyecto que quieres mover hay un Fonso con el mismo nombre. Cambia el nombre de uno de los dos y vuelve a mover el proyecto.
+
+other_group
+    all: Esta copia de seguridad no se puede restaurar en un equipo que ya forma parte de un grupo con otros equipos.
+        help: Restáurala en un equipo que no esté agrupado con ningún otro.
+
+projects_need_folder
+    all: Elige carpetas para los proyectos a.txt, b.txt y c.txt
+        help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en este equipo. Si aún no están ahí, primero recupéralos de donde los guardas.
+    on studio: Elige carpetas para los proyectos a.txt, b.txt y c.txt
+        help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en studio. Si aún no están ahí, primero recupéralos de donde los guardas.
+    on one without a name: Elige carpetas para los proyectos a.txt, b.txt y c.txt
+        help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en el equipo donde se restauró la copia. Si aún no están ahí, primero recupéralos de donde los guardas.
+    projects 1 of 1: Elige una carpeta para el proyecto a.txt
+        help: Su carpeta estaba en el equipo perdido. Elige dónde están los archivos del proyecto en este equipo. Si aún no están ahí, primero recupéralos de donde los guardas.
+    projects 2 of 2: Elige carpetas para los proyectos a.txt y b.txt
+        help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en este equipo. Si aún no están ahí, primero recupéralos de donde los guardas.
+    projects 2 of 3: Elige carpetas para los proyectos a.txt, b.txt y 1 más
+        help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en este equipo. Si aún no están ahí, primero recupéralos de donde los guardas.
+    projects 2 of 7: Elige carpetas para los proyectos a.txt, b.txt y 5 más
+        help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en este equipo. Si aún no están ahí, primero recupéralos de donde los guardas.
+    projects 2 of 1000002: Elige carpetas para los proyectos a.txt, b.txt y 1000000 más
+        help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en este equipo. Si aún no están ahí, primero recupéralos de donde los guardas.
+
+recovery_open
+    all: Aún no puedes elegir un nuevo equipo principal: tus equipos siguen reuniendo los permisos que se aplican a todos ellos. Equipos que aún no han terminado: model.json.
+        help: Espera a que esto termine y después elige el nuevo equipo principal.
+
+reports_across_workspaces
+    all: model.json depende de model.json, que se queda en el espacio de trabajo «model.json».
+        help: Los dos tienen que estar en el mismo espacio de trabajo. Haz que model.json dependa de otro Fonso y vuelve a mover el proyecto.
+    without workspace: model.json depende de model.json, que no se mueve con el proyecto.
+        help: Los dos tienen que estar en el mismo espacio de trabajo. Haz que model.json dependa de otro Fonso y vuelve a mover el proyecto.
 
 Phrases
 
@@ -45,3 +104,6 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: ¿Permitir que «model.json» lea en «model.json» correo que llega a «model.json» y que hasta ahora no podía leer?
+
+ask_move_project_to_workspace (sentence)
+    all: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»?

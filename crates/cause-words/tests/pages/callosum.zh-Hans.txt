@@ -986,6 +986,12 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop 之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
     all, on one without a name: 请求批准的电脑之前在另一个 CortexKit 账户中。要保留那台电脑上的聊天、项目、已保存的密钥和权限，并在那里用新账户继续吗？
 
+leave_account_keeps_keys (sentence)
+    last_approver yes, main yes: 要将“studio”从你的账户中移除吗？它的所有配对都会解除，共享的登录状态也会失效。已保存的密钥会留在该电脑上。它是你其他电脑的主电脑。此后，没有任何设备可以批准新设备。
+    last_approver yes, main no: 要将“studio”从你的账户中移除吗？它的所有配对都会解除，共享的登录状态也会失效。已保存的密钥会留在该电脑上。此后，没有任何设备可以批准新设备。
+    last_approver no, main yes: 要将“studio”从你的账户中移除吗？它的所有配对都会解除，共享的登录状态也会失效。已保存的密钥会留在该电脑上。它是你其他电脑的主电脑。
+    last_approver no, main no: 要将“studio”从你的账户中移除吗？它的所有配对都会解除，共享的登录状态也会失效。已保存的密钥会留在该电脑上。
+
 leave_account_on_this_computer (sentence)
     last_approver yes, main yes: 要将“studio”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。它是你其他电脑的主电脑。此后，没有任何设备可以批准新设备。
     last_approver yes, main no: 要将“studio”从你的账户中移除吗？它会失去共享的登录状态和密钥，所有配对也都会解除。此后，没有任何设备可以批准新设备。

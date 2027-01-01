@@ -359,6 +359,10 @@ network_metered
         short: Subidas en espera: los datos podrían tener coste
         help: Usa otra red o permite las subidas en redes que pueden cobrar según el consumo de datos.
 
+no_backup
+    here: Esta cuenta no tiene ninguna copia de seguridad en la nube.
+        help: Comprueba que has iniciado sesión en la cuenta cuya copia de seguridad quieres restaurar.
+
 not_enough_disk_space
     here, free, needed: No hay espacio suficiente en este equipo para hacer la copia de seguridad.
         short: No hay espacio suficiente para la copia de seguridad

@@ -2,6 +2,7 @@
 
 use crate::{
     offer::{Offer, offer},
+    phone::ComputerName,
     rules::{Reach, Seen, in_order},
 };
 
@@ -63,6 +64,30 @@ pub fn offers_all(seen: &[Seen<'_>]) -> bool {
         .filter(|tick| tick.plan_digest.is_some())
         .count();
     can_be_ticked >= 2
+}
+
+/// The button below the computers that opens the window with the updates.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Opens {
+    /// Several computers can be ticked.
+    All,
+    /// Only this one can.
+    One(ComputerName),
+}
+
+/// Which button stands there, for an app in which a single computer has no button in its own row. `None` if nothing can be ticked.
+#[must_use]
+pub fn opens(seen: &[Seen<'_>]) -> Option<Opens> {
+    if offers_all(seen) {
+        return Some(Opens::All);
+    }
+    let only = ticks(seen)
+        .into_iter()
+        .find(|tick| tick.plan_digest.is_some())?;
+    Some(Opens::One(ComputerName {
+        id: only.id,
+        name: only.name,
+    }))
 }
 
 pub(crate) fn digest(offer: &Offer) -> Option<&str> {

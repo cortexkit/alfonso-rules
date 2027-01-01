@@ -1,0 +1,426 @@
+# Bot links in English
+
+# the page
+  Bot links
+  GitHub: Writes as clio-orchard in 1 repository
+  Slack: Clio in the Orchard workspace | 1 person waits for your yes (!)
+  Telegram: @clio_orders_bot · only you can write to it
+  + Discord: Clio answers on a server when somebody mentions it | [Connect…]
+  Not linked yet
+  A bot has a name of its own. With a plugin, Clio works in your name.
+
+# nothing can be read
+  ? GitHub can’t be read right now.
+  ? Slack, Discord and Telegram can’t be read right now.
+
+# at the end of the row that leads here
+  1 person waits for your yes
+  Its Slack bot is switched off
+  2 bots are switched off
+
+# something can't be read
+  + Telegram: Clio answers when you write to its bot | [Connect…]
+  ? Slack can’t be read right now.
+  ? Something here needs a newer Alfonso.
+
+# no bots yet, and no vault
+  + Slack: Clio answers in your workspace when somebody mentions it | The Credential Vault doesn’t answer right now.
+  + Discord: Clio answers on a server when somebody mentions it | [Connect…]
+  + Telegram: Clio answers when you write to its bot | [Connect…]
+
+# a bot in a chat
+  Discord: Connected
+  Discord: On 1 server
+  Discord: On 3 servers
+  Slack: Clio in your workspace
+  Telegram: @clio_orders_bot · only you can write to it
+  Telegram: @clio_orders_bot · you and 1 person can write to it
+  Telegram: @clio_orders_bot · you and 2 people can write to it
+  Telegram: @clio_orders_bot · nobody can write to it yet | Show that it’s you (!)
+  Telegram: @clio_orders_bot · 1 person can write to it | Show that it’s you (!)
+  Telegram: @clio_orders_bot · 2 people can write to it | Show that it’s you (!)
+  Slack: Clio in the Orchard workspace | 2 people wait for your yes (!)
+  Slack: It’s being connected
+  Slack: The connection to Slack broke off. It’s being connected again.
+  Slack: Slack can’t be reached right now. The bot connects by itself as soon as it can.
+  Slack: The Credential Vault doesn’t answer right now. The bot connects by itself as soon as it does.
+  Slack: Another program uses the same token. Once that one ends, the bot connects by itself.
+  Discord: It isn’t on a server yet (!)
+  Slack: Slack still has to install it (!)
+  Discord: Discord doesn’t let it read messages yet. Switch on “Message Content Intent” on the page of the bot. (!)
+  Slack: Slack may have made the app already. Look for it in Slack and delete it there. Then remove this bot and connect it again. (!)
+  Slack: Slack doesn’t take its token any more. Remove the bot and connect it again. (!)
+  Slack: Its token isn’t in your vault any more. Remove the bot and connect it again. (!)
+  Slack: Its Fonso isn’t here any more. (!)
+  Slack: Its app in Slack was deleted. Remove the bot and connect it again. (!)
+  Slack: It isn’t running any more. If it doesn’t start again by itself, remove the bot and connect it again. (!)
+  Slack: Switched off since the restore (!)
+  Slack: Needs a newer Alfonso to show its state
+
+# a bot on GitHub
+  ItsComputer, computer “studio”
+  + GitHub: Clio can write there under its own name. | [Connect…]
+  GitHub: Its bot isn’t finished (!)
+  [Continue…]
+  GitHub: Its bot waits for your answer (!)
+    The request comes in a moment.
+  GitHub: Writes as clio-orchard in 2 repositories | Waits for your answer (!)
+  [Open on GitHub]
+  [Show the request]
+  GitHub: clio-orchard can’t write anywhere yet (!)
+    example-org/alpha: You didn’t allow it.
+    example-org/alpha: Another Fonso has it.
+    example-org/alpha: Nobody answered the request in time.
+    example-org/alpha: It can’t be allowed any more.
+    example-org/alpha: It can’t be allowed right now.
+  [Choose repositories…]
+  GitHub: Its bot is switched off
+  GitHub: Its bot moves along with Clio
+  ? GitHub can’t be read right now.
+  GitHub: Needs a newer Alfonso to show its state
+  Phone, computer “studio”
+  + GitHub: Clio can write there under its own name. | Set it up in Alfonso on studio.
+  GitHub: Its bot isn’t finished (!)
+    Go on in Alfonso on studio.
+  GitHub: Its bot waits for your answer (!)
+    The request comes in a moment.
+  GitHub: Writes as clio-orchard in 2 repositories | Waits for your answer (!)
+  [Open on GitHub]
+  [Show the request]
+  GitHub: clio-orchard can’t write anywhere yet (!)
+    Choose repositories in Alfonso on studio.
+    example-org/alpha: You didn’t allow it.
+    example-org/alpha: Another Fonso has it.
+    example-org/alpha: Nobody answered the request in time.
+    example-org/alpha: It can’t be allowed any more.
+    example-org/alpha: It can’t be allowed right now.
+  GitHub: Its bot is switched off
+  GitHub: Its bot moves along with Clio
+  ? GitHub can’t be read right now.
+  GitHub: Needs a newer Alfonso to show its state
+  Phone, computer “”
+  + GitHub: Clio can write there under its own name. | Set it up in Alfonso on its own computer.
+  GitHub: Its bot isn’t finished (!)
+    Go on in Alfonso on its own computer.
+  GitHub: Its bot waits for your answer (!)
+    The request comes in a moment.
+  GitHub: Writes as clio-orchard in 2 repositories | Waits for your answer (!)
+  [Open on GitHub]
+  [Show the request]
+  GitHub: clio-orchard can’t write anywhere yet (!)
+    Choose repositories in Alfonso on its own computer.
+    example-org/alpha: You didn’t allow it.
+    example-org/alpha: Another Fonso has it.
+    example-org/alpha: Nobody answered the request in time.
+    example-org/alpha: It can’t be allowed any more.
+    example-org/alpha: It can’t be allowed right now.
+  GitHub: Its bot is switched off
+  GitHub: Its bot moves along with Clio
+  ? GitHub can’t be read right now.
+  GitHub: Needs a newer Alfonso to show its state
+  + GitHub: Writes as you | [Connect…]
+  GitHub: Its bot is being set up (!)
+  GitHub: Writes as clio-orchard, but doesn’t hear about new comments yet | Waits for your answer (!)
+
+# behind Slack
+  Clio in the Orchard workspace
+  Connected
+  Who can write to Clio on Slack
+  [Open Slack]
+  1 person is ignored
+  - Ada, you | @ada | Clio takes what you write there as work from you. Your yes counts only in Alfonso.
+  [Not me…]
+      ? Is this Slack account not yours? / None of your Fonsos on Slack will recognize your messages as yours, until you show again that it’s you. What a Fonso has already started goes on. / Not me / Cancel
+  - @sam_o · Sam Ortiz | Wrote to Clio today and waits
+  [Ignore]
+  [Allow for Clio (check)]
+  [Allow for all my Fonsos on Slack]
+      ? Allow for all your Fonsos on Slack? / @sam_o · Sam Ortiz can then give work to every Fonso of yours that has a bot on Slack, also to ones that get a bot later. / Allow for all my Fonsos on Slack / Cancel
+  - Kim | Wrote to Clio yesterday and waits | Anybody can take this name.
+  [Ignore]
+  [Allow for Clio (check)]
+  [Allow for all my Fonsos on Slack]
+      ? Allow for all your Fonsos on Slack? / Kim can then give work to every Fonso of yours that has a bot on Slack, also to ones that get a bot later. / Allow for all my Fonsos on Slack / Cancel
+  - @ben · Ben | Wrote to Clio on <day of 1798444400000> and waits | From another company’s Slack
+  [Ignore]
+  [Allow for Clio (check)]
+  [Allow for all my Fonsos on Slack]
+      ? Allow for all your Fonsos on Slack? / @ben · Ben can then give work to every Fonso of yours that has a bot on Slack, also to ones that get a bot later. / Allow for all my Fonsos on Slack / Cancel
+  - Somebody on Slack | Wrote to Clio and waits
+  [Ignore]
+  - @kim_b · Somebody on Slack | Wrote to Clio and waits
+  [Ignore]
+  - @max · Max | Wrote to Clio and waits
+  [Ignore]
+  [Allow for Clio (check)]
+  [Allow for all my Fonsos on Slack]
+      ? Allow for all your Fonsos on Slack? / @max · Max can then give work to every Fonso of yours that has a bot on Slack, also to ones that get a bot later. / Allow for all my Fonsos on Slack / Cancel
+  - Somebody without a visible name | Allowed for all your Fonsos
+  [Remove…]
+      ? Stop somebody without a visible name from writing to Clio? / Somebody without a visible name can still write to your other Fonsos that have a bot on Slack now, but not to ones that get a bot later. / Remove / Cancel
+  - Lin Park | @lin | Allowed since <day of 1798444400000>
+  [Remove]
+  [Allow for all my Fonsos on Slack]
+      ? Allow for all your Fonsos on Slack? / Lin Park can then give work to every Fonso of yours that has a bot on Slack, also to ones that get a bot later. / Allow for all my Fonsos on Slack / Cancel
+  - Noa | Allowed
+  [Remove]
+  [Allow for all my Fonsos on Slack]
+      ? Allow for all your Fonsos on Slack? / Noa can then give work to every Fonso of yours that has a bot on Slack, also to ones that get a bot later. / Allow for all my Fonsos on Slack / Cancel
+  - Otis | Allowed for all your Fonsos since <day of 1798444400000>
+  [Remove…]
+      ? Stop Otis from writing to Clio? / Otis can still write to your other Fonsos that have a bot on Slack now, but not to ones that get a bot later. / Remove / Cancel
+  - Pia | Ignored
+  [Allow for Clio (check)]
+  [Allow for all my Fonsos on Slack]
+      ? Allow for all your Fonsos on Slack? / Pia can then give work to every Fonso of yours that has a bot on Slack, also to ones that get a bot later. / Allow for all my Fonsos on Slack / Cancel
+  Clio answers everybody else: “Only people that my owner allows can ask me.” What needs your approval is never answered on Slack, only in Alfonso.
+  [Remove this bot…]
+      ? Remove Clio’s bot on Slack? / It leaves Slack, and its token is deleted. People there can’t write to Clio any more. / Remove / Cancel
+
+# behind Telegram, only the owner can ask
+  @clio_orders_bot · only you can write to it
+  Connected
+  Who can write to Clio on Telegram
+  Only you can ask Clio right now, whoever is allowed here.
+  Something here needs a newer Alfonso.
+  [Open Telegram]
+  2 people are ignored
+  - You | Clio sees that they’re from you.
+  [Not me…]
+      ? Is this Telegram account not yours? / None of your Fonsos on Telegram will recognize your messages as yours, until you show again that it’s you. What a Fonso has already started goes on. / Not me / Cancel
+  - Max | Ignored
+  [Allow for Clio (check)]
+  [Allow for all my Fonsos on Telegram]
+      ? Allow for all your Fonsos on Telegram? / Max can then give work to every Fonso of yours that has a bot on Telegram, also to ones that get a bot later. / Allow for all my Fonsos on Telegram / Cancel
+  - Pia | Ignored
+  [Allow for Clio (check)]
+  [Allow for all my Fonsos on Telegram]
+      ? Allow for all your Fonsos on Telegram? / Pia can then give work to every Fonso of yours that has a bot on Telegram, also to ones that get a bot later. / Allow for all my Fonsos on Telegram / Cancel
+  Clio answers everybody else: “Only people that my owner allows can ask me.” What needs your approval is never answered on Telegram, only in Alfonso.
+  [Remove this bot…]
+      ? Remove Clio’s bot on Telegram? / Its token is deleted. People there can’t write to Clio any more. The bot itself stays at Telegram until you delete it there. / Remove / Cancel
+
+# behind Discord, which doesn't know the person
+  On 1 server
+  Connected
+  Who can write to Clio on Discord
+  Nobody can write to Clio there yet.
+  [This is me (check)]
+  Clio answers everybody else: “Only people that my owner allows can ask me.” What needs your approval is never answered on Discord, only in Alfonso.
+  [Remove this bot…]
+      ? Remove Clio’s bot on Discord? / Its token is deleted. People there can’t write to Clio any more. The bot itself stays at Discord until you delete it there. / Remove / Cancel
+
+# not_in_a_server
+  It isn’t on a server yet
+  [Choose a server]
+  [Stop setting up…]
+      ? Stop setting up Clio’s bot on Discord? / Its token is deleted. The bot itself stays at Discord until you delete it there. / Stop / Cancel
+
+# approval_in_slack
+  Slack still has to install it
+  [Go on in Slack]
+  [Stop setting up…]
+      ? Stop setting up Clio’s bot on Slack? / It leaves Slack, and its token is deleted. / Stop / Cancel
+
+# create_unknown
+  Slack may have made the app already. Look for it in Slack and delete it there. Then remove this bot and connect it again.
+  [Open Slack]
+  [Remove this bot…]
+      ? Remove Clio’s bot on Slack? / People there can’t write to Clio any more. If Slack has made the app already, it stays there until you delete it. / Remove / Cancel
+
+# switched_off
+  It came back from your backup and is switched off. Before you switch it on, make sure that the old computer doesn’t use it any more.
+  [Switch on (check)]
+  [Remove this bot…]
+      ? Remove Clio’s bot on Telegram? / The bot is removed only from this computer. If the old computer still uses it, the bot goes on answering from there. Its token stays under “Sign-ins & keys”. / Remove / Cancel
+
+# a bot that is switched off since a restore goes
+  [Remove this bot…]
+      ? Remove Clio’s bot on Slack? / The bot is removed only from this computer. If the old computer still uses it, the bot goes on answering from there. / Remove / Cancel
+  [Remove this bot…]
+      ? Remove Clio’s bot on Telegram? / The bot is removed only from this computer. If the old computer still uses it, the bot goes on answering from there. Its token stays under “Sign-ins & keys”. / Remove / Cancel
+  [Remove this bot…]
+      ? Remove Clio’s bot on Slack? / The bot is removed only from studio. If the old computer still uses it, the bot goes on answering from there. / Remove / Cancel
+  [Remove this bot…]
+      ? Remove Clio’s bot on Telegram? / The bot is removed only from studio. If the old computer still uses it, the bot goes on answering from there. Its token stays under “Sign-ins & keys”. / Remove / Cancel
+  [Remove this bot…]
+      ? Remove Clio’s bot on Slack? / The bot is removed only from the Fonso’s computer. If the old computer still uses it, the bot goes on answering from there. / Remove / Cancel
+  [Remove this bot…]
+      ? Remove Clio’s bot on Telegram? / The bot is removed only from the Fonso’s computer. If the old computer still uses it, the bot goes on answering from there. Its token stays under “Sign-ins & keys”. / Remove / Cancel
+
+# a bot gets another Fonso
+  Give it to another Fonso…
+      ? Give Clio’s bot on Telegram to Juniper? / People who are allowed only for Clio can’t write to Juniper until you allow them again. / Give it to Juniper / Cancel
+
+# connect Telegram
+  Connect Telegram
+  1. Make a bot in Telegram (Now)
+  Write “/newbot” to BotFather there and give it a name. It answers with a token.
+  [Open BotFather]
+  2. Paste the token (Now)
+  It’s kept in your vault. No Fonso can read it.
+  [Connect (check)]
+  3. Show that it’s you (Later)
+  Alfonso opens the chat with Clio in Telegram, and you press Start there. From then on Clio knows your messages.
+
+# connect Discord
+  Connect Discord
+  1. Make a bot at Discord (Now)
+  Press “New Application” and give it a name. Under “Bot”, switch on “Message Content Intent”, then press “Reset Token”.
+  [Open Discord]
+  2. Paste the token (Now)
+  It’s kept in your vault. No Fonso can read it.
+  [Connect (check)]
+  3. Choose a server (Later)
+  Clio answers there when somebody mentions it.
+  4. Show that it’s you (Later)
+  Write this code to Clio on Discord, in a direct message.
+
+# Discord, a server is missing
+  Connect Discord
+  1. Make a bot at Discord (Done)
+  Press “New Application” and give it a name. Under “Bot”, switch on “Message Content Intent”, then press “Reset Token”.
+  2. Paste the token (Done)
+  It’s kept in your vault. No Fonso can read it.
+  3. Choose a server (Now)
+  Clio answers there when somebody mentions it.
+  [Choose a server]
+  4. Show that it’s you (Later)
+  Write this code to Clio on Discord, in a direct message.
+  [Stop setting up…]
+      ? Stop setting up Clio’s bot on Discord? / Its token is deleted. The bot itself stays at Discord until you delete it there. / Stop / Cancel
+
+# connect Slack
+  Connect Slack
+  1. Make the app in Slack (Now)
+  Everything is filled in there. Press “Create”, then “Install to Workspace”.
+  This is easier on a computer.
+  [Open Slack]
+  2. Paste the three tokens (Now)
+  They’re kept in your vault. No Fonso can read them.
+  User token: Under “OAuth & Permissions”, as “User OAuth Token”. It begins with xoxp-.
+  Bot token: Under “OAuth & Permissions”, as “Bot User OAuth Token”. It begins with xoxb-.
+  App token: You make this one yourself: under “Basic Information”, go to “App-Level Tokens”, press “Generate Token and Scopes” and add “connections:write”. It begins with xapp-.
+  [Connect (check)]
+  3. Give Clio its own bot in the Orchard workspace (Later)
+  4. Show that it’s you (Later)
+  Write this code to Clio on Slack, in a direct message.
+
+# Slack took the tokens back
+  Connect Slack
+  Slack doesn’t take the tokens of your workspace any more. Paste new ones.
+  1. Make the app in Slack (Now)
+  Everything is filled in there. Press “Create”, then “Install to Workspace”.
+  This is easier on a computer.
+  [Open Slack]
+  2. Paste the three tokens (Now)
+  They’re kept in your vault. No Fonso can read them.
+  User token: Under “OAuth & Permissions”, as “User OAuth Token”. It begins with xoxp-.
+  Bot token: Under “OAuth & Permissions”, as “Bot User OAuth Token”. It begins with xoxb-.
+  App token: You make this one yourself: under “Basic Information”, go to “App-Level Tokens”, press “Generate Token and Scopes” and add “connections:write”. It begins with xapp-.
+  [Connect (check)]
+  3. Give Clio its own bot in the Orchard workspace (Later)
+  4. Show that it’s you (Later)
+  Write this code to Clio on Slack, in a direct message.
+
+# Slack without the vault
+  Connect Slack
+  The Credential Vault doesn’t answer right now.
+  1. Make the app in Slack (Later)
+  Everything is filled in there. Press “Create”, then “Install to Workspace”.
+  2. Paste the three tokens (Later)
+  They’re kept in your vault. No Fonso can read them.
+  3. Give Clio its own bot in the Orchard workspace (Later)
+  4. Show that it’s you (Later)
+  Write this code to Clio on Slack, in a direct message.
+
+# Slack has to install it
+  Connect Slack
+  1. Make the app in Slack (Done)
+  Everything is filled in there. Press “Create”, then “Install to Workspace”.
+  2. Paste the three tokens (Done)
+  They’re kept in your vault. No Fonso can read them.
+  3. Give Clio its own bot in the Orchard workspace (Now)
+  Slack still has to install it
+  [Go on in Slack]
+  4. Show that it’s you (Later)
+  Write this code to Clio on Slack, in a direct message.
+  [Stop setting up…]
+      ? Stop setting up Clio’s bot on Slack? / It leaves Slack, and its token is deleted. / Stop / Cancel
+
+# Telegram is switched off since a restore
+  Connect Telegram
+  It came back from your backup and is switched off. Before you switch it on, make sure that the old computer doesn’t use it any more.
+  1. Make a bot in Telegram (Done)
+  Write “/newbot” to BotFather there and give it a name. It answers with a token.
+  2. Paste the token (Done)
+  It’s kept in your vault. No Fonso can read it.
+  3. Show that it’s you (Done)
+  Alfonso opens the chat with Clio in Telegram, and you press Start there. From then on Clio knows your messages.
+  [Remove this bot…]
+      ? Remove Clio’s bot on Telegram? / The bot is removed only from studio. If the old computer still uses it, the bot goes on answering from there. Its token stays under “Sign-ins & keys”. / Remove / Cancel
+
+# a workspace without a name
+  Connect Slack
+  1. Make the app in Slack (Done)
+  Everything is filled in there. Press “Create”, then “Install to Workspace”.
+  2. Paste the three tokens (Done)
+  They’re kept in your vault. No Fonso can read them.
+  3. Give Clio its own bot in your workspace (Now)
+  [Connect (check)]
+  4. Show that it’s you (Later)
+  Write this code to Clio on Slack, in a direct message.
+
+# done
+  Connect Telegram
+  1. Make a bot in Telegram (Done)
+  Write “/newbot” to BotFather there and give it a name. It answers with a token.
+  2. Paste the token (Done)
+  It’s kept in your vault. No Fonso can read it.
+  3. Show that it’s you (Done)
+  Alfonso opens the chat with Clio in Telegram, and you press Start there. From then on Clio knows your messages.
+  From now on this is you: @alice
+
+# the code of “This is me”
+  Write this code to Clio on Discord, in a direct message.
+  It’s good for <left until 600000>.
+
+# after a press
+  operator_only: This can only be changed from a device that’s paired with studio.
+  verify_refused: You weren’t verified. Nothing changed.
+  bad_request: That didn’t work, and nothing changed. Alfonso or CortexKit may need an update.
+  not_found: It isn’t there any more.
+  agent_unknown: This Fonso isn’t on studio. Nothing changed.
+  already_connected: It’s connected already, or it’s being connected right now.
+  token_refused: Telegram didn’t take this token. Copy it again and paste it.
+  token_missing: The token isn’t in your vault any more. Paste it again.
+  vault_unavailable: The Credential Vault doesn’t answer right now. Try again in a moment.
+  service_unreachable: Telegram can’t be reached right now. Try again in a moment.
+  one_fonso_per_app: On Slack each Fonso has a bot of its own, so this one can’t be given away.
+  slack_not_connected: Your workspace isn’t connected yet. Do that first.
+  person_changed: The name changed since you looked. Look again.
+  owner_is_for_all: This is you, and that counts for all your Fonsos on Telegram. Press “Not me…” if it isn’t.
+  store_damaged: Chat Bots can’t read or save its data on studio. Nothing changed.
+  a_new_code: That didn’t work. This is how it stands now.
+  no answer: No answer came. This is how it stands now.
+  the token stays: The token that wasn’t taken is still in Sign-ins & keys.
+  nobody knows: The token that wasn’t taken may still be in Sign-ins & keys.
+  The bot is gone. Its token is still in Sign-ins & keys.
+  token_refused: Slack didn’t take these tokens. Copy them again and paste them.
+  token_missing: The tokens aren’t in your vault any more. Paste them again.
+  still switched off: No answer came. This is how it stands now.
+  taken away: Can’t write to Clio any more. What’s stored about Sam is deleted as soon as possible. / What a Fonso has already started goes on.
+  not me: Can’t write to your Fonsos on Telegram any more. What’s stored about Sam is deleted as soon as possible. / What a Fonso has already started goes on.
+  operator_only: This can only be changed from a device that’s paired with that computer.
+  agent_unknown: This Fonso isn’t on that computer. Nothing changed.
+  store_damaged: Chat Bots can’t read or save its data on that computer. Nothing changed.
+  token_refused: Telegram doesn’t take its token any more. Remove the bot and connect it again.
+  token_missing: Its token isn’t in your vault any more. Remove the bot and connect it again.
+  Cancel
+  Verify it’s you
+
+# a Fonso moves
+  Clio’s bot on Slack doesn’t move along. After the move, connect it again on oak.
+  Clio’s bot on Slack doesn’t move along. After the move, connect it again on the other computer.
+  Clio’s bots on Slack and Telegram don’t move along. After the move, connect them again on oak.
+  Clio’s bots on Slack and Telegram don’t move along. After the move, connect them again on the other computer.

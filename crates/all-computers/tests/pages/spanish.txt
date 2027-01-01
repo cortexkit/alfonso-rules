@@ -223,6 +223,12 @@ The window that updates several computers
   en un equipo sin nombre
   Actualizar todos los equipos…
   ¿Actualizar todos los equipos?
+  Actualizar Birch…
+  ¿Actualizar Birch?
+  Los Fonsos de Birch hacen una pausa de aproximadamente un minuto y luego continúan por sí solos.
+  Actualizar el equipo…
+  ¿Actualizar el equipo?
+  Los Fonsos del equipo hacen una pausa de aproximadamente un minuto y luego continúan por sí solos.
   Los Fonsos de cada equipo hacen una pausa de aproximadamente un minuto y luego continúan por sí solos.
   Los Fonsos de cada equipo hacen una pausa de aproximadamente un minuto y luego continúan por sí solos. Los equipos se actualizan uno tras otro.
   Los Fonsos de cada equipo hacen una pausa de aproximadamente un minuto y luego continúan por sí solos. Birch se actualiza al final porque Alfonso se reinicia durante esa actualización.
@@ -281,6 +287,8 @@ How far they are
   PlanChanged: Han cambiado las actualizaciones pendientes del equipo. Revísalas y confirma otra vez.
   TooLate: Tu confirmación ha caducado. Confirma otra vez.
   TooLate: Tu confirmación ha caducado. Confirma otra vez.
+  ClocksDiffer: La hora de este dispositivo y la de Oak server son demasiado distintas. Comprueba la hora en ambos y confirma otra vez.
+  ClocksDiffer: La hora de este dispositivo y la del equipo son demasiado distintas. Comprueba la hora en ambos y confirma otra vez.
   NotKept: Oak server ya no tiene tu confirmación. Confirma otra vez.
   NotKept: El equipo ya no tiene tu confirmación. Confirma otra vez.
   UpdateRunning: Allí hay otra actualización en curso.
@@ -340,6 +348,8 @@ Each sentence
   Not(NoRoom): Su disco no tiene espacio para la copia de seguridad previa a la actualización.
   Not(Unfinished): Antes, termina en el equipo la actualización anterior o la instalación con Setup.
   Not(NotChecked): Aún no ha terminado de buscar actualizaciones.
+  Not(ClocksDiffer): La hora del equipo difiere demasiado de la de este dispositivo. Comprueba la hora en ambos.
+  Not(StartThere): No se pudo iniciar la actualización desde aquí. Iníciala en ese equipo.
   Not(Other(None)): No se puede actualizar desde aquí en este momento.
   UpToDate: Al día
   Unknown: No se sabe si hay actualizaciones.

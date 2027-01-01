@@ -1,5 +1,7 @@
 //! What one computer's line says on the page with the updates.
 
+use sentences::Millis;
+
 use crate::{
     rules::{FromHere, Reach, Seen, number},
     snapshot::{ItsWord, Progress, Served, Snapshot},
@@ -50,6 +52,10 @@ pub enum Why {
     Unfinished,
     /// It doesn't know yet whether there are updates.
     NotChecked,
+    /// Its clock and this device's differ by so much that it would refuse what the person confirms. Nobody has to confirm anything to learn that.
+    ClocksDiffer,
+    /// It couldn't start an update for another device, or its CortexKit is too old for that. In front of it, somebody can.
+    StartThere,
     /// Something that this version doesn't know. What the computer says about it stands below the crate's own sentence.
     Other(Option<Served>),
 }
@@ -61,6 +67,7 @@ impl Why {
             Some("no_room") => Self::NoRoom,
             Some("unfinished") => Self::Unfinished,
             Some("not_checked_yet") => Self::NotChecked,
+            Some("not_detached" | "service_too_old") => Self::StartThere,
             _ => Self::Other(sentence.cloned()),
         }
     }
@@ -116,6 +123,9 @@ pub fn offer(seen: &Seen<'_>) -> Offer {
                 || (seen.updates_from_here == FromHere::Offered
                     && seen.counts_there == Some(true)
                     && snapshot.its_word == ItsWord::Possible);
+            if is_possible && !seen.here && differs(seen.clock_ahead_ms) {
+                return Offer::Not(Why::ClocksDiffer);
+            }
             let digest = snapshot
                 .report
                 .as_ref()
@@ -126,6 +136,12 @@ pub fn offer(seen: &Seen<'_>) -> Offer {
             }
         }
     }
+}
+
+/// Whether the computer would refuse a confirmation because of the two clocks. It does so from five minutes on. The difference also has the time in
+/// it that the answer was on its way, and a clock can go on drifting until the press, so a minute is left for that.
+fn differs(clock_ahead_ms: Option<Millis>) -> bool {
+    clock_ahead_ms.is_some_and(|ahead| ahead.unsigned_abs() > 4 * 60 * 1000)
 }
 
 /// The word with which a computer says that it's up to date.

@@ -260,6 +260,9 @@ network_metered = Bu bağlantı, kullanılan veri miktarına göre ücretlendiri
     .short = Veri kullanımı ücretli olabilir, yüklemeler bekliyor
     .help = Başka bir ağ kullanın veya veri miktarına göre ücretlendirilebilen ağlarda yüklemeye izin verin.
 
+no_backup = Bu hesabın bulutta yedeği yok.
+    .help = Yedeğini istediğiniz hesaba giriş yaptığınızdan emin olun.
+
 not_enough_disk_space = { $computer ->
         [here] Bu bilgisayarda yedek almak için yeterli boş alan yok.
         [unnamed] O bilgisayarda yedek almak için yeterli boş alan yok.

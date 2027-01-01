@@ -10,9 +10,68 @@ agents_and_projects_too_old
     all: Mettez d’abord à jour « Fonsos et projets »
         help: Ensuite, resélectionnez le nouveau dossier du projet.
 
+connect_first
+    all: Connectez d’abord l’ordinateur à model.json
+        help: L’ordinateur perdu partageait ses Fonsos avec d’autres de vos ordinateurs. Connectez l’ordinateur sur lequel vous voulez restaurer la sauvegarde à model.json, puis relancez la restauration.
+    without computer: Connectez d’abord l’ordinateur à un autre des vôtres
+        help: L’ordinateur perdu partageait ses Fonsos avec d’autres de vos ordinateurs. Connectez l’ordinateur sur lequel vous voulez restaurer la sauvegarde à l’un d’eux, puis relancez la restauration.
+
 fonsos_not_taken_over
     all: Reprendre les Fonsos de la sauvegarde
         help: La sauvegarde n’indique pas de quel ordinateur elle provient. Les Fonsos n’ont donc pas été repris automatiquement. Vous pouvez le faire sous « Ordinateurs ».
+
+fonsos_waiting_for_fleet
+    all: Attendez que votre ordinateur principal soit joignable
+        help: Les Fonsos de l’ordinateur perdu reviendront alors automatiquement. Si l’ordinateur principal est éteint, allumez-le.
+
+more_reports_across_workspaces
+    all: 2 autres Fonsos dépendent de quelqu’un qui reste dans son espace de travail.
+    count 0: D’autres Fonsos dépendent de quelqu’un qui reste dans son espace de travail.
+    count 1: Un autre Fonso dépend de quelqu’un qui reste dans son espace de travail.
+    count 5: 5 autres Fonsos dépendent de quelqu’un qui reste dans son espace de travail.
+    count 1000000: 1000000 d’autres Fonsos dépendent de quelqu’un qui reste dans son espace de travail.
+
+move_part_not_on_target
+    all: Le Fonso a besoin de « model.json », qui n’est pas disponible sur model.json.
+        help: Sur model.json, vérifiez dans Alfonso que cette partie de CortexKit est installée et qu’elle fonctionne. Réessayez ensuite de déplacer le Fonso.
+
+name_taken_in_workspace
+    all: L’espace de travail « model.json » a déjà un Fonso nommé model.json, dans le projet « model.json ».
+        help: Un Fonso du projet que vous voulez déplacer porte le même nom. Donnez un autre nom à l’un des deux, puis déplacez à nouveau le projet.
+    without project: L’espace de travail « model.json » a déjà un Fonso nommé model.json.
+        help: Un Fonso du projet que vous voulez déplacer porte le même nom. Donnez un autre nom à l’un des deux, puis déplacez à nouveau le projet.
+
+other_group
+    all: Cette sauvegarde ne peut pas être restaurée sur un ordinateur qui fait déjà partie d’un groupe avec d’autres ordinateurs.
+        help: Restaurez-la sur un ordinateur qui ne fait pas partie d’un tel groupe.
+
+projects_need_folder
+    all: Choisissez des dossiers pour les projets a.txt, b.txt et c.txt
+        help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur cet ordinateur. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+    on studio: Choisissez des dossiers pour les projets a.txt, b.txt et c.txt
+        help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur studio. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+    on one without a name: Choisissez des dossiers pour les projets a.txt, b.txt et c.txt
+        help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur l’ordinateur qui a reçu la sauvegarde. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+    projects 1 of 1: Choisissez un dossier pour le projet a.txt
+        help: Son dossier était sur l’ordinateur perdu. Choisissez où se trouvent les fichiers du projet sur cet ordinateur. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+    projects 2 of 2: Choisissez des dossiers pour les projets a.txt et b.txt
+        help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur cet ordinateur. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+    projects 2 of 3: Choisissez des dossiers pour les projets a.txt, b.txt et 1 autre
+        help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur cet ordinateur. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+    projects 2 of 7: Choisissez des dossiers pour les projets a.txt, b.txt et 5 autres
+        help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur cet ordinateur. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+    projects 2 of 1000002: Choisissez des dossiers pour les projets a.txt, b.txt et 1000000 d’autres
+        help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur cet ordinateur. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
+
+recovery_open
+    all: Vous ne pouvez pas encore choisir un nouvel ordinateur principal : vos ordinateurs regroupent encore les autorisations qui s’appliquent à chacun d’eux. Ordinateurs qui n’ont pas terminé : model.json.
+        help: Attendez que ce soit terminé, puis choisissez le nouvel ordinateur principal.
+
+reports_across_workspaces
+    all: model.json dépend de model.json, qui reste dans l’espace de travail « model.json ».
+        help: Les deux doivent être dans le même espace de travail. Faites dépendre model.json d’un autre Fonso, puis déplacez à nouveau le projet.
+    without workspace: model.json dépend de model.json, qui reste dans son espace de travail.
+        help: Les deux doivent être dans le même espace de travail. Faites dépendre model.json d’un autre Fonso, puis déplacez à nouveau le projet.
 
 Phrases
 
@@ -45,3 +104,6 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: Autoriser « model.json » à lire sur « model.json » des e-mails adressés à « model.json » auxquels il n’a pas accès actuellement ?
+
+ask_move_project_to_workspace (sentence)
+    all: Sur « model.json », déplacer le projet « model.json » dans l’espace de travail « model.json » ?

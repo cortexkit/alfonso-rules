@@ -316,6 +316,11 @@ network_metered = Automatic uploads are waiting because this connection may char
     .short = Uploads waiting: this connection may charge for data
     .help = Use another network or allow uploads on networks that may charge by data use.
 
+# Somebody restores on a new computer, before the 24 words are asked for. The account they’re signed in to has no backup; another account of
+# theirs may have one. Nothing was deleted.
+no_backup = This account has no cloud backup.
+    .help = Check that you’re signed in to the account whose backup you want.
+
 # The computer lacks room to make the backup. Free space is measured; required space is an estimate. Either size may be absent. Automatic
 # backups will try again.
 not_enough_disk_space = { $computer ->

@@ -1,0 +1,1040 @@
+{
+  "samples": [
+    {
+      "name": "empty",
+      "reply": {
+        "body": {
+          "bots": [],
+          "people": [],
+          "revision": 1,
+          "services": [
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "telegram"
+            },
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "discord"
+            },
+            {
+              "connect": "workspace",
+              "create_app_url": "https://api.slack.com/apps?new_app=1&manifest_json=%7B%22display_information%22%3A%7B%22name%22%3A%22CortexKit+Slack+Manager%22%7D%2C%22features%22%3A%7B%22bot_user%22%3A%7B%22display_name%22%3A%22CortexKit+Slack+Manager%22%7D%7D%2C%22oauth_config%22%3A%7B%22scopes%22%3A%7B%22bot%22%3A%5B%22app_configurations%3Aread%22%2C%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%2C%22user%22%3A%5B%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%7D%7D%2C%22settings%22%3A%7B%22event_subscriptions%22%3A%7B%22bot_events%22%3A%5B%22managed_app_deleted%22%5D%7D%2C%22socket_mode_enabled%22%3Atrue%7D%7D",
+              "owner_confirmed": false,
+              "owner_requests": false,
+              "service": "slack",
+              "workspace": {
+                "state": "not_connected"
+              }
+            }
+          ],
+          "who_can_ask": "allowed"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "kind": "chat_bots.list"
+      }
+    },
+    {
+      "name": "telegram_connect",
+      "reply": {
+        "body": {
+          "bot_id": "cb_000000000001"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:juniper",
+        "kind": "chat_bots.connect",
+        "service": "telegram"
+      }
+    },
+    {
+      "name": "discord_connect",
+      "reply": {
+        "body": {
+          "bot_id": "cb_000000000002"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:maple",
+        "kind": "chat_bots.connect",
+        "service": "discord"
+      }
+    },
+    {
+      "name": "link_me_telegram",
+      "reply": {
+        "body": {
+          "code": "CK-0101010101",
+          "expires_at_ms": 1600000,
+          "expires_in_ms": 600000,
+          "open_url": "https://t.me/juniper_bot?start=CK-0101010101"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "bot_id": "cb_000000000001",
+        "kind": "chat_people.link_me"
+      }
+    },
+    {
+      "name": "link_me_discord",
+      "reply": {
+        "body": {
+          "code": "CK-0101010101",
+          "expires_at_ms": 1600000,
+          "expires_in_ms": 600000
+        },
+        "frame": "response"
+      },
+      "request": {
+        "bot_id": "cb_000000000002",
+        "kind": "chat_people.link_me"
+      }
+    },
+    {
+      "name": "set_agent",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "agent_id": "agent_clio",
+        "bot_id": "cb_000000000001",
+        "kind": "chat_bots.set_agent"
+      }
+    },
+    {
+      "name": "allow",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "kind": "chat_people.allow",
+        "person_id": "cp_fixture_sam",
+        "shown": {
+          "handle": "sam",
+          "name": "Sam Ortiz"
+        }
+      }
+    },
+    {
+      "name": "allow_all",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "all": true,
+        "kind": "chat_people.allow",
+        "person_id": "cp_ada",
+        "shown": {
+          "handle": "ada",
+          "name": "Ada"
+        }
+      }
+    },
+    {
+      "name": "ignore",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "kind": "chat_people.ignore",
+        "person_id": "cp_ignored"
+      }
+    },
+    {
+      "name": "all_states_and_roles",
+      "reply": {
+        "body": {
+          "bots": [
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000003",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Content off",
+              "open_url": "https://discord.com/developers/applications/1009/bot",
+              "reason": "message_content_off",
+              "service": "discord",
+              "state": "needs_you"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000004",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Discord invite",
+              "open_url": "https://discord.com/oauth2/authorize?client_id=1008&scope=bot&permissions=101376",
+              "reason": "not_in_a_server",
+              "service": "discord",
+              "state": "needs_you",
+              "where": {
+                "servers": 0
+              }
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000002",
+              "credential": "apikey:maple",
+              "handle": "maple_bot",
+              "name": "Maple",
+              "service": "discord",
+              "state": "connected"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000005",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Elsewhere",
+              "reason": "connected_elsewhere",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000006",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Gone",
+              "reason": "fonso_gone",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000007",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Missing",
+              "reason": "token_missing",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000008",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Reconnecting",
+              "reason": "reconnecting",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000009",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Refused",
+              "reason": "token_refused",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000a",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Starting",
+              "reason": "starting",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000b",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Stopped",
+              "reason": "service_unreachable",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000c",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Unreachable",
+              "reason": "service_unreachable",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000d",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Vault",
+              "reason": "vault_unavailable",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_clio",
+              "bot_id": "cb_00000000000e",
+              "credential": "cortexkit:test-bot:1",
+              "name": "01ORG-discord-5003-5003",
+              "reason": "starting",
+              "service": "discord",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_clio",
+              "bot_id": "cb_000000000001",
+              "credential": "apikey:juniper",
+              "handle": "@juniper_bot",
+              "name": "Juniper",
+              "open_url": "https://t.me/juniper_bot",
+              "service": "telegram",
+              "state": "connected"
+            },
+            {
+              "agent_id": "agent_elm",
+              "bot_id": "cb_00000000000f",
+              "name": "Elm",
+              "reason": "app_deleted",
+              "service": "slack",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_oak",
+              "bot_id": "cb_000000000010",
+              "name": "Oak",
+              "reason": "create_unknown",
+              "service": "slack",
+              "state": "needs_you"
+            },
+            {
+              "agent_id": "agent_pine",
+              "bot_id": "cb_000000000011",
+              "name": "Pine",
+              "open_url": "https://slack.com/oauth/v2/authorize?client_id=fixture",
+              "reason": "approval_in_slack",
+              "service": "slack",
+              "state": "needs_you"
+            }
+          ],
+          "people": [
+            {
+              "handle": "owner",
+              "name": "Owner",
+              "person_id": "cp_owner",
+              "role": "owner",
+              "service": "telegram",
+              "since_ms": 1
+            },
+            {
+              "all": true,
+              "handle": "ada",
+              "name": "Ada",
+              "other_workspace": true,
+              "person_id": "cp_ada",
+              "role": "allowed",
+              "service": "slack",
+              "since_ms": 1
+            },
+            {
+              "fonsos": [
+                "agent_cedar"
+              ],
+              "handle": "sam",
+              "name": "Sam Ortiz",
+              "person_id": "cp_fixture_sam",
+              "role": "allowed",
+              "service": "discord",
+              "since_ms": 1
+            },
+            {
+              "fonsos": [
+                "agent_clio"
+              ],
+              "handle": "sam",
+              "name": "Sam Ortiz",
+              "person_id": "cp_fixture_sam",
+              "role": "waiting",
+              "service": "discord",
+              "since_ms": 1
+            },
+            {
+              "handle": "max",
+              "name": "Max",
+              "person_id": "cp_ignored",
+              "role": "ignored",
+              "service": "discord",
+              "since_ms": 1
+            }
+          ],
+          "revision": 2,
+          "services": [
+            {
+              "connect": "per_bot",
+              "owner_confirmed": true,
+              "owner_requests": true,
+              "service": "telegram"
+            },
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "discord"
+            },
+            {
+              "connect": "workspace",
+              "create_app_url": "https://api.slack.com/apps?new_app=1&manifest_json=%7B%22display_information%22%3A%7B%22name%22%3A%22CortexKit+Slack+Manager%22%7D%2C%22features%22%3A%7B%22bot_user%22%3A%7B%22display_name%22%3A%22CortexKit+Slack+Manager%22%7D%7D%2C%22oauth_config%22%3A%7B%22scopes%22%3A%7B%22bot%22%3A%5B%22app_configurations%3Aread%22%2C%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%2C%22user%22%3A%5B%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%7D%7D%2C%22settings%22%3A%7B%22event_subscriptions%22%3A%7B%22bot_events%22%3A%5B%22managed_app_deleted%22%5D%7D%2C%22socket_mode_enabled%22%3Atrue%7D%7D",
+              "owner_confirmed": false,
+              "owner_requests": false,
+              "service": "slack",
+              "workspace": {
+                "state": "not_connected"
+              }
+            }
+          ],
+          "who_can_ask": "allowed"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "kind": "chat_bots.list"
+      }
+    },
+    {
+      "name": "ignore_while_allowed",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "kind": "chat_people.ignore",
+        "person_id": "cp_fixture_sam"
+      }
+    },
+    {
+      "name": "allowed_and_ignored",
+      "reply": {
+        "body": {
+          "bots": [
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000003",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Content off",
+              "open_url": "https://discord.com/developers/applications/1009/bot",
+              "reason": "message_content_off",
+              "service": "discord",
+              "state": "needs_you"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000004",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Discord invite",
+              "open_url": "https://discord.com/oauth2/authorize?client_id=1008&scope=bot&permissions=101376",
+              "reason": "not_in_a_server",
+              "service": "discord",
+              "state": "needs_you",
+              "where": {
+                "servers": 0
+              }
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000002",
+              "credential": "apikey:maple",
+              "handle": "maple_bot",
+              "name": "Maple",
+              "service": "discord",
+              "state": "connected"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000005",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Elsewhere",
+              "reason": "connected_elsewhere",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000006",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Gone",
+              "reason": "fonso_gone",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000007",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Missing",
+              "reason": "token_missing",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000008",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Reconnecting",
+              "reason": "reconnecting",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000009",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Refused",
+              "reason": "token_refused",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000a",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Starting",
+              "reason": "starting",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000b",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Stopped",
+              "reason": "service_unreachable",
+              "service": "telegram",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000c",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Unreachable",
+              "reason": "service_unreachable",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_00000000000d",
+              "credential": "cortexkit:test-bot:1",
+              "name": "Vault",
+              "reason": "vault_unavailable",
+              "service": "telegram",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_clio",
+              "bot_id": "cb_00000000000e",
+              "credential": "cortexkit:test-bot:1",
+              "name": "01ORG-discord-5003-5003",
+              "reason": "starting",
+              "service": "discord",
+              "state": "connecting"
+            },
+            {
+              "agent_id": "agent_clio",
+              "bot_id": "cb_000000000001",
+              "credential": "apikey:juniper",
+              "handle": "@juniper_bot",
+              "name": "Juniper",
+              "open_url": "https://t.me/juniper_bot",
+              "service": "telegram",
+              "state": "connected"
+            },
+            {
+              "agent_id": "agent_elm",
+              "bot_id": "cb_00000000000f",
+              "name": "Elm",
+              "reason": "app_deleted",
+              "service": "slack",
+              "state": "stopped"
+            },
+            {
+              "agent_id": "agent_oak",
+              "bot_id": "cb_000000000010",
+              "name": "Oak",
+              "reason": "create_unknown",
+              "service": "slack",
+              "state": "needs_you"
+            },
+            {
+              "agent_id": "agent_pine",
+              "bot_id": "cb_000000000011",
+              "name": "Pine",
+              "open_url": "https://slack.com/oauth/v2/authorize?client_id=fixture",
+              "reason": "approval_in_slack",
+              "service": "slack",
+              "state": "needs_you"
+            }
+          ],
+          "people": [
+            {
+              "handle": "owner",
+              "name": "Owner",
+              "person_id": "cp_owner",
+              "role": "owner",
+              "service": "telegram",
+              "since_ms": 1
+            },
+            {
+              "all": true,
+              "handle": "ada",
+              "name": "Ada",
+              "other_workspace": true,
+              "person_id": "cp_ada",
+              "role": "allowed",
+              "service": "slack",
+              "since_ms": 1
+            },
+            {
+              "fonsos": [
+                "agent_cedar"
+              ],
+              "handle": "sam",
+              "name": "Sam Ortiz",
+              "person_id": "cp_fixture_sam",
+              "role": "allowed",
+              "service": "discord",
+              "since_ms": 1
+            },
+            {
+              "handle": "sam",
+              "name": "Sam Ortiz",
+              "person_id": "cp_fixture_sam",
+              "role": "ignored",
+              "service": "discord",
+              "since_ms": 1
+            },
+            {
+              "handle": "max",
+              "name": "Max",
+              "person_id": "cp_ignored",
+              "role": "ignored",
+              "service": "discord",
+              "since_ms": 1
+            }
+          ],
+          "revision": 3,
+          "services": [
+            {
+              "connect": "per_bot",
+              "owner_confirmed": true,
+              "owner_requests": true,
+              "service": "telegram"
+            },
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "discord"
+            },
+            {
+              "connect": "workspace",
+              "create_app_url": "https://api.slack.com/apps?new_app=1&manifest_json=%7B%22display_information%22%3A%7B%22name%22%3A%22CortexKit+Slack+Manager%22%7D%2C%22features%22%3A%7B%22bot_user%22%3A%7B%22display_name%22%3A%22CortexKit+Slack+Manager%22%7D%7D%2C%22oauth_config%22%3A%7B%22scopes%22%3A%7B%22bot%22%3A%5B%22app_configurations%3Aread%22%2C%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%2C%22user%22%3A%5B%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%7D%7D%2C%22settings%22%3A%7B%22event_subscriptions%22%3A%7B%22bot_events%22%3A%5B%22managed_app_deleted%22%5D%7D%2C%22socket_mode_enabled%22%3Atrue%7D%7D",
+              "owner_confirmed": false,
+              "owner_requests": false,
+              "service": "slack",
+              "workspace": {
+                "state": "not_connected"
+              }
+            }
+          ],
+          "who_can_ask": "allowed"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "kind": "chat_bots.list"
+      }
+    },
+    {
+      "name": "remove_person_for_agent",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "kind": "chat_people.remove",
+        "person_id": "cp_fixture_sam"
+      }
+    },
+    {
+      "name": "remove_person_everywhere",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "kind": "chat_people.remove",
+        "person_id": "cp_fixture_sam"
+      }
+    },
+    {
+      "name": "remove_telegram",
+      "reply": {
+        "body": {
+          "credential": "apikey:juniper"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "bot_id": "cb_000000000001",
+        "kind": "chat_bots.remove"
+      }
+    },
+    {
+      "name": "watch",
+      "request": {
+        "kind": "chat_bots.watch"
+      },
+      "stream": [
+        {
+          "body": {
+            "revision": 4
+          },
+          "frame": "stream_data"
+        },
+        {
+          "body": {
+            "revision": 5
+          },
+          "frame": "stream_data"
+        },
+        {
+          "frame": "stream_end"
+        }
+      ]
+    },
+    {
+      "name": "operator_only",
+      "reply": {
+        "body": {
+          "code": "operator_only",
+          "message": "Use Alfonso or a paired phone to manage chat bots and people."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:juniper",
+        "kind": "chat_bots.connect",
+        "service": "telegram"
+      }
+    },
+    {
+      "name": "verify_refused",
+      "reply": {
+        "body": {
+          "code": "verify_refused",
+          "message": "You did not confirm. Nothing changed."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:juniper",
+        "kind": "chat_bots.connect",
+        "service": "telegram"
+      }
+    },
+    {
+      "name": "bad_request",
+      "reply": {
+        "body": {
+          "code": "bad_request",
+          "message": "Check the request and try again."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "kind": "chat_bots.connect",
+        "service": "teams"
+      }
+    },
+    {
+      "name": "not_found",
+      "reply": {
+        "body": {
+          "code": "not_found",
+          "message": "That bot or person is no longer listed."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "bot_id": "cb_000000000012",
+        "kind": "chat_bots.remove"
+      }
+    },
+    {
+      "name": "token_refused",
+      "reply": {
+        "body": {
+          "code": "token_refused",
+          "message": "This token does not work. Connect again with a new token."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:juniper",
+        "kind": "chat_bots.connect",
+        "service": "telegram"
+      }
+    },
+    {
+      "name": "service_unreachable",
+      "reply": {
+        "body": {
+          "code": "service_unreachable",
+          "message": "The service could not be reached. Try again."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:maple",
+        "kind": "chat_bots.connect",
+        "service": "discord"
+      }
+    },
+    {
+      "name": "token_missing",
+      "reply": {
+        "body": {
+          "code": "token_missing",
+          "message": "Chat Bots could not find this token in the vault."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:juniper",
+        "kind": "chat_bots.connect",
+        "service": "telegram"
+      }
+    },
+    {
+      "name": "vault_unavailable",
+      "reply": {
+        "body": {
+          "code": "vault_unavailable",
+          "message": "Chat Bots could not reach the vault. Try again."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:juniper",
+        "kind": "chat_bots.connect",
+        "service": "telegram"
+      }
+    },
+    {
+      "name": "agent_unknown",
+      "reply": {
+        "body": {
+          "code": "agent_unknown",
+          "message": "This Fonso is not on this computer."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "credential": "apikey:juniper",
+        "kind": "chat_bots.connect",
+        "service": "telegram"
+      }
+    },
+    {
+      "name": "person_changed",
+      "reply": {
+        "body": {
+          "code": "person_changed",
+          "message": "This person's name or handle changed. Read the list again before allowing them."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "all": true,
+        "kind": "chat_people.allow",
+        "person_id": "cp_ada",
+        "shown": {
+          "handle": "ada",
+          "name": "Old Ada"
+        }
+      }
+    },
+    {
+      "name": "owner_is_for_all",
+      "reply": {
+        "body": {
+          "code": "owner_is_for_all",
+          "message": "The owner is confirmed for all Fonsos on this service. Remove them without selecting a Fonso."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "kind": "chat_people.remove",
+        "person_id": "cp_owner"
+      }
+    },
+    {
+      "name": "slack_not_connected",
+      "reply": {
+        "body": {
+          "code": "slack_not_connected",
+          "message": "Connect the Slack workspace first."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_cedar",
+        "kind": "chat_bots.connect",
+        "service": "slack"
+      }
+    },
+    {
+      "name": "store_damaged",
+      "reply": {
+        "body": {
+          "code": "store_damaged",
+          "message": "Chat Bots could not read or change its store."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "kind": "chat_bots.list"
+      }
+    },
+    {
+      "name": "connect_workspace",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "credential": "apikey:oak-manager",
+        "kind": "chat_bots.connect",
+        "service": "slack"
+      }
+    },
+    {
+      "name": "slack_connect",
+      "reply": {
+        "body": {
+          "bot_id": "cb_000000000013"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "agent_id": "agent_fixture",
+        "kind": "chat_bots.connect",
+        "service": "slack"
+      }
+    },
+    {
+      "name": "slack_pending",
+      "reply": {
+        "body": {
+          "bots": [
+            {
+              "agent_id": "agent_fixture",
+              "bot_id": "cb_000000000013",
+              "name": "Fonso",
+              "open_url": "https://slack.com/oauth/v2/authorize?client_id=fixture",
+              "reason": "approval_in_slack",
+              "service": "slack",
+              "state": "needs_you",
+              "where": {
+                "workspace": "Oak"
+              }
+            }
+          ],
+          "people": [],
+          "revision": 1,
+          "services": [
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "telegram"
+            },
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "discord"
+            },
+            {
+              "connect": "workspace",
+              "create_app_url": "https://api.slack.com/apps?new_app=1&manifest_json=%7B%22display_information%22%3A%7B%22name%22%3A%22CortexKit+Slack+Manager%22%7D%2C%22features%22%3A%7B%22bot_user%22%3A%7B%22display_name%22%3A%22CortexKit+Slack+Manager%22%7D%7D%2C%22oauth_config%22%3A%7B%22scopes%22%3A%7B%22bot%22%3A%5B%22app_configurations%3Aread%22%2C%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%2C%22user%22%3A%5B%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%7D%7D%2C%22settings%22%3A%7B%22event_subscriptions%22%3A%7B%22bot_events%22%3A%5B%22managed_app_deleted%22%5D%7D%2C%22socket_mode_enabled%22%3Atrue%7D%7D",
+              "owner_confirmed": false,
+              "owner_requests": false,
+              "service": "slack",
+              "workspace": {
+                "name": "Oak",
+                "state": "connected"
+              }
+            }
+          ],
+          "who_can_ask": "owner"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "kind": "chat_bots.list"
+      }
+    },
+    {
+      "name": "already_connected",
+      "reply": {
+        "body": {
+          "code": "already_connected",
+          "message": "This bot is already connected or being set up."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_fixture",
+        "kind": "chat_bots.connect",
+        "service": "slack"
+      }
+    },
+    {
+      "name": "one_fonso_per_app",
+      "reply": {
+        "body": {
+          "code": "one_fonso_per_app",
+          "message": "Each Slack app serves only one Fonso. Remove it and connect a new app instead."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "agent_id": "agent_clio",
+        "bot_id": "cb_000000000013",
+        "kind": "chat_bots.set_agent"
+      }
+    },
+    {
+      "name": "remove_slack",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "bot_id": "cb_000000000013",
+        "kind": "chat_bots.remove"
+      }
+    }
+  ]
+}

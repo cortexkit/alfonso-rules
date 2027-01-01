@@ -399,6 +399,8 @@ pub fn where_it_stands(seen: &[Seen<'_>], run: &Run, past: &[&str], now_ms: Mill
             let again: Vec<(&Seen<'_>, String)> = computers
                 .iter()
                 .filter(|(_, fact)| *fact == Fact::Is(RunState::NotStarted))
+                // Confirmed once more, it would refuse the start once more.
+                .filter(|(seen, _)| !refuses(seen, run))
                 // To ask for one that has nothing to confirm would end in the same place.
                 .filter_map(|(seen, _)| Some((*seen, digest(&offer(seen))?.to_owned())))
                 .collect();
@@ -551,6 +553,10 @@ fn fact(all: &[Seen<'_>], seen: &Seen<'_>, one: &Confirmed, me: &str, now_ms: Mi
         // Every update there ends the yes, so this one is newer than the last update, also if that had the same plan.
         keeps(snapshot.kept.as_ref(), one, me)
     };
+    // A full disk shows in its word below. Some reasons only show when it's tried, and then its answers stay the same after the refusal.
+    if has_yes && seen.start_refused {
+        return Fact::Is(RunState::NotStarted);
+    }
     if has_yes && seen.start_sent {
         return working(RunState::Starts);
     }
@@ -566,6 +572,13 @@ fn fact(all: &[Seen<'_>], seen: &Seen<'_>, one: &Confirmed, me: &str, now_ms: Mi
         Reach::Connected if has_yes => Fact::Ready,
         _ => Fact::Is(RunState::NotStarted),
     }
+}
+
+/// Whether it still keeps the yes and has refused to start with it.
+fn refuses(seen: &Seen<'_>, run: &Run) -> bool {
+    let confirmed = run.computers.iter().find(|one| one.id == seen.id);
+    let yes = seen.live().and_then(|snapshot| snapshot.kept.as_ref());
+    seen.start_refused && confirmed.is_some_and(|one| keeps(yes, one, &run.by))
 }
 
 fn keeps(yes: Option<&Yes>, one: &Confirmed, me: &str) -> bool {

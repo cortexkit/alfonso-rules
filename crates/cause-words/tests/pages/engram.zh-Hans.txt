@@ -359,6 +359,10 @@ network_metered
         short: 连接可能按数据量收费，上传正在等待
         help: 请切换网络，或允许在可能按数据量收费的网络上上传。
 
+no_backup
+    here: 此账户没有云端备份。
+        help: 请确认你登录的是备份时使用的账户。
+
 not_enough_disk_space
     here, free, needed: 这台电脑的剩余空间不足，无法创建备份。
         short: 空间不足，无法创建备份

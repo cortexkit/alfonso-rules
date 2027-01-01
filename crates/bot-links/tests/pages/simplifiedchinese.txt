@@ -1,0 +1,426 @@
+# Bot links in SimplifiedChinese
+
+# the page
+  机器人关联
+  GitHub: 以 clio-orchard 的身份在 1 个仓库中写内容
+  Slack: Clio 在“Orchard”工作区 | 1 人在等你同意 (!)
+  Telegram: @clio_orders_bot · 只有你可以给它发消息
+  + Discord: 在服务器上有人提及机器人时，Clio 会回复 | [连接…]
+  尚未连接
+  机器人有自己的名字。使用插件时，Clio 以你的名义工作。
+
+# nothing can be read
+  ? 现在无法读取 GitHub。
+  ? 现在无法读取 Slack、Discord 和 Telegram。
+
+# at the end of the row that leads here
+  1 人在等你同意
+  这个 Fonso 在 Slack 上的机器人已关闭
+  2 个机器人已关闭
+
+# something can't be read
+  + Telegram: 你给机器人发消息时，Clio 会回复 | [连接…]
+  ? 现在无法读取 Slack。
+  ? 这里有些内容需要较新版本的 Alfonso 才能显示。
+
+# no bots yet, and no vault
+  + Slack: 在你的工作区有人提及机器人时，Clio 会回复 | “凭据保险库”现在没有回应。
+  + Discord: 在服务器上有人提及机器人时，Clio 会回复 | [连接…]
+  + Telegram: 你给机器人发消息时，Clio 会回复 | [连接…]
+
+# a bot in a chat
+  Discord: 已连接
+  Discord: 在 1 个服务器上
+  Discord: 在 3 个服务器上
+  Slack: Clio 在你的工作区
+  Telegram: @clio_orders_bot · 只有你可以给它发消息
+  Telegram: @clio_orders_bot · 你和另外 1 人可以给它发消息
+  Telegram: @clio_orders_bot · 你和另外 2 人可以给它发消息
+  Telegram: @clio_orders_bot · 还没有人可以给它发消息 | 确认你的账户 (!)
+  Telegram: @clio_orders_bot · 1 人可以给它发消息 | 确认你的账户 (!)
+  Telegram: @clio_orders_bot · 2 人可以给它发消息 | 确认你的账户 (!)
+  Slack: Clio 在“Orchard”工作区 | 2 人在等你同意 (!)
+  Slack: 正在连接
+  Slack: 与 Slack 的连接断开了，正在重新连接。
+  Slack: 现在无法连接到 Slack。一旦可以连接，机器人会自行连接。
+  Slack: “凭据保险库”现在没有回应。一旦它有回应，机器人会自行连接。
+  Slack: 另一个程序正在使用同一个令牌。那个程序结束后，机器人会自行连接。
+  Discord: 它还不在任何服务器上 (!)
+  Slack: 还需要在 Slack 中安装机器人 (!)
+  Discord: Discord 还不让它读取消息。请在机器人的页面上打开“Message Content Intent”。 (!)
+  Slack: Slack 可能已经创建了这个应用。请在 Slack 中找到它并在那里删除，然后移除这个机器人，再重新连接。 (!)
+  Slack: Slack 不再接受它的令牌。请移除这个机器人，再重新连接。 (!)
+  Slack: 它的令牌已不在你的保险库中。请移除这个机器人，再重新连接。 (!)
+  Slack: 它的 Fonso 已不在这里。 (!)
+  Slack: 机器人的应用已在 Slack 中被删除。请移除这个机器人，再重新连接。 (!)
+  Slack: 这个机器人已停止运行。如果它没有自行恢复运行，请移除这个机器人，再重新连接。 (!)
+  Slack: 从备份恢复后一直关闭 (!)
+  Slack: 需要较新版本的 Alfonso 才能显示机器人的状态
+
+# a bot on GitHub
+  ItsComputer, computer “studio”
+  + GitHub: Clio 可以在那里用自己的名字写内容。 | [连接…]
+  GitHub: 机器人还未设置完成 (!)
+  [继续…]
+  GitHub: 机器人在等你答复 (!)
+    请求马上就到。
+  GitHub: 以 clio-orchard 的身份在 2 个仓库中写内容 | 在等你答复 (!)
+  [在 GitHub 上打开]
+  [显示请求]
+  GitHub: clio-orchard 还不能在任何地方写内容 (!)
+    example-org/alpha：你没有允许。
+    example-org/alpha：已归另一个 Fonso 使用。
+    example-org/alpha：没有人及时答复请求。
+    example-org/alpha：无法再允许。
+    example-org/alpha：现在无法允许。
+  [选择仓库…]
+  GitHub: 机器人已关闭
+  GitHub: 机器人正随 Clio 一起迁移
+  ? 现在无法读取 GitHub。
+  GitHub: 需要较新版本的 Alfonso 才能显示机器人的状态
+  Phone, computer “studio”
+  + GitHub: Clio 可以在那里用自己的名字写内容。 | 请在 studio 上，用 Alfonso 设置。
+  GitHub: 机器人还未设置完成 (!)
+    请在 studio 上，用 Alfonso 继续。
+  GitHub: 机器人在等你答复 (!)
+    请求马上就到。
+  GitHub: 以 clio-orchard 的身份在 2 个仓库中写内容 | 在等你答复 (!)
+  [在 GitHub 上打开]
+  [显示请求]
+  GitHub: clio-orchard 还不能在任何地方写内容 (!)
+    请在 studio 上，用 Alfonso 选择仓库。
+    example-org/alpha：你没有允许。
+    example-org/alpha：已归另一个 Fonso 使用。
+    example-org/alpha：没有人及时答复请求。
+    example-org/alpha：无法再允许。
+    example-org/alpha：现在无法允许。
+  GitHub: 机器人已关闭
+  GitHub: 机器人正随 Clio 一起迁移
+  ? 现在无法读取 GitHub。
+  GitHub: 需要较新版本的 Alfonso 才能显示机器人的状态
+  Phone, computer “”
+  + GitHub: Clio 可以在那里用自己的名字写内容。 | 请在这个 Fonso 所在的电脑上，用 Alfonso 设置。
+  GitHub: 机器人还未设置完成 (!)
+    请在这个 Fonso 所在的电脑上，用 Alfonso 继续。
+  GitHub: 机器人在等你答复 (!)
+    请求马上就到。
+  GitHub: 以 clio-orchard 的身份在 2 个仓库中写内容 | 在等你答复 (!)
+  [在 GitHub 上打开]
+  [显示请求]
+  GitHub: clio-orchard 还不能在任何地方写内容 (!)
+    请在这个 Fonso 所在的电脑上，用 Alfonso 选择仓库。
+    example-org/alpha：你没有允许。
+    example-org/alpha：已归另一个 Fonso 使用。
+    example-org/alpha：没有人及时答复请求。
+    example-org/alpha：无法再允许。
+    example-org/alpha：现在无法允许。
+  GitHub: 机器人已关闭
+  GitHub: 机器人正随 Clio 一起迁移
+  ? 现在无法读取 GitHub。
+  GitHub: 需要较新版本的 Alfonso 才能显示机器人的状态
+  + GitHub: 以你的身份写内容 | [连接…]
+  GitHub: 正在设置机器人 (!)
+  GitHub: 以 clio-orchard 的身份写内容，但还收不到新评论的通知 | 在等你答复 (!)
+
+# behind Slack
+  Clio 在“Orchard”工作区
+  已连接
+  谁可以在 Slack 上给 Clio 发消息
+  [打开 Slack]
+  已忽略 1 人
+  - Ada（你） | @ada | Clio 会把你在那里写的内容当作你安排的工作。你只能在 Alfonso 中批准请求。
+  [不是我的账户…]
+      ? 这个 Slack 账户不是你的吗？ / 在你重新确认自己的账户前，你在 Slack 上的 Fonso 都不会再把消息认作是你发的。已经开始的 Fonso 任务会继续进行。 / 不是我的账户 / 取消
+  - @sam_o · Sam Ortiz | 今天给 Clio 发了消息，正等你同意
+  [忽略]
+  [允许给 Clio 发消息 (check)]
+  [允许给我在 Slack 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Slack 上的所有 Fonso 发消息？ / @sam_o · Sam Ortiz 将能给你在 Slack 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Slack 上的所有 Fonso 发消息 / 取消
+  - Kim | 昨天给 Clio 发了消息，正等你同意 | 任何人都可以用这个名字。
+  [忽略]
+  [允许给 Clio 发消息 (check)]
+  [允许给我在 Slack 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Slack 上的所有 Fonso 发消息？ / Kim 将能给你在 Slack 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Slack 上的所有 Fonso 发消息 / 取消
+  - @ben · Ben | 在 <day of 1798444400000> 给 Clio 发了消息，正等你同意 | 来自另一家公司的 Slack 工作区
+  [忽略]
+  [允许给 Clio 发消息 (check)]
+  [允许给我在 Slack 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Slack 上的所有 Fonso 发消息？ / @ben · Ben 将能给你在 Slack 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Slack 上的所有 Fonso 发消息 / 取消
+  - Slack 上的一位用户 | 给 Clio 发了消息，正等你同意
+  [忽略]
+  - @kim_b · Slack 上的一位用户 | 给 Clio 发了消息，正等你同意
+  [忽略]
+  - @max · Max | 给 Clio 发了消息，正等你同意
+  [忽略]
+  [允许给 Clio 发消息 (check)]
+  [允许给我在 Slack 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Slack 上的所有 Fonso 发消息？ / @max · Max 将能给你在 Slack 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Slack 上的所有 Fonso 发消息 / 取消
+  - 名字无法显示的人 | 可给你的所有 Fonso 发消息
+  [移除…]
+      ? 不再允许名字无法显示的人给 Clio 发消息？ / 名字无法显示的人仍可给你已在 Slack 上有机器人的其他 Fonso 发消息，但不能给以后才在该服务上有机器人的 Fonso 发消息。 / 移除 / 取消
+  - Lin Park | @lin | 自 <day of 1798444400000> 起可发消息
+  [移除]
+  [允许给我在 Slack 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Slack 上的所有 Fonso 发消息？ / Lin Park 将能给你在 Slack 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Slack 上的所有 Fonso 发消息 / 取消
+  - Noa | 可发消息
+  [移除]
+  [允许给我在 Slack 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Slack 上的所有 Fonso 发消息？ / Noa 将能给你在 Slack 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Slack 上的所有 Fonso 发消息 / 取消
+  - Otis | 自 <day of 1798444400000> 起可给你的所有 Fonso 发消息
+  [移除…]
+      ? 不再允许 Otis 给 Clio 发消息？ / Otis 仍可给你已在 Slack 上有机器人的其他 Fonso 发消息，但不能给以后才在该服务上有机器人的 Fonso 发消息。 / 移除 / 取消
+  - Pia | 已忽略
+  [允许给 Clio 发消息 (check)]
+  [允许给我在 Slack 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Slack 上的所有 Fonso 发消息？ / Pia 将能给你在 Slack 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Slack 上的所有 Fonso 发消息 / 取消
+  Clio 会用英语告诉其他所有人，只有你允许的人才能向它提出请求。需要你批准的请求只能在 Alfonso 中答复，不能在 Slack 上答复。
+  [移除这个机器人…]
+      ? 移除 Clio 在 Slack 上的机器人？ / 机器人会从 Slack 中移除，令牌也会被删除。那里的人将无法再给 Clio 发消息。 / 移除 / 取消
+
+# behind Telegram, only the owner can ask
+  @clio_orders_bot · 只有你可以给它发消息
+  已连接
+  谁可以在 Telegram 上给 Clio 发消息
+  不论这里给谁开了权限，目前只有你能向 Clio 提出请求。
+  这里有些内容需要较新版本的 Alfonso 才能显示。
+  [打开 Telegram]
+  已忽略 2 人
+  - 你 | Clio 看得出那些消息是你发的。
+  [不是我的账户…]
+      ? 这个 Telegram 账户不是你的吗？ / 在你重新确认自己的账户前，你在 Telegram 上的 Fonso 都不会再把消息认作是你发的。已经开始的 Fonso 任务会继续进行。 / 不是我的账户 / 取消
+  - Max | 已忽略
+  [允许给 Clio 发消息 (check)]
+  [允许给我在 Telegram 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Telegram 上的所有 Fonso 发消息？ / Max 将能给你在 Telegram 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Telegram 上的所有 Fonso 发消息 / 取消
+  - Pia | 已忽略
+  [允许给 Clio 发消息 (check)]
+  [允许给我在 Telegram 上的所有 Fonso 发消息]
+      ? 允许此人给你在 Telegram 上的所有 Fonso 发消息？ / Pia 将能给你在 Telegram 上有机器人的所有 Fonso 安排工作，也包括以后才在该服务上有机器人的 Fonso。 / 允许给我在 Telegram 上的所有 Fonso 发消息 / 取消
+  Clio 会用英语告诉其他所有人，只有你允许的人才能向它提出请求。需要你批准的请求只能在 Alfonso 中答复，不能在 Telegram 上答复。
+  [移除这个机器人…]
+      ? 移除 Clio 在 Telegram 上的机器人？ / 机器人的令牌会被删除。那里的人将无法再给 Clio 发消息。机器人本身会保留在 Telegram 上，直到你在该服务中将它删除。 / 移除 / 取消
+
+# behind Discord, which doesn't know the person
+  在 1 个服务器上
+  已连接
+  谁可以在 Discord 上给 Clio 发消息
+  还没有人可以在那里给 Clio 发消息。
+  [是我的账户 (check)]
+  Clio 会用英语告诉其他所有人，只有你允许的人才能向它提出请求。需要你批准的请求只能在 Alfonso 中答复，不能在 Discord 上答复。
+  [移除这个机器人…]
+      ? 移除 Clio 在 Discord 上的机器人？ / 机器人的令牌会被删除。那里的人将无法再给 Clio 发消息。机器人本身会保留在 Discord 上，直到你在该服务中将它删除。 / 移除 / 取消
+
+# not_in_a_server
+  它还不在任何服务器上
+  [选择服务器]
+  [停止设置…]
+      ? 停止设置 Clio 在 Discord 上的机器人？ / 机器人的令牌会被删除。机器人本身会保留在 Discord 上，直到你在该服务中将它删除。 / 停止设置 / 取消
+
+# approval_in_slack
+  还需要在 Slack 中安装机器人
+  [在 Slack 中继续]
+  [停止设置…]
+      ? 停止设置 Clio 在 Slack 上的机器人？ / 机器人会从 Slack 中移除，令牌也会被删除。 / 停止设置 / 取消
+
+# create_unknown
+  Slack 可能已经创建了这个应用。请在 Slack 中找到它并在那里删除，然后移除这个机器人，再重新连接。
+  [打开 Slack]
+  [移除这个机器人…]
+      ? 移除 Clio 在 Slack 上的机器人？ / 那里的人将无法再给 Clio 发消息。如果 Slack 已经创建了应用，它会留在那里，直到你删除它。 / 移除 / 取消
+
+# switched_off
+  这个机器人是从你的备份中恢复的，目前已关闭。开启它之前，请确保旧电脑不再使用这个机器人。
+  [开启 (check)]
+  [移除这个机器人…]
+      ? 移除 Clio 在 Telegram 上的机器人？ / 这个机器人只会从这台电脑上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。机器人的令牌会保留在“登录与密钥”中。 / 移除 / 取消
+
+# a bot that is switched off since a restore goes
+  [移除这个机器人…]
+      ? 移除 Clio 在 Slack 上的机器人？ / 这个机器人只会从这台电脑上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。 / 移除 / 取消
+  [移除这个机器人…]
+      ? 移除 Clio 在 Telegram 上的机器人？ / 这个机器人只会从这台电脑上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。机器人的令牌会保留在“登录与密钥”中。 / 移除 / 取消
+  [移除这个机器人…]
+      ? 移除 Clio 在 Slack 上的机器人？ / 这个机器人只会从 studio 上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。 / 移除 / 取消
+  [移除这个机器人…]
+      ? 移除 Clio 在 Telegram 上的机器人？ / 这个机器人只会从 studio 上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。机器人的令牌会保留在“登录与密钥”中。 / 移除 / 取消
+  [移除这个机器人…]
+      ? 移除 Clio 在 Slack 上的机器人？ / 这个机器人只会从这个 Fonso 所在的电脑上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。 / 移除 / 取消
+  [移除这个机器人…]
+      ? 移除 Clio 在 Telegram 上的机器人？ / 这个机器人只会从这个 Fonso 所在的电脑上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。机器人的令牌会保留在“登录与密钥”中。 / 移除 / 取消
+
+# a bot gets another Fonso
+  交给另一个 Fonso…
+      ? 把 Clio 在 Telegram 上的机器人交给 Juniper？ / 原本只获准给 Clio 发消息的人，需要你重新授权才能给 Juniper 发消息。 / 交给 Juniper / 取消
+
+# connect Telegram
+  连接 Telegram
+  1. 在 Telegram 中创建机器人 (Now)
+  在那里给 BotFather 发送“/newbot”，并给机器人起个名字。它会回复一个令牌。
+  [打开 BotFather]
+  2. 粘贴令牌 (Now)
+  它保存在你的保险库中，任何 Fonso 都无法读取。
+  [连接 (check)]
+  3. 确认你的账户 (Later)
+  Alfonso 会在 Telegram 中打开与 Clio 的聊天。点按“Start”后，Clio 就会知道哪些消息是你发的。
+
+# connect Discord
+  连接 Discord
+  1. 在 Discord 上创建机器人 (Now)
+  点按“New Application”，并起个名字。在“Bot”中打开“Message Content Intent”，然后点按“Reset Token”。
+  [打开 Discord]
+  2. 粘贴令牌 (Now)
+  它保存在你的保险库中，任何 Fonso 都无法读取。
+  [连接 (check)]
+  3. 选择服务器 (Later)
+  有人在该服务器上提及机器人时，Clio 会回复。
+  4. 确认你的账户 (Later)
+  请在 Discord 上用私信把这个代码发给 Clio。
+
+# Discord, a server is missing
+  连接 Discord
+  1. 在 Discord 上创建机器人 (Done)
+  点按“New Application”，并起个名字。在“Bot”中打开“Message Content Intent”，然后点按“Reset Token”。
+  2. 粘贴令牌 (Done)
+  它保存在你的保险库中，任何 Fonso 都无法读取。
+  3. 选择服务器 (Now)
+  有人在该服务器上提及机器人时，Clio 会回复。
+  [选择服务器]
+  4. 确认你的账户 (Later)
+  请在 Discord 上用私信把这个代码发给 Clio。
+  [停止设置…]
+      ? 停止设置 Clio 在 Discord 上的机器人？ / 机器人的令牌会被删除。机器人本身会保留在 Discord 上，直到你在该服务中将它删除。 / 停止设置 / 取消
+
+# connect Slack
+  连接 Slack
+  1. 在 Slack 中创建应用 (Now)
+  那里的内容都已填好。点按“Create”，然后点按“Install to Workspace”。
+  在电脑上操作会更方便。
+  [打开 Slack]
+  2. 粘贴三个令牌 (Now)
+  它们保存在你的保险库中，任何 Fonso 都无法读取。
+  用户令牌: 在“OAuth & Permissions”中，名为“User OAuth Token”。以 xoxp- 开头。
+  机器人令牌: 在“OAuth & Permissions”中，名为“Bot User OAuth Token”。以 xoxb- 开头。
+  应用令牌: 这个令牌要你自己创建：在“Basic Information”中找到“App-Level Tokens”，点按“Generate Token and Scopes”，并添加“connections:write”。以 xapp- 开头。
+  [连接 (check)]
+  3. 在“Orchard”工作区给 Clio 配置专用机器人 (Later)
+  4. 确认你的账户 (Later)
+  请在 Slack 上用私信把这个代码发给 Clio。
+
+# Slack took the tokens back
+  连接 Slack
+  Slack 不再接受你的工作区的令牌。请粘贴新的令牌。
+  1. 在 Slack 中创建应用 (Now)
+  那里的内容都已填好。点按“Create”，然后点按“Install to Workspace”。
+  在电脑上操作会更方便。
+  [打开 Slack]
+  2. 粘贴三个令牌 (Now)
+  它们保存在你的保险库中，任何 Fonso 都无法读取。
+  用户令牌: 在“OAuth & Permissions”中，名为“User OAuth Token”。以 xoxp- 开头。
+  机器人令牌: 在“OAuth & Permissions”中，名为“Bot User OAuth Token”。以 xoxb- 开头。
+  应用令牌: 这个令牌要你自己创建：在“Basic Information”中找到“App-Level Tokens”，点按“Generate Token and Scopes”，并添加“connections:write”。以 xapp- 开头。
+  [连接 (check)]
+  3. 在“Orchard”工作区给 Clio 配置专用机器人 (Later)
+  4. 确认你的账户 (Later)
+  请在 Slack 上用私信把这个代码发给 Clio。
+
+# Slack without the vault
+  连接 Slack
+  “凭据保险库”现在没有回应。
+  1. 在 Slack 中创建应用 (Later)
+  那里的内容都已填好。点按“Create”，然后点按“Install to Workspace”。
+  2. 粘贴三个令牌 (Later)
+  它们保存在你的保险库中，任何 Fonso 都无法读取。
+  3. 在“Orchard”工作区给 Clio 配置专用机器人 (Later)
+  4. 确认你的账户 (Later)
+  请在 Slack 上用私信把这个代码发给 Clio。
+
+# Slack has to install it
+  连接 Slack
+  1. 在 Slack 中创建应用 (Done)
+  那里的内容都已填好。点按“Create”，然后点按“Install to Workspace”。
+  2. 粘贴三个令牌 (Done)
+  它们保存在你的保险库中，任何 Fonso 都无法读取。
+  3. 在“Orchard”工作区给 Clio 配置专用机器人 (Now)
+  还需要在 Slack 中安装机器人
+  [在 Slack 中继续]
+  4. 确认你的账户 (Later)
+  请在 Slack 上用私信把这个代码发给 Clio。
+  [停止设置…]
+      ? 停止设置 Clio 在 Slack 上的机器人？ / 机器人会从 Slack 中移除，令牌也会被删除。 / 停止设置 / 取消
+
+# Telegram is switched off since a restore
+  连接 Telegram
+  这个机器人是从你的备份中恢复的，目前已关闭。开启它之前，请确保旧电脑不再使用这个机器人。
+  1. 在 Telegram 中创建机器人 (Done)
+  在那里给 BotFather 发送“/newbot”，并给机器人起个名字。它会回复一个令牌。
+  2. 粘贴令牌 (Done)
+  它保存在你的保险库中，任何 Fonso 都无法读取。
+  3. 确认你的账户 (Done)
+  Alfonso 会在 Telegram 中打开与 Clio 的聊天。点按“Start”后，Clio 就会知道哪些消息是你发的。
+  [移除这个机器人…]
+      ? 移除 Clio 在 Telegram 上的机器人？ / 这个机器人只会从 studio 上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。机器人的令牌会保留在“登录与密钥”中。 / 移除 / 取消
+
+# a workspace without a name
+  连接 Slack
+  1. 在 Slack 中创建应用 (Done)
+  那里的内容都已填好。点按“Create”，然后点按“Install to Workspace”。
+  2. 粘贴三个令牌 (Done)
+  它们保存在你的保险库中，任何 Fonso 都无法读取。
+  3. 在你的工作区给 Clio 配置专用机器人 (Now)
+  [连接 (check)]
+  4. 确认你的账户 (Later)
+  请在 Slack 上用私信把这个代码发给 Clio。
+
+# done
+  连接 Telegram
+  1. 在 Telegram 中创建机器人 (Done)
+  在那里给 BotFather 发送“/newbot”，并给机器人起个名字。它会回复一个令牌。
+  2. 粘贴令牌 (Done)
+  它保存在你的保险库中，任何 Fonso 都无法读取。
+  3. 确认你的账户 (Done)
+  Alfonso 会在 Telegram 中打开与 Clio 的聊天。点按“Start”后，Clio 就会知道哪些消息是你发的。
+  从现在起，这个账户会被识别为你的账户：@alice
+
+# the code of “This is me”
+  请在 Discord 上用私信把这个代码发给 Clio。
+  剩余有效时间：<left until 600000>
+
+# after a press
+  operator_only: 只能在已与 studio 配对的设备上更改。
+  verify_refused: 未能验证你的身份。未做任何更改。
+  bad_request: 操作没有成功，未做任何更改。Alfonso 或 CortexKit 可能需要更新。
+  not_found: 它已经不在那里了。
+  agent_unknown: 这个 Fonso 不在 studio 上。未做任何更改。
+  already_connected: 它已经连接，或者正在连接。
+  token_refused: Telegram 没有接受这个令牌。请重新复制并粘贴。
+  token_missing: 令牌已不在你的保险库中。请重新粘贴。
+  vault_unavailable: “凭据保险库”现在没有回应。请稍后再试。
+  service_unreachable: 现在无法连接到 Telegram。请稍后再试。
+  one_fonso_per_app: 在 Slack 上，每个 Fonso 都有自己的机器人，因此这个机器人不能交给别的 Fonso。
+  slack_not_connected: 你的工作区还没有连接。请先连接工作区。
+  person_changed: 你查看之后，名字变了。请再看一次。
+  owner_is_for_all: 你在 Telegram 上的所有 Fonso 都会把这个账户识别为你的账户。如果这不是你的账户，请点按“不是我的账户…”。
+  store_damaged: “聊天机器人”无法在 studio 上读取或保存数据。未做任何更改。
+  a_new_code: 操作没有成功。现在的情况如下。
+  no answer: 没有收到答复。现在的情况如下。
+  the token stays: 未被接受的令牌仍在“登录与密钥”中。
+  nobody knows: 未被接受的令牌可能仍在“登录与密钥”中。
+  机器人已移除。它的令牌仍在“登录与密钥”中。
+  token_refused: Slack 没有接受这些令牌。请重新复制并粘贴。
+  token_missing: 这些令牌已不在你的保险库中。请重新粘贴。
+  still switched off: 没有收到答复。现在的情况如下。
+  taken away: 无法再给 Clio 发消息。已保存的有关 Sam 的信息会尽快删除。 / 已经开始的 Fonso 任务会继续进行。
+  not me: 无法再给你在 Telegram 上的 Fonso 发消息。已保存的有关 Sam 的信息会尽快删除。 / 已经开始的 Fonso 任务会继续进行。
+  operator_only: 只能在已与那台电脑配对的设备上更改。
+  agent_unknown: 这个 Fonso 不在那台电脑上。未做任何更改。
+  store_damaged: “聊天机器人”无法在那台电脑上读取或保存数据。未做任何更改。
+  token_refused: Telegram 不再接受它的令牌。请移除这个机器人，再重新连接。
+  token_missing: 它的令牌已不在你的保险库中。请移除这个机器人，再重新连接。
+  取消
+  请验证身份
+
+# a Fonso moves
+  Clio 在 Slack 上的机器人不会一起迁移。迁移后，请在 oak 上重新连接。
+  Clio 在 Slack 上的机器人不会一起迁移。迁移后，请在另一台电脑上重新连接。
+  Clio 在 Slack 和 Telegram 上的机器人不会一起迁移。迁移后，请在 oak 上重新连接。
+  Clio 在 Slack 和 Telegram 上的机器人不会一起迁移。迁移后，请在另一台电脑上重新连接。

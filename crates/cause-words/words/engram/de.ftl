@@ -258,6 +258,9 @@ network_metered = Die automatischen Uploads warten, weil diese Verbindung mögli
     .short = Uploads warten: Verbindung kostet vielleicht Geld
     .help = Nutze ein anderes Netz oder erlaube Uploads in Netzen, die möglicherweise nach Datenmenge abrechnen.
 
+no_backup = Dieses Konto hat keine Cloud-Sicherung.
+    .help = Prüfe, ob du mit dem Konto angemeldet bist, dessen Sicherung du wiederherstellen möchtest.
+
 not_enough_disk_space = { $computer ->
         [here] Auf diesem Computer ist nicht genug Platz für die Sicherung.
         [unnamed] Auf dem betreffenden Computer ist nicht genug Platz für die Sicherung.

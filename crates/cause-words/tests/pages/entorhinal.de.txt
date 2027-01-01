@@ -10,9 +10,68 @@ agents_and_projects_too_old
     all: Zuerst „Fonsos und Projekte“ aktualisieren
         help: Wähle danach den neuen Projektordner noch einmal aus.
 
+connect_first
+    all: Den Computer zuerst mit model.json verbinden
+        help: Der verlorene Computer hat seine Fonsos mit deinen anderen Computern geteilt. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit model.json. Starte die Wiederherstellung danach noch einmal.
+    without computer: Den Computer zuerst mit einem deiner anderen Computer verbinden
+        help: Der verlorene Computer hat seine Fonsos mit deinen anderen Computern geteilt. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit einem davon. Starte die Wiederherstellung danach noch einmal.
+
 fonsos_not_taken_over
     all: Die Fonsos aus der Sicherung übernehmen
         help: In der Sicherung steht nicht, von welchem Computer sie ist. Deshalb wurden die Fonsos nicht automatisch übernommen. Du kannst das unter „Computer“ tun.
+
+fonsos_waiting_for_fleet
+    all: Warten, bis dein Hauptcomputer erreichbar ist
+        help: Dann kommen die Fonsos des verlorenen Computers von selbst zurück. Falls der Hauptcomputer ausgeschaltet ist, schalte ihn ein.
+
+more_reports_across_workspaces
+    all: 2 weitere Fonsos berichten an jemanden, der nicht mit umzieht.
+    count 0: Weitere Fonsos berichten an jemanden, der nicht mit umzieht.
+    count 1: Ein weiterer Fonso berichtet an jemanden, der nicht mit umzieht.
+    count 5: 5 weitere Fonsos berichten an jemanden, der nicht mit umzieht.
+    count 1000000: 1000000 weitere Fonsos berichten an jemanden, der nicht mit umzieht.
+
+move_part_not_on_target
+    all: „model.json“ lässt sich auf model.json nicht verwenden. Der Fonso braucht diesen Teil von CortexKit.
+        help: Prüfe auf model.json in Alfonso, ob dieser Teil installiert ist und läuft. Versuch dann noch einmal, den Fonso zu verschieben.
+
+name_taken_in_workspace
+    all: Im Arbeitsbereich „model.json“ gibt es schon einen Fonso namens model.json, und zwar im Projekt „model.json“.
+        help: Ein Fonso in dem Projekt, das du verschieben willst, heißt genauso. Gib einem der beiden einen anderen Namen und verschiebe das Projekt dann noch einmal.
+    without project: Im Arbeitsbereich „model.json“ gibt es schon einen Fonso namens model.json.
+        help: Ein Fonso in dem Projekt, das du verschieben willst, heißt genauso. Gib einem der beiden einen anderen Namen und verschiebe das Projekt dann noch einmal.
+
+other_group
+    all: Diese Sicherung lässt sich nicht auf einem Computer wiederherstellen, der schon zu einem Verbund mit anderen Computern gehört.
+        help: Stelle sie auf einem Computer wieder her, der zu keinem solchen Verbund gehört.
+
+projects_need_folder
+    all: Ordner für diese Projekte auswählen: a.txt, b.txt und c.txt
+        help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+    on studio: Ordner für diese Projekte auswählen: a.txt, b.txt und c.txt
+        help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf studio liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+    on one without a name: Ordner für diese Projekte auswählen: a.txt, b.txt und c.txt
+        help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf dem Computer mit der wiederhergestellten Sicherung liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+    projects 1 of 1: Einen Ordner für das Projekt a.txt auswählen
+        help: Der Ordner war auf dem verlorenen Computer. Wähle aus, wo die Dateien des Projekts auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+    projects 2 of 2: Ordner für diese Projekte auswählen: a.txt und b.txt
+        help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+    projects 2 of 3: Ordner für diese Projekte auswählen: a.txt, b.txt und noch 1
+        help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+    projects 2 of 7: Ordner für diese Projekte auswählen: a.txt, b.txt und noch 5
+        help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+    projects 2 of 1000002: Ordner für diese Projekte auswählen: a.txt, b.txt und noch 1000000
+        help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+
+recovery_open
+    all: Du kannst noch keinen neuen Hauptcomputer wählen. Deine Computer führen noch die Berechtigungen zusammen, die für sie alle gelten. Computer, auf denen das noch läuft: model.json.
+        help: Warte, bis das abgeschlossen ist, und wähle dann den neuen Hauptcomputer.
+
+reports_across_workspaces
+    all: model.json berichtet an model.json, und model.json bleibt im Arbeitsbereich „model.json“.
+        help: Beide müssen im selben Arbeitsbereich sein. Ändere, an wen model.json berichtet, und verschiebe das Projekt dann noch einmal.
+    without workspace: model.json berichtet an model.json, und model.json zieht nicht mit um.
+        help: Beide müssen im selben Arbeitsbereich sein. Ändere, an wen model.json berichtet, und verschiebe das Projekt dann noch einmal.
 
 Phrases
 
@@ -45,3 +104,6 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: „model.json“ auf „model.json“ erlauben, E-Mails an „model.json“ zu lesen, auf die er derzeit keinen Zugriff hat?
+
+ask_move_project_to_workspace (sentence)
+    all: Auf „model.json“ das Projekt „model.json“ in den Arbeitsbereich „model.json“ verschieben?

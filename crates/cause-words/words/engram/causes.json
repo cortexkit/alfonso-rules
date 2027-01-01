@@ -15,7 +15,7 @@
     {
       "code": "account_not_confirmed",
       "group": "permission",
-      "about": "This computer is back in its account, but the account doesn't let it back up yet, usually because it waits for approval there."
+      "about": "This computer is back in its account, but the account doesn't let it back up yet. If it waits for approval, approve it on another computer or phone of the account."
     },
     {
       "code": "account_removal_unclear",
@@ -286,6 +286,11 @@
       "code": "network_metered",
       "group": "settings",
       "about": "Automatic uploads are waiting because this connection is metered. Use another network or allow uploads on metered networks."
+    },
+    {
+      "code": "no_backup",
+      "group": "settings",
+      "about": "There is no backup set up for this account."
     },
     {
       "code": "not_enough_disk_space",

@@ -256,7 +256,7 @@ fn adding_questions() -> Vec<(String, Value)> {
             )
         })
         .collect();
-    assert_eq!(all.len(), 21);
+    assert_eq!(all.len(), 25);
     all
 }
 
@@ -273,7 +273,10 @@ fn the_questions_for_a_new_computer_are_said_in_each_language() {
             let named = read(&on_computer("Workshop", Some("c1"), language)).unwrap();
             let unnamed = read(&on_computer("", None, language)).unwrap();
             let values = &words["values"];
-            let has_own_name = words["code"] == "leave_account_on_this_computer"
+            let has_own_name = words["code"]
+                .as_str()
+                .unwrap()
+                .starts_with("leave_account_")
                 || values.get("local_computer").is_some();
             assert_eq!(named.contains("Workshop"), !has_own_name, "{named}");
             for line in [&here, &named, &unnamed] {
@@ -646,7 +649,7 @@ fn every_recorded_question_from_a_phone_is_read_in_every_language() {
         "../fixtures/phone-questions-v1/questions.json"
     ))
     .unwrap();
-    assert_eq!(all.len(), 20);
+    assert_eq!(all.len(), 22);
     for one in &all {
         let filed = one["summary"].as_str().unwrap();
         let phone = on_computer("", Some("c1"), Language::English);

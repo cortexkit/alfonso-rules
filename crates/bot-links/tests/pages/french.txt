@@ -1,0 +1,426 @@
+# Bot links in French
+
+# the page
+  Liens de bots
+  GitHub: Écrit en tant que clio-orchard dans 1 dépôt
+  Slack: Clio dans l’espace de travail « Orchard » | 1 personne attend votre accord (!)
+  Telegram: @clio_orders_bot · vous êtes la seule personne à pouvoir écrire au bot
+  + Discord: Clio répond sur un serveur quand quelqu’un mentionne son bot | [Connecter…]
+  Pas encore connectés
+  Un bot a son propre nom. Avec une extension, Clio travaille en votre nom.
+
+# nothing can be read
+  ? Impossible de lire les données de GitHub pour le moment.
+  ? Impossible de lire les données de Slack, Discord et Telegram pour le moment.
+
+# at the end of the row that leads here
+  1 personne attend votre accord
+  Son bot sur Slack est désactivé
+  2 bots sont désactivés
+
+# something can't be read
+  + Telegram: Clio répond quand vous écrivez à son bot | [Connecter…]
+  ? Impossible de lire les données de Slack pour le moment.
+  ? Un élément de cette page nécessite une version plus récente d’Alfonso.
+
+# no bots yet, and no vault
+  + Slack: Clio répond dans votre espace de travail quand quelqu’un mentionne son bot | « Coffre d’identifiants » ne répond pas pour le moment.
+  + Discord: Clio répond sur un serveur quand quelqu’un mentionne son bot | [Connecter…]
+  + Telegram: Clio répond quand vous écrivez à son bot | [Connecter…]
+
+# a bot in a chat
+  Discord: Connecté
+  Discord: Sur 1 serveur
+  Discord: Sur 3 serveurs
+  Slack: Clio dans votre espace de travail
+  Telegram: @clio_orders_bot · vous êtes la seule personne à pouvoir écrire au bot
+  Telegram: @clio_orders_bot · vous et 1 personne pouvez écrire au bot
+  Telegram: @clio_orders_bot · vous et 2 personnes pouvez écrire au bot
+  Telegram: @clio_orders_bot · personne ne peut encore écrire au bot | Montrez que c’est vous (!)
+  Telegram: @clio_orders_bot · 1 personne peut écrire au bot | Montrez que c’est vous (!)
+  Telegram: @clio_orders_bot · 2 personnes peuvent écrire au bot | Montrez que c’est vous (!)
+  Slack: Clio dans l’espace de travail « Orchard » | 2 personnes attendent votre accord (!)
+  Slack: Le bot est en cours de connexion
+  Slack: La connexion à Slack a été interrompue. Elle est en cours de rétablissement.
+  Slack: Slack est injoignable pour le moment. Le bot se connectera de lui-même dès que possible.
+  Slack: « Coffre d’identifiants » ne répond pas pour le moment. Le bot se connectera de lui-même dès que le coffre répondra.
+  Slack: Un autre programme utilise le même jeton. Dès qu’il s’arrêtera, le bot se connectera de lui-même.
+  Discord: Il n’est encore sur aucun serveur (!)
+  Slack: Le bot doit encore être installé dans Slack (!)
+  Discord: Discord ne laisse pas encore le bot lire les messages. Activez « Message Content Intent » sur la page du bot. (!)
+  Slack: Slack a peut-être déjà créé l’application. Cherchez-la dans Slack et supprimez-la là-bas. Retirez ensuite ce bot et connectez-le à nouveau. (!)
+  Slack: Slack n’accepte plus le jeton du bot. Retirez le bot et connectez-le à nouveau. (!)
+  Slack: Le jeton du bot n’est plus dans votre coffre. Retirez le bot et connectez-le à nouveau. (!)
+  Slack: Le Fonso de ce bot n’est plus ici. (!)
+  Slack: L’application du bot a été supprimée dans Slack. Retirez le bot et connectez-le à nouveau. (!)
+  Slack: Le bot s’est arrêté. S’il ne redémarre pas de lui-même, retirez-le et connectez-le à nouveau. (!)
+  Slack: Désactivé depuis la restauration (!)
+  Slack: Une version plus récente d’Alfonso est nécessaire pour afficher son état
+
+# a bot on GitHub
+  ItsComputer, computer “studio”
+  + GitHub: Clio peut y écrire sous son propre nom. | [Connecter…]
+  GitHub: La configuration du bot n’est pas terminée (!)
+  [Continuer…]
+  GitHub: Son bot attend votre réponse (!)
+    La demande arrive dans un instant.
+  GitHub: Écrit en tant que clio-orchard dans 2 dépôts | Attend votre réponse (!)
+  [Ouvrir sur GitHub]
+  [Afficher la demande]
+  GitHub: clio-orchard ne peut encore écrire nulle part (!)
+    example-org/alpha : Vous ne l’avez pas autorisé.
+    example-org/alpha : Un autre Fonso l’a déjà.
+    example-org/alpha : Personne n’a répondu à temps à la demande.
+    example-org/alpha : Il ne peut plus être autorisé.
+    example-org/alpha : Il ne peut pas être autorisé pour le moment.
+  [Choisir des dépôts…]
+  GitHub: Son bot est désactivé
+  GitHub: Son bot déménage avec Clio
+  ? Impossible de lire les données de GitHub pour le moment.
+  GitHub: Une version plus récente d’Alfonso est nécessaire pour afficher son état
+  Phone, computer “studio”
+  + GitHub: Clio peut y écrire sous son propre nom. | Configurez-le dans Alfonso sur studio.
+  GitHub: La configuration du bot n’est pas terminée (!)
+    Continuez dans Alfonso sur studio.
+  GitHub: Son bot attend votre réponse (!)
+    La demande arrive dans un instant.
+  GitHub: Écrit en tant que clio-orchard dans 2 dépôts | Attend votre réponse (!)
+  [Ouvrir sur GitHub]
+  [Afficher la demande]
+  GitHub: clio-orchard ne peut encore écrire nulle part (!)
+    Choisissez les dépôts dans Alfonso sur studio.
+    example-org/alpha : Vous ne l’avez pas autorisé.
+    example-org/alpha : Un autre Fonso l’a déjà.
+    example-org/alpha : Personne n’a répondu à temps à la demande.
+    example-org/alpha : Il ne peut plus être autorisé.
+    example-org/alpha : Il ne peut pas être autorisé pour le moment.
+  GitHub: Son bot est désactivé
+  GitHub: Son bot déménage avec Clio
+  ? Impossible de lire les données de GitHub pour le moment.
+  GitHub: Une version plus récente d’Alfonso est nécessaire pour afficher son état
+  Phone, computer “”
+  + GitHub: Clio peut y écrire sous son propre nom. | Configurez-le dans Alfonso, sur l’ordinateur du Fonso.
+  GitHub: La configuration du bot n’est pas terminée (!)
+    Continuez dans Alfonso, sur l’ordinateur du Fonso.
+  GitHub: Son bot attend votre réponse (!)
+    La demande arrive dans un instant.
+  GitHub: Écrit en tant que clio-orchard dans 2 dépôts | Attend votre réponse (!)
+  [Ouvrir sur GitHub]
+  [Afficher la demande]
+  GitHub: clio-orchard ne peut encore écrire nulle part (!)
+    Choisissez les dépôts dans Alfonso, sur l’ordinateur du Fonso.
+    example-org/alpha : Vous ne l’avez pas autorisé.
+    example-org/alpha : Un autre Fonso l’a déjà.
+    example-org/alpha : Personne n’a répondu à temps à la demande.
+    example-org/alpha : Il ne peut plus être autorisé.
+    example-org/alpha : Il ne peut pas être autorisé pour le moment.
+  GitHub: Son bot est désactivé
+  GitHub: Son bot déménage avec Clio
+  ? Impossible de lire les données de GitHub pour le moment.
+  GitHub: Une version plus récente d’Alfonso est nécessaire pour afficher son état
+  + GitHub: Écrit depuis votre compte | [Connecter…]
+  GitHub: Son bot est en cours de configuration (!)
+  GitHub: Écrit en tant que clio-orchard, mais n’est pas encore informé des nouveaux commentaires | Attend votre réponse (!)
+
+# behind Slack
+  Clio dans l’espace de travail « Orchard »
+  Connecté
+  Qui peut écrire à Clio sur Slack
+  [Ouvrir Slack]
+  1 personne est ignorée
+  - Ada, vous | @ada | Pour Clio, ce que vous y écrivez est une tâche que vous lui confiez. Votre accord ne vaut que dans Alfonso.
+  [Pas mon compte…]
+      ? Ce compte Slack n’est pas le vôtre ? / Sur Slack, aucun de vos Fonsos ne saura que les messages viennent de vous tant que vous n’aurez pas confirmé à nouveau quel compte est le vôtre. Ce qu’un Fonso a déjà commencé se poursuit. / Pas mon compte / Annuler
+  - @sam_o · Sam Ortiz | A écrit à Clio aujourd’hui et attend votre accord
+  [Ignorer]
+  [Autoriser pour Clio (check)]
+  [Autoriser pour tous mes Fonsos sur Slack]
+      ? Autoriser pour tous vos Fonsos sur Slack ? / @sam_o · Sam Ortiz pourra confier des tâches à tous vos Fonsos qui ont un bot sur Slack, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Slack / Annuler
+  - Kim | A écrit à Clio hier et attend votre accord | N’importe qui peut utiliser ce nom.
+  [Ignorer]
+  [Autoriser pour Clio (check)]
+  [Autoriser pour tous mes Fonsos sur Slack]
+      ? Autoriser pour tous vos Fonsos sur Slack ? / Kim pourra confier des tâches à tous vos Fonsos qui ont un bot sur Slack, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Slack / Annuler
+  - @ben · Ben | A écrit à Clio le <day of 1798444400000> et attend votre accord | Vient de l’espace de travail Slack d’une autre entreprise
+  [Ignorer]
+  [Autoriser pour Clio (check)]
+  [Autoriser pour tous mes Fonsos sur Slack]
+      ? Autoriser pour tous vos Fonsos sur Slack ? / @ben · Ben pourra confier des tâches à tous vos Fonsos qui ont un bot sur Slack, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Slack / Annuler
+  - Une personne sur Slack | A écrit à Clio et attend votre accord
+  [Ignorer]
+  - @kim_b · Une personne sur Slack | A écrit à Clio et attend votre accord
+  [Ignorer]
+  - @max · Max | A écrit à Clio et attend votre accord
+  [Ignorer]
+  [Autoriser pour Clio (check)]
+  [Autoriser pour tous mes Fonsos sur Slack]
+      ? Autoriser pour tous vos Fonsos sur Slack ? / @max · Max pourra confier des tâches à tous vos Fonsos qui ont un bot sur Slack, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Slack / Annuler
+  - Une personne sans nom visible | Autorisation accordée pour tous vos Fonsos
+  [Retirer…]
+      ? Retirer à une personne sans nom visible le droit d’écrire à Clio ? / Une personne sans nom visible pourra toujours écrire à vos autres Fonsos qui ont déjà un bot sur Slack, mais pas à ceux qui en auront un plus tard sur ce service. / Retirer / Annuler
+  - Lin Park | @lin | Autorisation accordée le <day of 1798444400000>
+  [Retirer]
+  [Autoriser pour tous mes Fonsos sur Slack]
+      ? Autoriser pour tous vos Fonsos sur Slack ? / Lin Park pourra confier des tâches à tous vos Fonsos qui ont un bot sur Slack, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Slack / Annuler
+  - Noa | Autorisation accordée
+  [Retirer]
+  [Autoriser pour tous mes Fonsos sur Slack]
+      ? Autoriser pour tous vos Fonsos sur Slack ? / Noa pourra confier des tâches à tous vos Fonsos qui ont un bot sur Slack, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Slack / Annuler
+  - Otis | Autorisation pour tous vos Fonsos accordée le <day of 1798444400000>
+  [Retirer…]
+      ? Retirer à Otis le droit d’écrire à Clio ? / Otis pourra toujours écrire à vos autres Fonsos qui ont déjà un bot sur Slack, mais pas à ceux qui en auront un plus tard sur ce service. / Retirer / Annuler
+  - Pia | Personne ignorée
+  [Autoriser pour Clio (check)]
+  [Autoriser pour tous mes Fonsos sur Slack]
+      ? Autoriser pour tous vos Fonsos sur Slack ? / Pia pourra confier des tâches à tous vos Fonsos qui ont un bot sur Slack, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Slack / Annuler
+  Clio répond en anglais aux autres personnes que seules celles que vous autorisez peuvent lui faire des demandes. Vous répondez aux demandes qui nécessitent votre accord uniquement dans Alfonso, jamais sur Slack.
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Slack ? / Le bot quitte Slack et son jeton est supprimé. Plus personne ne pourra y écrire à Clio. / Retirer / Annuler
+
+# behind Telegram, only the owner can ask
+  @clio_orders_bot · vous êtes la seule personne à pouvoir écrire au bot
+  Connecté
+  Qui peut écrire à Clio sur Telegram
+  Pour le moment, personne d’autre que vous ne peut faire de demande à Clio, même si d’autres personnes sont autorisées ici.
+  Un élément de cette page nécessite une version plus récente d’Alfonso.
+  [Ouvrir Telegram]
+  2 personnes sont ignorées
+  - Vous | Clio voit que les messages viennent de vous.
+  [Pas mon compte…]
+      ? Ce compte Telegram n’est pas le vôtre ? / Sur Telegram, aucun de vos Fonsos ne saura que les messages viennent de vous tant que vous n’aurez pas confirmé à nouveau quel compte est le vôtre. Ce qu’un Fonso a déjà commencé se poursuit. / Pas mon compte / Annuler
+  - Max | Personne ignorée
+  [Autoriser pour Clio (check)]
+  [Autoriser pour tous mes Fonsos sur Telegram]
+      ? Autoriser pour tous vos Fonsos sur Telegram ? / Max pourra confier des tâches à tous vos Fonsos qui ont un bot sur Telegram, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Telegram / Annuler
+  - Pia | Personne ignorée
+  [Autoriser pour Clio (check)]
+  [Autoriser pour tous mes Fonsos sur Telegram]
+      ? Autoriser pour tous vos Fonsos sur Telegram ? / Pia pourra confier des tâches à tous vos Fonsos qui ont un bot sur Telegram, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Telegram / Annuler
+  Clio répond en anglais aux autres personnes que seules celles que vous autorisez peuvent lui faire des demandes. Vous répondez aux demandes qui nécessitent votre accord uniquement dans Alfonso, jamais sur Telegram.
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Telegram ? / Le jeton du bot est supprimé. Plus personne ne pourra y écrire à Clio. Le bot lui-même reste sur Telegram jusqu’à ce que vous l’y supprimiez. / Retirer / Annuler
+
+# behind Discord, which doesn't know the person
+  Sur 1 serveur
+  Connecté
+  Qui peut écrire à Clio sur Discord
+  Personne ne peut encore y écrire à Clio.
+  [C’est moi (check)]
+  Clio répond en anglais aux autres personnes que seules celles que vous autorisez peuvent lui faire des demandes. Vous répondez aux demandes qui nécessitent votre accord uniquement dans Alfonso, jamais sur Discord.
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Discord ? / Le jeton du bot est supprimé. Plus personne ne pourra y écrire à Clio. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Retirer / Annuler
+
+# not_in_a_server
+  Il n’est encore sur aucun serveur
+  [Choisir un serveur]
+  [Abandonner la configuration…]
+      ? Abandonner la configuration du bot de Clio sur Discord ? / Le jeton du bot est supprimé. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Abandonner / Annuler
+
+# approval_in_slack
+  Le bot doit encore être installé dans Slack
+  [Continuer dans Slack]
+  [Abandonner la configuration…]
+      ? Abandonner la configuration du bot de Clio sur Slack ? / Le bot quitte Slack et son jeton est supprimé. / Abandonner / Annuler
+
+# create_unknown
+  Slack a peut-être déjà créé l’application. Cherchez-la dans Slack et supprimez-la là-bas. Retirez ensuite ce bot et connectez-le à nouveau.
+  [Ouvrir Slack]
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Slack ? / Plus personne ne pourra y écrire à Clio. Si Slack a déjà créé l’application, elle y reste jusqu’à ce que vous la supprimiez. / Retirer / Annuler
+
+# switched_off
+  Le bot a été restauré à partir de votre sauvegarde et il est désactivé. Avant de l’activer, assurez-vous que l’ancien ordinateur n’utilise plus ce bot.
+  [Activer (check)]
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Telegram ? / Le bot sera retiré uniquement de cet ordinateur. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. Le jeton du bot reste dans « Sessions et clés ». / Retirer / Annuler
+
+# a bot that is switched off since a restore goes
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Slack ? / Le bot sera retiré uniquement de cet ordinateur. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. / Retirer / Annuler
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Telegram ? / Le bot sera retiré uniquement de cet ordinateur. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. Le jeton du bot reste dans « Sessions et clés ». / Retirer / Annuler
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Slack ? / Le bot sera retiré uniquement de l’ordinateur studio. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. / Retirer / Annuler
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Telegram ? / Le bot sera retiré uniquement de l’ordinateur studio. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. Le jeton du bot reste dans « Sessions et clés ». / Retirer / Annuler
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Slack ? / Le bot sera retiré uniquement de l’ordinateur du Fonso. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. / Retirer / Annuler
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Telegram ? / Le bot sera retiré uniquement de l’ordinateur du Fonso. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. Le jeton du bot reste dans « Sessions et clés ». / Retirer / Annuler
+
+# a bot gets another Fonso
+  Donner à un autre Fonso…
+      ? Donner à Juniper le bot de Clio sur Telegram ? / Les personnes autorisées uniquement pour Clio ne pourront pas écrire à Juniper tant que vous ne les aurez pas autorisées à nouveau. / Donner à Juniper / Annuler
+
+# connect Telegram
+  Connecter Telegram
+  1. Créez un bot dans Telegram (Now)
+  Écrivez-y « /newbot » à BotFather et donnez un nom au bot. Il vous répond avec un jeton.
+  [Ouvrir BotFather]
+  2. Collez le jeton (Now)
+  Il est conservé dans votre coffre. Aucun Fonso ne peut le lire.
+  [Connecter (check)]
+  3. Montrez que c’est vous (Later)
+  Alfonso ouvre la discussion avec Clio dans Telegram. Appuyez sur « Start ». À partir de là, Clio saura que les messages viennent de vous.
+
+# connect Discord
+  Connecter Discord
+  1. Créez un bot sur Discord (Now)
+  Appuyez sur « New Application » et donnez-lui un nom. Sous « Bot », activez « Message Content Intent », puis appuyez sur « Reset Token ».
+  [Ouvrir Discord]
+  2. Collez le jeton (Now)
+  Il est conservé dans votre coffre. Aucun Fonso ne peut le lire.
+  [Connecter (check)]
+  3. Choisir un serveur (Later)
+  Clio y répond quand quelqu’un mentionne son bot.
+  4. Montrez que c’est vous (Later)
+  Envoyez ce code à Clio par message privé sur Discord.
+
+# Discord, a server is missing
+  Connecter Discord
+  1. Créez un bot sur Discord (Done)
+  Appuyez sur « New Application » et donnez-lui un nom. Sous « Bot », activez « Message Content Intent », puis appuyez sur « Reset Token ».
+  2. Collez le jeton (Done)
+  Il est conservé dans votre coffre. Aucun Fonso ne peut le lire.
+  3. Choisir un serveur (Now)
+  Clio y répond quand quelqu’un mentionne son bot.
+  [Choisir un serveur]
+  4. Montrez que c’est vous (Later)
+  Envoyez ce code à Clio par message privé sur Discord.
+  [Abandonner la configuration…]
+      ? Abandonner la configuration du bot de Clio sur Discord ? / Le jeton du bot est supprimé. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Abandonner / Annuler
+
+# connect Slack
+  Connecter Slack
+  1. Créez l’application dans Slack (Now)
+  Les champs sont déjà remplis. Appuyez sur « Create », puis sur « Install to Workspace ».
+  C’est plus facile sur un ordinateur.
+  [Ouvrir Slack]
+  2. Collez les trois jetons (Now)
+  Ils sont conservés dans votre coffre. Aucun Fonso ne peut les lire.
+  Jeton d’utilisateur: Sous « OAuth & Permissions », nommé « User OAuth Token ». Il commence par xoxp-.
+  Jeton du bot: Sous « OAuth & Permissions », nommé « Bot User OAuth Token ». Il commence par xoxb-.
+  Jeton de l’application: Celui-ci, vous le créez vous-même : sous « Basic Information », allez à « App-Level Tokens », appuyez sur « Generate Token and Scopes » et ajoutez « connections:write ». Il commence par xapp-.
+  [Connecter (check)]
+  3. Donnez à Clio son propre bot dans l’espace de travail « Orchard » (Later)
+  4. Montrez que c’est vous (Later)
+  Envoyez ce code à Clio par message privé sur Slack.
+
+# Slack took the tokens back
+  Connecter Slack
+  Slack n’accepte plus les jetons de votre espace de travail. Collez-en de nouveaux.
+  1. Créez l’application dans Slack (Now)
+  Les champs sont déjà remplis. Appuyez sur « Create », puis sur « Install to Workspace ».
+  C’est plus facile sur un ordinateur.
+  [Ouvrir Slack]
+  2. Collez les trois jetons (Now)
+  Ils sont conservés dans votre coffre. Aucun Fonso ne peut les lire.
+  Jeton d’utilisateur: Sous « OAuth & Permissions », nommé « User OAuth Token ». Il commence par xoxp-.
+  Jeton du bot: Sous « OAuth & Permissions », nommé « Bot User OAuth Token ». Il commence par xoxb-.
+  Jeton de l’application: Celui-ci, vous le créez vous-même : sous « Basic Information », allez à « App-Level Tokens », appuyez sur « Generate Token and Scopes » et ajoutez « connections:write ». Il commence par xapp-.
+  [Connecter (check)]
+  3. Donnez à Clio son propre bot dans l’espace de travail « Orchard » (Later)
+  4. Montrez que c’est vous (Later)
+  Envoyez ce code à Clio par message privé sur Slack.
+
+# Slack without the vault
+  Connecter Slack
+  « Coffre d’identifiants » ne répond pas pour le moment.
+  1. Créez l’application dans Slack (Later)
+  Les champs sont déjà remplis. Appuyez sur « Create », puis sur « Install to Workspace ».
+  2. Collez les trois jetons (Later)
+  Ils sont conservés dans votre coffre. Aucun Fonso ne peut les lire.
+  3. Donnez à Clio son propre bot dans l’espace de travail « Orchard » (Later)
+  4. Montrez que c’est vous (Later)
+  Envoyez ce code à Clio par message privé sur Slack.
+
+# Slack has to install it
+  Connecter Slack
+  1. Créez l’application dans Slack (Done)
+  Les champs sont déjà remplis. Appuyez sur « Create », puis sur « Install to Workspace ».
+  2. Collez les trois jetons (Done)
+  Ils sont conservés dans votre coffre. Aucun Fonso ne peut les lire.
+  3. Donnez à Clio son propre bot dans l’espace de travail « Orchard » (Now)
+  Le bot doit encore être installé dans Slack
+  [Continuer dans Slack]
+  4. Montrez que c’est vous (Later)
+  Envoyez ce code à Clio par message privé sur Slack.
+  [Abandonner la configuration…]
+      ? Abandonner la configuration du bot de Clio sur Slack ? / Le bot quitte Slack et son jeton est supprimé. / Abandonner / Annuler
+
+# Telegram is switched off since a restore
+  Connecter Telegram
+  Le bot a été restauré à partir de votre sauvegarde et il est désactivé. Avant de l’activer, assurez-vous que l’ancien ordinateur n’utilise plus ce bot.
+  1. Créez un bot dans Telegram (Done)
+  Écrivez-y « /newbot » à BotFather et donnez un nom au bot. Il vous répond avec un jeton.
+  2. Collez le jeton (Done)
+  Il est conservé dans votre coffre. Aucun Fonso ne peut le lire.
+  3. Montrez que c’est vous (Done)
+  Alfonso ouvre la discussion avec Clio dans Telegram. Appuyez sur « Start ». À partir de là, Clio saura que les messages viennent de vous.
+  [Retirer ce bot…]
+      ? Retirer le bot de Clio sur Telegram ? / Le bot sera retiré uniquement de l’ordinateur studio. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore. Le jeton du bot reste dans « Sessions et clés ». / Retirer / Annuler
+
+# a workspace without a name
+  Connecter Slack
+  1. Créez l’application dans Slack (Done)
+  Les champs sont déjà remplis. Appuyez sur « Create », puis sur « Install to Workspace ».
+  2. Collez les trois jetons (Done)
+  Ils sont conservés dans votre coffre. Aucun Fonso ne peut les lire.
+  3. Donnez à Clio son propre bot dans votre espace de travail (Now)
+  [Connecter (check)]
+  4. Montrez que c’est vous (Later)
+  Envoyez ce code à Clio par message privé sur Slack.
+
+# done
+  Connecter Telegram
+  1. Créez un bot dans Telegram (Done)
+  Écrivez-y « /newbot » à BotFather et donnez un nom au bot. Il vous répond avec un jeton.
+  2. Collez le jeton (Done)
+  Il est conservé dans votre coffre. Aucun Fonso ne peut le lire.
+  3. Montrez que c’est vous (Done)
+  Alfonso ouvre la discussion avec Clio dans Telegram. Appuyez sur « Start ». À partir de là, Clio saura que les messages viennent de vous.
+  Ce compte est désormais reconnu comme le vôtre : @alice
+
+# the code of “This is me”
+  Envoyez ce code à Clio par message privé sur Discord.
+  Temps restant : <left until 600000>
+
+# after a press
+  operator_only: Cela ne peut être modifié que depuis un appareil associé à studio.
+  verify_refused: Votre identité n’a pas été confirmée. Rien n’a changé.
+  bad_request: Cela n’a pas fonctionné et rien n’a changé. Alfonso ou CortexKit a peut-être besoin d’une mise à jour.
+  not_found: Cela n’existe plus.
+  agent_unknown: Ce Fonso n’est pas sur studio. Rien n’a changé.
+  already_connected: Il est déjà connecté ou en cours de connexion.
+  token_refused: Telegram n’a pas accepté ce jeton. Copiez-le à nouveau et collez-le.
+  token_missing: Le jeton n’est plus dans votre coffre. Collez-le à nouveau.
+  vault_unavailable: « Coffre d’identifiants » ne répond pas pour le moment. Réessayez dans un instant.
+  service_unreachable: Telegram est injoignable pour le moment. Réessayez dans un instant.
+  one_fonso_per_app: Sur Slack, chaque Fonso a son propre bot, donc celui-ci ne peut pas être donné à un autre.
+  slack_not_connected: Votre espace de travail n’est pas encore connecté. Connectez-le d’abord.
+  person_changed: Le nom a changé depuis que vous l’avez regardé. Regardez à nouveau.
+  owner_is_for_all: Tous vos Fonsos sur Telegram reconnaissent ce compte comme le vôtre. Si ce n’est pas votre compte, appuyez sur « Pas mon compte… ».
+  store_damaged: « Robots de discussion » ne peut pas lire ou enregistrer ses données sur studio. Rien n’a changé.
+  a_new_code: Cela n’a pas fonctionné. Voici la situation actuelle.
+  no answer: Aucune réponse n’est arrivée. Voici la situation actuelle.
+  the token stays: Le jeton qui n’a pas été accepté est encore dans « Sessions et clés ».
+  nobody knows: Le jeton qui n’a pas été accepté est peut-être encore dans « Sessions et clés ».
+  Le bot n’est plus là. Son jeton est encore dans « Sessions et clés ».
+  token_refused: Slack n’a pas accepté ces jetons. Copiez-les à nouveau et collez-les.
+  token_missing: Les jetons ne sont plus dans votre coffre. Collez-les à nouveau.
+  still switched off: Aucune réponse n’est arrivée. Voici la situation actuelle.
+  taken away: Ne peut plus écrire à Clio. Ce qui est enregistré sur Sam sera supprimé dès que possible. / Ce qu’un Fonso a déjà commencé se poursuit.
+  not me: Ne peut plus écrire à vos Fonsos sur Telegram. Ce qui est enregistré sur Sam sera supprimé dès que possible. / Ce qu’un Fonso a déjà commencé se poursuit.
+  operator_only: Cela ne peut être modifié que depuis un appareil associé à l’ordinateur concerné.
+  agent_unknown: Ce Fonso n’est pas sur l’ordinateur concerné. Rien n’a changé.
+  store_damaged: « Robots de discussion » ne peut pas lire ou enregistrer ses données sur l’ordinateur concerné. Rien n’a changé.
+  token_refused: Telegram n’accepte plus le jeton du bot. Retirez le bot et connectez-le à nouveau.
+  token_missing: Le jeton du bot n’est plus dans votre coffre. Retirez le bot et connectez-le à nouveau.
+  Annuler
+  Confirmez que c’est vous
+
+# a Fonso moves
+  Le bot de Clio sur Slack ne déménage pas. Après le déménagement, connectez-le à nouveau sur oak.
+  Le bot de Clio sur Slack ne déménage pas. Après le déménagement, connectez-le à nouveau sur l’autre ordinateur.
+  Les bots de Clio sur Slack et Telegram ne déménagent pas. Après le déménagement, connectez-les à nouveau sur oak.
+  Les bots de Clio sur Slack et Telegram ne déménagent pas. Après le déménagement, connectez-les à nouveau sur l’autre ordinateur.

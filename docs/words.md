@@ -22,6 +22,7 @@ The apps speak English, Turkish, Spanish, German, French and Simplified Chinese.
 | `crates/mail-page/words/mail` | The Mail page of a Fonso: its addresses, the list to pick from, the rule for one address and the questions before a change |
 | `crates/add-computer-page/words/add` | The page on which a person adds a new computer by its code, and the card about it on their other devices |
 | `crates/all-computers/words/computers` | The parts of CortexKit on a person’s computers: their versions, what needs attention, which updates are available, and the window that updates several computers one after the other |
+| `crates/bot-links/words/links` | The page “Bot links” of a Fonso: its bots on GitHub, Slack, Discord and Telegram, the steps that connect one, who can write to the Fonso, and the questions before something goes |
 | `crates/automations-page/words/page` | The phones’ page with everything that Fonsos have set up to run by itself: its headings, how many of a kind need the person, and when the next one comes |
 | `crates/chat-words/words/steps` | The titles of steps, what they say while running, and what they count as in a folded stretch |
 | `crates/chat-words/words/served` | The phrases for known summaries sent by other parts of CortexKit; `known.json` matches the four original words the service sends to the right phrase |

@@ -18,9 +18,123 @@
       "about": "Update Fonsos and Projects before relocating this folder."
     },
     {
+      "code": "connect_first",
+      "group": "other",
+      "about": "Connect this computer with one of the computers that shared with the lost computer, then start the restore again.",
+      "values": [
+        {
+          "name": "computer",
+          "type": "name",
+          "optional": true
+        }
+      ]
+    },
+    {
       "code": "fonsos_not_taken_over",
       "group": "other",
       "about": "The joined restore skipped taking over Fonsos because the backup did not record which computer it came from. The user can take them over under Computers."
+    },
+    {
+      "code": "fonsos_waiting_for_fleet",
+      "group": "wait",
+      "about": "The lost computer's Fonsos come back when this computer reaches its fleet."
+    },
+    {
+      "code": "more_reports_across_workspaces",
+      "group": "settings",
+      "about": "This many additional Fonsos would report to a supervisor outside the destination workspace, beyond the two already listed.",
+      "values": [
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "move_part_not_on_target",
+      "group": "settings",
+      "about": "A required part is not available on the destination computer.",
+      "values": [
+        {
+          "name": "part",
+          "type": "name"
+        },
+        {
+          "name": "computer",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "name_taken_in_workspace",
+      "group": "settings",
+      "about": "The project cannot move because this Fonso name is already taken in the destination workspace. If present, project is the project of the Fonso who holds that name.",
+      "values": [
+        {
+          "name": "name",
+          "type": "name"
+        },
+        {
+          "name": "workspace",
+          "type": "name"
+        },
+        {
+          "name": "project",
+          "type": "name",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "code": "other_group",
+      "group": "other",
+      "about": "Restore the backup on a computer that does not share with other computers."
+    },
+    {
+      "code": "projects_need_folder",
+      "group": "settings",
+      "about": "Choose a folder on this computer for each of these projects.",
+      "values": [
+        {
+          "name": "projects",
+          "type": "names"
+        },
+        {
+          "name": "count",
+          "type": "count"
+        }
+      ]
+    },
+    {
+      "code": "recovery_open",
+      "group": "wait",
+      "about": "Wait for the other computers to bring their shared permissions together before choosing a new main computer.",
+      "values": [
+        {
+          "name": "computers",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "reports_across_workspaces",
+      "group": "settings",
+      "about": "The project cannot move because this Fonso would report to a supervisor outside the destination workspace. If present, workspace is the supervisor's workspace, not the destination.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "name"
+        },
+        {
+          "name": "supervisor",
+          "type": "name"
+        },
+        {
+          "name": "workspace",
+          "type": "name",
+          "optional": true
+        }
+      ]
     }
   ],
   "phrases": [
@@ -190,6 +304,25 @@
         },
         {
           "name": "address",
+          "type": "name"
+        },
+        {
+          "name": "computer",
+          "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_move_project_to_workspace",
+      "as": "sentence",
+      "about": "Asked on a paired phone before a project is moved into an existing workspace.",
+      "values": [
+        {
+          "name": "name",
+          "type": "name"
+        },
+        {
+          "name": "workspace",
           "type": "name"
         },
         {

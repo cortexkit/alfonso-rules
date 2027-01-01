@@ -62,6 +62,22 @@ Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys,
     Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
     Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
     Retirer « Ada's MacBook » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. Afterwards, no device can approve a new one.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. Aucun appareil n’en autorisera d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. Aucun appareil n’en autorisera d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. Aucun appareil n’en autorisera d’autre.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres. Aucun appareil n’en autorisera d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres. Aucun appareil n’en autorisera d’autre.
+    Retirer « Ada's MacBook » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres. Aucun appareil n’en autorisera d’autre.
 Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
     Associer « Ada's MacBook » (clé ab12 cd34) à cet ordinateur ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.
     Associer « Ada's MacBook » (clé ab12 cd34) à Workshop ? Le nouveau partage comme après association manuelle et peut inclure son appli Alfonso. « Pixel 9 » l’a autorisé.

@@ -359,6 +359,10 @@ network_metered
         short: Uploads waiting: this connection may charge for data
         help: Use another network or allow uploads on networks that may charge by data use.
 
+no_backup
+    here: This account has no cloud backup.
+        help: Check that you’re signed in to the account whose backup you want.
+
 not_enough_disk_space
     here, free, needed: There isn’t enough room on this computer to make the backup.
         short: Not enough space to make the backup

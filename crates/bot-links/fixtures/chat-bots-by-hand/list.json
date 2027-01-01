@@ -1,0 +1,31 @@
+{
+  "revision": 41,
+  "who_can_ask": "allowed",
+  "services": [
+    {"service": "telegram", "connect": "per_bot", "owner_confirmed": true, "owner_requests": true},
+    {"service": "discord", "connect": "per_bot", "owner_confirmed": false, "owner_requests": true},
+    {"service": "slack", "connect": "workspace", "owner_confirmed": true, "owner_requests": true,
+      "workspace": {"state": "connected", "name": "Orchard"},
+      "create_app_url": "https://api.slack.com/apps?new_app=1&manifest_json=%7B%7D"}
+  ],
+  "bots": [
+    {"bot_id": "cb_telegram_clio", "service": "telegram", "agent_id": "agent_clio", "name": "Clio", "handle": "@clio_orders_bot",
+      "state": "connected", "credential": "cred_telegram_clio", "open_url": "https://t.me/clio_orders_bot"},
+    {"bot_id": "cb_slack_clio", "service": "slack", "agent_id": "agent_clio", "name": "Clio",
+      "state": "connected", "open_url": "https://slack.com/app_redirect?app=A0CLIO", "where": {"workspace": "Orchard"}},
+    {"bot_id": "cb_discord_juniper", "service": "discord", "agent_id": "agent_juniper", "name": "Juniper",
+      "state": "needs_you", "reason": "not_in_a_server", "credential": "cred_discord_juniper",
+      "open_url": "https://discord.com/oauth2/authorize?client_id=1", "where": {"servers": 0}},
+    {"bot_id": "cb_slack_cedar", "service": "slack", "agent_id": "agent_cedar", "name": "Cedar",
+      "state": "needs_you", "reason": "approval_in_slack",
+      "open_url": "https://slack.com/oauth/v2/authorize?client_id=2", "where": {"workspace": "Orchard"}}
+  ],
+  "people": [
+    {"person_id": "cp_ada_telegram", "service": "telegram", "name": "Ada", "handle": "ada_orchard", "role": "owner", "since_ms": 1798361940000},
+    {"person_id": "cp_ada", "service": "slack", "name": "Ada", "handle": "ada", "role": "owner", "since_ms": 1798361940000},
+    {"person_id": "cp_sam", "service": "slack", "name": "Sam Ortiz", "handle": "sam_o", "role": "waiting", "fonsos": ["agent_clio"], "since_ms": 1798790000000},
+    {"person_id": "cp_lin", "service": "slack", "name": "Lin Park", "handle": "lin.park", "role": "allowed", "fonsos": ["agent_clio"], "since_ms": 1798448340000},
+    {"person_id": "cp_ben", "service": "slack", "name": "Ben", "role": "waiting", "fonsos": ["agent_cedar"], "since_ms": 1798780000000},
+    {"person_id": "cp_max", "service": "discord", "name": "Max", "handle": "max_9", "role": "ignored", "since_ms": 1798700000000}
+  ]
+}

@@ -62,6 +62,22 @@ Take "Ada's MacBook" out of your account? It loses the shared sign-ins and keys,
     ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
     ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
     ¿Quitar «Ada's MacBook» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. Afterwards, no device can approve a new one.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Ningún dispositivo podrá aprobar otro nuevo.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás.
+Take "Ada's MacBook" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others. Afterwards, no device can approve a new one.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+    ¿Quitar «Ada's MacBook» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
 Pair this computer with "Ada's MacBook" (key ab12 cd34)? "Pixel 9" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.
     ¿Vincular «Ada's MacBook» (clave ab12 cd34) con este equipo? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.
     ¿Vincular «Ada's MacBook» (clave ab12 cd34) con Workshop? El equipo nuevo comparte como si lo vincularas a mano y puede traer su app Alfonso. «Pixel 9» lo autorizó.

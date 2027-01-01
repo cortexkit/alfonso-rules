@@ -9,6 +9,8 @@ pub enum Refusal {
     PlanChanged,
     /// The confirmation is too old.
     TooLate,
+    /// By its clock, the confirmation comes from the future. The two clocks differ by more than the service allows.
+    ClocksDiffer,
     /// It has no confirmation from this device, or none any more.
     NotKept,
     /// An update is under way there already.
@@ -43,6 +45,7 @@ pub fn refused(code: &str) -> Refusal {
     match code {
         "plan_stale" => Refusal::PlanChanged,
         "approval_expired" => Refusal::TooLate,
+        "clocks_differ" => Refusal::ClocksDiffer,
         "not_accepted" => Refusal::NotKept,
         "update_running" => Refusal::UpdateRunning,
         "not_an_approver" => Refusal::DoesntCount,
@@ -58,7 +61,7 @@ impl Refusal {
     pub fn then(&self) -> Then {
         match self {
             Self::PlanChanged => Then::ReadAndAskAgain,
-            Self::TooLate | Self::NotKept => Then::AskAgain,
+            Self::TooLate | Self::ClocksDiffer | Self::NotKept => Then::AskAgain,
             Self::UpdateRunning | Self::NothingToUpdate | Self::Not(_) => Then::ReadAnew,
             Self::DoesntCount | Self::NotValid => Then::Stop,
         }

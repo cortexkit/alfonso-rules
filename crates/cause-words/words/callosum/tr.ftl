@@ -1058,6 +1058,16 @@ keep_work_in_new_account = { $computer ->
         [unnamed] Onay isteyen bilgisayar daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
        *[other] { $computer } bilgisayarı daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
     }
+leave_account_keeps_keys = { $main ->
+        [yes] { $last_approver ->
+                [yes] “{ $target }” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+               *[no] “{ $target }” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır.
+            }
+       *[no] { $last_approver ->
+                [yes] “{ $target }” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Artık hiçbir cihaz yenisini onaylayamaz.
+               *[no] “{ $target }” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır.
+            }
+    }
 leave_account_on_this_computer = { $main ->
         [yes] { $last_approver ->
                 [yes] “{ $target }” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.

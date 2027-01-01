@@ -289,7 +289,9 @@ impl World {
                 snapshot: known.snapshot.as_ref(),
                 updates_from_here: FromHere::Offered,
                 counts_there: Some(true),
+                clock_ahead_ms: None,
                 start_sent: known.start_sent,
+                start_refused: false,
             })
             .collect()
     }

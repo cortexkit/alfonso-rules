@@ -17,7 +17,7 @@
 //! | What the new versions of one part bring, when its row is opened | [`ask_notes()`], [`Notes`] |
 //! | A computer's line on the page with the updates | [`offer()`] |
 //! | A Fonso's page: the computer it lives on is behind | [`home_lags()`] |
-//! | The window "Update all computers?" and its button | [`ticks()`], [`offers_all()`], [`order()`] |
+//! | The window "Update all computers?" and its button | [`ticks()`], [`offers_all()`] or [`opens()`], [`order()`] |
 //! | The window that shows how far each one is, and what the app does next | [`where_it_stands()`] |
 //! | The same after the app was closed | [`run_in_sight()`] |
 //! | A computer refuses the yes or the start | [`refused()`] |
@@ -36,7 +36,8 @@
 //!      "state": "failed", "enabled": true, "live": false, "health": "unknown"}]}"#).unwrap();
 //! let seen = |id, name, snapshot| Seen {
 //!     id, name, snapshot: Some(snapshot), here: false, main: false, reach: Reach::Connected,
-//!     updates_from_here: FromHere::NotKnown, counts_there: None, start_sent: false,
+//!     updates_from_here: FromHere::NotKnown, counts_there: None, clock_ahead_ms: None,
+//!     start_sent: false, start_refused: false,
 //! };
 //! let all = [seen("b1", "Birch", &birch), seen("0a", "Oak server", &oak)];
 //!
@@ -105,5 +106,5 @@ pub use run::{
 };
 pub use snapshot::{Phase, Progress, Served, Snapshot, Unreadable};
 pub use table::{Column, Table, TableRow, table};
-pub use together::{Tick, offers_all, order, ticks};
+pub use together::{Opens, Tick, offers_all, opens, order, ticks};
 pub use updates::{OnComputer, Update, ask_notes, updates, with_updates};

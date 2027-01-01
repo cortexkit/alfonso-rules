@@ -986,6 +986,12 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop bilgisayarı daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
     all, on one without a name: Onay isteyen bilgisayar daha önce başka bir CortexKit hesabındaydı. O bilgisayardaki sohbetler, projeler, kayıtlı anahtarlar ve izinler korunsun ve orada yeni hesapla devam edilsin mi?
 
+leave_account_keeps_keys (sentence)
+    last_approver yes, main yes: “studio” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
+    last_approver yes, main no: “studio” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Artık hiçbir cihaz yenisini onaylayamaz.
+    last_approver no, main yes: “studio” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır. Diğerlerinin ana bilgisayarıdır.
+    last_approver no, main no: “studio” hesabınızdan kaldırılsın mı? Eşleştirmeleri ve paylaşılan oturumları sona erer. Kayıtlı anahtarlar kalır.
+
 leave_account_on_this_computer (sentence)
     last_approver yes, main yes: “studio” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Diğerlerinin ana bilgisayarıdır. Artık hiçbir cihaz yenisini onaylayamaz.
     last_approver yes, main no: “studio” hesabınızdan kaldırılsın mı? Paylaşılan oturumları ve anahtarları kaybeder, eşleştirmeleri sona erer. Artık hiçbir cihaz yenisini onaylayamaz.

@@ -1079,6 +1079,16 @@ keep_work_in_new_account = { $computer ->
         [unnamed] Der anfragende Computer war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
        *[other] { $computer } war vorher in einem anderen CortexKit-Konto. Die Chats, Projekte, gespeicherten Schlüssel und Berechtigungen auf dem Computer behalten und dort mit dem neuen Konto weitermachen?
     }
+leave_account_keeps_keys = { $main ->
+        [yes] { $last_approver ->
+                [yes] „{ $target }“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen. Kein Gerät kann weitere Geräte zulassen.
+               *[no] „{ $target }“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Er ist der Hauptcomputer der anderen.
+            }
+       *[no] { $last_approver ->
+                [yes] „{ $target }“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben. Kein Gerät kann weitere Geräte zulassen.
+               *[no] „{ $target }“ aus deinem Konto entfernen? Kopplungen und geteilte Anmeldungen enden. Gespeicherte Schlüssel bleiben.
+            }
+    }
 leave_account_on_this_computer = { $main ->
         [yes] { $last_approver ->
                 [yes] „{ $target }“ aus deinem Konto entfernen? Er verliert geteilte Anmeldungen und Schlüssel. Seine Kopplungen enden. Er ist der Hauptcomputer der anderen. Kein Gerät kann mehr neue Geräte zulassen.

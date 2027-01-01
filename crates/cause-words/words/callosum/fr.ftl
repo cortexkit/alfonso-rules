@@ -1132,6 +1132,16 @@ keep_work_in_new_account = { $computer ->
         [unnamed] L’ordinateur qui demande votre accord était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
        *[other] { $computer } était auparavant dans un autre compte CortexKit. Garder les discussions, projets, clés enregistrées et autorisations de l’ordinateur, et continuer là-bas avec le nouveau compte ?
     }
+leave_account_keeps_keys = { $main ->
+        [yes] { $last_approver ->
+                [yes] Retirer « { $target } » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres. Aucun appareil n’en autorisera d’autre.
+               *[no] Retirer « { $target } » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. C’est l’ordinateur principal des autres.
+            }
+       *[no] { $last_approver ->
+                [yes] Retirer « { $target } » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent. Aucun appareil n’en autorisera d’autre.
+               *[no] Retirer « { $target } » de votre compte ? Associations et sessions partagées cessent. Ses clés locales restent.
+            }
+    }
 leave_account_on_this_computer = { $main ->
         [yes] { $last_approver ->
                 [yes] Retirer « { $target } » de votre compte ? Il perd les sessions et clés partagées. Ses associations cessent. C’est l’ordinateur principal des autres. Aucun appareil ne pourra en autoriser d’autre.

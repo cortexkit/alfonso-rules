@@ -1,0 +1,32 @@
+[package]
+name = "bot-links"
+description = "A Fonso's own bots on GitHub, Slack, Discord and Telegram: what stands on the page, how a bot is connected, who can write to it, and what became of a press, with the words in six languages"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Only the calendar. The moment and the time zone come from the app.
+chrono.workspace = true
+sentences.workspace = true
+service-answers.workspace = true
+serde_json.workspace = true
+# So that "Émile" stands beside "Emil" in a list by name, and gets a label in plain letters.
+unicode-normalization = "0.1.26"
+
+[build-dependencies]
+sentences-build.workspace = true
+
+[dev-dependencies]
+sha2.workspace = true
+hex.workspace = true
+
+# One test program, so that a change in the library links once and not once for each topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

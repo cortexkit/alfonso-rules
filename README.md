@@ -31,6 +31,7 @@
 | [`mail-page`](crates/mail-page) | The Mail page of a Fonso: which addresses it has, whose mail counts, which computer is asked, and what became of a change whose answer was lost. With its words. The connection, the check of the person and the storage stay with the app | iPhone, Android |
 | [`add-computer-page`](crates/add-computer-page) | The page on which a person adds a new computer by the code that it shows: which page stands there, when a yes counts, what the app does next, also after a restart, and the card about it on the other devices. With its words in six languages. The exchange, the signatures and the check stay with the app | iPhone, Android, computers |
 | [`all-computers`](crates/all-computers) | The parts of CortexKit on all of a person’s computers: what each computer says about itself, which versions lag behind, which parts need attention and why, what an update brings, with the notes of each version, whether it can be started from here, and how several computers are updated one after the other with one confirmation. With its words in six languages. It reads and sends nothing itself | computers, iPhone, Android |
+| [`bot-links`](crates/bot-links) | A Fonso’s own bots on GitHub, Slack, Discord and Telegram: what stands on the page “Bot links”, how a bot is connected step by step, who can write to the Fonso, what a press sends, and what became of it when no answer came. With its words in six languages. The connection, the check of the person, the form for the tokens and the setup on GitHub stay with the app | computers, iPhone, Android |
 | [`country-names`](crates/country-names) | The names of countries in six languages, by their two letters, for an app whose system has none to ask. They are from Unicode's CLDR | computers |
 | [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
 | [`devices-page`](crates/devices-page) | The rows, questions and results of that page in six languages. It decides nothing | iPhone, Android |
@@ -152,6 +153,27 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.64.0
+
+**A Fonso’s own bots have a page of their own.** `bot-links` is new and changes nothing in the other crates. It reads what Service Connections says about the bot on GitHub (`github::Bot::read`) and what Chat Bots says about Slack, Discord and Telegram (`chats::List::read`). `page` has the rows of the page, `bot` and `github_bot` what stands behind one, `setup` the steps that connect a bot, and `stay_behind` what the move of a Fonso has to say about them. Every button says what it does (`Does`) and whether it has the check “Verify it’s you” (`asks_check`). For your app:
+
+1. Keep apart what you didn’t ask, what is being read, what didn’t answer and what did (`Source`). An answer that can’t be read never means “no bot”, and then nothing can be connected.
+2. Send a `Change` once. Hand its answer to `answered` or `refused`; the body of a refused call may go to either. If none came, read the list on a fresh connection and hand it to `lost`. `After` then says whether a button is back, whether to read anew, and which token has to go out of the vault. **Nothing is sent again without a press.**
+3. A token never comes into the crate. `Tokens::form` names the vault’s provider and fields, your vault form saves them, and the id that the vault answers goes into `Tokens::connect`. If the person leaves in between, `Tokens::leave` takes the token back.
+4. Draw `BotPage::switch_on` if it’s there: that bot came back with a restore and stays off until the person switches it on, because the old computer may still be using it.
+5. At the end of the row that leads to the page stands `PageWords::needs_you`, if there is something: bots that are switched off, or how many people wait for a yes. Put it nowhere else. Strangers can be among those people, so it’s no reason for a notice.
+
+**Updating other computers takes the clocks and a refused start into account.** `Seen` has two more members:
+
+- `clock_ahead_ms`: the `read_at_ms` of an answer less your device’s time when it came, and `None` for an answer that was kept. A computer refuses what was confirmed by a clock that differs by more than five minutes. So from four minutes on, its row says that and can’t be ticked (`Why::ClocksDiffer`). If it refuses all the same, that’s `Refusal::ClocksDiffer`.
+- `start_refused`: set it with every refusal of a start but `not_ready`, which is a lost answer, and take it away when that computer accepts a new yes. Without it, a computer that keeps the yes and refuses to start would be asked over and over, and no other one would get its turn. `Why::StartThere` is such a reason.
+
+**One computer with updates has a button, too.** `opens` says which one stands below the computers: the one for all, the one for a single computer, or none. `words::open` and `words::open_title` have its text and the window’s title. If your app has a button in each computer’s row, stay with `offers_all`.
+
+**The chat’s own libraries are newer.** With `cortexkit-occipital-chat-list` 0.1.1, a chat that went on with another program isn’t asked for over and over any more. What’s on the screen stays. `cortexkit-occipital-call-view` 0.1.1 comes along. If your app names them itself, take the same versions.
+
+**New reasons and questions, in six languages.** Connected Devices asks differently before a computer leaves the account, because saved keys stay on it. Backup and Restore says when an account has no cloud backup. Fonsos and Projects asks a phone before a project moves into another workspace, and has four more reasons for restoring and moving.
 
 ### Moving to 0.63.0
 

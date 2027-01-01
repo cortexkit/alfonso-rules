@@ -395,7 +395,9 @@ fn whatever_the_computers_say_the_rules_hold() {
                     FromHere::NotKnown,
                 ]),
                 counts_there: dice.one(&[Some(true), Some(true), Some(false), None]),
+                clock_ahead_ms: None,
                 start_sent: false,
+                start_refused: false,
             })
             .collect();
         check(&seen, &raw);

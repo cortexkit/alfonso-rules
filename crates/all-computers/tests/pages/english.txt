@@ -223,6 +223,12 @@ The window that updates several computers
   on an unnamed computer
   Update all computers…
   Update all computers?
+  Update Birch…
+  Update Birch?
+  Fonsos on Birch stop for about a minute, then go on by themselves.
+  Update the computer…
+  Update the computer?
+  Fonsos on the computer stop for about a minute, then go on by themselves.
   Fonsos on each computer stop for about a minute, then go on by themselves.
   Fonsos on each computer stop for about a minute, then go on by themselves. The computers go one after the other.
   Fonsos on each computer stop for about a minute, then go on by themselves. Birch comes last, because Alfonso restarts with it.
@@ -281,6 +287,8 @@ How far they are
   PlanChanged: The computer has different updates now. Look at them and confirm once more.
   TooLate: More time has passed than one confirmation allows. Confirm once more.
   TooLate: More time has passed than one confirmation allows. Confirm once more.
+  ClocksDiffer: The clocks of this device and Oak server differ too much. Check the time on both, then confirm once more.
+  ClocksDiffer: The clocks of this device and the computer differ too much. Check the time on both, then confirm once more.
   NotKept: Oak server doesn’t have your confirmation any more. Confirm once more.
   NotKept: The computer doesn’t have your confirmation any more. Confirm once more.
   UpdateRunning: Another update is under way there.
@@ -340,6 +348,8 @@ Each sentence
   Not(NoRoom): Its disk has no room for the backup before the update.
   Not(Unfinished): An earlier update or Setup has to be finished there first.
   Not(NotChecked): It hasn’t finished checking for updates yet.
+  Not(ClocksDiffer): Its clock and this device’s differ too much. Check the time on both.
+  Not(StartThere): The update couldn’t be started from here. Start it there.
   Not(Other(None)): It can’t be updated from here at the moment.
   UpToDate: Up to date
   Unknown: It isn’t known whether it has updates.

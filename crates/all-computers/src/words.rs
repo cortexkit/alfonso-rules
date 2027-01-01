@@ -6,7 +6,7 @@
 use sentences::{Filling, Language, Of, Sentence};
 
 use crate::{
-    Because, Below, Brief, Cell, ComputerName, Group, Line, Next, Notes, Offer, OnComputer,
+    Because, Below, Brief, Cell, ComputerName, Group, Line, Next, Notes, Offer, OnComputer, Opens,
     PartRow, Phase, Progress, Refusal, RunLine, RunState, Served, Shows, Stand, Tick, TroubledPart,
     Update, Which, Why,
 };
@@ -216,6 +216,8 @@ fn not_now(language: Language, why: &Why) -> Sentence {
         Why::NoRoom => w::no_room(language),
         Why::Unfinished => w::unfinished(language),
         Why::NotChecked => w::not_checked(language),
+        Why::ClocksDiffer => w::clocks_differ(language),
+        Why::StartThere => w::start_there(language),
         Why::Other(_) => w::not_from_here(language),
     }
 }
@@ -324,6 +326,24 @@ pub fn update_all(language: Language) -> Sentence {
     w::update_all(language)
 }
 
+/// The same for the button of [`opens`](crate::opens).
+#[must_use]
+pub fn open(language: Language, opens: &Opens) -> Sentence {
+    match opens {
+        Opens::All => update_all(language),
+        Opens::One(ComputerName { id, name }) => w::open_one(language, computer_in(id, name)),
+    }
+}
+
+/// The title of the window that this button opens.
+#[must_use]
+pub fn open_title(language: Language, opens: &Opens) -> Sentence {
+    match opens {
+        Opens::All => update_all_title(language),
+        Opens::One(ComputerName { id, name }) => w::open_one_title(language, computer_in(id, name)),
+    }
+}
+
 /// The title of that window.
 #[must_use]
 pub fn update_all_title(language: Language) -> Sentence {
@@ -339,7 +359,10 @@ pub fn what_happens(
     here: Option<&ComputerName>,
 ) -> Sentence {
     match here {
-        _ if ticked.len() < 2 => w::what_happens(language),
+        _ if ticked.is_empty() => w::what_happens(language),
+        _ if let [one] = ticked => {
+            w::what_happens_on_one(language, computer_in(&one.id, &one.name))
+        }
         Some(ComputerName { id, name }) => {
             w::what_happens_here_last(language, computer_in(id, name))
         }
@@ -515,6 +538,7 @@ pub fn refused(language: Language, refusal: &Refusal, id: &str, name: &str) -> S
     match refusal {
         Refusal::PlanChanged => w::refused_changed(language, computer()),
         Refusal::TooLate => w::refused_too_late(language),
+        Refusal::ClocksDiffer => w::refused_clocks(language, computer()),
         Refusal::NotKept => w::refused_not_kept(language, computer()),
         Refusal::UpdateRunning => w::busy(language),
         Refusal::DoesntCount => w::doesnt_count(language, computer()),

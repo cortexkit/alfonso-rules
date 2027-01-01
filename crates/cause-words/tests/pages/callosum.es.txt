@@ -1014,6 +1014,12 @@ keep_work_in_new_account (sentence)
     all, on Laptop: Laptop estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
     all, on one without a name: El equipo que pide la confirmación estaba antes en otra cuenta de CortexKit. ¿Conservar los chats, proyectos, claves guardadas y permisos de ese equipo, y seguir allí con la cuenta nueva?
 
+leave_account_keeps_keys (sentence)
+    last_approver yes, main yes: ¿Quitar «studio» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
+    last_approver yes, main no: ¿Quitar «studio» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Ningún dispositivo podrá aprobar otro nuevo.
+    last_approver no, main yes: ¿Quitar «studio» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas. Es el equipo principal de los demás.
+    last_approver no, main no: ¿Quitar «studio» de tu cuenta? Pierde vinculaciones y sesiones compartidas. Conserva las claves guardadas.
+
 leave_account_on_this_computer (sentence)
     last_approver yes, main yes: ¿Quitar «studio» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Es el equipo principal de los demás. Ningún dispositivo podrá aprobar otro nuevo.
     last_approver yes, main no: ¿Quitar «studio» de tu cuenta? Perderá las sesiones y claves de API compartidas y todas sus vinculaciones. Ningún dispositivo podrá aprobar otro nuevo.

@@ -1,0 +1,14 @@
+{
+  "connect_bot": {"bot_id": "cb_new"},
+  "connect_workspace": {},
+  "set_agent": {},
+  "remove_bot": {"credential": "cred_telegram_clio"},
+  "remove_bot_of_slack": {},
+  "link_me_on_telegram": {"code": "K7M2QX", "open_url": "https://t.me/clio_orders_bot?start=K7M2QX", "expires_at_ms": 1798790600000, "expires_in_ms": 600000},
+  "link_me_on_slack": {"code": "K7M2QX", "expires_at_ms": 1798790600000, "expires_in_ms": 600000},
+  "allow": {},
+  "ignore": {},
+  "remove_person": {},
+  "remove_person_later": {"erase_pending": true},
+  "refusals": ["operator_only", "verify_refused", "bad_request", "not_found", "agent_unknown", "already_connected", "token_refused", "token_missing", "vault_unavailable", "service_unreachable", "one_fonso_per_app", "slack_not_connected", "person_changed", "owner_is_for_all", "store_damaged"]
+}

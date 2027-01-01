@@ -202,6 +202,50 @@
     }
   },
   {
+    "summary": "Take \"Ada's MacBook\" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.",
+    "words": {
+      "code": "leave_account_keeps_keys",
+      "values": {
+        "last_approver": "no",
+        "main": "no",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Take \"Ada's MacBook\" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. Afterwards, no device can approve a new one.",
+    "words": {
+      "code": "leave_account_keeps_keys",
+      "values": {
+        "last_approver": "yes",
+        "main": "no",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Take \"Ada's MacBook\" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others.",
+    "words": {
+      "code": "leave_account_keeps_keys",
+      "values": {
+        "last_approver": "no",
+        "main": "yes",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
+    "summary": "Take \"Ada's MacBook\" out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others. Afterwards, no device can approve a new one.",
+    "words": {
+      "code": "leave_account_keeps_keys",
+      "values": {
+        "last_approver": "yes",
+        "main": "yes",
+        "target": "Ada's MacBook"
+      }
+    }
+  },
+  {
     "summary": "Pair this computer with \"Ada's MacBook\" (key ab12 cd34)? \"Pixel 9\" allowed it. The new one shares like one you pair by hand, and may bring its own Alfonso.",
     "words": {
       "code": "pair_approved_computer",

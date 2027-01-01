@@ -265,6 +265,9 @@ network_metered = Las subidas automáticas están en espera porque es posible qu
     .short = Subidas en espera: los datos podrían tener coste
     .help = Usa otra red o permite las subidas en redes que pueden cobrar según el consumo de datos.
 
+no_backup = Esta cuenta no tiene ninguna copia de seguridad en la nube.
+    .help = Comprueba que has iniciado sesión en la cuenta cuya copia de seguridad quieres restaurar.
+
 not_enough_disk_space = { $computer ->
         [here] No hay espacio suficiente en este equipo para hacer la copia de seguridad.
         [unnamed] No hay espacio suficiente en ese equipo para hacer la copia de seguridad.

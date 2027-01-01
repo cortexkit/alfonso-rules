@@ -1331,6 +1331,19 @@ keep_work_in_new_account = { $computer ->
        *[other] { $computer } was in another CortexKit account. Keep its chats, projects, saved keys and permissions, and go on there?
     }
 
+# The same question since version 0.1.22. The sign-ins that the account shares end on the computer, and keys that were saved on it stay. The
+# older text said that it loses the keys, too. $main and $last_approver add the same warnings, and the same limit of 200 characters holds.
+leave_account_keeps_keys = { $main ->
+        [yes] { $last_approver ->
+                [yes] Take “{ $target }” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others. Afterwards, no device can approve a new one.
+               *[no] Take “{ $target }” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. It’s the main computer of your others.
+            }
+       *[no] { $last_approver ->
+                [yes] Take “{ $target }” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it. Afterwards, no device can approve a new one.
+               *[no] Take “{ $target }” out of your account? Its pairings and shared sign-ins end. Saved keys stay on it.
+            }
+    }
+
 # Asked on the computer that leaves the account; $target is its own name. Must not sound like signing out for a while: the computer loses what it
 # shares through the account, and its pairings end. $main: the other computers use this one as their main computer, and lose it.
 # $last_approver: after this yes, no device is left that can let a new one into the account. “A new one” is a new device. Both are warnings, and

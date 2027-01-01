@@ -10,10 +10,58 @@ agents_and_projects_too_old = Zuerst „Fonsos und Projekte“ aktualisieren
 fonsos_not_taken_over = Die Fonsos aus der Sicherung übernehmen
     .help = In der Sicherung steht nicht, von welchem Computer sie ist. Deshalb wurden die Fonsos nicht automatisch übernommen. Du kannst das unter „Computer“ tun.
 
+connect_first = { $computer ->
+        [missing] Den Computer zuerst mit einem deiner anderen Computer verbinden
+       *[other] Den Computer zuerst mit { $computer } verbinden
+    }
+    .help = { $computer ->
+        [missing] Der verlorene Computer hat seine Fonsos mit deinen anderen Computern geteilt. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit einem davon. Starte die Wiederherstellung danach noch einmal.
+       *[other] Der verlorene Computer hat seine Fonsos mit deinen anderen Computern geteilt. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit { $computer }. Starte die Wiederherstellung danach noch einmal.
+    }
+other_group = Diese Sicherung lässt sich nicht auf einem Computer wiederherstellen, der schon zu einem Verbund mit anderen Computern gehört.
+    .help = Stelle sie auf einem Computer wieder her, der zu keinem solchen Verbund gehört.
+fonsos_waiting_for_fleet = Warten, bis dein Hauptcomputer erreichbar ist
+    .help = Dann kommen die Fonsos des verlorenen Computers von selbst zurück. Falls der Hauptcomputer ausgeschaltet ist, schalte ihn ein.
+projects_need_folder = { $projects ->
+        [one] Einen Ordner für das Projekt { $projects } auswählen
+       *[other] Ordner für diese Projekte auswählen: { $projects }
+    }
+    .help = { $projects ->
+        [one] { $computer ->
+                [here] Der Ordner war auf dem verlorenen Computer. Wähle aus, wo die Dateien des Projekts auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+                [unnamed] Der Ordner war auf dem verlorenen Computer. Wähle aus, wo die Dateien des Projekts auf dem Computer mit der wiederhergestellten Sicherung liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+               *[other] Der Ordner war auf dem verlorenen Computer. Wähle aus, wo die Dateien des Projekts auf { $computer } liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+            }
+       *[other] { $computer ->
+                [here] Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+                [unnamed] Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf dem Computer mit der wiederhergestellten Sicherung liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+               *[other] Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf { $computer } liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
+            }
+    }
+recovery_open = Du kannst noch keinen neuen Hauptcomputer wählen. Deine Computer führen noch die Berechtigungen zusammen, die für sie alle gelten. Computer, auf denen das noch läuft: { $computers }.
+    .help = Warte, bis das abgeschlossen ist, und wähle dann den neuen Hauptcomputer.
+move_part_not_on_target = „{ $part }“ lässt sich auf { $computer } nicht verwenden. Der Fonso braucht diesen Teil von CortexKit.
+    .help = Prüfe auf { $computer } in Alfonso, ob dieser Teil installiert ist und läuft. Versuch dann noch einmal, den Fonso zu verschieben.
+name_taken_in_workspace = { $project ->
+        [missing] Im Arbeitsbereich „{ $workspace }“ gibt es schon einen Fonso namens { $name }.
+       *[other] Im Arbeitsbereich „{ $workspace }“ gibt es schon einen Fonso namens { $name }, und zwar im Projekt „{ $project }“.
+    }
+    .help = Ein Fonso in dem Projekt, das du verschieben willst, heißt genauso. Gib einem der beiden einen anderen Namen und verschiebe das Projekt dann noch einmal.
+reports_across_workspaces = { $workspace ->
+        [missing] { $fonso } berichtet an { $supervisor }, und { $supervisor } zieht nicht mit um.
+       *[other] { $fonso } berichtet an { $supervisor }, und { $supervisor } bleibt im Arbeitsbereich „{ $workspace }“.
+    }
+    .help = Beide müssen im selben Arbeitsbereich sein. Ändere, an wen { $fonso } berichtet, und verschiebe das Projekt dann noch einmal.
+more_reports_across_workspaces = { $count ->
+        [0] Weitere Fonsos berichten an jemanden, der nicht mit umzieht.
+        [one] Ein weiterer Fonso berichtet an jemanden, der nicht mit umzieht.
+       *[other] { $count } weitere Fonsos berichten an jemanden, der nicht mit umzieht.
+    }
 ask_create_project = Projekt „{ $name }“ auf „{ $computer }“ erstellen?
 ask_create_project_in = Projekt „{ $name }“ im Arbeitsbereich „{ $workspace }“ auf „{ $computer }“ erstellen?
 ask_create_project_and_workspace = Den Arbeitsbereich „{ $workspace }“ auf „{ $computer }“ anlegen und darin das Projekt „{ $name }“ erstellen?
 ask_create_workspace = Arbeitsbereich „{ $name }“ auf „{ $computer }“ erstellen?
+ask_move_project_to_workspace = Auf „{ $computer }“ das Projekt „{ $name }“ in den Arbeitsbereich „{ $workspace }“ verschieben?
 ask_mail_assign = Darf „{ $fonso }“ die E-Mails an „{ $address }“ auf „{ $computer }“ lesen?
 ask_mail_assign_and_limit = „{ $fonso }“ erlauben, auf „{ $computer }“ die E-Mails an „{ $address }“ zu lesen, und ihm auf allen Computern den Zugriff auf andere E-Mails entziehen?
 ask_mail_move = Auf „{ $computer }“ die E-Mails an „{ $address }“ stattdessen „{ $fonso }“ zuweisen?

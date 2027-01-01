@@ -108,10 +108,12 @@ fn an_answer_without_names_makes_no_list() {
 }
 
 #[test]
-fn only_a_transient_vault_error_allows_another_read() {
+fn a_vault_is_asked_again_after_a_passing_error_and_while_it_does_not_know_the_list_yet() {
     for line in include_str!("../fixtures/copies.jsonl").lines() {
         let case: Value = serde_json::from_str(line).unwrap();
-        assert!(!copies_again(&case["reply"]), "{}", case["case"]);
+        // A computer that has just joined again has no list in the vault until the two have connected.
+        let later = matches!(case["case"].as_str(), Some("no_list" | "unknown"));
+        assert_eq!(copies_again(&case["reply"]), later, "{}", case["case"]);
     }
     for code in ["vault_locked", "store_error", "other_failure"] {
         let error = json!({"error": {"code":code, "class":"transient"}});

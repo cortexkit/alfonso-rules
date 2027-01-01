@@ -329,7 +329,7 @@ impl Pane {
         if !all || !touched.is_empty() {
             changes.extend(self.rows.update(parts, &touched).changes);
         }
-        if self.works != drawn.works() {
+        if self.list.is_empty() || self.works != drawn.works() {
             self.works = drawn.works();
             let working = ViewChange::Working(self.works);
             changes.extend(self.rows.set(parts, working).changes);
@@ -354,7 +354,7 @@ impl Pane {
             self.top = below.clone().find(has).cloned();
         }
         let mut anew = steps::View::new(self.level.view(), alfonso_chat_facts::Language::English);
-        anew.set(parts, ViewChange::Working(self.rows.has_worked()));
+        anew.set(parts, ViewChange::Remembers(self.rows.memory()));
         anew.set(parts, ViewChange::Working(self.works));
         let anew: Vec<Row> = anew.rows().cloned().collect();
         same("rows by their changes", &self.list, &anew);

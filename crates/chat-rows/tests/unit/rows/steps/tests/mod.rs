@@ -6,6 +6,7 @@
 mod goes_on;
 mod limits;
 pub(in crate::rows) mod made_up;
+mod marked;
 
 use std::collections::HashMap;
 
@@ -210,7 +211,9 @@ pub(in crate::rows) struct Watched {
     language: crate::Language,
     chosen: HashMap<Arc<str>, bool>,
     working: bool,
+    told_working: bool,
     worked: bool,
+    folded: Vec<Arc<str>>,
     pub(in crate::rows) view: View,
     list: Vec<Row>,
     drawn: super::list::tests::Drawn,
@@ -237,7 +240,9 @@ impl Watched {
             settings,
             chosen: HashMap::new(),
             working: false,
+            told_working: false,
             worked: false,
+            folded: Vec::new(),
             list: Vec::new(),
             drawn: Default::default(),
             lines: Vec::new(),
@@ -257,23 +262,52 @@ impl Watched {
         // A choice under a new key is taken from the view, since the rows
         // made from the top know nothing of the ones before.
         self.chosen = self.view.chosen().clone();
-        let chosen = self
+        let chosen: HashMap<_, _> = self
             .chosen
             .iter()
             .map(|(key, open)| (key.to_string(), *open))
             .collect();
-        let expected = rows_with(
-            items,
-            &self.settings,
-            &chosen,
-            match (self.working, self.worked) {
-                (true, _) => Live::Works,
-                (false, true) => Live::HasWorked,
-                (false, false) => Live::Rests,
-            },
-            facts,
-            self.language,
-        );
+        let folded = self
+            .folded
+            .iter()
+            .rev()
+            .find(|key| parts.get(key).is_some());
+        let mut live = match (self.working, self.worked) {
+            (true, _) => Live::Works,
+            (false, true) => Live::HasWorked,
+            (false, false) => Live::Rests,
+        };
+        if let Some(key) = folded {
+            let running = fold::running_keys(items, &self.settings, facts);
+            if let Some(last) = running.iter().position(|id| id == &**key)
+                && !chosen.contains_key(&fold::stretch_key(&running[0]))
+            {
+                self.folded = running[..=last]
+                    .iter()
+                    .map(|id| id.as_str().into())
+                    .collect();
+                live = Live::Marked {
+                    working: self.working,
+                    folded: last + 1,
+                };
+            } else {
+                self.folded.clear();
+            }
+        } else {
+            self.folded.clear();
+        }
+        let expected = rows_with(items, &self.settings, &chosen, live, facts, self.language);
+        // A mark whose parts have nothing to say has no line, and is none from then on.
+        if let Some(first) = self.folded.first() {
+            let line = fold::stretch_key(first);
+            let shut = |row: &super::super::Row| {
+                row.key == line
+                    && matches!(row.what, super::super::What::Stretch { open: false, .. })
+            };
+            if !expected.iter().any(shut) {
+                self.folded.clear();
+            }
+        }
         equal("in steps", &grouped(&self.view, parts), &expected)?;
         apply(&mut self.list, changes)?;
         equal("by the changes", &self.list, &rows)?;
@@ -340,18 +374,25 @@ impl Watched {
 
     fn set(&mut self, parts: &Parts, change: ViewChange) -> ChangeSet {
         match &change {
-            ViewChange::Level(settings) => self.settings = settings.clone(),
+            ViewChange::Level(settings) => {
+                if self.settings != *settings {
+                    self.folded.clear();
+                }
+                self.settings = settings.clone();
+            }
             ViewChange::Language(language) => self.language = *language,
             ViewChange::Opened { key, open } => {
+                self.forget(key);
                 self.chosen.insert(key.clone(), *open);
             }
             ViewChange::Forgotten(keys) => {
+                for key in keys {
+                    self.forget(key);
+                }
                 self.chosen.retain(|key, _| !keys.contains(key));
             }
-            ViewChange::Working(working) => {
-                self.working = *working;
-                self.worked |= *working;
-            }
+            ViewChange::Working(working) => self.works_from_now(*working),
+            ViewChange::Remembers(_) => panic!("a new pane restores memory separately"),
         }
         let forgotten = match &change {
             ViewChange::Forgotten(keys) => keys.clone(),
@@ -362,6 +403,38 @@ impl Watched {
             assert!(!self.view.chosen().contains_key(&key), "{key} is forgotten");
         }
         changes
+    }
+
+    fn works_from_now(&mut self, working: bool) {
+        if working
+            && !self.working
+            && self.told_working
+            && self.settings.stretches == Stretches::Collapsed
+            && self.folded.is_empty()
+            && let Some(line) = self
+                .list
+                .iter()
+                .rev()
+                .find(|row| matches!(row.what, What::Line { .. }))
+            && matches!(line.what, What::Line { open: false, .. })
+            && !self.chosen.contains_key(&line.key)
+            && let Some((_, keys)) = self.lines.iter().find(|(key, _)| *key == line.key)
+        {
+            self.folded.clone_from(keys);
+        }
+        self.told_working = true;
+        self.working = working;
+        self.worked |= working;
+    }
+
+    fn forget(&mut self, line: &str) {
+        if self
+            .folded
+            .first()
+            .is_some_and(|first| fold::stretch_key(first) == line)
+        {
+            self.folded.clear();
+        }
     }
 }
 
@@ -413,7 +486,20 @@ impl Bench {
         Ok(all)
     }
 
+    /// The Fonso begins or stops, and the next change has the parts of that moment.
+    fn works_from_now(&mut self, working: bool) {
+        for watched in &mut self.views {
+            watched.works_from_now(working);
+            watched.view.works_from_now(working);
+        }
+    }
+
     fn set(&mut self, nth: usize, change: ViewChange) -> Result<(usize, usize), String> {
+        let changes = self.set_changes(nth, change)?;
+        Ok((changes.parts, changes.rows()))
+    }
+
+    fn set_changes(&mut self, nth: usize, change: ViewChange) -> Result<ChangeSet, String> {
         let watched = &mut self.views[nth];
         let changes = watched.set(&self.parts, change);
         if self.checks {
@@ -421,7 +507,7 @@ impl Bench {
                 .check(&self.parts, &self.items, &self.facts, &changes)
                 .map_err(|error| format!("view {nth}: {error}"))?;
         }
-        Ok((changes.parts, changes.rows()))
+        Ok(changes)
     }
 
     fn set_all(&mut self, change: &ViewChange) -> Result<(), String> {

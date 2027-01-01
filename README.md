@@ -151,6 +151,18 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.60.0
+
+**Folded work stays folded when a Fonso goes on.** Somebody opens a chat while it's quiet, and its last steps stand there as one line. When the Fonso goes on in the same stretch, that line stays shut, and the new steps stand below it. Once the stretch ends, the line takes them in. A press on the line opens the whole stretch. Until now the line opened by itself and pushed away what was in sight. For your window:
+
+1. Say `ViewChange::Working` right after making a row view, also when the Fonso isn't working. The first one only says how things are.
+2. When new parts and "the Fonso works" can reach you at the same moment, call `View::works_from_now(works)` before `View::update`. Otherwise the first step of a turn joins the shut line. The rows follow with that `update`, or with the next `set`.
+3. If a pane stays in sight and you make its view anew, say what the person has opened, then `ViewChange::Remembers(old_view.memory())`, then `Working` with what holds now.
+
+**A phone that never approved anything can remove a lost computer, too.** It has no approval key yet, and until now the page ended with "This phone can’t approve anything for your account yet." `remove-computer` has a new order for it: `Do::MakeKey` (`Operation::MakeKey` in `Managed`), answered with `key_made`. Make the phone's approval key and register it inside one check of the person; a key that exists already is the one, and one whose registration got no answer is registered again. Begin with `Removal::without_key` if the phone knows that it has none. **The order can come in every visit,** because the account may not know a key that the phone believes in. A `match` on `Do` or `Operation` stops compiling until it handles it.
+
+**The list of a lost computer's keys comes more often.** Right after a computer has joined the account again, the vault doesn't know its list for a while. `copies_again` is true for `no_list` and `unknown` now. Ask again every few seconds while the page is open and nothing is signed, and never after an answer with a `check_id`.
+
 ### Moving to 0.59.0
 
 **The pairing code of a computer that has Alfonso already works on the page that adds a computer.** Such a code begins with `ckpair:`. Whether it

@@ -585,7 +585,17 @@ fn change(bench: &mut Bench, (does, seed): Op) -> Result<(), String> {
         }
         Doing::Work => {
             let working = of.chance(60);
-            bench.set_all(&ViewChange::Working(working))?;
+            if of.chance(30)
+                && let Some(items) = changed(Doing::Append, &bench.items, of)
+            {
+                bench.works_from_now(working);
+                let touched = bench.take(items, &open_by);
+                bench.update(&touched)?;
+            } else if of.chance(50) {
+                bench.set_all(&ViewChange::Working(working))?;
+            } else {
+                bench.set(of.below(bench.views.len()), ViewChange::Working(working))?;
+            }
         }
         Doing::Level => {
             let nth = of.below(bench.views.len());
@@ -718,6 +728,7 @@ fn play(seed: u64, ops: &[Op]) -> Result<(), String> {
     };
     let mut at = 0;
     catch_unwind(AssertUnwindSafe(|| {
+        bench.set_all(&ViewChange::Working(false))?;
         for op in ops {
             change(&mut bench, *op).map_err(|error| format!("change {at}: {error}"))?;
             at += 1;
@@ -749,7 +760,7 @@ fn shortest(seed: u64, mut ops: Vec<Op>) -> Vec<Op> {
     ops
 }
 
-const CHATS: u64 = 3_000;
+const CHATS: u64 = 10_000;
 
 #[test]
 fn made_up_chats_have_the_rows_made_from_the_top_after_every_change() {
@@ -803,7 +814,15 @@ fn two_parts_with_one_id_both_show() {
 fn a_place_that_runs_out_of_numbers_is_numbered_anew() {
     let of = &mut Numbers(3);
     let mut bench = Bench::new(all_settings());
-    let mut items = vec![];
+    let mut items = vec![limits::work(vec![
+        limits::call("first", true),
+        limits::call("mark", true),
+    ])];
+    bench.set_all(&ViewChange::Working(false)).unwrap();
+    let touched = bench.take(items.clone(), &|_| false);
+    bench.update(&touched).unwrap();
+    bench.set_all(&ViewChange::Working(true)).unwrap();
+    items.push(limits::work(vec![limits::call("after", true)]));
     let mut anew = 0;
     for n in 0..60 {
         let entry = Item::Work {
@@ -816,4 +835,14 @@ fn a_place_that_runs_out_of_numbers_is_numbered_anew() {
         bench.update(&touched).unwrap();
     }
     assert!((1..=4).contains(&anew), "{anew}");
+    let view = &bench.views[Level::ALL
+        .iter()
+        .position(|level| *level == Level::Activity)
+        .unwrap()]
+    .view;
+    assert_eq!(
+        &*view.row_of(&bench.parts, "mark").unwrap().key,
+        "run:first"
+    );
+    assert_eq!(&*view.row_of(&bench.parts, "after").unwrap().key, "after");
 }

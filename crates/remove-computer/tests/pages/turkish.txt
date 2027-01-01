@@ -23,6 +23,32 @@ the service didn’t answer
   button Yeniden dene
   close  Kalsın
 
+no passcode, on an iPhone
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Bu telefonda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir parola belirleyin.
+  button Kaldır
+  close  Kalsın
+
+no screen lock, on Android
+  title  Laptop hesabınızdan kaldırılsın mı?
+  text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.
+  card   Neleri kaybeder
+      -  Hesabınızdaki yerini
+      -  Diğer bilgisayarlarınızla ve telefonlarınızla bağlantısını
+  card   Bilgisayarda neler kalır
+      -  Dosyaları ve bilgisayara eşitlenmiş anahtarlar ile parolalar. Anahtarları ve parolaları sonra değiştirin.
+      -  Bulut yedeklemenizi kullandıysa yedeklerinizi hâlâ okuyabilir.
+  line   Bu telefonda ekran kilidi yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir ekran kilidi ayarlayın.
+  button Kaldır
+  close  Kalsın
+
 the question
   title  Laptop hesabınızdan kaldırılsın mı?
   text   Kaybettiğiniz, sattığınız ya da başkasına verdiğiniz bilgisayarlar içindir.

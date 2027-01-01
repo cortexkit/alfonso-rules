@@ -17,6 +17,8 @@
 //! The rules:
 //!
 //! - **Nothing is offered before the service says that it knows this way** ([`offered`]).
+//! - **A phone without an approval key can do it, too** ([`Removal::without_key`]). Somebody whose computer was stolen in the first week has
+//!   never approved anything.
 //! - **The person agrees to what stands there.** The challenge names what the removal takes along. When a later one names something else,
 //!   the question stands there anew and nothing is signed.
 //! - **One signature, one removal.** After a lost answer the same bytes go again. The service answers them for a day with what it did.
@@ -37,7 +39,7 @@ mod words {
 
 pub use keys::{CHECK, Copies, KeyList, KeyNames, KeyPage, KeyRow, KeysLeft, NAMES, copies_again};
 pub use page::{Button, Card, Offer, Page, Press, Say, Why, offer};
-pub use removal::{Decision, Do, Managed, Operation, Preview, Removal, Signed};
+pub use removal::{Decision, Do, Keyed, Lock, Managed, Operation, Preview, Removal, Signed};
 pub use wire::{Came, Entry, Listed, Refusal, Reply, Roster, offered};
 
 /// Where [`Do::Ask`] goes, as a POST with the phone's own token, at the push service.

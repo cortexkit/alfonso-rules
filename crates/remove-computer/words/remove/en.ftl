@@ -30,6 +30,9 @@ last_approver = After this, none of your devices can approve a new one.
 unreached = Your account didn’t answer, so nothing can be removed now.
 changed = Something changed on your account. Read it again.
 too_late = That took too long, so nothing was removed. You can still do it.
+# The person pressed, and nobody can be checked on this phone: on an iPhone, and on Android. “Settings” is the phone’s own app.
+no_passcode = This phone has no passcode, so it can’t check that it’s you. Set one up in Settings first.
+no_screen_lock = This phone has no screen lock, so it can’t check that it’s you. Set one up in Settings first.
 remove = Remove it
 keep = Keep it
 try_again = Try again

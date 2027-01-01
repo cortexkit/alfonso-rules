@@ -2,7 +2,9 @@
 //! handle leaves memory. A fresh challenge cannot inherit consent: the client doesn't expose
 //! the target's registration generation, and a computer can join again with the same keys.
 
-use super::{Entry, Facts, HOLDS_MS, Note, Question, Refusal, Removal, Removed, Stage, wire};
+use super::{
+    Agreed, Entry, Facts, HOLDS_MS, Keyed, Note, Question, Refusal, Removal, Removed, Stage, wire,
+};
 use crate::{Page, Say};
 
 /// A checked challenge and the exact facts read from it. `prepared` is single-use.
@@ -40,6 +42,8 @@ pub enum Decision<R> {
 
 /// What to do once, using the same client. Return the number with the result on this same visit.
 pub enum Operation<P, R> {
+    /// Make and register the approval key, as with [`crate::Do::MakeKey`]. Return it via [`Managed::key_made`].
+    MakeKey(u64),
     /// Obtain a new checked challenge. Return it via [`Managed::prepared`].
     Prepare(u64),
     /// Ask for identity confirmation, sign and send. Return via [`Managed::decided`].
@@ -112,6 +116,7 @@ impl<P, R> Managed<P, R> {
             m.ask(None, now);
         }
         let op = match m.stage {
+            Stage::MakingKey => Operation::MakeKey(m.number),
             Stage::Asking { .. } => Operation::Prepare(m.number),
             Stage::Signing(_) => Operation::Confirm(m.number, self.prepared.take()?),
             Stage::ClientRetry => match self.retry.take() {
@@ -124,19 +129,28 @@ impl<P, R> Managed<P, R> {
         Some(op)
     }
 
+    /// What became of the approval key.
+    pub fn key_made(&mut self, number: u64, keyed: Keyed, now: i64) {
+        self.inner.key_made(number, keyed, now);
+    }
+
     /// A checked challenge, a refusal, or `Err(None)` when no answer came.
     pub fn prepared(&mut self, number: u64, result: Result<Preview<P>, Option<Refusal>>, now: i64) {
         let m = &mut self.inner;
-        let Stage::Asking { since, .. } = m.stage else {
+        let Stage::Asking { since, agreed } = &m.stage else {
             return;
         };
+        // A press for an earlier challenge isn't carried over, because its registration may have been another one. Before the first
+        // challenge there was none.
+        let agreed = agreed.clone().filter(|agreed| *agreed == Agreed::Unasked);
+        let since = *since;
         if !m.handed || number != m.number {
             return;
         }
         let preview = match result {
             Ok(p) if wire::asks_for(&p.entries, &m.device) => p,
             Ok(_) => return m.go(Stage::Refused(Refusal::Other)),
-            Err(Some(reason)) => return m.go(Stage::Refused(reason)),
+            Err(Some(reason)) => return m.refused_to_ask(reason, agreed.is_some()),
             Err(None) => {
                 m.note = Some(Note::Unreached);
                 return m.go(Stage::Unasked);
@@ -150,7 +164,7 @@ impl<P, R> Managed<P, R> {
                 facts,
                 until: since.saturating_add(HOLDS_MS),
             },
-            None,
+            agreed.as_ref(),
             now,
         );
     }

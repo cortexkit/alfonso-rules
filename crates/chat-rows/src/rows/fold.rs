@@ -107,6 +107,7 @@ pub(super) struct Stretch<'a> {
     /// The chat's newest stretch.
     pub newest: bool,
     pub summary: Summary,
+    pub folded: Vec<String>,
     pub parts: Vec<Part<'a>>,
 }
 
@@ -131,6 +132,18 @@ pub enum Live {
     /// It has, and has stopped. What it was doing last stays open.
     HasWorked,
     Works,
+    /// Keep the first `folded` visible parts of the running stretch under a
+    /// shut line. Only the parts after them stand open.
+    Marked {
+        working: bool,
+        folded: usize,
+    },
+}
+
+impl Live {
+    pub(super) fn working(self) -> bool {
+        matches!(self, Self::Works | Self::Marked { working: true, .. })
+    }
 }
 
 impl From<bool> for Live {
@@ -170,24 +183,14 @@ pub(super) fn shown<'a>(
     )
 }
 
-/// [`shown`], with each call whose view serves a `summary` that `facts`
-/// hold sorted and worded by the shared chat library
-/// ([`tools::summarised`]).
-pub(super) fn shown_with<'a>(
-    items: &'a [Item],
-    view: &View,
-    chosen: &HashMap<String, bool>,
-    live: Live,
-    facts: &dyn CallFacts,
-    language: Language,
-) -> Vec<Shown<'a>> {
-    // What stands in the chat, in order: an item, a block of calls standing
-    // apart, or the atoms of one stretch.
-    enum Stands<'a> {
-        Item(&'a Item),
-        Apart(Block<'a>),
-        Stretch(Vec<Atom<'a>>),
-    }
+/// What stands in the chat before its stretches are opened or folded away.
+enum Stands<'a> {
+    Item(&'a Item),
+    Apart(Block<'a>),
+    Stretch(Vec<Atom<'a>>),
+}
+
+fn gathered<'a>(items: &'a [Item], view: &View, facts: &dyn CallFacts) -> Vec<Stands<'a>> {
     let mut out: Vec<Stands> = Vec::new();
     // What is folded joins the stretch `out` ends on, or starts one. So a
     // stretch goes on until something else stands in the chat.
@@ -233,6 +236,36 @@ pub(super) fn shown_with<'a>(
         }
     }
 
+    out
+}
+
+fn running(out: &[Stands<'_>]) -> Option<usize> {
+    let end = out
+        .iter()
+        .rposition(|one| !matches!(one, Stands::Item(item) if queued(item)))?;
+    matches!(out.get(end), Some(Stands::Stretch(_))).then_some(end)
+}
+
+#[cfg(test)]
+pub(super) fn running_keys(items: &[Item], view: &View, facts: &dyn CallFacts) -> Vec<String> {
+    let out = gathered(items, view, facts);
+    match running(&out).and_then(|at| out.get(at)) {
+        Some(Stands::Stretch(atoms)) => keys(atoms),
+        _ => Vec::new(),
+    }
+}
+
+/// [`shown`], with each call whose view serves a `summary` that `facts`
+/// hold sorted and worded by the shared chat library ([`tools::summarised`]).
+pub(super) fn shown_with<'a>(
+    items: &'a [Item],
+    view: &View,
+    chosen: &HashMap<String, bool>,
+    live: Live,
+    facts: &dyn CallFacts,
+    language: Language,
+) -> Vec<Shown<'a>> {
+    let out = gathered(items, view, facts);
     let summaries: Vec<Option<Summary>> = out
         .iter()
         .map(|one| match one {
@@ -245,11 +278,11 @@ pub(super) fn shown_with<'a>(
         .iter()
         .rposition(|sum| sum.as_ref().is_some_and(|sum| !sum.phrases.is_empty()));
     // The stretch the Alfonso is in, or was in last: the one the chat ends on.
-    let end = out
-        .iter()
-        .rposition(|one| !matches!(one, Stands::Item(item) if queued(item)));
-    let running =
-        end.filter(|end| live != Live::Rests && matches!(out.get(*end), Some(Stands::Stretch(_))));
+    let running = if live == Live::Rests {
+        None
+    } else {
+        running(&out)
+    };
 
     let mut drawn = Vec::new();
     for (at, (one, summary)) in out.into_iter().zip(summaries).enumerate() {
@@ -258,7 +291,27 @@ pub(super) fn shown_with<'a>(
             Stands::Apart(block) => drawn.push(Shown::Block(block)),
             Stands::Stretch(atoms) => {
                 let summary = summary.unwrap_or_default();
-                if summary.phrases.is_empty() {
+                let Some(first) = atoms.first() else { continue };
+                let id = stretch_key(first.id());
+                let choice = chosen.get(&id).copied();
+                let marked = match live {
+                    Live::Marked { folded, .. }
+                        if view.stretches == Stretches::Collapsed
+                            && running == Some(at)
+                            && choice.is_none() =>
+                    {
+                        folded.min(atoms.len())
+                    }
+                    _ => 0,
+                };
+                // Where the folded parts have nothing to say, no line can stand for them.
+                let folded = atoms
+                    .get(..marked)
+                    .filter(|before| !before.is_empty())
+                    .map(|before| summed_with(before, facts, language))
+                    .filter(|summary| !summary.phrases.is_empty());
+                let marked = if folded.is_some() { marked } else { 0 };
+                if marked == 0 && summary.phrases.is_empty() {
                     for atom in atoms {
                         if let Atom::Item(note) = atom
                             && shows_without_a_line(note)
@@ -269,27 +322,41 @@ pub(super) fn shown_with<'a>(
                     continue;
                 }
                 let is_newest = newest == Some(at);
-                let Some(first) = atoms.first() else { continue };
-                let id = stretch_key(first.id());
-                let choice = chosen.get(&id).copied();
-                let Some(how) = stands(view.stretches, is_newest, running == Some(at), choice)
-                else {
+                let Some(how) = stands(
+                    view.stretches,
+                    is_newest,
+                    running == Some(at) && marked == 0,
+                    choice,
+                ) else {
                     continue;
+                };
+                let (summary, folded, parts) = match (how, folded) {
+                    (How::Line, Some(summary)) => {
+                        let (before, after) = atoms.split_at(marked);
+                        (summary, keys(before), parts(after))
+                    }
+                    (How::Line, None) => (summary, keys(&atoms), Vec::new()),
+                    _ => (summary, Vec::new(), parts(&atoms)),
                 };
                 drawn.push(Shown::Stretch(Stretch {
                     id,
                     how,
                     newest: is_newest,
                     summary,
-                    parts: parts(&atoms),
+                    folded,
+                    parts,
                 }));
             }
         }
     }
-    if live == Live::Works {
+    if live.working() {
         drawn.push(Shown::Now(now(view)));
     }
     drawn
+}
+
+fn keys(atoms: &[Atom<'_>]) -> Vec<String> {
+    atoms.iter().map(|atom| atom.id().into()).collect()
 }
 
 /// Where one thing of a chat goes under the settings.

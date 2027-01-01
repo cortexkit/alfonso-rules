@@ -23,6 +23,32 @@ the service didn’t answer
   button Try again
   close  Keep it
 
+no passcode, on an iPhone
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   This phone has no passcode, so it can’t check that it’s you. Set one up in Settings first.
+  button Remove it
+  close  Keep it
+
+no screen lock, on Android
+  title  Remove Laptop from your account?
+  text   For a computer that you lost, sold or gave away.
+  card   What it loses
+      -  Its place in your account
+      -  Its connection to your other computers and phones
+  card   What stays on it
+      -  Its files, and the keys and passwords that were synced to it. Change those afterwards.
+      -  If it used your cloud backup, it may still be able to read your backups.
+  line   This phone has no screen lock, so it can’t check that it’s you. Set one up in Settings first.
+  button Remove it
+  close  Keep it
+
 the question
   title  Remove Laptop from your account?
   text   For a computer that you lost, sold or gave away.

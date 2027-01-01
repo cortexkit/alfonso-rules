@@ -36,7 +36,7 @@ pub use parts::{Gap, Laid, LaidThing};
 pub use parts::{HandOff, Order, Part, Parts, Thing, Touched};
 pub use tally::Summary;
 pub(super) use tally::{Counted, Tally};
-pub use view::{View, ViewChange};
+pub use view::{Memory, View, ViewChange};
 
 use super::Room;
 use super::fold::Now;
@@ -51,7 +51,7 @@ pub struct Row {
     pub language: chat_words::Language,
     pub above: Above,
     pub what: What,
-    /// The key of the stretch's line it stands under, if one is drawn.
+    /// The key of the open line it stands under, if any.
     pub stretch: Option<Arc<str>>,
     /// Whether to draw a sent message's status below its bubble.
     pub show_standing: bool,

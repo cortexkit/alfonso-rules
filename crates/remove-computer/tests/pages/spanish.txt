@@ -23,6 +23,32 @@ the service didn’t answer
   button Reintentar
   close  Conservar
 
+no passcode, on an iPhone
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Este teléfono no tiene código, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
+  button Quitar
+  close  Conservar
+
+no screen lock, on Android
+  title  ¿Quitar Laptop de tu cuenta?
+  text   Para un equipo que perdiste, vendiste o regalaste.
+  card   Qué pierde
+      -  Su lugar en tu cuenta
+      -  Su conexión con tus otros equipos y teléfonos
+  card   Qué se queda en él
+      -  Sus archivos, y las claves y contraseñas que se sincronizaron con él. Cámbialas después.
+      -  Si usaba tu copia de seguridad en la nube, es posible que aún pueda leer tus copias de seguridad.
+  line   Este teléfono no tiene bloqueo de pantalla, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
+  button Quitar
+  close  Conservar
+
 the question
   title  ¿Quitar Laptop de tu cuenta?
   text   Para un equipo que perdiste, vendiste o regalaste.

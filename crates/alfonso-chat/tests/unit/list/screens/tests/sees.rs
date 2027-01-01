@@ -108,6 +108,37 @@ fn rule_7_an_open_folds_line_counts_with_its_first_entry() {
 }
 
 #[test]
+fn a_screen_finds_and_names_visible_work_below_a_shut_line() {
+    let mut desk = folds();
+    desk.changes(vec![stands("working")]);
+    desk.passes();
+    assert!(desk.drawn(1).works());
+    desk.changes(vec![looks("new", 10)]);
+    desk.passes();
+    desk.tells(&chat("a"), Event::Find(Target::Entry("new".into())));
+    assert_eq!(desk.found.take(), Some(Found::Here("new".into())));
+
+    let pane = &desk.panes[&Screen(1)];
+    let drawn = desk.drawn(1);
+    let line = pane.place("run:b1:call");
+    let new = pane.place("new:call");
+    assert!(matches!(
+        pane.list[line].what,
+        steps::What::Line { open: false, .. }
+    ));
+    assert_eq!(sees(&desk, 1, (line, line), false), named("t3", "t4"));
+    assert_eq!(sees(&desk, 1, (new, new), false), named("t4", "new"));
+    assert_eq!(sees(&desk, 1, (line, new), true), named("t3", "new"));
+
+    for (id, row) in [("b2", "run:b1:call"), ("new", "new:call")] {
+        let part = drawn.shown().part_of(&Target::Entry(id.into())).unwrap();
+        let rows = &pane.rows;
+        let parts = drawn.shown().making().parts();
+        assert_eq!(&*rows.row_of(parts, part).unwrap().key, row);
+    }
+}
+
+#[test]
 fn rule_7_a_screen_at_the_end_says_so_and_names_what_it_shows() {
     let desk = folds();
     let pane = &desk.panes[&Screen(1)];

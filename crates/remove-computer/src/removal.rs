@@ -15,6 +15,15 @@ const KEPT_MS: i64 = 24 * 60 * 60 * 1000;
 /// What the caller does next, once. Its end comes back with the same number.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum Do {
+    /// Let the person prove who they are, make the phone's approval key and register it with the account, then [`Removal::key_made`].
+    ///
+    /// A key that the phone has by now, perhaps from another page, is the one: the end is [`Keyed::Made`] at once. One whose registration
+    /// got no answer is registered again and never replaced. Keep the check of the person: a [`Do::Sign`] that comes without another press
+    /// uses it, too.
+    MakeKey {
+        /// Return it with the end.
+        number: u64,
+    },
     /// Ask what would be removed: POST `body` to [`crate::ASK_PATH`], then [`Removal::came`].
     Ask {
         /// Return it with the end.
@@ -36,6 +45,30 @@ pub enum Do {
         /// The request, as JSON. After a lost answer the same bytes go again.
         body: String,
     },
+}
+
+/// What became of the approval key.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Keyed {
+    /// The phone has it, and the account knows it.
+    Made,
+    /// The person stopped.
+    Stopped,
+    /// The account didn't answer, so it may know the key or not.
+    Unreached,
+    /// The phone has no lock, so it can't check who it is.
+    NoLock(Lock),
+    /// The account refused it. [`Refusal::NoKey`] also when the phone can't make or use one, and when the account has another key for it.
+    Refused(Refusal),
+}
+
+/// What the phone's own settings call its lock.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Lock {
+    /// On an iPhone or iPad.
+    Passcode,
+    /// On Android.
+    ScreenLock,
 }
 
 /// What became of the signature.
@@ -60,6 +93,44 @@ pub(crate) enum Note {
     Changed,
     /// The signature came too late, and nothing happened.
     TooLate,
+    /// There's no approval key, because nobody can be checked on this phone.
+    NoLock(Lock),
+    /// There's no approval key for another reason, and a later press may bring one.
+    NoKey(Refusal),
+}
+
+/// What the person has read and agreed to by pressing.
+#[derive(Clone, Debug, PartialEq, Eq)]
+enum Agreed {
+    /// Exactly these facts, whose challenge was too old.
+    To(Box<Facts>),
+    /// The question as it stands before the account has said anything.
+    Unasked,
+}
+
+impl Agreed {
+    /// Whether the person has read all that the question says with these facts.
+    fn covers(&self, facts: &Facts) -> bool {
+        match self {
+            Self::To(read) => **read == *facts,
+            Self::Unasked => warnings(Some(facts)) == warnings(None),
+        }
+    }
+}
+
+/// What the question says because of the account's facts. The page draws these, and nothing that differs is ever agreed to unread.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub(crate) enum Warning {
+    /// Nobody could approve a new device afterwards.
+    LastApprover,
+}
+
+pub(crate) fn warnings(facts: Option<&Facts>) -> Vec<Warning> {
+    let mut warnings = Vec::new();
+    if facts.is_some_and(|facts| facts.last_approver) {
+        warnings.push(Warning::LastApprover);
+    }
+    warnings
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -95,9 +166,13 @@ impl Proof {
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 enum Stage {
-    /// The challenge is asked for. With `agreed`, the person has pressed for exactly these facts, whose challenge was too old.
+    /// The question stands there, and the phone has no approval key. The account names what goes along only to a phone with one.
+    NoKey,
+    /// The person has pressed, and the key is being made.
+    MakingKey,
+    /// The challenge is asked for. With `agreed`, the person has pressed already.
     Asking {
-        agreed: Option<Facts>,
+        agreed: Option<Agreed>,
         since: i64,
     },
     Unasked,
@@ -147,6 +222,15 @@ impl Removal {
         })
     }
 
+    /// The same on a phone that has no approval key yet. The question stands there at once and can be agreed to. That first makes the key,
+    /// with [`Do::MakeKey`], and then asks the account. If its answer adds nothing to what the person has read, the signature follows.
+    /// Otherwise the question stands there anew with it, and nothing is signed.
+    pub fn without_key(device: &str, now: i64) -> Option<Self> {
+        let mut removal = Self::new(device, now)?;
+        removal.stage = Stage::NoKey;
+        Some(removal)
+    }
+
     /// What to do now. Each comes once; ask again after every other call.
     pub fn next_step(&mut self) -> Option<Do> {
         if self.handed {
@@ -154,6 +238,7 @@ impl Removal {
         }
         let number = self.number;
         let order = match &self.stage {
+            Stage::MakingKey => Do::MakeKey { number },
             Stage::Asking { .. } => Do::Ask {
                 number,
                 body: json!({ "target_device_id": self.device }).to_string(),
@@ -176,13 +261,17 @@ impl Removal {
     /// can set. Whether anything follows from it.
     pub fn press(&mut self, now: i64) -> bool {
         match self.stage.clone() {
+            Stage::NoKey => {
+                self.note = None;
+                self.go(Stage::MakingKey);
+            }
             Stage::Ready(question) if now < question.until => {
                 self.note = None;
                 self.go(Stage::Signing(question));
             }
             Stage::Ready(question) => {
                 self.note = None;
-                self.ask(Some(question.facts), now);
+                self.ask(Some(Agreed::To(Box::new(question.facts))), now);
             }
             Stage::Unasked => {
                 self.note = None;
@@ -197,6 +286,24 @@ impl Removal {
             _ => return false,
         }
         true
+    }
+
+    /// What became of the approval key with this number. `now` as in [`Self::press`].
+    pub fn key_made(&mut self, number: u64, keyed: Keyed, now: i64) {
+        if number != self.number || !self.handed || self.stage != Stage::MakingKey {
+            return;
+        }
+        self.note = match keyed {
+            Keyed::Made => return self.ask(Some(Agreed::Unasked), now),
+            Keyed::Refused(refusal @ (Refusal::PhoneRemoved | Refusal::Gone)) => {
+                return self.go(Stage::Refused(refusal));
+            }
+            Keyed::Stopped => None,
+            Keyed::Unreached => Some(Note::Unreached),
+            Keyed::NoLock(lock) => Some(Note::NoLock(lock)),
+            Keyed::Refused(refusal) => Some(Note::NoKey(refusal)),
+        };
+        self.go(Stage::NoKey);
     }
 
     /// What became of the signature with this number.
@@ -245,12 +352,13 @@ impl Removal {
     }
 
     /// Asks what would be removed now. The question stays as it is until the answer comes.
-    fn ask(&mut self, agreed: Option<Facts>, now: i64) {
+    fn ask(&mut self, agreed: Option<Agreed>, now: i64) {
         self.go(Stage::Asking { agreed, since: now });
     }
 
     fn go(&mut self, stage: Stage) {
-        if let Stage::Ready(question) = &stage {
+        // The receipt is held against these facts, also when the person has agreed before they came.
+        if let Stage::Ready(question) | Stage::Signing(question) = &stage {
             self.shown = Some(question.facts.clone());
         }
         self.stage = stage;
@@ -258,7 +366,7 @@ impl Removal {
         self.handed = false;
     }
 
-    fn asked(&mut self, came: Came<'_>, agreed: Option<&Facts>, since: i64, now: i64) {
+    fn asked(&mut self, came: Came<'_>, agreed: Option<&Agreed>, since: i64, now: i64) {
         let reply = match came {
             Came::Reply(reply) if reply.status < 500 => reply,
             // A challenge removes nothing, so there's nothing to be unsure about.
@@ -268,7 +376,7 @@ impl Removal {
             }
         };
         if reply.status != 200 {
-            return self.go(Stage::Refused(wire::refusal(reply.status, reply.body)));
+            return self.refused_to_ask(wire::refusal(reply.status, reply.body), agreed.is_some());
         }
         let Some((challenge, removal_id, facts)) = wire::challenge(&reply, &self.device) else {
             return self.go(Stage::Refused(Refusal::Other));
@@ -284,7 +392,17 @@ impl Removal {
         self.review(question, agreed, now);
     }
 
-    fn review(&mut self, question: Question, agreed: Option<&Facts>, now: i64) {
+    /// The account doesn't say what would be removed. If it knows no approval key of this phone, the next press makes or registers one: the
+    /// phone may have believed that it has one. `pressed` says that the person waits for more than the question.
+    fn refused_to_ask(&mut self, refusal: Refusal, pressed: bool) {
+        if refusal != Refusal::NoKey {
+            return self.go(Stage::Refused(refusal));
+        }
+        self.note = pressed.then_some(Note::NoKey(refusal));
+        self.go(Stage::NoKey);
+    }
+
+    fn review(&mut self, question: Question, agreed: Option<&Agreed>, now: i64) {
         if self
             .shown
             .as_ref()
@@ -292,7 +410,8 @@ impl Removal {
         {
             self.note = Some(Note::Changed);
         }
-        let agreed = agreed == Some(&question.facts) && now < question.until;
+        let agreed =
+            agreed.is_some_and(|agreed| agreed.covers(&question.facts)) && now < question.until;
         self.go(if agreed {
             Stage::Signing(question)
         } else {
@@ -347,7 +466,8 @@ impl Removal {
     pub fn is_busy(&self) -> bool {
         matches!(
             self.stage,
-            Stage::Signing(_)
+            Stage::MakingKey
+                | Stage::Signing(_)
                 | Stage::ClientRetry
                 | Stage::Sending(_)
                 | Stage::Asking {
@@ -385,7 +505,11 @@ impl Removal {
 
     pub(crate) fn view(&self) -> View<'_> {
         match &self.stage {
-            Stage::Unasked | Stage::Asking { .. } => View::Question {
+            Stage::NoKey => View::Question {
+                facts: None,
+                ready: true,
+            },
+            Stage::Unasked | Stage::MakingKey | Stage::Asking { .. } => View::Question {
                 facts: self.shown.as_ref(),
                 ready: false,
             },

@@ -15,7 +15,7 @@ use super::changes::{ChangeSet, Changing};
 use super::parts::{HandOff, Order, Part, Parts, Thing, Touched};
 use super::tally::{Summary, Tally};
 use super::{Above, Row, What};
-use crate::chat_levels::View as Settings;
+use crate::chat_levels::{Stretches, View as Settings};
 use crate::rows::fold::{self, Goes, How};
 use crate::rows::items::Pinned;
 use crate::rows::{Room, beside_a_prompt, under_the_last_row, wait_alike};
@@ -43,6 +43,8 @@ enum Form {
     /// Only the notes of a stretch that has nothing to say for itself.
     Notes,
     Line,
+    /// A shut line through this part, with later parts drawn separately.
+    Marked(Order),
     /// The line, and one for each part under it.
     UnderLine,
 }
@@ -119,6 +121,14 @@ impl Stand {
         self.members.binary_search_by_key(&at, |(at, _)| *at).ok()
     }
 
+    fn folds(&self, at: Order) -> bool {
+        self.form == Form::Line || matches!(self.form, Form::Marked(mark) if at <= mark)
+    }
+
+    fn line_candidate(&self) -> bool {
+        self.summary.is_some() || matches!(self.form, Form::Marked(_))
+    }
+
     /// The key of its line, if it is a stretch, drawn or not.
     fn stretch_key(&self) -> Option<Arc<str>> {
         let (_, first) = self.members.first()?;
@@ -172,8 +182,22 @@ pub enum ViewChange {
     /// What the person did to the stretches with these keys no longer
     /// counts: the settings alone say whether each is open.
     Forgotten(Vec<Arc<str>>),
-    /// Whether the Fonso works. Once it has, the stretch that the chat ends on stays open when it stops, see [`View::has_worked`].
+    /// Whether the Fonso works. Send this right after making a view, even
+    /// when false. The first value describes what is already happening; it
+    /// never marks a new folded prefix. When new parts come at the same
+    /// moment, say it with [`View::works_from_now`] before they do.
     Working(bool),
+    /// Restore the folding history of a view rebuilt for the same pane.
+    /// Send this before its first [`Self::Working`].
+    Remembers(Memory),
+}
+
+/// Automatic folding history for a pane, not its reader's choices or the
+/// chat's current working state. Get it from [`View::memory`].
+#[derive(Clone, Debug)]
+pub struct Memory {
+    worked: bool,
+    folded: Option<(Settings, Vec<Arc<str>>)>,
 }
 
 /// The rows of one list that shows a chat.
@@ -189,8 +213,12 @@ pub struct View {
     /// The chosen stretches that left the chat, the last one to go last.
     away: VecDeque<Arc<str>>,
     working: bool,
+    told_working: bool,
     /// It has worked at some time since this view was made.
     worked: bool,
+    /// The last part of the running stretch that stays under its shut line.
+    /// By key, because the places may all be numbered anew.
+    mark: Option<Arc<str>>,
     /// The parts' revision and the language the rows were made with.
     seen: Option<(u64, chat_words::Language)>,
     /// By the place of each stand's first part.
@@ -349,7 +377,9 @@ impl View {
             chosen: HashMap::new(),
             away: VecDeque::new(),
             working: false,
+            told_working: false,
             worked: false,
+            mark: None,
             seen: None,
             stands: BTreeMap::from([(Order::TOP, Stand::top())]),
             worded: BTreeSet::new(),
@@ -363,6 +393,7 @@ impl View {
     /// missed a change, or is given other parts than before, makes all its
     /// rows again, and names those that differ.
     pub fn update(&mut self, parts: &Parts, touched: &Touched) -> ChangeSet {
+        self.keep_mark(parts);
         let mut pass = Pass::default();
         let revision = (parts.revision(), self.language);
         let next = self.seen == Some((touched.from, self.language)) && touched.to == revision.0;
@@ -378,12 +409,38 @@ impl View {
         self.finish(parts, pass, &touched.redrawn)
     }
 
+    /// Says whether the Fonso works, before the parts of the same moment come with [`Self::update`]. Otherwise the first step of a turn
+    /// would join a line that is shut, and only what comes after it would stand below. The rows follow with the next [`Self::update`] or
+    /// [`Self::set`].
+    pub fn works_from_now(&mut self, working: bool) {
+        if working
+            && !self.working
+            && self.told_working
+            && self.settings.stretches == Stretches::Collapsed
+            && self.mark.is_none()
+            && let Some(stand) = self.newest.and_then(|at| self.stands.get(&at))
+            && stand.form == Form::Line
+            && stand
+                .line
+                .as_ref()
+                .is_some_and(|line| !self.chosen.contains_key(&line.key))
+        {
+            self.mark = stand.members.last().map(|(_, key)| key.clone());
+        }
+        self.told_working = true;
+        self.working = working;
+        self.worked |= working;
+    }
+
     /// Takes a change that comes from the view's reader.
     pub fn set(&mut self, parts: &Parts, change: ViewChange) -> ChangeSet {
         let mut pass = Pass::default();
         let mut anew = self.seen != Some((parts.revision(), self.language));
         match change {
             ViewChange::Level(settings) => {
+                if self.settings != settings {
+                    self.mark = None;
+                }
                 self.settings = settings;
                 anew = true;
             }
@@ -393,6 +450,7 @@ impl View {
             }
             ViewChange::Opened { key, open } => {
                 let stretch = self.stretch(parts, &key).map(|(at, _)| at);
+                self.forget_mark(&key, &mut pass);
                 self.chosen.insert(key, open);
                 if !anew {
                     self.reconsider(stretch, &mut pass);
@@ -400,6 +458,7 @@ impl View {
             }
             ViewChange::Forgotten(keys) => {
                 for key in keys {
+                    self.forget_mark(&key, &mut pass);
                     self.away.retain(|away| *away != key);
                     if self.chosen.remove(&key).is_some() && !anew {
                         let stretch = self.stretch(parts, &key).map(|(at, _)| at);
@@ -407,24 +466,103 @@ impl View {
                     }
                 }
             }
-            ViewChange::Working(working) => {
-                self.working = working;
-                self.worked |= working;
+            ViewChange::Working(working) => self.works_from_now(working),
+            ViewChange::Remembers(memory) => {
+                self.worked |= memory.worked;
+                self.mark = memory
+                    .folded
+                    .filter(|(settings, _)| settings == &self.settings)
+                    .and_then(|(_, keys)| {
+                        keys.into_iter().rev().find(|key| parts.get(key).is_some())
+                    });
+                if !anew {
+                    self.reconsider(self.running, &mut pass);
+                }
             }
         }
+        self.keep_mark(parts);
         if anew {
+            pass.regions.clear();
             self.anew(parts, &mut pass);
         }
         self.finish(parts, pass, &BTreeSet::new())
     }
 
-    /// Whether the Fonso has worked since this view was made. From then on the stretch that the chat ends on stays open, until something else
-    /// stands below it. A turn can end without a word, and the next one often begins a second later: a stretch that shut in between would
-    /// exchange everything in sight twice.
+    /// Whether the Fonso has worked since this pane came into sight. Its
+    /// latest work stays open if it stops without a word, until something
+    /// else stands below it.
     ///
-    /// Whoever makes a view anew for somebody who has the chat in sight says [`ViewChange::Working`] with true and then with what holds now.
+    /// To rebuild a view for a pane that stays in sight, use [`Self::memory`]
+    /// instead of replaying working states.
     pub fn has_worked(&self) -> bool {
         self.worked
+    }
+
+    /// What to carry to a new view for the same pane. Send it with
+    /// [`ViewChange::Remembers`], then send the chat's current working state.
+    pub fn memory(&self) -> Memory {
+        let folded = self
+            .running
+            .and_then(|at| self.stands.get(&at))
+            .and_then(|stand| {
+                let Form::Marked(mark) = stand.form else {
+                    return None;
+                };
+                let keys = stand
+                    .members
+                    .iter()
+                    .take_while(|(at, _)| *at <= mark)
+                    .map(|(_, key)| key.clone())
+                    .collect();
+                Some((self.settings.clone(), keys))
+            });
+        Memory {
+            worked: self.worked,
+            folded,
+        }
+    }
+
+    /// If the marked part was replaced, use the nearest surviving part that
+    /// was folded before it, not something newly inserted in its place.
+    fn keep_mark(&mut self, parts: &Parts) {
+        let Some(mark) = self.mark.as_ref().filter(|key| parts.get(key).is_none()) else {
+            return;
+        };
+        self.mark = [self.running, self.newest]
+            .into_iter()
+            .flatten()
+            .find_map(|at| {
+                let stand = self.stands.get(&at)?;
+                let end = match stand.form {
+                    Form::Marked(at) => {
+                        let nth = stand.member(at)?;
+                        (stand.members.get(nth)?.1 == *mark).then_some(nth)?
+                    }
+                    Form::Line if &stand.members.last()?.1 == mark => stand.members.len() - 1,
+                    _ => return None,
+                };
+                stand
+                    .members
+                    .get(..end)?
+                    .iter()
+                    .rev()
+                    .find(|(_, key)| parts.get(key).is_some())
+                    .map(|(_, key)| key.clone())
+            });
+    }
+
+    fn forget_mark(&mut self, key: &str, pass: &mut Pass) {
+        if self.mark.is_some()
+            && let Some(at) = self.running
+            && self
+                .stands
+                .get(&at)
+                .and_then(|stand| stand.line.as_ref())
+                .is_some_and(|line| &*line.key == key)
+        {
+            self.mark = None;
+            self.reconsider(Some(at), pass);
+        }
     }
 
     /// The rows, top to bottom.
@@ -447,7 +585,7 @@ impl View {
         let at = parts.get(key)?.at;
         let (_, stand) = self.stands.range(..=at).next_back()?;
         stand.member(at)?;
-        if stand.form == Form::Line {
+        if stand.folds(at) {
             return stand.line.as_ref();
         }
         let row = stand.rows.binary_search_by_key(&at, |(at, _)| *at).ok()?;
@@ -467,13 +605,23 @@ impl View {
         if let Some((at, stand)) = line.filter(|(_, stand)| stand.line.is_some()) {
             first = at;
             above = self.end_before(at);
-            if stand.form == Form::UnderLine {
-                // Each thing under it has a row of its own.
-                last = at;
-                below = Bound::Included(at);
-            } else {
-                last = stand.members.last().map_or(at, |(at, _)| *at);
-                below = self.start_after(at);
+            match stand.form {
+                Form::UnderLine => {
+                    // Each thing under it has a row of its own.
+                    last = at;
+                    below = Bound::Included(at);
+                }
+                Form::Marked(mark) => {
+                    last = mark;
+                    below = stand
+                        .rows
+                        .first()
+                        .map_or_else(|| self.start_after(at), |(next, _)| Bound::Excluded(*next));
+                }
+                _ => {
+                    last = stand.members.last().map_or(at, |(at, _)| *at);
+                    below = self.start_after(at);
+                }
             }
         } else {
             let at = parts.get(key)?.at;
@@ -482,6 +630,7 @@ impl View {
             (first, last) = (at, at);
             above = match row.checked_sub(1).and_then(|row| stand.rows.get(row)) {
                 Some((above, _)) => Bound::Excluded(*above),
+                None if let Form::Marked(mark) = stand.form => Bound::Excluded(mark),
                 None if stand.line.is_some() => Bound::Included(at),
                 None => self.end_before(*from),
             };
@@ -546,7 +695,12 @@ impl View {
     ) -> impl Iterator<Item = &'a Arc<Pinned>> {
         self.stretch(parts, line)
             .into_iter()
-            .flat_map(|(_, stand)| &stand.members)
+            .flat_map(|(_, stand)| {
+                stand
+                    .members
+                    .iter()
+                    .take_while(|(at, _)| !matches!(stand.form, Form::Marked(mark) if *at > mark))
+            })
             .filter_map(|(at, _)| parts.at(*at)?.what.pinned())
     }
 
@@ -567,8 +721,7 @@ impl View {
         if let Some(region) = pass.regions.last_mut() {
             region.old = stands.values().flat_map(Stand::rows).cloned().collect();
         }
-        let worded = |stand: &Stand| stand.summary.is_some();
-        pass.stretches = stands.into_values().filter(worded).collect();
+        pass.stretches = stands.into_values().filter(Stand::line_candidate).collect();
     }
 
     /// Makes the stands again from the last settled place before
@@ -591,7 +744,13 @@ impl View {
         let (mut run, start) = match held.settled.to.filter(|to| *to < first) {
             Some(to) => {
                 let mut stand = held;
-                said = stand.summary.clone();
+                said = stand.summary.clone().or_else(|| match &stand.line {
+                    Some(Row {
+                        what: What::Line { summary, .. },
+                        ..
+                    }) => Some(summary.clone()),
+                    _ => None,
+                });
                 rest = stand.members.split_off(stand.settled.members);
                 // A live reply can change without changing the entirely
                 // settled stretch before it. Keep its already rendered line.
@@ -699,7 +858,7 @@ impl View {
             before.members.append(&mut rest);
             went.insert(0, before);
         }
-        went.retain(|stand| stand.summary.is_some());
+        went.retain(Stand::line_candidate);
         pass.stretches.append(&mut went);
         pass.regions.push(region);
     }
@@ -729,8 +888,12 @@ impl View {
             .regions
             .iter()
             .flat_map(|region| self.stands_in(region))
-            .filter_map(|at| self.stands.get(&at))
-            .filter(|stand| stand.summary.is_some() && begins(stand))
+            .filter_map(|at| {
+                let stand = self.stands.get(&at)?;
+                (begins(stand)
+                    && (stand.summary.is_some() || self.mark_in(parts, at, stand).is_some()))
+                .then_some(stand)
+            })
             .collect();
         let keys = |stands: &mut dyn Iterator<Item = &Stand>| -> HashSet<Arc<str>> {
             stands.filter_map(Stand::stretch_key).collect()
@@ -825,12 +988,21 @@ impl View {
         (self.worked && stand.kind == Kind::Stretch).then_some(*at)
     }
 
+    fn mark_in(&self, parts: &Parts, at: Order, stand: &Stand) -> Option<Order> {
+        if self.running != Some(at) {
+            return None;
+        }
+        let mark = parts.get(self.mark.as_deref()?)?.at;
+        stand.member(mark).map(|_| mark)
+    }
+
     /// Which rows the stand has, as the settings, the person and the rest of
     /// the chat have it.
-    fn form(&self, at: Order, stand: &Stand, key: Option<&str>) -> Form {
+    fn form(&self, parts: &Parts, at: Order, stand: &Stand, key: Option<&str>) -> Form {
         match stand.kind {
             Kind::Top => Form::Nothing,
             Kind::Alone | Kind::Apart => Form::Bare,
+            Kind::Stretch if let Some(mark) = self.mark_in(parts, at, stand) => Form::Marked(mark),
             Kind::Stretch if stand.summary.is_none() => Form::Notes,
             Kind::Stretch => {
                 let chosen = key.and_then(|key| self.chosen.get(key)).copied();
@@ -865,13 +1037,25 @@ impl View {
     /// them.
     fn finish(&mut self, parts: &Parts, mut pass: Pass, redrawn: &BTreeSet<Arc<str>>) -> ChangeSet {
         self.seen = Some((parts.revision(), self.language));
-        let goes_on = self.go_on(parts, &mut pass);
         // How a stretch stands depends on the rest of the chat in two ways
         // only: whether it is the newest, and whether the Fonso works in it.
         let newest = self.worded.last().copied();
         let running = self.runs_in(parts);
         let (was_newest, was_running) = (self.newest, self.running);
         (self.newest, self.running) = (newest, running);
+        let goes_on = self.go_on(parts, &mut pass);
+        if self.mark.is_some()
+            && !running.is_some_and(|at| {
+                self.stands.get(&at).is_some_and(|stand| {
+                    self.mark_in(parts, at, stand).is_some()
+                        && stand
+                            .stretch_key()
+                            .is_none_or(|line| !self.chosen.contains_key(&line))
+                })
+            })
+        {
+            self.mark = None;
+        }
         if newest != was_newest {
             self.reconsider(was_newest, &mut pass);
             self.reconsider(newest, &mut pass);
@@ -886,7 +1070,7 @@ impl View {
         for region in &mut regions {
             let mut old = Vec::new();
             for at in self.stands_in(region) {
-                self.draw(parts, at, &mut old);
+                pass.parts += self.draw(parts, at, &mut old);
             }
             old.append(&mut region.old);
             region.old = old;
@@ -929,12 +1113,26 @@ impl View {
     /// Makes the stale rows of a stand and puts the ones they replace into
     /// `old`. The room above its first row and the status line of its last
     /// one are set when it meets its neighbors.
-    fn draw(&mut self, parts: &Parts, at: Order, old: &mut Vec<Row>) {
+    fn draw(&mut self, parts: &Parts, at: Order, old: &mut Vec<Row>) -> usize {
         let Some(mut stand) = self.stands.remove(&at) else {
-            return;
+            return 0;
         };
         let key = stand.stretch_key();
-        let form = self.form(at, &stand, key.as_deref());
+        let mut form = self.form(parts, at, &stand, key.as_deref());
+        let mut summary = stand.summary.clone();
+        let mut visited = 0;
+        if let Form::Marked(mark) = form {
+            visited += self.settle_mark(parts, &mut stand, at, mark);
+            let (folded, tallied) = self.marked_summary(parts, &stand, mark);
+            visited += tallied;
+            if folded.phrases.is_empty() {
+                // No line can stand for parts that have nothing to say.
+                self.mark = None;
+                form = self.form(parts, at, &stand, key.as_deref());
+            } else {
+                summary = Some(folded);
+            }
+        }
         if form != stand.form {
             stand.stale = Stale::All;
         } else if stand.stale == Stale::No {
@@ -949,15 +1147,15 @@ impl View {
         old.extend(stand.rows.drain(kept..).map(|(_, row)| row));
         stand.form = form;
 
-        if let (Form::Line | Form::UnderLine, Some(key), Some(summary)) =
-            (form, &key, &stand.summary)
+        if let (Form::Line | Form::UnderLine | Form::Marked(_), Some(key), Some(summary)) =
+            (form, &key, summary)
         {
             stand.line = Some(Row {
                 language: self.language,
                 key: key.clone(),
                 above: Above::Room(Room::Apart),
                 what: What::Line {
-                    summary: summary.clone(),
+                    summary,
                     open: form == Form::UnderLine,
                 },
                 stretch: None,
@@ -966,12 +1164,19 @@ impl View {
             });
         }
         let stretch = key.filter(|_| form == Form::UnderLine);
-        let first = match stand.stale {
+        let start = match form {
+            Form::Marked(mark) => stand.members.partition_point(|(at, _)| *at <= mark),
+            _ => 0,
+        };
+        let first = start.max(match stand.stale {
             Stale::No => stand.members.len(),
             Stale::After(to) => stand.members.partition_point(|(at, _)| *at <= to),
             Stale::All => 0,
-        };
-        let before = first.checked_sub(1).and_then(|at| stand.members.get(at));
+        });
+        let before = first
+            .checked_sub(1)
+            .filter(|nth| *nth >= start)
+            .and_then(|nth| stand.members.get(nth));
         let before = before.and_then(|(at, _)| parts.at(*at));
         let mut in_block = before.is_some_and(|part| matches!(part.what, Thing::Entry(_)));
         for (nth, (at, _)) in stand.members.iter().enumerate().skip(first) {
@@ -987,7 +1192,7 @@ impl View {
             };
             let above = if in_block && matches!(what, What::Entry(_)) {
                 Above::SameBlock
-            } else if nth == 0 && form == Form::UnderLine {
+            } else if nth == start && matches!(form, Form::UnderLine | Form::Marked(_)) {
                 Above::Room(Room::UnderLine)
             } else {
                 Above::Room(Room::Apart)
@@ -1007,6 +1212,73 @@ impl View {
             ));
         }
         self.stands.insert(at, stand);
+        visited
+    }
+
+    /// Once the line holds these parts, the next change below it can start
+    /// after them, even if a part above was still expected to change.
+    fn settle_mark(&self, parts: &Parts, stand: &mut Stand, from: Order, mark: Order) -> usize {
+        let settled = &mut stand.settled;
+        if settled.to.is_some_and(|to| to >= mark) {
+            return 0;
+        }
+        let mut went = settled.to.map_or(stand.went, |_| settled.went);
+        let start = settled.to.map_or(Bound::Included(from), Bound::Excluded);
+        let mut visited = 0;
+        for part in parts.within((start, Bound::Included(mark))) {
+            visited += 1;
+            if goes(part, &self.settings, &mut went) == Goes::Folded {
+                settled.tally.add(&part.counted);
+                settled.members += 1;
+            }
+        }
+        settled.to = Some(mark);
+        settled.went = went;
+        visited
+    }
+
+    fn marked_summary(&self, parts: &Parts, stand: &Stand, mark: Order) -> (Arc<Summary>, usize) {
+        // A step below the line doesn't change what the line says. Reuse its
+        // summary without walking the folded parts again.
+        if stand.form == Form::Marked(mark)
+            && match stand.stale {
+                Stale::No => true,
+                Stale::After(to) => mark <= to,
+                Stale::All => false,
+            }
+            && let Some(Row {
+                what: What::Line { summary, .. },
+                ..
+            }) = &stand.line
+        {
+            return (summary.clone(), 0);
+        }
+        if stand.members.last().is_some_and(|(at, _)| *at == mark) {
+            return (stand.summary.clone().unwrap_or_default(), 0);
+        }
+        if stand.settled.to == Some(mark) {
+            return (
+                Arc::new(
+                    stand
+                        .settled
+                        .tally
+                        .summary(&Tally::default(), self.language),
+                ),
+                0,
+            );
+        }
+        let mut tally = Tally::default();
+        let mut visited = 0;
+        for (at, _) in stand.members.iter().take_while(|(at, _)| *at <= mark) {
+            if let Some(part) = parts.at(*at) {
+                visited += 1;
+                tally.add(&part.counted);
+            }
+        }
+        (
+            Arc::new(tally.summary(&Tally::default(), self.language)),
+            visited,
+        )
     }
 
     /// The nearest stand with a row before `at`. Two stands without one never

@@ -23,6 +23,32 @@ the service didn’t answer
   button Erneut versuchen
   close  Behalten
 
+no passcode, on an iPhone
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   Dieses Telefon hat keinen Code und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen einen ein.
+  button Entfernen
+  close  Behalten
+
+no screen lock, on Android
+  title  Laptop aus deinem Konto entfernen?
+  text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.
+  card   Was wegfällt
+      -  Der Platz in deinem Konto
+      -  Die Verbindung zu deinen anderen Computern und Telefonen
+  card   Was darauf bleibt
+      -  Die Dateien sowie die Schlüssel und Passwörter, die damit synchronisiert wurden. Ändere die Schlüssel und Passwörter danach.
+      -  Wenn er deine Cloud-Sicherung verwendet hat, kann er deine Sicherungen vielleicht weiterhin lesen.
+  line   Dieses Telefon hat keine Bildschirmsperre und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen eine ein.
+  button Entfernen
+  close  Behalten
+
 the question
   title  Laptop aus deinem Konto entfernen?
   text   Für einen Computer, den du verloren, verkauft oder weggegeben hast.

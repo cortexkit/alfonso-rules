@@ -23,6 +23,32 @@ the service didn’t answer
   button 再试一次
   close  保留
 
+no passcode, on an iPhone
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+  line   这部手机没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
+  button 移除
+  close  保留
+
+no screen lock, on Android
+  title  要从你的账户中移除 Laptop 吗？
+  text   适用于已丢失、卖掉或送人的电脑。
+  card   它会失去
+      -  在你的账户中的位置
+      -  与你其他电脑和手机的连接
+  card   会留在上面的内容
+      -  其中的文件，以及同步到它上面的密钥和密码。请在移除后更换这些密钥和密码。
+      -  如果它使用过你的云备份，可能仍能读取你的备份。
+  line   这部手机没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
+  button 移除
+  close  保留
+
 the question
   title  要从你的账户中移除 Laptop 吗？
   text   适用于已丢失、卖掉或送人的电脑。

@@ -23,6 +23,32 @@ the service didn’t answer
   button Réessayer
   close  Garder
 
+no passcode, on an iPhone
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Ce téléphone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans Réglages.
+  button Retirer
+  close  Garder
+
+no screen lock, on Android
+  title  Retirer Laptop de votre compte ?
+  text   Pour un ordinateur que vous avez perdu, vendu ou donné.
+  card   Ce qui est perdu
+      -  Sa place dans votre compte
+      -  Sa connexion à vos autres ordinateurs et téléphones
+  card   Ce qui reste dessus
+      -  Ses fichiers, ainsi que les clés et les mots de passe synchronisés avec lui. Changez ces clés et mots de passe ensuite.
+      -  S’il utilisait votre sauvegarde dans le cloud, il pourrait encore lire vos sauvegardes.
+  line   Ce téléphone n’a pas de verrouillage de l’écran et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans les paramètres.
+  button Retirer
+  close  Garder
+
 the question
   title  Retirer Laptop de votre compte ?
   text   Pour un ordinateur que vous avez perdu, vendu ou donné.

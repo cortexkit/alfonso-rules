@@ -197,6 +197,34 @@ fn holds(
 const REPLIES: [usize; 2] = [5, 400];
 
 #[test]
+fn new_work_below_a_marked_line_costs_only_the_new_part() {
+    for calls in REPLIES {
+        let mut bench = Bench::new([Level::Activity.view()]);
+        bench.set(0, ViewChange::Working(false)).unwrap();
+        let mut entries: Vec<_> = (0..calls).map(|n| call(&format!("c{n}"), true)).collect();
+        // Even a part expected to change needn't be read for work below the mark.
+        let touched = bench.take(vec![work(entries.clone())], &|key| key == "c0");
+        bench.update(&touched).unwrap();
+        bench.set(0, ViewChange::Working(true)).unwrap();
+        let summary = |bench: &Bench| {
+            let What::Line {
+                summary,
+                open: false,
+            } = &bench.views[0].view.rows().next().unwrap().what
+            else {
+                panic!("the line stays shut")
+            };
+            summary.clone()
+        };
+        let before = summary(&bench);
+        entries.push(call("new", true));
+        let touched = bench.take(vec![work(entries)], &|key| key == "c0");
+        assert_eq!(bench.update(&touched).unwrap(), [(1, 1)]);
+        assert!(Arc::ptr_eq(&before, &summary(&bench)));
+    }
+}
+
+#[test]
 fn one_more_word_costs_its_own_row() {
     for calls in REPLIES {
         for level in [Level::Work, Level::Everything] {

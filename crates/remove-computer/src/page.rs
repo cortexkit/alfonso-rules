@@ -4,7 +4,7 @@ use sentences::{Filling, Language, Of, Sentence};
 
 use crate::{
     keys::{KeyList, KeyNames},
-    removal::{Note, Removal, View},
+    removal::{Lock, Note, Removal, View, Warning, warnings},
     wire::{Refusal, Removed},
     words::remove as w,
 };
@@ -144,6 +144,16 @@ impl Removal {
     }
 }
 
+/// Why the account did nothing.
+fn why(refusal: Refusal, l: Language) -> Sentence {
+    match refusal {
+        Refusal::TooMany => w::too_many(l),
+        Refusal::NoKey => w::no_key(l),
+        Refusal::PhoneRemoved => w::phone_removed(l),
+        _ => w::refused(l),
+    }
+}
+
 struct On<'a> {
     say: &'a Say<'a>,
 }
@@ -162,11 +172,16 @@ impl On<'_> {
                     Some(Note::Unreached) => lines.push(w::unreached(l)),
                     Some(Note::Changed) => lines.push(w::changed(l)),
                     Some(Note::TooLate) => lines.push(w::too_late(l)),
+                    Some(Note::NoLock(Lock::Passcode)) => lines.push(w::no_passcode(l)),
+                    Some(Note::NoLock(Lock::ScreenLock)) => lines.push(w::no_screen_lock(l)),
+                    Some(Note::NoKey(refusal)) => lines.push(why(refusal, l)),
                     None => {}
                 }
-                if facts.is_some_and(|facts| facts.last_approver) {
-                    lines.push(w::last_approver(l));
-                }
+                lines.extend(
+                    warnings(facts)
+                        .into_iter()
+                        .map(|Warning::LastApprover| w::last_approver(l)),
+                );
                 let button = if removal.is_unasked() {
                     Button {
                         press: Press::TryAgain,
@@ -291,10 +306,7 @@ impl On<'_> {
         let (title, text) = match refusal {
             Refusal::Gone => (w::gone_title(l, self.name()), w::entry_text(l)),
             Refusal::NotAllowed => (w::not_allowed_title(l), w::not_allowed_text(l)),
-            Refusal::TooMany => (not_removed(), w::too_many(l)),
-            Refusal::NoKey => (not_removed(), w::no_key(l)),
-            Refusal::PhoneRemoved => (not_removed(), w::phone_removed(l)),
-            Refusal::Changed | Refusal::TooLate | Refusal::Other => (not_removed(), w::refused(l)),
+            _ => (not_removed(), why(refusal, l)),
         };
         self.ended(title, text)
     }

@@ -1,7 +1,7 @@
 //! From the question to its end, with the replies that the service recorded.
 
 use remove_computer::{
-    Came, Card, Do, Listed, Press, Removal, Reply, Roster, Say, Signed, Why, offered,
+    Came, Card, Do, Keyed, Listed, Lock, Press, Removal, Reply, Roster, Say, Signed, Why, offered,
 };
 use remove_computer::{Decision, Entry, Managed, Operation, Preview, Refusal};
 use sentences::{Language, text};
@@ -54,7 +54,10 @@ fn reply((status, body): &(u16, String)) -> Came<'_> {
 
 fn number(order: Option<&Do>) -> u64 {
     match order.expect("something to do") {
-        Do::Ask { number, .. } | Do::Sign { number, .. } | Do::Send { number, .. } => *number,
+        Do::MakeKey { number }
+        | Do::Ask { number, .. }
+        | Do::Sign { number, .. }
+        | Do::Send { number, .. } => *number,
     }
 }
 
@@ -614,6 +617,153 @@ fn an_unanswered_question_can_be_asked_again() {
     }
 }
 
+/// The press on a phone without an approval key, with the key's making on its way.
+fn making_a_key() -> (Removal, u64) {
+    let mut removal = Removal::without_key(LAPTOP, 0).unwrap();
+    assert_eq!(
+        removal.next_step(),
+        None,
+        "the account answers only a phone with a key"
+    );
+    assert!(works(&removal) && lines(&removal).is_empty());
+    assert!(removal.press(MINUTE) && removal.is_busy() && !works(&removal));
+    let order = removal.next_step();
+    assert!(matches!(order, Some(Do::MakeKey { .. })));
+    (removal, number(order.as_ref()))
+}
+
+#[test]
+fn a_phone_that_never_approved_anything_makes_its_key_and_removes_with_one_press() {
+    let (mut removal, key) = making_a_key();
+    removal.key_made(key, Keyed::Made, 2 * MINUTE);
+    let order = removal.next_step();
+    assert!(matches!(order, Some(Do::Ask { .. })) && removal.is_busy());
+    let answer = Case::new("phone (off): challenge");
+    removal.came(number(order.as_ref()), answer.came(), 2 * MINUTE);
+    let order = removal.next_step();
+    assert!(matches!(order, Some(Do::Sign { .. })));
+    let signed = Signed::Body("the proof".into());
+    removal.signed(number(order.as_ref()), signed, 2 * MINUTE);
+    let order = removal.next_step();
+    let answer = Case::new("phone (off): decide");
+    removal.came(number(order.as_ref()), answer.came(), 2 * MINUTE);
+    assert!(removal.removed().is_some(), "the account's receipt counts");
+}
+
+#[test]
+fn what_the_person_could_not_read_before_the_key_was_made_is_read_before_anything_is_signed() {
+    let (mut removal, key) = making_a_key();
+    removal.key_made(key, Keyed::Made, MINUTE);
+    let order = removal.next_step();
+    let answer = Case::new("phone (off): challenge");
+    let Came::Reply(reply) = answer.came() else {
+        unreachable!()
+    };
+    let last = Came::Reply(Reply {
+        last_approver: Some("true"),
+        ..reply
+    });
+    removal.came(number(order.as_ref()), last, MINUTE);
+    assert_eq!(removal.next_step(), None);
+    assert!(works(&removal) && !removal.is_busy());
+    assert_eq!(
+        lines(&removal),
+        ["After this, none of your devices can approve a new one."]
+    );
+    assert!(removal.press(MINUTE));
+    assert!(matches!(removal.next_step(), Some(Do::Sign { .. })));
+}
+
+#[test]
+fn without_a_key_the_question_stays_and_says_why() {
+    let screen_lock = "This phone has no screen lock, so it can’t check that it’s you. Set one up in Settings first.";
+    let passcode = "This phone has no passcode, so it can’t check that it’s you. Set one up in Settings first.";
+    for (end, line) in [
+        (Keyed::Stopped, None),
+        (
+            Keyed::Unreached,
+            Some("Your account didn’t answer, so nothing can be removed now."),
+        ),
+        (Keyed::NoLock(Lock::Passcode), Some(passcode)),
+        (Keyed::NoLock(Lock::ScreenLock), Some(screen_lock)),
+        (
+            Keyed::Refused(Refusal::NoKey),
+            Some("This phone can’t approve anything for your account yet."),
+        ),
+        (
+            Keyed::Refused(Refusal::TooMany),
+            Some("There were too many tries. Try again later."),
+        ),
+        (
+            Keyed::Refused(Refusal::Other),
+            Some("Your account refused this."),
+        ),
+    ] {
+        let (mut removal, key) = making_a_key();
+        removal.key_made(key + 1, Keyed::Made, MINUTE);
+        assert!(removal.is_busy(), "an old end changes nothing");
+        removal.key_made(key, end, MINUTE);
+        assert_eq!(removal.next_step(), None, "{end:?}");
+        assert_eq!(title(&removal), "Remove Laptop from your account?");
+        assert_eq!(lines(&removal), line.into_iter().collect::<Vec<_>>());
+        // The next press begins with the key again, which may be registered by now.
+        assert!(removal.press(MINUTE) && lines(&removal).is_empty());
+        assert!(matches!(removal.next_step(), Some(Do::MakeKey { .. })));
+    }
+    let (mut removal, key) = making_a_key();
+    removal.key_made(key, Keyed::Refused(Refusal::PhoneRemoved), MINUTE);
+    assert_eq!(title(&removal), "Laptop wasn’t removed");
+}
+
+#[test]
+fn a_client_library_carries_the_first_press_over_and_no_later_one() {
+    let press = |last_approver| {
+        let mut m: Client = Removal::without_key(LAPTOP, 0).unwrap().managed().unwrap();
+        let shown = m.page(&say()).1;
+        assert!(m.next_step(0).is_none() && m.press(shown, 0));
+        let Some(Operation::MakeKey(key)) = m.next_step(0) else {
+            panic!()
+        };
+        m.key_made(key, Keyed::Made, 0);
+        let Some(Operation::Prepare(number)) = m.next_step(0) else {
+            panic!()
+        };
+        let preview = Preview {
+            last_approver,
+            ..preview(7)
+        };
+        m.prepared(number, Ok(preview), 0);
+        m
+    };
+    let mut m = press(false);
+    let Some(Operation::Confirm(number, 7)) = m.next_step(0) else {
+        panic!()
+    };
+    let confirmed = Decision::Confirmed {
+        finished: true,
+        whole: true,
+        entries: preview(7).entries,
+    };
+    m.decided(number, confirmed, 0);
+    assert!(
+        m.state().removed().is_some(),
+        "the account's receipt counts"
+    );
+
+    let mut m = press(false);
+    let Some(Operation::Confirm(number, 7)) = m.next_step(0) else {
+        panic!()
+    };
+    // After a stop, the account is asked anew. That answer waits for a press of its own.
+    m.decided(number, Decision::Cancelled, 0);
+    let Some(Operation::Prepare(number)) = m.next_step(0) else {
+        panic!()
+    };
+    m.prepared(number, Ok(preview(8)), 0);
+    assert!(m.next_step(0).is_none() && works(m.state()));
+    assert!(press(true).next_step(0).is_none());
+}
+
 #[test]
 fn stopping_the_check_leaves_the_question() {
     let mut removal = asked();
@@ -683,7 +833,12 @@ fn every_refusal_has_its_own_end() {
         early.came(number(order.as_ref()), reply(&came), 0);
         let (mut late, out) = sending();
         late.came(out, reply(&came), 0);
-        for removal in [early, late] {
+        // Before anything is signed, a phone without a key gets to make one.
+        let makes_a_key = came.1.contains("action_key_required");
+        for removal in [(!makes_a_key).then_some(early), Some(late)]
+            .into_iter()
+            .flatten()
+        {
             let page = removal.page(&say());
             assert_eq!(text(&page.title), title_text, "{came:?}");
             assert_eq!(text(&page.text.unwrap()), body, "{came:?}");
@@ -823,4 +978,35 @@ fn a_refusal_read_by_a_client_library_is_the_same_one() {
     ] {
         assert_eq!(Refusal::of(status, code), expected, "{status} {code}");
     }
+}
+
+#[test]
+fn an_account_that_knows_no_key_of_this_phone_lets_it_make_one() {
+    let refusal = || {
+        Came::Reply(Reply {
+            status: 403,
+            body: br#"{"error":"action_key_required"}"#,
+            scope: None,
+            entries: None,
+            last_approver: None,
+        })
+    };
+    let mut removal = Removal::new(LAPTOP, 0).unwrap();
+    let order = removal.next_step();
+    removal.came(number(order.as_ref()), refusal(), MINUTE);
+    assert!(works(&removal) && lines(&removal).is_empty());
+    assert!(removal.press(MINUTE));
+    let order = removal.next_step();
+    assert!(matches!(order, Some(Do::MakeKey { .. })));
+
+    // Said again after the key was made, the question stays with a line, and nothing goes round by itself.
+    removal.key_made(number(order.as_ref()), Keyed::Made, MINUTE);
+    let order = removal.next_step();
+    removal.came(number(order.as_ref()), refusal(), MINUTE);
+    assert_eq!(removal.next_step(), None);
+    assert_eq!(
+        lines(&removal),
+        ["This phone can’t approve anything for your account yet."]
+    );
+    assert!(works(&removal));
 }

@@ -32,7 +32,7 @@ pub enum Room {
     /// Between any two things that stand in the chat: a message, a block of
     /// work, a card, a stretch's line.
     Apart,
-    /// Between a stretch's line and the stretch open under it.
+    /// Between a stretch's line and the work drawn below it.
     UnderLine,
     /// Above the system's instructions and a module's prompt, which only a
     /// run's transcript shows as entries of their own: those entries stand
@@ -56,7 +56,7 @@ pub struct Row {
     pub language: Language,
     pub above: Room,
     pub what: What,
-    /// The summary line above this set of calls and other work, if drawn.
+    /// The open summary line above this set of calls and other work, if any.
     pub stretch: Option<String>,
     /// Whether to draw a sent message's status below its bubble.
     pub show_standing: bool,
@@ -156,18 +156,11 @@ pub fn rows_with(
                         What::Stretch {
                             summary: stretch.summary,
                             open: stretch.how == How::Open,
-                            folded: if stretch.how == How::Line {
-                                folded_keys(&stretch.parts)
-                            } else {
-                                Vec::new()
-                            },
+                            folded: stretch.folded,
                         },
                         None,
                     );
                     above = Room::UnderLine;
-                }
-                if stretch.how == How::Line {
-                    continue;
                 }
                 let parent = (stretch.how == How::Open).then_some(stretch.id);
                 for part in stretch.parts {
@@ -191,7 +184,7 @@ pub fn rows_with(
             Shown::Now(now) => push("now".to_string(), Room::Apart, What::Now(now), None),
         }
     }
-    let end = under_the_last_row(live == Live::Works, any, view);
+    let end = under_the_last_row(live.working(), any, view);
     push("end".to_string(), end, What::End, None);
     group_standing(&mut rows);
     close_up_prompts(&mut rows);
@@ -266,17 +259,6 @@ fn group_standing(rows: &mut [Row]) {
             before.show_standing = false;
         }
     }
-}
-
-fn folded_keys(parts: &[Part<'_>]) -> Vec<String> {
-    let mut keys = Vec::new();
-    for part in parts {
-        match part {
-            Part::Block(block) => keys.extend(block.entries.iter().map(|entry| entry.id().into())),
-            Part::Item(item) => keys.push(item.id().into()),
-        }
-    }
-    keys
 }
 
 fn owned(entries: &[&Entry]) -> Vec<Entry> {

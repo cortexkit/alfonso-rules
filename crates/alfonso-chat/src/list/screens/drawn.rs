@@ -113,6 +113,8 @@ impl Drawn {
     /// A screen at the chat's end says both, that it stands there and what it has
     /// in sight: sixty entries can stand under two folds, with a gap right above
     /// them, and nothing but these names tells that the gap is in sight.
+    /// A shut line counts only the entries it folds, not new work with rows
+    /// of its own below it.
     pub fn sees(&self, rows: &steps::View, in_sight: Option<(&str, &str)>, at_end: bool) -> Sees {
         let making = self.shown.making();
         let between = in_sight.and_then(|(first, last)| {

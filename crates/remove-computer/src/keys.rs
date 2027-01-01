@@ -17,10 +17,14 @@ pub const CHECK: &str = "secret.copies_check";
 /// The vault's call for the names. It takes [`Copies::names`].
 pub const NAMES: &str = "secret.copies";
 
-/// Whether the vault's reply permits another read. The caller still checks the
-/// original home, pairing, deadline and whether a reply was already accepted.
+/// Whether the same question can bring another answer later: after a passing error, and while the vault can't tell yet what the computer
+/// has. The caller still checks the original home, pairing, deadline and whether a reply was already accepted.
 pub fn copies_again(result: &Value) -> bool {
     let error = &result["error"];
+    // Right after a computer has joined the account again, the vault doesn't know its list yet. It learns it once the two are connected.
+    if error.is_null() && result["check_id"].is_null() {
+        return matches!(result["reason"].as_str(), Some("no_list" | "unknown"));
+    }
     error["class"] == "transient"
         && error["code"]
             .as_str()

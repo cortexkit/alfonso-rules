@@ -3,7 +3,7 @@
 use std::{fmt::Write as _, fs, path::Path};
 
 use remove_computer::{
-    Came, Card, Do, KeyList, Offer, Page, Removal, Reply, Say, Signed, Why, offer,
+    Came, Card, Do, KeyList, Keyed, Lock, Offer, Page, Removal, Reply, Say, Signed, Why, offer,
 };
 use sentences::{Language, Sentence, text};
 use serde_json::json;
@@ -161,6 +161,16 @@ fn refusal(status: u16, code: &str) -> Removal {
     ended(status, &json!({ "error": code }).to_string(), "account")
 }
 
+fn without_key(lock: Lock) -> Removal {
+    let mut removal = Removal::without_key(LAPTOP, 0).unwrap();
+    removal.press(0);
+    let Some(Do::MakeKey { number }) = removal.next_step() else {
+        panic!()
+    };
+    removal.key_made(number, Keyed::NoLock(lock), 0);
+    removal
+}
+
 fn pages(language: Language) -> String {
     let mut out = String::new();
     let unreached = {
@@ -197,6 +207,8 @@ fn pages(language: Language) -> String {
             Removal::new(LAPTOP, 0).unwrap(),
         ),
         ("the service didn’t answer", unreached),
+        ("no passcode, on an iPhone", without_key(Lock::Passcode)),
+        ("no screen lock, on Android", without_key(Lock::ScreenLock)),
         ("the question", asked()),
         ("something changed", refusal(409, "removal_changed")),
         ("too late", refusal(409, "challenge_expired")),

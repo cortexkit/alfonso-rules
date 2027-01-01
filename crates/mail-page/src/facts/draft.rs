@@ -81,6 +81,8 @@ pub struct Draft {
     pub from: Option<Vec<Private>>,
     /// What stands in the field behind them.
     pub typed_from: Private,
+    /// Somebody is still typing there, so an address that isn't complete yet is no mistake.
+    is_typing: bool,
     /// The subject. `None` if the field isn't there.
     pub subject: Option<Private>,
 }
@@ -92,6 +94,7 @@ impl Draft {
             from: (!rule.from.is_empty()).then(|| rule.from.clone()),
             subject: rule.subject.clone(),
             typed_from: Private::default(),
+            is_typing: false,
         }
     }
 
@@ -135,6 +138,7 @@ impl Draft {
             return;
         }
         self.typed_from = value.into();
+        self.is_typing = true;
         if split(value).len() > 1 {
             self.end_from(limits);
         }
@@ -166,6 +170,7 @@ impl Draft {
             }
         }
         self.typed_from = rejected.join(", ").into();
+        self.is_typing = false;
     }
 
     /// Takes one sender away.
@@ -210,7 +215,7 @@ impl Draft {
         self.preview() != *saved || !self.typed_from.trim().is_empty()
     }
 
-    /// What is wrong in a field.
+    /// What is wrong in a field. What somebody is still typing as a sender isn't called wrong before they have left the field.
     pub fn issue(&self, field: Field, limits: Limits) -> Option<Invalid> {
         match field {
             Field::From => {
@@ -222,7 +227,8 @@ impl Draft {
                 {
                     return Some(Invalid::TooMany(limits.from));
                 }
-                (!typed.is_empty() && bare(typed).is_none()).then_some(Invalid::From)
+                (!self.is_typing && !typed.is_empty() && bare(typed).is_none())
+                    .then_some(Invalid::From)
             }
             Field::Subject => self
                 .subject

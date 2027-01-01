@@ -1,3 +1,14 @@
+account_changed
+    here: This computer isn’t in the account of its backups any more, so it stopped backing up. The backups made before stay in that account.
+        short: Backup stopped: left its account
+        help: Turn on backup in the account it’s in now. If it’s in none, add it to one first.
+    on studio: studio isn’t in the account of its backups any more, so it stopped backing up. The backups made before stay in that account.
+        short: Backup stopped: left its account
+        help: Turn on backup in the account it’s in now. If it’s in none, add it to one first.
+    on one without a name: That computer isn’t in the account of its backups any more, so it stopped backing up. The backups made before stay in that account.
+        short: Backup stopped: left its account
+        help: Turn on backup in the account it’s in now. If it’s in none, add it to one first.
+
 account_gone
     here: The backup account and its cloud copies were deleted. This computer has stopped making backups.
         short: Backup account and cloud copies deleted
@@ -8,6 +19,17 @@ account_gone
     on one without a name: The backup account and its cloud copies were deleted. That computer has stopped making backups.
         short: Backup account and cloud copies deleted
         help: Keep your original files. Set up backup again to protect new changes.
+
+account_not_confirmed
+    here: This computer is back in its account, but the account doesn’t let it back up yet.
+        short: Not allowed to back up yet
+        help: If it waits for approval, approve it on another computer or phone of the account.
+    on studio: studio is back in its account, but the account doesn’t let it back up yet.
+        short: Not allowed to back up yet
+        help: If it waits for approval, approve it on another computer or phone of the account.
+    on one without a name: That computer is back in its account, but the account doesn’t let it back up yet.
+        short: Not allowed to back up yet
+        help: If it waits for approval, approve it on another computer or phone of the account.
 
 account_removal_unclear
     here: More than one computer in this backup matches a computer that was removed from your account.
@@ -602,6 +624,11 @@ restored_database_damaged
     here, without module: A database wasn’t restored. It was already damaged when it was backed up.
         short: Damaged database not restored
         help: Keep the original and try another restore point.
+
+store_damaged
+    here: The database of Backup and Restore is damaged, so new backups stop or may fail. Backups that are already in the cloud are safe.
+        short: The backup database is damaged
+        help: It can be repaired.
 
 target_in_use
     here: Another program is using the restore destination.

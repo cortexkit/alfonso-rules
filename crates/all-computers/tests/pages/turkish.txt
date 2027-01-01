@@ -1,0 +1,359 @@
+Three computers side by side
+  Birch: 0.25.79 | İlgilenilecek bölüm: 1
+  Oak server: 0.25.76 | Her şey yolunda
+  Willow: 0.25.73 | <at 1798737600000> itibarıyla çevrimdışı
+    CortexKit: 0.25.79 | (older) 0.25.76 | (older) 0.25.73
+    Agent Coordination: 0.1.21 | (older) 0.1.20 | (older) 0.1.18
+    Agent Foundational Toolkit: 0.88.0 | (older) 0.87.0 | (older) 0.86.0
+    AI Model Routing: 0.1.11 | 0.1.11 | (older) 0.1.10
+    Automations: 0.1.7 | 0.1.7 | 0.1.7
+    Backup and Restore: (!) 0.1.8 | 0.1.8 | 0.1.8
+    Browser and Computer Use: 0.4.0 | – | 0.4.0
+    Connected Devices: 0.1.20 | 0.1.20 | (older) 0.1.18
+    Credential Vault: 0.14.0 | 0.14.0 | (older) 0.13.0
+    Magic Context: 1.0.0 | (older) 1.0.0-alpha.12 | (older) 1.0.0-alpha.9
+    MCP Gateway: Service Connections ile birlikte | Service Connections ile birlikte | Service Connections ile birlikte
+    Model Runner: 0.4.305 | 0.4.305 | (older) 0.4.304
+    Service Connections: 0.1.6 | (older) 0.1.5 | (older) 0.1.5
+
+Seven others
+  Ash: 0.25.80 | Her şey yolunda
+  Beech: 0.25.80 | (nothing)
+  Cedar: 0.25.80 | İlgilenilecek bölüm: 4
+  Elm: (nothing) | CortexKit sürümü bölümleri burada göstermek için çok eski.
+  Fir: (nothing) | Bölümlerini bu cihazla paylaşmıyor.
+  Gum: (nothing) | Çevrimdışı
+  Hazel: (nothing) | (nothing)
+    CortexKit: 0.25.80 | 0.25.80 | 0.25.80 | (nothing) | (nothing) | (nothing) | (nothing)
+    Backup and Restore: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    Model Runner: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The a: 1.0.0 | (older) 0.9.0 | (!) 0.9.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The b: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+
+On a phone
+  Willow: (nothing)
+  Oak server: 4 güncelleme
+  Birch: İlgilenilecek bölüm: 1
+  The parts of Willow: CortexKit 0.25.73 | 9 bölümün sürümü Birch bilgisayarındakinden eski
+    <at 1798737600000> itibarıyla çevrimdışı
+    CortexKit: 0.25.73, en yenisi 0.25.79
+      Birch bilgisayarında sürüm 0.25.79
+    Agent Coordination: 0.1.18, en yenisi 0.1.21
+      Birch bilgisayarında sürüm 0.1.21
+    Agent Foundational Toolkit: 0.86.0, en yenisi 0.88.0
+      Birch bilgisayarında sürüm 0.88.0
+    AI Model Routing: 0.1.10, en yenisi 0.1.11
+      Birch bilgisayarında sürüm 0.1.11
+    Connected Devices: 0.1.18, en yenisi 0.1.20
+      Birch bilgisayarında sürüm 0.1.20
+    Credential Vault: 0.13.0, en yenisi 0.14.0
+      Birch bilgisayarında sürüm 0.14.0
+    Magic Context: 1.0.0-alpha.9, en yenisi 1.0.0
+      Birch bilgisayarında sürüm 1.0.0
+    Model Runner: 0.4.304, en yenisi 0.4.305
+      Birch bilgisayarında sürüm 0.4.305
+    Service Connections: 0.1.5, en yenisi 0.1.6
+      Birch bilgisayarında sürüm 0.1.6
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Browser and Computer Use: 0.4.0
+    MCP Gateway: Service Connections ile birlikte
+  The parts of Oak server: CortexKit 0.25.76 | 5 bölümün sürümü Birch bilgisayarındakinden eski
+    Her şey yolunda
+    CortexKit: 0.25.76, en yenisi 0.25.79
+      Birch bilgisayarında sürüm 0.25.79
+    Agent Coordination: 0.1.20, en yenisi 0.1.21
+      Birch bilgisayarında sürüm 0.1.21
+    Agent Foundational Toolkit: 0.87.0, en yenisi 0.88.0
+      Birch bilgisayarında sürüm 0.88.0
+    Magic Context: 1.0.0-alpha.12, en yenisi 1.0.0
+      Birch bilgisayarında sürüm 1.0.0
+    Service Connections: 0.1.5, en yenisi 0.1.6
+      Birch bilgisayarında sürüm 0.1.6
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    MCP Gateway: Service Connections ile birlikte
+    Model Runner: 0.4.305
+  The parts of Birch: CortexKit 0.25.79 | 1 bölümle ilgilenmeniz gerekiyor
+    İlgilenilecek bölüm: 1
+    Backup and Restore: 0.1.8
+      Çalışmıyor.
+      (the computer, in English) The backup disk can’t be reached.
+    CortexKit: 0.25.79
+    Agent Coordination: 0.1.21
+    Agent Foundational Toolkit: 0.88.0
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Browser and Computer Use: 0.4.0
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    Magic Context: 1.0.0
+    MCP Gateway: Service Connections ile birlikte
+    Model Runner: 0.4.305
+    Service Connections: 0.1.6
+
+The seven others on a phone
+  Ash: (nothing)
+  Beech: (nothing)
+  Cedar: İlgilenilecek bölüm: 4
+  Elm: (nothing)
+  Fir: (nothing)
+  Gum: (nothing)
+  Hazel: (nothing)
+  The parts of Ash: CortexKit 0.25.80 | (nothing)
+    Her şey yolunda
+    CortexKit: 0.25.80
+    The a: 1.0.0
+  The parts of Beech: CortexKit 0.25.80 | 1 bölümün sürümü Ash bilgisayarındakinden eski
+    (nothing)
+    The a: 0.9.0, en yenisi 1.0.0
+      Ash bilgisayarında sürüm 1.0.0
+    CortexKit: 0.25.80
+  The parts of Cedar: CortexKit 0.25.80 | 4 bölümle ilgilenmeniz gerekiyor
+    İlgilenilecek bölüm: 4
+    Backup and Restore: 1.0.0
+      Cedar bilgisayarında yedek almak için yeterli boş alan yok.
+    Model Runner: 1.0.0
+      Disk dolu olduğu için Model Runner hiçbir şey kaydedemiyor.
+    The a: 0.9.0, en yenisi 1.0.0
+      Ash bilgisayarında sürüm 1.0.0
+      Çalışmıyor.
+      (the computer, in English) No health report
+    The b: 1.0.0
+      (the computer, in English) Replies are slow right now.
+    CortexKit: 0.25.80
+  The parts of Elm: CortexKit (nothing) | (nothing)
+    CortexKit sürümü bölümleri burada göstermek için çok eski.
+  The parts of Fir: CortexKit (nothing) | (nothing)
+    Bölümlerini bu cihazla paylaşmıyor.
+  The parts of Gum: CortexKit (nothing) | (nothing)
+    Çevrimdışı
+  The parts of Hazel: CortexKit (nothing) | (nothing)
+    (nothing)
+
+Updates on a computer
+  The row: Birch, Oak server ve Willow için
+  Willow: Çevrimdışı. Son durumda 9 güncelleme bekliyordu
+  Oak server: 4 güncelleme
+  Birch: 2 güncelleme
+    CortexKit: 0.25.73 → 0.25.80
+      Oak server bilgisayarında sürüm 0.25.76, Willow bilgisayarında 0.25.73.
+    Alfonso: 0.5.99 → 0.5.101
+      Willow bilgisayarında sürüm 0.5.99.
+    Agent Coordination: 0.1.18 → 0.1.22
+      Oak server bilgisayarında sürüm 0.1.20, Willow bilgisayarında 0.1.18.
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Oak server bilgisayarında sürüm 0.87.0, Willow bilgisayarında 0.86.0.
+    AI Model Routing: 0.1.10 → 0.1.11
+      Oak server bilgisayarında sürüm 0.1.11, Willow bilgisayarında 0.1.10.
+    Connected Devices: 0.1.18 → 0.1.20
+      Oak server bilgisayarında sürüm 0.1.20, Willow bilgisayarında 0.1.18.
+    Credential Vault: 0.13.0 → 0.14.0
+      Oak server bilgisayarında sürüm 0.14.0, Willow bilgisayarında 0.13.0.
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Oak server bilgisayarında sürüm 1.0.0-alpha.12, Willow bilgisayarında 1.0.0-alpha.9.
+    Model Runner: 0.4.304 → 0.4.305
+      Oak server bilgisayarında sürüm 0.4.305, Willow bilgisayarında 0.4.304.
+
+Updates on a phone
+  The row: Birch, Oak server ve Willow için
+  Willow: Çevrimdışı. Son durumda 9 güncelleme bekliyordu
+  Oak server: 4 güncelleme
+  Birch: 2 güncelleme
+    CortexKit: 0.25.73 → 0.25.80
+      Birch bilgisayarında sürüm 0.25.79, Oak server bilgisayarında 0.25.76, Willow bilgisayarında 0.25.73.
+    Alfonso: 0.5.99 → 0.5.101
+      Birch bilgisayarında sürüm 0.5.101, Willow bilgisayarında 0.5.99.
+    Agent Coordination: 0.1.18 → 0.1.22
+      Birch bilgisayarında sürüm 0.1.21, Oak server bilgisayarında 0.1.20, Willow bilgisayarında 0.1.18.
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Birch bilgisayarında sürüm 0.88.0, Oak server bilgisayarında 0.87.0, Willow bilgisayarında 0.86.0.
+    AI Model Routing: 0.1.10 → 0.1.11
+      Birch bilgisayarında sürüm 0.1.11, Oak server bilgisayarında 0.1.11, Willow bilgisayarında 0.1.10.
+    Connected Devices: 0.1.18 → 0.1.20
+      Birch bilgisayarında sürüm 0.1.20, Oak server bilgisayarında 0.1.20, Willow bilgisayarında 0.1.18.
+    Credential Vault: 0.13.0 → 0.14.0
+      Birch bilgisayarında sürüm 0.14.0, Oak server bilgisayarında 0.14.0, Willow bilgisayarında 0.13.0.
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Birch bilgisayarında sürüm 1.0.0, Oak server bilgisayarında 1.0.0-alpha.12, Willow bilgisayarında 1.0.0-alpha.9.
+    Model Runner: 0.4.304 → 0.4.305
+      Birch bilgisayarında sürüm 0.4.305, Oak server bilgisayarında 0.4.305, Willow bilgisayarında 0.4.304.
+
+What's new in one part, opened
+  core
+    2.0.0, published at 1798632900000
+      | ### What's new
+      |
+      | - Read **release notes** for each version before you update.
+      | - Run `ck upgrade --check --changes` for the terminal view. See the [update guide](https://cortexkit.io/docs/using-ck/update).
+    1.5.0, published at 1797239400000 (cut)
+      | ### Changed
+      |
+      | - Keep the service available while the new process starts.
+      |
+      | ### Fixed
+      |
+      | - Reopen local connections after a restart.
+  claustrum
+    2.0.0, published at 1798552800000
+      | ### Fixed
+      |
+      | - Restore **saved browser sessions** when a profile reopens.
+    Daha eski sürüm notları burada yok.
+  mcp-stdio-adapter
+    CortexKit ile birlikte yayımlanır.
+  plexus
+
+The window that updates several computers
+  Güncellemeler
+  Bilgisayarlarınız
+  Yenilikler
+  İlgilenilecek bölümler
+  Başka bir bilgisayarda daha yeni
+  Diğer bölümler
+  Birch için
+  Birch ve Oak server için
+  Birch, Oak server ve Willow için
+  4 bilgisayar için
+  2 bilgisayar için
+  Oak server bilgisayarında
+  adsız bir bilgisayarda
+  Tüm bilgisayarları güncelle…
+  Tüm bilgisayarlar güncellensin mi?
+  Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder.
+  Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder. Bilgisayarlar sırayla güncellenir.
+  Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder. Birch en son güncellenir, çünkü Alfonso bu sırada yeniden başlar.
+  Her bilgisayardaki Fonsolar yaklaşık bir dakika durur, sonra kendiliğinden devam eder. Bu bilgisayar en son güncellenir, çünkü Alfonso bu sırada yeniden başlar.
+    [x] Oak server: 4 güncelleme
+    [ ] Willow: Şu anda çevrimdışı. Çevrimiçi olduğunda güncelleyin.
+    [x] Birch: 2 güncelleme
+  2 bilgisayarı güncelle
+  Oak server bilgisayarını güncelle
+  Bilgisayarı güncelle
+  Bilgisayarlarınız güncelleniyor
+  Bu pencereyi kapatabilirsiniz. Güncellemeler devam eder.
+  Alfonso uygulamasını kapatabilirsiniz. Sıradaki bilgisayarı güncellemek için uygulamayı yeniden açın.
+
+How far they are
+  Oak server: Oak server bilgisayarını bekliyor
+  Oak server: Başka bir bilgisayarı bekliyor
+  Oak server: Başlatılıyor…
+  Oak server: İndiriliyor, %62
+  Oak server: Yeniden başlatılıyor…
+  Oak server: Oak server bilgisayarı <at 1798737600000> sonrasında yeniden bağlanmadı.
+  Oak server: Oak server bilgisayarı henüz yeniden bağlanmadı.
+  Oak server: Güncellendi
+  Oak server: Güncellendi, ama Model Runner çalışmıyor.
+  Oak server: Güncellendi, ama Model Runner ve Automations çalışmıyor.
+  Oak server: Güncellendi, ama Model Runner ve Automations ile ilgilenmeniz gerekiyor.
+  Oak server: Güncellendi, ama Model Runner ile ilgilenmeniz gerekiyor.
+  Oak server: Güncelleme başarısız oldu. O bilgisayarda hiçbir şey değişmedi.
+  Oak server: Güncelleme tamamlanmadı. O bilgisayarda kontrol edin.
+  Oak server: Şu anda çevrimdışı. Çevrimiçi olduğunda güncelleyin.
+  Oak server: O bilgisayarda başka bir güncelleme sürüyor.
+  Oak server: Başlatılmadı.
+  (no name): Bilgisayar <at 1798737600000> sonrasında yeniden bağlanmadı.
+  Oak server bilgisayarı henüz yeniden bağlanmadı. Birch yine de güncellensin mi? [Birch bilgisayarını güncelle]
+  Bilgisayar henüz yeniden bağlanmadı. Sıradaki bilgisayar yine de güncellensin mi? [Bilgisayarı güncelle]
+  Oak server güncellendi, ama Model Runner çalışmıyor. Birch yine de güncellensin mi? [Birch bilgisayarını güncelle]
+  Bilgisayar güncellendi, ama Model Runner çalışmıyor. Sıradaki bilgisayar yine de güncellensin mi? [Bilgisayarı güncelle]
+  Oak server güncellendi, ama Model Runner ve Automations çalışmıyor. Birch yine de güncellensin mi? [Birch bilgisayarını güncelle]
+  Bilgisayar güncellendi, ama Model Runner ve Automations çalışmıyor. Sıradaki bilgisayar yine de güncellensin mi? [Bilgisayarı güncelle]
+  Oak server güncellendi, ama Model Runner ve Automations ile ilgilenmeniz gerekiyor. Birch yine de güncellensin mi? [Birch bilgisayarını güncelle]
+  Bilgisayar güncellendi, ama Model Runner ve Automations ile ilgilenmeniz gerekiyor. Sıradaki bilgisayar yine de güncellensin mi? [Bilgisayarı güncelle]
+  Oak server güncellendi, ama Model Runner ile ilgilenmeniz gerekiyor. Birch yine de güncellensin mi? [Birch bilgisayarını güncelle]
+  Bilgisayar güncellendi, ama Model Runner ile ilgilenmeniz gerekiyor. Sıradaki bilgisayar yine de güncellensin mi? [Bilgisayarı güncelle]
+  Oak server bilgisayarında güncelleme tamamlanmadı. Birch yine de güncellensin mi? [Birch bilgisayarını güncelle]
+  Bilgisayarın güncellemesi tamamlanmadı. Sıradaki bilgisayar yine de güncellensin mi? [Bilgisayarı güncelle]
+  Onayınızın süresi doldu. Birch için bir kez daha onay verin.
+  Onayınızın süresi doldu. Birch ve Willow için bir kez daha onay verin.
+  Onayınızın süresi doldu. 4 bilgisayar için bir kez daha onay verin.
+  Bekleyen güncellemeler değişti. Birch için bir kez daha onay verin.
+  Bekleyen güncellemeler değişti. Birch ve Willow için bir kez daha onay verin.
+  Bekleyen güncellemeler değişti. 4 bilgisayar için bir kez daha onay verin.
+  Birch için bir kez daha onay verin.
+  Birch ve Willow için bir kez daha onay verin.
+  4 bilgisayar için bir kez daha onay verin.
+  PlanChanged: Oak server bilgisayarında bekleyen güncellemeler değişti. Bunlara bakıp bir kez daha onay verin.
+  PlanChanged: O bilgisayarda bekleyen güncellemeler değişti. Bunlara bakıp bir kez daha onay verin.
+  TooLate: Onayınızın süresi doldu. Bir kez daha onay verin.
+  TooLate: Onayınızın süresi doldu. Bir kez daha onay verin.
+  NotKept: Oak server bilgisayarında artık onayınız yok. Bir kez daha onay verin.
+  NotKept: O bilgisayarda artık onayınız yok. Bir kez daha onay verin.
+  UpdateRunning: O bilgisayarda başka bir güncelleme sürüyor.
+  UpdateRunning: O bilgisayarda başka bir güncelleme sürüyor.
+  DoesntCount: Burada verdiğiniz onaylar Oak server bilgisayarında henüz geçerli değil.
+  DoesntCount: Burada verdiğiniz onaylar o bilgisayarda henüz geçerli değil.
+  NotValid: Oak server onayınızı kabul edemedi, bu yüzden güncellenmedi.
+  NotValid: Bilgisayar onayınızı kabul edemedi, bu yüzden güncellenmedi.
+  NothingToUpdate: Güncel
+  NothingToUpdate: Güncel
+  Not(NoRoom): Güncelleme öncesi yedek için diskinde yer yok.
+  Not(NoRoom): Güncelleme öncesi yedek için diskinde yer yok.
+
+Each sentence
+  no name: Adsız bilgisayar
+  Healthy: Her şey yolunda
+  NeedAttention(1): İlgilenilecek bölüm: 1
+  NeedAttention(2): İlgilenilecek bölüm: 2
+  NeedAttention(1234): İlgilenilecek bölüm: 1234
+  Unclear: (nothing)
+  Unread: (nothing)
+  Off { since_ms: Some(1798737600000) }: <at 1798737600000> itibarıyla çevrimdışı
+  Off { since_ms: None }: Çevrimdışı
+  TooOld: CortexKit sürümü bölümleri burada göstermek için çok eski.
+  Refused: Bölümlerini bu cihazla paylaşmıyor.
+  Version("1.0.0-alpha.12"): 1.0.0-alpha.12
+  With(["CortexKit"]): CortexKit ile birlikte
+  With(["Message Bus", "Message Bus Server"]): Message Bus ve Message Bus Server ile birlikte
+  Missing: –
+  Unknown: Bilinmiyor
+  Nothing: (nothing)
+  NeedAttention(1): İlgilenilecek bölüm: 1
+  Updates(1): 1 güncelleme
+  1 older than on Studio: 1 bölümün sürümü Studio bilgisayarındakinden eski
+  1 older than on one without a name: 1 bölümün sürümü başka bir bilgisayardakinden eski
+  1 older than on several: 1 bölümün sürümü diğer bilgisayarlarınızdakinden eski
+  Off { updates: Some(1) }: Çevrimdışı. Son durumda 1 güncelleme bekliyordu
+  NeedAttention(2): İlgilenilecek bölüm: 2
+  Updates(2): 2 güncelleme
+  2 older than on Studio: 2 bölümün sürümü Studio bilgisayarındakinden eski
+  2 older than on one without a name: 2 bölümün sürümü başka bir bilgisayardakinden eski
+  2 older than on several: 2 bölümün sürümü diğer bilgisayarlarınızdakinden eski
+  Off { updates: Some(2) }: Çevrimdışı. Son durumda 2 güncelleme bekliyordu
+  NeedAttention(21): İlgilenilecek bölüm: 21
+  Updates(21): 21 güncelleme
+  21 older than on Studio: 21 bölümün sürümü Studio bilgisayarındakinden eski
+  21 older than on one without a name: 21 bölümün sürümü başka bir bilgisayardakinden eski
+  21 older than on several: 21 bölümün sürümü diğer bilgisayarlarınızdakinden eski
+  Off { updates: Some(21) }: Çevrimdışı. Son durumda 21 güncelleme bekliyordu
+  Off { updates: Some(0) }: Çevrimdışı
+  Off { updates: None }: Çevrimdışı
+  TooOld: CortexKit sürümü bölümleri burada göstermek için çok eski.
+  Refused: Bölümlerini bu cihazla paylaşmıyor.
+  SwitchedOff: Studio bilgisayarında bu cihazdan güncelleme kapalı.
+  DoesntCount: Burada verdiğiniz onaylar Studio bilgisayarında henüz geçerli değil.
+  Not(AsksThere): O bilgisayarın ekranında “Siz olduğunuzu doğrulayın” yazıyor. Güncellemeyi orada başlatın.
+  Not(NoRoom): Güncelleme öncesi yedek için diskinde yer yok.
+  Not(Unfinished): Yarım kalan güncellemeyi veya Setup ile kurulumu önce o bilgisayarda tamamlayın.
+  Not(NotChecked): Güncelleme kontrolü henüz tamamlanmadı.
+  Not(Other(None)): Şu anda buradan güncellenemiyor.
+  UpToDate: Güncel
+  Unknown: Güncelleme olup olmadığı bilinmiyor.
+  Running(Progress { phase: Download, percent: Some(62) }): İndiriliyor, %62
+  Running(Progress { phase: Download, percent: None }): İndiriliyor…
+  Running(Progress { phase: Backup, percent: None }): Yedekleniyor…
+  Running(Progress { phase: Install, percent: None }): Yükleniyor…
+  Running(Progress { phase: Restart, percent: None }): Yeniden başlatılıyor…
+  Running(Progress { phase: Check, percent: None }): Kontrol ediliyor…
+  Running(Progress { phase: Other, percent: None }): Güncelleniyor…
+  SwitchedOff, no name: O bilgisayarda bu cihazdan güncelleme kapalı.
+  DoesntCount, no name: Burada verdiğiniz onaylar o bilgisayarda henüz geçerli değil.
+  one other: Studio bilgisayarında sürüm 0.1.20.
+  one without a name: Adsız bir bilgisayarda sürüm 0.1.19.
+  three others: Studio bilgisayarında sürüm 0.1.20, adsız bir bilgisayarda 0.1.19, iMac · ab12 bilgisayarında 0.1.18.
+  no others: (nothing)
+  nobody knows the old version: 0.25.80

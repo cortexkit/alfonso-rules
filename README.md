@@ -30,6 +30,7 @@
 | [`remove-computer`](crates/remove-computer) | How a phone removes a lost, sold or given away computer from the person’s account: what to ask, sign and send next, the page in six languages, and the list of keys and passwords that it had. The signature and its check stay with the app | The account’s push service (`removals-other`) on iPhone and Android |
 | [`mail-page`](crates/mail-page) | The Mail page of a Fonso: which addresses it has, whose mail counts, which computer is asked, and what became of a change whose answer was lost. With its words. The connection, the check of the person and the storage stay with the app | iPhone, Android |
 | [`add-computer-page`](crates/add-computer-page) | The page on which a person adds a new computer by the code that it shows: which page stands there, when a yes counts, what the app does next, also after a restart, and the card about it on the other devices. With its words in six languages. The exchange, the signatures and the check stay with the app | iPhone, Android, computers |
+| [`all-computers`](crates/all-computers) | The parts of CortexKit on all of a person’s computers: what each computer says about itself, which versions lag behind, which parts need attention and why, what an update brings, with the notes of each version, whether it can be started from here, and how several computers are updated one after the other with one confirmation. With its words in six languages. It reads and sends nothing itself | computers, iPhone, Android |
 | [`country-names`](crates/country-names) | The names of countries in six languages, by their two letters, for an app whose system has none to ask. They are from Unicode's CLDR | computers |
 | [`computer-devices`](crates/computer-devices) | The devices of one computer: reading them, renaming, pairing and unpairing one at a time, and which answer still counts after a reconnect | iPhone, Android |
 | [`devices-page`](crates/devices-page) | The rows, questions and results of that page in six languages. It decides nothing | iPhone, Android |
@@ -151,6 +152,33 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.63.0
+
+**One Alfonso can show the parts of CortexKit on all of a person’s computers.** `all-computers` is new and changes nothing in the other crates. Give it each computer as a `Seen`, with what it answered (`Snapshot::read_answer` for `callosum.computer_read`, `Snapshot::read` for the service itself), or what it said last if it’s off. `table` has the page with all computers side by side, `line` and `parts` the rows of a phone, `with_updates` the computers that the row “Updates” names, `updates` what’s new once for all of them, `offer` a computer’s line on the page with the updates, and `home_lags` whether the computer a Fonso lives on is behind. The sentences are in `all_computers::words`. Two things to keep in mind: a computer about which something isn’t known has no word below its name (`Line::Unclear`), so don’t put “Healthy” there, and a `Served` sentence is what that computer wrote, in English, so draw it apart from the app’s own words. For what is wrong with a part, always ask `words::says`: it has a sentence in the person’s language if the computer has sent a cause that `cause-words` knows, and the computer’s English otherwise. An update can be started only with the `plan_digest` in `Offer::Updates`; without one, show no button. For that, `Seen` takes two things that your app knows before the press: `updates_from_here`, whether that computer offers this device the operation, and `counts_there`, whether what the person confirms here counts there. Give `NotKnown` and `None` where you don’t know them.
+
+**On a phone, read each computer when the page opens, when the person pulls it down, and once a minute while the page is open.** Don’t use the watch there. Memory and processor change all the time, so the whole answer would come every ten seconds, over mobile data too.
+
+**The notes of a new version aren’t in that answer.** Fetch them only when the person opens a row of `updates`, for this one part, and keep them only while the page is open:
+
+1. `ask_notes` says which computer to ask, `Which::id` has the `part` for `callosum.computer_notes`, and `Notes::read_answer` reads the answer. If the computer refuses, put its id into `without` and ask `ask_notes` again. After `no_update`, read that computer anew, too. If `ask_notes` names nobody, the row doesn’t open.
+2. Each time you draw the row, show the notes only if `Notes::belongs_to` still says yes. A computer may have found a newer version in the meantime; then ask anew.
+3. Draw each `VersionNotes::text` as Markdown, in English as it came, without links that lead anywhere and without pictures. `words::older_notes` is the last row below them. If there are no versions, say nothing: that doesn’t mean that nothing has changed.
+4. If `Update::notes_in` or `Notes::notes_in` names CortexKit, the notes stand in the row of CortexKit. Show `words::notes_in` and lead there.
+
+**The same crate updates several computers one after the other, with one “Verify it’s you”.** `offers_all` says whether the button “Update all computers…” stands there, and `ticks` has the rows of its window. For your app:
+
+1. Sign the plans of the ticked computers in the order of `order`, send `updates.accept` to each, and read each anew after its answer. `Run::new` is then what was confirmed. If a run is still in sight, take `confirmed_again` of that one.
+2. Ask `where_it_stands` with every answer of a computer, and about once a second while a connection is gone. It has a line for each computer and what comes next: `Start` one, `Wait`, `AskToGoOn`, `AskAgain` or `Done`. Start nothing that it doesn’t name. The ids for which the person said “go on all the same” stay in `past` as long as the app is open.
+3. **Set `Seen::start_sent` before you send a start,** and keep it with the computer’s last answer. Without it, a computer whose connection is lost right after the start seems to have done nothing, and two are updated at once.
+4. Keep nothing else. When the app is opened again, wait until each computer has answered or is known to be off, and call `run_in_sight`. It finds the run as long as it goes on. The computer that the app runs on is only in it once its own update has begun, because nobody else knows that it was ticked.
+5. `refused` says what to do when a computer refuses the yes or the start, and `words` has every sentence. On a phone take `may_close` with `Device::Phone`: there nothing starts the next computer while the app is closed.
+
+This needs CortexKit 0.25.81 on the other computers: from then on they say who confirmed an update, and when.
+
+**The approval cards of Browser and Computer Use are shorter and calmer, in all six languages.** Its version after 0.5.0 asks “Let Cedar type on example.com?” with a few sentences below it that read as one text, and without most of the rows. Older versions go on sending the longer cards, and their words stay. An app that draws approval cards needs no change for it.
+
+**Reasons are in line with the newest parts.** Backup and Restore says when a computer has left its account and when its own database is damaged. CortexKit has one for a computer that was added with a code and waits for “Continue”, and without PowerShell 7 on Windows it says what is true today: commands run, but not within their limits.
 
 ### Moving to 0.62.0
 

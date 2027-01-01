@@ -1,3 +1,14 @@
+account_changed
+    here: Cet ordinateur n’appartient plus au compte où se trouvent ses sauvegardes. Il a donc cessé d’en faire. Les sauvegardes précédentes restent dans ce compte.
+        short: Sauvegarde arrêtée : compte quitté
+        help: Activez la sauvegarde dans le compte auquel l’ordinateur appartient maintenant. S’il n’appartient à aucun compte, ajoutez-le d’abord à un compte.
+    on studio: studio n’appartient plus au compte où se trouvent ses sauvegardes et a donc cessé d’en faire. Les sauvegardes précédentes restent dans ce compte.
+        short: Sauvegarde arrêtée : compte quitté
+        help: Activez la sauvegarde dans le compte auquel l’ordinateur appartient maintenant. S’il n’appartient à aucun compte, ajoutez-le d’abord à un compte.
+    on one without a name: L’ordinateur concerné n’appartient plus au compte où se trouvent ses sauvegardes. Il a donc cessé d’en faire. Les sauvegardes précédentes restent dans ce compte.
+        short: Sauvegarde arrêtée : compte quitté
+        help: Activez la sauvegarde dans le compte auquel l’ordinateur appartient maintenant. S’il n’appartient à aucun compte, ajoutez-le d’abord à un compte.
+
 account_gone
     here: Le compte de sauvegarde et ses copies dans le cloud ont été supprimés. Cet ordinateur ne fait plus de sauvegardes.
         short: Compte et copies dans le cloud supprimés
@@ -8,6 +19,17 @@ account_gone
     on one without a name: Le compte de sauvegarde et ses copies dans le cloud ont été supprimés. L’ordinateur concerné ne fait plus de sauvegardes.
         short: Compte et copies dans le cloud supprimés
         help: Ne supprimez pas vos fichiers d’origine. Configurez de nouveau les sauvegardes pour protéger les nouvelles modifications.
+
+account_not_confirmed
+    here: Cet ordinateur est de retour dans le compte où se trouvent ses sauvegardes, mais ce compte ne lui permet pas encore de sauvegarder.
+        short: Pas encore autorisé à sauvegarder
+        help: Si l’ordinateur attend une approbation, approuvez-le depuis un autre ordinateur ou un téléphone du même compte.
+    on studio: studio est de retour dans le compte où se trouvent ses sauvegardes, mais ce compte ne lui permet pas encore de sauvegarder.
+        short: Pas encore autorisé à sauvegarder
+        help: Si l’ordinateur attend une approbation, approuvez-le depuis un autre ordinateur ou un téléphone du même compte.
+    on one without a name: L’ordinateur concerné est de retour dans le compte où se trouvent ses sauvegardes, mais ce compte ne lui permet pas encore de sauvegarder.
+        short: Pas encore autorisé à sauvegarder
+        help: Si l’ordinateur attend une approbation, approuvez-le depuis un autre ordinateur ou un téléphone du même compte.
 
 account_removal_unclear
     here: Plusieurs ordinateurs de cette sauvegarde correspondent à un ordinateur retiré de votre compte.
@@ -602,6 +624,11 @@ restored_database_damaged
     here, without module: Une base de données n’a pas été restaurée. Elle était déjà endommagée au moment de la sauvegarde.
         short: Base de données endommagée, non restaurée
         help: Ne supprimez pas l’original et essayez un autre point de restauration.
+
+store_damaged
+    here: La base de données de « Sauvegarde et restauration » est endommagée. Les nouvelles sauvegardes s’arrêtent donc ou risquent d’échouer. Celles qui sont déjà dans le cloud ne sont pas touchées.
+        short: Base de données des sauvegardes endommagée
+        help: Elle peut être réparée.
 
 target_in_use
     here: Un autre programme utilise l’emplacement de destination de la restauration.

@@ -939,8 +939,8 @@ ask_to_change_item = { $change ->
    *[notes_delete] Supprimer cette note ?
  }
 ask_to_clear_the_record = Oublier le dernier navigateur du Fonso pour qu’un nouveau puisse s’ouvrir ?
-ask_to_copy_login = Copier votre identifiant pour { $site } dans le navigateur du Fonso ?
-ask_to_save_login = Enregistrer votre identifiant pour { $site } dans « { -credential-vault } » ?
+ask_to_copy_login = Copier votre session sur { $site } dans le navigateur du Fonso ?
+ask_to_save_login = Enregistrer votre session sur { $site } dans « { -credential-vault } » ?
 ask_to_send_this_email = Envoyer cet e-mail avec Apple Mail ?
 ask_to_send_this_reply = Envoyer cette réponse avec Apple Mail ?
 ask_to_use_profiles_here = Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
@@ -967,12 +967,12 @@ browser_checks = { $programs ->
 browser_launched = Ouverture du navigateur
 browser_profiles_moved = Les profils du navigateur ont été déplacés
 browser_state = { $state ->
-    [available] identifiant disponible
+    [available] session disponible
     [other_keychain] copie impossible (autre trousseau)
-    [temporary] seul un identifiant temporaire est enregistré
+    [temporary] seule une session temporaire est enregistrée
     [nothing_saved] rien d’enregistré
     [protected_by_system] Le système d’exploitation protège les données de ce navigateur
-    [unreadable] identifiants enregistrés illisibles
+    [unreadable] sessions enregistrées illisibles
     [safari] copie impossible depuis Safari
    *[not_copyable] copie impossible
  }
@@ -1069,8 +1069,8 @@ clear_it = Oublier
 commands = Commandes
 contact_groups_it_may_read = Listes de contacts qui peuvent être lues
 contact_leaves_every_group = La suppression retire le contact du compte où il est enregistré et de toutes les listes de contacts auxquelles il appartient, pas seulement du compte ou de la liste qui figure sur cette carte.
-copy_a_login = Copier un identifiant
-copy_login_from = Copier mon identifiant depuis { $browser }
+copy_a_login = Copier une session
+copy_login_from = Copier ma session depuis { $browser }
 covers = S’applique à
 covers_every_app = S’applique à toutes les applications et permet aussi de prendre le contrôle de votre souris et de votre clavier.
 covers_every_app_but_terminals = S’applique à toutes les applications sauf les terminaux et permet aussi de prendre le contrôle de votre souris et de votre clavier.
@@ -1172,7 +1172,7 @@ reading_and_acting_in_app = Lire et agir dans cette application.
 reminder_lists_it_may_read = Listes de rappels qui peuvent être lues
 reply = Envoyer la réponse
 reply_to_this_email = Répondre à cet e-mail ?
-save_a_login = Enregistrer un identifiant
+save_a_login = Enregistrer une session
 see_photoshop_documents = Voir les noms des documents ouverts dans Photoshop
 send = Envoyer
 send_email = Envoyer des e-mails
@@ -1245,3 +1245,165 @@ your_chrome = Votre Chrome
 your_mouse_and_keyboard = Votre souris et votre clavier
 your_own_chrome = Votre propre Chrome, avec vos sessions ouvertes
 your_own_network = Votre propre réseau
+card_site_question = { $access ->
+    [browse] { $fonso ->
+        [missing] Autoriser ce Fonso à naviguer sur { $sites } ?
+       *[other] Autoriser { $fonso } à naviguer sur { $sites } ?
+     }
+    [edit] { $fonso ->
+        [missing] Autoriser ce Fonso à saisir du texte sur { $sites } ?
+       *[other] Autoriser { $fonso } à saisir du texte sur { $sites } ?
+     }
+   *[full] { $fonso ->
+        [missing] Autoriser ce Fonso à tout faire sur { $sites } ?
+       *[other] Autoriser { $fonso } à tout faire sur { $sites } ?
+     }
+ }
+card_site_question_count = { $count ->
+    [many] { $access ->
+        [browse] { $fonso ->
+            [missing] Autoriser ce Fonso à naviguer sur ces { $count } de sites web ?
+           *[other] Autoriser { $fonso } à naviguer sur ces { $count } de sites web ?
+         }
+        [edit] { $fonso ->
+            [missing] Autoriser ce Fonso à saisir du texte sur ces { $count } de sites web ?
+           *[other] Autoriser { $fonso } à saisir du texte sur ces { $count } de sites web ?
+         }
+       *[full] { $fonso ->
+            [missing] Autoriser ce Fonso à tout faire sur ces { $count } de sites web ?
+           *[other] Autoriser { $fonso } à tout faire sur ces { $count } de sites web ?
+         }
+     }
+   *[other] { $access ->
+        [browse] { $fonso ->
+            [missing] Autoriser ce Fonso à naviguer sur ces { $count } sites web ?
+           *[other] Autoriser { $fonso } à naviguer sur ces { $count } sites web ?
+         }
+        [edit] { $fonso ->
+            [missing] Autoriser ce Fonso à saisir du texte sur ces { $count } sites web ?
+           *[other] Autoriser { $fonso } à saisir du texte sur ces { $count } sites web ?
+         }
+       *[full] { $fonso ->
+            [missing] Autoriser ce Fonso à tout faire sur ces { $count } sites web ?
+           *[other] Autoriser { $fonso } à tout faire sur ces { $count } sites web ?
+         }
+     }
+ }
+card_site_question_this = { $access ->
+    [browse] { $fonso ->
+        [missing] Autoriser ce Fonso à naviguer sur ce site web ?
+       *[other] Autoriser { $fonso } à naviguer sur ce site web ?
+     }
+    [edit] { $fonso ->
+        [missing] Autoriser ce Fonso à saisir du texte sur ce site web ?
+       *[other] Autoriser { $fonso } à saisir du texte sur ce site web ?
+     }
+   *[full] { $fonso ->
+        [missing] Autoriser ce Fonso à tout faire sur ce site web ?
+       *[other] Autoriser { $fonso } à tout faire sur ce site web ?
+     }
+ }
+card_sites = Sites web
+card_site_own_browser = Le Fonso utilise pour cela son propre navigateur.
+card_site_chrome = Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes.
+card_site_browse_already = Jusqu’ici, il ne pouvait qu’y naviguer.
+card_site_browse = Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires.
+card_site_browse_can_save = Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+card_site_edit = Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît.
+card_site_edit_if_allowed = Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît.
+card_site_local_network = La page affiche aussi du contenu de votre propre réseau. { $fonso ->
+    [missing] Ce Fonso
+   *[other] { $fonso }
+ } le verrait aussi.
+card_site_edit_can_save = Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+card_site_full = Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+card_allow_for_minutes = Autoriser pendant { $time }
+card_allow_always = { $where ->
+    [this_computer] Toujours autoriser (uniquement sur cet ordinateur)
+   *[unsaid] Toujours autoriser
+ }
+card_site_subdomains = { $sites ->
+    [one] Également sur tous les sous-domaines de ce site web.
+   *[several] Également sur tous les sous-domaines de ces sites web.
+ }
+card_site_subdomains_some = { $sites ->
+    [one] Également sur tous les sous-domaines de ce site web : { $sites }.
+   *[other] Également sur tous les sous-domaines de ces sites web : { $sites }.
+ }
+card_site_subdomains_of_domains = { $domains ->
+    [one] Également sur { $domains }, ainsi que sur tous ses sous-domaines.
+   *[other] Également sur { $domains }, ainsi que sur tous leurs sous-domaines.
+ }
+card_allow_public_for_minutes = Autoriser sur tous les sites web publics pendant { $time }
+card_allow_public_always = { $where ->
+    [this_computer] Toujours autoriser sur tous les sites web publics (uniquement sur cet ordinateur)
+   *[unsaid] Toujours autoriser sur tous les sites web publics
+ }
+card_site_public_type_not_send = Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+card_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Autoriser ce Fonso à utiliser une application sans nom lisible ?
+       *[other] Autoriser { $fonso } à utiliser une application sans nom lisible ?
+     }
+   *[other] { $fonso ->
+        [missing] Autoriser ce Fonso à utiliser l’application { $app } ?
+       *[other] Autoriser { $fonso } à utiliser l’application { $app } ?
+     }
+ }
+card_app_signature_changed = La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus la même application.
+card_app_access = Le Fonso peut lire ce que cette application affiche et s’en servir.
+card_app_access_named = { $fonso ->
+    [missing] Ce Fonso
+   *[other] { $fonso }
+ } peut lire ce que cette application affiche et s’en servir.
+card_terminal_access = Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+card_app_files_can_change = D’autres programmes peuvent modifier les fichiers de cette application. Votre autorisation prend donc fin dès que l’application se ferme.
+card_shared_runtime = { $app ->
+    [missing] Différentes applications peuvent s’exécuter dans cette application. Votre accord vaut pour toutes.
+   *[other] Différentes applications peuvent s’exécuter dans { $app }. Votre accord vaut pour toutes.
+ }
+card_allow_once = Autoriser une fois
+card_allow_until_closed = Autoriser jusqu’à la fermeture de l’application
+card_mouse_keyboard_question = { $fonso ->
+    [missing] Autoriser ce Fonso à utiliser votre souris et votre clavier ?
+   *[other] Autoriser { $fonso } à utiliser votre souris et votre clavier ?
+ }
+card_mouse_keyboard_access = Le Fonso peut mettre n’importe quelle application au premier plan, saisir du texte et déplacer votre pointeur.
+card_mouse_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Autoriser ce Fonso à utiliser votre souris dans une application sans nom lisible pendant { $time } ?
+       *[other] Autoriser { $fonso } à utiliser votre souris dans une application sans nom lisible pendant { $time } ?
+     }
+   *[other] { $fonso ->
+        [missing] Autoriser ce Fonso à utiliser votre souris dans { $app } pendant { $time } ?
+       *[other] Autoriser { $fonso } à utiliser votre souris dans { $app } pendant { $time } ?
+     }
+ }
+card_mouse_app_front = { $app ->
+    [missing] Cette application peut passer au premier plan.
+   *[other] { $app } peut passer au premier plan.
+ }
+card_mouse_stop = Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+card_computer_for_minutes = Autoriser l’accès à tout l’ordinateur pendant { $time }
+card_computer_for_minutes_detail = Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier.
+card_computer_always = Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+card_computer_always_detail = Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+card_login_capture_question = Enregistrer votre session sur { $site } dans « { -credential-vault } » ?
+card_login_new_window = Vous vous connectez vous-même dans une nouvelle fenêtre du navigateur.
+card_login_may_sign_out = Certains sites web vous déconnectent ensuite de vos autres navigateurs.
+card_login_windows_backup = Sous Windows, le dossier temporaire de connexion n’existe que quelques minutes. La sauvegarde de Windows l’exclut, mais un autre logiciel de sauvegarde peut le copier avec votre session pendant ce temps.
+card_login_copy_question = Copier votre session sur { $site } dans le navigateur du Fonso ?
+card_login_copy_access = { $fonso ->
+    [missing] Ce Fonso
+   *[other] { $fonso }
+ } pourra alors utiliser ce site web comme si c’était vous. Le Fonso ne peut pas lire les cookies eux-mêmes.
+card_browser_forget_question = Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+card_browser_forget_recheck = Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+card_browser_started = Ouverture
+card_browser_profiles_question = Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
+card_browser_profiles_kept = { $count ->
+    [1] 1 profil de navigateur est conservé.
+    [one] { $count } profil de navigateur est conservé.
+    [many] { $count } de profils de navigateur sont conservés.
+   *[other] { $count } profils de navigateur sont conservés.
+ }

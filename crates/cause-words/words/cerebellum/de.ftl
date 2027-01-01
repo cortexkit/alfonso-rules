@@ -1195,3 +1195,141 @@ your_chrome = Dein Chrome
 your_mouse_and_keyboard = Deine Maus und Tastatur
 your_own_chrome = Dein eigenes Chrome, in dem du angemeldet bist
 your_own_network = Dein eigenes Netzwerk
+card_site_question = { $access ->
+    [browse] { $fonso ->
+        [missing] Darf dieser Fonso auf { $sites } surfen?
+       *[other] Darf { $fonso } auf { $sites } surfen?
+     }
+    [edit] { $fonso ->
+        [missing] Darf dieser Fonso auf { $sites } Text eingeben?
+       *[other] Darf { $fonso } auf { $sites } Text eingeben?
+     }
+   *[full] { $fonso ->
+        [missing] Darf dieser Fonso auf { $sites } alles tun?
+       *[other] Darf { $fonso } auf { $sites } alles tun?
+     }
+ }
+card_site_question_count = { $access ->
+    [browse] { $fonso ->
+        [missing] Darf dieser Fonso auf diesen { $count } Websites surfen?
+       *[other] Darf { $fonso } auf diesen { $count } Websites surfen?
+     }
+    [edit] { $fonso ->
+        [missing] Darf dieser Fonso auf diesen { $count } Websites Text eingeben?
+       *[other] Darf { $fonso } auf diesen { $count } Websites Text eingeben?
+     }
+   *[full] { $fonso ->
+        [missing] Darf dieser Fonso auf diesen { $count } Websites alles tun?
+       *[other] Darf { $fonso } auf diesen { $count } Websites alles tun?
+     }
+ }
+card_site_question_this = { $access ->
+    [browse] { $fonso ->
+        [missing] Darf dieser Fonso auf dieser Website surfen?
+       *[other] Darf { $fonso } auf dieser Website surfen?
+     }
+    [edit] { $fonso ->
+        [missing] Darf dieser Fonso auf dieser Website Text eingeben?
+       *[other] Darf { $fonso } auf dieser Website Text eingeben?
+     }
+   *[full] { $fonso ->
+        [missing] Darf dieser Fonso auf dieser Website alles tun?
+       *[other] Darf { $fonso } auf dieser Website alles tun?
+     }
+ }
+card_sites = Websites
+card_site_own_browser = Der Fonso nutzt dafür seinen eigenen Browser.
+card_site_chrome = Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen.
+card_site_browse_already = Bisher darf er dort nur surfen.
+card_site_browse = Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen.
+card_site_browse_can_save = Auf manchen Websites kann schon ein Klick etwas speichern.
+card_site_edit = Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt.
+card_site_edit_if_allowed = Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt.
+card_site_local_network = Die Seite zeigt auch etwas aus deinem eigenen Netzwerk. Auch das würde { $fonso ->
+    [missing] dieser Fonso
+   *[other] { $fonso }
+ } sehen.
+card_site_edit_can_save = Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+card_site_full = Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+card_allow_for_minutes = Für { $time } erlauben
+card_allow_always = { $where ->
+    [this_computer] Immer erlauben (nur auf diesem Computer)
+   *[unsaid] Immer erlauben
+ }
+card_site_subdomains = { $sites ->
+    [one] Auch auf allen Subdomains dieser Website.
+   *[several] Auch auf allen Subdomains dieser Websites.
+ }
+card_site_subdomains_some = Auch auf allen Subdomains von { $sites }.
+card_site_subdomains_of_domains = Auch auf { $domains } mit allen Subdomains.
+card_allow_public_for_minutes = Auf allen öffentlichen Websites für { $time } erlauben
+card_allow_public_always = { $where ->
+    [this_computer] Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer)
+   *[unsaid] Auf allen öffentlichen Websites immer erlauben
+ }
+card_site_public_type_not_send = Dort darf der Fonso Text eingeben, aber nichts absenden.
+card_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Darf dieser Fonso eine App ohne lesbaren Namen verwenden?
+       *[other] Darf { $fonso } eine App ohne lesbaren Namen verwenden?
+     }
+   *[other] { $fonso ->
+        [missing] Darf dieser Fonso die App { $app } verwenden?
+       *[other] Darf { $fonso } die App { $app } verwenden?
+     }
+ }
+card_app_signature_changed = Die digitale Signatur dieser App hat sich seit deiner Erlaubnis geändert. Es könnte eine andere App sein.
+card_app_access = Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+card_app_access_named = { $fonso ->
+    [missing] Dieser Fonso
+   *[other] { $fonso }
+ } kann sehen, was die App anzeigt, und sie bedienen.
+card_terminal_access = In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+card_app_files_can_change = Andere Programme können die Dateien dieser App ändern. Deshalb endet deine Erlaubnis, sobald die App geschlossen wird.
+card_shared_runtime = { $app ->
+    [missing] In dieser App können andere Apps laufen. Deine Erlaubnis gilt für alle.
+   *[other] In { $app } können andere Apps laufen. Deine Erlaubnis gilt für alle.
+ }
+card_allow_once = Einmal erlauben
+card_allow_until_closed = Erlauben, bis die App geschlossen wird
+card_mouse_keyboard_question = { $fonso ->
+    [missing] Darf dieser Fonso deine Maus und Tastatur verwenden?
+   *[other] Darf { $fonso } deine Maus und Tastatur verwenden?
+ }
+card_mouse_keyboard_access = Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen.
+card_mouse_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Darf dieser Fonso { $time } lang deine Maus in einer App ohne lesbaren Namen verwenden?
+       *[other] Darf { $fonso } { $time } lang deine Maus in einer App ohne lesbaren Namen verwenden?
+     }
+   *[other] { $fonso ->
+        [missing] Darf dieser Fonso { $time } lang deine Maus in { $app } verwenden?
+       *[other] Darf { $fonso } { $time } lang deine Maus in { $app } verwenden?
+     }
+ }
+card_mouse_app_front = { $app ->
+    [missing] Diese App kann dabei in den Vordergrund kommen.
+   *[other] { $app } kann dabei in den Vordergrund kommen.
+ }
+card_mouse_stop = Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+card_computer_for_minutes = Den ganzen Computer für { $time } erlauben
+card_computer_for_minutes_detail = Gilt für jede App sowie für deine Maus und Tastatur.
+card_computer_always = Den ganzen Computer immer erlauben, außer Terminals
+card_computer_always_detail = Gilt für jede andere App sowie für deine Maus und Tastatur.
+card_login_capture_question = Deinen Login für { $site } im „{ -credential-vault }“ speichern?
+card_login_new_window = Du meldest dich selbst in einem neuen Browserfenster an.
+card_login_may_sign_out = Manche Websites melden dich dann in deinen anderen Browsern ab.
+card_login_windows_backup = Unter Windows gibt es für diese Anmeldung einen temporären Ordner, der nur ein paar Minuten bestehen bleibt. Die Windows-Sicherung lässt ihn aus. Andere Sicherungsprogramme können ihn in dieser Zeit mitsamt dem Login kopieren.
+card_login_copy_question = Deinen Login für { $site } in den Fonso-Browser kopieren?
+card_login_copy_access = { $fonso ->
+    [missing] Dieser Fonso
+   *[other] { $fonso }
+ } kann diese Website dann so nutzen, als wärst du dort angemeldet. Die Cookies selbst kann der Fonso nicht lesen.
+card_browser_forget_question = Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+card_browser_forget_recheck = Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+card_browser_started = Gestartet
+card_browser_profiles_question = Die Profile des Fonso-Browsers am neuen Ort verwenden?
+card_browser_profiles_kept = { $count ->
+    [1] 1 Browserprofil bleibt erhalten.
+   *[other] { $count } Browserprofile bleiben erhalten.
+ }

@@ -1087,6 +1087,213 @@ can_read (sentence)
 can_read_and_act (sentence)
     all: Kann lesen, Schaltflächen drücken, Felder ausfüllen und tippen.
 
+card_allow_always (button)
+    all: Immer erlauben
+    where this_computer: Immer erlauben (nur auf diesem Computer)
+
+card_allow_for_minutes (button)
+    all: Für 1:30 erlauben
+
+card_allow_once (button)
+    all: Einmal erlauben
+
+card_allow_public_always (button)
+    all: Auf allen öffentlichen Websites immer erlauben
+    where this_computer: Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer)
+
+card_allow_public_for_minutes (button)
+    all: Auf allen öffentlichen Websites für 1:30 erlauben
+
+card_allow_until_closed (button)
+    all: Erlauben, bis die App geschlossen wird
+
+card_app_access (sentence)
+    all: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+card_app_access_named (sentence)
+    all: f1 kann sehen, was die App anzeigt, und sie bedienen.
+    fonso without a name: f2 kann sehen, was die App anzeigt, und sie bedienen.
+    without fonso: Dieser Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+card_app_files_can_change (sentence)
+    all: Andere Programme können die Dateien dieser App ändern. Deshalb endet deine Erlaubnis, sobald die App geschlossen wird.
+
+card_app_question (title)
+    all: Darf f1 die App model.json verwenden?
+    without app: Darf f1 eine App ohne lesbaren Namen verwenden?
+    fonso without a name: Darf f2 die App model.json verwenden?
+    without fonso: Darf dieser Fonso die App model.json verwenden?
+
+card_app_signature_changed (sentence)
+    all: Die digitale Signatur dieser App hat sich seit deiner Erlaubnis geändert. Es könnte eine andere App sein.
+
+card_browser_forget_question (title)
+    all: Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+
+card_browser_forget_recheck (sentence)
+    all: Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+
+card_browser_profiles_kept (sentence)
+    all: 2 Browserprofile bleiben erhalten.
+    count 0: 0 Browserprofile bleiben erhalten.
+    count 1: 1 Browserprofil bleibt erhalten.
+    count 5: 5 Browserprofile bleiben erhalten.
+    count 1000000: 1000000 Browserprofile bleiben erhalten.
+
+card_browser_profiles_question (title)
+    all: Die Profile des Fonso-Browsers am neuen Ort verwenden?
+
+card_browser_started (label)
+    all: Gestartet
+
+card_computer_always (button)
+    all: Den ganzen Computer immer erlauben, außer Terminals
+
+card_computer_always_detail (sentence)
+    all: Gilt für jede andere App sowie für deine Maus und Tastatur.
+
+card_computer_for_minutes (button)
+    all: Den ganzen Computer für 1:30 erlauben
+
+card_computer_for_minutes_detail (sentence)
+    all: Gilt für jede App sowie für deine Maus und Tastatur.
+
+card_login_capture_question (title)
+    all: Deinen Login für model.json im „Zugangsdaten-Tresor“ speichern?
+
+card_login_copy_access (sentence)
+    all: f1 kann diese Website dann so nutzen, als wärst du dort angemeldet. Die Cookies selbst kann der Fonso nicht lesen.
+    fonso without a name: f2 kann diese Website dann so nutzen, als wärst du dort angemeldet. Die Cookies selbst kann der Fonso nicht lesen.
+    without fonso: Dieser Fonso kann diese Website dann so nutzen, als wärst du dort angemeldet. Die Cookies selbst kann der Fonso nicht lesen.
+
+card_login_copy_question (title)
+    all: Deinen Login für model.json in den Fonso-Browser kopieren?
+
+card_login_may_sign_out (sentence)
+    all: Manche Websites melden dich dann in deinen anderen Browsern ab.
+
+card_login_new_window (sentence)
+    all: Du meldest dich selbst in einem neuen Browserfenster an.
+
+card_login_windows_backup (sentence)
+    all: Unter Windows gibt es für diese Anmeldung einen temporären Ordner, der nur ein paar Minuten bestehen bleibt. Die Windows-Sicherung lässt ihn aus. Andere Sicherungsprogramme können ihn in dieser Zeit mitsamt dem Login kopieren.
+
+card_mouse_app_front (sentence)
+    all: model.json kann dabei in den Vordergrund kommen.
+    without app: Diese App kann dabei in den Vordergrund kommen.
+
+card_mouse_app_question (title)
+    all: Darf f1 1:30 lang deine Maus in model.json verwenden?
+    without app: Darf f1 1:30 lang deine Maus in einer App ohne lesbaren Namen verwenden?
+    fonso without a name: Darf f2 1:30 lang deine Maus in model.json verwenden?
+    without fonso: Darf dieser Fonso 1:30 lang deine Maus in model.json verwenden?
+
+card_mouse_keyboard_access (sentence)
+    all: Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen.
+
+card_mouse_keyboard_question (title)
+    all: Darf f1 deine Maus und Tastatur verwenden?
+    fonso without a name: Darf f2 deine Maus und Tastatur verwenden?
+    without fonso: Darf dieser Fonso deine Maus und Tastatur verwenden?
+
+card_mouse_stop (sentence)
+    all: Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+
+card_shared_runtime (sentence)
+    all: In model.json können andere Apps laufen. Deine Erlaubnis gilt für alle.
+    without app: In dieser App können andere Apps laufen. Deine Erlaubnis gilt für alle.
+
+card_site_browse (sentence)
+    all: Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen.
+
+card_site_browse_already (sentence)
+    all: Bisher darf er dort nur surfen.
+
+card_site_browse_can_save (sentence)
+    all: Auf manchen Websites kann schon ein Klick etwas speichern.
+
+card_site_chrome (sentence)
+    all: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen.
+
+card_site_edit (sentence)
+    all: Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt.
+
+card_site_edit_can_save (sentence)
+    all: Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+
+card_site_edit_if_allowed (sentence)
+    all: Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt.
+
+card_site_full (sentence)
+    all: Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+
+card_site_local_network (sentence)
+    all: Die Seite zeigt auch etwas aus deinem eigenen Netzwerk. Auch das würde f1 sehen.
+    fonso without a name: Die Seite zeigt auch etwas aus deinem eigenen Netzwerk. Auch das würde f2 sehen.
+    without fonso: Die Seite zeigt auch etwas aus deinem eigenen Netzwerk. Auch das würde dieser Fonso sehen.
+
+card_site_own_browser (sentence)
+    all: Der Fonso nutzt dafür seinen eigenen Browser.
+
+card_site_public_type_not_send (sentence)
+    all: Dort darf der Fonso Text eingeben, aber nichts absenden.
+
+card_site_question (title)
+    all: Darf f1 auf a.txt, b.txt und c.txt surfen?
+    access edit: Darf f1 auf a.txt, b.txt und c.txt Text eingeben?
+    access full: Darf f1 auf a.txt, b.txt und c.txt alles tun?
+    fonso without a name: Darf f2 auf a.txt, b.txt und c.txt surfen?
+    without fonso: Darf dieser Fonso auf a.txt, b.txt und c.txt surfen?
+    sites 1 of 1: Darf f1 auf a.txt surfen?
+    sites 2 of 2: Darf f1 auf a.txt und b.txt surfen?
+    sites 2 of 3: Darf f1 auf a.txt, b.txt und noch 1 surfen?
+    sites 2 of 7: Darf f1 auf a.txt, b.txt und noch 5 surfen?
+    sites 2 of 1000002: Darf f1 auf a.txt, b.txt und noch 1000000 surfen?
+
+card_site_question_count (title)
+    all: Darf f1 auf diesen 2 Websites surfen?
+    access edit: Darf f1 auf diesen 2 Websites Text eingeben?
+    access full: Darf f1 auf diesen 2 Websites alles tun?
+    count 0: Darf f1 auf diesen 0 Websites surfen?
+    count 1: Darf f1 auf diesen 1 Websites surfen?
+    count 5: Darf f1 auf diesen 5 Websites surfen?
+    count 1000000: Darf f1 auf diesen 1000000 Websites surfen?
+    fonso without a name: Darf f2 auf diesen 2 Websites surfen?
+    without fonso: Darf dieser Fonso auf diesen 2 Websites surfen?
+
+card_site_question_this (title)
+    all: Darf f1 auf dieser Website surfen?
+    access edit: Darf f1 auf dieser Website Text eingeben?
+    access full: Darf f1 auf dieser Website alles tun?
+    fonso without a name: Darf f2 auf dieser Website surfen?
+    without fonso: Darf dieser Fonso auf dieser Website surfen?
+
+card_site_subdomains (sentence)
+    all: Auch auf allen Subdomains dieser Website.
+    sites several: Auch auf allen Subdomains dieser Websites.
+
+card_site_subdomains_of_domains (sentence)
+    all: Auch auf a.txt, b.txt und c.txt mit allen Subdomains.
+    domains 1 of 1: Auch auf a.txt mit allen Subdomains.
+    domains 2 of 2: Auch auf a.txt und b.txt mit allen Subdomains.
+    domains 2 of 3: Auch auf a.txt, b.txt und noch 1 mit allen Subdomains.
+    domains 2 of 7: Auch auf a.txt, b.txt und noch 5 mit allen Subdomains.
+    domains 2 of 1000002: Auch auf a.txt, b.txt und noch 1000000 mit allen Subdomains.
+
+card_site_subdomains_some (sentence)
+    all: Auch auf allen Subdomains von a.txt, b.txt und c.txt.
+    sites 1 of 1: Auch auf allen Subdomains von a.txt.
+    sites 2 of 2: Auch auf allen Subdomains von a.txt und b.txt.
+    sites 2 of 3: Auch auf allen Subdomains von a.txt, b.txt und noch 1.
+    sites 2 of 7: Auch auf allen Subdomains von a.txt, b.txt und noch 5.
+    sites 2 of 1000002: Auch auf allen Subdomains von a.txt, b.txt und noch 1000000.
+
+card_sites (label)
+    all: Websites
+
+card_terminal_access (sentence)
+    all: In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+
 change (label)
     all: Änderung
 

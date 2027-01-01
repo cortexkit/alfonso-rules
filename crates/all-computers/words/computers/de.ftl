@@ -1,0 +1,187 @@
+healthy = Alles in Ordnung
+need_attention = { $count ->
+    [one] { NUMBER($count) } braucht Aufmerksamkeit
+   *[other] { NUMBER($count) } brauchen Aufmerksamkeit
+}
+off_as_of = Offline seit { $at }
+off = Offline
+too_old = CortexKit ist zu alt, um hier seine Teile zu zeigen.
+refused = Die Teile sind für dieses Gerät nicht freigegeben.
+with = Mit { $parts }
+missing = –
+version_unknown = Unbekannt
+unnamed_computer = Unbenannter Computer
+
+parts_need_attention = { $count ->
+    [one] { NUMBER($count) } Teil braucht Aufmerksamkeit
+   *[other] { NUMBER($count) } Teile brauchen Aufmerksamkeit
+}
+older_than_on = { $computer ->
+    [unnamed] { $count ->
+        [one] { NUMBER($count) } Teil älter als auf einem anderen Computer
+       *[other] { NUMBER($count) } Teile älter als auf einem anderen Computer
+    }
+   *[other] { $count ->
+        [one] { NUMBER($count) } Teil älter als auf { $computer }
+       *[other] { NUMBER($count) } Teile älter als auf { $computer }
+    }
+}
+older_than_on_others = { $count ->
+    [one] { NUMBER($count) } Teil älter als auf deinen anderen Computern
+   *[other] { NUMBER($count) } Teile älter als auf deinen anderen Computern
+}
+version_and_newest = { $version }, neueste Version: { $newest }
+not_running = Läuft nicht.
+
+from_to = { $from } → { $to }
+only_to = { $to }
+others_first = { $computer ->
+    [unnamed] Ein unbenannter Computer hat { $version }
+   *[other] { $computer } hat { $version }
+}
+others_next = { $computer ->
+    [unnamed] { $before }, ein unbenannter Computer { $version }
+   *[other] { $before }, { $computer } { $version }
+}
+others_end = { $before }.
+comes_with = Erscheint mit { $part }.
+older_notes_missing = Ältere Versionshinweise sind nicht verfügbar.
+updates = { $count ->
+    [one] { NUMBER($count) } Update
+   *[other] { NUMBER($count) } Updates
+}
+up_to_date = Aktuell
+off_updates = { $count ->
+    [one] Offline. Zuletzt { NUMBER($count) } Update verfügbar
+   *[other] Offline. Zuletzt { NUMBER($count) } Updates verfügbar
+}
+updates_unknown = Unklar, ob es Updates gibt.
+switched_off = { $computer ->
+    [unnamed] Updates von hier aus sind auf dem Computer ausgeschaltet.
+   *[other] Updates von hier aus sind auf { $computer } ausgeschaltet.
+}
+doesnt_count = { $computer ->
+    [unnamed] Auf dem Computer gilt noch nicht, was du hier bestätigst.
+   *[other] Auf { $computer } gilt noch nicht, was du hier bestätigst.
+}
+asks_there = Auf dem Bildschirm des Computers erscheint „Bestätige, dass du es bist“. Starte das Update dort.
+no_room = Auf seiner Festplatte ist kein Platz für die Sicherung vor dem Update.
+unfinished = Schließe dort zuerst das frühere Update oder Setup ab.
+not_checked = Er hat die Suche nach Updates noch nicht abgeschlossen.
+not_from_here = Er lässt sich im Moment nicht von hier aus aktualisieren.
+
+updating = Wird aktualisiert …
+downloading = Wird heruntergeladen, { $percent } %
+downloading_some = Wird heruntergeladen …
+backing_up = Sicherung wird erstellt …
+installing = Wird installiert …
+restarting = Startet neu …
+checking = Wird geprüft …
+
+updates_heading = Updates
+your_computers = Deine Computer
+whats_new = Neuigkeiten
+older_heading = Älter als auf einem anderen Computer
+other_parts = Andere Teile
+needs_attention_heading = Bitte prüfen
+for_computers = Für { $computers }
+for_count = Für { NUMBER($count) } Computer
+on_computer = { $computer ->
+    [unnamed] auf einem unbenannten Computer
+   *[other] auf { $computer }
+}
+
+update_all = Alle Computer aktualisieren …
+update_all_title = Alle Computer aktualisieren?
+what_happens = Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter.
+what_happens_in_turn = Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter. Die Computer werden nacheinander aktualisiert.
+what_happens_here_last = { $computer ->
+    [unnamed] Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter. Dieser Computer wird zuletzt aktualisiert, weil Alfonso dabei neu startet.
+   *[other] Die Fonsos auf jedem Computer pausieren etwa eine Minute und machen dann von selbst weiter. { $computer } wird zuletzt aktualisiert, weil Alfonso dabei neu startet.
+}
+update_some = { NUMBER($count) } Computer aktualisieren
+update_one = { $computer ->
+    [unnamed] Computer aktualisieren
+   *[other] { $computer } aktualisieren
+}
+updating_computers = Deine Computer werden aktualisiert
+may_close_window = Du kannst dieses Fenster schließen. Die Updates laufen weiter.
+may_close_app = Du kannst Alfonso schließen. Öffne die App wieder, um den nächsten Computer zu aktualisieren.
+
+waits_for = { $computer ->
+    [unnamed] Wartet auf einen anderen Computer
+   *[other] Wartet auf { $computer }
+}
+starting = Startet …
+away_since = { $computer ->
+    [unnamed] Der Computer ist seit { $at } offline.
+   *[other] { $computer } ist seit { $at } offline.
+}
+away = { $computer ->
+    [unnamed] Der Computer ist noch nicht wieder online.
+   *[other] { $computer } ist noch nicht wieder online.
+}
+updated = Aktualisiert
+updated_not_running = { $count ->
+    [one] Aktualisiert, aber { $parts } läuft dort nicht.
+   *[other] Aktualisiert, aber { $parts } laufen dort nicht.
+}
+updated_need_attention = { $count ->
+    [one] Aktualisiert, aber { $parts } braucht dort Aufmerksamkeit.
+   *[other] Aktualisiert, aber { $parts } brauchen dort Aufmerksamkeit.
+}
+nothing_changed = Update fehlgeschlagen. Dort hat sich nichts geändert.
+not_finished = Update nicht abgeschlossen. Sieh auf dem Computer nach.
+off_now = Offline. Aktualisiere den Computer, wenn er wieder online ist.
+busy = Dort läuft gerade ein anderes Update.
+not_started = Nicht gestartet.
+
+but_not_running = { $computer ->
+    [unnamed] { $count ->
+        [one] Der Computer wurde aktualisiert, aber { $parts } läuft dort nicht.
+       *[other] Der Computer wurde aktualisiert, aber { $parts } laufen dort nicht.
+    }
+   *[other] { $count ->
+        [one] { $computer } wurde aktualisiert, aber { $parts } läuft dort nicht.
+       *[other] { $computer } wurde aktualisiert, aber { $parts } laufen dort nicht.
+    }
+}
+but_need_attention = { $computer ->
+    [unnamed] { $count ->
+        [one] Der Computer wurde aktualisiert, aber { $parts } braucht dort Aufmerksamkeit.
+       *[other] Der Computer wurde aktualisiert, aber { $parts } brauchen dort Aufmerksamkeit.
+    }
+   *[other] { $count ->
+        [one] { $computer } wurde aktualisiert, aber { $parts } braucht dort Aufmerksamkeit.
+       *[other] { $computer } wurde aktualisiert, aber { $parts } brauchen dort Aufmerksamkeit.
+    }
+}
+didnt_finish = { $computer ->
+    [unnamed] Das Update auf dem Computer wurde nicht abgeschlossen.
+   *[other] Das Update auf { $computer } wurde nicht abgeschlossen.
+}
+all_the_same = { $computer ->
+    [unnamed] { $before } Den nächsten Computer trotzdem aktualisieren?
+   *[other] { $before } { $computer } trotzdem aktualisieren?
+}
+
+again_too_late = Deine Bestätigung ist abgelaufen. Bestätige noch einmal für { $computers }.
+again_too_late_count = Deine Bestätigung ist abgelaufen. Bestätige noch einmal für { NUMBER($count) } Computer.
+again_changed = Die anstehenden Updates haben sich geändert. Bestätige noch einmal für { $computers }.
+again_changed_count = Die anstehenden Updates haben sich geändert. Bestätige noch einmal für { NUMBER($count) } Computer.
+again = Bestätige noch einmal für { $computers }.
+again_count = Bestätige noch einmal für { NUMBER($count) } Computer.
+
+refused_changed = { $computer ->
+    [unnamed] Auf dem Computer stehen jetzt andere Updates an. Sieh sie dir an und bestätige noch einmal.
+   *[other] Auf { $computer } stehen jetzt andere Updates an. Sieh sie dir an und bestätige noch einmal.
+}
+refused_too_late = Deine Bestätigung ist abgelaufen. Bestätige noch einmal.
+refused_not_kept = { $computer ->
+    [unnamed] Der Computer hat deine Bestätigung nicht mehr. Bestätige noch einmal.
+   *[other] { $computer } hat deine Bestätigung nicht mehr. Bestätige noch einmal.
+}
+refused_not_valid = { $computer ->
+    [unnamed] Der Computer konnte deine Bestätigung nicht annehmen und wurde deshalb nicht aktualisiert.
+   *[other] { $computer } konnte deine Bestätigung nicht annehmen und wurde deshalb nicht aktualisiert.
+}

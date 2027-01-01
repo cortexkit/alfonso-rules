@@ -1,0 +1,90 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "unknown"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_running_app",
+      "label": "Allow until it closes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "It can read this app and act in it. Different apps can run in an app without a readable name. Your yes covers all of them.",
+  "scope": {
+    "app": "​"
+  },
+  "target": {
+    "kind": "app",
+    "label": "an app without a readable name"
+  },
+  "title": "Let this Fonso use an app without a readable name?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": {
+          "code": "unknown"
+        }
+      }
+    ],
+    "options": {
+      "allow_running_app": {
+        "label": {
+          "code": "card_allow_until_closed"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_app_access"
+        },
+        {
+          "code": "card_shared_runtime"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "an_app_without_a_readable_name"
+      }
+    },
+    "title": {
+      "code": "card_app_question"
+    }
+  }
+}

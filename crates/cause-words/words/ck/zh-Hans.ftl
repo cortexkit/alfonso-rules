@@ -1032,6 +1032,12 @@ unfinished_app_protection = 应用无法连接，你的 Fonso 运行的命令也
     .help = 请再次运行初始设置，它会开启为此缺少的保护。
 unfinished_command_limits = 你的 Fonso 运行的命令可以使用你的 SSH 密钥，还可以更改 { -cortexkit } 自己的文件，即使这些命令本应受到限制。
     .help = 请再次运行初始设置，它会安装缺少的保护。
+unfinished_computer_added = { $computer ->
+        [here] 这台电脑已添加到你的账户，但尚未启用。
+        [unnamed] 那台电脑已添加到你的账户，但尚未启用。
+       *[other] { $computer } 已添加到你的账户，但尚未启用。
+    }
+    .help = 请在已添加到你账户的电脑上按“继续”。之后它就会与你的其他电脑协同工作。
 unfinished_confirm_needs_password = { $computer ->
         [here] 你在这台电脑上的用户账户没有密码，因此 { -cortexkit } 无法确认是不是你本人。
         [unnamed] 你在那台电脑上的用户账户没有密码，因此 { -cortexkit } 无法确认是不是你本人。
@@ -1057,11 +1063,11 @@ unfinished_confirm_outdated = { $computer ->
     }
     .help = 如果你也想从其他设备上回答，请再次运行初始设置。
 unfinished_powershell = { $computer ->
-        [here] 你的 Fonso 无法在这台电脑上运行命令。
-        [unnamed] 你的 Fonso 无法在那台电脑上运行命令。
-       *[other] 你的 Fonso 无法在 { $computer } 上运行命令。
+        [here] 在这台电脑上，{ -cortexkit } 无法把你的 Fonso 运行的命令限制在你设定的范围内。这些命令仍会运行。
+        [unnamed] 在那台电脑上，{ -cortexkit } 无法把你的 Fonso 运行的命令限制在你设定的范围内。这些命令仍会运行。
+       *[other] 在 { $computer } 上，{ -cortexkit } 无法把你的 Fonso 运行的命令限制在你设定的范围内。这些命令仍会运行。
     }
-    .help = 请再次运行初始设置，它会安装为此缺少的 PowerShell 7。
+    .help = 请再次运行初始设置。它会安装应用这些限制所需的 PowerShell 7。
 unfinished_ranking_model = 按含义搜索可以使用，但还不能把最好的结果排在前面。
     .help = 请再次运行初始设置，它会下载为此需要的模型。
 unfinished_recovery_key_change = 你的恢复密钥还没有更换完成。

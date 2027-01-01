@@ -1,0 +1,1376 @@
+=== ability-calendars
+
+Cedar “Calendar” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Calendar
+
+
+    Okunabilecek takvimler
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-chats
+
+Cedar “Messages” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+Bunun yerine belirli kişileri seçmek için “Messages” yeteneğini “Yetenekler” sayfasında açın.
+
+Messages
+
+
+    Okunabilecek sohbetler
+        ( ) Tüm sohbetler
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-contact-groups
+
+Cedar “Contacts” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Contacts
+
+
+    Okunabilecek kişi listeleri
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-for-an-unnamed-fonso
+
+“Test window” yeteneğine izin verilsin mi?
+
+@acme · sürüm 1.0.0
+CortexKit tarafından incelenmedi.
+Okuyabilir.
+
+Test window
+
+
+    Kullanılabilecek uygulamalar
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Açılabilecek web siteleri
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Apple Mail içinde yazmak
+        ( ) Mail uygulamasında e-posta taslakları oluşturmak
+        ( ) Mail uygulamasıyla e-posta göndermek
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) Başka bir hesap · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka bir hesap · Inbox
+        ( ) Başka hesap 1 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 1 · Inbox
+        ( ) Başka hesap 2 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 2 · Mailbox
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Google · Inbox · 1
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Başka bir hesap · Alone
+        (+ 1)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes-in-a-flat-list
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) Başka bir hesap · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka bir hesap · Inbox
+        ( ) Başka hesap 1 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 1 · Inbox
+        ( ) Başka hesap 2 · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Başka hesap 2 · Mailbox
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) Google · Inbox · 1
+        ( ) Google · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Başka bir hesap · Alone
+        (+ 1)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes-on-linux
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-mailboxes-too-many
+
+Cedar “Mail” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) iCloud · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud · Folder 000
+        ( ) iCloud · Folder 001
+        ( ) iCloud · Folder 002
+        ( ) iCloud · Folder 003
+        ( ) iCloud · Folder 004
+        (+ 494)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-of-another-publisher
+
+Cedar “Test window” yeteneğini kullanabilsin mi?
+
+@acme · sürüm 1.0.0
+CortexKit tarafından incelenmedi.
+Okuyabilir.
+
+Test window
+
+
+    Kullanılabilecek uygulamalar
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Açılabilecek web siteleri
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Apple Mail içinde yazmak
+        ( ) Mail uygulamasında e-posta taslakları oluşturmak
+        ( ) Mail uygulamasıyla e-posta göndermek
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-calendar
+
+Cedar “Calendar” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Calendar
+
+
+    Okunabilecek takvimler
+        ( ) Work
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-contact-group
+
+Cedar “Contacts” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Contacts
+
+
+    Okunabilecek kişi listeleri
+        ( ) Work
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-mailbox
+
+“Mail” yeteneğine izin verilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Mail
+
+
+    Okunabilecek e-postalar
+        ( ) iCloud · İstenmeyen, Spam ve Çöp Sepeti dışındaki tüm posta kutuları
+        ( ) iCloud (ada@example.com) · Inbox
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-one-reminder-list
+
+Cedar “Reminders” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Reminders
+
+
+    Okunabilecek anımsatıcı listeleri
+        ( ) Work
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== ability-reminder-lists
+
+Cedar “Reminders” yeteneğini kullanabilsin mi?
+
+@cortexkit · sürüm 1.0.0
+Okuyabilir.
+
+Reminders
+
+
+    Okunabilecek anımsatıcı listeleri
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ İzin ver ]
+[ Reddet ]
+
+
+=== app
+
+Bu Fonso, Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== app-changed
+
+Bu Fonso, Editor uygulamasını kullanabilsin mi?
+
+Bu uygulamanın dijital imzası siz izin verdikten sonra değişmiş. Artık aynı uygulama olmayabilir. Bu Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ İzin verme ]
+
+
+=== app-changed-for-a-named-fonso
+
+Cedar, Editor uygulamasını kullanabilsin mi?
+
+Bu uygulamanın dijital imzası siz izin verdikten sonra değişmiş. Artık aynı uygulama olmayabilir. Cedar bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ İzin verme ]
+
+
+=== app-for-a-named-fonso
+
+Cedar, Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== app-of-an-unknown-publisher
+
+Cedar, com.example.Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+com.example.Editor
+
+    Yayıncı | bilinmiyor
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== app-once
+
+Bu Fonso, Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== app-with-a-hostile-name
+
+Cedar OK, Editor? Publisher Example OK uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor? Publisher Example OK
+
+    Yayıncı | Example (Publisher) Ltd…079ba6adbde381ca…
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== app-with-a-long-name
+
+Bu Fonso, Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== app-with-accessibility
+
+Bu Fonso, Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+    Erişilebilirlik | Bu, masaüstünüzün erişilebilirlik desteğini de açar. O olmadan Fonsolar uygulamalarınızı göremez.
+
+[ 30 minutes boyunca izin ver ]
+[ İzin verme ]
+
+
+=== app-without-a-readable-name
+
+Bu Fonso, adı okunamayan bir uygulamayı kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Adı okunamayan bir uygulama
+
+    Yayıncı | Example Publisher
+    Uygulama | bilinmiyor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== browser-profiles-moved
+
+Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+
+3 tarayıcı profili korunur.
+
+Fonso tarayıcısının profilleri
+
+    Yeni konum | /home/ada/browser/profiles
+
+[ Yeni yerlerinde kullan ]
+[ İzin verme ]
+
+
+=== browser-profiles-moved-on-windows
+
+Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+
+1 tarayıcı profili korunur.
+
+Fonso tarayıcısının profilleri
+
+    Yeni konum | C:\ada\browser\profiles
+
+[ Yeni yerlerinde kullan ]
+[ İzin verme ]
+
+
+=== login-capture
+
+shop.example oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+
+Oturumu yeni bir tarayıcı penceresinde kendiniz açarsınız. Bazı web siteleri bundan sonra diğer tarayıcılarınızdaki oturumunuzu kapatır.
+
+shop.example
+
+    Hesap | work
+
+[ İzin ver ]
+[ İzin verme ]
+
+
+=== login-capture-on-windows
+
+shop.example oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+
+Oturumu yeni bir tarayıcı penceresinde kendiniz açarsınız. Bazı web siteleri bundan sonra diğer tarayıcılarınızdaki oturumunuzu kapatır. Windows’ta oturum açmak için kullanılan geçici klasör yalnızca birkaç dakika kalır. Windows’un kendi yedeklemesi bu klasörü atlar, ama başka yedekleme programları bu süre içinde klasörü içindeki oturumla birlikte kopyalayabilir.
+
+shop.example
+
+    Hesap | work
+
+[ İzin ver ]
+[ İzin verme ]
+
+
+=== login-capture-with-other-pages
+
+shop.example oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+
+Oturumu yeni bir tarayıcı penceresinde kendiniz açarsınız. Bazı web siteleri bundan sonra diğer tarayıcılarınızdaki oturumunuzu kapatır.
+
+shop.example
+
+    Hesap | work
+    Oturum açma sayfası | accounts.shop.example
+    Oturum açtıktan sonra açılan sayfa | shop.example/orders?id=…
+
+[ İzin ver ]
+[ İzin verme ]
+
+
+=== login-import-by-hand-only
+
+shop.example oturumunuz Fonso tarayıcısına kopyalansın mı?
+
+Bu Fonso bundan sonra bu web sitesini sizin kimliğinizle kullanabilir. Çerezlerin kendisini okuyamaz.
+
+shop.example
+
+    Safari | Safari tarayıcısından kopyalanamaz
+
+[ Oturumu kendim açacağım ]
+[ İzin verme ]
+
+
+=== login-import-from-every-browser
+
+shop.example oturumunuz Fonso tarayıcısına kopyalansın mı?
+
+Cedar bundan sonra bu web sitesini sizin kimliğinizle kullanabilir. Çerezlerin kendisini okuyamaz.
+
+shop.example
+
+    Chrome Canary | kopyalanamaz (farklı anahtar zinciri)
+    Microsoft Edge | yalnızca geçici bir oturum kayıtlı
+    Chromium | kayıtlı bir şey yok
+    Opera | Bu tarayıcının verilerini işletim sistemi koruyor
+    Vivaldi | kayıtlı oturumlar okunamıyor
+    Safari | Safari tarayıcısından kopyalanamaz
+    Arc | kopyalanamaz
+
+[ Oturumumu kopyala: Google Chrome ]
+[ Oturumumu kopyala: Brave ]
+[ Oturumu kendim açacağım ]
+[ İzin verme ]
+
+
+=== mouse-and-keyboard
+
+Bu Fonso farenizi ve klavyenizi kullanabilsin mi?
+
+Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+
+Fareniz ve klavyeniz
+
+
+[ Bir kez izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Cedar farenizi ve klavyenizi kullanabilsin mi?
+
+Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+
+Fareniz ve klavyeniz
+
+
+[ Bir kez izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ Terminaller hariç bilgisayarın tamamına her zaman izin ver ]
+    Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== mouse-in-an-app-without-a-readable-name
+
+Bu Fonso, adı okunamayan bir uygulamada 30 minutes boyunca farenizi kullanabilsin mi?
+
+Bu uygulama öne gelebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+
+Adı okunamayan bir uygulama
+
+    Yayıncı | Fixture Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İzin verme ]
+
+
+=== mouse-in-one-app
+
+Bu Fonso, Editor uygulamasında 30 minutes boyunca farenizi kullanabilsin mi?
+
+Editor öne gelebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+
+Editor
+
+    Yayıncı | Fixture Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İzin verme ]
+
+
+=== organizer-reminders-complete
+
+Bir anımsatıcıyı tamamlandı olarak işaretlemek
+
+Bu anımsatıcı tamamlandı olarak işaretlensin mi?
+
+Reminders
+
+
+    Değişiklik
+        “Her zaman izin ver” bu değişikliği de onaylar. Bundan sonra bu Fonso, size sormadan bu listedeki anımsatıcıları tamamlandı olarak işaretleyebilir. Bu izin, siz İzinler sayfasında geri alana kadar geçerlidir.
+
+[ Bir kez izin ver ]
+[ Bu listedeki anımsatıcıları tamamlandı olarak işaretlemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== running-app
+
+Bu Fonso, Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Başka programlar bu uygulamanın dosyalarını değiştirebilir. Bu yüzden izniniz uygulama kapanır kapanmaz sona erer.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ Uygulama kapanana kadar izin ver ]
+[ İzin verme ]
+
+
+=== running-shared-runtime
+
+Bu Fonso, Python uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Python içinde farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+
+Python
+
+    Yayıncı | Example Publisher
+    Uygulama | com.apple.python3
+
+[ Uygulama kapanana kadar izin ver ]
+[ İzin verme ]
+
+
+=== running-shared-runtime-without-a-readable-name
+
+Bu Fonso, adı okunamayan bir uygulamayı kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Bu uygulamada farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+
+Adı okunamayan bir uygulama
+
+    Yayıncı | Example Publisher
+    Uygulama | bilinmiyor
+
+[ Uygulama kapanana kadar izin ver ]
+[ İzin verme ]
+
+
+=== running-terminal
+
+Cedar, Ghostty uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir. Başka programlar bu uygulamanın dosyalarını değiştirebilir. Bu yüzden izniniz uygulama kapanır kapanmaz sona erer.
+
+Ghostty
+
+    Yayıncı | Example Publisher
+    Uygulama | com.mitchellh.ghostty
+
+[ 30 minutes boyunca izin ver ]
+[ İzin verme ]
+
+
+=== shared-runtime
+
+Bu Fonso, Python uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Python içinde farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+
+Python
+
+    Yayıncı | Example Publisher
+    Uygulama | com.apple.python3
+
+[ 30 minutes boyunca izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İzin verme ]
+
+
+=== stuck-browser
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+
+CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+
+Fonso tarayıcısının profili
+
+    Açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası artık yok.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-in-use
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+
+CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+
+Fonso tarayıcısının profili
+
+    Açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan bir program Fonso tarayıcısının profilini kullanıyor. Tarayıcının kilit dosyası, çalışan bir tarayıcıyı gösteriyor.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-of-another-computer
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+
+CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+
+Fonso tarayıcısının profili
+
+    Açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan programların hepsi denetlenemedi. Tarayıcının kilit dosyası başka bir bilgisayarda oluşturulmuş.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-with-a-reused-lock
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+
+CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+
+Fonso tarayıcısının profili
+
+    Açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası, tarayıcı olmayan bir programı gösteriyor.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-with-an-old-lock
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+
+CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+
+Fonso tarayıcısının profili
+
+    Açıldığı zaman | Zaman kaydedilmemiş
+    Denetim sonucu | Çalışan hiçbir program Fonso tarayıcısının profilini kullanmıyor. Tarayıcının kilit dosyası, kapanmış bir programı gösteriyor.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== stuck-browser-with-an-unreadable-lock
+
+Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+
+CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+
+Fonso tarayıcısının profili
+
+    Açıldığı zaman | 14 Nov 2023, 22:13
+    Denetim sonucu | Çalışan programların hepsi denetlenemedi. Tarayıcının kilit dosyası okunamadı.
+
+[ Unut ]
+[ Kilitli kalsın ]
+
+
+=== terminal
+
+Bu Fonso, Ghostty uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+
+Ghostty
+
+    Yayıncı | Example Publisher
+    Uygulama | com.mitchellh.ghostty
+
+[ 30 minutes boyunca izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== terminal-for-a-named-fonso
+
+Cedar, Ghostty uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+
+Ghostty
+
+    Yayıncı | Example Publisher
+    Uygulama | com.mitchellh.ghostty
+
+[ 30 minutes boyunca izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+[ İzin verme ]
+
+
+=== website-browse
+
+Cedar, example.com sitesinde gezinebilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+[ İzin verme ]
+
+
+=== website-browse-site
+
+Cedar, example.com sitesinde gezinebilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== website-edit
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+[ İzin verme ]
+
+
+=== website-edit-more
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. Şimdiye kadar orada yalnızca gezinebiliyordu. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+[ İzin verme ]
+
+
+=== website-edit-more-site
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. Şimdiye kadar orada yalnızca gezinebiliyordu. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== website-edit-site
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== website-exact
+
+Bu Fonso, http://localhost:3000 sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+http://localhost:3000
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ İzin verme ]
+
+
+=== website-full
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez.
+[ İzin verme ]
+
+
+=== website-full-more
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez.
+[ İzin verme ]
+
+
+=== website-full-more-site
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== website-full-site
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== website-on-all-computers
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Her zaman izin ver (yalnızca bu bilgisayarda)
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+[ İzin verme ]
+
+
+=== website-on-this-computer
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver (yalnızca bu bilgisayarda) ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+[ Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda) ]
+[ İzin verme ]
+
+
+=== website-too-long
+
+Cedar, bu web sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+    Web siteleri | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    example.org sitesinde ve tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== website-with-a-local-page
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Sayfa, kendi ağınızdan da içerik gösteriyor. Cedar bu içeriği de görür. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== website-with-a-local-page-for-an-unnamed-fonso
+
+Bu Fonso, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Sayfa, kendi ağınızdan da içerik gösteriyor. Bu Fonso bu içeriği de görür. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== websites-exact
+
+Cedar, http://localhost:3000 ve example.com:8443 sitelerinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+http://localhost:3000 ve example.com:8443
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ İzin verme ]
+
+
+=== websites-mixed
+
+Cedar, bu 4 web sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+http://localhost:3000, example.com, example.org ve 10.0.0.5
+
+    Web siteleri | http://localhost:3000, example.com, example.org ve 10.0.0.5
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Her zaman izin ver (yalnızca bu bilgisayarda)
+    Şu sitelerin tüm alt alan adlarında da geçerlidir: example.com ve example.org.
+[ İzin verme ]
+
+
+=== websites-of-one-domain
+
+Cedar, example.com ve shop.example.com sitelerinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com ve shop.example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    example.com sitesinde ve tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== websites-of-two-domains
+
+Cedar, shop.example.com ve help.example.org sitelerinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+shop.example.com ve help.example.org
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    example.com ve example.org sitelerinde ve tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== websites-one-with-subdomains
+
+Cedar, example.com ve http://localhost:3000 sitelerinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com ve http://localhost:3000
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Şu sitenin tüm alt alan adlarında da geçerlidir: example.com.
+[ İzin verme ]
+
+
+=== websites-too-long
+
+Cedar, bu 9 web sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+
+    Web siteleri | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitelerin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== websites-too-long-exact
+
+Cedar, bu 9 web sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 ve a-rather-long-name-of-a-shop-8.example:8443
+
+    Web siteleri | a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 ve a-rather-long-name-of-a-shop-8.example:8443
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ İzin verme ]
+
+
+=== websites-too-long-mixed
+
+Cedar, bu 10 web sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+
+    Web siteleri | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver (yalnızca bu bilgisayarda) ]
+    Şu sitelerin tüm alt alan adlarında da geçerlidir: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org ve a-rather-long-name-of-a-shop-8.org.
+[ İzin verme ]
+
+
+=== websites-with-subdomains
+
+Cedar, example.com ve example.org sitelerinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com ve example.org
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitelerin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-browse
+
+Cedar, example.com sitesinde gezinebilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+[ İzin verme ]
+
+
+=== your-chrome-edit
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+[ İzin verme ]
+
+
+=== your-chrome-edit-more
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. Şimdiye kadar orada yalnızca gezinebiliyordu. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-exact
+
+Cedar, http://localhost:3000 sitesinde gezinebilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+
+http://localhost:3000
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ İzin verme ]
+
+
+=== your-chrome-full
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-full-more
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez.
+[ İzin verme ]

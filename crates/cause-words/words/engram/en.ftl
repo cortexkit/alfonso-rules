@@ -1,3 +1,12 @@
+# The computer was moved to another account of the person, or taken out of the old one. It backs up only into the account it is in. Nothing is lost.
+account_changed = { $computer ->
+        [here] This computer isn’t in the account of its backups any more, so it stopped backing up. The backups made before stay in that account.
+        [unnamed] That computer isn’t in the account of its backups any more, so it stopped backing up. The backups made before stay in that account.
+       *[other] { $computer } isn’t in the account of its backups any more, so it stopped backing up. The backups made before stay in that account.
+    }
+    .short = Backup stopped: left its account
+    .help = Turn on backup in the account it’s in now. If it’s in none, add it to one first.
+
 # The account and cloud copies really were deleted. It is the backup-making computer that stopped; nothing here says its original files were
 # deleted.
 account_gone = { $computer ->
@@ -7,6 +16,15 @@ account_gone = { $computer ->
     }
     .short = Backup account and cloud copies deleted
     .help = Keep your original files. Set up backup again to protect new changes.
+
+# The computer was in no account or another one for a while and is back in the account of its backups. Usually an approval is still missing there.
+account_not_confirmed = { $computer ->
+        [here] This computer is back in its account, but the account doesn’t let it back up yet.
+        [unnamed] That computer is back in its account, but the account doesn’t let it back up yet.
+       *[other] { $computer } is back in its account, but the account doesn’t let it back up yet.
+    }
+    .short = Not allowed to back up yet
+    .help = If it waits for approval, approve it on another computer or phone of the account.
 
 # A computer was removed from the account. Several computers in the backup match it, so the backup can’t tell which one is meant. “The right one” is the
 # computer that the person removed.
@@ -550,6 +568,11 @@ restored_database_damaged = { $module ->
     }
     .short = Damaged database not restored
     .help = Keep the original and try another restore point.
+
+# The local database in which the computer notes what was backed up. The cloud copies are another thing and not affected. A button to repair it can stand beside this.
+store_damaged = The database of Backup and Restore is damaged, so new backups stop or may fail. Backups that are already in the cloud are safe.
+    .short = The backup database is damaged
+    .help = It can be repaired.
 
 # Another program is using the location chosen for the restore. The person can close that program or choose a different folder.
 target_in_use = Another program is using the restore destination.

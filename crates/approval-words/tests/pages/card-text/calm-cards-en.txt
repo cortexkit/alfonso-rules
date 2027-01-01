@@ -1,0 +1,979 @@
+=== app-changed-for-a-named-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use Editor?
+Card question: This app's signature has changed since you allowed it. It may not be the same app any more. Cedar can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Don't allow
+
+=== app-changed ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor?
+Card question: This app's signature has changed since you allowed it. It may not be the same app any more. This Fonso can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Don't allow
+
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use Editor?
+Card question: It can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use com.example.Editor?
+Card question: It can read this app and act in it.
+Target: com.example.Editor
+Publisher: unknown
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== app-once ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor?
+Card question: It can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow once
+Option: Don't allow
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar OK use Editor? Publisher Example OK?
+Card question: It can read this app and act in it.
+Target: Editor? Publisher Example OK
+Publisher: Example (Publisher) Ltd…079ba6adbde381ca…
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…?
+Card question: It can read this app and act in it.
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== app-with-accessibility ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor?
+Card question: It can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+Accessibility: This also switches on your desktop's accessibility support. Without it, Fonsos can't see your apps.
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Don't allow
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use an app without a readable name?
+Card question: It can read this app and act in it.
+Target: an app without a readable name
+Publisher: Example Publisher
+App: unknown
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== app ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor?
+Card question: It can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== browser-profiles-moved-on-windows ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Use the Fonso browser profiles at their new location?
+Card question: Keeps 1 browser profile.
+Target: the Fonso browser profiles
+New location: C:\ada\browser\profiles
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Use them here
+Option: Don't allow
+
+=== browser-profiles-moved ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Use the Fonso browser profiles at their new location?
+Card question: Keeps 3 browser profiles.
+Target: the Fonso browser profiles
+New location: /home/ada/browser/profiles
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Use them here
+Option: Don't allow
+
+=== login-capture-on-windows ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Save your shop.example login in the Credential Vault?
+Card question: You sign in yourself, in a new browser window. Some sites then sign you out in your other browsers. On Windows, the temporary sign-in folder isn't excluded from backup programs other than Windows' own, for the few minutes it exists.
+Target: shop.example
+Account: work
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow
+Option: Don't allow
+
+=== login-capture-with-other-pages ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Save your shop.example login in the Credential Vault?
+Card question: You sign in yourself, in a new browser window. Some sites then sign you out in your other browsers.
+Target: shop.example
+Account: work
+Sign-in page: accounts.shop.example
+Opened after sign-in: shop.example/orders?id=…
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow
+Option: Don't allow
+
+=== login-capture ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Save your shop.example login in the Credential Vault?
+Card question: You sign in yourself, in a new browser window. Some sites then sign you out in your other browsers.
+Target: shop.example
+Account: work
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow
+Option: Don't allow
+
+=== login-import-by-hand-only ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Copy your shop.example login into the Fonso browser?
+Card question: This Fonso can then use this site as you. It can't read the cookies themselves.
+Target: shop.example
+Safari: can't be copied from Safari
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: I'll sign in myself
+Option: Don't allow
+
+=== login-import-from-every-browser ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Copy your shop.example login into the Fonso browser?
+Card question: Cedar can then use this site as you. It can't read the cookies themselves.
+Target: shop.example
+Chrome Canary: can't be copied (different keychain)
+Microsoft Edge: only a temporary login is saved
+Chromium: nothing saved
+Opera: The operating system protects this browser's data
+Vivaldi: can't read saved logins
+Safari: can't be copied from Safari
+Arc: can't be copied
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Copy my login from Google Chrome
+Option: Copy my login from Brave
+Option: I'll sign in myself
+Option: Don't allow
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use your mouse and keyboard?
+Card question: It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+Target: your mouse and keyboard
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow once
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use your mouse and keyboard?
+Card question: It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+Target: your mouse and keyboard
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow once
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, except terminals
+Detail: Every other app, with your mouse and keyboard.
+Option: Don't allow
+
+=== mouse-in-an-app-without-a-readable-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use your mouse in an app without a readable name for 30 minutes?
+Card question: This app may come to the front. Move the mouse or press a key to stop it.
+Target: an app without a readable name
+Publisher: Fixture Publisher
+App: com.example.Editor
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Don't allow
+
+=== mouse-in-one-app ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use your mouse in Editor for 30 minutes?
+Card question: Editor may come to the front. Move the mouse or press a key to stop it.
+Target: Editor
+Publisher: Fixture Publisher
+App: com.example.Editor
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Don't allow
+
+=== running-app ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor?
+Card question: It can read this app and act in it. Other programs can change this app's files, so this ends when it closes.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow until it closes
+Option: Don't allow
+
+=== running-shared-runtime-without-a-readable-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use an app without a readable name?
+Card question: It can read this app and act in it. Different apps can run in an app without a readable name. Your yes covers all of them.
+Target: an app without a readable name
+Publisher: Example Publisher
+App: unknown
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow until it closes
+Option: Don't allow
+
+=== running-shared-runtime ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Python?
+Card question: It can read this app and act in it. Different apps can run in Python. Your yes covers all of them.
+Target: Python
+Publisher: Example Publisher
+App: com.apple.python3
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow until it closes
+Option: Don't allow
+
+=== running-terminal ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use Ghostty?
+Card question: It can read this app and act in it. In a terminal it can run any command as you. Other programs can change this app's files, so this ends when it closes.
+Target: Ghostty
+Publisher: Example Publisher
+App: com.mitchellh.ghostty
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Don't allow
+
+=== shared-runtime ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Python?
+Card question: It can read this app and act in it. Different apps can run in Python. Your yes covers all of them.
+Target: Python
+Publisher: Example Publisher
+App: com.apple.python3
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Don't allow
+
+=== stuck-browser-in-use ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Forget the last Fonso browser, so that a new one can open?
+Card question: After a restart, CortexKit couldn't confirm that the last one had closed. It checks once more before it forgets it.
+Target: the Fonso browser profile
+Started: 14 Nov 2023, 22:13 UTC
+What the check found: A running program is using the Fonso browser profile; The browser's lock points to a running browser
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Keep it locked”
+Option: Forget it
+Option: Keep it locked
+
+=== stuck-browser-of-another-computer ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Forget the last Fonso browser, so that a new one can open?
+Card question: After a restart, CortexKit couldn't confirm that the last one had closed. It checks once more before it forgets it.
+Target: the Fonso browser profile
+Started: 14 Nov 2023, 22:13 UTC
+What the check found: The running programs could not all be checked; The browser's lock was created on another computer
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Keep it locked”
+Option: Forget it
+Option: Keep it locked
+
+=== stuck-browser-with-a-reused-lock ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Forget the last Fonso browser, so that a new one can open?
+Card question: After a restart, CortexKit couldn't confirm that the last one had closed. It checks once more before it forgets it.
+Target: the Fonso browser profile
+Started: 14 Nov 2023, 22:13 UTC
+What the check found: No running program is using the Fonso browser profile; The browser's lock points to a program that isn't a browser
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Keep it locked”
+Option: Forget it
+Option: Keep it locked
+
+=== stuck-browser-with-an-old-lock ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Forget the last Fonso browser, so that a new one can open?
+Card question: After a restart, CortexKit couldn't confirm that the last one had closed. It checks once more before it forgets it.
+Target: the Fonso browser profile
+Started: Time not recorded
+What the check found: No running program is using the Fonso browser profile; The browser's lock points to a program that has closed
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Keep it locked”
+Option: Forget it
+Option: Keep it locked
+
+=== stuck-browser-with-an-unreadable-lock ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Forget the last Fonso browser, so that a new one can open?
+Card question: After a restart, CortexKit couldn't confirm that the last one had closed. It checks once more before it forgets it.
+Target: the Fonso browser profile
+Started: 14 Nov 2023, 22:13 UTC
+What the check found: The running programs could not all be checked; The browser's lock could not be read
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Keep it locked”
+Option: Forget it
+Option: Keep it locked
+
+=== stuck-browser ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Forget the last Fonso browser, so that a new one can open?
+Card question: After a restart, CortexKit couldn't confirm that the last one had closed. It checks once more before it forgets it.
+Target: the Fonso browser profile
+Started: 14 Nov 2023, 22:13 UTC
+What the check found: No running program is using the Fonso browser profile; The browser's lock file is gone
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Keep it locked”
+Option: Forget it
+Option: Keep it locked
+
+=== terminal-for-a-named-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use Ghostty?
+Card question: It can read this app and act in it. In a terminal it can run any command as you.
+Target: Ghostty
+Publisher: Example Publisher
+App: com.mitchellh.ghostty
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard.
+Option: Don't allow
+
+=== terminal ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Ghostty?
+Card question: It can read this app and act in it. In a terminal it can run any command as you.
+Target: Ghostty
+Publisher: Example Publisher
+App: com.mitchellh.ghostty
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard.
+Option: Don't allow
+
+=== website-browse-site ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar browse example.com?
+Card question: In its own browser. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== website-browse ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar browse example.com?
+Card question: In its own browser. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Option: Always allow on all public websites
+Option: Don't allow
+
+=== website-edit-more-site ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== website-edit-more ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Option: Always allow on all public websites
+Option: Don't allow
+
+=== website-edit-site ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== website-edit ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Option: Always allow on all public websites
+Option: Don't allow
+
+=== website-exact ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso type on http://localhost:3000?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: http://localhost:3000
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Don't allow
+
+=== website-full-more-site ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== website-full-more ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: There it can type, but not send.
+Option: Always allow on all public websites
+Detail: There it can type, but not send.
+Option: Don't allow
+
+=== website-full-site ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== website-full ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: There it can type, but not send.
+Option: Always allow on all public websites
+Detail: There it can type, but not send.
+Option: Don't allow
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Option: Always allow on all public websites
+Option: Don't allow
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow, on this computer only
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Option: Always allow on all public websites, on this computer only
+Option: Don't allow
+
+=== website-too-long ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on this site?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+Sites: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on example.org and its subdomains.
+Option: Don't allow
+
+=== website-with-a-local-page-for-an-unnamed-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. The page also shows content from your own network. This Fonso would see that, too. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== website-with-a-local-page ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. The page also shows content from your own network. Cedar would see that, too. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== websites-exact ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on http://localhost:3000 and example.com:8443?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: http://localhost:3000 and example.com:8443
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Don't allow
+
+=== websites-mixed ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on these 4 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: http://localhost:3000, example.com, example.org and 10.0.0.5
+Sites: http://localhost:3000, example.com, example.org and 10.0.0.5
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on the subdomains of example.com and example.org.
+Option: Don't allow
+
+=== websites-of-one-domain ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com and shop.example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com and shop.example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on example.com and its subdomains.
+Option: Don't allow
+
+=== websites-of-two-domains ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on shop.example.com and help.example.org?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: shop.example.com and help.example.org
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on example.com and example.org and their subdomains.
+Option: Don't allow
+
+=== websites-one-with-subdomains ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com and http://localhost:3000?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com and http://localhost:3000
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on the subdomains of example.com.
+Option: Don't allow
+
+=== websites-too-long-exact ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on these 9 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
+Sites: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Don't allow
+
+=== websites-too-long-mixed ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on these 10 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+Sites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow, on this computer only
+Detail: Also on the subdomains of a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org.
+Option: Don't allow
+
+=== websites-too-long ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on these 9 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+Sites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on their subdomains.
+Option: Don't allow
+
+=== websites-too-many ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on these 21 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+Sites: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on their subdomains.
+Option: Don't allow
+
+=== websites-with-subdomains ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com and example.org?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com and example.org
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on their subdomains.
+Option: Don't allow
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar browse example.com?
+Card question: In your Chrome, signed in as you. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Option: Always allow on all public websites
+Option: Don't allow
+
+=== your-chrome-edit-more ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In your Chrome, signed in as you. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In your Chrome, signed in as you. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Option: Always allow on all public websites
+Option: Don't allow
+
+=== your-chrome-exact ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar browse http://localhost:3000?
+Card question: In your Chrome, signed in as you. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+Target: http://localhost:3000
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Don't allow
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: There it can type, but not send.
+Option: Always allow on all public websites
+Detail: There it can type, but not send.
+Option: Don't allow
+
+=== your-chrome-full ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Don't allow

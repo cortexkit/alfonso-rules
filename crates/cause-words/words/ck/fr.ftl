@@ -1072,6 +1072,12 @@ unfinished_app_protection = L’application ne peut pas se connecter, et les com
     .help = Relancez la configuration initiale. Elle activera la protection qui manque pour cela.
 unfinished_command_limits = Les commandes de vos Fonsos peuvent utiliser vos clés SSH et modifier les fichiers de { -cortexkit }, même quand elles ne devraient pouvoir faire que certaines choses.
     .help = Relancez la configuration initiale. Elle installera la protection qui manque.
+unfinished_computer_added = { $computer ->
+        [here] Cet ordinateur a été ajouté à votre compte, mais il n’est pas encore utilisé.
+        [unnamed] L’ordinateur a été ajouté à votre compte, mais il n’est pas encore utilisé.
+       *[other] { $computer } a été ajouté à votre compte, mais il n’est pas encore utilisé.
+    }
+    .help = Sur l’ordinateur ajouté à votre compte, appuyez sur « Continuer ». Il fonctionnera ensuite avec vos autres ordinateurs.
 unfinished_confirm_needs_password = { $computer ->
         [here] Votre compte utilisateur sur cet ordinateur n’a pas de mot de passe, donc { -cortexkit } ne peut pas vérifier que c’est vous.
         [unnamed] Votre compte utilisateur sur l’ordinateur n’a pas de mot de passe, donc { -cortexkit } ne peut pas vérifier que c’est vous.
@@ -1097,11 +1103,11 @@ unfinished_confirm_outdated = { $computer ->
     }
     .help = Relancez la configuration initiale si vous voulez aussi répondre depuis un autre appareil.
 unfinished_powershell = { $computer ->
-        [here] Vos Fonsos ne peuvent pas exécuter de commandes sur cet ordinateur.
-        [unnamed] Vos Fonsos ne peuvent pas exécuter de commandes sur l’ordinateur.
-       *[other] Vos Fonsos ne peuvent pas exécuter de commandes sur { $computer }.
+        [here] Sur cet ordinateur, { -cortexkit } ne peut pas faire respecter les limites que vous avez fixées pour les commandes de vos Fonsos. Les commandes s’exécutent quand même.
+        [unnamed] Sur l’ordinateur, { -cortexkit } ne peut pas faire respecter les limites que vous avez fixées pour les commandes de vos Fonsos. Les commandes s’exécutent quand même.
+       *[other] Sur { $computer }, { -cortexkit } ne peut pas faire respecter les limites que vous avez fixées pour les commandes de vos Fonsos. Les commandes s’exécutent quand même.
     }
-    .help = Relancez la configuration initiale. Elle installera PowerShell 7, qui manque pour cela.
+    .help = Relancez la configuration initiale. Elle installera PowerShell 7, nécessaire pour faire respecter ces limites.
 unfinished_ranking_model = La recherche par le sens fonctionne, mais ne peut pas encore placer les meilleurs résultats en premier.
     .help = Relancez la configuration initiale. Elle téléchargera le modèle qui manque pour cela.
 unfinished_recovery_key_change = Le changement de votre clé de récupération n’est pas encore terminé.

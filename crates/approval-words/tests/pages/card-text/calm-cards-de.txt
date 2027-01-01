@@ -1,0 +1,979 @@
+=== app-changed-for-a-named-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App Editor verwenden?
+Card question: Die digitale Signatur dieser App hat sich seit deiner Erlaubnis geändert. Es könnte eine andere App sein. Cedar kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Nicht erlauben
+
+=== app-changed ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor verwenden?
+Card question: Die digitale Signatur dieser App hat sich seit deiner Erlaubnis geändert. Es könnte eine andere App sein. Dieser Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Nicht erlauben
+
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App com.example.Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: com.example.Editor
+Herausgeber: unbekannt
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== app-once ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Einmal erlauben
+Option: Nicht erlauben
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar OK die App Editor? Publisher Example OK verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor? Publisher Example OK
+Herausgeber: Example (Publisher) Ltd…079ba6adbde381ca…
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== app-with-accessibility ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+Barrierefreiheit: Das schaltet auch die Barrierefreiheit deines Desktops ein. Ohne sie können Fonsos deine Apps nicht sehen.
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Nicht erlauben
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso eine App ohne lesbaren Namen verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: App ohne lesbaren Namen
+Herausgeber: Example Publisher
+App: unbekannt
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== app ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== browser-profiles-moved-on-windows ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Die Profile des Fonso-Browsers am neuen Ort verwenden?
+Card question: 1 Browserprofil bleibt erhalten.
+Target: Profile des Fonso-Browsers
+Neuer Speicherort: C:\ada\browser\profiles
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Am neuen Ort verwenden
+Option: Nicht erlauben
+
+=== browser-profiles-moved ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Die Profile des Fonso-Browsers am neuen Ort verwenden?
+Card question: 3 Browserprofile bleiben erhalten.
+Target: Profile des Fonso-Browsers
+Neuer Speicherort: /home/ada/browser/profiles
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Am neuen Ort verwenden
+Option: Nicht erlauben
+
+=== login-capture-on-windows ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Deinen Login für shop.example im „Zugangsdaten-Tresor“ speichern?
+Card question: Du meldest dich selbst in einem neuen Browserfenster an. Manche Websites melden dich dann in deinen anderen Browsern ab. Unter Windows gibt es für diese Anmeldung einen temporären Ordner, der nur ein paar Minuten bestehen bleibt. Die Windows-Sicherung lässt ihn aus. Andere Sicherungsprogramme können ihn in dieser Zeit mitsamt dem Login kopieren.
+Target: shop.example
+Konto: work
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Erlauben
+Option: Nicht erlauben
+
+=== login-capture-with-other-pages ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Deinen Login für shop.example im „Zugangsdaten-Tresor“ speichern?
+Card question: Du meldest dich selbst in einem neuen Browserfenster an. Manche Websites melden dich dann in deinen anderen Browsern ab.
+Target: shop.example
+Konto: work
+Anmeldeseite: accounts.shop.example
+Nach der Anmeldung geöffnet: shop.example/orders?id=…
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Erlauben
+Option: Nicht erlauben
+
+=== login-capture ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Deinen Login für shop.example im „Zugangsdaten-Tresor“ speichern?
+Card question: Du meldest dich selbst in einem neuen Browserfenster an. Manche Websites melden dich dann in deinen anderen Browsern ab.
+Target: shop.example
+Konto: work
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Erlauben
+Option: Nicht erlauben
+
+=== login-import-by-hand-only ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Deinen Login für shop.example in den Fonso-Browser kopieren?
+Card question: Dieser Fonso kann diese Website dann so nutzen, als wärst du dort angemeldet. Die Cookies selbst kann der Fonso nicht lesen.
+Target: shop.example
+Safari: aus Safari nicht kopierbar
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Ich melde mich selbst an
+Option: Nicht erlauben
+
+=== login-import-from-every-browser ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Deinen Login für shop.example in den Fonso-Browser kopieren?
+Card question: Cedar kann diese Website dann so nutzen, als wärst du dort angemeldet. Die Cookies selbst kann der Fonso nicht lesen.
+Target: shop.example
+Chrome Canary: nicht kopierbar (anderer Schlüsselbund)
+Microsoft Edge: nur ein vorübergehender Login gespeichert
+Chromium: nichts gespeichert
+Opera: Das Betriebssystem schützt die Daten dieses Browsers
+Vivaldi: gespeicherte Logins nicht lesbar
+Safari: aus Safari nicht kopierbar
+Arc: nicht kopierbar
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Meinen Login aus Google Chrome kopieren
+Option: Meinen Login aus Brave kopieren
+Option: Ich melde mich selbst an
+Option: Nicht erlauben
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar deine Maus und Tastatur verwenden?
+Card question: Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+Target: Deine Maus und Tastatur
+End: Noch <left until 5300000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Einmal erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso deine Maus und Tastatur verwenden?
+Card question: Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+Target: Deine Maus und Tastatur
+End: Noch <left until 5300000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Einmal erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Den ganzen Computer immer erlauben, außer Terminals
+Detail: Gilt für jede andere App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== mouse-in-an-app-without-a-readable-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso <1800000 ms> lang deine Maus in einer App ohne lesbaren Namen verwenden?
+Card question: Diese App kann dabei in den Vordergrund kommen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+Target: App ohne lesbaren Namen
+Herausgeber: Fixture Publisher
+App: com.example.Editor
+End: Noch <left until 5300000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Nicht erlauben
+
+=== mouse-in-one-app ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso <1800000 ms> lang deine Maus in Editor verwenden?
+Card question: Editor kann dabei in den Vordergrund kommen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+Target: Editor
+Herausgeber: Fixture Publisher
+App: com.example.Editor
+End: Noch <left until 5300000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Nicht erlauben
+
+=== running-app ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. Andere Programme können die Dateien dieser App ändern. Deshalb endet deine Erlaubnis, sobald die App geschlossen wird.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Erlauben, bis die App geschlossen wird
+Option: Nicht erlauben
+
+=== running-shared-runtime-without-a-readable-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso eine App ohne lesbaren Namen verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. In dieser App können andere Apps laufen. Deine Erlaubnis gilt für alle.
+Target: App ohne lesbaren Namen
+Herausgeber: Example Publisher
+App: unbekannt
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Erlauben, bis die App geschlossen wird
+Option: Nicht erlauben
+
+=== running-shared-runtime ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Python verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. In Python können andere Apps laufen. Deine Erlaubnis gilt für alle.
+Target: Python
+Herausgeber: Example Publisher
+App: com.apple.python3
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Erlauben, bis die App geschlossen wird
+Option: Nicht erlauben
+
+=== running-terminal ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App Ghostty verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen. Andere Programme können die Dateien dieser App ändern. Deshalb endet deine Erlaubnis, sobald die App geschlossen wird.
+Target: Ghostty
+Herausgeber: Example Publisher
+App: com.mitchellh.ghostty
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Nicht erlauben
+
+=== shared-runtime ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Python verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. In Python können andere Apps laufen. Deine Erlaubnis gilt für alle.
+Target: Python
+Herausgeber: Example Publisher
+App: com.apple.python3
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Nicht erlauben
+
+=== stuck-browser-in-use ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+Card question: Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+Target: Profil des Fonso-Browsers
+Gestartet: <at 1700000000250>
+Was die Prüfung ergeben hat: Ein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers nennt einen Browser, der gerade läuft.
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Gesperrt lassen“
+Option: Vergessen
+Option: Gesperrt lassen
+
+=== stuck-browser-of-another-computer ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+Card question: Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+Target: Profil des Fonso-Browsers
+Gestartet: <at 1700000000250>
+Was die Prüfung ergeben hat: Es konnten nicht alle laufenden Programme geprüft werden. Die Sperrdatei des Browsers wurde auf einem anderen Computer erstellt.
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Gesperrt lassen“
+Option: Vergessen
+Option: Gesperrt lassen
+
+=== stuck-browser-with-a-reused-lock ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+Card question: Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+Target: Profil des Fonso-Browsers
+Gestartet: <at 1700000000250>
+Was die Prüfung ergeben hat: Kein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers nennt ein Programm, das kein Browser ist.
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Gesperrt lassen“
+Option: Vergessen
+Option: Gesperrt lassen
+
+=== stuck-browser-with-an-old-lock ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+Card question: Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+Target: Profil des Fonso-Browsers
+Gestartet: Zeitpunkt nicht gespeichert
+Was die Prüfung ergeben hat: Kein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers nennt ein Programm, das schon geschlossen ist.
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Gesperrt lassen“
+Option: Vergessen
+Option: Gesperrt lassen
+
+=== stuck-browser-with-an-unreadable-lock ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+Card question: Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+Target: Profil des Fonso-Browsers
+Gestartet: <at 1700000000250>
+Was die Prüfung ergeben hat: Es konnten nicht alle laufenden Programme geprüft werden. Die Sperrdatei des Browsers konnte nicht gelesen werden.
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Gesperrt lassen“
+Option: Vergessen
+Option: Gesperrt lassen
+
+=== stuck-browser ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Den letzten Fonso-Browser als geschlossen behandeln, damit sich ein neuer öffnen kann?
+Card question: Nach einem Neustart konnte CortexKit nicht bestätigen, dass der letzte Browser geschlossen war. Bevor CortexKit ihn als geschlossen behandelt, prüft es das noch einmal.
+Target: Profil des Fonso-Browsers
+Gestartet: <at 1700000000250>
+Was die Prüfung ergeben hat: Kein laufendes Programm verwendet das Profil des Fonso-Browsers. Die Sperrdatei des Browsers ist weg.
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Gesperrt lassen“
+Option: Vergessen
+Option: Gesperrt lassen
+
+=== terminal-for-a-named-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App Ghostty verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Target: Ghostty
+Herausgeber: Example Publisher
+App: com.mitchellh.ghostty
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== terminal ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Ghostty verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Target: Ghostty
+Herausgeber: Example Publisher
+App: com.mitchellh.ghostty
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur.
+Option: Nicht erlauben
+
+=== website-browse-site ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com surfen?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== website-browse ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com surfen?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Option: Auf allen öffentlichen Websites immer erlauben
+Option: Nicht erlauben
+
+=== website-edit-more-site ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Bisher darf er dort nur surfen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== website-edit-more ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Bisher darf er dort nur surfen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Option: Auf allen öffentlichen Websites immer erlauben
+Option: Nicht erlauben
+
+=== website-edit-site ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== website-edit ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Option: Auf allen öffentlichen Websites immer erlauben
+Option: Nicht erlauben
+
+=== website-exact ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso auf http://localhost:3000 Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: http://localhost:3000
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Nicht erlauben
+
+=== website-full-more-site ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== website-full-more ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden.
+Option: Nicht erlauben
+
+=== website-full-site ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== website-full ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden.
+Option: Nicht erlauben
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Option: Auf allen öffentlichen Websites immer erlauben
+Option: Nicht erlauben
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben (nur auf diesem Computer)
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Option: Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer)
+Option: Nicht erlauben
+
+=== website-too-long ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf dieser Website Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+Websites: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf example.org mit allen Subdomains.
+Option: Nicht erlauben
+
+=== website-with-a-local-page-for-an-unnamed-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Die Seite zeigt auch etwas aus deinem eigenen Netzwerk. Auch das würde dieser Fonso sehen. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== website-with-a-local-page ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Die Seite zeigt auch etwas aus deinem eigenen Netzwerk. Auch das würde Cedar sehen. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== websites-exact ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf http://localhost:3000 und example.com:8443 Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: http://localhost:3000 und example.com:8443
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Nicht erlauben
+
+=== websites-mixed ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf diesen 4 Websites Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: http://localhost:3000, example.com, example.org und 10.0.0.5
+Websites: http://localhost:3000, example.com, example.org und 10.0.0.5
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains von example.com und example.org.
+Option: Nicht erlauben
+
+=== websites-of-one-domain ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com und shop.example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com und shop.example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf example.com mit allen Subdomains.
+Option: Nicht erlauben
+
+=== websites-of-two-domains ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf shop.example.com und help.example.org Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: shop.example.com und help.example.org
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf example.com und example.org mit allen Subdomains.
+Option: Nicht erlauben
+
+=== websites-one-with-subdomains ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com und http://localhost:3000 Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com und http://localhost:3000
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains von example.com.
+Option: Nicht erlauben
+
+=== websites-too-long-exact ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf diesen 9 Websites Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 und a-rather-long-name-of-a-shop-8.example:8443
+Websites: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 und a-rather-long-name-of-a-shop-8.example:8443
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Nicht erlauben
+
+=== websites-too-long-mixed ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf diesen 10 Websites Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+Websites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben (nur auf diesem Computer)
+Detail: Auch auf allen Subdomains von a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org.
+Option: Nicht erlauben
+
+=== websites-too-long ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf diesen 9 Websites Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+Websites: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org und a-rather-long-name-of-a-shop-8.org
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Websites.
+Option: Nicht erlauben
+
+=== websites-too-many ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Let Cedar type on these 21 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+Sites: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Don't allow“
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on their subdomains.
+Option: Don't allow
+
+=== websites-with-subdomains ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com und example.org Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com und example.org
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Websites.
+Option: Nicht erlauben
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com surfen?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Option: Auf allen öffentlichen Websites immer erlauben
+Option: Nicht erlauben
+
+=== your-chrome-edit-more ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Bisher darf er dort nur surfen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Option: Auf allen öffentlichen Websites immer erlauben
+Option: Nicht erlauben
+
+=== your-chrome-exact ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf http://localhost:3000 surfen?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+Target: http://localhost:3000
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Nicht erlauben
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden.
+Option: Nicht erlauben
+
+=== your-chrome-full ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Nicht erlauben

@@ -46,6 +46,21 @@ fn a_sender_keeps_its_spelling_without_a_display_name_and_only_case_makes_it_the
     assert_eq!(draft.from.as_ref().unwrap().len(), 3);
 }
 
+/// Nobody reads "Enter one email address" after the first letter.
+#[test]
+fn a_sender_isnt_called_wrong_while_somebody_is_typing_it() {
+    let mut draft = with_from();
+    for typed in ["a", "ada@", "ada@ex ample"] {
+        draft.type_from(typed, LIMITS);
+        assert_eq!(draft.issue(Field::From, LIMITS), None, "{typed}");
+        assert!(draft.rule(LIMITS).is_none(), "{typed}");
+    }
+    draft.end_from(LIMITS);
+    assert_eq!(draft.issue(Field::From, LIMITS), Some(Invalid::From));
+    draft.type_from("ada@example", LIMITS);
+    assert_eq!(draft.issue(Field::From, LIMITS), None);
+}
+
 /// The services share these examples, so the page and they never disagree about an address.
 #[test]
 fn what_the_services_dont_take_as_an_address_isnt_taken_here() {

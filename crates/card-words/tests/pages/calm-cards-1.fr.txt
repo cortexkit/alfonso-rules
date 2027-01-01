@@ -1,0 +1,1376 @@
+=== ability-calendars
+
+Autoriser Cedar à utiliser la capacité « Calendar » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Calendar
+
+
+    Calendriers qui peuvent être lus
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-chats
+
+Autoriser Cedar à utiliser la capacité « Messages » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+Pour choisir plutôt des personnes précises, activez « Messages » dans « Capacités ».
+
+Messages
+
+
+    Discussions qui peuvent être lues
+        ( ) Toutes les discussions
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-contact-groups
+
+Autoriser Cedar à utiliser la capacité « Contacts » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Contacts
+
+
+    Listes de contacts qui peuvent être lues
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-for-an-unnamed-fonso
+
+Autoriser la capacité « Test window » ?
+
+@acme · version 1.0.0
+Non vérifiée par CortexKit.
+Peut lire.
+
+Test window
+
+
+    Applications qui peuvent être utilisées
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Sites web qui peuvent être ouverts
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Écrire dans Apple Mail
+        ( ) Créer des brouillons d’e-mails dans Mail
+        ( ) Envoyer des e-mails avec Mail
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-mailboxes
+
+Autoriser Cedar à utiliser la capacité « Mail » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Mail
+
+
+    E-mails qui peuvent être lus
+        ( ) Autre compte · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Autre compte · Inbox
+        ( ) Autre compte 1 · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Autre compte 1 · Inbox
+        ( ) Autre compte 2 · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Autre compte 2 · Mailbox
+        ( ) Google · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Google · Inbox · 1
+        ( ) Google · toutes les boîtes mail sauf Indésirables, Spam et Corbeille · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Autre compte · Alone
+        (+ 1)
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-mailboxes-in-a-flat-list
+
+Autoriser Cedar à utiliser la capacité « Mail » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Mail
+
+
+    E-mails qui peuvent être lus
+        ( ) Autre compte · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Autre compte · Inbox
+        ( ) Autre compte 1 · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Autre compte 1 · Inbox
+        ( ) Autre compte 2 · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Autre compte 2 · Mailbox
+        ( ) Google · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) Google · Inbox · 1
+        ( ) Google · toutes les boîtes mail sauf Indésirables, Spam et Corbeille · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Autre compte · Alone
+        (+ 1)
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-mailboxes-on-linux
+
+Autoriser Cedar à utiliser la capacité « Mail » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Mail
+
+
+    Boîtes mail qui peuvent être lues
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-mailboxes-too-many
+
+Autoriser Cedar à utiliser la capacité « Mail » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Mail
+
+
+    E-mails qui peuvent être lus
+        ( ) iCloud · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) iCloud · Folder 000
+        ( ) iCloud · Folder 001
+        ( ) iCloud · Folder 002
+        ( ) iCloud · Folder 003
+        ( ) iCloud · Folder 004
+        (+ 494)
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-of-another-publisher
+
+Autoriser Cedar à utiliser la capacité « Test window » ?
+
+@acme · version 1.0.0
+Non vérifiée par CortexKit.
+Peut lire.
+
+Test window
+
+
+    Applications qui peuvent être utilisées
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Sites web qui peuvent être ouverts
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Écrire dans Apple Mail
+        ( ) Créer des brouillons d’e-mails dans Mail
+        ( ) Envoyer des e-mails avec Mail
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-one-calendar
+
+Autoriser Cedar à utiliser la capacité « Calendar » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Calendar
+
+
+    Calendriers qui peuvent être lus
+        ( ) Work
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-one-contact-group
+
+Autoriser Cedar à utiliser la capacité « Contacts » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Contacts
+
+
+    Listes de contacts qui peuvent être lues
+        ( ) Work
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-one-mailbox
+
+Autoriser la capacité « Mail » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Mail
+
+
+    E-mails qui peuvent être lus
+        ( ) iCloud · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) iCloud (ada@example.com) · Inbox
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-one-reminder-list
+
+Autoriser Cedar à utiliser la capacité « Reminders » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Reminders
+
+
+    Listes de rappels qui peuvent être lues
+        ( ) Work
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-reminder-lists
+
+Autoriser Cedar à utiliser la capacité « Reminders » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+
+Reminders
+
+
+    Listes de rappels qui peuvent être lues
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== app
+
+Autoriser ce Fonso à utiliser l’application Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== app-changed
+
+Autoriser ce Fonso à utiliser l’application Editor ?
+
+La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus la même application. Ce Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Ne pas autoriser ]
+
+
+=== app-changed-for-a-named-fonso
+
+Autoriser Cedar à utiliser l’application Editor ?
+
+La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus la même application. Cedar peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Ne pas autoriser ]
+
+
+=== app-for-a-named-fonso
+
+Autoriser Cedar à utiliser l’application Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== app-of-an-unknown-publisher
+
+Autoriser Cedar à utiliser l’application com.example.Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+com.example.Editor
+
+    Éditeur | information inconnue
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== app-once
+
+Autoriser ce Fonso à utiliser l’application Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== app-with-a-hostile-name
+
+Autoriser Cedar OK à utiliser l’application Editor? Publisher Example OK ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor? Publisher Example OK
+
+    Éditeur | Example (Publisher) Ltd…079ba6adbde381ca…
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== app-with-a-long-name
+
+Autoriser ce Fonso à utiliser l’application Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== app-with-accessibility
+
+Autoriser ce Fonso à utiliser l’application Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+    Accessibilité | Cela active aussi les fonctions d’accessibilité de votre bureau. Sans elles, les Fonsos ne peuvent pas voir vos applications.
+
+[ Autoriser pendant 30 minutes ]
+[ Ne pas autoriser ]
+
+
+=== app-without-a-readable-name
+
+Autoriser ce Fonso à utiliser une application sans nom lisible ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Une application sans nom lisible
+
+    Éditeur | Example Publisher
+    Application | information inconnue
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== browser-profiles-moved
+
+Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
+
+3 profils de navigateur sont conservés.
+
+Profils du navigateur des Fonsos
+
+    Nouvel emplacement | /home/ada/browser/profiles
+
+[ Les utiliser au nouvel emplacement ]
+[ Ne pas autoriser ]
+
+
+=== browser-profiles-moved-on-windows
+
+Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
+
+1 profil de navigateur est conservé.
+
+Profils du navigateur des Fonsos
+
+    Nouvel emplacement | C:\ada\browser\profiles
+
+[ Les utiliser au nouvel emplacement ]
+[ Ne pas autoriser ]
+
+
+=== login-capture
+
+Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
+
+Vous vous connectez vous-même dans une nouvelle fenêtre du navigateur. Certains sites web vous déconnectent ensuite de vos autres navigateurs.
+
+shop.example
+
+    Compte | work
+
+[ Autoriser ]
+[ Ne pas autoriser ]
+
+
+=== login-capture-on-windows
+
+Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
+
+Vous vous connectez vous-même dans une nouvelle fenêtre du navigateur. Certains sites web vous déconnectent ensuite de vos autres navigateurs. Sous Windows, le dossier temporaire de connexion n’existe que quelques minutes. La sauvegarde de Windows l’exclut, mais un autre logiciel de sauvegarde peut le copier avec votre session pendant ce temps.
+
+shop.example
+
+    Compte | work
+
+[ Autoriser ]
+[ Ne pas autoriser ]
+
+
+=== login-capture-with-other-pages
+
+Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
+
+Vous vous connectez vous-même dans une nouvelle fenêtre du navigateur. Certains sites web vous déconnectent ensuite de vos autres navigateurs.
+
+shop.example
+
+    Compte | work
+    Page de connexion | accounts.shop.example
+    Page ouverte après la connexion | shop.example/orders?id=…
+
+[ Autoriser ]
+[ Ne pas autoriser ]
+
+
+=== login-import-by-hand-only
+
+Copier votre session sur shop.example dans le navigateur du Fonso ?
+
+Ce Fonso pourra alors utiliser ce site web comme si c’était vous. Le Fonso ne peut pas lire les cookies eux-mêmes.
+
+shop.example
+
+    Safari | copie impossible depuis Safari
+
+[ Je me connecterai moi-même ]
+[ Ne pas autoriser ]
+
+
+=== login-import-from-every-browser
+
+Copier votre session sur shop.example dans le navigateur du Fonso ?
+
+Cedar pourra alors utiliser ce site web comme si c’était vous. Le Fonso ne peut pas lire les cookies eux-mêmes.
+
+shop.example
+
+    Chrome Canary | copie impossible (autre trousseau)
+    Microsoft Edge | seule une session temporaire est enregistrée
+    Chromium | rien d’enregistré
+    Opera | Le système d’exploitation protège les données de ce navigateur
+    Vivaldi | sessions enregistrées illisibles
+    Safari | copie impossible depuis Safari
+    Arc | copie impossible
+
+[ Copier ma session depuis Google Chrome ]
+[ Copier ma session depuis Brave ]
+[ Je me connecterai moi-même ]
+[ Ne pas autoriser ]
+
+
+=== mouse-and-keyboard
+
+Autoriser ce Fonso à utiliser votre souris et votre clavier ?
+
+Le Fonso peut mettre n’importe quelle application au premier plan, saisir du texte et déplacer votre pointeur. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+
+Votre souris et votre clavier
+
+
+[ Autoriser une fois ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Autoriser Cedar à utiliser votre souris et votre clavier ?
+
+Le Fonso peut mettre n’importe quelle application au premier plan, saisir du texte et déplacer votre pointeur. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+
+Votre souris et votre clavier
+
+
+[ Autoriser une fois ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux ]
+    Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== mouse-in-an-app-without-a-readable-name
+
+Autoriser ce Fonso à utiliser votre souris dans une application sans nom lisible pendant 30 minutes ?
+
+Cette application peut passer au premier plan. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+
+Une application sans nom lisible
+
+    Éditeur | Fixture Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Ne pas autoriser ]
+
+
+=== mouse-in-one-app
+
+Autoriser ce Fonso à utiliser votre souris dans Editor pendant 30 minutes ?
+
+Editor peut passer au premier plan. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+
+Editor
+
+    Éditeur | Fixture Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Ne pas autoriser ]
+
+
+=== organizer-reminders-complete
+
+Marquer un rappel comme terminé
+
+Marquer ce rappel comme terminé ?
+
+Reminders
+
+
+    Modification
+        « Toujours autoriser » approuve aussi cette modification. Par la suite, ce Fonso pourra marquer comme terminés les rappels de cette liste sans vous demander votre accord, jusqu’à ce que vous révoquiez cette autorisation dans « Autorisations ».
+
+[ Autoriser une fois ]
+[ Toujours autoriser ce Fonso à marquer comme terminés les rappels de cette liste ]
+[ Ne pas autoriser ]
+
+
+=== running-app
+
+Autoriser ce Fonso à utiliser l’application Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. D’autres programmes peuvent modifier les fichiers de cette application. Votre autorisation prend donc fin dès que l’application se ferme.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser jusqu’à la fermeture de l’application ]
+[ Ne pas autoriser ]
+
+
+=== running-shared-runtime
+
+Autoriser ce Fonso à utiliser l’application Python ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Différentes applications peuvent s’exécuter dans Python. Votre accord vaut pour toutes.
+
+Python
+
+    Éditeur | Example Publisher
+    Application | com.apple.python3
+
+[ Autoriser jusqu’à la fermeture de l’application ]
+[ Ne pas autoriser ]
+
+
+=== running-shared-runtime-without-a-readable-name
+
+Autoriser ce Fonso à utiliser une application sans nom lisible ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Différentes applications peuvent s’exécuter dans cette application. Votre accord vaut pour toutes.
+
+Une application sans nom lisible
+
+    Éditeur | Example Publisher
+    Application | information inconnue
+
+[ Autoriser jusqu’à la fermeture de l’application ]
+[ Ne pas autoriser ]
+
+
+=== running-terminal
+
+Autoriser Cedar à utiliser l’application Ghostty ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits. D’autres programmes peuvent modifier les fichiers de cette application. Votre autorisation prend donc fin dès que l’application se ferme.
+
+Ghostty
+
+    Éditeur | Example Publisher
+    Application | com.mitchellh.ghostty
+
+[ Autoriser pendant 30 minutes ]
+[ Ne pas autoriser ]
+
+
+=== shared-runtime
+
+Autoriser ce Fonso à utiliser l’application Python ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Différentes applications peuvent s’exécuter dans Python. Votre accord vaut pour toutes.
+
+Python
+
+    Éditeur | Example Publisher
+    Application | com.apple.python3
+
+[ Autoriser pendant 30 minutes ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Ne pas autoriser ]
+
+
+=== stuck-browser
+
+Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+
+Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+
+Profil du navigateur du Fonso
+
+    Ouverture | 14 Nov 2023, 22:13
+    Résultat de la vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur n’existe plus.
+
+[ Oublier ]
+[ Le laisser verrouillé ]
+
+
+=== stuck-browser-in-use
+
+Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+
+Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+
+Profil du navigateur du Fonso
+
+    Ouverture | 14 Nov 2023, 22:13
+    Résultat de la vérification | Un programme en cours utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un navigateur en cours d’utilisation.
+
+[ Oublier ]
+[ Le laisser verrouillé ]
+
+
+=== stuck-browser-of-another-computer
+
+Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+
+Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+
+Profil du navigateur du Fonso
+
+    Ouverture | 14 Nov 2023, 22:13
+    Résultat de la vérification | Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur a été créé sur un autre ordinateur.
+
+[ Oublier ]
+[ Le laisser verrouillé ]
+
+
+=== stuck-browser-with-a-reused-lock
+
+Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+
+Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+
+Profil du navigateur du Fonso
+
+    Ouverture | 14 Nov 2023, 22:13
+    Résultat de la vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme qui n’est pas un navigateur.
+
+[ Oublier ]
+[ Le laisser verrouillé ]
+
+
+=== stuck-browser-with-an-old-lock
+
+Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+
+Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+
+Profil du navigateur du Fonso
+
+    Ouverture | Heure non enregistrée
+    Résultat de la vérification | Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme déjà fermé.
+
+[ Oublier ]
+[ Le laisser verrouillé ]
+
+
+=== stuck-browser-with-an-unreadable-lock
+
+Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+
+Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+
+Profil du navigateur du Fonso
+
+    Ouverture | 14 Nov 2023, 22:13
+    Résultat de la vérification | Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur n’a pas pu être lu.
+
+[ Oublier ]
+[ Le laisser verrouillé ]
+
+
+=== terminal
+
+Autoriser ce Fonso à utiliser l’application Ghostty ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+
+Ghostty
+
+    Éditeur | Example Publisher
+    Application | com.mitchellh.ghostty
+
+[ Autoriser pendant 30 minutes ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== terminal-for-a-named-fonso
+
+Autoriser Cedar à utiliser l’application Ghostty ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+
+Ghostty
+
+    Éditeur | Example Publisher
+    Application | com.mitchellh.ghostty
+
+[ Autoriser pendant 30 minutes ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier.
+[ Ne pas autoriser ]
+
+
+=== website-browse
+
+Autoriser Cedar à naviguer sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+[ Toujours autoriser sur tous les sites web publics ]
+[ Ne pas autoriser ]
+
+
+=== website-browse-site
+
+Autoriser Cedar à naviguer sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== website-edit
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+[ Toujours autoriser sur tous les sites web publics ]
+[ Ne pas autoriser ]
+
+
+=== website-edit-more
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Jusqu’ici, il ne pouvait qu’y naviguer. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+[ Toujours autoriser sur tous les sites web publics ]
+[ Ne pas autoriser ]
+
+
+=== website-edit-more-site
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Jusqu’ici, il ne pouvait qu’y naviguer. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== website-edit-site
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== website-exact
+
+Autoriser ce Fonso à saisir du texte sur http://localhost:3000 ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+http://localhost:3000
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Ne pas autoriser ]
+
+
+=== website-full
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+[ Toujours autoriser sur tous les sites web publics ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+[ Ne pas autoriser ]
+
+
+=== website-full-more
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+[ Toujours autoriser sur tous les sites web publics ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+[ Ne pas autoriser ]
+
+
+=== website-full-more-site
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== website-full-site
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== website-on-all-computers
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Toujours autoriser (uniquement sur cet ordinateur)
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+[ Toujours autoriser sur tous les sites web publics ]
+    Toujours autoriser sur tous les sites web publics (uniquement sur cet ordinateur)
+[ Ne pas autoriser ]
+
+
+=== website-on-this-computer
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser (uniquement sur cet ordinateur) ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+[ Toujours autoriser sur tous les sites web publics (uniquement sur cet ordinateur) ]
+[ Ne pas autoriser ]
+
+
+=== website-too-long
+
+Autoriser Cedar à saisir du texte sur ce site web ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+    Sites web | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur example.org, ainsi que sur tous ses sous-domaines.
+[ Ne pas autoriser ]
+
+
+=== website-with-a-local-page
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. La page affiche aussi du contenu de votre propre réseau. Cedar le verrait aussi. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== website-with-a-local-page-for-an-unnamed-fonso
+
+Autoriser ce Fonso à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. La page affiche aussi du contenu de votre propre réseau. Ce Fonso le verrait aussi. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== websites-exact
+
+Autoriser Cedar à saisir du texte sur http://localhost:3000 et example.com:8443 ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+http://localhost:3000 et example.com:8443
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Ne pas autoriser ]
+
+
+=== websites-mixed
+
+Autoriser Cedar à saisir du texte sur ces 4 sites web ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+http://localhost:3000, example.com, example.org et 10.0.0.5
+
+    Sites web | http://localhost:3000, example.com, example.org et 10.0.0.5
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Toujours autoriser (uniquement sur cet ordinateur)
+    Également sur tous les sous-domaines de ces sites web : example.com et example.org.
+[ Ne pas autoriser ]
+
+
+=== websites-of-one-domain
+
+Autoriser Cedar à saisir du texte sur example.com et shop.example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com et shop.example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur example.com, ainsi que sur tous ses sous-domaines.
+[ Ne pas autoriser ]
+
+
+=== websites-of-two-domains
+
+Autoriser Cedar à saisir du texte sur shop.example.com et help.example.org ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+shop.example.com et help.example.org
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur example.com et example.org, ainsi que sur tous leurs sous-domaines.
+[ Ne pas autoriser ]
+
+
+=== websites-one-with-subdomains
+
+Autoriser Cedar à saisir du texte sur example.com et http://localhost:3000 ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com et http://localhost:3000
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web : example.com.
+[ Ne pas autoriser ]
+
+
+=== websites-too-long
+
+Autoriser Cedar à saisir du texte sur ces 9 sites web ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+
+    Sites web | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ces sites web.
+[ Ne pas autoriser ]
+
+
+=== websites-too-long-exact
+
+Autoriser Cedar à saisir du texte sur ces 9 sites web ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 et a-rather-long-name-of-a-shop-8.example:8443
+
+    Sites web | a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 et a-rather-long-name-of-a-shop-8.example:8443
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Ne pas autoriser ]
+
+
+=== websites-too-long-mixed
+
+Autoriser Cedar à saisir du texte sur ces 10 sites web ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+
+    Sites web | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser (uniquement sur cet ordinateur) ]
+    Également sur tous les sous-domaines de ces sites web : a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org.
+[ Ne pas autoriser ]
+
+
+=== websites-with-subdomains
+
+Autoriser Cedar à saisir du texte sur example.com et example.org ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com et example.org
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ces sites web.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-browse
+
+Autoriser Cedar à naviguer sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+[ Toujours autoriser sur tous les sites web publics ]
+[ Ne pas autoriser ]
+
+
+=== your-chrome-edit
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+[ Toujours autoriser sur tous les sites web publics ]
+[ Ne pas autoriser ]
+
+
+=== your-chrome-edit-more
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Jusqu’ici, il ne pouvait qu’y naviguer. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-exact
+
+Autoriser Cedar à naviguer sur http://localhost:3000 ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+
+http://localhost:3000
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Ne pas autoriser ]
+
+
+=== your-chrome-full
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-full-more
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+[ Toujours autoriser sur tous les sites web publics ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+[ Ne pas autoriser ]

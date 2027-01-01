@@ -1,0 +1,92 @@
+{
+  "default": "keep",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Started",
+      "value": "14 Nov 2023, 22:13 UTC"
+    },
+    {
+      "label": "What the check found",
+      "value": "The running programs could not all be checked; The browser's lock was created on another computer"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "clear",
+      "label": "Forget it"
+    },
+    {
+      "effect": "decline",
+      "id": "keep",
+      "label": "Keep it locked"
+    }
+  ],
+  "prompt": "After a restart, CortexKit couldn't confirm that the last one had closed. It checks once more before it forgets it.",
+  "scope": {
+    "profile_uuid": "7f0c2a8e-0000-4000-8000-000000000001",
+    "sequence": 12
+  },
+  "target": {
+    "kind": "machine",
+    "label": "the Fonso browser profile"
+  },
+  "title": "Forget the last Fonso browser, so that a new one can open?",
+  "urgency": "normal",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "card_browser_started"
+        },
+        "value": {
+          "code": "launched_at",
+          "values": {
+            "at": 1700000000250
+          }
+        }
+      },
+      {
+        "label": {
+          "code": "checked"
+        },
+        "value": {
+          "code": "browser_checks",
+          "values": {
+            "lock": "other_computer",
+            "programs": "not_all_checked"
+          }
+        }
+      }
+    ],
+    "options": {
+      "clear": {
+        "label": {
+          "code": "clear_it"
+        }
+      },
+      "keep": {
+        "label": {
+          "code": "keep_it_locked"
+        }
+      }
+    },
+    "prompt": {
+      "code": "card_browser_forget_recheck"
+    },
+    "target": {
+      "label": {
+        "code": "the_fonso_browser_profile"
+      }
+    },
+    "title": {
+      "code": "card_browser_forget_question"
+    }
+  }
+}

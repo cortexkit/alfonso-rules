@@ -819,8 +819,8 @@ ask_to_change_item = { $change ->
    *[notes_delete] Bu not silinsin mi?
  }
 ask_to_clear_the_record = Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
-ask_to_copy_login = { $site } için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
-ask_to_save_login = { $site } için giriş bilginiz { -credential-vault } bölümüne kaydedilsin mi?
+ask_to_copy_login = { $site } oturumunuz Fonso tarayıcısına kopyalansın mı?
+ask_to_save_login = { $site } oturumunuz { -credential-vault } bölümüne kaydedilsin mi?
 ask_to_send_this_email = Bu e-posta Apple Mail ile gönderilsin mi?
 ask_to_send_this_reply = Bu yanıt Apple Mail ile gönderilsin mi?
 ask_to_use_profiles_here = Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
@@ -847,12 +847,12 @@ browser_checks = { $programs ->
 browser_launched = Tarayıcının açıldığı zaman
 browser_profiles_moved = Tarayıcı profilleri taşındı
 browser_state = { $state ->
-    [available] giriş bilgisi var
+    [available] oturum var
     [other_keychain] kopyalanamaz (farklı anahtar zinciri)
-    [temporary] yalnızca geçici bir giriş bilgisi kayıtlı
+    [temporary] yalnızca geçici bir oturum kayıtlı
     [nothing_saved] kayıtlı bir şey yok
     [protected_by_system] Bu tarayıcının verilerini işletim sistemi koruyor
-    [unreadable] kayıtlı giriş bilgileri okunamıyor
+    [unreadable] kayıtlı oturumlar okunamıyor
     [safari] Safari tarayıcısından kopyalanamaz
    *[not_copyable] kopyalanamaz
  }
@@ -949,8 +949,8 @@ clear_it = Unut
 commands = Komutlar
 contact_groups_it_may_read = Okunabilecek kişi listeleri
 contact_leaves_every_group = Kişi, kayıtlı olduğu hesaptan ve bulunduğu tüm kişi listelerinden silinir. Silme işlemi yalnızca bu kartta belirtilen hesapla veya listeyle sınırlı değildir.
-copy_a_login = Giriş bilgisi kopyalamak
-copy_login_from = Giriş bilgimi kopyala: { $browser }
+copy_a_login = Oturum kopyalamak
+copy_login_from = Oturumumu kopyala: { $browser }
 covers = Kapsam
 covers_every_app = Her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
 covers_every_app_but_terminals = Terminaller dışında her uygulamayı kapsar. Farenizin ve klavyenizin kontrolünü ele almak da buna dahildir.
@@ -1050,7 +1050,7 @@ reading_and_acting_in_app = Bu uygulamanın içeriğini okumak ve uygulamada iş
 reminder_lists_it_may_read = Okunabilecek anımsatıcı listeleri
 reply = Yanıtı gönder
 reply_to_this_email = Bu e-posta yanıtlansın mı?
-save_a_login = Giriş bilgisi kaydetmek
+save_a_login = Oturum kaydetmek
 see_photoshop_documents = Photoshop’ta açık olan belgelerin adlarını görmek
 send = Gönder
 send_email = E-posta göndermek
@@ -1123,3 +1123,163 @@ your_chrome = Sizin Chrome tarayıcınız
 your_mouse_and_keyboard = Fareniz ve klavyeniz
 your_own_chrome = Oturumlarınızın açık olduğu kendi Chrome tarayıcınız
 your_own_network = Kendi ağınız
+card_site_question = { $sites ->
+    [one] { $access ->
+        [browse] { $fonso ->
+            [missing] Bu Fonso, { $sites } sitesinde gezinebilsin mi?
+           *[other] { $fonso }, { $sites } sitesinde gezinebilsin mi?
+         }
+        [edit] { $fonso ->
+            [missing] Bu Fonso, { $sites } sitesinde yazı yazabilsin mi?
+           *[other] { $fonso }, { $sites } sitesinde yazı yazabilsin mi?
+         }
+       *[full] { $fonso ->
+            [missing] Bu Fonso, { $sites } sitesinde her şeyi yapabilsin mi?
+           *[other] { $fonso }, { $sites } sitesinde her şeyi yapabilsin mi?
+         }
+     }
+   *[other] { $access ->
+        [browse] { $fonso ->
+            [missing] Bu Fonso, { $sites } sitelerinde gezinebilsin mi?
+           *[other] { $fonso }, { $sites } sitelerinde gezinebilsin mi?
+         }
+        [edit] { $fonso ->
+            [missing] Bu Fonso, { $sites } sitelerinde yazı yazabilsin mi?
+           *[other] { $fonso }, { $sites } sitelerinde yazı yazabilsin mi?
+         }
+       *[full] { $fonso ->
+            [missing] Bu Fonso, { $sites } sitelerinde her şeyi yapabilsin mi?
+           *[other] { $fonso }, { $sites } sitelerinde her şeyi yapabilsin mi?
+         }
+     }
+ }
+card_site_question_count = { $access ->
+    [browse] { $fonso ->
+        [missing] Bu Fonso, bu { $count } web sitesinde gezinebilsin mi?
+       *[other] { $fonso }, bu { $count } web sitesinde gezinebilsin mi?
+     }
+    [edit] { $fonso ->
+        [missing] Bu Fonso, bu { $count } web sitesinde yazı yazabilsin mi?
+       *[other] { $fonso }, bu { $count } web sitesinde yazı yazabilsin mi?
+     }
+   *[full] { $fonso ->
+        [missing] Bu Fonso, bu { $count } web sitesinde her şeyi yapabilsin mi?
+       *[other] { $fonso }, bu { $count } web sitesinde her şeyi yapabilsin mi?
+     }
+ }
+card_site_question_this = { $access ->
+    [browse] { $fonso ->
+        [missing] Bu Fonso, bu web sitesinde gezinebilsin mi?
+       *[other] { $fonso }, bu web sitesinde gezinebilsin mi?
+     }
+    [edit] { $fonso ->
+        [missing] Bu Fonso, bu web sitesinde yazı yazabilsin mi?
+       *[other] { $fonso }, bu web sitesinde yazı yazabilsin mi?
+     }
+   *[full] { $fonso ->
+        [missing] Bu Fonso, bu web sitesinde her şeyi yapabilsin mi?
+       *[other] { $fonso }, bu web sitesinde her şeyi yapabilsin mi?
+     }
+ }
+card_sites = Web siteleri
+card_site_own_browser = Fonso bunun için kendi tarayıcısını kullanır.
+card_site_chrome = Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır.
+card_site_browse_already = Şimdiye kadar orada yalnızca gezinebiliyordu.
+card_site_browse = İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir.
+card_site_browse_can_save = Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+card_site_edit = İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa.
+card_site_edit_if_allowed = İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa.
+card_site_local_network = Sayfa, kendi ağınızdan da içerik gösteriyor. { $fonso ->
+    [missing] Bu Fonso
+   *[other] { $fonso }
+ } bu içeriği de görür.
+card_site_edit_can_save = Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+card_site_full = İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+card_allow_for_minutes = { $time } boyunca izin ver
+card_allow_always = { $where ->
+    [this_computer] Her zaman izin ver (yalnızca bu bilgisayarda)
+   *[unsaid] Her zaman izin ver
+ }
+card_site_subdomains = { $sites ->
+    [one] Bu sitenin tüm alt alan adlarında da geçerlidir.
+   *[several] Bu sitelerin tüm alt alan adlarında da geçerlidir.
+ }
+card_site_subdomains_some = { $sites ->
+    [one] Şu sitenin tüm alt alan adlarında da geçerlidir: { $sites }.
+   *[other] Şu sitelerin tüm alt alan adlarında da geçerlidir: { $sites }.
+ }
+card_site_subdomains_of_domains = { $domains ->
+    [one] { $domains } sitesinde ve tüm alt alan adlarında da geçerlidir.
+   *[other] { $domains } sitelerinde ve tüm alt alan adlarında da geçerlidir.
+ }
+card_allow_public_for_minutes = Herkese açık tüm web sitelerinde { $time } boyunca izin ver
+card_allow_public_always = { $where ->
+    [this_computer] Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+   *[unsaid] Herkese açık tüm web sitelerinde her zaman izin ver
+ }
+card_site_public_type_not_send = Fonso orada yazı yazabilir, ama bir şey gönderemez.
+card_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Bu Fonso, adı okunamayan bir uygulamayı kullanabilsin mi?
+       *[other] { $fonso }, adı okunamayan bir uygulamayı kullanabilsin mi?
+     }
+   *[other] { $fonso ->
+        [missing] Bu Fonso, { $app } uygulamasını kullanabilsin mi?
+       *[other] { $fonso }, { $app } uygulamasını kullanabilsin mi?
+     }
+ }
+card_app_signature_changed = Bu uygulamanın dijital imzası siz izin verdikten sonra değişmiş. Artık aynı uygulama olmayabilir.
+card_app_access = Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+card_app_access_named = { $fonso ->
+    [missing] Bu Fonso
+   *[other] { $fonso }
+ } bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+card_terminal_access = Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+card_app_files_can_change = Başka programlar bu uygulamanın dosyalarını değiştirebilir. Bu yüzden izniniz uygulama kapanır kapanmaz sona erer.
+card_shared_runtime = { $app ->
+    [missing] Bu uygulamada farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+   *[other] { $app } içinde farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+ }
+card_allow_once = Bir kez izin ver
+card_allow_until_closed = Uygulama kapanana kadar izin ver
+card_mouse_keyboard_question = { $fonso ->
+    [missing] Bu Fonso farenizi ve klavyenizi kullanabilsin mi?
+   *[other] { $fonso } farenizi ve klavyenizi kullanabilsin mi?
+ }
+card_mouse_keyboard_access = Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir.
+card_mouse_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Bu Fonso, adı okunamayan bir uygulamada { $time } boyunca farenizi kullanabilsin mi?
+       *[other] { $fonso }, adı okunamayan bir uygulamada { $time } boyunca farenizi kullanabilsin mi?
+     }
+   *[other] { $fonso ->
+        [missing] Bu Fonso, { $app } uygulamasında { $time } boyunca farenizi kullanabilsin mi?
+       *[other] { $fonso }, { $app } uygulamasında { $time } boyunca farenizi kullanabilsin mi?
+     }
+ }
+card_mouse_app_front = { $app ->
+    [missing] Bu uygulama öne gelebilir.
+   *[other] { $app } öne gelebilir.
+ }
+card_mouse_stop = Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+card_computer_for_minutes = Bilgisayarın tamamına { $time } boyunca izin ver
+card_computer_for_minutes_detail = Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+card_computer_always = Terminaller hariç bilgisayarın tamamına her zaman izin ver
+card_computer_always_detail = Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+card_login_capture_question = { $site } oturumunuz { -credential-vault } bölümüne kaydedilsin mi?
+card_login_new_window = Oturumu yeni bir tarayıcı penceresinde kendiniz açarsınız.
+card_login_may_sign_out = Bazı web siteleri bundan sonra diğer tarayıcılarınızdaki oturumunuzu kapatır.
+card_login_windows_backup = Windows’ta oturum açmak için kullanılan geçici klasör yalnızca birkaç dakika kalır. Windows’un kendi yedeklemesi bu klasörü atlar, ama başka yedekleme programları bu süre içinde klasörü içindeki oturumla birlikte kopyalayabilir.
+card_login_copy_question = { $site } oturumunuz Fonso tarayıcısına kopyalansın mı?
+card_login_copy_access = { $fonso ->
+    [missing] Bu Fonso
+   *[other] { $fonso }
+ } bundan sonra bu web sitesini sizin kimliğinizle kullanabilir. Çerezlerin kendisini okuyamaz.
+card_browser_forget_question = Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+card_browser_forget_recheck = CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+card_browser_started = Açıldığı zaman
+card_browser_profiles_question = Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+card_browser_profiles_kept = { $count ->
+    [1] 1 tarayıcı profili korunur.
+   *[other] { $count } tarayıcı profili korunur.
+ }

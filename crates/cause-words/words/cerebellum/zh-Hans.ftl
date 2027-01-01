@@ -566,7 +566,7 @@ fonso_chrome_left_open = { $computer ->
         [unnamed] 为某个 Fonso 打开的 Chrome 窗口可能仍在那台电脑上开着。
        *[other] 为某个 Fonso 打开的 Chrome 窗口可能仍在 { $computer } 上开着。
     }
-    .help = 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“{ -browser-and-computer-use }”。
+    .help = 这个窗口里没有你的书签和登录状态。请关闭它，或重新启动“{ -browser-and-computer-use }”。
 fonso_chrome_not_checked = { $computer ->
         [here] 无法得知在这台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
         [unnamed] 无法得知在那台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
@@ -819,8 +819,8 @@ ask_to_change_item = { $change ->
    *[notes_delete] 删除这条备忘录吗？
  }
 ask_to_clear_the_record = 忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
-ask_to_copy_login = 把你在 { $site } 的登录信息复制到 Fonso 的浏览器中吗？
-ask_to_save_login = 把你在 { $site } 的登录信息保存到“{ -credential-vault }”中吗？
+ask_to_copy_login = 把你在 { $site } 的登录状态复制到 Fonso 的浏览器中吗？
+ask_to_save_login = 把你在 { $site } 的登录状态保存到“{ -credential-vault }”中吗？
 ask_to_send_this_email = 用 Apple Mail 发送这封邮件吗？
 ask_to_send_this_reply = 用 Apple Mail 发送这封回复吗？
 ask_to_use_profiles_here = 使用新位置上的 Fonso 浏览器配置文件吗？
@@ -847,12 +847,12 @@ browser_checks = { $programs ->
 browser_launched = 浏览器启动时间
 browser_profiles_moved = 浏览器配置文件已移动
 browser_state = { $state ->
-    [available] 有登录信息
+    [available] 有登录状态
     [other_keychain] 无法复制（钥匙串不同）
-    [temporary] 只保存了临时登录信息
+    [temporary] 只保存了临时登录状态
     [nothing_saved] 没有保存任何内容
     [protected_by_system] 操作系统保护着这个浏览器的数据
-    [unreadable] 无法读取已保存的登录信息
+    [unreadable] 无法读取已保存的登录状态
     [safari] 无法从 Safari 复制
    *[not_copyable] 无法复制
  }
@@ -949,8 +949,8 @@ clear_it = 忘记它
 commands = 命令
 contact_groups_it_may_read = 可以读取的联系人列表
 contact_leaves_every_group = 删除后，该联系人会从所属账户及其所在的所有联系人列表中移除，而不只是从这张卡片上所示的账户或列表中移除。
-copy_a_login = 复制登录信息
-copy_login_from = 从 { $browser } 复制我的登录信息
+copy_a_login = 复制登录状态
+copy_login_from = 从 { $browser } 复制我的登录状态
 covers = 适用范围
 covers_every_app = 适用于所有应用，包括接管你的鼠标和键盘。
 covers_every_app_but_terminals = 适用于除终端外的所有应用，包括接管你的鼠标和键盘。
@@ -1047,7 +1047,7 @@ reading_and_acting_in_app = 在这个应用中读取和操作。
 reminder_lists_it_may_read = 可以读取的提醒事项列表
 reply = 发送回复
 reply_to_this_email = 回复这封邮件吗？
-save_a_login = 保存登录信息
+save_a_login = 保存登录状态
 see_photoshop_documents = 查看在 Photoshop 中打开的文档名称
 send = 发送
 send_email = 发送邮件
@@ -1120,3 +1120,138 @@ your_chrome = 你的 Chrome
 your_mouse_and_keyboard = 你的鼠标和键盘
 your_own_chrome = 你自己的 Chrome，其中有你的登录状态
 your_own_network = 你自己的网络
+card_site_question = { $access ->
+    [browse] { $fonso ->
+        [missing] 允许这个 Fonso 浏览 { $sites } 吗？
+       *[other] 允许 { $fonso } 浏览 { $sites } 吗？
+     }
+    [edit] { $fonso ->
+        [missing] 允许这个 Fonso 在 { $sites } 上输入内容吗？
+       *[other] 允许 { $fonso } 在 { $sites } 上输入内容吗？
+     }
+   *[full] { $fonso ->
+        [missing] 允许这个 Fonso 在 { $sites } 上做任何事吗？
+       *[other] 允许 { $fonso } 在 { $sites } 上做任何事吗？
+     }
+ }
+card_site_question_count = { $access ->
+    [browse] { $fonso ->
+        [missing] 允许这个 Fonso 浏览这 { $count } 个网站吗？
+       *[other] 允许 { $fonso } 浏览这 { $count } 个网站吗？
+     }
+    [edit] { $fonso ->
+        [missing] 允许这个 Fonso 在这 { $count } 个网站上输入内容吗？
+       *[other] 允许 { $fonso } 在这 { $count } 个网站上输入内容吗？
+     }
+   *[full] { $fonso ->
+        [missing] 允许这个 Fonso 在这 { $count } 个网站上做任何事吗？
+       *[other] 允许 { $fonso } 在这 { $count } 个网站上做任何事吗？
+     }
+ }
+card_site_question_this = { $access ->
+    [browse] { $fonso ->
+        [missing] 允许这个 Fonso 浏览这个网站吗？
+       *[other] 允许 { $fonso } 浏览这个网站吗？
+     }
+    [edit] { $fonso ->
+        [missing] 允许这个 Fonso 在这个网站上输入内容吗？
+       *[other] 允许 { $fonso } 在这个网站上输入内容吗？
+     }
+   *[full] { $fonso ->
+        [missing] 允许这个 Fonso 在这个网站上做任何事吗？
+       *[other] 允许 { $fonso } 在这个网站上做任何事吗？
+     }
+ }
+card_sites = 网站
+card_site_own_browser = Fonso 会使用自己的浏览器。
+card_site_chrome = Fonso 会使用你的 Chrome，并沿用你的登录状态。
+card_site_browse_already = 此前，Fonso 在那里只能浏览。
+card_site_browse = 允许后，它可以读取页面，并使用普通的链接和按钮。
+card_site_browse_can_save = 在有些网站上，仅仅点击一下就可能保存内容。
+card_site_edit = 允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。
+card_site_edit_if_allowed = 允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。
+card_site_local_network = 页面还会显示你自己网络中的内容。{ $fonso ->
+    [missing] 这个 Fonso 也会看到这些内容。
+   *[other] { $fonso } 也会看到这些内容。
+ }
+card_site_edit_can_save = 在有些网站上，仅仅点击或输入就可能保存内容。
+card_site_full = 允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+card_allow_for_minutes = 允许 { $time }
+card_allow_always = { $where ->
+    [this_computer] 始终允许（仅限在这台电脑上）
+   *[unsaid] 始终允许
+ }
+card_site_subdomains = { $sites ->
+    [one] 也适用于这个网站的所有子域名。
+   *[several] 也适用于这些网站的所有子域名。
+ }
+card_site_subdomains_some = 也适用于以下网站的所有子域名：{ $sites }。
+card_site_subdomains_of_domains = 也适用于 { $domains } 及其所有子域名。
+card_allow_public_for_minutes = 在所有公开网站上允许 { $time }
+card_allow_public_always = { $where ->
+    [this_computer] 在所有公开网站上始终允许（仅限在这台电脑上）
+   *[unsaid] 在所有公开网站上始终允许
+ }
+card_site_public_type_not_send = 在那些网站上，Fonso 可以输入内容，但不能发送。
+card_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] 允许这个 Fonso 使用一个名称无法读取的应用吗？
+       *[other] 允许 { $fonso } 使用一个名称无法读取的应用吗？
+     }
+   *[other] { $fonso ->
+        [missing] 允许这个 Fonso 使用 { $app } 吗？
+       *[other] 允许 { $fonso } 使用 { $app } 吗？
+     }
+ }
+card_app_signature_changed = 你上次允许使用这个应用后，它的数字签名变了。现在的应用可能不是原来的那个。
+card_app_access = Fonso 可以读取这个应用中的内容，并在其中操作。
+card_app_access_named = { $fonso ->
+    [missing] 这个 Fonso
+   *[other] { $fonso }
+ } 可以读取这个应用中的内容，并在其中操作。
+card_terminal_access = 在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+card_app_files_can_change = 其他程序可以更改这个应用的文件，所以应用一关闭，授权就会失效。
+card_shared_runtime = { $app ->
+    [missing] 这个应用里可以运行其他应用。你的授权对它们全都有效。
+   *[other] { $app } 中可以运行其他应用。你的授权对它们全都有效。
+ }
+card_allow_once = 允许一次
+card_allow_until_closed = 允许到应用关闭为止
+card_mouse_keyboard_question = { $fonso ->
+    [missing] 允许这个 Fonso 使用你的鼠标和键盘吗？
+   *[other] 允许 { $fonso } 使用你的鼠标和键盘吗？
+ }
+card_mouse_keyboard_access = Fonso 可以把任何应用切换到最前面、输入文字，并移动你的鼠标指针。
+card_mouse_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] 允许这个 Fonso 在一个名称无法读取的应用中使用你的鼠标 { $time } 吗？
+       *[other] 允许 { $fonso } 在一个名称无法读取的应用中使用你的鼠标 { $time } 吗？
+     }
+   *[other] { $fonso ->
+        [missing] 允许这个 Fonso 在 { $app } 中使用你的鼠标 { $time } 吗？
+       *[other] 允许 { $fonso } 在 { $app } 中使用你的鼠标 { $time } 吗？
+     }
+ }
+card_mouse_app_front = { $app ->
+    [missing] 这个应用可能会切换到最前面。
+   *[other] { $app } 可能会切换到最前面。
+ }
+card_mouse_stop = 要让 Fonso 停下，请移动鼠标或按任意键。
+card_computer_for_minutes = 允许使用整台电脑 { $time }
+card_computer_for_minutes_detail = Fonso 可以使用所有应用，也能控制你的鼠标和键盘。
+card_computer_always = 始终允许使用整台电脑，但不包括终端
+card_computer_always_detail = Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+card_login_capture_question = 把你在 { $site } 的登录状态保存到“{ -credential-vault }”中吗？
+card_login_new_window = 由你自己在一个新的浏览器窗口中登录。
+card_login_may_sign_out = 之后，有些网站会让你在其他浏览器中退出登录。
+card_login_windows_backup = 在 Windows 上，登录用的临时文件夹只保留几分钟。Windows 自带的备份会跳过它，其他备份程序则可能在这几分钟内把文件夹连同里面的登录状态一起备份。
+card_login_copy_question = 把你在 { $site } 的登录状态复制到 Fonso 的浏览器中吗？
+card_login_copy_access = { $fonso ->
+    [missing] 之后，这个 Fonso 可以用你的身份使用这个网站，但无法读取 Cookie 本身。
+   *[other] 之后，{ $fonso } 可以用你的身份使用这个网站，但无法读取 Cookie 本身。
+ }
+card_browser_forget_question = 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+card_browser_forget_recheck = 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+card_browser_started = 启动时间
+card_browser_profiles_question = 使用新位置上的 Fonso 浏览器配置文件吗？
+card_browser_profiles_kept = 保留 { $count } 个浏览器配置文件。

@@ -1,0 +1,99 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.mitchellh.ghostty"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_running_app",
+      "label": "Allow for 30 minutes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "It can read this app and act in it. In a terminal it can run any command as you. Other programs can change this app's files, so this ends when it closes.",
+  "scope": {
+    "app": "com.mitchellh.ghostty"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Ghostty"
+  },
+  "title": "Let Cedar use Ghostty?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      }
+    ],
+    "options": {
+      "allow_running_app": {
+        "label": {
+          "code": "card_allow_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_app_access"
+        },
+        {
+          "code": "card_terminal_access"
+        },
+        {
+          "code": "card_app_files_can_change"
+        }
+      ]
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_app_question",
+      "values": {
+        "app": "Ghostty",
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

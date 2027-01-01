@@ -12,6 +12,9 @@ use serde_json::{Value, json};
 const OWNER: &str = "cerebellum";
 const FIRST_RECORDING: &str = "browser-cards-v1";
 const CURRENT_RECORDING: &str = "browser-cards-v2";
+/// The same cards with fewer and shorter texts, which newer versions send.
+const CALM_RECORDING: &str = "calm-cards-1";
+const CALM_CARDS: usize = 81;
 
 /// It names more sites than a list in a sentence shows. An app would say "and 3 more" where the person has to see everything that they
 /// allow, so this card comes without words.
@@ -117,8 +120,94 @@ fn the_current_browser_cards_read_whole_in_every_language() {
 }
 
 #[test]
+fn the_calm_browser_cards_match_their_filed_english() {
+    let cards = recorded_with_words(CALM_RECORDING);
+    assert_eq!(cards.len(), CALM_CARDS - 1);
+    whole_cards::prove(OWNER, &cards, zone());
+}
+
+#[test]
+fn the_calm_browser_cards_read_whole_in_every_language() {
+    let cards = recorded_with_words(CALM_RECORDING);
+    whole_cards::pages(CALM_RECORDING, OWNER, &cards, zone());
+}
+
+/// What Browser and Computer Use says itself has to differ from its English on every card, or a phrase has no translation or a copied one.
+/// The texts that may read the same are listed here, so that a new one is looked at.
+#[test]
+fn nothing_on_a_calm_card_stays_english_but_names_and_addresses() {
+    let mut english_ones = BTreeSet::new();
+    for (name, card) in recorded_with_words(CALM_RECORDING) {
+        let english = explain(&card, OWNER, &reader(Language::English)).unwrap();
+        for reach in REACH {
+            let language = reach.language;
+            let words = read(&card, OWNER, &reader(language))
+                .unwrap_or_else(|| panic!("{name}, {language:?}: a phrase has no translation"));
+            for (at, said) in words.all() {
+                // What the person has in Calendar, Mail and the like: they chose these names themselves.
+                if at.starts_with("picks/") && at.contains("/rows/") {
+                    continue;
+                }
+                let text = match said {
+                    Text::AsWritten => english.filed(at).unwrap().to_owned(),
+                    said if rendered(Some(said)) == rendered(english.get(at)) => {
+                        rendered(Some(said))
+                    }
+                    _ => continue,
+                };
+                let is_known = NAMES.contains(&&*text)
+                    || is_an_address(&text)
+                    || text.starts_with("Editor Editor Editor ")
+                    // A moment that the app writes, not this crate.
+                    || text == "<at 1700000000250>"
+                    || (language, &*text) == (Language::German, "App");
+                if !is_known {
+                    english_ones.insert(format!("{language:?}, {at}: {text}"));
+                }
+            }
+        }
+    }
+    assert_eq!(english_ones, BTreeSet::new());
+}
+
+/// What others have named: programs, their publishers, a login, and the abilities of a Fonso.
+const NAMES: [&str; 21] = [
+    "Arc",
+    "Calendar",
+    "Chrome Canary",
+    "Chromium",
+    "Contacts",
+    "Editor",
+    "Editor? Publisher Example OK",
+    "Example (Publisher) Ltd…079ba6adbde381ca…",
+    "Example Publisher",
+    "Fixture Publisher",
+    "Ghostty",
+    "Mail",
+    "Messages",
+    "Microsoft Edge",
+    "Opera",
+    "Python",
+    "Reminders",
+    "Safari",
+    "Test window",
+    "Vivaldi",
+    "work",
+];
+
+/// One or several addresses, paths or identifiers such as `com.example.Editor`, and nothing else.
+fn is_an_address(text: &str) -> bool {
+    text.split(", ")
+        .all(|one| one.contains(['.', '/', '\\']) && !one.contains(' '))
+}
+
+#[test]
 fn a_card_with_too_many_sites_stays_as_it_came() {
-    for (recording, count) in [(FIRST_RECORDING, 80), (CURRENT_RECORDING, 82)] {
+    for (recording, count) in [
+        (FIRST_RECORDING, 80),
+        (CURRENT_RECORDING, 82),
+        (CALM_RECORDING, CALM_CARDS),
+    ] {
         let cards = recorded(recording);
         assert_eq!(cards.len(), count, "{recording}");
         let (_, card) = cards
@@ -162,6 +251,7 @@ fn each_phrase_about_browsers_and_apps_stands_on_a_card_or_permission_row() {
     for (_, card) in recorded_with_words(FIRST_RECORDING)
         .into_iter()
         .chain(recorded_with_words(CURRENT_RECORDING))
+        .chain(recorded_with_words(CALM_RECORDING))
         .chain(own())
     {
         walk(&card["words"], &mut codes);
@@ -180,7 +270,7 @@ fn each_phrase_about_browsers_and_apps_stands_on_a_card_or_permission_row() {
         walk(&one["card"]["words"], &mut codes);
     }
     // Eleven of them come only from versions before 0.5.0. The older recordings have them.
-    assert_eq!(listed.len(), 209);
+    assert_eq!(listed.len(), 260);
     assert_eq!(codes, listed);
 }
 
@@ -409,6 +499,8 @@ fn a_button_for_all_public_sites_says_all_and_where_it_counts() {
             for (code, mark) in [
                 ("always_allow_on_public_sites", reach.all_public),
                 ("always_allow_on_listed_sites", reach.always),
+                ("card_allow_public_always", reach.all_public),
+                ("card_allow_always", reach.always),
             ] {
                 let button = say(code, place.clone(), reach.language).to_lowercase();
                 assert!(button.contains(mark), "{button}");

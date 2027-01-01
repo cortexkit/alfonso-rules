@@ -645,9 +645,9 @@ Apple Mail
 
 === login-capture
 
-Enregistrer un identifiant
+Enregistrer une session
 
-Enregistrer votre identifiant pour shop.example dans « Coffre d’identifiants » ?
+Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
 
 shop.example
 
@@ -662,9 +662,9 @@ shop.example
 
 === login-capture-with-other-pages
 
-Enregistrer un identifiant
+Enregistrer une session
 
-Enregistrer votre identifiant pour shop.example dans « Coffre d’identifiants » ?
+Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
 
 shop.example
 
@@ -681,9 +681,9 @@ shop.example
 
 === login-import-by-hand-only
 
-Copier un identifiant
+Copier une session
 
-Copier votre identifiant pour shop.example dans le navigateur du Fonso ?
+Copier votre session sur shop.example dans le navigateur du Fonso ?
 
 shop.example
 
@@ -697,26 +697,26 @@ shop.example
 
 === login-import-from-every-browser
 
-Copier un identifiant
+Copier une session
 
-Copier votre identifiant pour shop.example dans le navigateur du Fonso ?
+Copier votre session sur shop.example dans le navigateur du Fonso ?
 
 shop.example
 
-    Google Chrome | identifiant disponible
-    Brave | identifiant disponible
+    Google Chrome | session disponible
+    Brave | session disponible
     Chrome Canary | copie impossible (autre trousseau)
-    Microsoft Edge | seul un identifiant temporaire est enregistré
+    Microsoft Edge | seule une session temporaire est enregistrée
     Chromium | rien d’enregistré
     Opera | Le système d’exploitation protège les données de ce navigateur
-    Vivaldi | identifiants enregistrés illisibles
+    Vivaldi | sessions enregistrées illisibles
     Safari | copie impossible depuis Safari
     Arc | copie impossible
     Confidentialité | Le Fonso peut alors utiliser ce site comme s’il était vous. Aucun Fonso ni agent auxiliaire ne lit les cookies eux-mêmes.
     Copié depuis | Un navigateur sur cet ordinateur.
 
-[ Copier mon identifiant depuis Google Chrome ]
-[ Copier mon identifiant depuis Brave ]
+[ Copier ma session depuis Google Chrome ]
+[ Copier ma session depuis Brave ]
 [ Je me connecterai moi-même ]
 [ Ne pas autoriser ]
 

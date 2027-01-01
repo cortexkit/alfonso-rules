@@ -4,7 +4,7 @@ use mail_page::wire::*;
 use serde::de::DeserializeOwned;
 use serde_json::{Value, json};
 
-use crate::recorded::{self, APPLE, GMAIL, REGISTRY};
+use crate::recorded::{self, APPLE, FROM_A_PHONE, GMAIL, REGISTRY};
 
 fn typed<T: DeserializeOwned>(value: &Value) -> T {
     serde_json::from_value(value.clone()).unwrap()
@@ -36,8 +36,17 @@ fn agrees(request: &Request, want: &Value, part: &str) {
 
 #[test]
 fn the_registrys_answers_and_requests_are_read_as_recorded() {
+    assert_eq!(agrees_with_the_registry(REGISTRY), 28);
+    assert_eq!(agrees_with_the_registry(FROM_A_PHONE), 18);
+}
+
+fn agrees_with_the_registry(folder: &str) -> usize {
     let mut count = 0;
-    for (name, sample) in recorded::all(REGISTRY) {
+    for (name, sample) in recorded::all(folder) {
+        // A watch that stands has no answer, only its first notice.
+        if sample["reply"].is_null() {
+            assert_eq!(sample["frames"][0]["kind"], "resync", "{name}");
+        }
         let (asked, reply) = (&sample["request"], &sample["reply"]);
         let params = &asked["params"];
         let request = match asked["method"].as_str().unwrap() {
@@ -46,7 +55,9 @@ fn the_registrys_answers_and_requests_are_read_as_recorded() {
                 typed::<Scope>(params).read()
             }
             "mail.assignments_watch" => {
-                replay::<Empty>(reply, &name);
+                if !reply.is_null() {
+                    replay::<Empty>(reply, &name);
+                }
                 typed::<Scope>(params).watch()
             }
             "mail.prepare" => {
@@ -72,7 +83,7 @@ fn the_registrys_answers_and_requests_are_read_as_recorded() {
         count += 1;
         agrees(&request, asked, "entorhinal");
     }
-    assert_eq!(count, 28);
+    count
 }
 
 /// Turning the limit off isn't on a phone. Its reader is here for the page on a computer.

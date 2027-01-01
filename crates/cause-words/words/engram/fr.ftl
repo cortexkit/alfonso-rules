@@ -1,3 +1,11 @@
+account_changed = { $computer ->
+        [here] Cet ordinateur n’appartient plus au compte où se trouvent ses sauvegardes. Il a donc cessé d’en faire. Les sauvegardes précédentes restent dans ce compte.
+        [unnamed] L’ordinateur concerné n’appartient plus au compte où se trouvent ses sauvegardes. Il a donc cessé d’en faire. Les sauvegardes précédentes restent dans ce compte.
+       *[other] { $computer } n’appartient plus au compte où se trouvent ses sauvegardes et a donc cessé d’en faire. Les sauvegardes précédentes restent dans ce compte.
+    }
+    .short = Sauvegarde arrêtée : compte quitté
+    .help = Activez la sauvegarde dans le compte auquel l’ordinateur appartient maintenant. S’il n’appartient à aucun compte, ajoutez-le d’abord à un compte.
+
 account_gone = { $computer ->
         [here] Le compte de sauvegarde et ses copies dans le cloud ont été supprimés. Cet ordinateur ne fait plus de sauvegardes.
         [unnamed] Le compte de sauvegarde et ses copies dans le cloud ont été supprimés. L’ordinateur concerné ne fait plus de sauvegardes.
@@ -5,6 +13,14 @@ account_gone = { $computer ->
     }
     .short = Compte et copies dans le cloud supprimés
     .help = Ne supprimez pas vos fichiers d’origine. Configurez de nouveau les sauvegardes pour protéger les nouvelles modifications.
+
+account_not_confirmed = { $computer ->
+        [here] Cet ordinateur est de retour dans le compte où se trouvent ses sauvegardes, mais ce compte ne lui permet pas encore de sauvegarder.
+        [unnamed] L’ordinateur concerné est de retour dans le compte où se trouvent ses sauvegardes, mais ce compte ne lui permet pas encore de sauvegarder.
+       *[other] { $computer } est de retour dans le compte où se trouvent ses sauvegardes, mais ce compte ne lui permet pas encore de sauvegarder.
+    }
+    .short = Pas encore autorisé à sauvegarder
+    .help = Si l’ordinateur attend une approbation, approuvez-le depuis un autre ordinateur ou un téléphone du même compte.
 
 account_removal_unclear = Plusieurs ordinateurs de cette sauvegarde correspondent à un ordinateur retiré de votre compte.
     .help = Vérifiez vos ordinateurs et retirez le bon de la sauvegarde.
@@ -443,6 +459,10 @@ restored_database_damaged = { $module ->
     }
     .short = Base de données endommagée, non restaurée
     .help = Ne supprimez pas l’original et essayez un autre point de restauration.
+
+store_damaged = La base de données de « Sauvegarde et restauration » est endommagée. Les nouvelles sauvegardes s’arrêtent donc ou risquent d’échouer. Celles qui sont déjà dans le cloud ne sont pas touchées.
+    .short = Base de données des sauvegardes endommagée
+    .help = Elle peut être réparée.
 
 target_in_use = Un autre programme utilise l’emplacement de destination de la restauration.
     .help = Fermez le programme ou choisissez un autre dossier.

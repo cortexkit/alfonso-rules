@@ -1,3 +1,11 @@
+account_changed = { $computer ->
+        [here] Este equipo ya no está en la cuenta donde se guardan sus copias de seguridad. Por eso ha dejado de hacerlas. Las copias anteriores siguen en esa cuenta.
+        [unnamed] Ese equipo ya no está en la cuenta donde se guardan sus copias de seguridad. Por eso ha dejado de hacerlas. Las copias anteriores siguen en esa cuenta.
+       *[other] El equipo { $computer } ya no está en la cuenta donde se guardan sus copias de seguridad. Por eso ha dejado de hacerlas. Las copias anteriores siguen en esa cuenta.
+    }
+    .short = Copias detenidas: fuera de la cuenta
+    .help = Activa las copias de seguridad en la cuenta en la que está ahora el equipo. Si no está en ninguna, añádelo primero a una.
+
 account_gone = { $computer ->
         [here] Se han eliminado la cuenta de copias de seguridad y sus copias en la nube. Este equipo ha dejado de hacer copias de seguridad.
         [unnamed] Se han eliminado la cuenta de copias de seguridad y sus copias en la nube. Ese equipo ha dejado de hacer copias de seguridad.
@@ -5,6 +13,14 @@ account_gone = { $computer ->
     }
     .short = Cuenta y copias en la nube eliminadas
     .help = No elimines tus archivos originales. Configura de nuevo las copias de seguridad para proteger los cambios nuevos.
+
+account_not_confirmed = { $computer ->
+        [here] Este equipo ha vuelto a la cuenta donde se guardan sus copias de seguridad, pero aún no tiene permiso para hacer más.
+        [unnamed] Ese equipo ha vuelto a la cuenta donde se guardan sus copias de seguridad, pero aún no tiene permiso para hacer más.
+       *[other] El equipo { $computer } ha vuelto a la cuenta donde se guardan sus copias de seguridad, pero aún no tiene permiso para hacer más.
+    }
+    .short = Copias de seguridad aún no permitidas
+    .help = Si el equipo está pendiente de aprobación, apruébalo desde otro equipo o un teléfono de esa misma cuenta.
 
 account_removal_unclear = Más de un equipo de esta copia de seguridad coincide con un equipo que se quitó de tu cuenta.
     .help = Revisa tus equipos y quita de la copia de seguridad el que corresponda.
@@ -443,6 +459,10 @@ restored_database_damaged = { $module ->
     }
     .short = Base de datos dañada: no se ha restaurado
     .help = No elimines el original y prueba otro punto de restauración.
+
+store_damaged = La base de datos de «Copia de seguridad y restauración» está dañada, así que las copias nuevas se detienen o pueden fallar. Las copias que ya están en la nube no se ven afectadas.
+    .short = Base de datos de copias dañada
+    .help = Se puede reparar.
 
 target_in_use = Otro programa está usando el destino de la restauración.
     .help = Cierra el programa o elige otra carpeta.

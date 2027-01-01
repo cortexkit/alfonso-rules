@@ -1,0 +1,979 @@
+=== app-changed-for-a-named-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 Editor 吗？
+Card question: 你上次允许使用这个应用后，它的数字签名变了。现在的应用可能不是原来的那个。Cedar 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 不允许
+
+=== app-changed ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor 吗？
+Card question: 你上次允许使用这个应用后，它的数字签名变了。现在的应用可能不是原来的那个。这个 Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 不允许
+
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 com.example.Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: com.example.Editor
+发布者: 未知
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== app-once ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许一次
+Option: 不允许
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar OK 使用 Editor? Publisher Example OK 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor? Publisher Example OK
+发布者: Example (Publisher) Ltd…079ba6adbde381ca…
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== app-with-accessibility ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+无障碍功能: 这也会开启桌面的无障碍功能。没有它，Fonso 就看不到你的应用。
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 不允许
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用一个名称无法读取的应用吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: 一个名称无法读取的应用
+发布者: Example Publisher
+应用: 未知
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== app ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== browser-profiles-moved-on-windows ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 使用新位置上的 Fonso 浏览器配置文件吗？
+Card question: 保留 1 个浏览器配置文件。
+Target: Fonso 浏览器的配置文件
+新位置: C:\ada\browser\profiles
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 在新位置使用
+Option: 不允许
+
+=== browser-profiles-moved ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 使用新位置上的 Fonso 浏览器配置文件吗？
+Card question: 保留 3 个浏览器配置文件。
+Target: Fonso 浏览器的配置文件
+新位置: /home/ada/browser/profiles
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 在新位置使用
+Option: 不允许
+
+=== login-capture-on-windows ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把你在 shop.example 的登录状态保存到“凭据保险库”中吗？
+Card question: 由你自己在一个新的浏览器窗口中登录。之后，有些网站会让你在其他浏览器中退出登录。在 Windows 上，登录用的临时文件夹只保留几分钟。Windows 自带的备份会跳过它，其他备份程序则可能在这几分钟内把文件夹连同里面的登录状态一起备份。
+Target: shop.example
+账户: work
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许
+Option: 不允许
+
+=== login-capture-with-other-pages ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把你在 shop.example 的登录状态保存到“凭据保险库”中吗？
+Card question: 由你自己在一个新的浏览器窗口中登录。之后，有些网站会让你在其他浏览器中退出登录。
+Target: shop.example
+账户: work
+登录页面: accounts.shop.example
+登录后打开的页面: shop.example/orders?id=…
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许
+Option: 不允许
+
+=== login-capture ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把你在 shop.example 的登录状态保存到“凭据保险库”中吗？
+Card question: 由你自己在一个新的浏览器窗口中登录。之后，有些网站会让你在其他浏览器中退出登录。
+Target: shop.example
+账户: work
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许
+Option: 不允许
+
+=== login-import-by-hand-only ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把你在 shop.example 的登录状态复制到 Fonso 的浏览器中吗？
+Card question: 之后，这个 Fonso 可以用你的身份使用这个网站，但无法读取 Cookie 本身。
+Target: shop.example
+Safari: 无法从 Safari 复制
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 我自己登录
+Option: 不允许
+
+=== login-import-from-every-browser ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把你在 shop.example 的登录状态复制到 Fonso 的浏览器中吗？
+Card question: 之后，Cedar 可以用你的身份使用这个网站，但无法读取 Cookie 本身。
+Target: shop.example
+Chrome Canary: 无法复制（钥匙串不同）
+Microsoft Edge: 只保存了临时登录状态
+Chromium: 没有保存任何内容
+Opera: 操作系统保护着这个浏览器的数据
+Vivaldi: 无法读取已保存的登录状态
+Safari: 无法从 Safari 复制
+Arc: 无法复制
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 从 Google Chrome 复制我的登录状态
+Option: 从 Brave 复制我的登录状态
+Option: 我自己登录
+Option: 不允许
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用你的鼠标和键盘吗？
+Card question: Fonso 可以把任何应用切换到最前面、输入文字，并移动你的鼠标指针。要让 Fonso 停下，请移动鼠标或按任意键。
+Target: 你的鼠标和键盘
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许一次
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用你的鼠标和键盘吗？
+Card question: Fonso 可以把任何应用切换到最前面、输入文字，并移动你的鼠标指针。要让 Fonso 停下，请移动鼠标或按任意键。
+Target: 你的鼠标和键盘
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许一次
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但不包括终端
+Detail: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== mouse-in-an-app-without-a-readable-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 在一个名称无法读取的应用中使用你的鼠标 <1800000 ms> 吗？
+Card question: 这个应用可能会切换到最前面。要让 Fonso 停下，请移动鼠标或按任意键。
+Target: 一个名称无法读取的应用
+发布者: Fixture Publisher
+应用: com.example.Editor
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 不允许
+
+=== mouse-in-one-app ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 在 Editor 中使用你的鼠标 <1800000 ms> 吗？
+Card question: Editor 可能会切换到最前面。要让 Fonso 停下，请移动鼠标或按任意键。
+Target: Editor
+发布者: Fixture Publisher
+应用: com.example.Editor
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 不允许
+
+=== running-app ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。其他程序可以更改这个应用的文件，所以应用一关闭，授权就会失效。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许到应用关闭为止
+Option: 不允许
+
+=== running-shared-runtime-without-a-readable-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用一个名称无法读取的应用吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。这个应用里可以运行其他应用。你的授权对它们全都有效。
+Target: 一个名称无法读取的应用
+发布者: Example Publisher
+应用: 未知
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许到应用关闭为止
+Option: 不允许
+
+=== running-shared-runtime ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Python 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。Python 中可以运行其他应用。你的授权对它们全都有效。
+Target: Python
+发布者: Example Publisher
+应用: com.apple.python3
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许到应用关闭为止
+Option: 不允许
+
+=== running-terminal ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 Ghostty 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。其他程序可以更改这个应用的文件，所以应用一关闭，授权就会失效。
+Target: Ghostty
+发布者: Example Publisher
+应用: com.mitchellh.ghostty
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 不允许
+
+=== shared-runtime ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Python 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。Python 中可以运行其他应用。你的授权对它们全都有效。
+Target: Python
+发布者: Example Publisher
+应用: com.apple.python3
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 不允许
+
+=== stuck-browser-in-use ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+Card question: 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+Target: Fonso 浏览器的配置文件
+启动时间: <at 1700000000250>
+检查结果: 有一个正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件指向一个正在运行的浏览器。
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“保持锁定”
+Option: 忘记它
+Option: 保持锁定
+
+=== stuck-browser-of-another-computer ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+Card question: 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+Target: Fonso 浏览器的配置文件
+启动时间: <at 1700000000250>
+检查结果: 未能检查所有正在运行的程序。浏览器的锁定文件是在另一台电脑上创建的。
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“保持锁定”
+Option: 忘记它
+Option: 保持锁定
+
+=== stuck-browser-with-a-reused-lock ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+Card question: 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+Target: Fonso 浏览器的配置文件
+启动时间: <at 1700000000250>
+检查结果: 没有正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件指向一个不是浏览器的程序。
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“保持锁定”
+Option: 忘记它
+Option: 保持锁定
+
+=== stuck-browser-with-an-old-lock ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+Card question: 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+Target: Fonso 浏览器的配置文件
+启动时间: 时间没有记录
+检查结果: 没有正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件指向一个已关闭的程序。
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“保持锁定”
+Option: 忘记它
+Option: 保持锁定
+
+=== stuck-browser-with-an-unreadable-lock ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+Card question: 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+Target: Fonso 浏览器的配置文件
+启动时间: <at 1700000000250>
+检查结果: 未能检查所有正在运行的程序。无法读取浏览器的锁定文件。
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“保持锁定”
+Option: 忘记它
+Option: 保持锁定
+
+=== stuck-browser ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+Card question: 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+Target: Fonso 浏览器的配置文件
+启动时间: <at 1700000000250>
+检查结果: 没有正在运行的程序在使用 Fonso 浏览器的配置文件。浏览器的锁定文件已经不在。
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“保持锁定”
+Option: 忘记它
+Option: 保持锁定
+
+=== terminal-for-a-named-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 Ghostty 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Target: Ghostty
+发布者: Example Publisher
+应用: com.mitchellh.ghostty
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== terminal ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Ghostty 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Target: Ghostty
+发布者: Example Publisher
+应用: com.mitchellh.ghostty
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。
+Option: 不允许
+
+=== website-browse-site ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 浏览 example.com 吗？
+Card question: Fonso 会使用自己的浏览器。允许后，它可以读取页面，并使用普通的链接和按钮。在有些网站上，仅仅点击一下就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== website-browse ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 浏览 example.com 吗？
+Card question: Fonso 会使用自己的浏览器。允许后，它可以读取页面，并使用普通的链接和按钮。在有些网站上，仅仅点击一下就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Option: 在所有公开网站上始终允许
+Option: 不允许
+
+=== website-edit-more-site ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。此前，Fonso 在那里只能浏览。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== website-edit-more ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。此前，Fonso 在那里只能浏览。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Option: 在所有公开网站上始终允许
+Option: 不允许
+
+=== website-edit-site ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== website-edit ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Option: 在所有公开网站上始终允许
+Option: 不允许
+
+=== website-exact ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 在 http://localhost:3000 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: http://localhost:3000
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 不允许
+
+=== website-full-more-site ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用自己的浏览器。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== website-full-more ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用自己的浏览器。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。
+Option: 在所有公开网站上始终允许
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。
+Option: 不允许
+
+=== website-full-site ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用自己的浏览器。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== website-full ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用自己的浏览器。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。
+Option: 在所有公开网站上始终允许
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。
+Option: 不允许
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Option: 在所有公开网站上始终允许
+Option: 不允许
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许（仅限在这台电脑上）
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Option: 在所有公开网站上始终允许（仅限在这台电脑上）
+Option: 不允许
+
+=== website-too-long ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在这个网站上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+网站: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于 example.org 及其所有子域名。
+Option: 不允许
+
+=== website-with-a-local-page-for-an-unnamed-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。页面还会显示你自己网络中的内容。这个 Fonso 也会看到这些内容。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== website-with-a-local-page ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。页面还会显示你自己网络中的内容。Cedar 也会看到这些内容。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== websites-exact ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 http://localhost:3000 和 example.com:8443 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: http://localhost:3000 和 example.com:8443
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 不允许
+
+=== websites-mixed ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在这 4 个网站上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: http://localhost:3000、example.com、example.org 和 10.0.0.5
+网站: http://localhost:3000、example.com、example.org 和 10.0.0.5
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于以下网站的所有子域名：example.com 和 example.org。
+Option: 不允许
+
+=== websites-of-one-domain ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 和 shop.example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com 和 shop.example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于 example.com 及其所有子域名。
+Option: 不允许
+
+=== websites-of-two-domains ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 shop.example.com 和 help.example.org 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: shop.example.com 和 help.example.org
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于 example.com 和 example.org 及其所有子域名。
+Option: 不允许
+
+=== websites-one-with-subdomains ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 和 http://localhost:3000 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com 和 http://localhost:3000
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于以下网站的所有子域名：example.com。
+Option: 不允许
+
+=== websites-too-long-exact ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在这 9 个网站上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: a-rather-long-name-of-a-shop-0.example:8443、a-rather-long-name-of-a-shop-1.example:8443、a-rather-long-name-of-a-shop-2.example:8443、a-rather-long-name-of-a-shop-3.example:8443、a-rather-long-name-of-a-shop-4.example:8443、a-rather-long-name-of-a-shop-5.example:8443、a-rather-long-name-of-a-shop-6.example:8443、a-rather-long-name-of-a-shop-7.example:8443 和 a-rather-long-name-of-a-shop-8.example:8443
+网站: a-rather-long-name-of-a-shop-0.example:8443、a-rather-long-name-of-a-shop-1.example:8443、a-rather-long-name-of-a-shop-2.example:8443、a-rather-long-name-of-a-shop-3.example:8443、a-rather-long-name-of-a-shop-4.example:8443、a-rather-long-name-of-a-shop-5.example:8443、a-rather-long-name-of-a-shop-6.example:8443、a-rather-long-name-of-a-shop-7.example:8443 和 a-rather-long-name-of-a-shop-8.example:8443
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 不允许
+
+=== websites-too-long-mixed ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在这 10 个网站上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、http://localhost:3000、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+网站: a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、http://localhost:3000、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许（仅限在这台电脑上）
+Detail: 也适用于以下网站的所有子域名：a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org。
+Option: 不允许
+
+=== websites-too-long ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在这 9 个网站上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+网站: a-rather-long-name-of-a-shop-0.org、a-rather-long-name-of-a-shop-1.org、a-rather-long-name-of-a-shop-2.org、a-rather-long-name-of-a-shop-3.org、a-rather-long-name-of-a-shop-4.org、a-rather-long-name-of-a-shop-5.org、a-rather-long-name-of-a-shop-6.org、a-rather-long-name-of-a-shop-7.org 和 a-rather-long-name-of-a-shop-8.org
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这些网站的所有子域名。
+Option: 不允许
+
+=== websites-too-many ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: Let Cedar type on these 21 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+Sites: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on their subdomains.
+Option: Don't allow
+
+=== websites-with-subdomains ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 和 example.org 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com 和 example.org
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这些网站的所有子域名。
+Option: 不允许
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 浏览 example.com 吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，它可以读取页面，并使用普通的链接和按钮。在有些网站上，仅仅点击一下就可能保存内容。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Option: 在所有公开网站上始终允许
+Option: 不允许
+
+=== your-chrome-edit-more ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。此前，Fonso 在那里只能浏览。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Option: 在所有公开网站上始终允许
+Option: 不允许
+
+=== your-chrome-exact ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 浏览 http://localhost:3000 吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，它可以读取页面，并使用普通的链接和按钮。在有些网站上，仅仅点击一下就可能保存内容。
+Target: http://localhost:3000
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 不允许
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。
+Option: 在所有公开网站上始终允许
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。
+Option: 不允许
+
+=== your-chrome-full ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 不允许

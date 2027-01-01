@@ -2059,6 +2059,14 @@ unfinished_command_limits
         help: Vuelve a ejecutar la configuración inicial. Instalará la protección que falta.
         command: ck setup
 
+unfinished_computer_added
+    all: Este equipo ya está en tu cuenta, pero aún no se usa.
+        help: Pulsa «Continuar» en el propio equipo. Después funcionará junto con tus demás equipos.
+    on studio: studio ya está en tu cuenta, pero aún no se usa.
+        help: Pulsa «Continuar» en el propio equipo. Después funcionará junto con tus demás equipos.
+    on one without a name: Ese equipo ya está en tu cuenta, pero aún no se usa.
+        help: Pulsa «Continuar» en el propio equipo. Después funcionará junto con tus demás equipos.
+
 unfinished_confirm_needs_password
     all: Tu cuenta de usuario en este equipo no tiene contraseña, así que CortexKit no puede comprobar que eres tú.
         help: Ponle una contraseña.
@@ -2098,14 +2106,14 @@ unfinished_confirm_outdated
         command: ck setup
 
 unfinished_powershell
-    all: Tus Fonsos no pueden ejecutar comandos en este equipo.
-        help: Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que falta para eso.
+    all: En este equipo, CortexKit no puede aplicar los límites que has fijado para los comandos de tus Fonsos. Los comandos se ejecutan de todos modos.
+        help: Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que es necesario para aplicar esos límites.
         command: ck setup
-    on studio: Tus Fonsos no pueden ejecutar comandos en studio.
-        help: Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que falta para eso.
+    on studio: En studio, CortexKit no puede aplicar los límites que has fijado para los comandos de tus Fonsos. Los comandos se ejecutan de todos modos.
+        help: Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que es necesario para aplicar esos límites.
         command: ck setup
-    on one without a name: Tus Fonsos no pueden ejecutar comandos en ese equipo.
-        help: Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que falta para eso.
+    on one without a name: En ese equipo, CortexKit no puede aplicar los límites que has fijado para los comandos de tus Fonsos. Los comandos se ejecutan de todos modos.
+        help: Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que es necesario para aplicar esos límites.
         command: ck setup
 
 unfinished_ranking_model

@@ -1,0 +1,104 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow for 30 minutes"
+    },
+    {
+      "detail": "Also on its subdomains.",
+      "effect": "grant",
+      "id": "allow_origin_always",
+      "label": "Always allow"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. The page also shows content from your own network. This Fonso would see that, too. Clicks and typing can already save something on some sites.",
+  "scope": {
+    "origins": [
+      "https://example.com"
+    ],
+    "tier": 3
+  },
+  "target": {
+    "kind": "site",
+    "label": "example.com"
+  },
+  "title": "Let this Fonso type on example.com?",
+  "urgency": "high",
+  "words": {
+    "options": {
+      "allow_30m": {
+        "label": {
+          "code": "card_allow_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "allow_origin_always": {
+        "detail": {
+          "code": "card_site_subdomains",
+          "values": {
+            "sites": "one"
+          }
+        },
+        "label": {
+          "code": "card_allow_always",
+          "values": {
+            "where": "unsaid"
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_site_own_browser"
+        },
+        {
+          "code": "card_site_edit"
+        },
+        {
+          "code": "card_site_local_network"
+        },
+        {
+          "code": "card_site_edit_can_save"
+        }
+      ]
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_site_question",
+      "values": {
+        "access": "edit",
+        "sites": {
+          "names": [
+            "example.com"
+          ],
+          "total": 1
+        }
+      }
+    }
+  }
+}

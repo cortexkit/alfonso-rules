@@ -1,3 +1,11 @@
+account_changed = { $computer ->
+        [here] Bu bilgisayar artık yedeklerinin bulunduğu hesapta değil. Bu yüzden yedek almayı bıraktı. Daha önce alınan yedekler o hesapta kalır.
+        [unnamed] O bilgisayar artık yedeklerinin bulunduğu hesapta değil. Bu yüzden yedek almayı bıraktı. Daha önce alınan yedekler o hesapta kalır.
+       *[other] { $computer } bilgisayarı artık yedeklerinin bulunduğu hesapta değil. Bu yüzden yedek almayı bıraktı. Daha önce alınan yedekler o hesapta kalır.
+    }
+    .short = Yedekleme durdu: hesaptan ayrıldı
+    .help = Bilgisayarın şu anda bulunduğu hesapta yedeklemeyi açın. Hiçbir hesapta değilse önce bir hesaba ekleyin.
+
 account_gone = { $computer ->
         [here] Yedekleme hesabı ve buluttaki kopyaları silindi. Bu bilgisayar artık yedek almıyor.
         [unnamed] Yedekleme hesabı ve buluttaki kopyaları silindi. O bilgisayar artık yedek almıyor.
@@ -5,6 +13,14 @@ account_gone = { $computer ->
     }
     .short = Yedekleme hesabı ve buluttaki kopyalar silindi
     .help = Asıl dosyalarınızı silmeyin. Yeni değişiklikleri korumak için yedeklemeyi yeniden kurun.
+
+account_not_confirmed = { $computer ->
+        [here] Bu bilgisayar yedeklerinin bulunduğu hesaba geri döndü, ama henüz yedek almasına izin yok.
+        [unnamed] O bilgisayar yedeklerinin bulunduğu hesaba geri döndü, ama henüz yedek almasına izin yok.
+       *[other] { $computer } bilgisayarı yedeklerinin bulunduğu hesaba geri döndü, ama henüz yedek almasına izin yok.
+    }
+    .short = Yedeklemeye henüz izin yok
+    .help = Bilgisayar onay bekliyorsa aynı hesaptaki başka bir bilgisayardan veya bir telefondan onaylayın.
 
 account_removal_unclear = Bu yedekteki birden fazla bilgisayar, hesabınızdan kaldırılan bir bilgisayarla eşleşiyor.
     .help = Bilgisayarlarınıza bakın ve doğru olanı yedekten kaldırın.
@@ -438,6 +454,10 @@ restored_database_damaged = { $module ->
     }
     .short = Hasarlı veri tabanı geri yüklenmedi
     .help = Asıl veriyi silmeyin ve başka bir geri yükleme noktası deneyin.
+
+store_damaged = “Yedekleme ve Geri Yükleme” veritabanı hasarlı. Bu yüzden yeni yedekler alınmıyor veya başarısız olabilir. Bulutta bulunan yedekler güvende.
+    .short = Yedekleme veritabanı hasarlı
+    .help = Onarılabilir.
 
 target_in_use = Başka bir program geri yükleme hedefini kullanıyor.
     .help = Programı kapatın veya başka bir klasör seçin.

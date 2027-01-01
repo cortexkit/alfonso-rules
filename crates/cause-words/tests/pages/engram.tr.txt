@@ -1,3 +1,14 @@
+account_changed
+    here: Bu bilgisayar artık yedeklerinin bulunduğu hesapta değil. Bu yüzden yedek almayı bıraktı. Daha önce alınan yedekler o hesapta kalır.
+        short: Yedekleme durdu: hesaptan ayrıldı
+        help: Bilgisayarın şu anda bulunduğu hesapta yedeklemeyi açın. Hiçbir hesapta değilse önce bir hesaba ekleyin.
+    on studio: studio bilgisayarı artık yedeklerinin bulunduğu hesapta değil. Bu yüzden yedek almayı bıraktı. Daha önce alınan yedekler o hesapta kalır.
+        short: Yedekleme durdu: hesaptan ayrıldı
+        help: Bilgisayarın şu anda bulunduğu hesapta yedeklemeyi açın. Hiçbir hesapta değilse önce bir hesaba ekleyin.
+    on one without a name: O bilgisayar artık yedeklerinin bulunduğu hesapta değil. Bu yüzden yedek almayı bıraktı. Daha önce alınan yedekler o hesapta kalır.
+        short: Yedekleme durdu: hesaptan ayrıldı
+        help: Bilgisayarın şu anda bulunduğu hesapta yedeklemeyi açın. Hiçbir hesapta değilse önce bir hesaba ekleyin.
+
 account_gone
     here: Yedekleme hesabı ve buluttaki kopyaları silindi. Bu bilgisayar artık yedek almıyor.
         short: Yedekleme hesabı ve buluttaki kopyalar silindi
@@ -8,6 +19,17 @@ account_gone
     on one without a name: Yedekleme hesabı ve buluttaki kopyaları silindi. O bilgisayar artık yedek almıyor.
         short: Yedekleme hesabı ve buluttaki kopyalar silindi
         help: Asıl dosyalarınızı silmeyin. Yeni değişiklikleri korumak için yedeklemeyi yeniden kurun.
+
+account_not_confirmed
+    here: Bu bilgisayar yedeklerinin bulunduğu hesaba geri döndü, ama henüz yedek almasına izin yok.
+        short: Yedeklemeye henüz izin yok
+        help: Bilgisayar onay bekliyorsa aynı hesaptaki başka bir bilgisayardan veya bir telefondan onaylayın.
+    on studio: studio bilgisayarı yedeklerinin bulunduğu hesaba geri döndü, ama henüz yedek almasına izin yok.
+        short: Yedeklemeye henüz izin yok
+        help: Bilgisayar onay bekliyorsa aynı hesaptaki başka bir bilgisayardan veya bir telefondan onaylayın.
+    on one without a name: O bilgisayar yedeklerinin bulunduğu hesaba geri döndü, ama henüz yedek almasına izin yok.
+        short: Yedeklemeye henüz izin yok
+        help: Bilgisayar onay bekliyorsa aynı hesaptaki başka bir bilgisayardan veya bir telefondan onaylayın.
 
 account_removal_unclear
     here: Bu yedekteki birden fazla bilgisayar, hesabınızdan kaldırılan bir bilgisayarla eşleşiyor.
@@ -602,6 +624,11 @@ restored_database_damaged
     here, without module: Bir veri tabanı geri yüklenmedi. Yedeklenirken zaten hasarlıydı.
         short: Hasarlı veri tabanı geri yüklenmedi
         help: Asıl veriyi silmeyin ve başka bir geri yükleme noktası deneyin.
+
+store_damaged
+    here: “Yedekleme ve Geri Yükleme” veritabanı hasarlı. Bu yüzden yeni yedekler alınmıyor veya başarısız olabilir. Bulutta bulunan yedekler güvende.
+        short: Yedekleme veritabanı hasarlı
+        help: Onarılabilir.
 
 target_in_use
     here: Başka bir program geri yükleme hedefini kullanıyor.

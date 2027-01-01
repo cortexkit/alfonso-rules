@@ -1,0 +1,74 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Safari",
+      "value": "can't be copied from Safari"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "hand_off",
+      "label": "I'll sign in myself"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "This Fonso can then use this site as you. It can't read the cookies themselves.",
+  "scope": {
+    "origin": "https://shop.example"
+  },
+  "target": {
+    "kind": "site",
+    "label": "shop.example"
+  },
+  "title": "Copy your shop.example login into the Fonso browser?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "safari"
+          }
+        }
+      }
+    ],
+    "options": {
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      },
+      "hand_off": {
+        "label": {
+          "code": "i_sign_in_myself"
+        }
+      }
+    },
+    "prompt": {
+      "code": "card_login_copy_access"
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_login_copy_question",
+      "values": {
+        "site": "shop.example"
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Account",
+      "value": "work"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "You sign in yourself, in a new browser window. Some sites then sign you out in your other browsers.",
+  "scope": {
+    "account": "work",
+    "credential_domain": "shop.example"
+  },
+  "target": {
+    "kind": "site",
+    "label": "shop.example"
+  },
+  "title": "Save your shop.example login in the Credential Vault?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "account"
+        },
+        "value": "as_written"
+      }
+    ],
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_login_new_window"
+        },
+        {
+          "code": "card_login_may_sign_out"
+        }
+      ]
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_login_capture_question",
+      "values": {
+        "site": "shop.example"
+      }
+    }
+  }
+}

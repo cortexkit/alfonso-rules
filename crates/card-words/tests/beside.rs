@@ -618,6 +618,10 @@ fn every_question_about_mail_and_new_projects_is_read_in_every_language() {
             .map(|(name, value)| ((*name).to_owned(), json!(value)))
             .collect();
         let words = json!({"module": "entorhinal", "code": code, "values": values});
+        // A phone may begin its check by itself only if the question is surely this one, also for somebody who reads it in English.
+        let phone = on_computer("", Some("c1"), Language::English);
+        let same = read_from(filed, &words, "entorhinal", &phone, Language::English);
+        assert!(same.is_some(), "{code} can't be compared in English");
         // In English the question stands as it was filed, so there's nothing to read.
         for language in Language::ALL
             .into_iter()
@@ -631,6 +635,38 @@ fn every_question_about_mail_and_new_projects_is_read_in_every_language() {
             let other = filed.replace("Mira", "Cedar").replace("Garden", "Meadow");
             let other = read_from(&other, &words, "entorhinal", &Where::Here, language);
             assert!(other.is_none(), "{code} was read beside another question");
+        }
+    }
+}
+
+/// The questions as the computer really files them, also with names that it had to cut.
+#[test]
+fn every_recorded_question_from_a_phone_is_read_in_every_language() {
+    let all: Vec<Value> = serde_json::from_str(include_str!(
+        "../fixtures/phone-questions-v1/questions.json"
+    ))
+    .unwrap();
+    assert_eq!(all.len(), 20);
+    for one in &all {
+        let filed = one["summary"].as_str().unwrap();
+        let phone = on_computer("", Some("c1"), Language::English);
+        assert!(
+            read_from(
+                filed,
+                &one["words"],
+                "entorhinal",
+                &phone,
+                Language::English
+            )
+            .is_some(),
+            "{filed} can't be compared in English"
+        );
+        for language in Language::ALL
+            .into_iter()
+            .filter(|its| *its != Language::English)
+        {
+            let read = read_from(filed, &one["words"], "entorhinal", &Where::Here, language);
+            assert!(read.is_some(), "{filed} in {language:?}");
         }
     }
 }

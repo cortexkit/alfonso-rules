@@ -1191,6 +1191,13 @@ unfinished_app_protection = The app can’t connect, and your Fonsos’ commands
 unfinished_command_limits = Your Fonsos’ commands can use your SSH keys and change { -cortexkit }’s own files, even where they’re limited to certain things.
     .help = Run the setup again. It installs the protection that’s missing.
     .command = ck setup
+# A computer that was added with a code stays unused until somebody presses the button “Continue” on it. This stands on that computer itself and, with its name, on another one.
+unfinished_computer_added = { $computer ->
+        [here] This computer is in your account now, but it isn’t used yet.
+        [unnamed] That computer is in your account now, but it isn’t used yet.
+       *[other] { $computer } is in your account now, but it isn’t used yet.
+    }
+    .help = Press “Continue” on the computer itself. Then it works together with your other computers.
 unfinished_confirm_needs_password = { $computer ->
         [here] Your account on this computer has no password, so { -cortexkit } can’t check that it’s you.
         [unnamed] Your account on that computer has no password, so { -cortexkit } can’t check that it’s you.
@@ -1218,9 +1225,9 @@ unfinished_confirm_outdated = { $computer ->
     .help = Run the setup again if you want to answer it from another device, too.
     .command = ck setup
 unfinished_powershell = { $computer ->
-        [here] Your Fonsos can’t run any commands on this computer.
-        [unnamed] Your Fonsos can’t run any commands on that computer.
-       *[other] Your Fonsos can’t run any commands on { $computer }.
+        [here] { -cortexkit } can’t keep your Fonsos’ commands within their limits on this computer.
+        [unnamed] { -cortexkit } can’t keep your Fonsos’ commands within their limits on that computer.
+       *[other] { -cortexkit } can’t keep your Fonsos’ commands within their limits on { $computer }.
     }
     .help = Run the setup again. It installs PowerShell 7, which is missing for this.
     .command = ck setup

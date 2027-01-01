@@ -1,0 +1,96 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.example.Editor"
+    },
+    {
+      "label": "Accessibility",
+      "value": "This also switches on your desktop's accessibility support. Without it, Fonsos can't see your apps."
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow for 30 minutes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "It can read this app and act in it.",
+  "scope": {
+    "app": "com.example.Editor"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Editor"
+  },
+  "title": "Let this Fonso use Editor?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "accessibility"
+        },
+        "value": {
+          "code": "switches_accessibility_on"
+        }
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "label": {
+          "code": "card_allow_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "card_app_access"
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_app_question",
+      "values": {
+        "app": "Editor"
+      }
+    }
+  }
+}

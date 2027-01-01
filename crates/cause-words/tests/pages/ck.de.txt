@@ -2059,6 +2059,14 @@ unfinished_command_limits
         help: Führ die Einrichtung noch einmal aus. Sie installiert den Schutz, der fehlt.
         command: ck setup
 
+unfinished_computer_added
+    all: Dieser Computer ist jetzt in deinem Konto, wird aber noch nicht verwendet.
+        help: Drück auf dem Computer selbst „Weiter“. Danach arbeitet er mit deinen anderen Computern zusammen.
+    on studio: studio ist jetzt in deinem Konto, wird aber noch nicht verwendet.
+        help: Drück auf dem Computer selbst „Weiter“. Danach arbeitet er mit deinen anderen Computern zusammen.
+    on one without a name: Der Computer ist jetzt in deinem Konto, wird aber noch nicht verwendet.
+        help: Drück auf dem Computer selbst „Weiter“. Danach arbeitet er mit deinen anderen Computern zusammen.
+
 unfinished_confirm_needs_password
     all: Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann CortexKit nicht prüfen, ob du es bist.
         help: Leg für das Benutzerkonto ein Passwort fest.
@@ -2098,14 +2106,14 @@ unfinished_confirm_outdated
         command: ck setup
 
 unfinished_powershell
-    all: Deine Fonsos können auf diesem Computer keine Befehle ausführen.
-        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, das dafür fehlt.
+    all: Auf diesem Computer kann CortexKit die Grenzen nicht durchsetzen, die du für die Befehle deiner Fonsos festgelegt hast. Die Befehle werden trotzdem ausgeführt.
+        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, damit CortexKit diese Grenzen durchsetzen kann.
         command: ck setup
-    on studio: Deine Fonsos können auf studio keine Befehle ausführen.
-        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, das dafür fehlt.
+    on studio: Auf studio kann CortexKit die Grenzen nicht durchsetzen, die du für die Befehle deiner Fonsos festgelegt hast. Die Befehle werden trotzdem ausgeführt.
+        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, damit CortexKit diese Grenzen durchsetzen kann.
         command: ck setup
-    on one without a name: Deine Fonsos können auf dem Computer keine Befehle ausführen.
-        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, das dafür fehlt.
+    on one without a name: Auf dem Computer kann CortexKit die Grenzen nicht durchsetzen, die du für die Befehle deiner Fonsos festgelegt hast. Die Befehle werden trotzdem ausgeführt.
+        help: Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, damit CortexKit diese Grenzen durchsetzen kann.
         command: ck setup
 
 unfinished_ranking_model

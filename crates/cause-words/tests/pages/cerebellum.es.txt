@@ -1014,10 +1014,10 @@ ask_to_clear_the_record (sentence)
     all: ¿Olvidar el último navegador del Fonso para que se pueda abrir uno nuevo?
 
 ask_to_copy_login (sentence)
-    all: ¿Copiar tu acceso de model.json en el navegador del Fonso?
+    all: ¿Copiar tu sesión en model.json al navegador del Fonso?
 
 ask_to_save_login (sentence)
-    all: ¿Guardar tu acceso de model.json en «Bóveda de credenciales»?
+    all: ¿Guardar en «Bóveda de credenciales» tu sesión en model.json?
 
 ask_to_send_this_email (sentence)
     all: ¿Enviar este correo con Apple Mail?
@@ -1069,12 +1069,12 @@ browser_profiles_moved (title)
     all: Se han movido los perfiles del navegador
 
 browser_state (value)
-    all: acceso disponible
+    all: sesión disponible
     state other_keychain: no se puede copiar (otro llavero)
-    state temporary: solo hay guardado un acceso temporal
+    state temporary: solo hay guardada una sesión temporal
     state nothing_saved: nada guardado
     state protected_by_system: El sistema operativo protege los datos de este navegador
-    state unreadable: no se pueden leer los accesos guardados
+    state unreadable: no se pueden leer las sesiones guardadas
     state safari: no se puede copiar de Safari
     state not_copyable: no se puede copiar
 
@@ -1086,6 +1086,213 @@ can_read (sentence)
 
 can_read_and_act (sentence)
     all: Puede leer, pulsar botones, rellenar campos y escribir.
+
+card_allow_always (button)
+    all: Permitir siempre
+    where this_computer: Permitir siempre (solo en este equipo)
+
+card_allow_for_minutes (button)
+    all: Permitir durante 1:30
+
+card_allow_once (button)
+    all: Permitir una vez
+
+card_allow_public_always (button)
+    all: Permitir siempre en todos los sitios web públicos
+    where this_computer: Permitir siempre en todos los sitios web públicos (solo en este equipo)
+
+card_allow_public_for_minutes (button)
+    all: Permitir en todos los sitios web públicos durante 1:30
+
+card_allow_until_closed (button)
+    all: Permitir hasta que se cierre la aplicación
+
+card_app_access (sentence)
+    all: El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+card_app_access_named (sentence)
+    all: f1 puede leer el contenido de esta aplicación y actuar en ella.
+    fonso without a name: f2 puede leer el contenido de esta aplicación y actuar en ella.
+    without fonso: Este Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+card_app_files_can_change (sentence)
+    all: Otros programas pueden modificar los archivos de esta aplicación. Por eso, tu permiso termina cuando la aplicación se cierra.
+
+card_app_question (title)
+    all: ¿Permitir que f1 use la aplicación model.json?
+    without app: ¿Permitir que f1 use una aplicación sin nombre legible?
+    fonso without a name: ¿Permitir que f2 use la aplicación model.json?
+    without fonso: ¿Permitir que este Fonso use la aplicación model.json?
+
+card_app_signature_changed (sentence)
+    all: La firma digital de esta aplicación ha cambiado desde que la autorizaste. Puede que ya no sea la misma aplicación.
+
+card_browser_forget_question (title)
+    all: ¿Dar por cerrado el último navegador del Fonso para poder abrir uno nuevo?
+
+card_browser_forget_recheck (sentence)
+    all: Tras un reinicio, CortexKit no pudo confirmar que el último navegador se hubiera cerrado. Lo comprobará una vez más antes de darlo por cerrado.
+
+card_browser_profiles_kept (sentence)
+    all: Se conservan 2 perfiles del navegador.
+    count 0: Se conservan 0 perfiles del navegador.
+    count 1: Se conserva 1 perfil del navegador.
+    count 5: Se conservan 5 perfiles del navegador.
+    count 1000000: Se conservan 1000000 de perfiles del navegador.
+
+card_browser_profiles_question (title)
+    all: ¿Usar los perfiles del navegador de los Fonsos en su nueva ubicación?
+
+card_browser_started (label)
+    all: Inicio
+
+card_computer_always (button)
+    all: Permitir usar siempre todo el equipo, excepto los terminales
+
+card_computer_always_detail (sentence)
+    all: Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+
+card_computer_for_minutes (button)
+    all: Permitir usar todo el equipo durante 1:30
+
+card_computer_for_minutes_detail (sentence)
+    all: Incluye todas las aplicaciones, tu ratón y tu teclado.
+
+card_login_capture_question (title)
+    all: ¿Guardar en «Bóveda de credenciales» tu sesión en model.json?
+
+card_login_copy_access (sentence)
+    all: f1 podrá usar este sitio web como si fueras tú. No podrá leer las cookies en sí.
+    fonso without a name: f2 podrá usar este sitio web como si fueras tú. No podrá leer las cookies en sí.
+    without fonso: Este Fonso podrá usar este sitio web como si fueras tú. No podrá leer las cookies en sí.
+
+card_login_copy_question (title)
+    all: ¿Copiar tu sesión en model.json al navegador del Fonso?
+
+card_login_may_sign_out (sentence)
+    all: Después, algunos sitios web cierran tu sesión en tus otros navegadores.
+
+card_login_new_window (sentence)
+    all: Eres tú quien inicia sesión, en una ventana nueva del navegador.
+
+card_login_windows_backup (sentence)
+    all: En Windows, la carpeta temporal del inicio de sesión solo existe unos minutos. La copia de seguridad de Windows la excluye, pero en ese tiempo otros programas de copia de seguridad pueden copiarla junto con tu sesión.
+
+card_mouse_app_front (sentence)
+    all: model.json puede pasar al primer plano.
+    without app: Esta aplicación puede pasar al primer plano.
+
+card_mouse_app_question (title)
+    all: ¿Permitir que f1 use tu ratón en model.json durante 1:30?
+    without app: ¿Permitir que f1 use tu ratón en una aplicación sin nombre legible durante 1:30?
+    fonso without a name: ¿Permitir que f2 use tu ratón en model.json durante 1:30?
+    without fonso: ¿Permitir que este Fonso use tu ratón en model.json durante 1:30?
+
+card_mouse_keyboard_access (sentence)
+    all: El Fonso puede traer cualquier aplicación al primer plano, escribir y mover tu puntero.
+
+card_mouse_keyboard_question (title)
+    all: ¿Permitir que f1 use tu ratón y tu teclado?
+    fonso without a name: ¿Permitir que f2 use tu ratón y tu teclado?
+    without fonso: ¿Permitir que este Fonso use tu ratón y tu teclado?
+
+card_mouse_stop (sentence)
+    all: Para detener al Fonso, mueve el ratón o pulsa una tecla.
+
+card_shared_runtime (sentence)
+    all: En model.json pueden ejecutarse distintas aplicaciones. Tu permiso vale para todas ellas.
+    without app: En esta aplicación pueden ejecutarse distintas aplicaciones. Tu permiso vale para todas ellas.
+
+card_site_browse (sentence)
+    all: Si lo permites, podrá leer páginas y usar enlaces y botones corrientes.
+
+card_site_browse_already (sentence)
+    all: Hasta ahora, solo puede navegar ahí.
+
+card_site_browse_can_save (sentence)
+    all: En algunos sitios web, un solo clic ya puede guardar algo.
+
+card_site_chrome (sentence)
+    all: El Fonso usa para ello tu Chrome, con tus sesiones iniciadas.
+
+card_site_edit (sentence)
+    all: Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce.
+
+card_site_edit_can_save (sentence)
+    all: En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+card_site_edit_if_allowed (sentence)
+    all: Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce.
+
+card_site_full (sentence)
+    all: Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+
+card_site_local_network (sentence)
+    all: La página también muestra contenido de tu propia red. f1 también lo vería.
+    fonso without a name: La página también muestra contenido de tu propia red. f2 también lo vería.
+    without fonso: La página también muestra contenido de tu propia red. Este Fonso también lo vería.
+
+card_site_own_browser (sentence)
+    all: El Fonso usa para ello su propio navegador.
+
+card_site_public_type_not_send (sentence)
+    all: Ahí el Fonso puede escribir, pero no enviar nada.
+
+card_site_question (title)
+    all: ¿Permitir que f1 navegue en a.txt, b.txt y c.txt?
+    access edit: ¿Permitir que f1 escriba en a.txt, b.txt y c.txt?
+    access full: ¿Permitir que f1 lo haga todo en a.txt, b.txt y c.txt?
+    fonso without a name: ¿Permitir que f2 navegue en a.txt, b.txt y c.txt?
+    without fonso: ¿Permitir que este Fonso navegue en a.txt, b.txt y c.txt?
+    sites 1 of 1: ¿Permitir que f1 navegue en a.txt?
+    sites 2 of 2: ¿Permitir que f1 navegue en a.txt y b.txt?
+    sites 2 of 3: ¿Permitir que f1 navegue en a.txt, b.txt y 1 más?
+    sites 2 of 7: ¿Permitir que f1 navegue en a.txt, b.txt y 5 más?
+    sites 2 of 1000002: ¿Permitir que f1 navegue en a.txt, b.txt y 1000000 más?
+
+card_site_question_count (title)
+    all: ¿Permitir que f1 navegue en estos 2 sitios web?
+    access edit: ¿Permitir que f1 escriba en estos 2 sitios web?
+    access full: ¿Permitir que f1 lo haga todo en estos 2 sitios web?
+    count 0: ¿Permitir que f1 navegue en estos 0 sitios web?
+    count 1: ¿Permitir que f1 navegue en estos 1 sitios web?
+    count 5: ¿Permitir que f1 navegue en estos 5 sitios web?
+    count 1000000: ¿Permitir que f1 navegue en estos 1000000 de sitios web?
+    fonso without a name: ¿Permitir que f2 navegue en estos 2 sitios web?
+    without fonso: ¿Permitir que este Fonso navegue en estos 2 sitios web?
+
+card_site_question_this (title)
+    all: ¿Permitir que f1 navegue en este sitio web?
+    access edit: ¿Permitir que f1 escriba en este sitio web?
+    access full: ¿Permitir que f1 lo haga todo en este sitio web?
+    fonso without a name: ¿Permitir que f2 navegue en este sitio web?
+    without fonso: ¿Permitir que este Fonso navegue en este sitio web?
+
+card_site_subdomains (sentence)
+    all: También en todos los subdominios de este sitio web.
+    sites several: También en todos los subdominios de estos sitios web.
+
+card_site_subdomains_of_domains (sentence)
+    all: También en a.txt, b.txt y c.txt, con todos sus subdominios.
+    domains 1 of 1: También en a.txt, con todos sus subdominios.
+    domains 2 of 2: También en a.txt y b.txt, con todos sus subdominios.
+    domains 2 of 3: También en a.txt, b.txt y 1 más, con todos sus subdominios.
+    domains 2 of 7: También en a.txt, b.txt y 5 más, con todos sus subdominios.
+    domains 2 of 1000002: También en a.txt, b.txt y 1000000 más, con todos sus subdominios.
+
+card_site_subdomains_some (sentence)
+    all: También en todos los subdominios de a.txt, b.txt y c.txt.
+    sites 1 of 1: También en todos los subdominios de a.txt.
+    sites 2 of 2: También en todos los subdominios de a.txt y b.txt.
+    sites 2 of 3: También en todos los subdominios de a.txt, b.txt y 1 más.
+    sites 2 of 7: También en todos los subdominios de a.txt, b.txt y 5 más.
+    sites 2 of 1000002: También en todos los subdominios de a.txt, b.txt y 1000000 más.
+
+card_sites (label)
+    all: Sitios web
+
+card_terminal_access (sentence)
+    all: En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
 
 change (label)
     all: Cambio
@@ -1162,10 +1369,10 @@ contact_leaves_every_group (sentence)
     all: El contacto se elimina de su cuenta y de todas las listas de contactos a las que pertenece, no solo de la cuenta o lista indicada en esta tarjeta.
 
 copy_a_login (title)
-    all: Copiar un acceso
+    all: Copiar una sesión
 
 copy_login_from (button)
-    all: Copiar mi acceso desde model.json
+    all: Copiar mi sesión desde model.json
 
 covers (label)
     all: Se aplica a
@@ -1427,7 +1634,7 @@ reply_to_this_email (title)
     all: ¿Responder a este correo?
 
 save_a_login (title)
-    all: Guardar un acceso
+    all: Guardar una sesión
 
 see_photoshop_documents (label)
     all: Ver los nombres de los documentos abiertos en Photoshop

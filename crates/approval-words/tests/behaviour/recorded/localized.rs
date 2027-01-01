@@ -491,6 +491,46 @@ fn the_cards_for_one_change_say_everything_around_their_text_in_each_language() 
     }
 }
 
+/// The cards about websites, apps, the mouse and logins with their short texts, whole, as they stand on the page. The sentences below a
+/// title are one running text there, so they have to be read together and beside the buttons.
+#[test]
+fn the_calm_cards_about_websites_and_apps_read_whole_on_the_page_in_each_language() {
+    let folder = manifest().join("../card-words/fixtures/calm-cards-1");
+    let of_the_page = |name: &str| !name.starts_with("ability-") && !name.starts_with("organizer-");
+    for language in Language::ALL {
+        let app = App { language, ..APP };
+        let mut body = String::new();
+        for file in files(&folder) {
+            let name = file.file_stem().unwrap().to_str().unwrap();
+            // Nothing on the cards about abilities and about one change has become shorter. Their pages are elsewhere.
+            if !of_the_page(name) {
+                continue;
+            }
+            let mut filed = read(&file);
+            // For an answer on all computers, Approvals puts a signed permission in place of their filed names. No recording has one for
+            // these cards, and an app refuses the names alone. This page is about the sentences, so the answer stands here without either.
+            for option in filed["options"].as_array_mut().unwrap() {
+                option.as_object_mut().unwrap().remove("grant");
+            }
+            let (card, _) = served(&filed, ["cerebellum", "Browser and Computer Use"]);
+            let replay = Replay::new(&card);
+            let reading = replay.core.reading().unwrap();
+            let shown = page(&reading, &app);
+            // It names more sites than one value can, so it has no words and stays in English as a whole.
+            let has_words = name != "websites-too-many";
+            assert_eq!(
+                shown.card.as_ref().map(|one| one.language),
+                (has_words && language != Language::English).then_some(language),
+                "{name}"
+            );
+            writeln!(body, "=== {name} ===").unwrap();
+            writeln!(body, "{}", snapshot::write(reading.page(), &shown)).unwrap();
+        }
+        body.pop();
+        check_file(&format!("calm-cards-{}.txt", language.tag()), &body);
+    }
+}
+
 #[test]
 fn command_note_uses_the_filers_words_beside_the_approval_services_words() {
     let sample: Value = serde_json::from_str(include_str!("command-note.json")).unwrap();

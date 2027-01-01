@@ -1,0 +1,359 @@
+Three computers side by side
+  Birch: 0.25.79 | 1 demande votre attention
+  Oak server: 0.25.76 | Tout va bien
+  Willow: 0.25.73 | Hors ligne · Depuis : <at 1798737600000>
+    CortexKit: 0.25.79 | (older) 0.25.76 | (older) 0.25.73
+    Agent Coordination: 0.1.21 | (older) 0.1.20 | (older) 0.1.18
+    Agent Foundational Toolkit: 0.88.0 | (older) 0.87.0 | (older) 0.86.0
+    AI Model Routing: 0.1.11 | 0.1.11 | (older) 0.1.10
+    Automations: 0.1.7 | 0.1.7 | 0.1.7
+    Backup and Restore: (!) 0.1.8 | 0.1.8 | 0.1.8
+    Browser and Computer Use: 0.4.0 | – | 0.4.0
+    Connected Devices: 0.1.20 | 0.1.20 | (older) 0.1.18
+    Credential Vault: 0.14.0 | 0.14.0 | (older) 0.13.0
+    Magic Context: 1.0.0 | (older) 1.0.0-alpha.12 | (older) 1.0.0-alpha.9
+    MCP Gateway: Avec Service Connections | Avec Service Connections | Avec Service Connections
+    Model Runner: 0.4.305 | 0.4.305 | (older) 0.4.304
+    Service Connections: 0.1.6 | (older) 0.1.5 | (older) 0.1.5
+
+Seven others
+  Ash: 0.25.80 | Tout va bien
+  Beech: 0.25.80 | (nothing)
+  Cedar: 0.25.80 | 4 demandent votre attention
+  Elm: (nothing) | CortexKit est trop ancien pour afficher ses parties ici.
+  Fir: (nothing) | Les parties ne sont pas partagées avec cet appareil.
+  Gum: (nothing) | Hors ligne
+  Hazel: (nothing) | (nothing)
+    CortexKit: 0.25.80 | 0.25.80 | 0.25.80 | (nothing) | (nothing) | (nothing) | (nothing)
+    Backup and Restore: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    Model Runner: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The a: 1.0.0 | (older) 0.9.0 | (!) 0.9.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The b: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+
+On a phone
+  Willow: (nothing)
+  Oak server: 4 mises à jour
+  Birch: 1 demande votre attention
+  The parts of Willow: CortexKit 0.25.73 | 9 parties moins à jour que sur Birch
+    Hors ligne · Depuis : <at 1798737600000>
+    CortexKit: 0.25.73, dernière version : 0.25.79
+      Birch a la version 0.25.79
+    Agent Coordination: 0.1.18, dernière version : 0.1.21
+      Birch a la version 0.1.21
+    Agent Foundational Toolkit: 0.86.0, dernière version : 0.88.0
+      Birch a la version 0.88.0
+    AI Model Routing: 0.1.10, dernière version : 0.1.11
+      Birch a la version 0.1.11
+    Connected Devices: 0.1.18, dernière version : 0.1.20
+      Birch a la version 0.1.20
+    Credential Vault: 0.13.0, dernière version : 0.14.0
+      Birch a la version 0.14.0
+    Magic Context: 1.0.0-alpha.9, dernière version : 1.0.0
+      Birch a la version 1.0.0
+    Model Runner: 0.4.304, dernière version : 0.4.305
+      Birch a la version 0.4.305
+    Service Connections: 0.1.5, dernière version : 0.1.6
+      Birch a la version 0.1.6
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Browser and Computer Use: 0.4.0
+    MCP Gateway: Avec Service Connections
+  The parts of Oak server: CortexKit 0.25.76 | 5 parties moins à jour que sur Birch
+    Tout va bien
+    CortexKit: 0.25.76, dernière version : 0.25.79
+      Birch a la version 0.25.79
+    Agent Coordination: 0.1.20, dernière version : 0.1.21
+      Birch a la version 0.1.21
+    Agent Foundational Toolkit: 0.87.0, dernière version : 0.88.0
+      Birch a la version 0.88.0
+    Magic Context: 1.0.0-alpha.12, dernière version : 1.0.0
+      Birch a la version 1.0.0
+    Service Connections: 0.1.5, dernière version : 0.1.6
+      Birch a la version 0.1.6
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    MCP Gateway: Avec Service Connections
+    Model Runner: 0.4.305
+  The parts of Birch: CortexKit 0.25.79 | 1 partie demande votre attention
+    1 demande votre attention
+    Backup and Restore: 0.1.8
+      Cette partie est à l’arrêt.
+      (the computer, in English) The backup disk can’t be reached.
+    CortexKit: 0.25.79
+    Agent Coordination: 0.1.21
+    Agent Foundational Toolkit: 0.88.0
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Browser and Computer Use: 0.4.0
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    Magic Context: 1.0.0
+    MCP Gateway: Avec Service Connections
+    Model Runner: 0.4.305
+    Service Connections: 0.1.6
+
+The seven others on a phone
+  Ash: (nothing)
+  Beech: (nothing)
+  Cedar: 4 demandent votre attention
+  Elm: (nothing)
+  Fir: (nothing)
+  Gum: (nothing)
+  Hazel: (nothing)
+  The parts of Ash: CortexKit 0.25.80 | (nothing)
+    Tout va bien
+    CortexKit: 0.25.80
+    The a: 1.0.0
+  The parts of Beech: CortexKit 0.25.80 | 1 partie moins à jour que sur Ash
+    (nothing)
+    The a: 0.9.0, dernière version : 1.0.0
+      Ash a la version 1.0.0
+    CortexKit: 0.25.80
+  The parts of Cedar: CortexKit 0.25.80 | 4 parties demandent votre attention
+    4 demandent votre attention
+    Backup and Restore: 1.0.0
+      Il n’y a pas assez de place sur Cedar pour faire la sauvegarde.
+    Model Runner: 1.0.0
+      Le disque est plein, donc « Model Runner » ne peut rien enregistrer.
+    The a: 0.9.0, dernière version : 1.0.0
+      Ash a la version 1.0.0
+      Cette partie est à l’arrêt.
+      (the computer, in English) No health report
+    The b: 1.0.0
+      (the computer, in English) Replies are slow right now.
+    CortexKit: 0.25.80
+  The parts of Elm: CortexKit (nothing) | (nothing)
+    CortexKit est trop ancien pour afficher ses parties ici.
+  The parts of Fir: CortexKit (nothing) | (nothing)
+    Les parties ne sont pas partagées avec cet appareil.
+  The parts of Gum: CortexKit (nothing) | (nothing)
+    Hors ligne
+  The parts of Hazel: CortexKit (nothing) | (nothing)
+    (nothing)
+
+Updates on a computer
+  The row: Pour Birch, Oak server et Willow
+  Willow: Hors ligne. 9 mises à jour en attente avant la déconnexion
+  Oak server: 4 mises à jour
+  Birch: 2 mises à jour
+    CortexKit: 0.25.73 → 0.25.80
+      Oak server a la version 0.25.76 ; Willow, la 0.25.73.
+    Alfonso: 0.5.99 → 0.5.101
+      Willow a la version 0.5.99.
+    Agent Coordination: 0.1.18 → 0.1.22
+      Oak server a la version 0.1.20 ; Willow, la 0.1.18.
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Oak server a la version 0.87.0 ; Willow, la 0.86.0.
+    AI Model Routing: 0.1.10 → 0.1.11
+      Oak server a la version 0.1.11 ; Willow, la 0.1.10.
+    Connected Devices: 0.1.18 → 0.1.20
+      Oak server a la version 0.1.20 ; Willow, la 0.1.18.
+    Credential Vault: 0.13.0 → 0.14.0
+      Oak server a la version 0.14.0 ; Willow, la 0.13.0.
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Oak server a la version 1.0.0-alpha.12 ; Willow, la 1.0.0-alpha.9.
+    Model Runner: 0.4.304 → 0.4.305
+      Oak server a la version 0.4.305 ; Willow, la 0.4.304.
+
+Updates on a phone
+  The row: Pour Birch, Oak server et Willow
+  Willow: Hors ligne. 9 mises à jour en attente avant la déconnexion
+  Oak server: 4 mises à jour
+  Birch: 2 mises à jour
+    CortexKit: 0.25.73 → 0.25.80
+      Birch a la version 0.25.79 ; Oak server, la 0.25.76 ; Willow, la 0.25.73.
+    Alfonso: 0.5.99 → 0.5.101
+      Birch a la version 0.5.101 ; Willow, la 0.5.99.
+    Agent Coordination: 0.1.18 → 0.1.22
+      Birch a la version 0.1.21 ; Oak server, la 0.1.20 ; Willow, la 0.1.18.
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Birch a la version 0.88.0 ; Oak server, la 0.87.0 ; Willow, la 0.86.0.
+    AI Model Routing: 0.1.10 → 0.1.11
+      Birch a la version 0.1.11 ; Oak server, la 0.1.11 ; Willow, la 0.1.10.
+    Connected Devices: 0.1.18 → 0.1.20
+      Birch a la version 0.1.20 ; Oak server, la 0.1.20 ; Willow, la 0.1.18.
+    Credential Vault: 0.13.0 → 0.14.0
+      Birch a la version 0.14.0 ; Oak server, la 0.14.0 ; Willow, la 0.13.0.
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Birch a la version 1.0.0 ; Oak server, la 1.0.0-alpha.12 ; Willow, la 1.0.0-alpha.9.
+    Model Runner: 0.4.304 → 0.4.305
+      Birch a la version 0.4.305 ; Oak server, la 0.4.305 ; Willow, la 0.4.304.
+
+What's new in one part, opened
+  core
+    2.0.0, published at 1798632900000
+      | ### What's new
+      |
+      | - Read **release notes** for each version before you update.
+      | - Run `ck upgrade --check --changes` for the terminal view. See the [update guide](https://cortexkit.io/docs/using-ck/update).
+    1.5.0, published at 1797239400000 (cut)
+      | ### Changed
+      |
+      | - Keep the service available while the new process starts.
+      |
+      | ### Fixed
+      |
+      | - Reopen local connections after a restart.
+  claustrum
+    2.0.0, published at 1798552800000
+      | ### Fixed
+      |
+      | - Restore **saved browser sessions** when a profile reopens.
+    Notes des versions antérieures indisponibles.
+  mcp-stdio-adapter
+    Sort en même temps que CortexKit.
+  plexus
+
+The window that updates several computers
+  Mises à jour
+  Vos ordinateurs
+  Nouveautés
+  À vérifier
+  Moins à jour que sur un autre ordinateur
+  Autres parties
+  Pour Birch
+  Pour Birch et Oak server
+  Pour Birch, Oak server et Willow
+  Pour 4 ordinateurs
+  Pour 2 ordinateurs
+  sur Oak server
+  sur un ordinateur sans nom
+  Mettre à jour tous les ordinateurs…
+  Mettre à jour tous les ordinateurs ?
+  Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes.
+  Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes. Les ordinateurs sont mis à jour l’un après l’autre.
+  Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes. La mise à jour sur Birch passe en dernier, car elle fait redémarrer Alfonso.
+  Sur chaque ordinateur, les Fonsos s’arrêtent environ une minute, puis reprennent d’eux-mêmes. La mise à jour de cet ordinateur passe en dernier, car elle fait redémarrer Alfonso.
+    [x] Oak server: 4 mises à jour
+    [ ] Willow: Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
+    [x] Birch: 2 mises à jour
+  Mettre à jour 2 ordinateurs
+  Mettre à jour Oak server
+  Mettre à jour l’ordinateur
+  Mise à jour de vos ordinateurs
+  Vous pouvez fermer cette fenêtre. Les mises à jour continuent.
+  Vous pouvez fermer Alfonso. Rouvrez l’app pour mettre à jour l’ordinateur suivant.
+
+How far they are
+  Oak server: Attend Oak server
+  Oak server: Attend un autre ordinateur
+  Oak server: Démarrage…
+  Oak server: Téléchargement, 62 %
+  Oak server: Redémarrage…
+  Oak server: Oak server est toujours hors ligne. Depuis : <at 1798737600000>.
+  Oak server: Oak server n’est pas encore revenu en ligne.
+  Oak server: Mise à jour terminée
+  Oak server: Mise à jour terminée, mais Model Runner est à l’arrêt sur cet ordinateur.
+  Oak server: Mise à jour terminée, mais Model Runner et Automations sont à l’arrêt sur cet ordinateur.
+  Oak server: Mise à jour terminée, mais Model Runner et Automations demandent votre attention.
+  Oak server: Mise à jour terminée, mais Model Runner demande votre attention.
+  Oak server: La mise à jour a échoué. Rien n’a changé sur cet ordinateur.
+  Oak server: Mise à jour inachevée. Vérifiez sur l’ordinateur concerné.
+  Oak server: Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
+  Oak server: Une autre mise à jour est en cours sur cet ordinateur.
+  Oak server: Mise à jour non lancée.
+  (no name): L’ordinateur est toujours hors ligne. Depuis : <at 1798737600000>.
+  Oak server n’est pas encore revenu en ligne. Mettre à jour Birch malgré tout ? [Mettre à jour Birch]
+  L’ordinateur n’est pas encore revenu en ligne. Mettre à jour l’ordinateur suivant malgré tout ? [Mettre à jour l’ordinateur]
+  La mise à jour est terminée sur Oak server, mais Model Runner y est à l’arrêt. Mettre à jour Birch malgré tout ? [Mettre à jour Birch]
+  La mise à jour de l’ordinateur est terminée, mais Model Runner y est à l’arrêt. Mettre à jour l’ordinateur suivant malgré tout ? [Mettre à jour l’ordinateur]
+  La mise à jour est terminée sur Oak server, mais Model Runner et Automations y sont à l’arrêt. Mettre à jour Birch malgré tout ? [Mettre à jour Birch]
+  La mise à jour de l’ordinateur est terminée, mais Model Runner et Automations y sont à l’arrêt. Mettre à jour l’ordinateur suivant malgré tout ? [Mettre à jour l’ordinateur]
+  La mise à jour est terminée sur Oak server, mais Model Runner et Automations y demandent votre attention. Mettre à jour Birch malgré tout ? [Mettre à jour Birch]
+  La mise à jour de l’ordinateur est terminée, mais Model Runner et Automations y demandent votre attention. Mettre à jour l’ordinateur suivant malgré tout ? [Mettre à jour l’ordinateur]
+  La mise à jour est terminée sur Oak server, mais Model Runner y demande votre attention. Mettre à jour Birch malgré tout ? [Mettre à jour Birch]
+  La mise à jour de l’ordinateur est terminée, mais Model Runner y demande votre attention. Mettre à jour l’ordinateur suivant malgré tout ? [Mettre à jour l’ordinateur]
+  La mise à jour ne s’est pas terminée sur Oak server. Mettre à jour Birch malgré tout ? [Mettre à jour Birch]
+  La mise à jour de l’ordinateur ne s’est pas terminée. Mettre à jour l’ordinateur suivant malgré tout ? [Mettre à jour l’ordinateur]
+  Votre confirmation a expiré. Confirmez à nouveau pour Birch.
+  Votre confirmation a expiré. Confirmez à nouveau pour Birch et Willow.
+  Votre confirmation a expiré. Confirmez à nouveau pour 4 ordinateurs.
+  Les mises à jour ne sont plus les mêmes. Confirmez à nouveau pour Birch.
+  Les mises à jour ne sont plus les mêmes. Confirmez à nouveau pour Birch et Willow.
+  Les mises à jour ne sont plus les mêmes. Confirmez à nouveau pour 4 ordinateurs.
+  Confirmez à nouveau pour Birch.
+  Confirmez à nouveau pour Birch et Willow.
+  Confirmez à nouveau pour 4 ordinateurs.
+  PlanChanged: Les mises à jour disponibles sur Oak server ont changé. Consultez-les et confirmez à nouveau.
+  PlanChanged: Les mises à jour disponibles sur l’ordinateur ont changé. Consultez-les et confirmez à nouveau.
+  TooLate: Votre confirmation a expiré. Confirmez à nouveau.
+  TooLate: Votre confirmation a expiré. Confirmez à nouveau.
+  NotKept: Oak server n’a plus votre confirmation. Confirmez à nouveau.
+  NotKept: L’ordinateur n’a plus votre confirmation. Confirmez à nouveau.
+  UpdateRunning: Une autre mise à jour est en cours sur cet ordinateur.
+  UpdateRunning: Une autre mise à jour est en cours sur cet ordinateur.
+  DoesntCount: Oak server ne tient pas encore compte de ce que vous confirmez ici.
+  DoesntCount: L’ordinateur ne tient pas encore compte de ce que vous confirmez ici.
+  NotValid: Votre confirmation n’a pas pu être acceptée sur Oak server. La mise à jour n’a donc pas eu lieu.
+  NotValid: Votre confirmation n’a pas pu être acceptée sur l’ordinateur. La mise à jour n’a donc pas eu lieu.
+  NothingToUpdate: À jour
+  NothingToUpdate: À jour
+  Not(NoRoom): Son disque n’a pas assez de place pour la sauvegarde avant la mise à jour.
+  Not(NoRoom): Son disque n’a pas assez de place pour la sauvegarde avant la mise à jour.
+
+Each sentence
+  no name: Ordinateur sans nom
+  Healthy: Tout va bien
+  NeedAttention(1): 1 demande votre attention
+  NeedAttention(2): 2 demandent votre attention
+  NeedAttention(1234): 1234 demandent votre attention
+  Unclear: (nothing)
+  Unread: (nothing)
+  Off { since_ms: Some(1798737600000) }: Hors ligne · Depuis : <at 1798737600000>
+  Off { since_ms: None }: Hors ligne
+  TooOld: CortexKit est trop ancien pour afficher ses parties ici.
+  Refused: Les parties ne sont pas partagées avec cet appareil.
+  Version("1.0.0-alpha.12"): 1.0.0-alpha.12
+  With(["CortexKit"]): Avec CortexKit
+  With(["Message Bus", "Message Bus Server"]): Avec Message Bus et Message Bus Server
+  Missing: –
+  Unknown: Inconnue
+  Nothing: (nothing)
+  NeedAttention(1): 1 demande votre attention
+  Updates(1): 1 mise à jour
+  1 older than on Studio: 1 partie moins à jour que sur Studio
+  1 older than on one without a name: 1 partie moins à jour que sur un autre ordinateur
+  1 older than on several: 1 partie moins à jour que sur vos autres ordinateurs
+  Off { updates: Some(1) }: Hors ligne. 1 mise à jour en attente avant la déconnexion
+  NeedAttention(2): 2 demandent votre attention
+  Updates(2): 2 mises à jour
+  2 older than on Studio: 2 parties moins à jour que sur Studio
+  2 older than on one without a name: 2 parties moins à jour que sur un autre ordinateur
+  2 older than on several: 2 parties moins à jour que sur vos autres ordinateurs
+  Off { updates: Some(2) }: Hors ligne. 2 mises à jour en attente avant la déconnexion
+  NeedAttention(21): 21 demandent votre attention
+  Updates(21): 21 mises à jour
+  21 older than on Studio: 21 parties moins à jour que sur Studio
+  21 older than on one without a name: 21 parties moins à jour que sur un autre ordinateur
+  21 older than on several: 21 parties moins à jour que sur vos autres ordinateurs
+  Off { updates: Some(21) }: Hors ligne. 21 mises à jour en attente avant la déconnexion
+  Off { updates: Some(0) }: Hors ligne
+  Off { updates: None }: Hors ligne
+  TooOld: CortexKit est trop ancien pour afficher ses parties ici.
+  Refused: Les parties ne sont pas partagées avec cet appareil.
+  SwitchedOff: Les mises à jour depuis cet appareil sont désactivées sur Studio.
+  DoesntCount: Studio ne tient pas encore compte de ce que vous confirmez ici.
+  Not(AsksThere): L’ordinateur affiche « Confirmez que c’est vous » sur son écran. Lancez-y la mise à jour.
+  Not(NoRoom): Son disque n’a pas assez de place pour la sauvegarde avant la mise à jour.
+  Not(Unfinished): Terminez d’abord sur cet ordinateur la mise à jour précédente ou l’installation avec Setup.
+  Not(NotChecked): Il n’a pas encore fini de chercher des mises à jour.
+  Not(Other(None)): Impossible pour le moment de mettre cet ordinateur à jour depuis cet appareil.
+  UpToDate: À jour
+  Unknown: On ne sait pas si des mises à jour sont disponibles.
+  Running(Progress { phase: Download, percent: Some(62) }): Téléchargement, 62 %
+  Running(Progress { phase: Download, percent: None }): Téléchargement…
+  Running(Progress { phase: Backup, percent: None }): Sauvegarde…
+  Running(Progress { phase: Install, percent: None }): Installation…
+  Running(Progress { phase: Restart, percent: None }): Redémarrage…
+  Running(Progress { phase: Check, percent: None }): Vérification…
+  Running(Progress { phase: Other, percent: None }): Mise à jour…
+  SwitchedOff, no name: Les mises à jour depuis cet appareil sont désactivées sur l’ordinateur.
+  DoesntCount, no name: L’ordinateur ne tient pas encore compte de ce que vous confirmez ici.
+  one other: Studio a la version 0.1.20.
+  one without a name: Un ordinateur sans nom a la version 0.1.19.
+  three others: Studio a la version 0.1.20 ; un ordinateur sans nom, la 0.1.19 ; iMac · ab12, la 0.1.18.
+  no others: (nothing)
+  nobody knows the old version: 0.25.80

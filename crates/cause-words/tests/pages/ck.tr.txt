@@ -2059,6 +2059,14 @@ unfinished_command_limits
         help: Kurulumu yeniden çalıştırın. Eksik olan korumayı yükler.
         command: ck setup
 
+unfinished_computer_added
+    all: Bu bilgisayar artık hesabınızda ama henüz kullanılmıyor.
+        help: Hesabınıza eklenen bilgisayarda “Devam et” düğmesine basın. Ardından diğer bilgisayarlarınızla birlikte çalışır.
+    on studio: studio bilgisayarı artık hesabınızda ama henüz kullanılmıyor.
+        help: Hesabınıza eklenen bilgisayarda “Devam et” düğmesine basın. Ardından diğer bilgisayarlarınızla birlikte çalışır.
+    on one without a name: O bilgisayar artık hesabınızda ama henüz kullanılmıyor.
+        help: Hesabınıza eklenen bilgisayarda “Devam et” düğmesine basın. Ardından diğer bilgisayarlarınızla birlikte çalışır.
+
 unfinished_confirm_needs_password
     all: Bu bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden CortexKit siz olduğunuzu doğrulayamıyor.
         help: Kullanıcı hesabı için bir parola belirleyin.
@@ -2098,14 +2106,14 @@ unfinished_confirm_outdated
         command: ck setup
 
 unfinished_powershell
-    all: Fonsolarınız bu bilgisayarda komut çalıştıramıyor.
-        help: Kurulumu yeniden çalıştırın. Bunun için eksik olan PowerShell 7 programını yükler.
+    all: CortexKit, Fonsolarınızın komutları için belirlediğiniz sınırları bu bilgisayarda uygulayamıyor. Komutlar yine de çalışır.
+        help: Kurulumu yeniden çalıştırın. Sınırları uygulamak için gereken PowerShell 7’yi yükler.
         command: ck setup
-    on studio: Fonsolarınız studio bilgisayarında komut çalıştıramıyor.
-        help: Kurulumu yeniden çalıştırın. Bunun için eksik olan PowerShell 7 programını yükler.
+    on studio: CortexKit, Fonsolarınızın komutları için belirlediğiniz sınırları studio bilgisayarında uygulayamıyor. Komutlar yine de çalışır.
+        help: Kurulumu yeniden çalıştırın. Sınırları uygulamak için gereken PowerShell 7’yi yükler.
         command: ck setup
-    on one without a name: Fonsolarınız o bilgisayarda komut çalıştıramıyor.
-        help: Kurulumu yeniden çalıştırın. Bunun için eksik olan PowerShell 7 programını yükler.
+    on one without a name: CortexKit, Fonsolarınızın komutları için belirlediğiniz sınırları o bilgisayarda uygulayamıyor. Komutlar yine de çalışır.
+        help: Kurulumu yeniden çalıştırın. Sınırları uygulamak için gereken PowerShell 7’yi yükler.
         command: ck setup
 
 unfinished_ranking_model

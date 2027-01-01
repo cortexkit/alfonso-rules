@@ -1,0 +1,80 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "New location",
+      "value": "/home/ada/browser/profiles"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Use them here"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Keeps 3 browser profiles.",
+  "scope": {
+    "generation": 7,
+    "new_identity": {
+      "formula": 2,
+      "inode": 42
+    },
+    "old_identity": {
+      "digest": "a1b2c3"
+    }
+  },
+  "target": {
+    "kind": "machine",
+    "label": "the Fonso browser profiles"
+  },
+  "title": "Use the Fonso browser profiles at their new location?",
+  "urgency": "normal",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "location"
+        },
+        "value": "as_written"
+      }
+    ],
+    "options": {
+      "allow": {
+        "label": {
+          "code": "use_them_here"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "card_browser_profiles_kept",
+      "values": {
+        "count": 3
+      }
+    },
+    "target": {
+      "label": {
+        "code": "the_fonso_browser_profiles"
+      }
+    },
+    "title": {
+      "code": "card_browser_profiles_question"
+    }
+  }
+}

@@ -5,6 +5,8 @@ use std::path::PathBuf;
 use serde_json::Value;
 
 pub const REGISTRY: &str = "mail-assignments-v1-lift";
+/// The same answers, as a paired phone gets them.
+pub const FROM_A_PHONE: &str = "mail-assignments-phone-v1";
 pub const GMAIL: &str = "mail-source-v1-pretag";
 pub const APPLE: &str = "shared-cereb-mail-source-v1";
 

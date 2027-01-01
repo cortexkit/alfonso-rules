@@ -1053,6 +1053,12 @@ unfinished_app_protection = Die App kann sich nicht verbinden, und die Befehle d
     .help = Führ die Einrichtung noch einmal aus. Sie schaltet den Schutz ein, der dafür fehlt.
 unfinished_command_limits = Die Befehle deiner Fonsos können deine SSH-Schlüssel verwenden und Dateien von { -cortexkit } ändern, selbst wenn sie nur Bestimmtes tun dürfen.
     .help = Führ die Einrichtung noch einmal aus. Sie installiert den Schutz, der fehlt.
+unfinished_computer_added = { $computer ->
+        [here] Dieser Computer ist jetzt in deinem Konto, wird aber noch nicht verwendet.
+        [unnamed] Der Computer ist jetzt in deinem Konto, wird aber noch nicht verwendet.
+       *[other] { $computer } ist jetzt in deinem Konto, wird aber noch nicht verwendet.
+    }
+    .help = Drück auf dem Computer selbst „Weiter“. Danach arbeitet er mit deinen anderen Computern zusammen.
 unfinished_confirm_needs_password = { $computer ->
         [here] Dein Benutzerkonto auf diesem Computer hat kein Passwort, deshalb kann { -cortexkit } nicht prüfen, ob du es bist.
         [unnamed] Dein Benutzerkonto auf dem Computer hat kein Passwort, deshalb kann { -cortexkit } nicht prüfen, ob du es bist.
@@ -1078,11 +1084,11 @@ unfinished_confirm_outdated = { $computer ->
     }
     .help = Führ die Einrichtung noch einmal aus, wenn du die Frage auch auf einem anderen Gerät beantworten willst.
 unfinished_powershell = { $computer ->
-        [here] Deine Fonsos können auf diesem Computer keine Befehle ausführen.
-        [unnamed] Deine Fonsos können auf dem Computer keine Befehle ausführen.
-       *[other] Deine Fonsos können auf { $computer } keine Befehle ausführen.
+        [here] Auf diesem Computer kann { -cortexkit } die Grenzen nicht durchsetzen, die du für die Befehle deiner Fonsos festgelegt hast. Die Befehle werden trotzdem ausgeführt.
+        [unnamed] Auf dem Computer kann { -cortexkit } die Grenzen nicht durchsetzen, die du für die Befehle deiner Fonsos festgelegt hast. Die Befehle werden trotzdem ausgeführt.
+       *[other] Auf { $computer } kann { -cortexkit } die Grenzen nicht durchsetzen, die du für die Befehle deiner Fonsos festgelegt hast. Die Befehle werden trotzdem ausgeführt.
     }
-    .help = Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, das dafür fehlt.
+    .help = Führ die Einrichtung noch einmal aus. Sie installiert PowerShell 7, damit { -cortexkit } diese Grenzen durchsetzen kann.
 unfinished_ranking_model = Die Suche nach Bedeutung funktioniert, kann die besten Ergebnisse aber noch nicht nach oben stellen.
     .help = Führ die Einrichtung noch einmal aus. Sie lädt das Modell dafür herunter.
 unfinished_recovery_key_change = Der Wechsel deines Wiederherstellungsschlüssels ist noch nicht abgeschlossen.

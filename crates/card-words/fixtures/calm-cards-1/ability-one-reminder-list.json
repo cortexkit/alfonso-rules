@@ -1,0 +1,120 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "reminder list",
+        "key": "list",
+        "kind": "ability.store.list",
+        "label": "Reminder lists it may read",
+        "max": 1,
+        "min": 0,
+        "options": [
+          {
+            "id": "s2775461b5f5121de4a6ddeb5",
+            "label": "Work"
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@cortexkit/ability-reminders\",\"sha256:f748c13841eb8418d14ee59627008a50039d5620b7ac3b2b5d4b884b72aa249a\",false]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:28ca1f449a26413d83dc0d78c76c3de2aa596e97de9a832d76f42ce8c0d28119",
+  "prompt": "@cortexkit · version 1.0.0\nIt can read.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@cortexkit/ability-reminders"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Reminders"
+  },
+  "title": "Let Cedar use Reminders?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "list": {
+        "item_noun": {
+          "code": "noun_reminder_list"
+        },
+        "label": {
+          "code": "reminder_lists_it_may_read"
+        },
+        "rows": {
+          "s2775461b5f5121de4a6ddeb5": {
+            "label": "as_written"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@cortexkit",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "can_read"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@cortexkit/ability-reminders",
+            "name": "Reminders"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@cortexkit/ability-reminders",
+          "name": "Reminders"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

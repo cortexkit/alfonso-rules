@@ -1,0 +1,144 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "unknown"
+    },
+    {
+      "label": "App",
+      "value": "com.example.Editor"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow for 30 minutes"
+    },
+    {
+      "effect": "grant",
+      "id": "allow_always",
+      "label": "Always allow"
+    },
+    {
+      "detail": "Every app, with your mouse and keyboard. In a terminal it can run any command as you.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "computer_30m",
+      "label": "Allow the whole computer for 30 minutes"
+    },
+    {
+      "detail": "Every other app, with your mouse and keyboard.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "computer_always",
+      "label": "Always allow the whole computer, except terminals"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "It can read this app and act in it.",
+  "scope": {
+    "app": "com.example.Editor"
+  },
+  "target": {
+    "kind": "app",
+    "label": "com.example.Editor"
+  },
+  "title": "Let Cedar use com.example.Editor?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": {
+          "code": "unknown"
+        }
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "label": {
+          "code": "card_allow_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "allow_always": {
+        "label": {
+          "code": "card_allow_always",
+          "values": {
+            "where": "unsaid"
+          }
+        }
+      },
+      "computer_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "card_computer_for_minutes_detail"
+            },
+            {
+              "code": "card_terminal_access"
+            }
+          ]
+        },
+        "label": {
+          "code": "card_computer_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "computer_always": {
+        "detail": {
+          "code": "card_computer_always_detail"
+        },
+        "label": {
+          "code": "card_computer_always"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "code": "card_app_access"
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_app_question",
+      "values": {
+        "app": "com.example.Editor",
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

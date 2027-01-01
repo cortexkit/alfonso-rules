@@ -1036,6 +1036,12 @@ unfinished_app_protection = Uygulama bağlanamıyor, Fonsolarınızın komutlar�
     .help = Kurulumu yeniden çalıştırın. Bunun için eksik olan korumayı açar.
 unfinished_command_limits = Fonsolarınızın komutları, sınırlı oldukları durumlarda bile SSH anahtarlarınızı kullanabiliyor ve { -cortexkit } dosyalarını değiştirebiliyor.
     .help = Kurulumu yeniden çalıştırın. Eksik olan korumayı yükler.
+unfinished_computer_added = { $computer ->
+        [here] Bu bilgisayar artık hesabınızda ama henüz kullanılmıyor.
+        [unnamed] O bilgisayar artık hesabınızda ama henüz kullanılmıyor.
+       *[other] { $computer } bilgisayarı artık hesabınızda ama henüz kullanılmıyor.
+    }
+    .help = Hesabınıza eklenen bilgisayarda “Devam et” düğmesine basın. Ardından diğer bilgisayarlarınızla birlikte çalışır.
 unfinished_confirm_needs_password = { $computer ->
         [here] Bu bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden { -cortexkit } siz olduğunuzu doğrulayamıyor.
         [unnamed] O bilgisayardaki kullanıcı hesabınızın parolası yok, bu yüzden { -cortexkit } siz olduğunuzu doğrulayamıyor.
@@ -1061,11 +1067,11 @@ unfinished_confirm_outdated = { $computer ->
     }
     .help = Soruyu başka bir cihazdan da cevaplamak istiyorsanız kurulumu yeniden çalıştırın.
 unfinished_powershell = { $computer ->
-        [here] Fonsolarınız bu bilgisayarda komut çalıştıramıyor.
-        [unnamed] Fonsolarınız o bilgisayarda komut çalıştıramıyor.
-       *[other] Fonsolarınız { $computer } bilgisayarında komut çalıştıramıyor.
+        [here] { -cortexkit }, Fonsolarınızın komutları için belirlediğiniz sınırları bu bilgisayarda uygulayamıyor. Komutlar yine de çalışır.
+        [unnamed] { -cortexkit }, Fonsolarınızın komutları için belirlediğiniz sınırları o bilgisayarda uygulayamıyor. Komutlar yine de çalışır.
+       *[other] { -cortexkit }, Fonsolarınızın komutları için belirlediğiniz sınırları { $computer } bilgisayarında uygulayamıyor. Komutlar yine de çalışır.
     }
-    .help = Kurulumu yeniden çalıştırın. Bunun için eksik olan PowerShell 7 programını yükler.
+    .help = Kurulumu yeniden çalıştırın. Sınırları uygulamak için gereken PowerShell 7’yi yükler.
 unfinished_ranking_model = Anlama göre arama çalışıyor ama en iyi sonuçları henüz en üste koyamıyor.
     .help = Kurulumu yeniden çalıştırın. Bunun için gereken modeli indirir.
 unfinished_recovery_key_change = Kurtarma anahtarınızın değiştirilmesi henüz tamamlanmadı.

@@ -1,0 +1,150 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Sites",
+      "value": "a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow for 30 minutes"
+    },
+    {
+      "effect": "grant",
+      "id": "allow_origin_always",
+      "label": "Always allow"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.",
+  "scope": {
+    "origins": [
+      "https://a-rather-long-name-of-a-shop-0.example:8443",
+      "https://a-rather-long-name-of-a-shop-1.example:8443",
+      "https://a-rather-long-name-of-a-shop-2.example:8443",
+      "https://a-rather-long-name-of-a-shop-3.example:8443",
+      "https://a-rather-long-name-of-a-shop-4.example:8443",
+      "https://a-rather-long-name-of-a-shop-5.example:8443",
+      "https://a-rather-long-name-of-a-shop-6.example:8443",
+      "https://a-rather-long-name-of-a-shop-7.example:8443",
+      "https://a-rather-long-name-of-a-shop-8.example:8443"
+    ],
+    "tier": 3
+  },
+  "target": {
+    "kind": "site",
+    "label": "a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443"
+  },
+  "title": "Let Cedar type on these 9 sites?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "card_sites"
+        },
+        "value": {
+          "code": "these_sites",
+          "values": {
+            "sites": {
+              "names": [
+                "a-rather-long-name-of-a-shop-0.example:8443",
+                "a-rather-long-name-of-a-shop-1.example:8443",
+                "a-rather-long-name-of-a-shop-2.example:8443",
+                "a-rather-long-name-of-a-shop-3.example:8443",
+                "a-rather-long-name-of-a-shop-4.example:8443",
+                "a-rather-long-name-of-a-shop-5.example:8443",
+                "a-rather-long-name-of-a-shop-6.example:8443",
+                "a-rather-long-name-of-a-shop-7.example:8443",
+                "a-rather-long-name-of-a-shop-8.example:8443"
+              ],
+              "total": 9
+            }
+          }
+        }
+      }
+    ],
+    "options": {
+      "allow_30m": {
+        "label": {
+          "code": "card_allow_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "allow_origin_always": {
+        "label": {
+          "code": "card_allow_always",
+          "values": {
+            "where": "unsaid"
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_site_own_browser"
+        },
+        {
+          "code": "card_site_edit"
+        },
+        {
+          "code": "card_site_edit_can_save"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "these_sites",
+        "values": {
+          "sites": {
+            "names": [
+              "a-rather-long-name-of-a-shop-0.example:8443",
+              "a-rather-long-name-of-a-shop-1.example:8443",
+              "a-rather-long-name-of-a-shop-2.example:8443",
+              "a-rather-long-name-of-a-shop-3.example:8443",
+              "a-rather-long-name-of-a-shop-4.example:8443",
+              "a-rather-long-name-of-a-shop-5.example:8443",
+              "a-rather-long-name-of-a-shop-6.example:8443",
+              "a-rather-long-name-of-a-shop-7.example:8443",
+              "a-rather-long-name-of-a-shop-8.example:8443"
+            ],
+            "total": 9
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "card_site_question_count",
+      "values": {
+        "access": "edit",
+        "count": 9,
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

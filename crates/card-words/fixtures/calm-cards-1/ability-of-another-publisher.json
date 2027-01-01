@@ -1,0 +1,202 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "app",
+        "key": "apps",
+        "kind": "ability.apps",
+        "label": "Apps it may use",
+        "max": 2,
+        "min": 0,
+        "options": [
+          {
+            "id": "0",
+            "label": "Editor · com.example.Editor (ABCDE12345)"
+          },
+          {
+            "id": "1",
+            "label": "com.example.Viewer"
+          }
+        ]
+      },
+      {
+        "item_noun": "site",
+        "key": "sites",
+        "kind": "ability.sites",
+        "label": "Sites it may open",
+        "max": 2,
+        "min": 0,
+        "options": [
+          {
+            "id": "0",
+            "label": "https://example.com"
+          },
+          {
+            "id": "1",
+            "label": "https://example.org"
+          }
+        ]
+      },
+      {
+        "item_noun": "command",
+        "key": "app_commands",
+        "kind": "ability.app_commands",
+        "label": "Writing in Apple Mail",
+        "max": 2,
+        "min": 2,
+        "options": [
+          {
+            "id": "create_draft",
+            "label": "Create draft emails in Mail"
+          },
+          {
+            "id": "send",
+            "label": "Send emails with Mail"
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@acme/ability-window\",\"sha256:c908b2c2651bcb32947090fee432bee84a4eb56845818b7fe41d2c3e5a65b52c\",false]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:cc93a5f2b891409ae60809759c54b588ad0c1d634e8b8308e2fff4f134feb225",
+  "prompt": "@acme · version 1.0.0\nNot audited by CortexKit.\nIt can read.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@acme/ability-window"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Test window"
+  },
+  "title": "Let Cedar use Test window?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "app_commands": {
+        "item_noun": {
+          "code": "noun_mail_command"
+        },
+        "label": {
+          "code": "writing_in_apple_mail"
+        },
+        "rows": {
+          "create_draft": {
+            "label": {
+              "code": "create_draft_in_mail"
+            }
+          },
+          "send": {
+            "label": {
+              "code": "send_email_in_mail"
+            }
+          }
+        }
+      },
+      "apps": {
+        "item_noun": {
+          "code": "noun_app"
+        },
+        "label": {
+          "code": "apps_it_may_use"
+        },
+        "rows": {
+          "0": {
+            "label": "as_written"
+          },
+          "1": {
+            "label": "as_written"
+          }
+        }
+      },
+      "sites": {
+        "item_noun": {
+          "code": "noun_site"
+        },
+        "label": {
+          "code": "sites_it_may_open"
+        },
+        "rows": {
+          "0": {
+            "label": "as_written"
+          },
+          "1": {
+            "label": "as_written"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@acme",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "not_audited"
+        },
+        {
+          "code": "can_read"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@acme/ability-window",
+            "name": "Test window"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@acme/ability-window",
+          "name": "Test window"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

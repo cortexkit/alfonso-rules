@@ -1087,6 +1087,213 @@ can_read (sentence)
 can_read_and_act (sentence)
     all: It can read, and press, fill and type.
 
+card_allow_always (button)
+    all: Always allow
+    where this_computer: Always allow, on this computer only
+
+card_allow_for_minutes (button)
+    all: Allow for 1:30
+
+card_allow_once (button)
+    all: Allow once
+
+card_allow_public_always (button)
+    all: Always allow on all public websites
+    where this_computer: Always allow on all public websites, on this computer only
+
+card_allow_public_for_minutes (button)
+    all: Allow on all public websites for 1:30
+
+card_allow_until_closed (button)
+    all: Allow until it closes
+
+card_app_access (sentence)
+    all: It can read this app and act in it.
+
+card_app_access_named (sentence)
+    all: f1 can read this app and act in it.
+    fonso without a name: f2 can read this app and act in it.
+    without fonso: This Fonso can read this app and act in it.
+
+card_app_files_can_change (sentence)
+    all: Other programs can change this app’s files, so this ends when it closes.
+
+card_app_question (title)
+    all: Let f1 use model.json?
+    without app: Let f1 use an app without a readable name?
+    fonso without a name: Let f2 use model.json?
+    without fonso: Let this Fonso use model.json?
+
+card_app_signature_changed (sentence)
+    all: This app’s signature has changed since you allowed it. It may not be the same app any more.
+
+card_browser_forget_question (title)
+    all: Forget the last Fonso browser, so that a new one can open?
+
+card_browser_forget_recheck (sentence)
+    all: After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+card_browser_profiles_kept (sentence)
+    all: Keeps 2 browser profiles.
+    count 0: Keeps 0 browser profiles.
+    count 1: Keeps 1 browser profile.
+    count 5: Keeps 5 browser profiles.
+    count 1000000: Keeps 1000000 browser profiles.
+
+card_browser_profiles_question (title)
+    all: Use the Fonso browser profiles at their new location?
+
+card_browser_started (label)
+    all: Started
+
+card_computer_always (button)
+    all: Always allow the whole computer, except terminals
+
+card_computer_always_detail (sentence)
+    all: Every other app, with your mouse and keyboard.
+
+card_computer_for_minutes (button)
+    all: Allow the whole computer for 1:30
+
+card_computer_for_minutes_detail (sentence)
+    all: Every app, with your mouse and keyboard.
+
+card_login_capture_question (title)
+    all: Save your model.json login in the Credential Vault?
+
+card_login_copy_access (sentence)
+    all: f1 can then use this site as you. It can’t read the cookies themselves.
+    fonso without a name: f2 can then use this site as you. It can’t read the cookies themselves.
+    without fonso: This Fonso can then use this site as you. It can’t read the cookies themselves.
+
+card_login_copy_question (title)
+    all: Copy your model.json login into the Fonso browser?
+
+card_login_may_sign_out (sentence)
+    all: Some sites then sign you out in your other browsers.
+
+card_login_new_window (sentence)
+    all: You sign in yourself, in a new browser window.
+
+card_login_windows_backup (sentence)
+    all: On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
+
+card_mouse_app_front (sentence)
+    all: model.json may come to the front.
+    without app: This app may come to the front.
+
+card_mouse_app_question (title)
+    all: Let f1 use your mouse in model.json for 1:30?
+    without app: Let f1 use your mouse in an app without a readable name for 1:30?
+    fonso without a name: Let f2 use your mouse in model.json for 1:30?
+    without fonso: Let this Fonso use your mouse in model.json for 1:30?
+
+card_mouse_keyboard_access (sentence)
+    all: It can bring any app to the front, type, and move your pointer.
+
+card_mouse_keyboard_question (title)
+    all: Let f1 use your mouse and keyboard?
+    fonso without a name: Let f2 use your mouse and keyboard?
+    without fonso: Let this Fonso use your mouse and keyboard?
+
+card_mouse_stop (sentence)
+    all: Move the mouse or press a key to stop it.
+
+card_shared_runtime (sentence)
+    all: Different apps can run in model.json. Your yes covers all of them.
+    without app: Different apps can run in an app without a readable name. Your yes covers all of them.
+
+card_site_browse (sentence)
+    all: It can read pages and use ordinary links and buttons.
+
+card_site_browse_already (sentence)
+    all: So far it can only browse there.
+
+card_site_browse_can_save (sentence)
+    all: A click can already save something on some sites.
+
+card_site_chrome (sentence)
+    all: In your Chrome, signed in as you.
+
+card_site_edit (sentence)
+    all: It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell.
+
+card_site_edit_can_save (sentence)
+    all: Clicks and typing can already save something on some sites.
+
+card_site_edit_if_allowed (sentence)
+    all: If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell.
+
+card_site_full (sentence)
+    all: Everything you can do there, including signing in, paying, sending and posting.
+
+card_site_local_network (sentence)
+    all: The page also shows content from your own network. f1 would see that, too.
+    fonso without a name: The page also shows content from your own network. f2 would see that, too.
+    without fonso: The page also shows content from your own network. This Fonso would see that, too.
+
+card_site_own_browser (sentence)
+    all: In its own browser.
+
+card_site_public_type_not_send (sentence)
+    all: There it can type, but not send.
+
+card_site_question (title)
+    all: Let f1 browse a.txt, b.txt and c.txt?
+    access edit: Let f1 type on a.txt, b.txt and c.txt?
+    access full: Let f1 do everything on a.txt, b.txt and c.txt?
+    fonso without a name: Let f2 browse a.txt, b.txt and c.txt?
+    without fonso: Let this Fonso browse a.txt, b.txt and c.txt?
+    sites 1 of 1: Let f1 browse a.txt?
+    sites 2 of 2: Let f1 browse a.txt and b.txt?
+    sites 2 of 3: Let f1 browse a.txt, b.txt and 1 more?
+    sites 2 of 7: Let f1 browse a.txt, b.txt and 5 more?
+    sites 2 of 1000002: Let f1 browse a.txt, b.txt and 1000000 more?
+
+card_site_question_count (title)
+    all: Let f1 browse these 2 sites?
+    access edit: Let f1 type on these 2 sites?
+    access full: Let f1 do everything on these 2 sites?
+    count 0: Let f1 browse these 0 sites?
+    count 1: Let f1 browse these 1 sites?
+    count 5: Let f1 browse these 5 sites?
+    count 1000000: Let f1 browse these 1000000 sites?
+    fonso without a name: Let f2 browse these 2 sites?
+    without fonso: Let this Fonso browse these 2 sites?
+
+card_site_question_this (title)
+    all: Let f1 browse this site?
+    access edit: Let f1 type on this site?
+    access full: Let f1 do everything on this site?
+    fonso without a name: Let f2 browse this site?
+    without fonso: Let this Fonso browse this site?
+
+card_site_subdomains (sentence)
+    all: Also on its subdomains.
+    sites several: Also on their subdomains.
+
+card_site_subdomains_of_domains (sentence)
+    all: Also on a.txt, b.txt and c.txt and their subdomains.
+    domains 1 of 1: Also on a.txt and its subdomains.
+    domains 2 of 2: Also on a.txt and b.txt and their subdomains.
+    domains 2 of 3: Also on a.txt, b.txt and 1 more and their subdomains.
+    domains 2 of 7: Also on a.txt, b.txt and 5 more and their subdomains.
+    domains 2 of 1000002: Also on a.txt, b.txt and 1000000 more and their subdomains.
+
+card_site_subdomains_some (sentence)
+    all: Also on the subdomains of a.txt, b.txt and c.txt.
+    sites 1 of 1: Also on the subdomains of a.txt.
+    sites 2 of 2: Also on the subdomains of a.txt and b.txt.
+    sites 2 of 3: Also on the subdomains of a.txt, b.txt and 1 more.
+    sites 2 of 7: Also on the subdomains of a.txt, b.txt and 5 more.
+    sites 2 of 1000002: Also on the subdomains of a.txt, b.txt and 1000000 more.
+
+card_sites (label)
+    all: Sites
+
+card_terminal_access (sentence)
+    all: In a terminal it can run any command as you.
+
 change (label)
     all: Change
 

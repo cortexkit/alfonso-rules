@@ -3,9 +3,19 @@
   "owner": "engram",
   "causes": [
     {
+      "code": "account_changed",
+      "group": "permission",
+      "about": "This computer isn't in the account of its backups any more, so it stopped backing up. The backups made before stay in that account."
+    },
+    {
       "code": "account_gone",
       "group": "not_found",
       "about": "The backup account and its cloud copies were deleted. This computer has stopped making backups. Keep your original files. Set up backup again to protect new changes."
+    },
+    {
+      "code": "account_not_confirmed",
+      "group": "permission",
+      "about": "This computer is back in its account, but the account doesn't let it back up yet, usually because it waits for approval there."
     },
     {
       "code": "account_removal_unclear",
@@ -391,7 +401,7 @@
     {
       "code": "recovery_lock_wrong",
       "group": "other",
-      "about": "Your cloud backup names your recovery key with a lock that isn't yours. Somebody may control one of your computers. Check the computers in your backup and remove any that you don't know."
+      "about": "The entry for your recovery key in the cloud backup isn't yours. Somebody may control one of your computers. Check the computers in your backup, and remove any that you don't know."
     },
     {
       "code": "restore_database_check_problem",
@@ -537,6 +547,11 @@
           "optional": true
         }
       ]
+    },
+    {
+      "code": "store_damaged",
+      "group": "disk",
+      "about": "The database of Backup and Restore on this computer is damaged, so new backups stop or may fail. Backups in the cloud are not affected."
     },
     {
       "code": "target_in_use",

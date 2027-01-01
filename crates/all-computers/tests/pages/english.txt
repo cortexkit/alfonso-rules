@@ -1,0 +1,359 @@
+Three computers side by side
+  Birch: 0.25.79 | 1 needs attention
+  Oak server: 0.25.76 | Healthy
+  Willow: 0.25.73 | Off, as of <at 1798737600000>
+    CortexKit: 0.25.79 | (older) 0.25.76 | (older) 0.25.73
+    Agent Coordination: 0.1.21 | (older) 0.1.20 | (older) 0.1.18
+    Agent Foundational Toolkit: 0.88.0 | (older) 0.87.0 | (older) 0.86.0
+    AI Model Routing: 0.1.11 | 0.1.11 | (older) 0.1.10
+    Automations: 0.1.7 | 0.1.7 | 0.1.7
+    Backup and Restore: (!) 0.1.8 | 0.1.8 | 0.1.8
+    Browser and Computer Use: 0.4.0 | – | 0.4.0
+    Connected Devices: 0.1.20 | 0.1.20 | (older) 0.1.18
+    Credential Vault: 0.14.0 | 0.14.0 | (older) 0.13.0
+    Magic Context: 1.0.0 | (older) 1.0.0-alpha.12 | (older) 1.0.0-alpha.9
+    MCP Gateway: With Service Connections | With Service Connections | With Service Connections
+    Model Runner: 0.4.305 | 0.4.305 | (older) 0.4.304
+    Service Connections: 0.1.6 | (older) 0.1.5 | (older) 0.1.5
+
+Seven others
+  Ash: 0.25.80 | Healthy
+  Beech: 0.25.80 | (nothing)
+  Cedar: 0.25.80 | 4 need attention
+  Elm: (nothing) | Its CortexKit is too old to show its parts here.
+  Fir: (nothing) | Doesn’t show its parts to this device.
+  Gum: (nothing) | Off
+  Hazel: (nothing) | (nothing)
+    CortexKit: 0.25.80 | 0.25.80 | 0.25.80 | (nothing) | (nothing) | (nothing) | (nothing)
+    Backup and Restore: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    Model Runner: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The a: 1.0.0 | (older) 0.9.0 | (!) 0.9.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The b: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+
+On a phone
+  Willow: (nothing)
+  Oak server: 4 updates
+  Birch: 1 needs attention
+  The parts of Willow: CortexKit 0.25.73 | 9 older than on Birch
+    Off, as of <at 1798737600000>
+    CortexKit: 0.25.73, newest 0.25.79
+      Birch has 0.25.79
+    Agent Coordination: 0.1.18, newest 0.1.21
+      Birch has 0.1.21
+    Agent Foundational Toolkit: 0.86.0, newest 0.88.0
+      Birch has 0.88.0
+    AI Model Routing: 0.1.10, newest 0.1.11
+      Birch has 0.1.11
+    Connected Devices: 0.1.18, newest 0.1.20
+      Birch has 0.1.20
+    Credential Vault: 0.13.0, newest 0.14.0
+      Birch has 0.14.0
+    Magic Context: 1.0.0-alpha.9, newest 1.0.0
+      Birch has 1.0.0
+    Model Runner: 0.4.304, newest 0.4.305
+      Birch has 0.4.305
+    Service Connections: 0.1.5, newest 0.1.6
+      Birch has 0.1.6
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Browser and Computer Use: 0.4.0
+    MCP Gateway: With Service Connections
+  The parts of Oak server: CortexKit 0.25.76 | 5 older than on Birch
+    Healthy
+    CortexKit: 0.25.76, newest 0.25.79
+      Birch has 0.25.79
+    Agent Coordination: 0.1.20, newest 0.1.21
+      Birch has 0.1.21
+    Agent Foundational Toolkit: 0.87.0, newest 0.88.0
+      Birch has 0.88.0
+    Magic Context: 1.0.0-alpha.12, newest 1.0.0
+      Birch has 1.0.0
+    Service Connections: 0.1.5, newest 0.1.6
+      Birch has 0.1.6
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    MCP Gateway: With Service Connections
+    Model Runner: 0.4.305
+  The parts of Birch: CortexKit 0.25.79 | 1 part needs attention
+    1 needs attention
+    Backup and Restore: 0.1.8
+      It isn’t running.
+      (the computer, in English) The backup disk can’t be reached.
+    CortexKit: 0.25.79
+    Agent Coordination: 0.1.21
+    Agent Foundational Toolkit: 0.88.0
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Browser and Computer Use: 0.4.0
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    Magic Context: 1.0.0
+    MCP Gateway: With Service Connections
+    Model Runner: 0.4.305
+    Service Connections: 0.1.6
+
+The seven others on a phone
+  Ash: (nothing)
+  Beech: (nothing)
+  Cedar: 4 need attention
+  Elm: (nothing)
+  Fir: (nothing)
+  Gum: (nothing)
+  Hazel: (nothing)
+  The parts of Ash: CortexKit 0.25.80 | (nothing)
+    Healthy
+    CortexKit: 0.25.80
+    The a: 1.0.0
+  The parts of Beech: CortexKit 0.25.80 | 1 older than on Ash
+    (nothing)
+    The a: 0.9.0, newest 1.0.0
+      Ash has 1.0.0
+    CortexKit: 0.25.80
+  The parts of Cedar: CortexKit 0.25.80 | 4 parts need attention
+    4 need attention
+    Backup and Restore: 1.0.0
+      There isn’t enough room on Cedar to make the backup.
+    Model Runner: 1.0.0
+      The disk is full, so Model Runner can’t save anything.
+    The a: 0.9.0, newest 1.0.0
+      Ash has 1.0.0
+      It isn’t running.
+      (the computer, in English) No health report
+    The b: 1.0.0
+      (the computer, in English) Replies are slow right now.
+    CortexKit: 0.25.80
+  The parts of Elm: CortexKit (nothing) | (nothing)
+    Its CortexKit is too old to show its parts here.
+  The parts of Fir: CortexKit (nothing) | (nothing)
+    Doesn’t show its parts to this device.
+  The parts of Gum: CortexKit (nothing) | (nothing)
+    Off
+  The parts of Hazel: CortexKit (nothing) | (nothing)
+    (nothing)
+
+Updates on a computer
+  The row: For Birch, Oak server and Willow
+  Willow: Off. 9 updates when it’s on
+  Oak server: 4 updates
+  Birch: 2 updates
+    CortexKit: 0.25.73 → 0.25.80
+      Oak server has 0.25.76, Willow 0.25.73.
+    Alfonso: 0.5.99 → 0.5.101
+      Willow has 0.5.99.
+    Agent Coordination: 0.1.18 → 0.1.22
+      Oak server has 0.1.20, Willow 0.1.18.
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Oak server has 0.87.0, Willow 0.86.0.
+    AI Model Routing: 0.1.10 → 0.1.11
+      Oak server has 0.1.11, Willow 0.1.10.
+    Connected Devices: 0.1.18 → 0.1.20
+      Oak server has 0.1.20, Willow 0.1.18.
+    Credential Vault: 0.13.0 → 0.14.0
+      Oak server has 0.14.0, Willow 0.13.0.
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Oak server has 1.0.0-alpha.12, Willow 1.0.0-alpha.9.
+    Model Runner: 0.4.304 → 0.4.305
+      Oak server has 0.4.305, Willow 0.4.304.
+
+Updates on a phone
+  The row: For Birch, Oak server and Willow
+  Willow: Off. 9 updates when it’s on
+  Oak server: 4 updates
+  Birch: 2 updates
+    CortexKit: 0.25.73 → 0.25.80
+      Birch has 0.25.79, Oak server 0.25.76, Willow 0.25.73.
+    Alfonso: 0.5.99 → 0.5.101
+      Birch has 0.5.101, Willow 0.5.99.
+    Agent Coordination: 0.1.18 → 0.1.22
+      Birch has 0.1.21, Oak server 0.1.20, Willow 0.1.18.
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Birch has 0.88.0, Oak server 0.87.0, Willow 0.86.0.
+    AI Model Routing: 0.1.10 → 0.1.11
+      Birch has 0.1.11, Oak server 0.1.11, Willow 0.1.10.
+    Connected Devices: 0.1.18 → 0.1.20
+      Birch has 0.1.20, Oak server 0.1.20, Willow 0.1.18.
+    Credential Vault: 0.13.0 → 0.14.0
+      Birch has 0.14.0, Oak server 0.14.0, Willow 0.13.0.
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Birch has 1.0.0, Oak server 1.0.0-alpha.12, Willow 1.0.0-alpha.9.
+    Model Runner: 0.4.304 → 0.4.305
+      Birch has 0.4.305, Oak server 0.4.305, Willow 0.4.304.
+
+What's new in one part, opened
+  core
+    2.0.0, published at 1798632900000
+      | ### What's new
+      |
+      | - Read **release notes** for each version before you update.
+      | - Run `ck upgrade --check --changes` for the terminal view. See the [update guide](https://cortexkit.io/docs/using-ck/update).
+    1.5.0, published at 1797239400000 (cut)
+      | ### Changed
+      |
+      | - Keep the service available while the new process starts.
+      |
+      | ### Fixed
+      |
+      | - Reopen local connections after a restart.
+  claustrum
+    2.0.0, published at 1798552800000
+      | ### Fixed
+      |
+      | - Restore **saved browser sessions** when a profile reopens.
+    Older notes aren’t available.
+  mcp-stdio-adapter
+    Released with CortexKit.
+  plexus
+
+The window that updates several computers
+  Updates
+  Your computers
+  What’s new
+  Needs attention
+  Older than on another computer
+  Other parts
+  For Birch
+  For Birch and Oak server
+  For Birch, Oak server and Willow
+  For 4 computers
+  For 2 computers
+  on Oak server
+  on an unnamed computer
+  Update all computers…
+  Update all computers?
+  Fonsos on each computer stop for about a minute, then go on by themselves.
+  Fonsos on each computer stop for about a minute, then go on by themselves. The computers go one after the other.
+  Fonsos on each computer stop for about a minute, then go on by themselves. Birch comes last, because Alfonso restarts with it.
+  Fonsos on each computer stop for about a minute, then go on by themselves. This computer comes last, because Alfonso restarts with it.
+    [x] Oak server: 4 updates
+    [ ] Willow: Off now. Update it when it’s on.
+    [x] Birch: 2 updates
+  Update 2 computers
+  Update Oak server
+  Update the computer
+  Updating your computers
+  You can close this window. The updates go on.
+  You can close Alfonso. Open it again for the next computer.
+
+How far they are
+  Oak server: Waits for Oak server
+  Oak server: Waits for another computer
+  Oak server: Starting…
+  Oak server: Downloading, 62%
+  Oak server: Restarting…
+  Oak server: Oak server hasn’t come back since <at 1798737600000>.
+  Oak server: Oak server hasn’t come back yet.
+  Oak server: Updated
+  Oak server: Updated, but Model Runner doesn’t run there.
+  Oak server: Updated, but Model Runner and Automations don’t run there.
+  Oak server: Updated, but Model Runner and Automations need attention there.
+  Oak server: Updated, but Model Runner needs attention there.
+  Oak server: Didn’t work. Nothing changed there.
+  Oak server: Didn’t finish. Look at it there.
+  Oak server: Off now. Update it when it’s on.
+  Oak server: Another update is under way there.
+  Oak server: Not started.
+  (no name): The computer hasn’t come back since <at 1798737600000>.
+  Oak server hasn’t come back yet. Update Birch all the same? [Update Birch]
+  The computer hasn’t come back yet. Update the next computer all the same? [Update the computer]
+  Oak server is updated, but Model Runner doesn’t run there. Update Birch all the same? [Update Birch]
+  The computer is updated, but Model Runner doesn’t run there. Update the next computer all the same? [Update the computer]
+  Oak server is updated, but Model Runner and Automations don’t run there. Update Birch all the same? [Update Birch]
+  The computer is updated, but Model Runner and Automations don’t run there. Update the next computer all the same? [Update the computer]
+  Oak server is updated, but Model Runner and Automations need attention there. Update Birch all the same? [Update Birch]
+  The computer is updated, but Model Runner and Automations need attention there. Update the next computer all the same? [Update the computer]
+  Oak server is updated, but Model Runner needs attention there. Update Birch all the same? [Update Birch]
+  The computer is updated, but Model Runner needs attention there. Update the next computer all the same? [Update the computer]
+  Oak server didn’t finish its update. Update Birch all the same? [Update Birch]
+  The computer didn’t finish its update. Update the next computer all the same? [Update the computer]
+  More time has passed than one confirmation allows. Confirm once more for Birch.
+  More time has passed than one confirmation allows. Confirm once more for Birch and Willow.
+  More time has passed than one confirmation allows. Confirm once more for 4 computers.
+  The updates have changed. Confirm once more for Birch.
+  The updates have changed. Confirm once more for Birch and Willow.
+  The updates have changed. Confirm once more for 4 computers.
+  Confirm once more for Birch.
+  Confirm once more for Birch and Willow.
+  Confirm once more for 4 computers.
+  PlanChanged: Oak server has different updates now. Look at them and confirm once more.
+  PlanChanged: The computer has different updates now. Look at them and confirm once more.
+  TooLate: More time has passed than one confirmation allows. Confirm once more.
+  TooLate: More time has passed than one confirmation allows. Confirm once more.
+  NotKept: Oak server doesn’t have your confirmation any more. Confirm once more.
+  NotKept: The computer doesn’t have your confirmation any more. Confirm once more.
+  UpdateRunning: Another update is under way there.
+  UpdateRunning: Another update is under way there.
+  DoesntCount: Oak server doesn’t count what you confirm here yet.
+  DoesntCount: That computer doesn’t count what you confirm here yet.
+  NotValid: Oak server couldn’t accept your confirmation, so it wasn’t updated.
+  NotValid: The computer couldn’t accept your confirmation, so it wasn’t updated.
+  NothingToUpdate: Up to date
+  NothingToUpdate: Up to date
+  Not(NoRoom): Its disk has no room for the backup before the update.
+  Not(NoRoom): Its disk has no room for the backup before the update.
+
+Each sentence
+  no name: Unnamed computer
+  Healthy: Healthy
+  NeedAttention(1): 1 needs attention
+  NeedAttention(2): 2 need attention
+  NeedAttention(1234): 1234 need attention
+  Unclear: (nothing)
+  Unread: (nothing)
+  Off { since_ms: Some(1798737600000) }: Off, as of <at 1798737600000>
+  Off { since_ms: None }: Off
+  TooOld: Its CortexKit is too old to show its parts here.
+  Refused: Doesn’t show its parts to this device.
+  Version("1.0.0-alpha.12"): 1.0.0-alpha.12
+  With(["CortexKit"]): With CortexKit
+  With(["Message Bus", "Message Bus Server"]): With Message Bus and Message Bus Server
+  Missing: –
+  Unknown: Unknown
+  Nothing: (nothing)
+  NeedAttention(1): 1 needs attention
+  Updates(1): 1 update
+  1 older than on Studio: 1 older than on Studio
+  1 older than on one without a name: 1 older than on another computer
+  1 older than on several: 1 older than on your other computers
+  Off { updates: Some(1) }: Off. 1 update when it’s on
+  NeedAttention(2): 2 need attention
+  Updates(2): 2 updates
+  2 older than on Studio: 2 older than on Studio
+  2 older than on one without a name: 2 older than on another computer
+  2 older than on several: 2 older than on your other computers
+  Off { updates: Some(2) }: Off. 2 updates when it’s on
+  NeedAttention(21): 21 need attention
+  Updates(21): 21 updates
+  21 older than on Studio: 21 older than on Studio
+  21 older than on one without a name: 21 older than on another computer
+  21 older than on several: 21 older than on your other computers
+  Off { updates: Some(21) }: Off. 21 updates when it’s on
+  Off { updates: Some(0) }: Off
+  Off { updates: None }: Off
+  TooOld: Its CortexKit is too old to show its parts here.
+  Refused: Doesn’t show its parts to this device.
+  SwitchedOff: Updates from here are switched off on Studio.
+  DoesntCount: Studio doesn’t count what you confirm here yet.
+  Not(AsksThere): It asks “Verify it’s you” on its own screen. Start the update there.
+  Not(NoRoom): Its disk has no room for the backup before the update.
+  Not(Unfinished): An earlier update or Setup has to be finished there first.
+  Not(NotChecked): It hasn’t finished checking for updates yet.
+  Not(Other(None)): It can’t be updated from here at the moment.
+  UpToDate: Up to date
+  Unknown: It isn’t known whether it has updates.
+  Running(Progress { phase: Download, percent: Some(62) }): Downloading, 62%
+  Running(Progress { phase: Download, percent: None }): Downloading…
+  Running(Progress { phase: Backup, percent: None }): Backing up…
+  Running(Progress { phase: Install, percent: None }): Installing…
+  Running(Progress { phase: Restart, percent: None }): Restarting…
+  Running(Progress { phase: Check, percent: None }): Checking…
+  Running(Progress { phase: Other, percent: None }): Updating…
+  SwitchedOff, no name: Updates from here are switched off on that computer.
+  DoesntCount, no name: That computer doesn’t count what you confirm here yet.
+  one other: Studio has 0.1.20.
+  one without a name: An unnamed computer has 0.1.19.
+  three others: Studio has 0.1.20, an unnamed computer 0.1.19, iMac · ab12 0.1.18.
+  no others: (nothing)
+  nobody knows the old version: 0.25.80

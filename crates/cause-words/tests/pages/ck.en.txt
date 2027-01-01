@@ -2059,6 +2059,14 @@ unfinished_command_limits
         help: Run the setup again. It installs the protection that’s missing.
         command: ck setup
 
+unfinished_computer_added
+    all: This computer is in your account now, but it isn’t used yet.
+        help: Press “Continue” on the computer itself. Then it works together with your other computers.
+    on studio: studio is in your account now, but it isn’t used yet.
+        help: Press “Continue” on the computer itself. Then it works together with your other computers.
+    on one without a name: That computer is in your account now, but it isn’t used yet.
+        help: Press “Continue” on the computer itself. Then it works together with your other computers.
+
 unfinished_confirm_needs_password
     all: Your account on this computer has no password, so CortexKit can’t check that it’s you.
         help: Give the account a password.
@@ -2098,13 +2106,13 @@ unfinished_confirm_outdated
         command: ck setup
 
 unfinished_powershell
-    all: Your Fonsos can’t run any commands on this computer.
+    all: CortexKit can’t keep your Fonsos’ commands within their limits on this computer.
         help: Run the setup again. It installs PowerShell 7, which is missing for this.
         command: ck setup
-    on studio: Your Fonsos can’t run any commands on studio.
+    on studio: CortexKit can’t keep your Fonsos’ commands within their limits on studio.
         help: Run the setup again. It installs PowerShell 7, which is missing for this.
         command: ck setup
-    on one without a name: Your Fonsos can’t run any commands on that computer.
+    on one without a name: CortexKit can’t keep your Fonsos’ commands within their limits on that computer.
         help: Run the setup again. It installs PowerShell 7, which is missing for this.
         command: ck setup
 

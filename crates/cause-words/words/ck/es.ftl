@@ -1070,6 +1070,12 @@ unfinished_app_protection = La aplicación no puede conectarse y los comandos de
     .help = Vuelve a ejecutar la configuración inicial. Activará la protección que falta para eso.
 unfinished_command_limits = Los comandos de tus Fonsos pueden usar tus claves SSH y modificar archivos de { -cortexkit }, incluso cuando solo deberían poder hacer ciertas cosas.
     .help = Vuelve a ejecutar la configuración inicial. Instalará la protección que falta.
+unfinished_computer_added = { $computer ->
+        [here] Este equipo ya está en tu cuenta, pero aún no se usa.
+        [unnamed] Ese equipo ya está en tu cuenta, pero aún no se usa.
+       *[other] { $computer } ya está en tu cuenta, pero aún no se usa.
+    }
+    .help = Pulsa «Continuar» en el propio equipo. Después funcionará junto con tus demás equipos.
 unfinished_confirm_needs_password = { $computer ->
         [here] Tu cuenta de usuario en este equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
         [unnamed] Tu cuenta de usuario en ese equipo no tiene contraseña, así que { -cortexkit } no puede comprobar que eres tú.
@@ -1095,11 +1101,11 @@ unfinished_confirm_outdated = { $computer ->
     }
     .help = Vuelve a ejecutar la configuración inicial si quieres responder también desde otro dispositivo.
 unfinished_powershell = { $computer ->
-        [here] Tus Fonsos no pueden ejecutar comandos en este equipo.
-        [unnamed] Tus Fonsos no pueden ejecutar comandos en ese equipo.
-       *[other] Tus Fonsos no pueden ejecutar comandos en { $computer }.
+        [here] En este equipo, { -cortexkit } no puede aplicar los límites que has fijado para los comandos de tus Fonsos. Los comandos se ejecutan de todos modos.
+        [unnamed] En ese equipo, { -cortexkit } no puede aplicar los límites que has fijado para los comandos de tus Fonsos. Los comandos se ejecutan de todos modos.
+       *[other] En { $computer }, { -cortexkit } no puede aplicar los límites que has fijado para los comandos de tus Fonsos. Los comandos se ejecutan de todos modos.
     }
-    .help = Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que falta para eso.
+    .help = Vuelve a ejecutar la configuración inicial. Instalará PowerShell 7, que es necesario para aplicar esos límites.
 unfinished_ranking_model = La búsqueda por significado funciona, pero aún no puede poner primero los mejores resultados.
     .help = Vuelve a ejecutar la configuración inicial. Descargará el modelo que falta para eso.
 unfinished_recovery_key_change = El cambio de tu clave de recuperación aún no ha terminado.

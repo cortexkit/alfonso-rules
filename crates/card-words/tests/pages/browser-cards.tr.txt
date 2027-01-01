@@ -612,9 +612,9 @@ Apple Mail
 
 === login-capture
 
-Giriş bilgisi kaydetmek
+Oturum kaydetmek
 
-shop.example için giriş bilginiz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+shop.example oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
 
 shop.example
 
@@ -629,9 +629,9 @@ shop.example
 
 === login-capture-with-other-pages
 
-Giriş bilgisi kaydetmek
+Oturum kaydetmek
 
-shop.example için giriş bilginiz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+shop.example oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
 
 shop.example
 
@@ -648,9 +648,9 @@ shop.example
 
 === login-import-by-hand-only
 
-Giriş bilgisi kopyalamak
+Oturum kopyalamak
 
-shop.example için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
+shop.example oturumunuz Fonso tarayıcısına kopyalansın mı?
 
 shop.example
 
@@ -664,26 +664,26 @@ shop.example
 
 === login-import-from-every-browser
 
-Giriş bilgisi kopyalamak
+Oturum kopyalamak
 
-shop.example için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
+shop.example oturumunuz Fonso tarayıcısına kopyalansın mı?
 
 shop.example
 
-    Google Chrome | giriş bilgisi var
-    Brave | giriş bilgisi var
+    Google Chrome | oturum var
+    Brave | oturum var
     Chrome Canary | kopyalanamaz (farklı anahtar zinciri)
-    Microsoft Edge | yalnızca geçici bir giriş bilgisi kayıtlı
+    Microsoft Edge | yalnızca geçici bir oturum kayıtlı
     Chromium | kayıtlı bir şey yok
     Opera | Bu tarayıcının verilerini işletim sistemi koruyor
-    Vivaldi | kayıtlı giriş bilgileri okunamıyor
+    Vivaldi | kayıtlı oturumlar okunamıyor
     Safari | Safari tarayıcısından kopyalanamaz
     Arc | kopyalanamaz
     Gizlilik | Fonso daha sonra bu siteyi sizin kimliğinizle kullanabilir. Hiçbir Fonso veya yardımcı ajan çerezlerin kendisini okumaz.
     Kopyalama kaynağı | Bu bilgisayardaki bir tarayıcı.
 
-[ Giriş bilgimi kopyala: Google Chrome ]
-[ Giriş bilgimi kopyala: Brave ]
+[ Oturumumu kopyala: Google Chrome ]
+[ Oturumumu kopyala: Brave ]
 [ Oturumu kendim açacağım ]
 [ İzin verme ]
 
@@ -1579,9 +1579,9 @@ Test window
 
 === login-capture-on-windows
 
-Giriş bilgisi kaydetmek
+Oturum kaydetmek
 
-shop.example için giriş bilginiz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+shop.example oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
 
 shop.example
 

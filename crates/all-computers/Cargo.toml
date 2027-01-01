@@ -1,0 +1,32 @@
+[package]
+name = "all-computers"
+description = "The parts of CortexKit on all of a person's computers side by side: what lags behind, what needs attention, and what an update brings, with the words in six languages"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Says what is wrong with a part in the person's language.
+cause-words.workspace = true
+# Only to read when a version was published. Nothing here asks for the time.
+chrono.workspace = true
+# Only for the order of two versions.
+phone-catalog.workspace = true
+sentences.workspace = true
+service-answers.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+# So that "Éclair" stands beside "Eclipse" in a list by name.
+unicode-normalization = "0.1.26"
+
+[build-dependencies]
+sentences-build.workspace = true
+
+# One test program, so that a change in the library links once and not once for each topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

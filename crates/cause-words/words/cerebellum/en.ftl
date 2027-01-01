@@ -1356,3 +1356,253 @@ your_chrome = Your Chrome
 your_mouse_and_keyboard = your mouse and keyboard
 your_own_chrome = Your own Chrome, signed in as you
 your_own_network = Your own network
+
+# --- The shorter texts of the approval cards of Browser and Computer Use. They all begin with “card_”. Older versions go on sending the phrases
+# above, so both stay. A service compares each English text letter for letter with the one that it sent, so the English follows that service.
+# Most sentences below are pieces of ONE running text under the title of a card, and a card joins them in a fixed order. Read them one after
+# the other, as the pages in crates/card-words/tests/pages show them. “It” is always the Fonso. Its name stands in the title, and a name can
+# be anyone’s, so a translation says “the Fonso” or a pronoun for that word, never one that follows from the name.
+# The names of the three kinds of access (Browse, Edit, Full) aren’t on these cards. The titles say them as verbs: browse, type, do everything.
+
+# The title of a card about websites, and the question that the person answers. The sites stand in it by name. “Browse” is reading pages and following links. “Type on” means entering text on the site, not editing the site and not tapping it. “Do everything” is the widest kind: everything that the person could do there, with sign-in and payment. It must not sound smaller. Long names come, so the verb may stand at the end only if it can’t be overlooked.
+card_site_question = { $access ->
+    [browse] { $fonso ->
+        [missing] Let this Fonso browse { $sites }?
+       *[other] Let { $fonso } browse { $sites }?
+     }
+    [edit] { $fonso ->
+        [missing] Let this Fonso type on { $sites }?
+       *[other] Let { $fonso } type on { $sites }?
+     }
+   *[full] { $fonso ->
+        [missing] Let this Fonso do everything on { $sites }?
+       *[other] Let { $fonso } do everything on { $sites }?
+     }
+ }
+
+# The same title for two or more sites whose names are too many or too long for it. They stand in a row below (“Sites”, card_sites). “These” points to that row, so a translation must not read like any sites at all.
+card_site_question_count = { $access ->
+    [browse] { $fonso ->
+        [missing] Let this Fonso browse these { $count } sites?
+       *[other] Let { $fonso } browse these { $count } sites?
+     }
+    [edit] { $fonso ->
+        [missing] Let this Fonso type on these { $count } sites?
+       *[other] Let { $fonso } type on these { $count } sites?
+     }
+   *[full] { $fonso ->
+        [missing] Let this Fonso do everything on these { $count } sites?
+       *[other] Let { $fonso } do everything on these { $count } sites?
+     }
+ }
+
+# The same title for one site whose address alone is too long for it. The address stands in the row below.
+card_site_question_this = { $access ->
+    [browse] { $fonso ->
+        [missing] Let this Fonso browse this site?
+       *[other] Let { $fonso } browse this site?
+     }
+    [edit] { $fonso ->
+        [missing] Let this Fonso type on this site?
+       *[other] Let { $fonso } type on this site?
+     }
+   *[full] { $fonso ->
+        [missing] Let this Fonso do everything on this site?
+       *[other] Let { $fonso } do everything on this site?
+     }
+ }
+
+# The label of the row with all the sites of the card, when the title only counts them.
+card_sites = Sites
+
+# The first sentence of the running text on a card about websites: the Fonso works in a browser of its own, where the person isn’t signed in, and not in the person’s browser. A translation mustn’t let “own” be read as the person’s own browser. What it may do there follows.
+card_site_own_browser = In its own browser.
+
+# The first sentence of the running text instead of the one above, and the riskier one: the Fonso works in the person’s own Chrome, where the sites take it for the person because they are signed in there.
+card_site_chrome = In your Chrome, signed in as you.
+
+# Comes after the sentence about the browser and before what Edit includes, when the Fonso has the smaller access already: until now only browsing, and this card would widen it. “There” is the site in the title, not the browser.
+card_site_browse_already = So far it can only browse there.
+
+# What the smallest access, Browse, includes. Comes after the sentence about the browser. “Ordinary” leaves out links and buttons that the browser takes for more, such as one that sends a form.
+card_site_browse = It can read pages and use ordinary links and buttons.
+
+# The last sentence on a card for Browse. A warning: even this small access isn’t harmless everywhere, because a site may save something after a mere click. Nobody decides that but the site.
+card_site_browse_can_save = A click can already save something on some sites.
+
+# What the middle access, Edit, includes, and its condition. Both halves of the second sentence count: the Fonso asks again before it sends a form, but only where the browser notices that it is one. Without the second half it would promise too much.
+card_site_edit = It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell.
+
+# The same, right after “So far it can only browse there”. There the sentence must not sound as if the Fonso could do all that already.
+card_site_edit_if_allowed = If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell.
+
+# Comes between what Edit or Browse includes and the last warning, when a page also shows something from the person’s home or office network, which strangers can’t see. “That” is this content.
+card_site_local_network = The page also shows content from your own network. { $fonso ->
+    [missing] This Fonso
+   *[other] { $fonso }
+ } would see that, too.
+
+# The last sentence on a card for Edit. A warning that goes with “asks again before it sends a form”: some sites save without any form, while somebody clicks or types.
+card_site_edit_can_save = Clicks and typing can already save something on some sites.
+
+# The widest access, Full, as one sentence after the one about the browser. Everything that the person can do there, without asking again. The four examples are the ones that hurt most: none may be left out, and the list must not read as if it were complete.
+card_site_full = Everything you can do there, including signing in, paying, sending and posting.
+
+# A button: yes to what the title asks, for the time named. The app writes the time, such as “30 minutes”.
+card_allow_for_minutes = Allow for { $time }
+
+# A button: a yes to what the title asks that lasts until the person takes it back. “On this computer only” limits it where the person has several computers.
+card_allow_always = { $where ->
+    [this_computer] Always allow, on this computer only
+   *[unsaid] Always allow
+ }
+
+# The second line of the button “Always allow” on a card about websites. The yes reaches further than the title says: to every address below the one or the ones in it, such as shop.example.com below example.com.
+card_site_subdomains = { $sites ->
+    [one] Also on its subdomains.
+   *[several] Also on their subdomains.
+ }
+
+# The same line when only some of the sites in the title have subdomains that count. The sites named here are those; for the others the yes stays with the site alone.
+card_site_subdomains_some = Also on the subdomains of { $sites }.
+
+# The same line when the yes goes up to the whole domain: the title asks for shop.example.com, and this button allows example.com itself and everything below it. The names here are those domains.
+card_site_subdomains_of_domains = { $domains ->
+    [one] Also on { $domains } and its subdomains.
+   *[other] Also on { $domains } and their subdomains.
+ }
+
+# A button that allows far more than the title asks: every website that anybody can open, not only the one in the title, for the time named.
+card_allow_public_for_minutes = Allow on all public websites for { $time }
+
+# The same button without an end: every public website, until the person takes it back.
+card_allow_public_always = { $where ->
+    [this_computer] Always allow on all public websites, on this computer only
+   *[unsaid] Always allow on all public websites
+ }
+
+# The second line of the two buttons for all public websites, when the title asks for everything on one site. “There” is all those websites. The yes is smaller than the title there: it allows typing and not sending.
+card_site_public_type_not_send = There it can type, but not send.
+
+# The title of a card about a program on the person’s computer, and the question that they answer. An app without a readable name has to read as that, not as an app of this name.
+card_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Let this Fonso use an app without a readable name?
+       *[other] Let { $fonso } use an app without a readable name?
+     }
+   *[other] { $fonso ->
+        [missing] Let this Fonso use { $app }?
+       *[other] Let { $fonso } use { $app }?
+     }
+ }
+
+# Comes first in the running text of a card about an app that the person had allowed before. A warning: another program may stand behind the same name. What “it” may do follows, and there “it” is the Fonso, not the app.
+card_app_signature_changed = This app’s signature has changed since you allowed it. It may not be the same app any more.
+
+# What a yes to an app includes: the Fonso sees what the app shows and works in it, as a person would. Comes first, or after the warning above.
+card_app_access = It can read this app and act in it.
+
+# The same, right after the warning that the app may be another one by now. There “it” would be the app, so this sentence names the Fonso.
+card_app_access_named = { $fonso ->
+    [missing] This Fonso
+   *[other] { $fonso }
+ } can read this app and act in it.
+
+# The strongest sentence on these cards. Comes after what an app includes, if the app is a terminal, and also in the second line of the button for the whole computer. “As you” means with all rights of the person’s account on this computer.
+card_terminal_access = In a terminal it can run any command as you.
+
+# The last sentence about an app whose files aren’t protected. It gives the reason and the limit: the yes ends as soon as the app closes, because afterwards something else may start under its name. “This” is the yes, not the app.
+card_app_files_can_change = Other programs can change this app’s files, so this ends when it closes.
+
+# Comes after what an app includes, if the app is one in which others run, such as Python or Java. A warning: the yes reaches further than the name in the title says. Where the app has no readable name, the title has just said so, and a translation may say “this app”.
+card_shared_runtime = { $app ->
+    [missing] Different apps can run in an app without a readable name. Your yes covers all of them.
+   *[other] Different apps can run in { $app }. Your yes covers all of them.
+ }
+
+# A button: yes, for this one use and no more.
+card_allow_once = Allow once
+
+# A button: yes, as long as the app in the title runs. “It” is the app, not the Fonso and not the card.
+card_allow_until_closed = Allow until it closes
+
+# The title of a card about the person’s own mouse and keyboard. The Fonso would work on the screen in place of the person.
+card_mouse_keyboard_question = { $fonso ->
+    [missing] Let this Fonso use your mouse and keyboard?
+   *[other] Let { $fonso } use your mouse and keyboard?
+ }
+
+# What a yes to that title includes. “Any app”, with no exception: also one that the person never allowed by itself.
+card_mouse_keyboard_access = It can bring any app to the front, type, and move your pointer.
+
+# The title of the smaller card: only the mouse, only in this app, and only for the time named. All three limits have to stay.
+card_mouse_app_question = { $app ->
+    [missing] { $fonso ->
+        [missing] Let this Fonso use your mouse in an app without a readable name for { $time }?
+       *[other] Let { $fonso } use your mouse in an app without a readable name for { $time }?
+     }
+   *[other] { $fonso ->
+        [missing] Let this Fonso use your mouse in { $app } for { $time }?
+       *[other] Let { $fonso } use your mouse in { $app } for { $time }?
+     }
+ }
+
+# Comes first below that title. A side effect that would surprise the person: the window of this app may move in front of what they are doing.
+card_mouse_app_front = { $app ->
+    [missing] This app may come to the front.
+   *[other] { $app } may come to the front.
+ }
+
+# The last sentence of both cards about the mouse, and the way out. “It” is the Fonso, not the app that was named just before.
+card_mouse_stop = Move the mouse or press a key to stop it.
+
+# A button that allows far more than the title asks: every app on this computer, for the time named.
+card_computer_for_minutes = Allow the whole computer for { $time }
+
+# The second line of the button above. With these apps the Fonso also gets the person’s own mouse and keyboard. The sentence about the terminal can follow it, so this one may not say “except”.
+card_computer_for_minutes_detail = Every app, with your mouse and keyboard.
+
+# The button for the whole computer without an end. It leaves out terminals, and “except terminals” has to be on the button itself.
+card_computer_always = Always allow the whole computer, except terminals
+
+# The second line of the button above. “Other” is every app that isn’t a terminal, which the button has just left out.
+card_computer_always_detail = Every other app, with your mouse and keyboard.
+
+# The title of a card: the person signs in once, and the sign-in is kept in the Credential Vault for Fonsos to use. Not a password that is saved.
+card_login_capture_question = Save your { $site } login in the Credential Vault?
+
+# The first sentence below that title. Stress “yourself”: no Fonso does it, and the person’s usual browser window isn’t used.
+card_login_new_window = You sign in yourself, in a new browser window.
+
+# The next sentence. A side effect of some sites, not something that CortexKit does, and not of all sites.
+card_login_may_sign_out = Some sites then sign you out in your other browsers.
+
+# The last sentence, only on Windows. The folder in which the sign-in happens exists for a few minutes, and a backup program of another company could copy it in that time, with the sign-in inside. Windows’ own backup leaves it out.
+card_login_windows_backup = On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
+
+# The title of a card: a sign-in that the person has in their own browser is copied, so that the site also takes the Fonso browser for them.
+card_login_copy_question = Copy your { $site } login into the Fonso browser?
+
+# The text below that title. First what the yes opens: the site takes the Fonso for the person. Then the limit: the cookies, which hold the sign-in, stay hidden from it.
+card_login_copy_access = { $fonso ->
+    [missing] This Fonso
+   *[other] { $fonso }
+ } can then use this site as you. It can’t read the cookies themselves.
+
+# The title of a card that asks whether CortexKit may treat the last browser as closed. Only the record of it is forgotten, no sites, logins or history.
+card_browser_forget_question = Forget the last Fonso browser, so that a new one can open?
+
+# The text below that title: why CortexKit asks, and what still protects the person after a yes. The first “it” is CortexKit, the last one is the browser.
+card_browser_forget_recheck = After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+# The label of the row with the time at which that last browser was started, above what the check found.
+card_browser_started = Started
+
+# The title of a card after the folder with the browser profiles of the Fonsos was moved. The new place stands in a row below.
+card_browser_profiles_question = Use the Fonso browser profiles at their new location?
+
+# The text below that title. It reassures: no profile is lost. The profiles are those of the Fonso browser, as the title says, never the person’s own.
+card_browser_profiles_kept = { $count ->
+    [1] Keeps 1 browser profile.
+   *[other] Keeps { $count } browser profiles.
+ }

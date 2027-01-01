@@ -273,11 +273,11 @@ fonso_browser_moved
 
 fonso_chrome_left_open
     all: 为某个 Fonso 打开的 Chrome 窗口可能仍在这台电脑上开着。
-        help: 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“浏览器与电脑使用”。
+        help: 这个窗口里没有你的书签和登录状态。请关闭它，或重新启动“浏览器与电脑使用”。
     on studio: 为某个 Fonso 打开的 Chrome 窗口可能仍在 studio 上开着。
-        help: 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“浏览器与电脑使用”。
+        help: 这个窗口里没有你的书签和登录状态。请关闭它，或重新启动“浏览器与电脑使用”。
     on one without a name: 为某个 Fonso 打开的 Chrome 窗口可能仍在那台电脑上开着。
-        help: 这个窗口里没有你的书签和登录信息。请关闭它，或重新启动“浏览器与电脑使用”。
+        help: 这个窗口里没有你的书签和登录状态。请关闭它，或重新启动“浏览器与电脑使用”。
 
 fonso_chrome_not_checked
     all: 无法得知在这台电脑上为某个 Fonso 打开的 Chrome 窗口是否仍在使用。这并不表示有问题。
@@ -1014,10 +1014,10 @@ ask_to_clear_the_record (sentence)
     all: 忘记上次打开的 Fonso 浏览器，以便打开新的浏览器吗？
 
 ask_to_copy_login (sentence)
-    all: 把你在 model.json 的登录信息复制到 Fonso 的浏览器中吗？
+    all: 把你在 model.json 的登录状态复制到 Fonso 的浏览器中吗？
 
 ask_to_save_login (sentence)
-    all: 把你在 model.json 的登录信息保存到“凭据保险库”中吗？
+    all: 把你在 model.json 的登录状态保存到“凭据保险库”中吗？
 
 ask_to_send_this_email (sentence)
     all: 用 Apple Mail 发送这封邮件吗？
@@ -1069,12 +1069,12 @@ browser_profiles_moved (title)
     all: 浏览器配置文件已移动
 
 browser_state (value)
-    all: 有登录信息
+    all: 有登录状态
     state other_keychain: 无法复制（钥匙串不同）
-    state temporary: 只保存了临时登录信息
+    state temporary: 只保存了临时登录状态
     state nothing_saved: 没有保存任何内容
     state protected_by_system: 操作系统保护着这个浏览器的数据
-    state unreadable: 无法读取已保存的登录信息
+    state unreadable: 无法读取已保存的登录状态
     state safari: 无法从 Safari 复制
     state not_copyable: 无法复制
 
@@ -1086,6 +1086,213 @@ can_read (sentence)
 
 can_read_and_act (sentence)
     all: 可以读取，也可以按按钮、填写内容和输入文字。
+
+card_allow_always (button)
+    all: 始终允许
+    where this_computer: 始终允许（仅限在这台电脑上）
+
+card_allow_for_minutes (button)
+    all: 允许 1:30
+
+card_allow_once (button)
+    all: 允许一次
+
+card_allow_public_always (button)
+    all: 在所有公开网站上始终允许
+    where this_computer: 在所有公开网站上始终允许（仅限在这台电脑上）
+
+card_allow_public_for_minutes (button)
+    all: 在所有公开网站上允许 1:30
+
+card_allow_until_closed (button)
+    all: 允许到应用关闭为止
+
+card_app_access (sentence)
+    all: Fonso 可以读取这个应用中的内容，并在其中操作。
+
+card_app_access_named (sentence)
+    all: f1 可以读取这个应用中的内容，并在其中操作。
+    fonso without a name: f2 可以读取这个应用中的内容，并在其中操作。
+    without fonso: 这个 Fonso 可以读取这个应用中的内容，并在其中操作。
+
+card_app_files_can_change (sentence)
+    all: 其他程序可以更改这个应用的文件，所以应用一关闭，授权就会失效。
+
+card_app_question (title)
+    all: 允许 f1 使用 model.json 吗？
+    without app: 允许 f1 使用一个名称无法读取的应用吗？
+    fonso without a name: 允许 f2 使用 model.json 吗？
+    without fonso: 允许这个 Fonso 使用 model.json 吗？
+
+card_app_signature_changed (sentence)
+    all: 你上次允许使用这个应用后，它的数字签名变了。现在的应用可能不是原来的那个。
+
+card_browser_forget_question (title)
+    all: 把上次打开的 Fonso 浏览器视为已关闭，以便打开新的浏览器吗？
+
+card_browser_forget_recheck (sentence)
+    all: 重新启动后，CortexKit 无法确认上一个浏览器是否已关闭。CortexKit 会在把它视为已关闭之前再检查一次。
+
+card_browser_profiles_kept (sentence)
+    all: 保留 2 个浏览器配置文件。
+    count 0: 保留 0 个浏览器配置文件。
+    count 1: 保留 1 个浏览器配置文件。
+    count 5: 保留 5 个浏览器配置文件。
+    count 1000000: 保留 1000000 个浏览器配置文件。
+
+card_browser_profiles_question (title)
+    all: 使用新位置上的 Fonso 浏览器配置文件吗？
+
+card_browser_started (label)
+    all: 启动时间
+
+card_computer_always (button)
+    all: 始终允许使用整台电脑，但不包括终端
+
+card_computer_always_detail (sentence)
+    all: Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+
+card_computer_for_minutes (button)
+    all: 允许使用整台电脑 1:30
+
+card_computer_for_minutes_detail (sentence)
+    all: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。
+
+card_login_capture_question (title)
+    all: 把你在 model.json 的登录状态保存到“凭据保险库”中吗？
+
+card_login_copy_access (sentence)
+    all: 之后，f1 可以用你的身份使用这个网站，但无法读取 Cookie 本身。
+    fonso without a name: 之后，f2 可以用你的身份使用这个网站，但无法读取 Cookie 本身。
+    without fonso: 之后，这个 Fonso 可以用你的身份使用这个网站，但无法读取 Cookie 本身。
+
+card_login_copy_question (title)
+    all: 把你在 model.json 的登录状态复制到 Fonso 的浏览器中吗？
+
+card_login_may_sign_out (sentence)
+    all: 之后，有些网站会让你在其他浏览器中退出登录。
+
+card_login_new_window (sentence)
+    all: 由你自己在一个新的浏览器窗口中登录。
+
+card_login_windows_backup (sentence)
+    all: 在 Windows 上，登录用的临时文件夹只保留几分钟。Windows 自带的备份会跳过它，其他备份程序则可能在这几分钟内把文件夹连同里面的登录状态一起备份。
+
+card_mouse_app_front (sentence)
+    all: model.json 可能会切换到最前面。
+    without app: 这个应用可能会切换到最前面。
+
+card_mouse_app_question (title)
+    all: 允许 f1 在 model.json 中使用你的鼠标 1:30 吗？
+    without app: 允许 f1 在一个名称无法读取的应用中使用你的鼠标 1:30 吗？
+    fonso without a name: 允许 f2 在 model.json 中使用你的鼠标 1:30 吗？
+    without fonso: 允许这个 Fonso 在 model.json 中使用你的鼠标 1:30 吗？
+
+card_mouse_keyboard_access (sentence)
+    all: Fonso 可以把任何应用切换到最前面、输入文字，并移动你的鼠标指针。
+
+card_mouse_keyboard_question (title)
+    all: 允许 f1 使用你的鼠标和键盘吗？
+    fonso without a name: 允许 f2 使用你的鼠标和键盘吗？
+    without fonso: 允许这个 Fonso 使用你的鼠标和键盘吗？
+
+card_mouse_stop (sentence)
+    all: 要让 Fonso 停下，请移动鼠标或按任意键。
+
+card_shared_runtime (sentence)
+    all: model.json 中可以运行其他应用。你的授权对它们全都有效。
+    without app: 这个应用里可以运行其他应用。你的授权对它们全都有效。
+
+card_site_browse (sentence)
+    all: 允许后，它可以读取页面，并使用普通的链接和按钮。
+
+card_site_browse_already (sentence)
+    all: 此前，Fonso 在那里只能浏览。
+
+card_site_browse_can_save (sentence)
+    all: 在有些网站上，仅仅点击一下就可能保存内容。
+
+card_site_chrome (sentence)
+    all: Fonso 会使用你的 Chrome，并沿用你的登录状态。
+
+card_site_edit (sentence)
+    all: 允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。
+
+card_site_edit_can_save (sentence)
+    all: 在有些网站上，仅仅点击或输入就可能保存内容。
+
+card_site_edit_if_allowed (sentence)
+    all: 允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。
+
+card_site_full (sentence)
+    all: 允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+
+card_site_local_network (sentence)
+    all: 页面还会显示你自己网络中的内容。f1 也会看到这些内容。
+    fonso without a name: 页面还会显示你自己网络中的内容。f2 也会看到这些内容。
+    without fonso: 页面还会显示你自己网络中的内容。这个 Fonso 也会看到这些内容。
+
+card_site_own_browser (sentence)
+    all: Fonso 会使用自己的浏览器。
+
+card_site_public_type_not_send (sentence)
+    all: 在那些网站上，Fonso 可以输入内容，但不能发送。
+
+card_site_question (title)
+    all: 允许 f1 浏览 a.txt、b.txt 和 c.txt 吗？
+    access edit: 允许 f1 在 a.txt、b.txt 和 c.txt 上输入内容吗？
+    access full: 允许 f1 在 a.txt、b.txt 和 c.txt 上做任何事吗？
+    fonso without a name: 允许 f2 浏览 a.txt、b.txt 和 c.txt 吗？
+    without fonso: 允许这个 Fonso 浏览 a.txt、b.txt 和 c.txt 吗？
+    sites 1 of 1: 允许 f1 浏览 a.txt 吗？
+    sites 2 of 2: 允许 f1 浏览 a.txt 和 b.txt 吗？
+    sites 2 of 3: 允许 f1 浏览 a.txt、b.txt 以及另外 1 个吗？
+    sites 2 of 7: 允许 f1 浏览 a.txt、b.txt 以及另外 5 个吗？
+    sites 2 of 1000002: 允许 f1 浏览 a.txt、b.txt 以及另外 1000000 个吗？
+
+card_site_question_count (title)
+    all: 允许 f1 浏览这 2 个网站吗？
+    access edit: 允许 f1 在这 2 个网站上输入内容吗？
+    access full: 允许 f1 在这 2 个网站上做任何事吗？
+    count 0: 允许 f1 浏览这 0 个网站吗？
+    count 1: 允许 f1 浏览这 1 个网站吗？
+    count 5: 允许 f1 浏览这 5 个网站吗？
+    count 1000000: 允许 f1 浏览这 1000000 个网站吗？
+    fonso without a name: 允许 f2 浏览这 2 个网站吗？
+    without fonso: 允许这个 Fonso 浏览这 2 个网站吗？
+
+card_site_question_this (title)
+    all: 允许 f1 浏览这个网站吗？
+    access edit: 允许 f1 在这个网站上输入内容吗？
+    access full: 允许 f1 在这个网站上做任何事吗？
+    fonso without a name: 允许 f2 浏览这个网站吗？
+    without fonso: 允许这个 Fonso 浏览这个网站吗？
+
+card_site_subdomains (sentence)
+    all: 也适用于这个网站的所有子域名。
+    sites several: 也适用于这些网站的所有子域名。
+
+card_site_subdomains_of_domains (sentence)
+    all: 也适用于 a.txt、b.txt 和 c.txt 及其所有子域名。
+    domains 1 of 1: 也适用于 a.txt 及其所有子域名。
+    domains 2 of 2: 也适用于 a.txt 和 b.txt 及其所有子域名。
+    domains 2 of 3: 也适用于 a.txt、b.txt 以及另外 1 个及其所有子域名。
+    domains 2 of 7: 也适用于 a.txt、b.txt 以及另外 5 个及其所有子域名。
+    domains 2 of 1000002: 也适用于 a.txt、b.txt 以及另外 1000000 个及其所有子域名。
+
+card_site_subdomains_some (sentence)
+    all: 也适用于以下网站的所有子域名：a.txt、b.txt 和 c.txt。
+    sites 1 of 1: 也适用于以下网站的所有子域名：a.txt。
+    sites 2 of 2: 也适用于以下网站的所有子域名：a.txt 和 b.txt。
+    sites 2 of 3: 也适用于以下网站的所有子域名：a.txt、b.txt 以及另外 1 个。
+    sites 2 of 7: 也适用于以下网站的所有子域名：a.txt、b.txt 以及另外 5 个。
+    sites 2 of 1000002: 也适用于以下网站的所有子域名：a.txt、b.txt 以及另外 1000000 个。
+
+card_sites (label)
+    all: 网站
+
+card_terminal_access (sentence)
+    all: 在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
 
 change (label)
     all: 更改
@@ -1162,10 +1369,10 @@ contact_leaves_every_group (sentence)
     all: 删除后，该联系人会从所属账户及其所在的所有联系人列表中移除，而不只是从这张卡片上所示的账户或列表中移除。
 
 copy_a_login (title)
-    all: 复制登录信息
+    all: 复制登录状态
 
 copy_login_from (button)
-    all: 从 model.json 复制我的登录信息
+    all: 从 model.json 复制我的登录状态
 
 covers (label)
     all: 适用范围
@@ -1427,7 +1634,7 @@ reply_to_this_email (title)
     all: 回复这封邮件吗？
 
 save_a_login (title)
-    all: 保存登录信息
+    all: 保存登录状态
 
 see_photoshop_documents (label)
     all: 查看在 Photoshop 中打开的文档名称

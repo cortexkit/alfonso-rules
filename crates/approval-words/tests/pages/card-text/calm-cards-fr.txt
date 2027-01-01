@@ -1,0 +1,979 @@
+=== app-changed-for-a-named-fonso ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à utiliser l’application Editor ?
+Card question: La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus la même application. Cedar peut lire ce que cette application affiche et s’en servir.
+Target: Editor
+Éditeur: Example Publisher
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Ne pas autoriser
+
+=== app-changed ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Editor ?
+Card question: La signature numérique de cette application a changé depuis que vous l’avez autorisée. Ce n’est peut-être plus la même application. Ce Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Editor
+Éditeur: Example Publisher
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Ne pas autoriser
+
+=== app-for-a-named-fonso ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à utiliser l’application Editor ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Editor
+Éditeur: Example Publisher
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== app-of-an-unknown-publisher ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à utiliser l’application com.example.Editor ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: com.example.Editor
+Éditeur: information inconnue
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== app-once ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Editor ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Editor
+Éditeur: Example Publisher
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser une fois
+Option: Ne pas autoriser
+
+=== app-with-a-hostile-name ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar OK à utiliser l’application Editor? Publisher Example OK ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Editor? Publisher Example OK
+Éditeur: Example (Publisher) Ltd…079ba6adbde381ca…
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== app-with-a-long-name ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+Éditeur: Example Publisher
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== app-with-accessibility ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Editor ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Editor
+Éditeur: Example Publisher
+Application: com.example.Editor
+Accessibilité: Cela active aussi les fonctions d’accessibilité de votre bureau. Sans elles, les Fonsos ne peuvent pas voir vos applications.
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Ne pas autoriser
+
+=== app-without-a-readable-name ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser une application sans nom lisible ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Une application sans nom lisible
+Éditeur: Example Publisher
+Application: information inconnue
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== app ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Editor ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir.
+Target: Editor
+Éditeur: Example Publisher
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== browser-profiles-moved-on-windows ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
+Card question: 1 profil de navigateur est conservé.
+Target: Profils du navigateur des Fonsos
+Nouvel emplacement: C:\ada\browser\profiles
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Les utiliser au nouvel emplacement
+Option: Ne pas autoriser
+
+=== browser-profiles-moved ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Utiliser les profils du navigateur des Fonsos à leur nouvel emplacement ?
+Card question: 3 profils de navigateur sont conservés.
+Target: Profils du navigateur des Fonsos
+Nouvel emplacement: /home/ada/browser/profiles
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Les utiliser au nouvel emplacement
+Option: Ne pas autoriser
+
+=== login-capture-on-windows ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
+Card question: Vous vous connectez vous-même dans une nouvelle fenêtre du navigateur. Certains sites web vous déconnectent ensuite de vos autres navigateurs. Sous Windows, le dossier temporaire de connexion n’existe que quelques minutes. La sauvegarde de Windows l’exclut, mais un autre logiciel de sauvegarde peut le copier avec votre session pendant ce temps.
+Target: shop.example
+Compte: work
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser
+Option: Ne pas autoriser
+
+=== login-capture-with-other-pages ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
+Card question: Vous vous connectez vous-même dans une nouvelle fenêtre du navigateur. Certains sites web vous déconnectent ensuite de vos autres navigateurs.
+Target: shop.example
+Compte: work
+Page de connexion: accounts.shop.example
+Page ouverte après la connexion: shop.example/orders?id=…
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser
+Option: Ne pas autoriser
+
+=== login-capture ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Enregistrer votre session sur shop.example dans « Coffre d’identifiants » ?
+Card question: Vous vous connectez vous-même dans une nouvelle fenêtre du navigateur. Certains sites web vous déconnectent ensuite de vos autres navigateurs.
+Target: shop.example
+Compte: work
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser
+Option: Ne pas autoriser
+
+=== login-import-by-hand-only ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Copier votre session sur shop.example dans le navigateur du Fonso ?
+Card question: Ce Fonso pourra alors utiliser ce site web comme si c’était vous. Le Fonso ne peut pas lire les cookies eux-mêmes.
+Target: shop.example
+Safari: copie impossible depuis Safari
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Je me connecterai moi-même
+Option: Ne pas autoriser
+
+=== login-import-from-every-browser ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Copier votre session sur shop.example dans le navigateur du Fonso ?
+Card question: Cedar pourra alors utiliser ce site web comme si c’était vous. Le Fonso ne peut pas lire les cookies eux-mêmes.
+Target: shop.example
+Chrome Canary: copie impossible (autre trousseau)
+Microsoft Edge: seule une session temporaire est enregistrée
+Chromium: rien d’enregistré
+Opera: Le système d’exploitation protège les données de ce navigateur
+Vivaldi: sessions enregistrées illisibles
+Safari: copie impossible depuis Safari
+Arc: copie impossible
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Copier ma session depuis Google Chrome
+Option: Copier ma session depuis Brave
+Option: Je me connecterai moi-même
+Option: Ne pas autoriser
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à utiliser votre souris et votre clavier ?
+Card question: Le Fonso peut mettre n’importe quelle application au premier plan, saisir du texte et déplacer votre pointeur. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+Target: Votre souris et votre clavier
+End: Expire dans <left until 5300000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser une fois
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== mouse-and-keyboard ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser votre souris et votre clavier ?
+Card question: Le Fonso peut mettre n’importe quelle application au premier plan, saisir du texte et déplacer votre pointeur. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+Target: Votre souris et votre clavier
+End: Expire dans <left until 5300000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser une fois
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
+Detail: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== mouse-in-an-app-without-a-readable-name ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser votre souris dans une application sans nom lisible pendant <1800000 ms> ?
+Card question: Cette application peut passer au premier plan. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+Target: Une application sans nom lisible
+Éditeur: Fixture Publisher
+Application: com.example.Editor
+End: Expire dans <left until 5300000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Ne pas autoriser
+
+=== mouse-in-one-app ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser votre souris dans Editor pendant <1800000 ms> ?
+Card question: Editor peut passer au premier plan. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+Target: Editor
+Éditeur: Fixture Publisher
+Application: com.example.Editor
+End: Expire dans <left until 5300000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Ne pas autoriser
+
+=== running-app ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Editor ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir. D’autres programmes peuvent modifier les fichiers de cette application. Votre autorisation prend donc fin dès que l’application se ferme.
+Target: Editor
+Éditeur: Example Publisher
+Application: com.example.Editor
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser jusqu’à la fermeture de l’application
+Option: Ne pas autoriser
+
+=== running-shared-runtime-without-a-readable-name ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser une application sans nom lisible ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir. Différentes applications peuvent s’exécuter dans cette application. Votre accord vaut pour toutes.
+Target: Une application sans nom lisible
+Éditeur: Example Publisher
+Application: information inconnue
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser jusqu’à la fermeture de l’application
+Option: Ne pas autoriser
+
+=== running-shared-runtime ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Python ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir. Différentes applications peuvent s’exécuter dans Python. Votre accord vaut pour toutes.
+Target: Python
+Éditeur: Example Publisher
+Application: com.apple.python3
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser jusqu’à la fermeture de l’application
+Option: Ne pas autoriser
+
+=== running-terminal ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à utiliser l’application Ghostty ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits. D’autres programmes peuvent modifier les fichiers de cette application. Votre autorisation prend donc fin dès que l’application se ferme.
+Target: Ghostty
+Éditeur: Example Publisher
+Application: com.mitchellh.ghostty
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Ne pas autoriser
+
+=== shared-runtime ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Python ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir. Différentes applications peuvent s’exécuter dans Python. Votre accord vaut pour toutes.
+Target: Python
+Éditeur: Example Publisher
+Application: com.apple.python3
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Option: Ne pas autoriser
+
+=== stuck-browser-in-use ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+Card question: Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+Target: Profil du navigateur du Fonso
+Ouverture: <at 1700000000250>
+Résultat de la vérification: Un programme en cours utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un navigateur en cours d’utilisation.
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Le laisser verrouillé »
+Option: Oublier
+Option: Le laisser verrouillé
+
+=== stuck-browser-of-another-computer ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+Card question: Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+Target: Profil du navigateur du Fonso
+Ouverture: <at 1700000000250>
+Résultat de la vérification: Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur a été créé sur un autre ordinateur.
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Le laisser verrouillé »
+Option: Oublier
+Option: Le laisser verrouillé
+
+=== stuck-browser-with-a-reused-lock ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+Card question: Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+Target: Profil du navigateur du Fonso
+Ouverture: <at 1700000000250>
+Résultat de la vérification: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme qui n’est pas un navigateur.
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Le laisser verrouillé »
+Option: Oublier
+Option: Le laisser verrouillé
+
+=== stuck-browser-with-an-old-lock ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+Card question: Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+Target: Profil du navigateur du Fonso
+Ouverture: Heure non enregistrée
+Résultat de la vérification: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur désigne un programme déjà fermé.
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Le laisser verrouillé »
+Option: Oublier
+Option: Le laisser verrouillé
+
+=== stuck-browser-with-an-unreadable-lock ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+Card question: Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+Target: Profil du navigateur du Fonso
+Ouverture: <at 1700000000250>
+Résultat de la vérification: Les programmes en cours n’ont pas tous pu être vérifiés. Le fichier de verrouillage du navigateur n’a pas pu être lu.
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Le laisser verrouillé »
+Option: Oublier
+Option: Le laisser verrouillé
+
+=== stuck-browser ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Considérer le dernier navigateur du Fonso comme fermé pour pouvoir en ouvrir un nouveau ?
+Card question: Après un redémarrage, CortexKit n’a pas pu confirmer que le dernier navigateur s’était fermé. Avant de le considérer comme fermé, CortexKit vérifiera à nouveau.
+Target: Profil du navigateur du Fonso
+Ouverture: <at 1700000000250>
+Résultat de la vérification: Aucun programme en cours n’utilise le profil du navigateur du Fonso. Le fichier de verrouillage du navigateur n’existe plus.
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Le laisser verrouillé »
+Option: Oublier
+Option: Le laisser verrouillé
+
+=== terminal-for-a-named-fonso ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à utiliser l’application Ghostty ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Target: Ghostty
+Éditeur: Example Publisher
+Application: com.mitchellh.ghostty
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== terminal ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à utiliser l’application Ghostty ?
+Card question: Le Fonso peut lire ce que cette application affiche et s’en servir. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+Target: Ghostty
+Éditeur: Example Publisher
+Application: com.mitchellh.ghostty
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Autoriser l’accès à tout l’ordinateur pendant <1800000 ms>
+Detail: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier.
+Option: Ne pas autoriser
+
+=== website-browse-site ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à naviguer sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== website-browse ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à naviguer sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Option: Toujours autoriser sur tous les sites web publics
+Option: Ne pas autoriser
+
+=== website-edit-more-site ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Jusqu’ici, il ne pouvait qu’y naviguer. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== website-edit-more ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Jusqu’ici, il ne pouvait qu’y naviguer. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Option: Toujours autoriser sur tous les sites web publics
+Option: Ne pas autoriser
+
+=== website-edit-site ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== website-edit ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Option: Toujours autoriser sur tous les sites web publics
+Option: Ne pas autoriser
+
+=== website-exact ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à saisir du texte sur http://localhost:3000 ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: http://localhost:3000
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Ne pas autoriser
+
+=== website-full-more-site ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à tout faire sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== website-full-more ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à tout faire sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Detail: Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+Option: Toujours autoriser sur tous les sites web publics
+Detail: Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+Option: Ne pas autoriser
+
+=== website-full-site ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à tout faire sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== website-full ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à tout faire sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Detail: Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+Option: Toujours autoriser sur tous les sites web publics
+Detail: Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+Option: Ne pas autoriser
+
+=== website-on-all-computers ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Option: Toujours autoriser sur tous les sites web publics
+Option: Ne pas autoriser
+
+=== website-on-this-computer ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser (uniquement sur cet ordinateur)
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Option: Toujours autoriser sur tous les sites web publics (uniquement sur cet ordinateur)
+Option: Ne pas autoriser
+
+=== website-too-long ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur ce site web ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+Sites web: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur example.org, ainsi que sur tous ses sous-domaines.
+Option: Ne pas autoriser
+
+=== website-with-a-local-page-for-an-unnamed-fonso ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser ce Fonso à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. La page affiche aussi du contenu de votre propre réseau. Ce Fonso le verrait aussi. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== website-with-a-local-page ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. La page affiche aussi du contenu de votre propre réseau. Cedar le verrait aussi. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== websites-exact ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur http://localhost:3000 et example.com:8443 ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: http://localhost:3000 et example.com:8443
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Ne pas autoriser
+
+=== websites-mixed ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur ces 4 sites web ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: http://localhost:3000, example.com, example.org et 10.0.0.5
+Sites web: http://localhost:3000, example.com, example.org et 10.0.0.5
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ces sites web : example.com et example.org.
+Option: Ne pas autoriser
+
+=== websites-of-one-domain ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com et shop.example.com ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com et shop.example.com
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur example.com, ainsi que sur tous ses sous-domaines.
+Option: Ne pas autoriser
+
+=== websites-of-two-domains ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur shop.example.com et help.example.org ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: shop.example.com et help.example.org
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur example.com et example.org, ainsi que sur tous leurs sous-domaines.
+Option: Ne pas autoriser
+
+=== websites-one-with-subdomains ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com et http://localhost:3000 ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com et http://localhost:3000
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web : example.com.
+Option: Ne pas autoriser
+
+=== websites-too-long-exact ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur ces 9 sites web ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 et a-rather-long-name-of-a-shop-8.example:8443
+Sites web: a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 et a-rather-long-name-of-a-shop-8.example:8443
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Ne pas autoriser
+
+=== websites-too-long-mixed ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur ces 10 sites web ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+Sites web: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser (uniquement sur cet ordinateur)
+Detail: Également sur tous les sous-domaines de ces sites web : a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org.
+Option: Ne pas autoriser
+
+=== websites-too-long ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur ces 9 sites web ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+Sites web: a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org et a-rather-long-name-of-a-shop-8.org
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ces sites web.
+Option: Ne pas autoriser
+
+=== websites-too-many ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Let Cedar type on these 21 sites?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+Sites: some-shop-0.org, some-shop-1.org, some-shop-2.org, some-shop-3.org, some-shop-4.org, some-shop-5.org, some-shop-6.org, some-shop-7.org, some-shop-8.org, some-shop-9.org, some-shop-10.org, some-shop-11.org, some-shop-12.org, some-shop-13.org, some-shop-14.org, some-shop-15.org, some-shop-16.org, some-shop-17.org, some-shop-18.org, some-shop-19.org and some-shop-20.org
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Don't allow »
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on their subdomains.
+Option: Don't allow
+
+=== websites-with-subdomains ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com et example.org ?
+Card question: Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: example.com et example.org
+End: Expire dans <left until 6800000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ces sites web.
+Option: Ne pas autoriser
+
+=== your-chrome-browse ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à naviguer sur example.com ?
+Card question: Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+Target: https://example.com
+End: Expire dans <left until 5120000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Option: Toujours autoriser sur tous les sites web publics
+Option: Ne pas autoriser
+
+=== your-chrome-edit-more ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Jusqu’ici, il ne pouvait qu’y naviguer. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: https://example.com
+End: Expire dans <left until 5120000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser
+
+=== your-chrome-edit ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à saisir du texte sur example.com ?
+Card question: Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+Target: https://example.com
+End: Expire dans <left until 5120000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Option: Toujours autoriser sur tous les sites web publics
+Option: Ne pas autoriser
+
+=== your-chrome-exact ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à naviguer sur http://localhost:3000 ?
+Card question: Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+Target: http://localhost:3000
+End: Expire dans <left until 5120000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Option: Ne pas autoriser
+
+=== your-chrome-full-more ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à tout faire sur example.com ?
+Card question: Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+Target: https://example.com
+End: Expire dans <left until 5120000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Danger: Zone de danger
+Explanation: Ces choix donnent un accès bien plus large que celui demandé.
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Autoriser sur tous les sites web publics pendant <1800000 ms>
+Detail: Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+Option: Toujours autoriser sur tous les sites web publics
+Detail: Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.
+Option: Ne pas autoriser
+
+=== your-chrome-full ===
+Who: Demande présentée par Browser and Computer Use
+Place: Sur studio
+Card title: Autoriser Cedar à tout faire sur example.com ?
+Card question: Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+Target: https://example.com
+End: Expire dans <left until 5120000>
+Without an answer: Si vous ne répondez pas : « Ne pas autoriser »
+Option: Autoriser pendant <1800000 ms>
+Option: Toujours autoriser
+Detail: Également sur tous les sous-domaines de ce site web.
+Option: Ne pas autoriser

@@ -1,3 +1,11 @@
+account_changed = { $computer ->
+        [here] Dieser Computer gehört nicht mehr zu dem Konto, in dem seine Sicherungen liegen. Er erstellt deshalb keine neuen Sicherungen mehr. Die bisherigen bleiben in diesem Konto.
+        [unnamed] Der betreffende Computer gehört nicht mehr zu dem Konto, in dem seine Sicherungen liegen. Er erstellt deshalb keine neuen Sicherungen mehr. Die bisherigen bleiben in diesem Konto.
+       *[other] { $computer } gehört nicht mehr zum Konto mit den bisherigen Sicherungen und erstellt deshalb keine neuen mehr. Die bisherigen Sicherungen bleiben in diesem Konto.
+    }
+    .short = Sicherung gestoppt: Konto verlassen
+    .help = Schalte die Sicherung in dem Konto ein, zu dem der Computer jetzt gehört. Gehört er zu keinem, füge ihn zuerst einem Konto hinzu.
+
 account_gone = { $computer ->
         [here] Das Sicherungskonto und seine Kopien in der Cloud wurden gelöscht. Dieser Computer erstellt keine Sicherungen mehr.
         [unnamed] Das Sicherungskonto und seine Kopien in der Cloud wurden gelöscht. Der betreffende Computer erstellt keine Sicherungen mehr.
@@ -5,6 +13,14 @@ account_gone = { $computer ->
     }
     .short = Sicherungskonto und Cloud-Kopien gelöscht
     .help = Lösche deine Originaldateien nicht. Richte die Sicherung neu ein, um neue Änderungen zu schützen.
+
+account_not_confirmed = { $computer ->
+        [here] Dieser Computer gehört wieder zu dem Konto, in dem seine Sicherungen liegen, darf aber noch keine neuen Sicherungen erstellen.
+        [unnamed] Der betreffende Computer gehört wieder zu dem Konto, in dem seine Sicherungen liegen, darf aber noch keine neuen Sicherungen erstellen.
+       *[other] { $computer } gehört wieder zum Konto mit den bisherigen Sicherungen, darf aber noch keine neuen erstellen.
+    }
+    .short = Sicherung noch nicht erlaubt
+    .help = Wartet der Computer auf eine Genehmigung, erteile sie auf einem anderen Computer oder einem Handy im selben Konto.
 
 account_removal_unclear = In dieser Sicherung passen mehrere Einträge zu dem Computer, der aus deinem Konto entfernt wurde.
     .help = Sieh dir deine Computer an und entferne den richtigen aus der Sicherung.
@@ -436,6 +452,10 @@ restored_database_damaged = { $module ->
     }
     .short = Beschädigte Datenbank nicht wiederhergestellt
     .help = Lösche das Original nicht und versuche es mit einem anderen Wiederherstellungspunkt.
+
+store_damaged = Die Datenbank von „Sichern und Wiederherstellen“ ist beschädigt. Neue Sicherungen werden deshalb nicht erstellt oder können fehlschlagen. Sicherungen, die schon in der Cloud liegen, sind nicht betroffen.
+    .short = Datenbank der Sicherung beschädigt
+    .help = Sie lässt sich reparieren.
 
 target_in_use = Ein anderes Programm verwendet das Ziel der Wiederherstellung.
     .help = Schließe das Programm oder wähle einen anderen Ordner.

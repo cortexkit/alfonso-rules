@@ -1,0 +1,147 @@
+//! What one computer's line says on the page with the updates.
+
+use crate::{
+    rules::{FromHere, Reach, Seen, number},
+    snapshot::{ItsWord, Progress, Served, Snapshot},
+};
+
+/// What a computer's line says. What stands further up here goes before what stands below it.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Offer {
+    /// An update is under way there. Only a connected computer can say so.
+    Running(Progress),
+    /// It's off.
+    Off {
+        /// How many updates it had when it said so last. `None` if nobody knows.
+        updates: Option<u32>,
+    },
+    /// Its CortexKit is too old to say anything.
+    TooOld,
+    /// It doesn't show its parts to this device, so its updates aren't known either.
+    Refused,
+    /// Its last check has found nothing new.
+    UpToDate,
+    /// The person has switched updates from this device off there.
+    SwitchedOff,
+    /// What the person confirms on this device doesn't count there yet.
+    DoesntCount,
+    /// It can't be updated from here at the moment.
+    Not(Why),
+    /// There are updates.
+    Updates {
+        /// How many, at least one.
+        count: u32,
+        /// The plan that an update from here carries out, and that the person says yes to. **Without one it can't be started from here:**
+        /// either the computer doesn't say that it's possible, or this device doesn't know whether it may.
+        plan_digest: Option<String>,
+    },
+    /// Nobody can say whether there are updates.
+    Unknown,
+}
+
+/// Why a computer can't be updated from here.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Why {
+    /// It asks the person itself, in front of its own screen.
+    AsksThere,
+    /// Its disk has no room for the backup before the update.
+    NoRoom,
+    /// Something has to be finished there first.
+    Unfinished,
+    /// It doesn't know yet whether there are updates.
+    NotChecked,
+    /// Something that this version doesn't know. What the computer says about it stands below the crate's own sentence.
+    Other(Option<Served>),
+}
+
+impl Why {
+    pub(crate) fn of(code: Option<&str>, sentence: Option<&Served>) -> Self {
+        match code {
+            Some("asks_there") => Self::AsksThere,
+            Some("no_room") => Self::NoRoom,
+            Some("unfinished") => Self::Unfinished,
+            Some("not_checked_yet") => Self::NotChecked,
+            _ => Self::Other(sentence.cloned()),
+        }
+    }
+}
+
+/// One computer's line. For the computer that the app runs on, neither [`Seen::updates_from_here`] and [`Seen::counts_there`] nor the
+/// computer's word on updates from elsewhere count, because it updates itself.
+#[must_use]
+pub fn offer(seen: &Seen<'_>) -> Offer {
+    match seen.reach {
+        Reach::TooOld => return Offer::TooOld,
+        Reach::Refused => return Offer::Refused,
+        Reach::Off { .. } => {
+            let updates = seen.known().and_then(waiting);
+            return Offer::Off { updates };
+        }
+        Reach::Connected => {}
+    }
+    let Some(snapshot) = seen.live() else {
+        return Offer::Unknown;
+    };
+    let code = match &snapshot.its_word {
+        ItsWord::Not { code, .. } => code.as_deref(),
+        _ => None,
+    };
+    if let Some(progress) = snapshot.goes_on() {
+        return Offer::Running(progress);
+    }
+    if code == Some("update_running") {
+        return Offer::Running(Progress::default());
+    }
+    let waiting = waiting(snapshot);
+    if waiting == Some(0) {
+        return Offer::UpToDate;
+    }
+    if !seen.here {
+        if seen.updates_from_here == FromHere::SwitchedOff {
+            return Offer::SwitchedOff;
+        }
+        if seen.counts_there == Some(false) {
+            return Offer::DoesntCount;
+        }
+        if let ItsWord::Not { sentence, .. } = &snapshot.its_word
+            && code != Some(NOTHING)
+        {
+            return Offer::Not(Why::of(code, sentence.as_ref()));
+        }
+    }
+    match waiting {
+        None => Offer::Unknown,
+        Some(count) => {
+            let is_possible = seen.here
+                || (seen.updates_from_here == FromHere::Offered
+                    && seen.counts_there == Some(true)
+                    && snapshot.its_word == ItsWord::Possible);
+            let digest = snapshot
+                .report
+                .as_ref()
+                .and_then(|report| report.digest.clone());
+            Offer::Updates {
+                count,
+                plan_digest: digest.filter(|_| is_possible),
+            }
+        }
+    }
+}
+
+/// The word with which a computer says that it's up to date.
+const NOTHING: &str = "nothing_to_update";
+
+/// How many updates a computer has. `None` if nobody can say: a report without a row says that there's nothing only if the list of releases
+/// could be read for it.
+pub(crate) fn waiting(snapshot: &Snapshot) -> Option<u32> {
+    let report = snapshot.report.as_ref();
+    let says_nothing = matches!(
+        &snapshot.its_word,
+        ItsWord::Not { code: Some(code), .. } if code == NOTHING
+    );
+    match report {
+        Some(report) if report.count > 0 => Some(number(report.count)),
+        Some(report) if report.is_complete => Some(0),
+        _ => says_nothing.then_some(0),
+    }
+}

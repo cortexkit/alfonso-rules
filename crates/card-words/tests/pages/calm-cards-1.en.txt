@@ -1,0 +1,1376 @@
+=== ability-calendars
+
+Let Cedar use Calendar?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Calendar
+
+
+    Calendars it may read
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-chats
+
+Let Cedar use Messages?
+
+@cortexkit · version 1.0.0
+It can read.
+To choose specific people instead, turn Messages on in Abilities.
+
+Messages
+
+
+    Chats it may read
+        ( ) All chats
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-contact-groups
+
+Let Cedar use Contacts?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Contacts
+
+
+    Contact groups it may read
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-for-an-unnamed-fonso
+
+Allow Test window?
+
+@acme · version 1.0.0
+Not audited by CortexKit.
+It can read.
+
+Test window
+
+
+    Apps it may use
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Sites it may open
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Writing in Apple Mail
+        ( ) Create draft emails in Mail
+        ( ) Send emails with Mail
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-mailboxes
+
+Let Cedar use Mail?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Mail
+
+
+    Mail it may read
+        ( ) Another account · all mailboxes except Junk, Spam and Trash
+        ( ) Another account · Inbox
+        ( ) Another account 1 · all mailboxes except Junk, Spam and Trash
+        ( ) Another account 1 · Inbox
+        ( ) Another account 2 · all mailboxes except Junk, Spam and Trash
+        ( ) Another account 2 · Mailbox
+        ( ) Google · all mailboxes except Junk, Spam and Trash
+        ( ) Google · Inbox · 1
+        ( ) Google · all mailboxes except Junk, Spam and Trash · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · all mailboxes except Junk, Spam and Trash
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · all mailboxes except Junk, Spam and Trash
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Another account · Alone
+        (+ 1)
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-mailboxes-in-a-flat-list
+
+Let Cedar use Mail?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Mail
+
+
+    Mail it may read
+        ( ) Another account · all mailboxes except Junk, Spam and Trash
+        ( ) Another account · Inbox
+        ( ) Another account 1 · all mailboxes except Junk, Spam and Trash
+        ( ) Another account 1 · Inbox
+        ( ) Another account 2 · all mailboxes except Junk, Spam and Trash
+        ( ) Another account 2 · Mailbox
+        ( ) Google · all mailboxes except Junk, Spam and Trash
+        ( ) Google · Inbox · 1
+        ( ) Google · all mailboxes except Junk, Spam and Trash · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · all mailboxes except Junk, Spam and Trash
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · all mailboxes except Junk, Spam and Trash
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Another account · Alone
+        (+ 1)
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-mailboxes-on-linux
+
+Let Cedar use Mail?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Mail
+
+
+    Mailboxes it may read
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-mailboxes-too-many
+
+Let Cedar use Mail?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Mail
+
+
+    Mail it may read
+        ( ) iCloud · all mailboxes except Junk, Spam and Trash
+        ( ) iCloud · Folder 000
+        ( ) iCloud · Folder 001
+        ( ) iCloud · Folder 002
+        ( ) iCloud · Folder 003
+        ( ) iCloud · Folder 004
+        (+ 494)
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-of-another-publisher
+
+Let Cedar use Test window?
+
+@acme · version 1.0.0
+Not audited by CortexKit.
+It can read.
+
+Test window
+
+
+    Apps it may use
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Sites it may open
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Writing in Apple Mail
+        ( ) Create draft emails in Mail
+        ( ) Send emails with Mail
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-one-calendar
+
+Let Cedar use Calendar?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Calendar
+
+
+    Calendars it may read
+        ( ) Work
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-one-contact-group
+
+Let Cedar use Contacts?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Contacts
+
+
+    Contact groups it may read
+        ( ) Work
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-one-mailbox
+
+Allow Mail?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Mail
+
+
+    Mail it may read
+        ( ) iCloud · all mailboxes except Junk, Spam and Trash
+        ( ) iCloud (ada@example.com) · Inbox
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-one-reminder-list
+
+Let Cedar use Reminders?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Reminders
+
+
+    Reminder lists it may read
+        ( ) Work
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-reminder-lists
+
+Let Cedar use Reminders?
+
+@cortexkit · version 1.0.0
+It can read.
+
+Reminders
+
+
+    Reminder lists it may read
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Allow ]
+[ Decline ]
+
+
+=== app
+
+Let this Fonso use Editor?
+
+It can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== app-changed
+
+Let this Fonso use Editor?
+
+This app’s signature has changed since you allowed it. It may not be the same app any more. This Fonso can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Don’t allow ]
+
+
+=== app-changed-for-a-named-fonso
+
+Let Cedar use Editor?
+
+This app’s signature has changed since you allowed it. It may not be the same app any more. Cedar can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Don’t allow ]
+
+
+=== app-for-a-named-fonso
+
+Let Cedar use Editor?
+
+It can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== app-of-an-unknown-publisher
+
+Let Cedar use com.example.Editor?
+
+It can read this app and act in it.
+
+com.example.Editor
+
+    Publisher | unknown
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== app-once
+
+Let this Fonso use Editor?
+
+It can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== app-with-a-hostile-name
+
+Let Cedar OK use Editor? Publisher Example OK?
+
+It can read this app and act in it.
+
+Editor? Publisher Example OK
+
+    Publisher | Example (Publisher) Ltd…079ba6adbde381ca…
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== app-with-a-long-name
+
+Let this Fonso use Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…?
+
+It can read this app and act in it.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== app-with-accessibility
+
+Let this Fonso use Editor?
+
+It can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+    Accessibility | This also switches on your desktop’s accessibility support. Without it, Fonsos can’t see your apps.
+
+[ Allow for 30 minutes ]
+[ Don’t allow ]
+
+
+=== app-without-a-readable-name
+
+Let this Fonso use an app without a readable name?
+
+It can read this app and act in it.
+
+an app without a readable name
+
+    Publisher | Example Publisher
+    App | unknown
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== browser-profiles-moved
+
+Use the Fonso browser profiles at their new location?
+
+Keeps 3 browser profiles.
+
+the Fonso browser profiles
+
+    New location | /home/ada/browser/profiles
+
+[ Use them here ]
+[ Don’t allow ]
+
+
+=== browser-profiles-moved-on-windows
+
+Use the Fonso browser profiles at their new location?
+
+Keeps 1 browser profile.
+
+the Fonso browser profiles
+
+    New location | C:\ada\browser\profiles
+
+[ Use them here ]
+[ Don’t allow ]
+
+
+=== login-capture
+
+Save your shop.example login in the Credential Vault?
+
+You sign in yourself, in a new browser window. Some sites then sign you out in your other browsers.
+
+shop.example
+
+    Account | work
+
+[ Allow ]
+[ Don’t allow ]
+
+
+=== login-capture-on-windows
+
+Save your shop.example login in the Credential Vault?
+
+You sign in yourself, in a new browser window. Some sites then sign you out in your other browsers. On Windows, the temporary sign-in folder isn’t excluded from backup programs other than Windows’ own, for the few minutes it exists.
+
+shop.example
+
+    Account | work
+
+[ Allow ]
+[ Don’t allow ]
+
+
+=== login-capture-with-other-pages
+
+Save your shop.example login in the Credential Vault?
+
+You sign in yourself, in a new browser window. Some sites then sign you out in your other browsers.
+
+shop.example
+
+    Account | work
+    Sign-in page | accounts.shop.example
+    Opened after sign-in | shop.example/orders?id=…
+
+[ Allow ]
+[ Don’t allow ]
+
+
+=== login-import-by-hand-only
+
+Copy your shop.example login into the Fonso browser?
+
+This Fonso can then use this site as you. It can’t read the cookies themselves.
+
+shop.example
+
+    Safari | can’t be copied from Safari
+
+[ I’ll sign in myself ]
+[ Don’t allow ]
+
+
+=== login-import-from-every-browser
+
+Copy your shop.example login into the Fonso browser?
+
+Cedar can then use this site as you. It can’t read the cookies themselves.
+
+shop.example
+
+    Chrome Canary | can’t be copied (different keychain)
+    Microsoft Edge | only a temporary login is saved
+    Chromium | nothing saved
+    Opera | The operating system protects this browser’s data
+    Vivaldi | can’t read saved logins
+    Safari | can’t be copied from Safari
+    Arc | can’t be copied
+
+[ Copy my login from Google Chrome ]
+[ Copy my login from Brave ]
+[ I’ll sign in myself ]
+[ Don’t allow ]
+
+
+=== mouse-and-keyboard
+
+Let this Fonso use your mouse and keyboard?
+
+It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+
+your mouse and keyboard
+
+
+[ Allow once ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Let Cedar use your mouse and keyboard?
+
+It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+
+your mouse and keyboard
+
+
+[ Allow once ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, except terminals ]
+    Every other app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== mouse-in-an-app-without-a-readable-name
+
+Let this Fonso use your mouse in an app without a readable name for 30 minutes?
+
+This app may come to the front. Move the mouse or press a key to stop it.
+
+an app without a readable name
+
+    Publisher | Fixture Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Don’t allow ]
+
+
+=== mouse-in-one-app
+
+Let this Fonso use your mouse in Editor for 30 minutes?
+
+Editor may come to the front. Move the mouse or press a key to stop it.
+
+Editor
+
+    Publisher | Fixture Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Don’t allow ]
+
+
+=== organizer-reminders-complete
+
+Mark a reminder as done
+
+Mark this reminder as done?
+
+Reminders
+
+
+    Change
+        “Always allow” also approves this change. This Fonso can then go on marking reminders as done in this list without asking, until you revoke that in Permissions.
+
+[ Allow once ]
+[ Always allow marking reminders as done in this list ]
+[ Don’t allow ]
+
+
+=== running-app
+
+Let this Fonso use Editor?
+
+It can read this app and act in it. Other programs can change this app’s files, so this ends when it closes.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow until it closes ]
+[ Don’t allow ]
+
+
+=== running-shared-runtime
+
+Let this Fonso use Python?
+
+It can read this app and act in it. Different apps can run in Python. Your yes covers all of them.
+
+Python
+
+    Publisher | Example Publisher
+    App | com.apple.python3
+
+[ Allow until it closes ]
+[ Don’t allow ]
+
+
+=== running-shared-runtime-without-a-readable-name
+
+Let this Fonso use an app without a readable name?
+
+It can read this app and act in it. Different apps can run in an app without a readable name. Your yes covers all of them.
+
+an app without a readable name
+
+    Publisher | Example Publisher
+    App | unknown
+
+[ Allow until it closes ]
+[ Don’t allow ]
+
+
+=== running-terminal
+
+Let Cedar use Ghostty?
+
+It can read this app and act in it. In a terminal it can run any command as you. Other programs can change this app’s files, so this ends when it closes.
+
+Ghostty
+
+    Publisher | Example Publisher
+    App | com.mitchellh.ghostty
+
+[ Allow for 30 minutes ]
+[ Don’t allow ]
+
+
+=== shared-runtime
+
+Let this Fonso use Python?
+
+It can read this app and act in it. Different apps can run in Python. Your yes covers all of them.
+
+Python
+
+    Publisher | Example Publisher
+    App | com.apple.python3
+
+[ Allow for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Don’t allow ]
+
+
+=== stuck-browser
+
+Forget the last Fonso browser, so that a new one can open?
+
+After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+the Fonso browser profile
+
+    Started | 14 Nov 2023, 22:13
+    What the check found | No running program is using the Fonso browser profile; The browser’s lock file is gone
+
+[ Forget it ]
+[ Keep it locked ]
+
+
+=== stuck-browser-in-use
+
+Forget the last Fonso browser, so that a new one can open?
+
+After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+the Fonso browser profile
+
+    Started | 14 Nov 2023, 22:13
+    What the check found | A running program is using the Fonso browser profile; The browser’s lock points to a running browser
+
+[ Forget it ]
+[ Keep it locked ]
+
+
+=== stuck-browser-of-another-computer
+
+Forget the last Fonso browser, so that a new one can open?
+
+After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+the Fonso browser profile
+
+    Started | 14 Nov 2023, 22:13
+    What the check found | The running programs could not all be checked; The browser’s lock was created on another computer
+
+[ Forget it ]
+[ Keep it locked ]
+
+
+=== stuck-browser-with-a-reused-lock
+
+Forget the last Fonso browser, so that a new one can open?
+
+After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+the Fonso browser profile
+
+    Started | 14 Nov 2023, 22:13
+    What the check found | No running program is using the Fonso browser profile; The browser’s lock points to a program that isn’t a browser
+
+[ Forget it ]
+[ Keep it locked ]
+
+
+=== stuck-browser-with-an-old-lock
+
+Forget the last Fonso browser, so that a new one can open?
+
+After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+the Fonso browser profile
+
+    Started | Time not recorded
+    What the check found | No running program is using the Fonso browser profile; The browser’s lock points to a program that has closed
+
+[ Forget it ]
+[ Keep it locked ]
+
+
+=== stuck-browser-with-an-unreadable-lock
+
+Forget the last Fonso browser, so that a new one can open?
+
+After a restart, CortexKit couldn’t confirm that the last one had closed. It checks once more before it forgets it.
+
+the Fonso browser profile
+
+    Started | 14 Nov 2023, 22:13
+    What the check found | The running programs could not all be checked; The browser’s lock could not be read
+
+[ Forget it ]
+[ Keep it locked ]
+
+
+=== terminal
+
+Let this Fonso use Ghostty?
+
+It can read this app and act in it. In a terminal it can run any command as you.
+
+Ghostty
+
+    Publisher | Example Publisher
+    App | com.mitchellh.ghostty
+
+[ Allow for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== terminal-for-a-named-fonso
+
+Let Cedar use Ghostty?
+
+It can read this app and act in it. In a terminal it can run any command as you.
+
+Ghostty
+
+    Publisher | Example Publisher
+    App | com.mitchellh.ghostty
+
+[ Allow for 30 minutes ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard.
+[ Don’t allow ]
+
+
+=== website-browse
+
+Let Cedar browse example.com?
+
+In its own browser. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+[ Always allow on all public websites ]
+[ Don’t allow ]
+
+
+=== website-browse-site
+
+Let Cedar browse example.com?
+
+In its own browser. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== website-edit
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+[ Always allow on all public websites ]
+[ Don’t allow ]
+
+
+=== website-edit-more
+
+Let Cedar type on example.com?
+
+In its own browser. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+[ Always allow on all public websites ]
+[ Don’t allow ]
+
+
+=== website-edit-more-site
+
+Let Cedar type on example.com?
+
+In its own browser. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== website-edit-site
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== website-exact
+
+Let this Fonso type on http://localhost:3000?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+http://localhost:3000
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Don’t allow ]
+
+
+=== website-full
+
+Let Cedar do everything on example.com?
+
+In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    There it can type, but not send.
+[ Always allow on all public websites ]
+    There it can type, but not send.
+[ Don’t allow ]
+
+
+=== website-full-more
+
+Let Cedar do everything on example.com?
+
+In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    There it can type, but not send.
+[ Always allow on all public websites ]
+    There it can type, but not send.
+[ Don’t allow ]
+
+
+=== website-full-more-site
+
+Let Cedar do everything on example.com?
+
+In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== website-full-site
+
+Let Cedar do everything on example.com?
+
+In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== website-on-all-computers
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Always allow, on this computer only
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+[ Always allow on all public websites ]
+    Always allow on all public websites, on this computer only
+[ Don’t allow ]
+
+
+=== website-on-this-computer
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow, on this computer only ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+[ Always allow on all public websites, on this computer only ]
+[ Don’t allow ]
+
+
+=== website-too-long
+
+Let Cedar type on this site?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+    Sites | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on example.org and its subdomains.
+[ Don’t allow ]
+
+
+=== website-with-a-local-page
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. The page also shows content from your own network. Cedar would see that, too. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== website-with-a-local-page-for-an-unnamed-fonso
+
+Let this Fonso type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. The page also shows content from your own network. This Fonso would see that, too. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== websites-exact
+
+Let Cedar type on http://localhost:3000 and example.com:8443?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+http://localhost:3000 and example.com:8443
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Don’t allow ]
+
+
+=== websites-mixed
+
+Let Cedar type on these 4 sites?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+http://localhost:3000, example.com, example.org and 10.0.0.5
+
+    Sites | http://localhost:3000, example.com, example.org and 10.0.0.5
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Always allow, on this computer only
+    Also on the subdomains of example.com and example.org.
+[ Don’t allow ]
+
+
+=== websites-of-one-domain
+
+Let Cedar type on example.com and shop.example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com and shop.example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on example.com and its subdomains.
+[ Don’t allow ]
+
+
+=== websites-of-two-domains
+
+Let Cedar type on shop.example.com and help.example.org?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+shop.example.com and help.example.org
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on example.com and example.org and their subdomains.
+[ Don’t allow ]
+
+
+=== websites-one-with-subdomains
+
+Let Cedar type on example.com and http://localhost:3000?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com and http://localhost:3000
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on the subdomains of example.com.
+[ Don’t allow ]
+
+
+=== websites-too-long
+
+Let Cedar type on these 9 sites?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+
+    Sites | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on their subdomains.
+[ Don’t allow ]
+
+
+=== websites-too-long-exact
+
+Let Cedar type on these 9 sites?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
+
+    Sites | a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 and a-rather-long-name-of-a-shop-8.example:8443
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Don’t allow ]
+
+
+=== websites-too-long-mixed
+
+Let Cedar type on these 10 sites?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+
+    Sites | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org
+
+[ Allow for 30 minutes ]
+[ Always allow, on this computer only ]
+    Also on the subdomains of a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org and a-rather-long-name-of-a-shop-8.org.
+[ Don’t allow ]
+
+
+=== websites-with-subdomains
+
+Let Cedar type on example.com and example.org?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com and example.org
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on their subdomains.
+[ Don’t allow ]
+
+
+=== your-chrome-browse
+
+Let Cedar browse example.com?
+
+In your Chrome, signed in as you. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+[ Always allow on all public websites ]
+[ Don’t allow ]
+
+
+=== your-chrome-edit
+
+Let Cedar type on example.com?
+
+In your Chrome, signed in as you. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+[ Always allow on all public websites ]
+[ Don’t allow ]
+
+
+=== your-chrome-edit-more
+
+Let Cedar type on example.com?
+
+In your Chrome, signed in as you. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== your-chrome-exact
+
+Let Cedar browse http://localhost:3000?
+
+In your Chrome, signed in as you. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+
+http://localhost:3000
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Don’t allow ]
+
+
+=== your-chrome-full
+
+Let Cedar do everything on example.com?
+
+In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Don’t allow ]
+
+
+=== your-chrome-full-more
+
+Let Cedar do everything on example.com?
+
+In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    There it can type, but not send.
+[ Always allow on all public websites ]
+    There it can type, but not send.
+[ Don’t allow ]

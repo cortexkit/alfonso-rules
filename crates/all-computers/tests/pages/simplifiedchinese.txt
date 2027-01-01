@@ -1,0 +1,359 @@
+Three computers side by side
+  Birch: 0.25.79 | 1 个需要你处理
+  Oak server: 0.25.76 | 一切正常
+  Willow: 0.25.73 | 离线 · <at 1798737600000> 起
+    CortexKit: 0.25.79 | (older) 0.25.76 | (older) 0.25.73
+    Agent Coordination: 0.1.21 | (older) 0.1.20 | (older) 0.1.18
+    Agent Foundational Toolkit: 0.88.0 | (older) 0.87.0 | (older) 0.86.0
+    AI Model Routing: 0.1.11 | 0.1.11 | (older) 0.1.10
+    Automations: 0.1.7 | 0.1.7 | 0.1.7
+    Backup and Restore: (!) 0.1.8 | 0.1.8 | 0.1.8
+    Browser and Computer Use: 0.4.0 | – | 0.4.0
+    Connected Devices: 0.1.20 | 0.1.20 | (older) 0.1.18
+    Credential Vault: 0.14.0 | 0.14.0 | (older) 0.13.0
+    Magic Context: 1.0.0 | (older) 1.0.0-alpha.12 | (older) 1.0.0-alpha.9
+    MCP Gateway: 随 Service Connections 提供 | 随 Service Connections 提供 | 随 Service Connections 提供
+    Model Runner: 0.4.305 | 0.4.305 | (older) 0.4.304
+    Service Connections: 0.1.6 | (older) 0.1.5 | (older) 0.1.5
+
+Seven others
+  Ash: 0.25.80 | 一切正常
+  Beech: 0.25.80 | (nothing)
+  Cedar: 0.25.80 | 4 个需要你处理
+  Elm: (nothing) | CortexKit 版本太旧，无法在这里显示各个部分。
+  Fir: (nothing) | 此设备无权查看这台电脑的各个部分。
+  Gum: (nothing) | 离线
+  Hazel: (nothing) | (nothing)
+    CortexKit: 0.25.80 | 0.25.80 | 0.25.80 | (nothing) | (nothing) | (nothing) | (nothing)
+    Backup and Restore: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    Model Runner: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The a: 1.0.0 | (older) 0.9.0 | (!) 0.9.0 | (nothing) | (nothing) | (nothing) | (nothing)
+    The b: – | – | (!) 1.0.0 | (nothing) | (nothing) | (nothing) | (nothing)
+
+On a phone
+  Willow: (nothing)
+  Oak server: 4 项更新
+  Birch: 1 个需要你处理
+  The parts of Willow: CortexKit 0.25.73 | 9 个部分的版本比 Birch 上的旧
+    离线 · <at 1798737600000> 起
+    CortexKit: 0.25.73，最新为 0.25.79
+      Birch 上的版本是 0.25.79
+    Agent Coordination: 0.1.18，最新为 0.1.21
+      Birch 上的版本是 0.1.21
+    Agent Foundational Toolkit: 0.86.0，最新为 0.88.0
+      Birch 上的版本是 0.88.0
+    AI Model Routing: 0.1.10，最新为 0.1.11
+      Birch 上的版本是 0.1.11
+    Connected Devices: 0.1.18，最新为 0.1.20
+      Birch 上的版本是 0.1.20
+    Credential Vault: 0.13.0，最新为 0.14.0
+      Birch 上的版本是 0.14.0
+    Magic Context: 1.0.0-alpha.9，最新为 1.0.0
+      Birch 上的版本是 1.0.0
+    Model Runner: 0.4.304，最新为 0.4.305
+      Birch 上的版本是 0.4.305
+    Service Connections: 0.1.5，最新为 0.1.6
+      Birch 上的版本是 0.1.6
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Browser and Computer Use: 0.4.0
+    MCP Gateway: 随 Service Connections 提供
+  The parts of Oak server: CortexKit 0.25.76 | 5 个部分的版本比 Birch 上的旧
+    一切正常
+    CortexKit: 0.25.76，最新为 0.25.79
+      Birch 上的版本是 0.25.79
+    Agent Coordination: 0.1.20，最新为 0.1.21
+      Birch 上的版本是 0.1.21
+    Agent Foundational Toolkit: 0.87.0，最新为 0.88.0
+      Birch 上的版本是 0.88.0
+    Magic Context: 1.0.0-alpha.12，最新为 1.0.0
+      Birch 上的版本是 1.0.0
+    Service Connections: 0.1.5，最新为 0.1.6
+      Birch 上的版本是 0.1.6
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Backup and Restore: 0.1.8
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    MCP Gateway: 随 Service Connections 提供
+    Model Runner: 0.4.305
+  The parts of Birch: CortexKit 0.25.79 | 1 个部分需要你处理
+    1 个需要你处理
+    Backup and Restore: 0.1.8
+      未运行。
+      (the computer, in English) The backup disk can’t be reached.
+    CortexKit: 0.25.79
+    Agent Coordination: 0.1.21
+    Agent Foundational Toolkit: 0.88.0
+    AI Model Routing: 0.1.11
+    Automations: 0.1.7
+    Browser and Computer Use: 0.4.0
+    Connected Devices: 0.1.20
+    Credential Vault: 0.14.0
+    Magic Context: 1.0.0
+    MCP Gateway: 随 Service Connections 提供
+    Model Runner: 0.4.305
+    Service Connections: 0.1.6
+
+The seven others on a phone
+  Ash: (nothing)
+  Beech: (nothing)
+  Cedar: 4 个需要你处理
+  Elm: (nothing)
+  Fir: (nothing)
+  Gum: (nothing)
+  Hazel: (nothing)
+  The parts of Ash: CortexKit 0.25.80 | (nothing)
+    一切正常
+    CortexKit: 0.25.80
+    The a: 1.0.0
+  The parts of Beech: CortexKit 0.25.80 | 1 个部分的版本比 Ash 上的旧
+    (nothing)
+    The a: 0.9.0，最新为 1.0.0
+      Ash 上的版本是 1.0.0
+    CortexKit: 0.25.80
+  The parts of Cedar: CortexKit 0.25.80 | 4 个部分需要你处理
+    4 个需要你处理
+    Backup and Restore: 1.0.0
+      电脑 Cedar 的剩余空间不足，无法创建备份。
+    Model Runner: 1.0.0
+      磁盘已满，因此“Model Runner”无法保存任何内容。
+    The a: 0.9.0，最新为 1.0.0
+      Ash 上的版本是 1.0.0
+      未运行。
+      (the computer, in English) No health report
+    The b: 1.0.0
+      (the computer, in English) Replies are slow right now.
+    CortexKit: 0.25.80
+  The parts of Elm: CortexKit (nothing) | (nothing)
+    CortexKit 版本太旧，无法在这里显示各个部分。
+  The parts of Fir: CortexKit (nothing) | (nothing)
+    此设备无权查看这台电脑的各个部分。
+  The parts of Gum: CortexKit (nothing) | (nothing)
+    离线
+  The parts of Hazel: CortexKit (nothing) | (nothing)
+    (nothing)
+
+Updates on a computer
+  The row: Birch、Oak server 和 Willow 有可用更新
+  Willow: 离线。上次有 9 项更新待安装
+  Oak server: 4 项更新
+  Birch: 2 项更新
+    CortexKit: 0.25.73 → 0.25.80
+      Oak server 上的版本是 0.25.76，Willow 上是 0.25.73。
+    Alfonso: 0.5.99 → 0.5.101
+      Willow 上的版本是 0.5.99。
+    Agent Coordination: 0.1.18 → 0.1.22
+      Oak server 上的版本是 0.1.20，Willow 上是 0.1.18。
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Oak server 上的版本是 0.87.0，Willow 上是 0.86.0。
+    AI Model Routing: 0.1.10 → 0.1.11
+      Oak server 上的版本是 0.1.11，Willow 上是 0.1.10。
+    Connected Devices: 0.1.18 → 0.1.20
+      Oak server 上的版本是 0.1.20，Willow 上是 0.1.18。
+    Credential Vault: 0.13.0 → 0.14.0
+      Oak server 上的版本是 0.14.0，Willow 上是 0.13.0。
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Oak server 上的版本是 1.0.0-alpha.12，Willow 上是 1.0.0-alpha.9。
+    Model Runner: 0.4.304 → 0.4.305
+      Oak server 上的版本是 0.4.305，Willow 上是 0.4.304。
+
+Updates on a phone
+  The row: Birch、Oak server 和 Willow 有可用更新
+  Willow: 离线。上次有 9 项更新待安装
+  Oak server: 4 项更新
+  Birch: 2 项更新
+    CortexKit: 0.25.73 → 0.25.80
+      Birch 上的版本是 0.25.79，Oak server 上是 0.25.76，Willow 上是 0.25.73。
+    Alfonso: 0.5.99 → 0.5.101
+      Birch 上的版本是 0.5.101，Willow 上是 0.5.99。
+    Agent Coordination: 0.1.18 → 0.1.22
+      Birch 上的版本是 0.1.21，Oak server 上是 0.1.20，Willow 上是 0.1.18。
+    Agent Foundational Toolkit: 0.86.0 → 0.88.0
+      Birch 上的版本是 0.88.0，Oak server 上是 0.87.0，Willow 上是 0.86.0。
+    AI Model Routing: 0.1.10 → 0.1.11
+      Birch 上的版本是 0.1.11，Oak server 上是 0.1.11，Willow 上是 0.1.10。
+    Connected Devices: 0.1.18 → 0.1.20
+      Birch 上的版本是 0.1.20，Oak server 上是 0.1.20，Willow 上是 0.1.18。
+    Credential Vault: 0.13.0 → 0.14.0
+      Birch 上的版本是 0.14.0，Oak server 上是 0.14.0，Willow 上是 0.13.0。
+    Magic Context: 1.0.0-alpha.9 → 1.0.0
+      Birch 上的版本是 1.0.0，Oak server 上是 1.0.0-alpha.12，Willow 上是 1.0.0-alpha.9。
+    Model Runner: 0.4.304 → 0.4.305
+      Birch 上的版本是 0.4.305，Oak server 上是 0.4.305，Willow 上是 0.4.304。
+
+What's new in one part, opened
+  core
+    2.0.0, published at 1798632900000
+      | ### What's new
+      |
+      | - Read **release notes** for each version before you update.
+      | - Run `ck upgrade --check --changes` for the terminal view. See the [update guide](https://cortexkit.io/docs/using-ck/update).
+    1.5.0, published at 1797239400000 (cut)
+      | ### Changed
+      |
+      | - Keep the service available while the new process starts.
+      |
+      | ### Fixed
+      |
+      | - Reopen local connections after a restart.
+  claustrum
+    2.0.0, published at 1798552800000
+      | ### Fixed
+      |
+      | - Restore **saved browser sessions** when a profile reopens.
+    这里没有更早版本的说明。
+  mcp-stdio-adapter
+    随 CortexKit 发布。
+  plexus
+
+The window that updates several computers
+  更新
+  你的电脑
+  更新内容
+  需要你处理
+  版本比另一台电脑上的旧
+  其他部分
+  Birch 有可用更新
+  Birch 和 Oak server 有可用更新
+  Birch、Oak server 和 Willow 有可用更新
+  有 4 台电脑可更新
+  有 2 台电脑可更新
+  在 Oak server 上
+  在一台未命名的电脑上
+  更新所有电脑…
+  更新所有电脑？
+  每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。
+  每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。电脑会逐台更新。
+  每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。Birch 会最后更新，因为更新时 Alfonso 也会重启。
+  每台电脑上的 Fonso 会暂停约一分钟，然后自行恢复工作。这台电脑会最后更新，因为更新时 Alfonso 也会重启。
+    [x] Oak server: 4 项更新
+    [ ] Willow: 当前离线。重新上线后可更新。
+    [x] Birch: 2 项更新
+  更新 2 台电脑
+  更新 Oak server
+  更新电脑
+  正在更新你的电脑
+  你可以关闭此窗口。更新会继续进行。
+  你可以关闭 Alfonso。更新下一台电脑前，请重新打开应用。
+
+How far they are
+  Oak server: 正在等待 Oak server
+  Oak server: 正在等待另一台电脑
+  Oak server: 正在启动更新…
+  Oak server: 正在下载，62%
+  Oak server: 正在重新启动…
+  Oak server: Oak server 自 <at 1798737600000> 起一直没有恢复连接。
+  Oak server: Oak server 还没有恢复连接。
+  Oak server: 已更新
+  Oak server: 已更新，但 Model Runner 未运行。
+  Oak server: 已更新，但 Model Runner 和 Automations 未运行。
+  Oak server: 已更新，但 Model Runner 和 Automations 需要你处理。
+  Oak server: 已更新，但 Model Runner 需要你处理。
+  Oak server: 更新失败。那台电脑上没有任何改动。
+  Oak server: 更新未完成。请到那台电脑上查看。
+  Oak server: 当前离线。重新上线后可更新。
+  Oak server: 另一项更新正在进行。
+  Oak server: 未开始。
+  (no name): 电脑自 <at 1798737600000> 起一直没有恢复连接。
+  Oak server 还没有恢复连接。仍要更新 Birch 吗？ [更新 Birch]
+  电脑还没有恢复连接。仍要更新下一台电脑吗？ [更新电脑]
+  Oak server 已更新，但 Model Runner 未运行。仍要更新 Birch 吗？ [更新 Birch]
+  电脑已更新，但 Model Runner 未运行。仍要更新下一台电脑吗？ [更新电脑]
+  Oak server 已更新，但 Model Runner 和 Automations 未运行。仍要更新 Birch 吗？ [更新 Birch]
+  电脑已更新，但 Model Runner 和 Automations 未运行。仍要更新下一台电脑吗？ [更新电脑]
+  Oak server 已更新，但 Model Runner 和 Automations 需要你处理。仍要更新 Birch 吗？ [更新 Birch]
+  电脑已更新，但 Model Runner 和 Automations 需要你处理。仍要更新下一台电脑吗？ [更新电脑]
+  Oak server 已更新，但 Model Runner 需要你处理。仍要更新 Birch 吗？ [更新 Birch]
+  电脑已更新，但 Model Runner 需要你处理。仍要更新下一台电脑吗？ [更新电脑]
+  Oak server 上的更新未完成。仍要更新 Birch 吗？ [更新 Birch]
+  电脑上的更新未完成。仍要更新下一台电脑吗？ [更新电脑]
+  上次确认已过期。请为 Birch 再确认一次。
+  上次确认已过期。请为 Birch 和 Willow 再确认一次。
+  上次确认已过期。请为 4 台电脑再确认一次。
+  待安装的更新和之前不同。请为 Birch 再确认一次。
+  待安装的更新和之前不同。请为 Birch 和 Willow 再确认一次。
+  待安装的更新和之前不同。请为 4 台电脑再确认一次。
+  请为 Birch 再确认一次。
+  请为 Birch 和 Willow 再确认一次。
+  请为 4 台电脑再确认一次。
+  PlanChanged: Oak server 上待安装的更新和之前不同。请查看后再确认一次。
+  PlanChanged: 电脑上待安装的更新和之前不同。请查看后再确认一次。
+  TooLate: 上次确认已过期。请再确认一次。
+  TooLate: 上次确认已过期。请再确认一次。
+  NotKept: Oak server 上已没有你的确认。请再确认一次。
+  NotKept: 电脑上已没有你的确认。请再确认一次。
+  UpdateRunning: 另一项更新正在进行。
+  UpdateRunning: 另一项更新正在进行。
+  DoesntCount: Oak server 还不接受你在此设备上的确认。
+  DoesntCount: 那台电脑还不接受你在此设备上的确认。
+  NotValid: Oak server 没能接受你的确认，因此没有进行更新。
+  NotValid: 电脑没能接受你的确认，因此没有进行更新。
+  NothingToUpdate: 已是最新
+  NothingToUpdate: 已是最新
+  Not(NoRoom): 电脑的磁盘空间不足，无法存放更新前的备份。
+  Not(NoRoom): 电脑的磁盘空间不足，无法存放更新前的备份。
+
+Each sentence
+  no name: 未命名的电脑
+  Healthy: 一切正常
+  NeedAttention(1): 1 个需要你处理
+  NeedAttention(2): 2 个需要你处理
+  NeedAttention(1234): 1234 个需要你处理
+  Unclear: (nothing)
+  Unread: (nothing)
+  Off { since_ms: Some(1798737600000) }: 离线 · <at 1798737600000> 起
+  Off { since_ms: None }: 离线
+  TooOld: CortexKit 版本太旧，无法在这里显示各个部分。
+  Refused: 此设备无权查看这台电脑的各个部分。
+  Version("1.0.0-alpha.12"): 1.0.0-alpha.12
+  With(["CortexKit"]): 随 CortexKit 提供
+  With(["Message Bus", "Message Bus Server"]): 随 Message Bus 和 Message Bus Server 提供
+  Missing: –
+  Unknown: 未知
+  Nothing: (nothing)
+  NeedAttention(1): 1 个需要你处理
+  Updates(1): 1 项更新
+  1 older than on Studio: 1 个部分的版本比 Studio 上的旧
+  1 older than on one without a name: 1 个部分的版本比另一台电脑上的旧
+  1 older than on several: 1 个部分的版本比你的其他电脑上的旧
+  Off { updates: Some(1) }: 离线。上次有 1 项更新待安装
+  NeedAttention(2): 2 个需要你处理
+  Updates(2): 2 项更新
+  2 older than on Studio: 2 个部分的版本比 Studio 上的旧
+  2 older than on one without a name: 2 个部分的版本比另一台电脑上的旧
+  2 older than on several: 2 个部分的版本比你的其他电脑上的旧
+  Off { updates: Some(2) }: 离线。上次有 2 项更新待安装
+  NeedAttention(21): 21 个需要你处理
+  Updates(21): 21 项更新
+  21 older than on Studio: 21 个部分的版本比 Studio 上的旧
+  21 older than on one without a name: 21 个部分的版本比另一台电脑上的旧
+  21 older than on several: 21 个部分的版本比你的其他电脑上的旧
+  Off { updates: Some(21) }: 离线。上次有 21 项更新待安装
+  Off { updates: Some(0) }: 离线
+  Off { updates: None }: 离线
+  TooOld: CortexKit 版本太旧，无法在这里显示各个部分。
+  Refused: 此设备无权查看这台电脑的各个部分。
+  SwitchedOff: 从此设备更新 Studio 的功能已关闭。
+  DoesntCount: Studio 还不接受你在此设备上的确认。
+  Not(AsksThere): 电脑会在自己的屏幕上显示“请验证身份”。请在那台电脑上开始更新。
+  Not(NoRoom): 电脑的磁盘空间不足，无法存放更新前的备份。
+  Not(Unfinished): 请先在那台电脑上完成之前的更新或通过 Setup 完成安装。
+  Not(NotChecked): 尚未完成更新检查。
+  Not(Other(None)): 目前无法从这里更新这台电脑。
+  UpToDate: 已是最新
+  Unknown: 不确定是否有可用更新。
+  Running(Progress { phase: Download, percent: Some(62) }): 正在下载，62%
+  Running(Progress { phase: Download, percent: None }): 正在下载…
+  Running(Progress { phase: Backup, percent: None }): 正在备份…
+  Running(Progress { phase: Install, percent: None }): 正在安装…
+  Running(Progress { phase: Restart, percent: None }): 正在重新启动…
+  Running(Progress { phase: Check, percent: None }): 正在检查…
+  Running(Progress { phase: Other, percent: None }): 正在更新…
+  SwitchedOff, no name: 从此设备更新那台电脑的功能已关闭。
+  DoesntCount, no name: 那台电脑还不接受你在此设备上的确认。
+  one other: Studio 上的版本是 0.1.20。
+  one without a name: 一台未命名的电脑上的版本是 0.1.19。
+  three others: Studio 上的版本是 0.1.20，一台未命名的电脑上是 0.1.19，iMac · ab12 上是 0.1.18。
+  no others: (nothing)
+  nobody knows the old version: 0.25.80

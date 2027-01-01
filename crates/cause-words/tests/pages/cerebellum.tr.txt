@@ -1014,10 +1014,10 @@ ask_to_clear_the_record (sentence)
     all: Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı unutulsun mu?
 
 ask_to_copy_login (sentence)
-    all: model.json için giriş bilginiz Fonso tarayıcısına kopyalansın mı?
+    all: model.json oturumunuz Fonso tarayıcısına kopyalansın mı?
 
 ask_to_save_login (sentence)
-    all: model.json için giriş bilginiz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+    all: model.json oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
 
 ask_to_send_this_email (sentence)
     all: Bu e-posta Apple Mail ile gönderilsin mi?
@@ -1069,12 +1069,12 @@ browser_profiles_moved (title)
     all: Tarayıcı profilleri taşındı
 
 browser_state (value)
-    all: giriş bilgisi var
+    all: oturum var
     state other_keychain: kopyalanamaz (farklı anahtar zinciri)
-    state temporary: yalnızca geçici bir giriş bilgisi kayıtlı
+    state temporary: yalnızca geçici bir oturum kayıtlı
     state nothing_saved: kayıtlı bir şey yok
     state protected_by_system: Bu tarayıcının verilerini işletim sistemi koruyor
-    state unreadable: kayıtlı giriş bilgileri okunamıyor
+    state unreadable: kayıtlı oturumlar okunamıyor
     state safari: Safari tarayıcısından kopyalanamaz
     state not_copyable: kopyalanamaz
 
@@ -1086,6 +1086,213 @@ can_read (sentence)
 
 can_read_and_act (sentence)
     all: Okuyabilir, düğmelere basabilir, alanları doldurabilir ve yazı yazabilir.
+
+card_allow_always (button)
+    all: Her zaman izin ver
+    where this_computer: Her zaman izin ver (yalnızca bu bilgisayarda)
+
+card_allow_for_minutes (button)
+    all: 1:30 boyunca izin ver
+
+card_allow_once (button)
+    all: Bir kez izin ver
+
+card_allow_public_always (button)
+    all: Herkese açık tüm web sitelerinde her zaman izin ver
+    where this_computer: Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+
+card_allow_public_for_minutes (button)
+    all: Herkese açık tüm web sitelerinde 1:30 boyunca izin ver
+
+card_allow_until_closed (button)
+    all: Uygulama kapanana kadar izin ver
+
+card_app_access (sentence)
+    all: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+card_app_access_named (sentence)
+    all: f1 bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+    fonso without a name: f2 bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+    without fonso: Bu Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+card_app_files_can_change (sentence)
+    all: Başka programlar bu uygulamanın dosyalarını değiştirebilir. Bu yüzden izniniz uygulama kapanır kapanmaz sona erer.
+
+card_app_question (title)
+    all: f1, model.json uygulamasını kullanabilsin mi?
+    without app: f1, adı okunamayan bir uygulamayı kullanabilsin mi?
+    fonso without a name: f2, model.json uygulamasını kullanabilsin mi?
+    without fonso: Bu Fonso, model.json uygulamasını kullanabilsin mi?
+
+card_app_signature_changed (sentence)
+    all: Bu uygulamanın dijital imzası siz izin verdikten sonra değişmiş. Artık aynı uygulama olmayabilir.
+
+card_browser_forget_question (title)
+    all: Yeni bir tarayıcı açılabilsin diye son Fonso tarayıcısı kapalı sayılsın mı?
+
+card_browser_forget_recheck (sentence)
+    all: CortexKit yeniden başlatmadan sonra son tarayıcının kapandığını doğrulayamadı. Tarayıcıyı kapalı saymadan önce bir kez daha denetler.
+
+card_browser_profiles_kept (sentence)
+    all: 2 tarayıcı profili korunur.
+    count 0: 0 tarayıcı profili korunur.
+    count 1: 1 tarayıcı profili korunur.
+    count 5: 5 tarayıcı profili korunur.
+    count 1000000: 1000000 tarayıcı profili korunur.
+
+card_browser_profiles_question (title)
+    all: Fonso tarayıcısının profilleri yeni yerlerinde kullanılsın mı?
+
+card_browser_started (label)
+    all: Açıldığı zaman
+
+card_computer_always (button)
+    all: Terminaller hariç bilgisayarın tamamına her zaman izin ver
+
+card_computer_always_detail (sentence)
+    all: Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+
+card_computer_for_minutes (button)
+    all: Bilgisayarın tamamına 1:30 boyunca izin ver
+
+card_computer_for_minutes_detail (sentence)
+    all: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+
+card_login_capture_question (title)
+    all: model.json oturumunuz Kimlik Bilgileri Kasası bölümüne kaydedilsin mi?
+
+card_login_copy_access (sentence)
+    all: f1 bundan sonra bu web sitesini sizin kimliğinizle kullanabilir. Çerezlerin kendisini okuyamaz.
+    fonso without a name: f2 bundan sonra bu web sitesini sizin kimliğinizle kullanabilir. Çerezlerin kendisini okuyamaz.
+    without fonso: Bu Fonso bundan sonra bu web sitesini sizin kimliğinizle kullanabilir. Çerezlerin kendisini okuyamaz.
+
+card_login_copy_question (title)
+    all: model.json oturumunuz Fonso tarayıcısına kopyalansın mı?
+
+card_login_may_sign_out (sentence)
+    all: Bazı web siteleri bundan sonra diğer tarayıcılarınızdaki oturumunuzu kapatır.
+
+card_login_new_window (sentence)
+    all: Oturumu yeni bir tarayıcı penceresinde kendiniz açarsınız.
+
+card_login_windows_backup (sentence)
+    all: Windows’ta oturum açmak için kullanılan geçici klasör yalnızca birkaç dakika kalır. Windows’un kendi yedeklemesi bu klasörü atlar, ama başka yedekleme programları bu süre içinde klasörü içindeki oturumla birlikte kopyalayabilir.
+
+card_mouse_app_front (sentence)
+    all: model.json öne gelebilir.
+    without app: Bu uygulama öne gelebilir.
+
+card_mouse_app_question (title)
+    all: f1, model.json uygulamasında 1:30 boyunca farenizi kullanabilsin mi?
+    without app: f1, adı okunamayan bir uygulamada 1:30 boyunca farenizi kullanabilsin mi?
+    fonso without a name: f2, model.json uygulamasında 1:30 boyunca farenizi kullanabilsin mi?
+    without fonso: Bu Fonso, model.json uygulamasında 1:30 boyunca farenizi kullanabilsin mi?
+
+card_mouse_keyboard_access (sentence)
+    all: Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir.
+
+card_mouse_keyboard_question (title)
+    all: f1 farenizi ve klavyenizi kullanabilsin mi?
+    fonso without a name: f2 farenizi ve klavyenizi kullanabilsin mi?
+    without fonso: Bu Fonso farenizi ve klavyenizi kullanabilsin mi?
+
+card_mouse_stop (sentence)
+    all: Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+
+card_shared_runtime (sentence)
+    all: model.json içinde farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+    without app: Bu uygulamada farklı uygulamalar çalışabilir. İzniniz bunların hepsi için geçerli olur.
+
+card_site_browse (sentence)
+    all: İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir.
+
+card_site_browse_already (sentence)
+    all: Şimdiye kadar orada yalnızca gezinebiliyordu.
+
+card_site_browse_can_save (sentence)
+    all: Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+
+card_site_chrome (sentence)
+    all: Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır.
+
+card_site_edit (sentence)
+    all: İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa.
+
+card_site_edit_can_save (sentence)
+    all: Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+card_site_edit_if_allowed (sentence)
+    all: İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa.
+
+card_site_full (sentence)
+    all: İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+card_site_local_network (sentence)
+    all: Sayfa, kendi ağınızdan da içerik gösteriyor. f1 bu içeriği de görür.
+    fonso without a name: Sayfa, kendi ağınızdan da içerik gösteriyor. f2 bu içeriği de görür.
+    without fonso: Sayfa, kendi ağınızdan da içerik gösteriyor. Bu Fonso bu içeriği de görür.
+
+card_site_own_browser (sentence)
+    all: Fonso bunun için kendi tarayıcısını kullanır.
+
+card_site_public_type_not_send (sentence)
+    all: Fonso orada yazı yazabilir, ama bir şey gönderemez.
+
+card_site_question (title)
+    all: f1, a.txt, b.txt ve c.txt sitelerinde gezinebilsin mi?
+    access edit: f1, a.txt, b.txt ve c.txt sitelerinde yazı yazabilsin mi?
+    access full: f1, a.txt, b.txt ve c.txt sitelerinde her şeyi yapabilsin mi?
+    fonso without a name: f2, a.txt, b.txt ve c.txt sitelerinde gezinebilsin mi?
+    without fonso: Bu Fonso, a.txt, b.txt ve c.txt sitelerinde gezinebilsin mi?
+    sites 1 of 1: f1, a.txt sitesinde gezinebilsin mi?
+    sites 2 of 2: f1, a.txt ve b.txt sitelerinde gezinebilsin mi?
+    sites 2 of 3: f1, a.txt, b.txt ve 1 tane daha sitelerinde gezinebilsin mi?
+    sites 2 of 7: f1, a.txt, b.txt ve 5 tane daha sitelerinde gezinebilsin mi?
+    sites 2 of 1000002: f1, a.txt, b.txt ve 1000000 tane daha sitelerinde gezinebilsin mi?
+
+card_site_question_count (title)
+    all: f1, bu 2 web sitesinde gezinebilsin mi?
+    access edit: f1, bu 2 web sitesinde yazı yazabilsin mi?
+    access full: f1, bu 2 web sitesinde her şeyi yapabilsin mi?
+    count 0: f1, bu 0 web sitesinde gezinebilsin mi?
+    count 1: f1, bu 1 web sitesinde gezinebilsin mi?
+    count 5: f1, bu 5 web sitesinde gezinebilsin mi?
+    count 1000000: f1, bu 1000000 web sitesinde gezinebilsin mi?
+    fonso without a name: f2, bu 2 web sitesinde gezinebilsin mi?
+    without fonso: Bu Fonso, bu 2 web sitesinde gezinebilsin mi?
+
+card_site_question_this (title)
+    all: f1, bu web sitesinde gezinebilsin mi?
+    access edit: f1, bu web sitesinde yazı yazabilsin mi?
+    access full: f1, bu web sitesinde her şeyi yapabilsin mi?
+    fonso without a name: f2, bu web sitesinde gezinebilsin mi?
+    without fonso: Bu Fonso, bu web sitesinde gezinebilsin mi?
+
+card_site_subdomains (sentence)
+    all: Bu sitenin tüm alt alan adlarında da geçerlidir.
+    sites several: Bu sitelerin tüm alt alan adlarında da geçerlidir.
+
+card_site_subdomains_of_domains (sentence)
+    all: a.txt, b.txt ve c.txt sitelerinde ve tüm alt alan adlarında da geçerlidir.
+    domains 1 of 1: a.txt sitesinde ve tüm alt alan adlarında da geçerlidir.
+    domains 2 of 2: a.txt ve b.txt sitelerinde ve tüm alt alan adlarında da geçerlidir.
+    domains 2 of 3: a.txt, b.txt ve 1 tane daha sitelerinde ve tüm alt alan adlarında da geçerlidir.
+    domains 2 of 7: a.txt, b.txt ve 5 tane daha sitelerinde ve tüm alt alan adlarında da geçerlidir.
+    domains 2 of 1000002: a.txt, b.txt ve 1000000 tane daha sitelerinde ve tüm alt alan adlarında da geçerlidir.
+
+card_site_subdomains_some (sentence)
+    all: Şu sitelerin tüm alt alan adlarında da geçerlidir: a.txt, b.txt ve c.txt.
+    sites 1 of 1: Şu sitenin tüm alt alan adlarında da geçerlidir: a.txt.
+    sites 2 of 2: Şu sitelerin tüm alt alan adlarında da geçerlidir: a.txt ve b.txt.
+    sites 2 of 3: Şu sitelerin tüm alt alan adlarında da geçerlidir: a.txt, b.txt ve 1 tane daha.
+    sites 2 of 7: Şu sitelerin tüm alt alan adlarında da geçerlidir: a.txt, b.txt ve 5 tane daha.
+    sites 2 of 1000002: Şu sitelerin tüm alt alan adlarında da geçerlidir: a.txt, b.txt ve 1000000 tane daha.
+
+card_sites (label)
+    all: Web siteleri
+
+card_terminal_access (sentence)
+    all: Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
 
 change (label)
     all: Değişiklik
@@ -1162,10 +1369,10 @@ contact_leaves_every_group (sentence)
     all: Kişi, kayıtlı olduğu hesaptan ve bulunduğu tüm kişi listelerinden silinir. Silme işlemi yalnızca bu kartta belirtilen hesapla veya listeyle sınırlı değildir.
 
 copy_a_login (title)
-    all: Giriş bilgisi kopyalamak
+    all: Oturum kopyalamak
 
 copy_login_from (button)
-    all: Giriş bilgimi kopyala: model.json
+    all: Oturumumu kopyala: model.json
 
 covers (label)
     all: Kapsam
@@ -1427,7 +1634,7 @@ reply_to_this_email (title)
     all: Bu e-posta yanıtlansın mı?
 
 save_a_login (title)
-    all: Giriş bilgisi kaydetmek
+    all: Oturum kaydetmek
 
 see_photoshop_documents (label)
     all: Photoshop’ta açık olan belgelerin adlarını görmek

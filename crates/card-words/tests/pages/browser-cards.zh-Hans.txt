@@ -612,9 +612,9 @@ Apple Mail
 
 === login-capture
 
-保存登录信息
+保存登录状态
 
-把你在 shop.example 的登录信息保存到“凭据保险库”中吗？
+把你在 shop.example 的登录状态保存到“凭据保险库”中吗？
 
 shop.example
 
@@ -629,9 +629,9 @@ shop.example
 
 === login-capture-with-other-pages
 
-保存登录信息
+保存登录状态
 
-把你在 shop.example 的登录信息保存到“凭据保险库”中吗？
+把你在 shop.example 的登录状态保存到“凭据保险库”中吗？
 
 shop.example
 
@@ -648,9 +648,9 @@ shop.example
 
 === login-import-by-hand-only
 
-复制登录信息
+复制登录状态
 
-把你在 shop.example 的登录信息复制到 Fonso 的浏览器中吗？
+把你在 shop.example 的登录状态复制到 Fonso 的浏览器中吗？
 
 shop.example
 
@@ -664,26 +664,26 @@ shop.example
 
 === login-import-from-every-browser
 
-复制登录信息
+复制登录状态
 
-把你在 shop.example 的登录信息复制到 Fonso 的浏览器中吗？
+把你在 shop.example 的登录状态复制到 Fonso 的浏览器中吗？
 
 shop.example
 
-    Google Chrome | 有登录信息
-    Brave | 有登录信息
+    Google Chrome | 有登录状态
+    Brave | 有登录状态
     Chrome Canary | 无法复制（钥匙串不同）
-    Microsoft Edge | 只保存了临时登录信息
+    Microsoft Edge | 只保存了临时登录状态
     Chromium | 没有保存任何内容
     Opera | 操作系统保护着这个浏览器的数据
-    Vivaldi | 无法读取已保存的登录信息
+    Vivaldi | 无法读取已保存的登录状态
     Safari | 无法从 Safari 复制
     Arc | 无法复制
     隐私 | 此后，Fonso 可以用你的身份使用这个网站。任何 Fonso 或辅助智能体都不会读取 Cookie 本身。
     复制来源 | 这台电脑上的一个浏览器。
 
-[ 从 Google Chrome 复制我的登录信息 ]
-[ 从 Brave 复制我的登录信息 ]
+[ 从 Google Chrome 复制我的登录状态 ]
+[ 从 Brave 复制我的登录状态 ]
 [ 我自己登录 ]
 [ 不允许 ]
 
@@ -1579,9 +1579,9 @@ Test window
 
 === login-capture-on-windows
 
-保存登录信息
+保存登录状态
 
-把你在 shop.example 的登录信息保存到“凭据保险库”中吗？
+把你在 shop.example 的登录状态保存到“凭据保险库”中吗？
 
 shop.example
 

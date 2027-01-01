@@ -1,0 +1,92 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Publisher",
+      "value": "Example Publisher"
+    },
+    {
+      "label": "App",
+      "value": "com.apple.python3"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_running_app",
+      "label": "Allow until it closes"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "It can read this app and act in it. Different apps can run in Python. Your yes covers all of them.",
+  "scope": {
+    "app": "com.apple.python3"
+  },
+  "target": {
+    "kind": "app",
+    "label": "Python"
+  },
+  "title": "Let this Fonso use Python?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": {
+          "code": "publisher"
+        },
+        "value": "as_written"
+      },
+      {
+        "label": {
+          "code": "app"
+        },
+        "value": "as_written"
+      }
+    ],
+    "options": {
+      "allow_running_app": {
+        "label": {
+          "code": "card_allow_until_closed"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_app_access"
+        },
+        {
+          "code": "card_shared_runtime",
+          "values": {
+            "app": "Python"
+          }
+        }
+      ]
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_app_question",
+      "values": {
+        "app": "Python"
+      }
+    }
+  }
+}

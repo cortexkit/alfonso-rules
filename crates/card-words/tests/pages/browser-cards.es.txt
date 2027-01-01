@@ -612,9 +612,9 @@ Apple Mail
 
 === login-capture
 
-Guardar un acceso
+Guardar una sesión
 
-¿Guardar tu acceso de shop.example en «Bóveda de credenciales»?
+¿Guardar en «Bóveda de credenciales» tu sesión en shop.example?
 
 shop.example
 
@@ -629,9 +629,9 @@ shop.example
 
 === login-capture-with-other-pages
 
-Guardar un acceso
+Guardar una sesión
 
-¿Guardar tu acceso de shop.example en «Bóveda de credenciales»?
+¿Guardar en «Bóveda de credenciales» tu sesión en shop.example?
 
 shop.example
 
@@ -648,9 +648,9 @@ shop.example
 
 === login-import-by-hand-only
 
-Copiar un acceso
+Copiar una sesión
 
-¿Copiar tu acceso de shop.example en el navegador del Fonso?
+¿Copiar tu sesión en shop.example al navegador del Fonso?
 
 shop.example
 
@@ -664,26 +664,26 @@ shop.example
 
 === login-import-from-every-browser
 
-Copiar un acceso
+Copiar una sesión
 
-¿Copiar tu acceso de shop.example en el navegador del Fonso?
+¿Copiar tu sesión en shop.example al navegador del Fonso?
 
 shop.example
 
-    Google Chrome | acceso disponible
-    Brave | acceso disponible
+    Google Chrome | sesión disponible
+    Brave | sesión disponible
     Chrome Canary | no se puede copiar (otro llavero)
-    Microsoft Edge | solo hay guardado un acceso temporal
+    Microsoft Edge | solo hay guardada una sesión temporal
     Chromium | nada guardado
     Opera | El sistema operativo protege los datos de este navegador
-    Vivaldi | no se pueden leer los accesos guardados
+    Vivaldi | no se pueden leer las sesiones guardadas
     Safari | no se puede copiar de Safari
     Arc | no se puede copiar
     Privacidad | El Fonso podrá usar este sitio como si fueras tú. Ningún Fonso ni agente auxiliar lee las cookies en sí.
     Se copia de | Un navegador de este equipo.
 
-[ Copiar mi acceso desde Google Chrome ]
-[ Copiar mi acceso desde Brave ]
+[ Copiar mi sesión desde Google Chrome ]
+[ Copiar mi sesión desde Brave ]
 [ Iniciaré sesión yo ]
 [ No permitir ]
 
@@ -1579,9 +1579,9 @@ Test window
 
 === login-capture-on-windows
 
-Guardar un acceso
+Guardar una sesión
 
-¿Guardar tu acceso de shop.example en «Bóveda de credenciales»?
+¿Guardar en «Bóveda de credenciales» tu sesión en shop.example?
 
 shop.example
 

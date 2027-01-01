@@ -254,7 +254,7 @@ fn module(module: &str, language: Language) -> String {
         .join("causes.json");
     let list = CauseList::parse(fs::read_to_string(path).unwrap()).unwrap();
     if module == "ck" {
-        assert_eq!(list.causes.len(), 379);
+        assert_eq!(list.causes.len(), 380);
         assert!(
             list.causes
                 .iter()
@@ -283,7 +283,7 @@ fn module(module: &str, language: Language) -> String {
         );
         assert_eq!(
             list.causes.iter().filter(|cause| !cause.retired).count(),
-            90
+            93
         );
     }
     let browser_and_computer_use = module == "cerebellum";

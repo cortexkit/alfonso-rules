@@ -1,0 +1,184 @@
+{
+  "default": "deny",
+  "expires_in_ms": 1800000,
+  "facts": [
+    {
+      "label": "Chrome Canary",
+      "value": "can't be copied (different keychain)"
+    },
+    {
+      "label": "Microsoft Edge",
+      "value": "only a temporary login is saved"
+    },
+    {
+      "label": "Chromium",
+      "value": "nothing saved"
+    },
+    {
+      "label": "Opera",
+      "value": "The operating system protects this browser's data"
+    },
+    {
+      "label": "Vivaldi",
+      "value": "can't read saved logins"
+    },
+    {
+      "label": "Safari",
+      "value": "can't be copied from Safari"
+    },
+    {
+      "label": "Arc",
+      "value": "can't be copied"
+    }
+  ],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "transfer:google chrome",
+      "label": "Copy my login from Google Chrome"
+    },
+    {
+      "effect": "grant",
+      "id": "transfer:brave",
+      "label": "Copy my login from Brave"
+    },
+    {
+      "effect": "grant",
+      "id": "hand_off",
+      "label": "I'll sign in myself"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "Cedar can then use this site as you. It can't read the cookies themselves.",
+  "scope": {
+    "origin": "https://shop.example"
+  },
+  "target": {
+    "kind": "site",
+    "label": "shop.example"
+  },
+  "title": "Copy your shop.example login into the Fonso browser?",
+  "urgency": "high",
+  "words": {
+    "facts": [
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "other_keychain"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "temporary"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "nothing_saved"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "protected_by_system"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "unreadable"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "safari"
+          }
+        }
+      },
+      {
+        "label": "as_written",
+        "value": {
+          "code": "browser_state",
+          "values": {
+            "state": "not_copyable"
+          }
+        }
+      }
+    ],
+    "options": {
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      },
+      "hand_off": {
+        "label": {
+          "code": "i_sign_in_myself"
+        }
+      },
+      "transfer:brave": {
+        "label": {
+          "code": "copy_login_from",
+          "values": {
+            "browser": "Brave"
+          }
+        }
+      },
+      "transfer:google chrome": {
+        "label": {
+          "code": "copy_login_from",
+          "values": {
+            "browser": "Google Chrome"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "code": "card_login_copy_access",
+      "values": {
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_login_copy_question",
+      "values": {
+        "site": "shop.example"
+      }
+    }
+  }
+}

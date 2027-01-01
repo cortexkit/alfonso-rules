@@ -1,0 +1,1376 @@
+=== ability-calendars
+
+¿Permitir que Cedar use la capacidad «Calendar»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Calendar
+
+
+    Calendarios que se pueden leer
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-chats
+
+¿Permitir que Cedar use la capacidad «Messages»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+Si prefieres elegir personas concretas, activa «Messages» en «Capacidades».
+
+Messages
+
+
+    Chats que se pueden leer
+        ( ) Todos los chats
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-contact-groups
+
+¿Permitir que Cedar use la capacidad «Contacts»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Contacts
+
+
+    Listas de contactos que se pueden leer
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-for-an-unnamed-fonso
+
+¿Permitir la capacidad «Test window»?
+
+@acme · versión 1.0.0
+CortexKit no la ha revisado.
+Puede leer.
+
+Test window
+
+
+    Aplicaciones que se pueden usar
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Sitios web que se pueden abrir
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Escribir en Apple Mail
+        ( ) Crear borradores de correo en Mail
+        ( ) Enviar correos con Mail
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-mailboxes
+
+¿Permitir que Cedar use la capacidad «Mail»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Mail
+
+
+    Correo que se puede leer
+        ( ) Otra cuenta · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Otra cuenta · Inbox
+        ( ) Otra cuenta 1 · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Otra cuenta 1 · Inbox
+        ( ) Otra cuenta 2 · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Otra cuenta 2 · Mailbox
+        ( ) Google · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Google · Inbox · 1
+        ( ) Google · todos los buzones excepto Correo no deseado, Spam y Papelera · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Otra cuenta · Alone
+        (+ 1)
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-mailboxes-in-a-flat-list
+
+¿Permitir que Cedar use la capacidad «Mail»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Mail
+
+
+    Correo que se puede leer
+        ( ) Otra cuenta · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Otra cuenta · Inbox
+        ( ) Otra cuenta 1 · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Otra cuenta 1 · Inbox
+        ( ) Otra cuenta 2 · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Otra cuenta 2 · Mailbox
+        ( ) Google · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) Google · Inbox · 1
+        ( ) Google · todos los buzones excepto Correo no deseado, Spam y Papelera · 2
+        ( ) Google · Inbox · 2
+        ( ) iCloud (ada@example.com) · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+        ( ) iCloud (cedar@example.com) · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) iCloud (cedar@example.com) · Inbox
+        ( ) Otra cuenta · Alone
+        (+ 1)
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-mailboxes-on-linux
+
+¿Permitir que Cedar use la capacidad «Mail»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Mail
+
+
+    Buzones que se pueden leer
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-mailboxes-too-many
+
+¿Permitir que Cedar use la capacidad «Mail»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Mail
+
+
+    Correo que se puede leer
+        ( ) iCloud · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) iCloud · Folder 000
+        ( ) iCloud · Folder 001
+        ( ) iCloud · Folder 002
+        ( ) iCloud · Folder 003
+        ( ) iCloud · Folder 004
+        (+ 494)
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-of-another-publisher
+
+¿Permitir que Cedar use la capacidad «Test window»?
+
+@acme · versión 1.0.0
+CortexKit no la ha revisado.
+Puede leer.
+
+Test window
+
+
+    Aplicaciones que se pueden usar
+        ( ) Editor · com.example.Editor (ABCDE12345)
+        ( ) com.example.Viewer
+
+    Sitios web que se pueden abrir
+        ( ) https://example.com
+        ( ) https://example.org
+
+    Escribir en Apple Mail
+        ( ) Crear borradores de correo en Mail
+        ( ) Enviar correos con Mail
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-one-calendar
+
+¿Permitir que Cedar use la capacidad «Calendar»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Calendar
+
+
+    Calendarios que se pueden leer
+        ( ) Work
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-one-contact-group
+
+¿Permitir que Cedar use la capacidad «Contacts»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Contacts
+
+
+    Listas de contactos que se pueden leer
+        ( ) Work
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-one-mailbox
+
+¿Permitir la capacidad «Mail»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Mail
+
+
+    Correo que se puede leer
+        ( ) iCloud · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) iCloud (ada@example.com) · Inbox
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-one-reminder-list
+
+¿Permitir que Cedar use la capacidad «Reminders»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Reminders
+
+
+    Listas de recordatorios que se pueden leer
+        ( ) Work
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-reminder-lists
+
+¿Permitir que Cedar use la capacidad «Reminders»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+
+Reminders
+
+
+    Listas de recordatorios que se pueden leer
+        ( ) Work
+        ( ) Family · iCloud
+        ( ) Family · Google
+        ( ) Ho[li]‮days (all)
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== app
+
+¿Permitir que este Fonso use la aplicación Editor?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== app-changed
+
+¿Permitir que este Fonso use la aplicación Editor?
+
+La firma digital de esta aplicación ha cambiado desde que la autorizaste. Puede que ya no sea la misma aplicación. Este Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ No permitir ]
+
+
+=== app-changed-for-a-named-fonso
+
+¿Permitir que Cedar use la aplicación Editor?
+
+La firma digital de esta aplicación ha cambiado desde que la autorizaste. Puede que ya no sea la misma aplicación. Cedar puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ No permitir ]
+
+
+=== app-for-a-named-fonso
+
+¿Permitir que Cedar use la aplicación Editor?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== app-of-an-unknown-publisher
+
+¿Permitir que Cedar use la aplicación com.example.Editor?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+com.example.Editor
+
+    Editor | se desconoce
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== app-once
+
+¿Permitir que este Fonso use la aplicación Editor?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir una vez ]
+[ No permitir ]
+
+
+=== app-with-a-hostile-name
+
+¿Permitir que Cedar OK use la aplicación Editor? Publisher Example OK?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor? Publisher Example OK
+
+    Editor | Example (Publisher) Ltd…079ba6adbde381ca…
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== app-with-a-long-name
+
+¿Permitir que este Fonso use la aplicación Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== app-with-accessibility
+
+¿Permitir que este Fonso use la aplicación Editor?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Editor
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+    Accesibilidad | Esto también activa las funciones de accesibilidad de tu escritorio. Sin ellas, los Fonsos no pueden ver tus aplicaciones.
+
+[ Permitir durante 30 minutes ]
+[ No permitir ]
+
+
+=== app-without-a-readable-name
+
+¿Permitir que este Fonso use una aplicación sin nombre legible?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+
+Una aplicación sin nombre legible
+
+    Editor | Example Publisher
+    Aplicación | se desconoce
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== browser-profiles-moved
+
+¿Usar los perfiles del navegador de los Fonsos en su nueva ubicación?
+
+Se conservan 3 perfiles del navegador.
+
+Perfiles del navegador de los Fonsos
+
+    Nueva ubicación | /home/ada/browser/profiles
+
+[ Usarlos en la nueva ubicación ]
+[ No permitir ]
+
+
+=== browser-profiles-moved-on-windows
+
+¿Usar los perfiles del navegador de los Fonsos en su nueva ubicación?
+
+Se conserva 1 perfil del navegador.
+
+Perfiles del navegador de los Fonsos
+
+    Nueva ubicación | C:\ada\browser\profiles
+
+[ Usarlos en la nueva ubicación ]
+[ No permitir ]
+
+
+=== login-capture
+
+¿Guardar en «Bóveda de credenciales» tu sesión en shop.example?
+
+Eres tú quien inicia sesión, en una ventana nueva del navegador. Después, algunos sitios web cierran tu sesión en tus otros navegadores.
+
+shop.example
+
+    Cuenta | work
+
+[ Permitir ]
+[ No permitir ]
+
+
+=== login-capture-on-windows
+
+¿Guardar en «Bóveda de credenciales» tu sesión en shop.example?
+
+Eres tú quien inicia sesión, en una ventana nueva del navegador. Después, algunos sitios web cierran tu sesión en tus otros navegadores. En Windows, la carpeta temporal del inicio de sesión solo existe unos minutos. La copia de seguridad de Windows la excluye, pero en ese tiempo otros programas de copia de seguridad pueden copiarla junto con tu sesión.
+
+shop.example
+
+    Cuenta | work
+
+[ Permitir ]
+[ No permitir ]
+
+
+=== login-capture-with-other-pages
+
+¿Guardar en «Bóveda de credenciales» tu sesión en shop.example?
+
+Eres tú quien inicia sesión, en una ventana nueva del navegador. Después, algunos sitios web cierran tu sesión en tus otros navegadores.
+
+shop.example
+
+    Cuenta | work
+    Página de inicio de sesión | accounts.shop.example
+    Se abre después de iniciar sesión | shop.example/orders?id=…
+
+[ Permitir ]
+[ No permitir ]
+
+
+=== login-import-by-hand-only
+
+¿Copiar tu sesión en shop.example al navegador del Fonso?
+
+Este Fonso podrá usar este sitio web como si fueras tú. No podrá leer las cookies en sí.
+
+shop.example
+
+    Safari | no se puede copiar de Safari
+
+[ Iniciaré sesión yo ]
+[ No permitir ]
+
+
+=== login-import-from-every-browser
+
+¿Copiar tu sesión en shop.example al navegador del Fonso?
+
+Cedar podrá usar este sitio web como si fueras tú. No podrá leer las cookies en sí.
+
+shop.example
+
+    Chrome Canary | no se puede copiar (otro llavero)
+    Microsoft Edge | solo hay guardada una sesión temporal
+    Chromium | nada guardado
+    Opera | El sistema operativo protege los datos de este navegador
+    Vivaldi | no se pueden leer las sesiones guardadas
+    Safari | no se puede copiar de Safari
+    Arc | no se puede copiar
+
+[ Copiar mi sesión desde Google Chrome ]
+[ Copiar mi sesión desde Brave ]
+[ Iniciaré sesión yo ]
+[ No permitir ]
+
+
+=== mouse-and-keyboard
+
+¿Permitir que este Fonso use tu ratón y tu teclado?
+
+El Fonso puede traer cualquier aplicación al primer plano, escribir y mover tu puntero. Para detener al Fonso, mueve el ratón o pulsa una tecla.
+
+Tu ratón y tu teclado
+
+
+[ Permitir una vez ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+¿Permitir que Cedar use tu ratón y tu teclado?
+
+El Fonso puede traer cualquier aplicación al primer plano, escribir y mover tu puntero. Para detener al Fonso, mueve el ratón o pulsa una tecla.
+
+Tu ratón y tu teclado
+
+
+[ Permitir una vez ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ Permitir usar siempre todo el equipo, excepto los terminales ]
+    Incluye todas las demás aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== mouse-in-an-app-without-a-readable-name
+
+¿Permitir que este Fonso use tu ratón en una aplicación sin nombre legible durante 30 minutes?
+
+Esta aplicación puede pasar al primer plano. Para detener al Fonso, mueve el ratón o pulsa una tecla.
+
+Una aplicación sin nombre legible
+
+    Editor | Fixture Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ No permitir ]
+
+
+=== mouse-in-one-app
+
+¿Permitir que este Fonso use tu ratón en Editor durante 30 minutes?
+
+Editor puede pasar al primer plano. Para detener al Fonso, mueve el ratón o pulsa una tecla.
+
+Editor
+
+    Editor | Fixture Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir durante 30 minutes ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ No permitir ]
+
+
+=== organizer-reminders-complete
+
+Marcar un recordatorio como completado
+
+¿Marcar este recordatorio como completado?
+
+Reminders
+
+
+    Cambio
+        «Permitir siempre» también aprueba este cambio. A partir de entonces, este Fonso podrá marcar como completados los recordatorios de esta lista sin preguntarte hasta que revoques el permiso en «Permisos».
+
+[ Permitir una vez ]
+[ Permitir siempre marcar como completados los recordatorios de esta lista ]
+[ No permitir ]
+
+
+=== running-app
+
+¿Permitir que este Fonso use la aplicación Editor?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella. Otros programas pueden modificar los archivos de esta aplicación. Por eso, tu permiso termina cuando la aplicación se cierra.
+
+Editor
+
+    Editor | Example Publisher
+    Aplicación | com.example.Editor
+
+[ Permitir hasta que se cierre la aplicación ]
+[ No permitir ]
+
+
+=== running-shared-runtime
+
+¿Permitir que este Fonso use la aplicación Python?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella. En Python pueden ejecutarse distintas aplicaciones. Tu permiso vale para todas ellas.
+
+Python
+
+    Editor | Example Publisher
+    Aplicación | com.apple.python3
+
+[ Permitir hasta que se cierre la aplicación ]
+[ No permitir ]
+
+
+=== running-shared-runtime-without-a-readable-name
+
+¿Permitir que este Fonso use una aplicación sin nombre legible?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella. En esta aplicación pueden ejecutarse distintas aplicaciones. Tu permiso vale para todas ellas.
+
+Una aplicación sin nombre legible
+
+    Editor | Example Publisher
+    Aplicación | se desconoce
+
+[ Permitir hasta que se cierre la aplicación ]
+[ No permitir ]
+
+
+=== running-terminal
+
+¿Permitir que Cedar use la aplicación Ghostty?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta. Otros programas pueden modificar los archivos de esta aplicación. Por eso, tu permiso termina cuando la aplicación se cierra.
+
+Ghostty
+
+    Editor | Example Publisher
+    Aplicación | com.mitchellh.ghostty
+
+[ Permitir durante 30 minutes ]
+[ No permitir ]
+
+
+=== shared-runtime
+
+¿Permitir que este Fonso use la aplicación Python?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella. En Python pueden ejecutarse distintas aplicaciones. Tu permiso vale para todas ellas.
+
+Python
+
+    Editor | Example Publisher
+    Aplicación | com.apple.python3
+
+[ Permitir durante 30 minutes ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+[ No permitir ]
+
+
+=== stuck-browser
+
+¿Dar por cerrado el último navegador del Fonso para poder abrir uno nuevo?
+
+Tras un reinicio, CortexKit no pudo confirmar que el último navegador se hubiera cerrado. Lo comprobará una vez más antes de darlo por cerrado.
+
+Perfil del navegador del Fonso
+
+    Inicio | 14 Nov 2023, 22:13
+    Resultado de la comprobación | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador ya no está.
+
+[ Olvidarlo ]
+[ Dejarlo bloqueado ]
+
+
+=== stuck-browser-in-use
+
+¿Dar por cerrado el último navegador del Fonso para poder abrir uno nuevo?
+
+Tras un reinicio, CortexKit no pudo confirmar que el último navegador se hubiera cerrado. Lo comprobará una vez más antes de darlo por cerrado.
+
+Perfil del navegador del Fonso
+
+    Inicio | 14 Nov 2023, 22:13
+    Resultado de la comprobación | Un programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un navegador en marcha.
+
+[ Olvidarlo ]
+[ Dejarlo bloqueado ]
+
+
+=== stuck-browser-of-another-computer
+
+¿Dar por cerrado el último navegador del Fonso para poder abrir uno nuevo?
+
+Tras un reinicio, CortexKit no pudo confirmar que el último navegador se hubiera cerrado. Lo comprobará una vez más antes de darlo por cerrado.
+
+Perfil del navegador del Fonso
+
+    Inicio | 14 Nov 2023, 22:13
+    Resultado de la comprobación | No se pudieron comprobar todos los programas en marcha. El archivo de bloqueo del navegador se creó en otro equipo.
+
+[ Olvidarlo ]
+[ Dejarlo bloqueado ]
+
+
+=== stuck-browser-with-a-reused-lock
+
+¿Dar por cerrado el último navegador del Fonso para poder abrir uno nuevo?
+
+Tras un reinicio, CortexKit no pudo confirmar que el último navegador se hubiera cerrado. Lo comprobará una vez más antes de darlo por cerrado.
+
+Perfil del navegador del Fonso
+
+    Inicio | 14 Nov 2023, 22:13
+    Resultado de la comprobación | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un programa que no es un navegador.
+
+[ Olvidarlo ]
+[ Dejarlo bloqueado ]
+
+
+=== stuck-browser-with-an-old-lock
+
+¿Dar por cerrado el último navegador del Fonso para poder abrir uno nuevo?
+
+Tras un reinicio, CortexKit no pudo confirmar que el último navegador se hubiera cerrado. Lo comprobará una vez más antes de darlo por cerrado.
+
+Perfil del navegador del Fonso
+
+    Inicio | Hora no registrada
+    Resultado de la comprobación | Ningún programa en marcha usa el perfil del navegador del Fonso. El archivo de bloqueo del navegador señala un programa que ya se ha cerrado.
+
+[ Olvidarlo ]
+[ Dejarlo bloqueado ]
+
+
+=== stuck-browser-with-an-unreadable-lock
+
+¿Dar por cerrado el último navegador del Fonso para poder abrir uno nuevo?
+
+Tras un reinicio, CortexKit no pudo confirmar que el último navegador se hubiera cerrado. Lo comprobará una vez más antes de darlo por cerrado.
+
+Perfil del navegador del Fonso
+
+    Inicio | 14 Nov 2023, 22:13
+    Resultado de la comprobación | No se pudieron comprobar todos los programas en marcha. No se pudo leer el archivo de bloqueo del navegador.
+
+[ Olvidarlo ]
+[ Dejarlo bloqueado ]
+
+
+=== terminal
+
+¿Permitir que este Fonso use la aplicación Ghostty?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+
+Ghostty
+
+    Editor | Example Publisher
+    Aplicación | com.mitchellh.ghostty
+
+[ Permitir durante 30 minutes ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== terminal-for-a-named-fonso
+
+¿Permitir que Cedar use la aplicación Ghostty?
+
+El Fonso puede leer el contenido de esta aplicación y actuar en ella. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+
+Ghostty
+
+    Editor | Example Publisher
+    Aplicación | com.mitchellh.ghostty
+
+[ Permitir durante 30 minutes ]
+[ Permitir usar todo el equipo durante 30 minutes ]
+    Incluye todas las aplicaciones, tu ratón y tu teclado.
+[ No permitir ]
+
+
+=== website-browse
+
+¿Permitir que Cedar navegue en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer páginas y usar enlaces y botones corrientes. En algunos sitios web, un solo clic ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+[ Permitir siempre en todos los sitios web públicos ]
+[ No permitir ]
+
+
+=== website-browse-site
+
+¿Permitir que Cedar navegue en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer páginas y usar enlaces y botones corrientes. En algunos sitios web, un solo clic ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== website-edit
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+[ Permitir siempre en todos los sitios web públicos ]
+[ No permitir ]
+
+
+=== website-edit-more
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Hasta ahora, solo puede navegar ahí. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+[ Permitir siempre en todos los sitios web públicos ]
+[ No permitir ]
+
+
+=== website-edit-more-site
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Hasta ahora, solo puede navegar ahí. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== website-edit-site
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== website-exact
+
+¿Permitir que este Fonso escriba en http://localhost:3000?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+http://localhost:3000
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ No permitir ]
+
+
+=== website-full
+
+¿Permitir que Cedar lo haga todo en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+    Ahí el Fonso puede escribir, pero no enviar nada.
+[ Permitir siempre en todos los sitios web públicos ]
+    Ahí el Fonso puede escribir, pero no enviar nada.
+[ No permitir ]
+
+
+=== website-full-more
+
+¿Permitir que Cedar lo haga todo en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+    Ahí el Fonso puede escribir, pero no enviar nada.
+[ Permitir siempre en todos los sitios web públicos ]
+    Ahí el Fonso puede escribir, pero no enviar nada.
+[ No permitir ]
+
+
+=== website-full-more-site
+
+¿Permitir que Cedar lo haga todo en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== website-full-site
+
+¿Permitir que Cedar lo haga todo en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== website-on-all-computers
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    Permitir siempre (solo en este equipo)
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+[ Permitir siempre en todos los sitios web públicos ]
+    Permitir siempre en todos los sitios web públicos (solo en este equipo)
+[ No permitir ]
+
+
+=== website-on-this-computer
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre (solo en este equipo) ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+[ Permitir siempre en todos los sitios web públicos (solo en este equipo) ]
+[ No permitir ]
+
+
+=== website-too-long
+
+¿Permitir que Cedar escriba en este sitio web?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+    Sitios web | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.org
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en example.org, con todos sus subdominios.
+[ No permitir ]
+
+
+=== website-with-a-local-page
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. La página también muestra contenido de tu propia red. Cedar también lo vería. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== website-with-a-local-page-for-an-unnamed-fonso
+
+¿Permitir que este Fonso escriba en example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. La página también muestra contenido de tu propia red. Este Fonso también lo vería. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== websites-exact
+
+¿Permitir que Cedar escriba en http://localhost:3000 y example.com:8443?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+http://localhost:3000 y example.com:8443
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ No permitir ]
+
+
+=== websites-mixed
+
+¿Permitir que Cedar escriba en estos 4 sitios web?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+http://localhost:3000, example.com, example.org y 10.0.0.5
+
+    Sitios web | http://localhost:3000, example.com, example.org y 10.0.0.5
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    Permitir siempre (solo en este equipo)
+    También en todos los subdominios de example.com y example.org.
+[ No permitir ]
+
+
+=== websites-of-one-domain
+
+¿Permitir que Cedar escriba en example.com y shop.example.com?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com y shop.example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en example.com, con todos sus subdominios.
+[ No permitir ]
+
+
+=== websites-of-two-domains
+
+¿Permitir que Cedar escriba en shop.example.com y help.example.org?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+shop.example.com y help.example.org
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en example.com y example.org, con todos sus subdominios.
+[ No permitir ]
+
+
+=== websites-one-with-subdomains
+
+¿Permitir que Cedar escriba en example.com y http://localhost:3000?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com y http://localhost:3000
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de example.com.
+[ No permitir ]
+
+
+=== websites-too-long
+
+¿Permitir que Cedar escriba en estos 9 sitios web?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org y a-rather-long-name-of-a-shop-8.org
+
+    Sitios web | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org y a-rather-long-name-of-a-shop-8.org
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de estos sitios web.
+[ No permitir ]
+
+
+=== websites-too-long-exact
+
+¿Permitir que Cedar escriba en estos 9 sitios web?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 y a-rather-long-name-of-a-shop-8.example:8443
+
+    Sitios web | a-rather-long-name-of-a-shop-0.example:8443, a-rather-long-name-of-a-shop-1.example:8443, a-rather-long-name-of-a-shop-2.example:8443, a-rather-long-name-of-a-shop-3.example:8443, a-rather-long-name-of-a-shop-4.example:8443, a-rather-long-name-of-a-shop-5.example:8443, a-rather-long-name-of-a-shop-6.example:8443, a-rather-long-name-of-a-shop-7.example:8443 y a-rather-long-name-of-a-shop-8.example:8443
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ No permitir ]
+
+
+=== websites-too-long-mixed
+
+¿Permitir que Cedar escriba en estos 10 sitios web?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org y a-rather-long-name-of-a-shop-8.org
+
+    Sitios web | a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, http://localhost:3000, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org y a-rather-long-name-of-a-shop-8.org
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre (solo en este equipo) ]
+    También en todos los subdominios de a-rather-long-name-of-a-shop-0.org, a-rather-long-name-of-a-shop-1.org, a-rather-long-name-of-a-shop-2.org, a-rather-long-name-of-a-shop-3.org, a-rather-long-name-of-a-shop-4.org, a-rather-long-name-of-a-shop-5.org, a-rather-long-name-of-a-shop-6.org, a-rather-long-name-of-a-shop-7.org y a-rather-long-name-of-a-shop-8.org.
+[ No permitir ]
+
+
+=== websites-with-subdomains
+
+¿Permitir que Cedar escriba en example.com y example.org?
+
+El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+example.com y example.org
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de estos sitios web.
+[ No permitir ]
+
+
+=== your-chrome-browse
+
+¿Permitir que Cedar navegue en example.com?
+
+El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá leer páginas y usar enlaces y botones corrientes. En algunos sitios web, un solo clic ya puede guardar algo.
+
+https://example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+[ Permitir siempre en todos los sitios web públicos ]
+[ No permitir ]
+
+
+=== your-chrome-edit
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+https://example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+[ Permitir siempre en todos los sitios web públicos ]
+[ No permitir ]
+
+
+=== your-chrome-edit-more
+
+¿Permitir que Cedar escriba en example.com?
+
+El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Hasta ahora, solo puede navegar ahí. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+
+https://example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== your-chrome-exact
+
+¿Permitir que Cedar navegue en http://localhost:3000?
+
+El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá leer páginas y usar enlaces y botones corrientes. En algunos sitios web, un solo clic ya puede guardar algo.
+
+http://localhost:3000
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+[ No permitir ]
+
+
+=== your-chrome-full
+
+¿Permitir que Cedar lo haga todo en example.com?
+
+El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+
+https://example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ No permitir ]
+
+
+=== your-chrome-full-more
+
+¿Permitir que Cedar lo haga todo en example.com?
+
+El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+
+https://example.com
+
+
+[ Permitir durante 30 minutes ]
+[ Permitir siempre ]
+    También en todos los subdominios de este sitio web.
+[ Permitir en todos los sitios web públicos durante 30 minutes ]
+    Ahí el Fonso puede escribir, pero no enviar nada.
+[ Permitir siempre en todos los sitios web públicos ]
+    Ahí el Fonso puede escribir, pero no enviar nada.
+[ No permitir ]

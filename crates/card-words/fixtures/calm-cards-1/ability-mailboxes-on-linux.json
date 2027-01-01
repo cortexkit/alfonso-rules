@@ -1,0 +1,127 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "mailbox",
+        "key": "mailbox",
+        "kind": "ability.store.mailbox",
+        "label": "Mailboxes it may read",
+        "max": 2,
+        "min": 0,
+        "options": [
+          {
+            "id": "s19ef9084a21b8ee114fcbb11",
+            "label": "iCloud (ada@example.com) · Inbox"
+          },
+          {
+            "id": "sfbb09793bc31c90c7a00e093",
+            "label": "iCloud (ada@example.com) · Junk"
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@cortexkit/ability-mail\",\"sha256:43d6fb28102e78f5e5ab2de044061cb928c366cd17595f6daeb2184e39696360\",false]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:71baf6555fb5720e844949b426284171865b78a942278a17792edeb0d1bef0c4",
+  "prompt": "@cortexkit · version 1.0.0\nIt can read.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@cortexkit/ability-mail"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Mail"
+  },
+  "title": "Let Cedar use Mail?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "mailbox": {
+        "item_noun": {
+          "code": "noun_mailbox"
+        },
+        "label": {
+          "code": "mailboxes_it_may_read"
+        },
+        "rows": {
+          "s19ef9084a21b8ee114fcbb11": {
+            "label": "as_written"
+          },
+          "sfbb09793bc31c90c7a00e093": {
+            "label": "as_written"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@cortexkit",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "can_read"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@cortexkit/ability-mail",
+            "name": "Mail"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@cortexkit/ability-mail",
+          "name": "Mail"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

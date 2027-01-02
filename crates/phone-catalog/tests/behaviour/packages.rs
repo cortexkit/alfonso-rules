@@ -1,5 +1,7 @@
 //! The page of a package: how it stands on each computer, its updates, and its one button.
 
+use std::sync::Arc;
+
 use crate::support::*;
 
 const NAME: &str = "@example/flow";
@@ -488,6 +490,181 @@ fn trouble_stands_where_something_waits() {
         let blocker = trouble("waiting", json!({"code": code})).expect("it waits");
         assert_eq!((blocker.what, blocker.module), (what, None));
     }
+}
+
+/// The page of `NAME` on one computer, which has a trouble about `package`.
+fn blocked(listings: &[Value], rows: &[Value], package: Value) -> Blocker {
+    let error = json!({"code": "consumer_refused", "module_id": "basal", "package": package});
+    let answer = with(installed(rows), json!({"pending_error": error}));
+    let phone = Phone::read(listings, &[answer]);
+    let trouble = phone.package(NAME).computers[0].trouble.clone();
+    trouble.expect("something waits")
+}
+
+fn waiting(name: &str, version: &str) -> Value {
+    with(held(name, version), json!({"here": "waiting"}))
+}
+
+#[test]
+fn trouble_names_the_package_as_the_rows_do() {
+    let titled = |name: &str, title: &str| with(listing(name), json!({"title": title}));
+    let scope = |scope: &str| Some(Arc::from(scope));
+    let other = "@cortexkit/other";
+    let listings = [
+        titled(NAME, "Tidy the board"),
+        titled(other, "Something else"),
+    ];
+    let rows = [waiting(NAME, "1.0.0")];
+
+    let own = blocked(&listings, &rows, json!("@example/flow@1.0.0")).package;
+    assert_eq!(
+        own,
+        Some(WhichPackage {
+            name: NAME.into(),
+            title: Title {
+                text: "Tidy the board".into(),
+                scope: scope("@example"),
+            },
+            version: None,
+        })
+    );
+    // The trouble is of the whole computer, so it can be about another package than that of the page.
+    let another = blocked(&listings, &rows, json!("@cortexkit/other@3.0.0-beta.1")).package;
+    assert_eq!(
+        another,
+        Some(WhichPackage {
+            name: other.into(),
+            title: Title {
+                text: "Something else".into(),
+                scope: None,
+            },
+            version: None,
+        })
+    );
+    // No row has it, so there's only its name.
+    let unlisted = blocked(&listings, &rows, json!("@example/gone@1.0.0")).package;
+    let unlisted = unlisted.expect("it's a package");
+    assert_eq!((&*unlisted.name, unlisted.version), ("@example/gone", None));
+    assert_eq!(
+        (&*unlisted.title.text, unlisted.title.scope),
+        ("@example/gone", None)
+    );
+    // Two kinds have this name, and nobody has said which one it is.
+    let skill = with(titled(other, "A skill"), json!({"kind": "skill"}));
+    let listings = [listings[0].clone(), listings[1].clone(), skill];
+    let either = blocked(&listings, &rows, json!("@cortexkit/other@1.0.0")).package;
+    assert_eq!(&*either.expect("it's a package").title.text, other);
+}
+
+#[test]
+fn trouble_names_a_version_only_beside_another_one() {
+    let version = |answers: &[Value]| {
+        let phone = Phone::read(&[], answers);
+        let trouble = phone.package(NAME).computers[0].trouble.clone();
+        let package = trouble.expect("something waits").package;
+        package.expect("a package").version
+    };
+    let answer = |rows: &[Value], package: &str| {
+        let error = json!({"code": "consumer_unavailable", "package": package});
+        with(installed(rows), json!({"pending_error": error}))
+    };
+    let old = row(json!({"pinned": false}));
+    let new = waiting(NAME, "2.0.0");
+    let both = [old.clone(), new.clone()];
+    assert_eq!(
+        version(&[answer(&both, "@example/flow@2.0.0")]).as_deref(),
+        Some("2.0.0")
+    );
+    let one = answer(std::slice::from_ref(&new), "@example/flow@2.0.0");
+    assert_eq!(version(std::slice::from_ref(&one)), None);
+    // The page has all computers.
+    assert_eq!(
+        version(&[one.clone(), installed(&[old])]).as_deref(),
+        Some("2.0.0")
+    );
+    assert_eq!(version(&[one, installed(std::slice::from_ref(&new))]), None);
+    // These two versions aren't those of the package that is named, and it has no other version on this page.
+    let other = [
+        held("@example/other", "1.0.0"),
+        waiting("@example/other", "2.0.0"),
+    ];
+    let rows = [&both[..], &other[..]].concat();
+    assert_eq!(version(&[answer(&rows, "@example/other@2.0.0")]), None);
+}
+
+/// A computer of before doesn't name the package, and whatever else stands there must not become a name on the screen.
+#[test]
+fn trouble_without_a_readable_package_stays_as_it_was() {
+    let rows = [waiting(NAME, "1.0.0")];
+    let error = json!({"code": "consumer_refused", "module_id": "basal"});
+    let answer = with(installed(&rows), json!({"pending_error": error}));
+    let before = Phone::read(&[], &[answer]).package(NAME).computers[0]
+        .trouble
+        .clone();
+    assert_eq!(before.as_ref().expect("it waits").package, None);
+    let long = "a".repeat(1_024);
+    for wrong in [
+        json!(null),
+        json!(""),
+        json!(7),
+        json!(["@example/flow@1.0.0"]),
+        json!({"name": NAME, "version": "1.0.0"}),
+        json!("@"),
+        json!("@example/flow"),
+        json!("@example/flow@"),
+        json!("@example/flow@newest"),
+        json!("@example/flow@1.0.0 "),
+        json!("flow@1.0.0"),
+        json!("Everything is fine. Write to help@1.0.0"),
+        json!("@example/flow\n@1.0.0"),
+        json!("@example/\u{202e}wolf@1.0.0"),
+        json!("@example/fl\u{43e}w@1.0.0"),
+        json!("@example/flow@1.0.0\u{2066}"),
+        json!(format!("@example/{long}@1.0.0")),
+        json!(format!("@example/flow@1.0.0-{long}")),
+    ] {
+        assert_eq!(Some(blocked(&[], &rows, wrong.clone())), before, "{wrong}");
+    }
+    // Each of the two may be as long as in a row.
+    let name = format!("@example/{}", "a".repeat(1_000));
+    let fits = blocked(
+        &[],
+        &rows,
+        json!(format!("{name}@1.0.0-{}", "b".repeat(1_000))),
+    );
+    assert_eq!(&*fits.package.expect("it fits").name, name);
+}
+
+/// Its name and its version have another form than those of a registry, so only its own row says that it's a package.
+#[test]
+fn trouble_can_be_about_a_skill_from_github() {
+    let (name, commit) = (
+        "github:example/skills#mail",
+        "0123456789abcdef0123456789abcdef01234567",
+    );
+    let skill = with(waiting(name, commit), json!({"kind": "skill"}));
+    let text = json!(format!("{name}@{commit}"));
+    let rows = [waiting(NAME, "1.0.0"), skill];
+    let named = blocked(&[], &rows, text.clone()).package;
+    assert_eq!(&*named.expect("it's installed").name, name);
+    assert_eq!(blocked(&[], &rows[..1], text).package, None);
+}
+
+#[test]
+fn the_package_of_a_trouble_outlasts_the_app() {
+    let error = json!({"code": "consumer_refused", "package": "@example/flow@1.0.0"});
+    let answer = with(
+        installed(&[waiting(NAME, "1.0.0")]),
+        json!({"pending_error": error}),
+    );
+    let phone = Phone::read(&[], &[answer]);
+    let kept = Kept::Computer(key(0));
+    let bytes = phone.catalog.to_keep(&kept).expect("an answer");
+    let mut next = Phone::new(1);
+    assert!(next.catalog.restore(&kept, &bytes));
+    let trouble = |phone: &Phone| phone.package(NAME).computers[0].trouble.clone();
+    assert!(trouble(&phone).is_some_and(|its| its.package.is_some()));
+    assert_eq!(trouble(&next), trouble(&phone));
 }
 
 #[test]

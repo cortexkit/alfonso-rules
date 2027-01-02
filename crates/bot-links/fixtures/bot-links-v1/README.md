@@ -1,6 +1,6 @@
 # Chat Bots page samples
 
-`operations.json` records management requests and what Chat Bots returns, including
+`operations.json` records page requests with `method` and `params`, and what Chat Bots returns, including
 the SDK's error envelope and the watch stream's frames. The test drives the caller
 bind and request paths with synthetic identities, confirmed or declined prompts,
 local capture servers and a private temporary store. Some list rows are seeded

@@ -469,7 +469,7 @@ fn the_requests_are_the_recorded_ones() {
                         (on, position, fleet)
                     );
                 }
-                "catalog.check_updates" | "catalog_consumer.check" => {}
+                "catalog.check_updates" | "catalog.install_status" | "catalog_consumer.check" => {}
                 other => panic!("{file}: {other}"),
             }
         }

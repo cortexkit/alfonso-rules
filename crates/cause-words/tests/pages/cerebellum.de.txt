@@ -606,12 +606,12 @@ shared_permissions_not_opened
         help: Prüfe, ob der Speicher des Computers voll ist. Es wird automatisch noch einmal versucht.
 
 shared_permissions_paused
-    all: Dieser Computer prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
-        help: Wenn das länger als ein paar Minuten dauert, prüfe deine Verbindung.
-    on studio: studio prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
-        help: Wenn das länger als ein paar Minuten dauert, prüfe deine Verbindung.
-    on one without a name: Der betroffene Computer prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
-        help: Wenn das länger als ein paar Minuten dauert, prüfe deine Verbindung.
+    all: Dieser Computer weiß noch nicht, ob er eine Änderung auf einem deiner anderen Computer verpasst hat. Bis er das geklärt hat, gelten die gemeinsamen Berechtigungen deiner Computer hier nicht und die Fonsos bitten dich erneut um Erlaubnis.
+        help: Wenn das länger dauert, steht der Grund in Alfonso auf der Seite „Computer“.
+    on studio: Der Computer studio weiß noch nicht, ob er eine Änderung auf einem deiner anderen Computer verpasst hat. Bis er das geklärt hat, gelten die gemeinsamen Berechtigungen deiner Computer dort nicht und die Fonsos bitten dich erneut um Erlaubnis.
+        help: Wenn das länger dauert, steht der Grund in Alfonso auf der Seite „Computer“.
+    on one without a name: Der betroffene Computer weiß noch nicht, ob er eine Änderung auf einem deiner anderen Computer verpasst hat. Bis er das geklärt hat, gelten die gemeinsamen Berechtigungen deiner Computer dort nicht und die Fonsos bitten dich erneut um Erlaubnis.
+        help: Wenn das länger dauert, steht der Grund in Alfonso auf der Seite „Computer“.
 
 shared_permissions_unreadable
     all: Die gemeinsamen Berechtigungen deiner Computer können nicht gelesen werden, deshalb gilt auf diesem Computer keine davon. Ist es ein Mac, kann damit auch kein Fonso E-Mails senden. Was du verboten hast, bleibt verboten.

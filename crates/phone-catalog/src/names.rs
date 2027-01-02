@@ -4,6 +4,8 @@ use std::{cmp::Ordering, sync::Arc};
 
 use serde::{Deserialize, Serialize};
 
+use crate::words::is_exact;
+
 /// What a package is known by: its kind and its exact name. Two packages can have the same title, and one name can stand for
 /// two kinds, so nothing else ever finds one.
 ///
@@ -61,13 +63,40 @@ impl PackageId {
 
     /// Whether a registry can have a package of this name, so that a computer can be asked for it.
     pub(crate) fn is_from_a_registry(&self) -> bool {
-        let is_part = |part: &str| {
-            !part.is_empty()
-                && (part.bytes())
-                    .all(|b| b.is_ascii_alphanumeric() || matches!(b, b'.' | b'_' | b'-'))
-        };
-        let parts = (self.name.strip_prefix('@')).and_then(|name| name.split_once('/'));
-        parts.is_some_and(|(scope, name)| is_part(scope) && is_part(name))
+        is_registry_name(&self.name)
+    }
+}
+
+fn is_registry_name(name: &str) -> bool {
+    let is_part = |part: &str| {
+        !part.is_empty()
+            && (part.bytes()).all(|b| b.is_ascii_alphanumeric() || matches!(b, b'.' | b'_' | b'-'))
+    };
+    let parts = (name.strip_prefix('@')).and_then(|name| name.split_once('/'));
+    parts.is_some_and(|(scope, name)| is_part(scope) && is_part(name))
+}
+
+/// One version of a package, as a computer names both in a single text, such as `@cortexkit/flow@2.0.0`. Its kind isn't said, so
+/// this can't find a package for certain: two kinds can have the same name.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub(crate) struct NameAndVersion {
+    pub name: Arc<str>,
+    pub version: Arc<str>,
+}
+
+impl NameAndVersion {
+    /// The last `@` divides the two, because a scope begins with one.
+    pub(crate) fn read(text: &str) -> Option<Self> {
+        let (name, version) = text.rsplit_once('@')?;
+        (is_exact(name) && is_exact(version)).then(|| Self {
+            name: name.into(),
+            version: version.into(),
+        })
+    }
+
+    /// Whether a registry can have a package of this name in this version.
+    pub(crate) fn is_from_a_registry(&self) -> bool {
+        is_registry_name(&self.name) && Version::read(&self.version).is_some()
     }
 }
 

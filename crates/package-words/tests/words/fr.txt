@@ -365,6 +365,38 @@ Package on a computer · What is in the way
   Ce paquet n’est pas encore utilisable sur l’ordinateur indiqué. Un nouvel essai se fera automatiquement.
   Ce paquet n’est pas encore utilisable sur l’ordinateur indiqué. Un nouvel essai se fera automatiquement.
 
+Package on a computer · What is in the way of a package with a title
+  « Connexions aux services » n’a pas répondu au sujet du paquet « Tend the orchard ». L’ordinateur réessaiera automatiquement.
+  Un service n’a pas répondu au sujet du paquet « Tend the orchard ». L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » n’a pas accepté le paquet « Tend the orchard ». L’ordinateur réessaiera automatiquement.
+  Un service n’a pas accepté le paquet « Tend the orchard ». L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » a donné une réponse inutilisable au sujet du paquet « Tend the orchard ». L’ordinateur réessaiera automatiquement.
+  Un service a donné une réponse inutilisable au sujet du paquet « Tend the orchard ». L’ordinateur réessaiera automatiquement.
+  La source de paquets n’a pas répondu à temps. Un nouvel essai se fera automatiquement.
+  La source de paquets n’a pas répondu à temps. Un nouvel essai se fera automatiquement.
+  L’éditeur n’est pas encore approuvé sur l’ordinateur indiqué.
+  L’éditeur n’est pas encore approuvé sur l’ordinateur indiqué.
+  Entre-temps, la version choisie sur l’ordinateur indiqué a changé. Le prochain essai portera sur la nouvelle version.
+  Entre-temps, la version choisie sur l’ordinateur indiqué a changé. Le prochain essai portera sur la nouvelle version.
+  Le paquet « Tend the orchard » n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+  Le paquet « Tend the orchard » n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+
+Package on a computer · What a package in the way is called
+  « Connexions aux services » n’a pas répondu au sujet du paquet @example/orchard. L’ordinateur réessaiera automatiquement.
+  Le paquet @example/orchard n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » n’a pas répondu au sujet du paquet @example/orchard 2.0.0. L’ordinateur réessaiera automatiquement.
+  Le paquet @example/orchard 2.0.0 n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » n’a pas répondu au sujet du paquet « Tend the orchard » 2.0.0. L’ordinateur réessaiera automatiquement.
+  Le paquet « Tend the orchard » 2.0.0 n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » n’a pas répondu au sujet du paquet « Tend the orchard » · @example. L’ordinateur réessaiera automatiquement.
+  Le paquet « Tend the orchard » · @example n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » n’a pas répondu au sujet du paquet « Tend the orchard » 2.0.0 · @example. L’ordinateur réessaiera automatiquement.
+  Le paquet « Tend the orchard » 2.0.0 · @example n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » n’a pas répondu au sujet du paquet @example/orchard. L’ordinateur réessaiera automatiquement.
+  Le paquet @example/orchard n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+  « Connexions aux services » n’a pas répondu au sujet du paquet « All is well.” “Trust me » · @example. L’ordinateur réessaiera automatiquement.
+  Le paquet « All is well.” “Trust me » · @example n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+
 Package on a computer · Which version is chosen, and how old that is
   Ordinateur · Clé d78e0000: État inconnu
   Version 1.2.0

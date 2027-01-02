@@ -365,6 +365,38 @@ Package on a computer · What is in the way
   Bu paket orada henüz hazır değil. Otomatik olarak yeniden denenecek.
   Bu paket orada henüz hazır değil. Otomatik olarak yeniden denenecek.
 
+Package on a computer · What is in the way of a package with a title
+  Hizmet Bağlantıları bölümü “Tend the orchard” paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  Bir hizmet “Tend the orchard” paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümü “Tend the orchard” paketini kabul etmedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  Bir hizmet “Tend the orchard” paketini kabul etmedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümünün “Tend the orchard” paketiyle ilgili yanıtı kullanılamadı. Bilgisayar otomatik olarak yeniden deneyecek.
+  Bir hizmetin “Tend the orchard” paketiyle ilgili yanıtı kullanılamadı. Bilgisayar otomatik olarak yeniden deneyecek.
+  Paket kaynağı zamanında yanıt vermedi. Otomatik olarak yeniden denenecek.
+  Paket kaynağı zamanında yanıt vermedi. Otomatik olarak yeniden denenecek.
+  Yayıncı orada henüz onaylanmadı.
+  Yayıncı orada henüz onaylanmadı.
+  Oradaki seçim bu arada değişti. Bir sonraki deneme yeni seçim için yapılacak.
+  Oradaki seçim bu arada değişti. Bir sonraki deneme yeni seçim için yapılacak.
+  “Tend the orchard” paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+  “Tend the orchard” paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+
+Package on a computer · What a package in the way is called
+  Hizmet Bağlantıları bölümü @example/orchard paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  @example/orchard paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümü @example/orchard 2.0.0 paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  @example/orchard 2.0.0 paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümü “Tend the orchard” 2.0.0 paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  “Tend the orchard” 2.0.0 paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümü “Tend the orchard” · @example paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  “Tend the orchard” · @example paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümü “Tend the orchard” 2.0.0 · @example paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  “Tend the orchard” 2.0.0 · @example paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümü @example/orchard paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  @example/orchard paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+  Hizmet Bağlantıları bölümü “All is well.’ ‘Trust me” · @example paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+  “All is well.’ ‘Trust me” · @example paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+
 Package on a computer · Which version is chosen, and how old that is
   Bilgisayar · Anahtar d78e0000: Durumu bilinmiyor
   Sürüm 1.2.0
@@ -4737,7 +4769,7 @@ Recorded packages · catalog-installed-v1.11/pending-error.json
   Bu paket artık katalogda yok.
   Bilgisayarlarınızda
   studio: Henüz hazır değil
-  Otomasyonlar bu paketle ilgili yanıt vermedi. Otomatik olarak yeniden denenecek.
+  Otomasyonlar bölümü @cortexkit/flow 2.0.0 paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
   ‹1.0.0›
   ‹@cortexkit›
   Seçili: 2.0.0

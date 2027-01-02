@@ -19,6 +19,8 @@ chrono.workspace = true
 phone-catalog.workspace = true
 sentences.workspace = true
 service-answers.workspace = true
+# Only for the text of a run that an app stores.
+serde.workspace = true
 serde_json = { workspace = true, features = ["raw_value"] }
 # So that "Éclair" stands beside "Eclipse" in a list by name.
 unicode-normalization = "0.1.26"

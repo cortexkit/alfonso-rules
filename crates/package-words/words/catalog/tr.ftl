@@ -306,21 +306,35 @@ cat_trouble_chosen = Oradaki seçim bu arada değişti. Bir sonraki deneme yeni 
 
 cat_trouble_other = Bu paket orada henüz hazır değil. Otomatik olarak yeniden denenecek.
 
+cat_trouble_other_package = { $package } paketi o bilgisayarda henüz hazır değil. Bilgisayar otomatik olarak yeniden deneyecek.
+
 cat_trouble_publisher = Yayıncı orada henüz onaylanmadı.
 
 cat_trouble_refused = { $service } bu paketi kabul etmedi. Otomatik olarak yeniden denenecek.
 
+cat_trouble_refused_package = { $service } bölümü { $package } paketini kabul etmedi. Bilgisayar otomatik olarak yeniden deneyecek.
+
 cat_trouble_refused_unknown = Bir hizmet bu paketi kabul etmedi. Otomatik olarak yeniden denenecek.
+
+cat_trouble_refused_unknown_package = Bir hizmet { $package } paketini kabul etmedi. Bilgisayar otomatik olarak yeniden deneyecek.
 
 cat_trouble_registry = Paket kaynağı zamanında yanıt vermedi. Otomatik olarak yeniden denenecek.
 
 cat_trouble_silent = { $service } bu paketle ilgili yanıt vermedi. Otomatik olarak yeniden denenecek.
 
+cat_trouble_silent_package = { $service } bölümü { $package } paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
+
 cat_trouble_silent_unknown = Bir hizmet bu paketle ilgili yanıt vermedi. Otomatik olarak yeniden denenecek.
+
+cat_trouble_silent_unknown_package = Bir hizmet { $package } paketiyle ilgili soruya yanıt vermedi. Bilgisayar otomatik olarak yeniden deneyecek.
 
 cat_trouble_unclear = { $service } kullanılamayan bir yanıt verdi. Otomatik olarak yeniden denenecek.
 
+cat_trouble_unclear_package = { $service } bölümünün { $package } paketiyle ilgili yanıtı kullanılamadı. Bilgisayar otomatik olarak yeniden deneyecek.
+
 cat_trouble_unclear_unknown = Bir hizmet kullanılamayan bir yanıt verdi. Otomatik olarak yeniden denenecek.
+
+cat_trouble_unclear_unknown_package = Bir hizmetin { $package } paketiyle ilgili yanıtı kullanılamadı. Bilgisayar otomatik olarak yeniden deneyecek.
 
 cat_turn_on_for = Bir Fonso için aç…
 

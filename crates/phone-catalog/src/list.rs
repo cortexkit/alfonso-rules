@@ -97,6 +97,15 @@ impl Rows {
         Some(&self.made.get(id)?.row)
     }
 
+    /// What the rows call the package of this name. `None` if there's none, or if two kinds have the name and different titles:
+    /// then nobody can say which of them is meant.
+    pub fn title_of(&self, name: &str) -> Option<&Title> {
+        let rows = self.made.values().map(|made| &made.row);
+        let mut titles = (rows.filter(|row| *row.id.name == *name)).map(|row| &row.title);
+        let first = titles.next()?;
+        titles.all(|title| title == first).then_some(first)
+    }
+
     pub fn name_fonsos(&mut self, names: &Called) {
         // A fleet rename changes only the rows that actually name that Fonso.
         for made in self.made.values_mut() {

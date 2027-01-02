@@ -172,6 +172,7 @@ impl Catalog {
             public: &self.public,
             computers: &self.computers,
             called: &self.called,
+            rows: &self.rows,
         };
         Some(package(row, &around))
     }

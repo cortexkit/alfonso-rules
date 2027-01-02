@@ -67,8 +67,7 @@ pub fn on<'a>(id: &'a str, snapshot: &'a Snapshot) -> Seen<'a> {
         updates_from_here: FromHere::Offered,
         counts_there: Some(true),
         clock_ahead_ms: None,
-        start_sent: false,
-        start_refused: false,
+        is_current: true,
     }
 }
 

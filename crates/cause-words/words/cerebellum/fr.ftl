@@ -159,11 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Si cela dure plus de quelques minutes, redémarrez « { -connected-devices } ».
 shared_permissions_paused = { $computer ->
-        [here] Cet ordinateur vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
-        [unnamed] L’ordinateur concerné vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
-       *[other] { $computer } vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
+        [here] Cet ordinateur ne sait pas encore s’il a manqué une modification faite sur un autre de vos ordinateurs. En attendant, les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur et les Fonsos vous redemandent votre accord.
+        [unnamed] L’ordinateur concerné ne sait pas encore s’il a manqué une modification faite sur un autre de vos ordinateurs. En attendant, les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur et les Fonsos vous redemandent votre accord.
+       *[other] L’ordinateur { $computer } ne sait pas encore s’il a manqué une modification faite sur un autre de vos ordinateurs. En attendant, les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur et les Fonsos vous redemandent votre accord.
     }
-    .help = Si cela dure plus de quelques minutes, vérifiez votre connexion.
+    .help = Si cela dure, la page « Ordinateurs » d’Alfonso indique pourquoi.
 email_still_handed_over = Ce que vous avez autorisé sur des cartes d’approbation ne s’applique pas pour l’instant, car Apple Mail est encore occupé par un e-mail.
     .help = { $computer ->
         [here] Si cela dure plus de quelques minutes, quittez Mail sur cet ordinateur, puis ouvrez-le à nouveau.

@@ -606,12 +606,12 @@ shared_permissions_not_opened
         help: 请检查那台电脑的磁盘是否已满。系统会自动再次尝试保存权限。
 
 shared_permissions_paused
-    all: 这台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
-        help: 如果几分钟后仍未完成，请检查网络连接。
-    on studio: studio 正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
-        help: 如果几分钟后仍未完成，请检查网络连接。
-    on one without a name: 那台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
-        help: 如果几分钟后仍未完成，请检查网络连接。
+    all: 这台电脑还不清楚自己是否漏掉了你其他电脑上的更改。在弄清之前，你的电脑之间共享的权限在这台电脑上不生效，Fonso 会再次向你请求许可。
+        help: 如果一直这样，Alfonso 的“电脑”页面会说明原因。
+    on studio: studio 还不清楚自己是否漏掉了你其他电脑上的更改。在弄清之前，你的电脑之间共享的权限在那台电脑上不生效，Fonso 会再次向你请求许可。
+        help: 如果一直这样，Alfonso 的“电脑”页面会说明原因。
+    on one without a name: 那台电脑还不清楚自己是否漏掉了你其他电脑上的更改。在弄清之前，你的电脑之间共享的权限在那台电脑上不生效，Fonso 会再次向你请求许可。
+        help: 如果一直这样，Alfonso 的“电脑”页面会说明原因。
 
 shared_permissions_unreadable
     all: 无法读取你的电脑之间共享的权限，因此这些权限在这台电脑上都不生效。如果受影响的是 Mac，任何 Fonso 都无法从那台电脑发送邮件。你设置的禁止仍然有效。

@@ -306,21 +306,35 @@ cat_trouble_chosen = Die gewählte Version hat sich dort inzwischen geändert. D
 
 cat_trouble_other = Dieses Paket ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
 
+cat_trouble_other_package = Das Paket { $package } ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+
 cat_trouble_publisher = Der Herausgeber ist dort noch nicht genehmigt.
 
 cat_trouble_refused = „{ $service }“ hat dieses Paket nicht angenommen. Es wird automatisch noch einmal versucht.
 
+cat_trouble_refused_package = „{ $service }“ hat das Paket { $package } nicht angenommen. Der Computer versucht es automatisch noch einmal.
+
 cat_trouble_refused_unknown = Ein Dienst hat dieses Paket nicht angenommen. Es wird automatisch noch einmal versucht.
+
+cat_trouble_refused_unknown_package = Ein Dienst hat das Paket { $package } nicht angenommen. Der Computer versucht es automatisch noch einmal.
 
 cat_trouble_registry = Die Paketquelle hat nicht rechtzeitig geantwortet. Es wird automatisch noch einmal versucht.
 
 cat_trouble_silent = „{ $service }“ hat zu diesem Paket nicht geantwortet. Es wird automatisch noch einmal versucht.
 
+cat_trouble_silent_package = „{ $service }“ hat auf die Anfrage zum Paket { $package } nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+
 cat_trouble_silent_unknown = Ein Dienst hat zu diesem Paket nicht geantwortet. Es wird automatisch noch einmal versucht.
+
+cat_trouble_silent_unknown_package = Ein Dienst hat auf die Anfrage zum Paket { $package } nicht geantwortet. Der Computer versucht es automatisch noch einmal.
 
 cat_trouble_unclear = „{ $service }“ hat etwas geantwortet, das nicht verwendet werden konnte. Es wird automatisch noch einmal versucht.
 
+cat_trouble_unclear_package = Die Antwort von „{ $service }“ zum Paket { $package } konnte nicht verwendet werden. Der Computer versucht es automatisch noch einmal.
+
 cat_trouble_unclear_unknown = Ein Dienst hat etwas geantwortet, das nicht verwendet werden konnte. Es wird automatisch noch einmal versucht.
+
+cat_trouble_unclear_unknown_package = Die Antwort eines Dienstes zum Paket { $package } konnte nicht verwendet werden. Der Computer versucht es automatisch noch einmal.
 
 cat_turn_on_for = Für einen Fonso einschalten…
 

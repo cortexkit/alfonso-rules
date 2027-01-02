@@ -476,8 +476,8 @@ transfer_request_unknown
         command: ck auth status
 
 transfer_sender_changed
-    all: La información sobre el otro equipo cambió durante la solicitud.
-        help: Revisa el otro equipo en «Dispositivos conectados» antes de volver a intentarlo.
+    all: La conexión con el otro equipo cambió durante la solicitud, por ejemplo porque ese equipo se reinició.
+        help: Vuelve a intentarlo cuando ese equipo esté conectado de nuevo. Si vuelve a ocurrir, revísalo en «Dispositivos conectados».
 
 transfer_sender_unavailable
     all: La bóveda del otro equipo no respondió.

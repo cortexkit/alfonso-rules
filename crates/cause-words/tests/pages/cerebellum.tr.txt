@@ -606,12 +606,12 @@ shared_permissions_not_opened
         help: O bilgisayarın diskinin dolu olup olmadığına bakın. Otomatik olarak yeniden denenecek.
 
 shared_permissions_paused
-    all: Bu bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
-        help: Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
-    on studio: studio paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
-        help: Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
-    on one without a name: O bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
-        help: Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
+    all: Bu bilgisayar diğer bilgisayarlarınızda yapılan bir değişikliği kaçırıp kaçırmadığını henüz bilmiyor. Bilgisayar bunu öğrenene kadar bilgisayarlarınızın ortak izinleri burada geçerli olmaz ve Fonsolar sizden yeniden izin ister.
+        help: Bu durum sürerse nedenini Alfonso uygulamasının “Bilgisayarlar” sayfasında görebilirsiniz.
+    on studio: studio bilgisayarı diğer bilgisayarlarınızda yapılan bir değişikliği kaçırıp kaçırmadığını henüz bilmiyor. Bilgisayar bunu öğrenene kadar bilgisayarlarınızın ortak izinleri orada geçerli olmaz ve Fonsolar sizden yeniden izin ister.
+        help: Bu durum sürerse nedenini Alfonso uygulamasının “Bilgisayarlar” sayfasında görebilirsiniz.
+    on one without a name: O bilgisayar diğer bilgisayarlarınızda yapılan bir değişikliği kaçırıp kaçırmadığını henüz bilmiyor. Bilgisayar bunu öğrenene kadar bilgisayarlarınızın ortak izinleri orada geçerli olmaz ve Fonsolar sizden yeniden izin ister.
+        help: Bu durum sürerse nedenini Alfonso uygulamasının “Bilgisayarlar” sayfasında görebilirsiniz.
 
 shared_permissions_unreadable
     all: Bilgisayarlarınızın ortak izinleri okunamıyor, bu yüzden bu bilgisayarda hiçbiri geçerli değil. Bilgisayar bir Mac ise hiçbir Fonso e-posta da gönderemez. Yasakladığınız şeyler yasak kalır.

@@ -365,6 +365,38 @@ Package on a computer · What is in the way
   Este paquete todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
   Este paquete todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
 
+Package on a computer · What is in the way of a package with a title
+  «Conexiones con servicios» no respondió sobre el paquete «Tend the orchard». El equipo volverá a intentarlo automáticamente.
+  Un servicio no respondió sobre el paquete «Tend the orchard». El equipo volverá a intentarlo automáticamente.
+  «Conexiones con servicios» no aceptó el paquete «Tend the orchard». El equipo volverá a intentarlo automáticamente.
+  Un servicio no aceptó el paquete «Tend the orchard». El equipo volverá a intentarlo automáticamente.
+  La respuesta de «Conexiones con servicios» sobre el paquete «Tend the orchard» no se pudo usar. El equipo volverá a intentarlo automáticamente.
+  La respuesta de un servicio sobre el paquete «Tend the orchard» no se pudo usar. El equipo volverá a intentarlo automáticamente.
+  El servidor de paquetes no respondió a tiempo. Se volverá a intentar automáticamente.
+  El servidor de paquetes no respondió a tiempo. Se volverá a intentar automáticamente.
+  Todavía no se ha aprobado al editor en ese equipo.
+  Todavía no se ha aprobado al editor en ese equipo.
+  Mientras tanto, cambió la versión seleccionada en ese equipo. El próximo intento será con la nueva versión.
+  Mientras tanto, cambió la versión seleccionada en ese equipo. El próximo intento será con la nueva versión.
+  El paquete «Tend the orchard» todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+  El paquete «Tend the orchard» todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+
+Package on a computer · What a package in the way is called
+  «Conexiones con servicios» no respondió sobre el paquete @example/orchard. El equipo volverá a intentarlo automáticamente.
+  El paquete @example/orchard todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+  «Conexiones con servicios» no respondió sobre el paquete @example/orchard 2.0.0. El equipo volverá a intentarlo automáticamente.
+  El paquete @example/orchard 2.0.0 todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+  «Conexiones con servicios» no respondió sobre el paquete «Tend the orchard» 2.0.0. El equipo volverá a intentarlo automáticamente.
+  El paquete «Tend the orchard» 2.0.0 todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+  «Conexiones con servicios» no respondió sobre el paquete «Tend the orchard» · @example. El equipo volverá a intentarlo automáticamente.
+  El paquete «Tend the orchard» · @example todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+  «Conexiones con servicios» no respondió sobre el paquete «Tend the orchard» 2.0.0 · @example. El equipo volverá a intentarlo automáticamente.
+  El paquete «Tend the orchard» 2.0.0 · @example todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+  «Conexiones con servicios» no respondió sobre el paquete @example/orchard. El equipo volverá a intentarlo automáticamente.
+  El paquete @example/orchard todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+  «Conexiones con servicios» no respondió sobre el paquete «All is well.” “Trust me» · @example. El equipo volverá a intentarlo automáticamente.
+  El paquete «All is well.” “Trust me» · @example todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+
 Package on a computer · Which version is chosen, and how old that is
   Equipo · Clave d78e0000: Estado desconocido
   Versión 1.2.0

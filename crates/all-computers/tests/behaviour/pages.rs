@@ -353,6 +353,7 @@ fn the_run(out: &mut String, l: Language) {
         id: id.into(),
         name: name.into(),
         state: state.clone(),
+        refusal: None,
     };
     let since_ms = Some(1_798_737_600_000);
     let progress = Progress {

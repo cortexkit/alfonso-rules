@@ -311,21 +311,42 @@ cat_trouble_chosen = The choice there changed meanwhile. The next try is about t
 
 cat_trouble_other = This package isn’t ready there yet. The computer tries again by itself.
 
+# $package: a title with its quotation marks, or the exact name of a package. A version and the publisher can stand behind it. It can be another package than that of the page, so never say “this package”.
+cat_trouble_other_package = { $package } isn’t ready there yet. The computer tries again by itself.
+
 cat_trouble_publisher = The publisher isn’t approved there yet.
 
 cat_trouble_refused = { $service } didn’t accept this package. It tries again by itself.
 
+# $package: as in cat_trouble_other_package. $service doesn’t take it for now.
+cat_trouble_refused_package = { $service } didn’t accept { $package }. The computer tries again by itself.
+
 cat_trouble_refused_unknown = A service didn’t accept this package. It tries again by itself.
+
+# The same where nobody has said which service it is.
+cat_trouble_refused_unknown_package = A service didn’t accept { $package }. The computer tries again by itself.
 
 cat_trouble_registry = The package source didn’t answer in time. It tries again by itself.
 
 cat_trouble_silent = { $service } didn’t answer about this package. It tries again by itself.
 
+# $package: as in cat_trouble_other_package. $service was asked about it and said nothing. Nobody knows whether it takes the package.
+cat_trouble_silent_package = { $service } didn’t answer about { $package }. The computer tries again by itself.
+
 cat_trouble_silent_unknown = A service didn’t answer about this package. It tries again by itself.
+
+# The same where nobody has said which service it is.
+cat_trouble_silent_unknown_package = A service didn’t answer about { $package }. The computer tries again by itself.
 
 cat_trouble_unclear = { $service } gave an answer that couldn’t be used. It tries again by itself.
 
+# $package: as in cat_trouble_other_package. $service did answer, and the computer can’t read the answer. Don’t say that anything is wrong with the package.
+cat_trouble_unclear_package = { $service } gave an answer about { $package } that couldn’t be used. The computer tries again by itself.
+
 cat_trouble_unclear_unknown = A service gave an answer that couldn’t be used. It tries again by itself.
+
+# The same where nobody has said which service it is.
+cat_trouble_unclear_unknown_package = A service gave an answer about { $package } that couldn’t be used. The computer tries again by itself.
 
 cat_turn_on_for = Turn on for a Fonso…
 

@@ -42,7 +42,7 @@ already_waiting
 
 binding_pending
     all: La conexión con GitHub aún se está confirmando.
-        help: Vuelve a mirar en un minuto.
+        help: Vuelve a intentarlo más tarde.
 
 connected_devices_refused
     all: «Dispositivos conectados» no permitió añadir este equipo.
@@ -69,20 +69,20 @@ enroll_limit
         help: Quita un equipo o un teléfono que ya no uses y vuelve a iniciar sesión.
 
 enrollment_cancelled
-    all: La solicitud para añadir este equipo se canceló.
+    all: La solicitud para añadir este equipo terminó sin aprobación.
         help: Vuelve a iniciar sesión para empezar una solicitud nueva.
-    on studio: La solicitud para añadir studio se canceló.
+    on studio: La solicitud para añadir studio terminó sin aprobación.
         help: Vuelve a iniciar sesión para empezar una solicitud nueva.
-    on one without a name: La solicitud para añadir un equipo se canceló.
+    on one without a name: La solicitud para añadir un equipo terminó sin aprobación.
         help: Vuelve a iniciar sesión para empezar una solicitud nueva.
 
 enrollment_cancelled_wait
-    all: La solicitud para añadir este equipo se canceló.
-        help: Vuelve a iniciar sesión cuando hayan pasado 24 horas desde la cancelación.
-    on studio: La solicitud para añadir studio se canceló.
-        help: Vuelve a iniciar sesión cuando hayan pasado 24 horas desde la cancelación.
-    on one without a name: La solicitud para añadir un equipo se canceló.
-        help: Vuelve a iniciar sesión cuando hayan pasado 24 horas desde la cancelación.
+    all: La solicitud para añadir este equipo terminó sin aprobación.
+        help: Vuelve a iniciar sesión cuando hayan pasado 24 horas desde que terminó la solicitud.
+    on studio: La solicitud para añadir studio terminó sin aprobación.
+        help: Vuelve a iniciar sesión cuando hayan pasado 24 horas desde que terminó la solicitud.
+    on one without a name: La solicitud para añadir un equipo terminó sin aprobación.
+        help: Vuelve a iniciar sesión cuando hayan pasado 24 horas desde que terminó la solicitud.
 
 enrollment_cooldown
     all: Una solicitud anterior se canceló o se rechazó.
@@ -102,7 +102,7 @@ github_not_linked
 
 github_unavailable
     all: GitHub no está disponible en este momento.
-        help: Vuelve a mirar en un minuto.
+        help: Vuelve a intentarlo más tarde.
 
 installation_not_authorized
     all: Tu cuenta de GitHub no puede administrar esta organización.
@@ -177,12 +177,12 @@ too_many_waiting
         help: Aprueba o cancela una solicitud pendiente desde otro de tus equipos.
 
 unsupported_method
-    all: Un código de acceso por correo no basta para añadir este equipo.
-        help: Usa GitHub, Google, Apple o una llave de acceso que esté vinculada a tu cuenta.
-    on studio: Un código de acceso por correo no basta para añadir studio.
-        help: Usa GitHub, Google, Apple o una llave de acceso que esté vinculada a tu cuenta.
-    on one without a name: Un código de acceso por correo no basta para añadir un equipo.
-        help: Usa GitHub, Google, Apple o una llave de acceso que esté vinculada a tu cuenta.
+    all: Con este método de inicio de sesión no se puede añadir este equipo.
+        help: Prueba con otro método de inicio de sesión que esté vinculado a tu cuenta.
+    on studio: Con este método de inicio de sesión no se puede añadir studio.
+        help: Prueba con otro método de inicio de sesión que esté vinculado a tu cuenta.
+    on one without a name: Con este método de inicio de sesión no se puede añadir un equipo.
+        help: Prueba con otro método de inicio de sesión que esté vinculado a tu cuenta.
 
 vault_key_gone
     all: La clave de cuenta de este equipo ya no está en la bóveda.

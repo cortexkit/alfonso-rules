@@ -28,7 +28,7 @@ already_waiting = { $computer ->
     }
     .help = Revísala antes de empezar una nueva.
 binding_pending = La conexión con GitHub aún se está confirmando.
-    .help = Vuelve a mirar en un minuto.
+    .help = Vuelve a intentarlo más tarde.
 connected_devices_refused = { $computer ->
         [here] «{ -connected-devices }» no permitió añadir este equipo.
         [unnamed] «{ -connected-devices }» no permitió añadir ese equipo.
@@ -46,17 +46,17 @@ credential_limit = Esta cuenta ha llegado a su límite de conexiones con GitHub.
 enroll_limit = No hay sitio para otro equipo o teléfono conectado.
     .help = Quita un equipo o un teléfono que ya no uses y vuelve a iniciar sesión.
 enrollment_cancelled = { $computer ->
-        [here] La solicitud para añadir este equipo se canceló.
-        [unnamed] La solicitud para añadir un equipo se canceló.
-       *[other] La solicitud para añadir { $computer } se canceló.
+        [here] La solicitud para añadir este equipo terminó sin aprobación.
+        [unnamed] La solicitud para añadir un equipo terminó sin aprobación.
+       *[other] La solicitud para añadir { $computer } terminó sin aprobación.
     }
     .help = Vuelve a iniciar sesión para empezar una solicitud nueva.
 enrollment_cancelled_wait = { $computer ->
-        [here] La solicitud para añadir este equipo se canceló.
-        [unnamed] La solicitud para añadir un equipo se canceló.
-       *[other] La solicitud para añadir { $computer } se canceló.
+        [here] La solicitud para añadir este equipo terminó sin aprobación.
+        [unnamed] La solicitud para añadir un equipo terminó sin aprobación.
+       *[other] La solicitud para añadir { $computer } terminó sin aprobación.
     }
-    .help = Vuelve a iniciar sesión cuando hayan pasado 24 horas desde la cancelación.
+    .help = Vuelve a iniciar sesión cuando hayan pasado 24 horas desde que terminó la solicitud.
 enrollment_cooldown = Una solicitud anterior se canceló o se rechazó.
     .help = Espera antes de volver a solicitar que el equipo se una a la cuenta.
 enrollment_missing = { $computer ->
@@ -68,7 +68,7 @@ enrollment_missing = { $computer ->
 github_not_linked = Tu cuenta de CortexKit no está vinculada a GitHub.
     .help = Vincula primero GitHub a tu cuenta.
 github_unavailable = GitHub no está disponible en este momento.
-    .help = Vuelve a mirar en un minuto.
+    .help = Vuelve a intentarlo más tarde.
 installation_not_authorized = Tu cuenta de GitHub no puede administrar esta organización.
     .help = Pídele a un propietario de la organización que la conecte.
 invalid_machine_name = { $computer ->
@@ -118,11 +118,11 @@ signin_context_required = Esta sesión es demasiado antigua o no sirve para aña
 too_many_waiting = Hay demasiados dispositivos esperando para unirse a tu cuenta.
     .help = Aprueba o cancela una solicitud pendiente desde otro de tus equipos.
 unsupported_method = { $computer ->
-        [here] Un código de acceso por correo no basta para añadir este equipo.
-        [unnamed] Un código de acceso por correo no basta para añadir un equipo.
-       *[other] Un código de acceso por correo no basta para añadir { $computer }.
+        [here] Con este método de inicio de sesión no se puede añadir este equipo.
+        [unnamed] Con este método de inicio de sesión no se puede añadir un equipo.
+       *[other] Con este método de inicio de sesión no se puede añadir { $computer }.
     }
-    .help = Usa GitHub, Google, Apple o una llave de acceso que esté vinculada a tu cuenta.
+    .help = Prueba con otro método de inicio de sesión que esté vinculado a tu cuenta.
 vault_key_gone = { $computer ->
         [here] La clave de cuenta de este equipo ya no está en la bóveda.
         [unnamed] La clave de cuenta de ese equipo ya no está en la bóveda.

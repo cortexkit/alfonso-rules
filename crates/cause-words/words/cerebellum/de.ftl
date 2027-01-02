@@ -159,11 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Falls das länger als ein paar Minuten dauert, starte „{ -connected-devices }“ neu.
 shared_permissions_paused = { $computer ->
-        [here] Dieser Computer prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
-        [unnamed] Der betroffene Computer prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
-       *[other] { $computer } prüft, ob sich die gemeinsamen Berechtigungen geändert haben. Bis dahin fragen die Fonsos erneut nach.
+        [here] Dieser Computer weiß noch nicht, ob er eine Änderung auf einem deiner anderen Computer verpasst hat. Bis er das geklärt hat, gelten die gemeinsamen Berechtigungen deiner Computer hier nicht und die Fonsos bitten dich erneut um Erlaubnis.
+        [unnamed] Der betroffene Computer weiß noch nicht, ob er eine Änderung auf einem deiner anderen Computer verpasst hat. Bis er das geklärt hat, gelten die gemeinsamen Berechtigungen deiner Computer dort nicht und die Fonsos bitten dich erneut um Erlaubnis.
+       *[other] Der Computer { $computer } weiß noch nicht, ob er eine Änderung auf einem deiner anderen Computer verpasst hat. Bis er das geklärt hat, gelten die gemeinsamen Berechtigungen deiner Computer dort nicht und die Fonsos bitten dich erneut um Erlaubnis.
     }
-    .help = Wenn das länger als ein paar Minuten dauert, prüfe deine Verbindung.
+    .help = Wenn das länger dauert, steht der Grund in Alfonso auf der Seite „Computer“.
 email_still_handed_over = Was du auf Genehmigungskarten erlaubt hast, gilt vorerst nicht, weil Apple Mail noch mit einer E-Mail beschäftigt ist.
     .help = { $computer ->
         [here] Falls das länger als ein paar Minuten dauert, beende Mail auf diesem Computer und öffne es wieder.

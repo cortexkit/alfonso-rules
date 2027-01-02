@@ -400,6 +400,7 @@
   slack_not_connected: Your workspace isn’t connected yet. Do that first.
   person_changed: The name changed since you looked. Look again.
   owner_is_for_all: This is you, and that counts for all your Fonsos on Telegram. Press “Not me…” if it isn’t.
+  bot_switched_off: This bot is switched off. Switch it on first.
   store_damaged: Chat Bots can’t read or save its data on studio. Nothing changed.
   a_new_code: That didn’t work. This is how it stands now.
   no answer: No answer came. This is how it stands now.
@@ -424,3 +425,18 @@
   Clio’s bot on Slack doesn’t move along. After the move, connect it again on the other computer.
   Clio’s bots on Slack and Telegram don’t move along. After the move, connect them again on oak.
   Clio’s bots on Slack and Telegram don’t move along. After the move, connect them again on the other computer.
+
+# a token is deleted under Sign-ins & keys
+  This also removes @clio_orders_bot on Telegram.
+  Clio can’t read or answer there any more. To connect a bot again, open “Bot links” in Clio’s details.
+  This also removes Clio’s bot on Telegram.
+  Clio can’t read or answer there any more. To connect a bot again, open “Bot links” in Clio’s details.
+  This also removes a bot on Telegram.
+  A bot on Discord may be using this key. If so, it keeps working for now, but not after its next start.
+  Your Fonsos’ bots on Slack keep working. New ones can’t be connected until you save a key again.
+  @clio_orders_bot on Telegram uses this key.
+  The bot is switched off on your new computer since the restore, but your old one may still be using it. If you delete the key, the bot won’t work there either, the next time it starts.
+  Clio’s bot on Telegram uses this key.
+  The bot is switched off on your new computer since the restore, but your old one may still be using it. If you delete the key, the bot won’t work there either, the next time it starts.
+  A bot on Telegram uses this key.
+  The bot is switched off on your new computer since the restore, but your old one may still be using it. If you delete the key, the bot won’t work there either, the next time it starts.

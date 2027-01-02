@@ -476,8 +476,8 @@ transfer_request_unknown
         command: ck auth status
 
 transfer_sender_changed
-    all: Diğer bilgisayarla ilgili bilgiler istek sırasında değişti.
-        help: Yeniden denemeden önce Bağlı Cihazlar bölümünde diğer bilgisayara bakın.
+    all: İstek sırasında diğer bilgisayarla bağlantı değişti. Örneğin, o bilgisayar yeniden başlatılmış olabilir.
+        help: O bilgisayar bağlanınca yeniden deneyin. Yine olursa Bağlı Cihazlar bölümünde o bilgisayara bakın.
 
 transfer_sender_unavailable
     all: Diğer bilgisayardaki kasa yanıt vermedi.

@@ -89,7 +89,7 @@ pub struct Request {
     pub part: &'static str,
     /// The operation.
     pub operation: &'static str,
-    /// The whole body as JSON, with the operation in it.
+    /// The whole body as JSON: `{"method": …, "params": {…}}`, the same form on this computer and on the way to another one.
     pub body: String,
     /// How long the app waits for an answer at least. The person needs time for a check.
     pub wait: Duration,
@@ -157,6 +157,7 @@ pub(crate) enum Told {
     OneFonsoPerApp,
     NoWorkspace,
     PersonChanged,
+    BotIsOff,
     OwnerIsForAll,
     StoreDamaged,
     Unknown,
@@ -475,19 +476,11 @@ impl Change {
             ),
         };
         let is_vault = matches!(self.what, What::TakeBack(_));
-        let body = if is_vault {
-            json!({"method": operation, "params": body})
-        } else {
-            let mut whole = json!({"kind": operation});
-            if let (Some(whole), Value::Object(body)) = (whole.as_object_mut(), body) {
-                whole.extend(body);
-            }
-            whole
-        };
         Request {
             part: if is_vault { VAULT } else { CHAT_BOTS },
             operation,
-            body: body.to_string(),
+            // Connected Devices reads the operation from `method`, so a call in any other form never reaches another computer.
+            body: json!({"method": operation, "params": body}).to_string(),
             wait: Duration::from_secs(if self.asks_check() { 300 } else { 60 }),
         }
     }
@@ -551,8 +544,8 @@ impl Change {
         }
     }
 
-    /// What came of it, when something came back: the answer, or a refusal as the service sent it. An app that gets a refusal in another way hands
-    /// its code to [`Change::refused`].
+    /// What came of it, when the call was answered. **The body of a call that was refused goes to [`Change::refused_body`],** because one without a
+    /// code looks like an answer here. A refusal that stands inside of an answer, as the vault sends it, is found.
     ///
     /// `now` is on the app's steady clock, for the end of a code.
     #[must_use]
@@ -610,7 +603,13 @@ impl Change {
         after
     }
 
-    /// What came of it when the service said no.
+    /// What came of it when the call was refused, with the body that came with that. It's never taken for done, whatever it holds.
+    #[must_use]
+    pub fn refused_body(&self, body: &[u8]) -> After {
+        self.refused(&read::refusal_code(body))
+    }
+
+    /// The same, when the app has the code itself. An empty one is a refusal, too.
     #[must_use]
     pub fn refused(&self, code: &str) -> After {
         if matches!(self.what, What::TakeBack(_)) {
@@ -676,6 +675,7 @@ impl Change {
             "slack_not_connected" => Told::NoWorkspace,
             "person_changed" => Told::PersonChanged,
             "owner_is_for_all" => Told::OwnerIsForAll,
+            "bot_switched_off" => Told::BotIsOff,
             "store_damaged" => Told::StoreDamaged,
             _ => Told::Unknown,
         }

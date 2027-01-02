@@ -306,21 +306,35 @@ cat_trouble_chosen = Mientras tanto, cambió la versión seleccionada en ese equ
 
 cat_trouble_other = Este paquete todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
 
+cat_trouble_other_package = El paquete { $package } todavía no está listo en ese equipo. El equipo volverá a intentarlo automáticamente.
+
 cat_trouble_publisher = Todavía no se ha aprobado al editor en ese equipo.
 
 cat_trouble_refused = «{ $service }» no aceptó este paquete. Se volverá a intentar automáticamente.
 
+cat_trouble_refused_package = «{ $service }» no aceptó el paquete { $package }. El equipo volverá a intentarlo automáticamente.
+
 cat_trouble_refused_unknown = Un servicio no aceptó este paquete. Se volverá a intentar automáticamente.
+
+cat_trouble_refused_unknown_package = Un servicio no aceptó el paquete { $package }. El equipo volverá a intentarlo automáticamente.
 
 cat_trouble_registry = El servidor de paquetes no respondió a tiempo. Se volverá a intentar automáticamente.
 
 cat_trouble_silent = «{ $service }» no respondió sobre este paquete. Se volverá a intentar automáticamente.
 
+cat_trouble_silent_package = «{ $service }» no respondió sobre el paquete { $package }. El equipo volverá a intentarlo automáticamente.
+
 cat_trouble_silent_unknown = Un servicio no respondió sobre este paquete. Se volverá a intentar automáticamente.
+
+cat_trouble_silent_unknown_package = Un servicio no respondió sobre el paquete { $package }. El equipo volverá a intentarlo automáticamente.
 
 cat_trouble_unclear = «{ $service }» dio una respuesta que no se pudo usar. Se volverá a intentar automáticamente.
 
+cat_trouble_unclear_package = La respuesta de «{ $service }» sobre el paquete { $package } no se pudo usar. El equipo volverá a intentarlo automáticamente.
+
 cat_trouble_unclear_unknown = Un servicio dio una respuesta que no se pudo usar. Se volverá a intentar automáticamente.
+
+cat_trouble_unclear_unknown_package = La respuesta de un servicio sobre el paquete { $package } no se pudo usar. El equipo volverá a intentarlo automáticamente.
 
 cat_turn_on_for = Activar para un Fonso…
 

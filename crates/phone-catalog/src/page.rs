@@ -342,6 +342,20 @@ pub struct Blocker {
     pub what: Trouble,
     /// The service that it's about, if the computer names one.
     pub module: Option<Module>,
+    /// The package that it's about, if the computer names one. The trouble is of the whole computer, so this can be another one
+    /// than that of the page.
+    pub package: Option<WhichPackage>,
+}
+
+/// A package that a computer names without its kind.
+#[derive(Clone, Debug, PartialEq, Eq, Hash)]
+pub struct WhichPackage {
+    /// Its exact name.
+    pub name: Arc<str>,
+    /// What the rows call it, or its name if no row has it.
+    pub title: Title,
+    /// Its version. Only there when more than one version of it stands on the page.
+    pub version: Option<Arc<str>>,
 }
 
 /// One version of a package on one computer.

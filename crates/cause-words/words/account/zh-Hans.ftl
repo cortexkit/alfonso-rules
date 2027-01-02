@@ -28,7 +28,7 @@ already_waiting = { $computer ->
     }
     .help = 请先查看那个请求，再发起新的请求。
 binding_pending = 与 GitHub 的连接仍在确认中。
-    .help = 请一分钟后再查看。
+    .help = 请稍后重试。
 connected_devices_refused = { $computer ->
         [here] “{ -connected-devices }”拒绝添加这台电脑。
         [unnamed] “{ -connected-devices }”拒绝添加那台电脑。
@@ -46,17 +46,17 @@ credential_limit = 这个账户的 GitHub 连接数已达到上限。
 enroll_limit = 无法再连接更多电脑或手机了。
     .help = 请移除一台不再使用的电脑或手机，然后重新登录。
 enrollment_cancelled = { $computer ->
-        [here] 添加这台电脑的请求已取消。
-        [unnamed] 添加那台电脑的请求已取消。
-       *[other] 添加 { $computer } 的请求已取消。
+        [here] 添加这台电脑的请求没有获得批准就结束了。
+        [unnamed] 添加那台电脑的请求没有获得批准就结束了。
+       *[other] 添加 { $computer } 的请求没有获得批准就结束了。
     }
     .help = 请重新登录，以发起新的请求。
 enrollment_cancelled_wait = { $computer ->
-        [here] 添加这台电脑的请求已取消。
-        [unnamed] 添加那台电脑的请求已取消。
-       *[other] 添加 { $computer } 的请求已取消。
+        [here] 添加这台电脑的请求没有获得批准就结束了。
+        [unnamed] 添加那台电脑的请求没有获得批准就结束了。
+       *[other] 添加 { $computer } 的请求没有获得批准就结束了。
     }
-    .help = 请在取消满 24 小时后重新登录。
+    .help = 请在请求结束满 24 小时后重新登录。
 enrollment_cooldown = 之前的一个请求已被取消或拒绝。
     .help = 请等一段时间，再请求加入账户。
 enrollment_missing = { $computer ->
@@ -68,7 +68,7 @@ enrollment_missing = { $computer ->
 github_not_linked = 你的 CortexKit 账户没有关联 GitHub。
     .help = 请先将 GitHub 关联到你的账户。
 github_unavailable = GitHub 目前不可用。
-    .help = 请一分钟后再查看。
+    .help = 请稍后重试。
 installation_not_authorized = 你的 GitHub 账户无权管理这个组织。
     .help = 请让组织的所有者来连接。
 invalid_machine_name = { $computer ->
@@ -118,11 +118,11 @@ signin_context_required = 这次登录距今太久，或不能用来添加电脑
 too_many_waiting = 等待加入你账户的设备太多。
     .help = 请在你的另一台电脑上批准或取消一个等待中的请求。
 unsupported_method = { $computer ->
-        [here] 仅凭邮件中的登录验证码无法添加这台电脑。
-        [unnamed] 仅凭邮件中的登录验证码无法添加那台电脑。
-       *[other] 仅凭邮件中的登录验证码无法添加 { $computer }。
+        [here] 这种登录方式无法添加这台电脑。
+        [unnamed] 这种登录方式无法添加那台电脑。
+       *[other] 这种登录方式无法添加 { $computer }。
     }
-    .help = 请使用与你的账户关联的 GitHub、Google、Apple 或通行密钥。
+    .help = 请试试与你的账户关联的其他登录方式。
 vault_key_gone = { $computer ->
         [here] 保险库中已没有这台电脑的账户密钥。
         [unnamed] 保险库中已没有那台电脑的账户密钥。

@@ -27,8 +27,8 @@ already_waiting = { $computer ->
        *[other] { $computer } bilgisayarının başka bir isteği hâlâ açık.
     }
     .help = Yeni bir istek başlatmadan önce ona bakın.
-binding_pending = GitHub bağlantısı henüz onaylanmadı.
-    .help = Bir dakika sonra yeniden bakın.
+binding_pending = GitHub bağlantısı hâlâ doğrulanıyor.
+    .help = Daha sonra yeniden deneyin.
 connected_devices_refused = { $computer ->
         [here] { -connected-devices } bu bilgisayarı eklemeyi reddetti.
         [unnamed] { -connected-devices } o bilgisayarı eklemeyi reddetti.
@@ -46,17 +46,17 @@ credential_limit = Bu hesap GitHub bağlantısı sınırına ulaştı.
 enroll_limit = Yeni bir bağlı bilgisayar veya telefon için yer kalmadı.
     .help = Artık kullanmadığınız bir bilgisayarı veya telefonu kaldırın, ardından yeniden oturum açın.
 enrollment_cancelled = { $computer ->
-        [here] Bu bilgisayarı ekleme isteği iptal edildi.
-        [unnamed] Bir bilgisayarı ekleme isteği iptal edildi.
-       *[other] { $computer } bilgisayarını ekleme isteği iptal edildi.
+        [here] Bu bilgisayarı ekleme isteği onaylanmadan sona erdi.
+        [unnamed] Bir bilgisayarı ekleme isteği onaylanmadan sona erdi.
+       *[other] { $computer } bilgisayarını ekleme isteği onaylanmadan sona erdi.
     }
     .help = Yeni bir istek başlatmak için yeniden oturum açın.
 enrollment_cancelled_wait = { $computer ->
-        [here] Bu bilgisayarı ekleme isteği iptal edildi.
-        [unnamed] Bir bilgisayarı ekleme isteği iptal edildi.
-       *[other] { $computer } bilgisayarını ekleme isteği iptal edildi.
+        [here] Bu bilgisayarı ekleme isteği onaylanmadan sona erdi.
+        [unnamed] Bir bilgisayarı ekleme isteği onaylanmadan sona erdi.
+       *[other] { $computer } bilgisayarını ekleme isteği onaylanmadan sona erdi.
     }
-    .help = İptalin üzerinden 24 saat geçtikten sonra yeniden oturum açın.
+    .help = İstek sona erdikten 24 saat sonra yeniden oturum açın.
 enrollment_cooldown = Önceki bir istek iptal edildi veya reddedildi.
     .help = Hesaba katılmak için yeni bir istek göndermeden önce bekleyin.
 enrollment_missing = { $computer ->
@@ -68,7 +68,7 @@ enrollment_missing = { $computer ->
 github_not_linked = CortexKit hesabınız GitHub ile bağlantılı değil.
     .help = Önce hesabınızı GitHub ile bağlayın.
 github_unavailable = GitHub şu anda kullanılamıyor.
-    .help = Bir dakika sonra yeniden bakın.
+    .help = Daha sonra yeniden deneyin.
 installation_not_authorized = GitHub hesabınız bu kuruluşu yönetemiyor.
     .help = Bağlantıyı kurması için kuruluşun sahiplerinden birine başvurun.
 invalid_machine_name = { $computer ->
@@ -118,11 +118,11 @@ signin_context_required = Bu oturum çok eski veya bilgisayar eklemeye yetmiyor.
 too_many_waiting = Hesabınıza katılmayı bekleyen çok fazla cihaz var.
     .help = Diğer bilgisayarlarınızdan birinde, bekleyen bir isteği onaylayın veya iptal edin.
 unsupported_method = { $computer ->
-        [here] E-postayla gelen giriş kodu, bu bilgisayarı eklemek için tek başına yetmiyor.
-        [unnamed] E-postayla gelen giriş kodu, bir bilgisayarı eklemek için tek başına yetmiyor.
-       *[other] E-postayla gelen giriş kodu, { $computer } bilgisayarını eklemek için tek başına yetmiyor.
+        [here] Bu oturum açma yöntemiyle bu bilgisayar eklenemiyor.
+        [unnamed] Bu oturum açma yöntemiyle bir bilgisayar eklenemiyor.
+       *[other] Bu oturum açma yöntemiyle { $computer } bilgisayarı eklenemiyor.
     }
-    .help = GitHub, Google, Apple veya hesabınıza bağlı bir geçiş anahtarı kullanın.
+    .help = Hesabınıza bağlı başka bir oturum açma yöntemini deneyin.
 vault_key_gone = { $computer ->
         [here] Bu bilgisayarın hesap anahtarı artık kasada yok.
         [unnamed] O bilgisayarın hesap anahtarı artık kasada yok.

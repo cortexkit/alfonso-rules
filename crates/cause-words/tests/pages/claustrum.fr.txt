@@ -476,8 +476,8 @@ transfer_request_unknown
         command: ck auth status
 
 transfer_sender_changed
-    all: Les informations sur l’autre ordinateur ont changé pendant la demande.
-        help: Vérifiez l’autre ordinateur dans « Appareils connectés » avant de réessayer.
+    all: La connexion avec l’autre ordinateur a changé pendant la demande, par exemple parce qu’il a redémarré.
+        help: Réessayez quand l’autre ordinateur sera de nouveau connecté. Si cela se reproduit, consultez les informations sur cet ordinateur dans « Appareils connectés ».
 
 transfer_sender_unavailable
     all: Le coffre de l’autre ordinateur n’a pas répondu.

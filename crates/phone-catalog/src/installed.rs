@@ -12,7 +12,7 @@ use serde_json::value::RawValue;
 use crate::{
     json::{Member, Members, Unexpected},
     limits,
-    names::{PackageId, Version},
+    names::{NameAndVersion, PackageId, Version},
     public::{Memory, memory, package, title},
     words::is_hex,
 };
@@ -176,6 +176,8 @@ pub(crate) struct Blocked {
     pub why: Trouble,
     /// The service that is in the way.
     pub module: Option<Arc<str>>,
+    /// The package that it's about. `None` if the computer doesn't name one, as older ones never do.
+    pub package: Option<NameAndVersion>,
 }
 
 /// What is in the way of a package on a computer.
@@ -262,7 +264,7 @@ pub(crate) fn read_installed(body: &[u8]) -> Result<Installed, Unexpected> {
     let check = members.object("updates").and_then(|of| check(&of));
     let mut installed = Installed {
         setting: members.object("auto_updates").and_then(|of| setting(&of)),
-        blocked: members.object("pending_error").map(|of| blocked(&of)),
+        blocked: None,
         nameless: u32::try_from(rows.len().saturating_sub(limits::ROWS)).unwrap_or(u32::MAX),
         packages: BTreeMap::new(),
         check,
@@ -291,6 +293,7 @@ pub(crate) fn read_installed(body: &[u8]) -> Result<Installed, Unexpected> {
             held.is_broken = true;
         }
     }
+    installed.blocked = (members.object("pending_error")).map(|of| blocked(&of, &installed));
     Ok(installed)
 }
 
@@ -318,7 +321,7 @@ pub(crate) fn setting(of: &Members<'_>) -> Option<Setting> {
     })
 }
 
-fn blocked(of: &Members<'_>) -> Blocked {
+fn blocked(of: &Members<'_>, installed: &Installed) -> Blocked {
     let code = of.exact("code");
     let why = match code.as_deref() {
         Some("consumer_unavailable") => Trouble::ServiceSilent,
@@ -329,9 +332,13 @@ fn blocked(of: &Members<'_>) -> Blocked {
         Some("plan_stale") => Trouble::ChosenAnew,
         _ => Trouble::Other(code.unwrap_or_default()),
     };
+    let package = (of.text("package")).and_then(|text| NameAndVersion::read(&text));
     Blocked {
         why,
         module: of.exact("module_id"),
+        // Any sentence with an `@` has two halves. Only what a registry can have is surely a package, or what stands in a row of
+        // the same answer, such as a skill from GitHub, whose version is a commit.
+        package: package.filter(|its| its.is_from_a_registry() || installed.has(its)),
     }
 }
 
@@ -494,6 +501,12 @@ impl Installed {
 
     pub(crate) fn is_whole(&self) -> bool {
         self.nameless == 0 && !self.packages.values().any(|held| held.is_broken)
+    }
+
+    fn has(&self, one: &NameAndVersion) -> bool {
+        (self.packages.iter())
+            .filter(|(id, _)| id.name == one.name)
+            .any(|(_, held)| held.versions.iter().any(|its| its.version == one.version))
     }
 
     /// How many rows and packages can't be read.

@@ -306,21 +306,35 @@ cat_trouble_chosen = Entre-temps, la version choisie sur l’ordinateur indiqué
 
 cat_trouble_other = Ce paquet n’est pas encore utilisable sur l’ordinateur indiqué. Un nouvel essai se fera automatiquement.
 
+cat_trouble_other_package = Le paquet { $package } n’est pas encore prêt sur l’ordinateur indiqué. L’ordinateur réessaiera automatiquement.
+
 cat_trouble_publisher = L’éditeur n’est pas encore approuvé sur l’ordinateur indiqué.
 
 cat_trouble_refused = « { $service } » n’a pas accepté ce paquet. Un nouvel essai se fera automatiquement.
 
+cat_trouble_refused_package = « { $service } » n’a pas accepté le paquet { $package }. L’ordinateur réessaiera automatiquement.
+
 cat_trouble_refused_unknown = Un service n’a pas accepté ce paquet. Un nouvel essai se fera automatiquement.
+
+cat_trouble_refused_unknown_package = Un service n’a pas accepté le paquet { $package }. L’ordinateur réessaiera automatiquement.
 
 cat_trouble_registry = La source de paquets n’a pas répondu à temps. Un nouvel essai se fera automatiquement.
 
 cat_trouble_silent = « { $service } » n’a pas répondu au sujet de ce paquet. Un nouvel essai se fera automatiquement.
 
+cat_trouble_silent_package = « { $service } » n’a pas répondu au sujet du paquet { $package }. L’ordinateur réessaiera automatiquement.
+
 cat_trouble_silent_unknown = Un service n’a pas répondu au sujet de ce paquet. Un nouvel essai se fera automatiquement.
+
+cat_trouble_silent_unknown_package = Un service n’a pas répondu au sujet du paquet { $package }. L’ordinateur réessaiera automatiquement.
 
 cat_trouble_unclear = « { $service } » a donné une réponse inutilisable. Un nouvel essai se fera automatiquement.
 
+cat_trouble_unclear_package = « { $service } » a donné une réponse inutilisable au sujet du paquet { $package }. L’ordinateur réessaiera automatiquement.
+
 cat_trouble_unclear_unknown = Un service a donné une réponse inutilisable. Un nouvel essai se fera automatiquement.
+
+cat_trouble_unclear_unknown_package = Un service a donné une réponse inutilisable au sujet du paquet { $package }. L’ordinateur réessaiera automatiquement.
 
 cat_turn_on_for = Activer pour un Fonso…
 

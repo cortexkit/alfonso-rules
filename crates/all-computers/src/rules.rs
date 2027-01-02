@@ -26,7 +26,8 @@ pub struct Seen<'a> {
     pub main: bool,
     /// Whether it can be asked.
     pub reach: Reach,
-    /// What it says about itself now, or what was known last if it's off.
+    /// What it says about itself now, or what was known last if it's off. An answer that was asked for before this one and comes later doesn't replace
+    /// it.
     pub snapshot: Option<&'a Snapshot>,
     /// Whether it offers this device to update it. For the computer that the app runs on, this and the next one don't count.
     pub updates_from_here: FromHere,
@@ -36,20 +37,14 @@ pub struct Seen<'a> {
     /// behind, `None` if nobody knows. An answer that was kept says nothing about it. A computer refuses what was confirmed by a clock that differs
     /// by more than five minutes from its own.
     pub clock_ahead_ms: Option<Millis>,
-    /// Whether this device has sent it a [`Next::Start`](crate::Next::Start) and doesn't know yet what came of it.
+    /// Whether the snapshot was asked for and came since the app was last opened or came back to the front, **and** since the present connection to this
+    /// computer began. Only a run of updates looks at it: an old answer lets nothing begin there, because that computer may have begun to fail
+    /// since.
     ///
-    /// Set it before the start is sent, and keep it beside the last answer of this computer, also when the app is closed. Take it away when
-    /// the start is refused, or when an answer comes that the computer gave after that of the start. If the start's own answer never came,
-    /// take it away with the first answer that was asked for after the app gave up waiting. Without it, a computer whose connection is lost right after
-    /// the start would seem to have done nothing, and the next one would begin while it's at work.
-    pub start_sent: bool,
-    /// Whether it has refused this device's start, whatever the reason, and still has the yes that the start was for. It would refuse the next one as
-    /// well, so it's left out, and the next computer gets its turn.
-    ///
-    /// Set it with every refusal of a start but `not_ready`: with that one, Connected Devices says that it got no answer from CortexKit there, so the
-    /// update may have begun. That's a lost answer, as in [`Seen::start_sent`]. Take the mark away when this computer accepts a new yes. It needn't be
-    /// kept when the app is closed: the start is then tried once more.
-    pub start_refused: bool,
+    /// Right after the app was opened, a computer of which nobody knows yet whether it can be reached is [`Reach::Connected`], with its kept answer and
+    /// `false` here. As [`Reach::Off`] its line would say for a moment that it's gone. One that is connected and hasn't answered for a few minutes is
+    /// [`Reach::Off`].
+    pub is_current: bool,
 }
 
 /// Whether another computer offers this device to update it.

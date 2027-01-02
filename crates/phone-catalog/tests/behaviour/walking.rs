@@ -480,7 +480,7 @@ fn the_list_is_there_at_once_after_a_start() {
 
     // Nothing older takes the place of something newer, and nonsense is as good as nothing.
     assert!(!next.catalog.restore(&Kept::Public, &bytes));
-    for wrong in [&b""[..], b"{}", br#"{"format":2,"what":{}}"#, b"\xff"] {
+    for wrong in [&b""[..], b"{}", br#"{"format":1,"what":{}}"#, b"\xff"] {
         assert!(!Phone::new(0).catalog.restore(&Kept::Public, wrong));
     }
 }

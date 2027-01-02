@@ -476,8 +476,8 @@ transfer_request_unknown
         command: ck auth status
 
 transfer_sender_changed
-    all: The information about the other computer changed during the request.
-        help: Look at the other computer in Connected Devices before you try again.
+    all: The connection to the other computer changed during the request, for example because that computer restarted.
+        help: Try again when that computer is connected. If this happens again, look at it in Connected Devices.
 
 transfer_sender_unavailable
     all: The vault on the other computer didn’t answer.

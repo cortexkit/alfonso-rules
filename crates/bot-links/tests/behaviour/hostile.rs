@@ -32,7 +32,7 @@ fn a_name_is_one_short_line_and_a_piece_of_its_own() {
     // What is allowed is the name that the service knows, and it's refused if that one changes.
     let allow = change(find(&page.people[0].buttons, "Allow for Clio"));
     assert_eq!(
-        body(&allow)["shown"],
+        body(&allow)["params"]["shown"],
         json!({"name": name, "handle": handle})
     );
 }

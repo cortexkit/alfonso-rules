@@ -41,8 +41,8 @@ already_waiting
         help: Sieh sie dir an, bevor du eine neue stellst.
 
 binding_pending
-    all: Die Verbindung mit GitHub wird noch bestätigt.
-        help: Sieh in einer Minute noch einmal nach.
+    all: Die Bestätigung der GitHub-Verbindung läuft noch.
+        help: Versuch es später noch einmal.
 
 connected_devices_refused
     all: „Verbundene Geräte“ hat es abgelehnt, diesen Computer hinzuzufügen.
@@ -69,20 +69,20 @@ enroll_limit
         help: Entferne ein Gerät, das du nicht mehr verwendest: einen Computer oder ein Telefon. Melde dich dann neu an.
 
 enrollment_cancelled
-    all: Die Anfrage, diesen Computer hinzuzufügen, wurde abgebrochen.
+    all: Die Anfrage, diesen Computer hinzuzufügen, endete ohne Genehmigung.
         help: Melde dich neu an, um eine neue Anfrage zu stellen.
-    on studio: Die Anfrage, studio hinzuzufügen, wurde abgebrochen.
+    on studio: Die Anfrage, studio hinzuzufügen, endete ohne Genehmigung.
         help: Melde dich neu an, um eine neue Anfrage zu stellen.
-    on one without a name: Die Anfrage, einen Computer hinzuzufügen, wurde abgebrochen.
+    on one without a name: Die Anfrage, einen Computer hinzuzufügen, endete ohne Genehmigung.
         help: Melde dich neu an, um eine neue Anfrage zu stellen.
 
 enrollment_cancelled_wait
-    all: Die Anfrage, diesen Computer hinzuzufügen, wurde abgebrochen.
-        help: Melde dich neu an, wenn seit dem Abbruch 24 Stunden vergangen sind.
-    on studio: Die Anfrage, studio hinzuzufügen, wurde abgebrochen.
-        help: Melde dich neu an, wenn seit dem Abbruch 24 Stunden vergangen sind.
-    on one without a name: Die Anfrage, einen Computer hinzuzufügen, wurde abgebrochen.
-        help: Melde dich neu an, wenn seit dem Abbruch 24 Stunden vergangen sind.
+    all: Die Anfrage, diesen Computer hinzuzufügen, endete ohne Genehmigung.
+        help: Melde dich neu an, wenn seit dem Ende der Anfrage 24 Stunden vergangen sind.
+    on studio: Die Anfrage, studio hinzuzufügen, endete ohne Genehmigung.
+        help: Melde dich neu an, wenn seit dem Ende der Anfrage 24 Stunden vergangen sind.
+    on one without a name: Die Anfrage, einen Computer hinzuzufügen, endete ohne Genehmigung.
+        help: Melde dich neu an, wenn seit dem Ende der Anfrage 24 Stunden vergangen sind.
 
 enrollment_cooldown
     all: Eine frühere Anfrage wurde abgebrochen oder abgelehnt.
@@ -102,7 +102,7 @@ github_not_linked
 
 github_unavailable
     all: GitHub ist im Moment nicht verfügbar.
-        help: Sieh in einer Minute noch einmal nach.
+        help: Versuch es später noch einmal.
 
 installation_not_authorized
     all: Dein GitHub-Konto darf diese Organisation nicht verwalten.
@@ -177,12 +177,12 @@ too_many_waiting
         help: Genehmige auf einem deiner anderen Computer eine wartende Anfrage oder brich eine ab.
 
 unsupported_method
-    all: Ein Anmeldecode per E-Mail allein reicht nicht, um diesen Computer hinzuzufügen.
-        help: Verwende GitHub, Google, Apple oder einen Passkey, der mit deinem Konto verknüpft ist.
-    on studio: Ein Anmeldecode per E-Mail allein reicht nicht, um studio hinzuzufügen.
-        help: Verwende GitHub, Google, Apple oder einen Passkey, der mit deinem Konto verknüpft ist.
-    on one without a name: Ein Anmeldecode per E-Mail allein reicht nicht, um einen Computer hinzuzufügen.
-        help: Verwende GitHub, Google, Apple oder einen Passkey, der mit deinem Konto verknüpft ist.
+    all: Mit dieser Anmeldemethode kann dieser Computer nicht hinzugefügt werden.
+        help: Versuch es mit einer anderen Anmeldemethode, die mit deinem Konto verknüpft ist.
+    on studio: Mit dieser Anmeldemethode kann studio nicht hinzugefügt werden.
+        help: Versuch es mit einer anderen Anmeldemethode, die mit deinem Konto verknüpft ist.
+    on one without a name: Mit dieser Anmeldemethode kann kein Computer hinzugefügt werden.
+        help: Versuch es mit einer anderen Anmeldemethode, die mit deinem Konto verknüpft ist.
 
 vault_key_gone
     all: Der Kontoschlüssel dieses Computers liegt nicht mehr im Tresor.

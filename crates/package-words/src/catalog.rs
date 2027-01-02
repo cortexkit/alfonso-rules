@@ -5,14 +5,14 @@ use phone_catalog::{
     Blocker, Button, CheckTrouble, Chosen, ComputerName, Filter, GitHub, Kind, List, Newer,
     NoButton, Note, OnComputer, OneVersion, Package, Platform, Public, Published, Publisher,
     Reason, Row, Seen, State, Switch, SwitchStatus, Title, Trouble, UpdateHow, Used, Users, View,
-    WhichComputer,
+    WhichComputer, WhichPackage,
 };
 use sentences::{Filling, Of};
 
 use crate::{
     App, By, Fact, Language, Line, Sentence,
     names::{self, FillSentence, own},
-    words::catalog as w,
+    words::{catalog as w, install},
 };
 
 /// What a plugin is for, as the registry sorts it. **It only helps to find a plugin:** no signature covers the word, and it says nothing
@@ -896,17 +896,54 @@ pub(crate) fn not_ready(waits_for: Option<Filling>, lang: Language) -> Sentence 
 fn trouble(blocker: &Blocker, lang: Language) -> Sentence {
     let module = blocker.module.as_ref();
     let service = module.and_then(|its| names::service(lang, &its.id, its.name.as_deref()));
-    match (&blocker.what, service) {
-        (Trouble::ServiceSilent, Some(name)) => w::cat_trouble_silent(lang, name),
-        (Trouble::ServiceSilent, None) => w::cat_trouble_silent_unknown(lang),
-        (Trouble::ServiceRefused, Some(name)) => w::cat_trouble_refused(lang, name),
-        (Trouble::ServiceRefused, None) => w::cat_trouble_refused_unknown(lang),
-        (Trouble::ServiceUnclear, Some(name)) => w::cat_trouble_unclear(lang, name),
-        (Trouble::ServiceUnclear, None) => w::cat_trouble_unclear_unknown(lang),
-        (Trouble::RegistrySilent, _) => w::cat_trouble_registry(lang),
-        (Trouble::PublisherNotApproved, _) => w::cat_trouble_publisher(lang),
-        (Trouble::ChosenAnew, _) => w::cat_trouble_chosen(lang),
-        (Trouble::Other(_), _) => w::cat_trouble_other(lang),
+    let package = (blocker.package.as_ref()).map(|its| which_package(its, lang));
+    match (&blocker.what, service, package) {
+        (Trouble::ServiceSilent, Some(name), None) => w::cat_trouble_silent(lang, name),
+        (Trouble::ServiceSilent, Some(name), Some(package)) => {
+            w::cat_trouble_silent_package(lang, package, name)
+        }
+        (Trouble::ServiceSilent, None, None) => w::cat_trouble_silent_unknown(lang),
+        (Trouble::ServiceSilent, None, Some(package)) => {
+            w::cat_trouble_silent_unknown_package(lang, package)
+        }
+        (Trouble::ServiceRefused, Some(name), None) => w::cat_trouble_refused(lang, name),
+        (Trouble::ServiceRefused, Some(name), Some(package)) => {
+            w::cat_trouble_refused_package(lang, package, name)
+        }
+        (Trouble::ServiceRefused, None, None) => w::cat_trouble_refused_unknown(lang),
+        (Trouble::ServiceRefused, None, Some(package)) => {
+            w::cat_trouble_refused_unknown_package(lang, package)
+        }
+        (Trouble::ServiceUnclear, Some(name), None) => w::cat_trouble_unclear(lang, name),
+        (Trouble::ServiceUnclear, Some(name), Some(package)) => {
+            w::cat_trouble_unclear_package(lang, package, name)
+        }
+        (Trouble::ServiceUnclear, None, None) => w::cat_trouble_unclear_unknown(lang),
+        (Trouble::ServiceUnclear, None, Some(package)) => {
+            w::cat_trouble_unclear_unknown_package(lang, package)
+        }
+        // These three are about the source, the publisher and the next try. With a package in them they would blame it.
+        (Trouble::RegistrySilent, ..) => w::cat_trouble_registry(lang),
+        (Trouble::PublisherNotApproved, ..) => w::cat_trouble_publisher(lang),
+        (Trouble::ChosenAnew, ..) => w::cat_trouble_chosen(lang),
+        (Trouble::Other(_), _, None) => w::cat_trouble_other(lang),
+        (Trouble::Other(_), _, Some(package)) => w::cat_trouble_other_package(lang, package),
+    }
+}
+
+/// A package inside of a sentence. Its publisher has written the title, so it stands between quotation marks and can't read as a
+/// part of the sentence, and the scope stands beside it as in the rows. The exact name has its scope already.
+fn which_package(one: &WhichPackage, lang: Language) -> Filling {
+    let title = (one.title.text != one.name && own(&one.title.text).is_some())
+        .then(|| w::quoted(lang, names::marked(lang, &one.title.text)).fill());
+    let scope = (one.title.scope.as_deref()).filter(|_| title.is_some());
+    let mut words = title.unwrap_or_else(|| names::exact(lang, &one.name));
+    if let Some(version) = &one.version {
+        words = install::pkg_package_of(lang, words, names::version(version)).fill();
+    }
+    match scope {
+        Some(scope) => w::beside(lang, words, names::exact(lang, scope)).fill(),
+        None => words,
     }
 }
 

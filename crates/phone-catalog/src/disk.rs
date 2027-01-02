@@ -17,7 +17,7 @@ use crate::{
 };
 
 /// The format of the bytes. Raise it whenever a type in them changes.
-const FORMAT: u32 = 1;
+const FORMAT: u32 = 2;
 
 #[derive(Serialize, Deserialize)]
 struct Kept<T> {

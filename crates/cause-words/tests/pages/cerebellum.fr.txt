@@ -606,12 +606,12 @@ shared_permissions_not_opened
         help: Vérifiez que le disque de l’ordinateur n’est pas plein. Un nouvel essai se fera automatiquement.
 
 shared_permissions_paused
-    all: Cet ordinateur vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
-        help: Si cela dure plus de quelques minutes, vérifiez votre connexion.
-    on studio: studio vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
-        help: Si cela dure plus de quelques minutes, vérifiez votre connexion.
-    on one without a name: L’ordinateur concerné vérifie si les autorisations partagées ont changé. En attendant, les Fonsos vous redemandent votre accord.
-        help: Si cela dure plus de quelques minutes, vérifiez votre connexion.
+    all: Cet ordinateur ne sait pas encore s’il a manqué une modification faite sur un autre de vos ordinateurs. En attendant, les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur et les Fonsos vous redemandent votre accord.
+        help: Si cela dure, la page « Ordinateurs » d’Alfonso indique pourquoi.
+    on studio: L’ordinateur studio ne sait pas encore s’il a manqué une modification faite sur un autre de vos ordinateurs. En attendant, les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur et les Fonsos vous redemandent votre accord.
+        help: Si cela dure, la page « Ordinateurs » d’Alfonso indique pourquoi.
+    on one without a name: L’ordinateur concerné ne sait pas encore s’il a manqué une modification faite sur un autre de vos ordinateurs. En attendant, les autorisations partagées entre vos ordinateurs ne s’appliquent pas sur cet ordinateur et les Fonsos vous redemandent votre accord.
+        help: Si cela dure, la page « Ordinateurs » d’Alfonso indique pourquoi.
 
 shared_permissions_unreadable
     all: Les autorisations partagées entre vos ordinateurs ne peuvent pas être lues, donc cet ordinateur n’en applique aucune. Si c’est un Mac, aucun Fonso ne peut non plus s’en servir pour envoyer des e-mails. Ce que vous avez interdit reste interdit.

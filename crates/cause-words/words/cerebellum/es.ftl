@@ -159,11 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Si esto dura más de unos minutos, reinicia «{ -connected-devices }».
 shared_permissions_paused = { $computer ->
-        [here] Este equipo está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
-        [unnamed] Ese equipo está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
-       *[other] { $computer } está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
+        [here] Este equipo aún no sabe si hay algún cambio que no haya recibido de tus otros equipos. Mientras tanto, los permisos que comparten tus equipos no valen aquí y los Fonsos vuelven a pedirte permiso.
+        [unnamed] Ese equipo aún no sabe si hay algún cambio que no haya recibido de tus otros equipos. Mientras tanto, los permisos que comparten tus equipos no valen allí y los Fonsos vuelven a pedirte permiso.
+       *[other] El equipo { $computer } aún no sabe si hay algún cambio que no haya recibido de tus otros equipos. Mientras tanto, los permisos que comparten tus equipos no valen allí y los Fonsos vuelven a pedirte permiso.
     }
-    .help = Si tarda más de unos minutos, comprueba tu conexión.
+    .help = Si esto continúa, la página «Equipos» de Alfonso dice por qué.
 email_still_handed_over = Lo que permitiste en tarjetas de aprobación no vale por ahora, porque Apple Mail sigue ocupado con un correo.
     .help = { $computer ->
         [here] Si esto dura más de unos minutos, cierra Mail en este equipo y vuelve a abrirlo.

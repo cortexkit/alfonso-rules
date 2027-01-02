@@ -15,7 +15,7 @@ const REPORT_SCHEMA: &str = "ck.upgrade.check/v1";
 
 /// A whole answer in bytes. An ordinary one has some hundred kilobytes.
 const BODY: usize = 4 * 1024 * 1024;
-/// The parts of CortexKit on one computer, and the rows of its updates. There are about twenty.
+/// The parts of CortexKit on one computer, the rows of its updates, and the devices that have confirmed one. There are about twenty.
 const ENTRIES: usize = 1_000;
 /// An id, a name or a version in bytes. One that is longer isn't read at all, because a cut one would be another one.
 pub(crate) const SHORT: usize = 1_024;
@@ -130,8 +130,9 @@ pub struct Snapshot {
     /// The update that goes on there, or the last one.
     pub(crate) apply: Option<Apply>,
     pub(crate) its_word: ItsWord,
-    /// The yes that it keeps for an update from another device.
-    pub(crate) kept: Option<Yes>,
+    /// The yeses with which other devices can still start an update there, one for each device. A new plan ends them all, and so does every update
+    /// that begins there, whoever started it.
+    pub(crate) kept: Vec<Yes>,
 }
 
 /// One part of CortexKit on a computer.
@@ -361,13 +362,8 @@ impl Snapshot {
             apply: update("apply").and_then(read_apply),
             its_word: from_here.as_ref().map(read_its_word).unwrap_or_default(),
             kept: from_here
-                .and_then(|from_here| from_here.one("accepted").and_then(read_yes))
-                // Both moments are by the same clock.
-                .filter(|yes| {
-                    yes.good_until_ms
-                        .zip(read_at_ms)
-                        .is_none_or(|(end, now)| now < end)
-                }),
+                .map(|from_here| read_yeses(&from_here, read_at_ms))
+                .unwrap_or_default(),
         })
     }
 }
@@ -559,6 +555,22 @@ fn read_apply(raw: &RawValue) -> Option<Apply> {
             .or_else(|| served(&fields, "sentence")),
         worse: fields.one("worse").and_then(|raw| plain(raw).ok()),
     })
+}
+
+/// Those that were still good when the computer said so. One that can't be read doesn't hide the others.
+fn read_yeses(from_here: &Fields<'_>, read_at_ms: Option<Millis>) -> Vec<Yes> {
+    let rows = from_here.one("approvals").and_then(list);
+    rows.unwrap_or_default()
+        .into_iter()
+        .take(ENTRIES)
+        .filter_map(read_yes)
+        // Both moments are by the same clock.
+        .filter(|yes| {
+            yes.good_until_ms
+                .zip(read_at_ms)
+                .is_none_or(|(end, now)| now < end)
+        })
+        .collect()
 }
 
 fn read_yes(raw: &RawValue) -> Option<Yes> {

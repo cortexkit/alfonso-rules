@@ -606,12 +606,12 @@ shared_permissions_not_opened
         help: Check that the disk of that computer isn’t full. It’s tried again by itself.
 
 shared_permissions_paused
-    all: This computer is checking for changes to shared permissions. Until then, Fonsos ask again.
-        help: If this lasts more than a few minutes, check your connection.
-    on studio: studio is checking for changes to shared permissions. Until then, Fonsos ask again.
-        help: If this lasts more than a few minutes, check your connection.
-    on one without a name: That computer is checking for changes to shared permissions. Until then, Fonsos ask again.
-        help: If this lasts more than a few minutes, check your connection.
+    all: This computer may have missed a change from your other computers. Until it knows, shared permissions don’t count here, and Fonsos ask again.
+        help: If this lasts, the page “Computers” in Alfonso says why.
+    on studio: studio may have missed a change from your other computers. Until it knows, shared permissions don’t count there, and Fonsos ask again.
+        help: If this lasts, the page “Computers” in Alfonso says why.
+    on one without a name: That computer may have missed a change from your other computers. Until it knows, shared permissions don’t count there, and Fonsos ask again.
+        help: If this lasts, the page “Computers” in Alfonso says why.
 
 shared_permissions_unreadable
     all: The permissions shared between your computers can’t be read, so none of them counts on this computer. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.

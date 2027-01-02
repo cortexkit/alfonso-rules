@@ -606,12 +606,12 @@ shared_permissions_not_opened
         help: Comprueba que el disco de ese equipo no esté lleno. Se volverán a intentar guardar los permisos automáticamente.
 
 shared_permissions_paused
-    all: Este equipo está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
-        help: Si tarda más de unos minutos, comprueba tu conexión.
-    on studio: studio está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
-        help: Si tarda más de unos minutos, comprueba tu conexión.
-    on one without a name: Ese equipo está comprobando si han cambiado los permisos compartidos. Hasta entonces, los Fonsos vuelven a preguntar.
-        help: Si tarda más de unos minutos, comprueba tu conexión.
+    all: Este equipo aún no sabe si hay algún cambio que no haya recibido de tus otros equipos. Mientras tanto, los permisos que comparten tus equipos no valen aquí y los Fonsos vuelven a pedirte permiso.
+        help: Si esto continúa, la página «Equipos» de Alfonso dice por qué.
+    on studio: El equipo studio aún no sabe si hay algún cambio que no haya recibido de tus otros equipos. Mientras tanto, los permisos que comparten tus equipos no valen allí y los Fonsos vuelven a pedirte permiso.
+        help: Si esto continúa, la página «Equipos» de Alfonso dice por qué.
+    on one without a name: Ese equipo aún no sabe si hay algún cambio que no haya recibido de tus otros equipos. Mientras tanto, los permisos que comparten tus equipos no valen allí y los Fonsos vuelven a pedirte permiso.
+        help: Si esto continúa, la página «Equipos» de Alfonso dice por qué.
 
 shared_permissions_unreadable
     all: No se pueden leer los permisos que comparten tus equipos, así que en este equipo no vale ninguno. Si es un Mac, tus Fonsos tampoco pueden enviar correos desde él. Lo que has prohibido sigue prohibido.

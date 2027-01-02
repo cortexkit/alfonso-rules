@@ -16,4 +16,8 @@ them are invented there.
 `catalog-auto-updates-v1.1/memory-profile-package-asks.json` calls between two services of a computer. This crate makes neither.
 The pictures are for whoever fetches them.
 
+`catalog-installed-v1.11/pending-error.json` is newer than the rest of its folder: it was recorded before the release of the
+next version of the service, which names the package in `pending_error`. The `README.md` of that folder doesn't describe this
+member yet. The file also has an answer of `catalog.install_status`, which this crate doesn't ask for.
+
 When there are newer samples, copy the folder anew. Don't edit a file to make a test pass.

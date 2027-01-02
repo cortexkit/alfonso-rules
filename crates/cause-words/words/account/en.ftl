@@ -34,7 +34,7 @@ already_waiting = { $computer ->
     }
     .help = Check that request before starting another one.
 binding_pending = The GitHub connection is still being confirmed.
-    .help = Check again in a minute.
+    .help = Try again later.
 # Connected Devices said no when this computer was to be added to the account. The sign-in in a terminal says the reason.
 connected_devices_refused = { $computer ->
         [here] { -connected-devices } refused to add this computer.
@@ -54,18 +54,20 @@ credential_limit = This account has reached its limit for GitHub connections.
     .help = Check which connections you still use.
 enroll_limit = There’s no room for another connected computer or phone.
     .help = Remove a computer or a phone you no longer use, then sign in again.
+# Somebody cancelled or declined the request, or its time ran out. The cause doesn’t say which, so the sentence mustn’t either.
 enrollment_cancelled = { $computer ->
-        [here] The request to add this computer was cancelled.
-        [unnamed] The request to add a computer was cancelled.
-       *[other] The request to add { $computer } was cancelled.
+        [here] The request to add this computer ended without approval.
+        [unnamed] The request to add a computer ended without approval.
+       *[other] The request to add { $computer } ended without approval.
     }
     .help = Sign in again to start a new request.
+# The same, but the computer can only ask again 24 hours after the request ended.
 enrollment_cancelled_wait = { $computer ->
-        [here] The request to add this computer was cancelled.
-        [unnamed] The request to add a computer was cancelled.
-       *[other] The request to add { $computer } was cancelled.
+        [here] The request to add this computer ended without approval.
+        [unnamed] The request to add a computer ended without approval.
+       *[other] The request to add { $computer } ended without approval.
     }
-    .help = Sign in again once 24 hours have passed since the cancellation.
+    .help = Sign in again once 24 hours have passed since the request ended.
 enrollment_cooldown = An earlier request was cancelled or declined.
     .help = Wait before requesting to join again.
 enrollment_missing = { $computer ->
@@ -77,7 +79,7 @@ enrollment_missing = { $computer ->
 github_not_linked = Your CortexKit account isn’t linked to GitHub.
     .help = Link GitHub to your account first.
 github_unavailable = GitHub isn’t available right now.
-    .help = Check again in a minute.
+    .help = Try again later.
 installation_not_authorized = Your GitHub account can’t manage this organization.
     .help = Ask an owner of the organization to connect it.
 invalid_machine_name = { $computer ->
@@ -129,13 +131,13 @@ signin_context_required = This sign-in is too old or can’t add a computer.
     .help = Sign in again.
 too_many_waiting = Too many devices are waiting to join your account.
     .help = Approve or cancel a waiting request from one of your other computers.
-# A code that came by email.
+# The person signed in in a way that isn’t enough to add a computer, for example with a code that came by email.
 unsupported_method = { $computer ->
-        [here] An email code alone can’t add this computer.
-        [unnamed] An email code alone can’t add a computer.
-       *[other] An email code alone can’t add { $computer }.
+        [here] This sign-in method can’t add this computer.
+        [unnamed] This sign-in method can’t add a computer.
+       *[other] This sign-in method can’t add { $computer }.
     }
-    .help = Use GitHub, Google, Apple or a passkey linked to your account.
+    .help = Try another sign-in method linked to your account.
 vault_key_gone = { $computer ->
         [here] The vault no longer has this computer’s account key.
         [unnamed] The vault no longer has that computer’s account key.

@@ -159,11 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = Birkaç dakikadan uzun sürerse { -connected-devices } bölümünü yeniden başlatın.
 shared_permissions_paused = { $computer ->
-        [here] Bu bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
-        [unnamed] O bilgisayar paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
-       *[other] { $computer } paylaşılan izinlerde değişiklik olup olmadığını kontrol ediyor. O zamana kadar Fonsolar yeniden izin ister.
+        [here] Bu bilgisayar diğer bilgisayarlarınızda yapılan bir değişikliği kaçırıp kaçırmadığını henüz bilmiyor. Bilgisayar bunu öğrenene kadar bilgisayarlarınızın ortak izinleri burada geçerli olmaz ve Fonsolar sizden yeniden izin ister.
+        [unnamed] O bilgisayar diğer bilgisayarlarınızda yapılan bir değişikliği kaçırıp kaçırmadığını henüz bilmiyor. Bilgisayar bunu öğrenene kadar bilgisayarlarınızın ortak izinleri orada geçerli olmaz ve Fonsolar sizden yeniden izin ister.
+       *[other] { $computer } bilgisayarı diğer bilgisayarlarınızda yapılan bir değişikliği kaçırıp kaçırmadığını henüz bilmiyor. Bilgisayar bunu öğrenene kadar bilgisayarlarınızın ortak izinleri orada geçerli olmaz ve Fonsolar sizden yeniden izin ister.
     }
-    .help = Bu işlem birkaç dakikadan uzun sürerse bağlantınızı kontrol edin.
+    .help = Bu durum sürerse nedenini Alfonso uygulamasının “Bilgisayarlar” sayfasında görebilirsiniz.
 email_still_handed_over = Onay kartlarında verdiğiniz izinler şimdilik geçerli değil, çünkü Apple Mail hâlâ bir e-postayla meşgul.
     .help = { $computer ->
         [here] Birkaç dakikadan uzun sürerse bu bilgisayarda Mail uygulamasından çıkıp yeniden açın.

@@ -42,7 +42,7 @@ already_waiting
 
 binding_pending
     all: La connexion à GitHub est encore en cours de confirmation.
-        help: Regardez à nouveau dans une minute.
+        help: Réessayez plus tard.
 
 connected_devices_refused
     all: La fonction « Appareils connectés » a refusé d’ajouter cet ordinateur.
@@ -69,20 +69,20 @@ enroll_limit
         help: Retirez un ordinateur ou un téléphone que vous n’utilisez plus, puis reconnectez-vous.
 
 enrollment_cancelled
-    all: La demande d’ajout de cet ordinateur a été annulée.
+    all: La demande d’ajout de cet ordinateur s’est terminée sans approbation.
         help: Reconnectez-vous pour faire une nouvelle demande.
-    on studio: La demande d’ajout de studio a été annulée.
+    on studio: La demande d’ajout de l’ordinateur studio s’est terminée sans approbation.
         help: Reconnectez-vous pour faire une nouvelle demande.
-    on one without a name: La demande d’ajout d’un ordinateur a été annulée.
+    on one without a name: La demande d’ajout d’un ordinateur s’est terminée sans approbation.
         help: Reconnectez-vous pour faire une nouvelle demande.
 
 enrollment_cancelled_wait
-    all: La demande d’ajout de cet ordinateur a été annulée.
-        help: Reconnectez-vous une fois que 24 heures se sont écoulées depuis l’annulation.
-    on studio: La demande d’ajout de studio a été annulée.
-        help: Reconnectez-vous une fois que 24 heures se sont écoulées depuis l’annulation.
-    on one without a name: La demande d’ajout d’un ordinateur a été annulée.
-        help: Reconnectez-vous une fois que 24 heures se sont écoulées depuis l’annulation.
+    all: La demande d’ajout de cet ordinateur s’est terminée sans approbation.
+        help: Reconnectez-vous au moins 24 heures après la fin de la demande.
+    on studio: La demande d’ajout de l’ordinateur studio s’est terminée sans approbation.
+        help: Reconnectez-vous au moins 24 heures après la fin de la demande.
+    on one without a name: La demande d’ajout d’un ordinateur s’est terminée sans approbation.
+        help: Reconnectez-vous au moins 24 heures après la fin de la demande.
 
 enrollment_cooldown
     all: Une demande précédente a été annulée ou refusée.
@@ -102,7 +102,7 @@ github_not_linked
 
 github_unavailable
     all: GitHub n’est pas disponible en ce moment.
-        help: Regardez à nouveau dans une minute.
+        help: Réessayez plus tard.
 
 installation_not_authorized
     all: Votre compte GitHub ne peut pas gérer cette organisation.
@@ -177,12 +177,12 @@ too_many_waiting
         help: Approuvez ou annulez une demande en attente depuis un autre de vos ordinateurs.
 
 unsupported_method
-    all: Un code de connexion reçu par e-mail ne suffit pas pour ajouter cet ordinateur.
-        help: Utilisez GitHub, Google, Apple ou une clé d’accès liée à votre compte.
-    on studio: Un code de connexion reçu par e-mail ne suffit pas pour ajouter studio.
-        help: Utilisez GitHub, Google, Apple ou une clé d’accès liée à votre compte.
-    on one without a name: Un code de connexion reçu par e-mail ne suffit pas pour ajouter un ordinateur.
-        help: Utilisez GitHub, Google, Apple ou une clé d’accès liée à votre compte.
+    all: Ce mode de connexion ne permet pas d’ajouter cet ordinateur.
+        help: Essayez un autre mode de connexion lié à votre compte.
+    on studio: Ce mode de connexion ne permet pas d’ajouter studio.
+        help: Essayez un autre mode de connexion lié à votre compte.
+    on one without a name: Ce mode de connexion ne permet pas d’ajouter un ordinateur.
+        help: Essayez un autre mode de connexion lié à votre compte.
 
 vault_key_gone
     all: La clé de compte de cet ordinateur n’est plus dans le coffre.

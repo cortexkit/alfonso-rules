@@ -154,12 +154,35 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.65.0
+
+**A run of updates on several computers remembers itself.** What `all-computers` can’t learn from the computers now stands in `Run`, and your app stores that as one text. So a second computer never begins while nobody knows whether an earlier one is at work.
+
+Remove `Seen::start_sent`, `Seen::start_refused`, `run_in_sight` and the parameter `past` of `where_it_stands`, with everything that your app kept for them. Then:
+
+1. Give every `Seen` its `is_current`: whether the answer was asked for and came since the app was opened or came back to the front, and since this connection began. Until every connected computer has answered, nothing begins. Hand in all computers that your app knows, also those that are off: without one of the run, nothing new begins any more.
+2. Store `Run::to_kept` after every change of the run, and read it with `Run::from_kept` when the app is opened. Store a new confirmation before the first `updates.accept` goes out, and report each refusal with `accept_refused`.
+3. **Call `starts` and store the run before you send a start. If it can’t be stored, send nothing.** Report the end with `start_ended`, also if no answer came, then read that computer and call `read_anew`. `Next::Start` can name the same computer again; wait ten seconds before that. The computer that the app runs on is part of this, only without a call.
+4. When the person says “go on all the same”, hand the line that stood there to `goes_on`.
+5. Before `confirmed_again`, ask `where_it_stands` once more, after the signature, too. If it says neither `Done` nor `AskAgain` nor `AskToGoOn`, send nothing and show the run as it stands.
+6. At `Next::Over`, forget what you have stored. The next confirmation is a new run. Below a line, draw `words::refused` for `RunLine::refusal`, if it’s there.
+
+This needs CortexKit 0.25.82 on the other computers: from then on each says which devices have confirmed its update (`approvals`). `accepted` isn’t read any more.
+
+**Chat Bots is called like every other part,** with `{"method": …, "params": {…}}`. `Request::body` has that form now, so send it as it is, to this computer and to another one. The call for the list has it, too: `{"method": "chat_bots.list", "params": {}}`.
+
+**The body of a refused call goes to `Change::refused_body`,** or its code to `refused`, and never to `answered`: a body without a code would count as done there, and after a removal you would delete the saved key.
+
+**A bot goes together with its token.** On the page on which saved keys are deleted, ask `token_in_use` before you delete one. If it’s a bot’s, `words::deleting_token` has the text above the button, and `SavedToken::remove` is what to send first: a running bot keeps its token in memory and would go on answering until its next start.
+
+**The Catalog names the package that couldn’t be prepared.** From Fonsos and Projects 0.1.191 on, a computer says which one it is. `package-words` has it in the line that the page shows already, so there’s nothing to do. `Blocker` has the new member `package`. What the phone has stored of a computer’s packages is read anew once.
+
 ### Moving to 0.64.0
 
 **A Fonso’s own bots have a page of their own.** `bot-links` is new and changes nothing in the other crates. It reads what Service Connections says about the bot on GitHub (`github::Bot::read`) and what Chat Bots says about Slack, Discord and Telegram (`chats::List::read`). `page` has the rows of the page, `bot` and `github_bot` what stands behind one, `setup` the steps that connect a bot, and `stay_behind` what the move of a Fonso has to say about them. Every button says what it does (`Does`) and whether it has the check “Verify it’s you” (`asks_check`). For your app:
 
 1. Keep apart what you didn’t ask, what is being read, what didn’t answer and what did (`Source`). An answer that can’t be read never means “no bot”, and then nothing can be connected.
-2. Send a `Change` once. Hand its answer to `answered` or `refused`; the body of a refused call may go to either. If none came, read the list on a fresh connection and hand it to `lost`. `After` then says whether a button is back, whether to read anew, and which token has to go out of the vault. **Nothing is sent again without a press.**
+2. Send a `Change` once. Hand its answer to `answered`, and the code of a refused call to `refused`. If none came, read the list on a fresh connection and hand it to `lost`. `After` then says whether a button is back, whether to read anew, and which token has to go out of the vault. **Nothing is sent again without a press.**
 3. A token never comes into the crate. `Tokens::form` names the vault’s provider and fields, your vault form saves them, and the id that the vault answers goes into `Tokens::connect`. If the person leaves in between, `Tokens::leave` takes the token back.
 4. Draw `BotPage::switch_on` if it’s there: that bot came back with a restore and stays off until the person switches it on, because the old computer may still be using it.
 5. At the end of the row that leads to the page stands `PageWords::needs_you`, if there is something: bots that are switched off, or how many people wait for a yes. Put it nowhere else. Strangers can be among those people, so it’s no reason for a notice.

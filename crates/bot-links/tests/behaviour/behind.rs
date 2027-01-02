@@ -182,7 +182,7 @@ fn somebody_without_a_name_cant_be_allowed_yet() {
     );
     let allow = change(&page(&named).people[0].buttons[1]);
     assert_eq!(
-        body(&allow)["shown"],
+        body(&allow)["params"]["shown"],
         json!({"name": "Sam Ortiz", "handle": "sam_o"})
     );
     // Something that is no name at all still makes the entry one that can't be read.
@@ -499,7 +499,7 @@ fn not_me_is_for_the_whole_service_and_says_what_goes_on() {
     assert_eq!(yes, "Not me");
     assert_eq!(
         body(&change(button)),
-        json!({"kind": "chat_people.remove", "person_id": "cp_Ada"})
+        json!({"method": "chat_people.remove", "params": {"person_id": "cp_Ada"}})
     );
 }
 
@@ -525,8 +525,7 @@ fn taking_somebody_away_names_this_fonso() {
         let chats = slack().with_person("slack", "allowed", "Sam", more);
         page(&chats).people[0].buttons[0].clone()
     };
-    let sent =
-        json!({"kind": "chat_people.remove", "person_id": "cp_Sam", "agent_id": "agent_clio"});
+    let sent = json!({"method": "chat_people.remove", "params": {"person_id": "cp_Sam", "agent_id": "agent_clio"}});
     let one = of(json!({}));
     assert!(matches!(one.does, Does::Send(_)));
     assert_eq!(body(&change(&one)), sent);
@@ -555,7 +554,7 @@ fn a_bot_can_get_another_fonso_except_on_slack() {
     );
     assert_eq!(
         body(&change(&question.yes)),
-        json!({"kind": "chat_bots.set_agent", "bot_id": "cb_telegram", "agent_id": "agent_juniper"})
+        json!({"method": "chat_bots.set_agent", "params": {"bot_id": "cb_telegram", "agent_id": "agent_juniper"}})
     );
     assert!(telegram.give_to(&clio()).is_none());
     assert!(page(&slack()).give_to(&juniper()).is_none());

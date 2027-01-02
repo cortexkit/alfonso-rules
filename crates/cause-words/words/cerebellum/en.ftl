@@ -187,12 +187,13 @@ shared_permissions_missing = { $computer ->
        *[other] The permissions shared between your computers are missing on { $computer }, so none of them counts there. If it’s a Mac, no Fonso can send emails from it either. What you have forbidden stays forbidden.
     }
     .help = If this lasts longer than a few minutes, restart { -connected-devices }.
+# “it” in “Until it knows” is the computer: it has to find out first whether it missed one. “Computers” is the name of a page of the app, exactly as the app has it in your language.
 shared_permissions_paused = { $computer ->
-        [here] This computer is checking for changes to shared permissions. Until then, Fonsos ask again.
-        [unnamed] That computer is checking for changes to shared permissions. Until then, Fonsos ask again.
-       *[other] { $computer } is checking for changes to shared permissions. Until then, Fonsos ask again.
+        [here] This computer may have missed a change from your other computers. Until it knows, shared permissions don’t count here, and Fonsos ask again.
+        [unnamed] That computer may have missed a change from your other computers. Until it knows, shared permissions don’t count there, and Fonsos ask again.
+       *[other] { $computer } may have missed a change from your other computers. Until it knows, shared permissions don’t count there, and Fonsos ask again.
     }
-    .help = If this lasts more than a few minutes, check your connection.
+    .help = If this lasts, the page “Computers” in Alfonso says why.
 # A phone can have an app called Mail, too, so the help always says on which computer.
 email_still_handed_over = What you allowed on approval cards doesn’t count for now, because Apple Mail is still busy with an email.
     .help = { $computer ->

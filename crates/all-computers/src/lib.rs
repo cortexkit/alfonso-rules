@@ -5,7 +5,7 @@
 //! itself, compares, and decides what stands on those pages, in the six languages of the apps.
 //!
 //! It sends nothing, draws nothing and keeps nothing between two calls. Reading the computers, remembering what one that's off has said last,
-//! and every button stay with the app.
+//! storing a [`Run`], and every button stay with the app.
 //!
 //! | Page | Function |
 //! |---|---|
@@ -19,7 +19,7 @@
 //! | A Fonso's page: the computer it lives on is behind | [`home_lags()`] |
 //! | The window "Update all computers?" and its button | [`ticks()`], [`offers_all()`] or [`opens()`], [`order()`] |
 //! | The window that shows how far each one is, and what the app does next | [`where_it_stands()`] |
-//! | The same after the app was closed | [`run_in_sight()`] |
+//! | What the app stores of that, so that it goes on after the app was closed | [`Run`] |
 //! | A computer refuses the yes or the start | [`refused()`] |
 //!
 //! Each of them gives values, and [`words`] has the sentences for them.
@@ -37,7 +37,7 @@
 //! let seen = |id, name, snapshot| Seen {
 //!     id, name, snapshot: Some(snapshot), here: false, main: false, reach: Reach::Connected,
 //!     updates_from_here: FromHere::NotKnown, counts_there: None, clock_ahead_ms: None,
-//!     start_sent: false, start_refused: false,
+//!     is_current: true,
 //! };
 //! let all = [seen("b1", "Birch", &birch), seen("0a", "Oak server", &oak)];
 //!
@@ -61,7 +61,8 @@
 //! - **The notes of a version stand only beside the update to that version** ([`Notes::belongs_to`]), and only a connected computer is asked for
 //!   them.
 //! - **Computers are updated one after the other,** and never past one that doesn't come back or isn't well, unless the person says so.
-//! - **Nobody has to remember a run.** Its state is what the computers say now, so a phone can be closed in the middle.
+//! - **A start is stored before it goes out.** A computer whose connection is lost right after it can't say that it's at work, so the [`Run`] has to know
+//!   it, also after the app was closed in the middle.
 //! - **A computer's own sentences are somebody else's words.** They come as [`Served`] and are in none of the crate's sentences.
 //! - **What is wrong with a part stands there in the person's language** if the computer has sent a cause that `cause-words` knows, and
 //!   otherwise in the computer's own English ([`words::says`]). A cause by itself never makes a part need attention.
@@ -82,6 +83,7 @@
 )]
 
 mod causes;
+mod memory;
 mod notes;
 mod offer;
 mod phone;
@@ -96,14 +98,13 @@ mod version;
 pub mod words;
 
 pub use causes::Causes;
+pub use memory::{Run, StartEnd};
 pub use notes::{Notes, VersionNotes};
 pub use offer::{Offer, Why, offer};
 pub use phone::{Below, Brief, ComputerName, Group, PartRow, Parts, home_lags, line, parts};
 pub use refused::{Refusal, Then, refused};
 pub use rules::{Cell, FromHere, Line, Reach, Seen, Shows, Standing, Which};
-pub use run::{
-    Because, Next, Run, RunLine, RunState, Stand, TroubledPart, run_in_sight, where_it_stands,
-};
+pub use run::{Because, Next, RunLine, RunState, Stand, TroubledPart, where_it_stands};
 pub use snapshot::{Phase, Progress, Served, Snapshot, Unreadable};
 pub use table::{Column, Table, TableRow, table};
 pub use together::{Opens, Tick, offers_all, opens, order, ticks};

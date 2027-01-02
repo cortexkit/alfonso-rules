@@ -42,7 +42,7 @@ already_waiting
 
 binding_pending
     all: 与 GitHub 的连接仍在确认中。
-        help: 请一分钟后再查看。
+        help: 请稍后重试。
 
 connected_devices_refused
     all: “已连接的设备”拒绝添加这台电脑。
@@ -69,20 +69,20 @@ enroll_limit
         help: 请移除一台不再使用的电脑或手机，然后重新登录。
 
 enrollment_cancelled
-    all: 添加这台电脑的请求已取消。
+    all: 添加这台电脑的请求没有获得批准就结束了。
         help: 请重新登录，以发起新的请求。
-    on studio: 添加 studio 的请求已取消。
+    on studio: 添加 studio 的请求没有获得批准就结束了。
         help: 请重新登录，以发起新的请求。
-    on one without a name: 添加那台电脑的请求已取消。
+    on one without a name: 添加那台电脑的请求没有获得批准就结束了。
         help: 请重新登录，以发起新的请求。
 
 enrollment_cancelled_wait
-    all: 添加这台电脑的请求已取消。
-        help: 请在取消满 24 小时后重新登录。
-    on studio: 添加 studio 的请求已取消。
-        help: 请在取消满 24 小时后重新登录。
-    on one without a name: 添加那台电脑的请求已取消。
-        help: 请在取消满 24 小时后重新登录。
+    all: 添加这台电脑的请求没有获得批准就结束了。
+        help: 请在请求结束满 24 小时后重新登录。
+    on studio: 添加 studio 的请求没有获得批准就结束了。
+        help: 请在请求结束满 24 小时后重新登录。
+    on one without a name: 添加那台电脑的请求没有获得批准就结束了。
+        help: 请在请求结束满 24 小时后重新登录。
 
 enrollment_cooldown
     all: 之前的一个请求已被取消或拒绝。
@@ -102,7 +102,7 @@ github_not_linked
 
 github_unavailable
     all: GitHub 目前不可用。
-        help: 请一分钟后再查看。
+        help: 请稍后重试。
 
 installation_not_authorized
     all: 你的 GitHub 账户无权管理这个组织。
@@ -177,12 +177,12 @@ too_many_waiting
         help: 请在你的另一台电脑上批准或取消一个等待中的请求。
 
 unsupported_method
-    all: 仅凭邮件中的登录验证码无法添加这台电脑。
-        help: 请使用与你的账户关联的 GitHub、Google、Apple 或通行密钥。
-    on studio: 仅凭邮件中的登录验证码无法添加 studio。
-        help: 请使用与你的账户关联的 GitHub、Google、Apple 或通行密钥。
-    on one without a name: 仅凭邮件中的登录验证码无法添加那台电脑。
-        help: 请使用与你的账户关联的 GitHub、Google、Apple 或通行密钥。
+    all: 这种登录方式无法添加这台电脑。
+        help: 请试试与你的账户关联的其他登录方式。
+    on studio: 这种登录方式无法添加 studio。
+        help: 请试试与你的账户关联的其他登录方式。
+    on one without a name: 这种登录方式无法添加那台电脑。
+        help: 请试试与你的账户关联的其他登录方式。
 
 vault_key_gone
     all: 保险库中已没有这台电脑的账户密钥。

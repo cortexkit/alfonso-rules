@@ -338,9 +338,9 @@ transfer_request_conflict = The vault on the other computer has different detail
 transfer_request_unknown = The vault on the other computer couldn’t find the request.
     .help = Look at the vault’s status before you try again.
     .command = ck auth status
-# What this vault knows of the other computer, such as its key, isn’t what it was at the beginning of the request.
-transfer_sender_changed = The information about the other computer changed during the request.
-    .help = Look at the other computer in { -connected-devices } before you try again.
+# The request began on one connection to the other computer, and now there is another one. A restart of that computer is enough for this, so the sentence must not sound as if something were wrong with it.
+transfer_sender_changed = The connection to the other computer changed during the request, for example because that computer restarted.
+    .help = Try again when that computer is connected. If this happens again, look at it in { -connected-devices }.
 # No answer came in time. The computer may be off or without a network, or its vault may still be closed.
 transfer_sender_unavailable = The vault on the other computer didn’t answer.
     .help = Make sure that computer is online and its vault is open. Then try again.

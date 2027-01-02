@@ -1,18 +1,22 @@
 //! The page of one package.
 
-use std::{collections::HashMap, sync::Arc};
+use std::{
+    collections::{BTreeSet, HashMap},
+    sync::Arc,
+};
 
 use phone_merge::FonsoId;
 
 use crate::{
     computers::{Computers, Lane, Standing},
     installed::{Approval, Held, HeldVersion, Here, Pin, Source, Update, Uses},
-    list::{outside, publisher_of, shown_public, united, versions},
+    list::{Rows, outside, publisher_of, shown_public, united, versions},
+    names::{NameAndVersion, PackageId},
     offers::{approval_at, button},
     page::{
         Blocker, ByItself, Chosen, GitHub, Module, Newer, OnComputer, OneVersion, Package,
         Platform, Published, Row, Seen, State, Title, UsedByFonso, UsedInProject, Users,
-        WhichComputer,
+        WhichComputer, WhichPackage,
     },
     public::Listing,
     walk::Public,
@@ -30,6 +34,7 @@ pub(crate) struct Around<'a> {
     pub public: &'a Public,
     pub computers: &'a Computers,
     pub called: &'a Called,
+    pub rows: &'a Rows,
 }
 
 pub(crate) fn package(row: &Arc<Row>, around: &Around<'_>) -> Package {
@@ -133,9 +138,28 @@ fn on_computer(row: &Row, lane: &Lane, around: &Around<'_>) -> OnComputer {
         trouble: trouble.filter(|_| is_stuck).map(|blocked| Blocker {
             what: blocked.why.clone(),
             module: blocked.module.as_ref().map(|id| module(lane, id)),
+            package: (blocked.package.as_ref()).map(|one| which_package(one, id, around)),
         }),
         approve: approval_at(lane, id),
         check: installed.and_then(|installed| installed.check.clone()),
+    }
+}
+
+/// A package that a computer names on the page of `shown`, which can be another one.
+fn which_package(one: &NameAndVersion, shown: &PackageId, around: &Around<'_>) -> WhichPackage {
+    // The page has only the versions of its own package. With a single one, a number would say nothing new.
+    let on_the_page: BTreeSet<&Arc<str>> = versions(shown, around.computers)
+        .filter(|_| one.name == shown.name)
+        .map(|held| &held.version)
+        .collect();
+    let title = around.rows.title_of(&one.name).cloned();
+    WhichPackage {
+        name: one.name.clone(),
+        title: title.unwrap_or_else(|| Title {
+            text: one.name.clone(),
+            scope: None,
+        }),
+        version: (on_the_page.len() > 1).then(|| one.version.clone()),
     }
 }
 

@@ -2,7 +2,10 @@
 
 use std::collections::BTreeSet;
 
-use bot_links::{Change, Device, Does, Saved, Service, Then, Tokens, chats::List, setup, words};
+use bot_links::{
+    Change, Device, Does, Said, Saved, SavedToken, Service, Then, Tokens, chats::List, setup,
+    token_in_use, words,
+};
 use sentences::Language;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
@@ -267,13 +270,137 @@ fn a_refusal_is_never_taken_for_an_answer() {
         }
         let error = &one["reply"]["body"];
         let code = error["code"].as_str().unwrap();
-        // An app can hand in the body as it came, or only the code.
-        let after = allow.answered(error.to_string().as_bytes(), 0);
+        // An app can hand in the body as it came, or only the code. And one that takes the body for an answer isn't told that it's done.
+        let after = allow.refused_body(error.to_string().as_bytes());
         assert_eq!(after, allow.refused(code), "{code}");
+        assert_eq!(after, allow.answered(error.to_string().as_bytes(), 0));
         assert!(List::read(error.to_string().as_bytes()).is_none());
         codes.insert(code.to_owned());
         sentences.insert(say(&words::after(Language::English, &after)[0]));
     }
-    assert_eq!(codes.len(), 15);
-    assert_eq!(sentences.len(), 15);
+    assert_eq!(codes.len(), 16);
+    assert_eq!(sentences.len(), 16);
+}
+
+#[test]
+fn a_bot_goes_together_with_its_token() {
+    let (empty, all) = (list("empty"), list("all_states_and_roles"));
+    let computer = |id: &str| bot_links::Computer {
+        id: id.into(),
+        name: id.into(),
+    };
+    let (birch, oak) = (computer("birch"), computer("oak"));
+    let in_use = |provider: &str, credential: &str, called: Option<&str>| {
+        let said = [(&birch, &empty), (&oak, &all)].map(|(computer, list)| Said {
+            computer,
+            device: Device::Phone,
+            list,
+        });
+        token_in_use(provider, credential, said, false, |_| {
+            called.map(str::to_owned)
+        })
+    };
+    let says = |token: &SavedToken| {
+        let words = words::deleting_token(Language::English, token);
+        (say(&words.goes), words.then.as_ref().map(say))
+    };
+    let clio = in_use("telegram-bot", "apikey:juniper", Some("Clio")).unwrap();
+    assert_eq!(
+        says(&clio),
+        (
+            "This also removes @juniper_bot on Telegram.".into(),
+            Some("Clio can’t read or answer there any more. To connect a bot again, open “Bot links” in Clio’s details.".into())
+        )
+    );
+    let fonso = clio.fonso().unwrap();
+    assert_eq!(
+        (fonso.id.as_str(), &*fonso.computer.id),
+        ("agent_clio", "oak")
+    );
+    // The bot goes first, and its answer names the same token.
+    let after = plays("remove_telegram", clio.remove().unwrap());
+    assert_eq!(after.delete.unwrap().as_str(), "apikey:juniper");
+
+    let nameless = in_use("telegram-bot", "apikey:juniper", None).unwrap();
+    assert_eq!(says(&nameless).1, None);
+    // This one has no name on its service yet.
+    let other = "cortexkit:test-bot:1";
+    let bare = in_use("discord-bot", other, Some("Cedar")).unwrap();
+    assert_eq!(says(&bare).0, "This also removes Cedar’s bot on Discord.");
+    let bare = in_use("discord-bot", other, None).unwrap();
+    assert_eq!(
+        says(&bare),
+        ("This also removes a bot on Discord.".into(), None)
+    );
+    // A computer that is off may have the bot. The second has the same id for another service.
+    for (provider, id, service) in [
+        ("telegram-bot", "apikey:other", "Telegram"),
+        ("discord-bot", "apikey:juniper", "Discord"),
+    ] {
+        let token = in_use(provider, id, None).unwrap();
+        let maybe = format!(
+            "A bot on {service} may be using this key. If so, it keeps working for now, but not after its next start."
+        );
+        assert_eq!(says(&token), (maybe, None));
+        assert!(token.remove().is_none() && token.fonso().is_none());
+    }
+    // The workspace's own. The bots there have theirs, and the computer looks after these.
+    let slack = in_use("slack-bot", "apikey:oak-manager", None).unwrap();
+    assert_eq!(
+        says(&slack).0,
+        "Your Fonsos’ bots on Slack keep working. New ones can’t be connected until you save a key again."
+    );
+    assert!(slack.remove().is_none());
+    assert_eq!(in_use("openai", "apikey:juniper", None), None);
+
+    // Every computer has answered: then surely no bot uses it. But one bot that can't be read may.
+    let sure = |list: &List| {
+        let said = Said {
+            computer: &oak,
+            device: Device::Phone,
+            list,
+        };
+        token_in_use("telegram-bot", "apikey:other", [said], true, |_| None).is_none()
+    };
+    assert!(sure(&all));
+    let broken = String::from_utf8(reply("all_states_and_roles")).unwrap();
+    let broken = broken.replace("\"state\":\"stopped\"", "\"state\":7");
+    assert!(!sure(&List::read(broken.as_bytes()).unwrap()));
+}
+
+#[test]
+fn a_bot_that_came_back_is_switched_on_or_loses_only_its_token() {
+    let list = list("restored_and_connected");
+    let slack = "+ Discord: Cedar answers on a server when somebody mentions it | [Connect…]";
+    assert_eq!(
+        page_of("restored_and_connected", "agent_cedar", "Cedar"),
+        [
+            "Slack: Cedar in your workspace | Show that it’s you (!)",
+            "Telegram: Switched off since the restore (!)",
+            slack,
+        ]
+    );
+    let page = behind(&cedar(), &list, "cb_000000000015");
+    // Nobody would get the code of “This is me”.
+    assert!(page.this_is_me.is_none());
+    let on = change(page.switch_on.as_ref().unwrap());
+    plays("switch_on", &on);
+    assert!(on.asks_check() && !on.stands_in(&list));
+
+    let computer = cedar().computer;
+    let said = Said {
+        computer: &computer,
+        device: Device::ItsComputer,
+        list: &list,
+    };
+    let name = |_: &str| Some("Cedar".to_owned());
+    let token = token_in_use("telegram-bot", "cortexkit:test-bot:1", [said], true, name).unwrap();
+    assert!(token.remove().is_none());
+    let words = words::deleting_token(Language::English, &token);
+    assert_eq!(say(&words.goes), "@juniper_bot on Telegram uses this key.");
+    assert_eq!(
+        say(&words.then.unwrap()),
+        "The bot is switched off on your new computer since the restore, but your old one may still be using it. \
+         If you delete the key, the bot won’t work there either, the next time it starts."
+    );
 }

@@ -42,7 +42,7 @@ already_waiting
 
 binding_pending
     all: The GitHub connection is still being confirmed.
-        help: Check again in a minute.
+        help: Try again later.
 
 connected_devices_refused
     all: Connected Devices refused to add this computer.
@@ -69,20 +69,20 @@ enroll_limit
         help: Remove a computer or a phone you no longer use, then sign in again.
 
 enrollment_cancelled
-    all: The request to add this computer was cancelled.
+    all: The request to add this computer ended without approval.
         help: Sign in again to start a new request.
-    on studio: The request to add studio was cancelled.
+    on studio: The request to add studio ended without approval.
         help: Sign in again to start a new request.
-    on one without a name: The request to add a computer was cancelled.
+    on one without a name: The request to add a computer ended without approval.
         help: Sign in again to start a new request.
 
 enrollment_cancelled_wait
-    all: The request to add this computer was cancelled.
-        help: Sign in again once 24 hours have passed since the cancellation.
-    on studio: The request to add studio was cancelled.
-        help: Sign in again once 24 hours have passed since the cancellation.
-    on one without a name: The request to add a computer was cancelled.
-        help: Sign in again once 24 hours have passed since the cancellation.
+    all: The request to add this computer ended without approval.
+        help: Sign in again once 24 hours have passed since the request ended.
+    on studio: The request to add studio ended without approval.
+        help: Sign in again once 24 hours have passed since the request ended.
+    on one without a name: The request to add a computer ended without approval.
+        help: Sign in again once 24 hours have passed since the request ended.
 
 enrollment_cooldown
     all: An earlier request was cancelled or declined.
@@ -102,7 +102,7 @@ github_not_linked
 
 github_unavailable
     all: GitHub isn’t available right now.
-        help: Check again in a minute.
+        help: Try again later.
 
 installation_not_authorized
     all: Your GitHub account can’t manage this organization.
@@ -177,12 +177,12 @@ too_many_waiting
         help: Approve or cancel a waiting request from one of your other computers.
 
 unsupported_method
-    all: An email code alone can’t add this computer.
-        help: Use GitHub, Google, Apple or a passkey linked to your account.
-    on studio: An email code alone can’t add studio.
-        help: Use GitHub, Google, Apple or a passkey linked to your account.
-    on one without a name: An email code alone can’t add a computer.
-        help: Use GitHub, Google, Apple or a passkey linked to your account.
+    all: This sign-in method can’t add this computer.
+        help: Try another sign-in method linked to your account.
+    on studio: This sign-in method can’t add studio.
+        help: Try another sign-in method linked to your account.
+    on one without a name: This sign-in method can’t add a computer.
+        help: Try another sign-in method linked to your account.
 
 vault_key_gone
     all: The vault no longer has this computer’s account key.

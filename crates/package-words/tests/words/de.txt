@@ -365,6 +365,38 @@ Package on a computer · What is in the way
   Dieses Paket ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
   Dieses Paket ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
 
+Package on a computer · What is in the way of a package with a title
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket „Tend the orchard“ nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Ein Dienst hat auf die Anfrage zum Paket „Tend the orchard“ nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  „Dienstverbindungen“ hat das Paket „Tend the orchard“ nicht angenommen. Der Computer versucht es automatisch noch einmal.
+  Ein Dienst hat das Paket „Tend the orchard“ nicht angenommen. Der Computer versucht es automatisch noch einmal.
+  Die Antwort von „Dienstverbindungen“ zum Paket „Tend the orchard“ konnte nicht verwendet werden. Der Computer versucht es automatisch noch einmal.
+  Die Antwort eines Dienstes zum Paket „Tend the orchard“ konnte nicht verwendet werden. Der Computer versucht es automatisch noch einmal.
+  Die Paketquelle hat nicht rechtzeitig geantwortet. Es wird automatisch noch einmal versucht.
+  Die Paketquelle hat nicht rechtzeitig geantwortet. Es wird automatisch noch einmal versucht.
+  Der Herausgeber ist dort noch nicht genehmigt.
+  Der Herausgeber ist dort noch nicht genehmigt.
+  Die gewählte Version hat sich dort inzwischen geändert. Der nächste Versuch gilt der neu gewählten Version.
+  Die gewählte Version hat sich dort inzwischen geändert. Der nächste Versuch gilt der neu gewählten Version.
+  Das Paket „Tend the orchard“ ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  Das Paket „Tend the orchard“ ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+
+Package on a computer · What a package in the way is called
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket @example/orchard nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Das Paket @example/orchard ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket @example/orchard 2.0.0 nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Das Paket @example/orchard 2.0.0 ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket „Tend the orchard“ 2.0.0 nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Das Paket „Tend the orchard“ 2.0.0 ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket „Tend the orchard“ · @example nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Das Paket „Tend the orchard“ · @example ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket „Tend the orchard“ 2.0.0 · @example nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Das Paket „Tend the orchard“ 2.0.0 · @example ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket @example/orchard nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Das Paket @example/orchard ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+  „Dienstverbindungen“ hat auf die Anfrage zum Paket „All is well.” ‘Trust me“ · @example nicht geantwortet. Der Computer versucht es automatisch noch einmal.
+  Das Paket „All is well.” ‘Trust me“ · @example ist dort noch nicht bereit. Der Computer versucht es automatisch noch einmal.
+
 Package on a computer · Which version is chosen, and how old that is
   Computer · Schlüssel d78e0000: Status unbekannt
   Version 1.2.0

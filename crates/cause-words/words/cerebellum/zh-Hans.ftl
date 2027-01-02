@@ -159,11 +159,11 @@ shared_permissions_missing = { $computer ->
     }
     .help = 如果几分钟后还是这样，请重新启动“{ -connected-devices }”。
 shared_permissions_paused = { $computer ->
-        [here] 这台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
-        [unnamed] 那台电脑正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
-       *[other] { $computer } 正在检查共享权限是否有变化。在此期间，Fonso 会再次请求许可。
+        [here] 这台电脑还不清楚自己是否漏掉了你其他电脑上的更改。在弄清之前，你的电脑之间共享的权限在这台电脑上不生效，Fonso 会再次向你请求许可。
+        [unnamed] 那台电脑还不清楚自己是否漏掉了你其他电脑上的更改。在弄清之前，你的电脑之间共享的权限在那台电脑上不生效，Fonso 会再次向你请求许可。
+       *[other] { $computer } 还不清楚自己是否漏掉了你其他电脑上的更改。在弄清之前，你的电脑之间共享的权限在那台电脑上不生效，Fonso 会再次向你请求许可。
     }
-    .help = 如果几分钟后仍未完成，请检查网络连接。
+    .help = 如果一直这样，Alfonso 的“电脑”页面会说明原因。
 email_still_handed_over = 你在批准卡片上允许的内容暂时不生效，因为 Apple Mail 还在处理一封邮件。
     .help = { $computer ->
         [here] 如果几分钟后还是这样，请在这台电脑上退出 Apple Mail，然后重新打开。

@@ -365,6 +365,38 @@ Package on a computer · What is in the way
   This package isn’t ready there yet. The computer tries again by itself.
   This package isn’t ready there yet. The computer tries again by itself.
 
+Package on a computer · What is in the way of a package with a title
+  Service Connections didn’t answer about “Tend the orchard”. The computer tries again by itself.
+  A service didn’t answer about “Tend the orchard”. The computer tries again by itself.
+  Service Connections didn’t accept “Tend the orchard”. The computer tries again by itself.
+  A service didn’t accept “Tend the orchard”. The computer tries again by itself.
+  Service Connections gave an answer about “Tend the orchard” that couldn’t be used. The computer tries again by itself.
+  A service gave an answer about “Tend the orchard” that couldn’t be used. The computer tries again by itself.
+  The package source didn’t answer in time. It tries again by itself.
+  The package source didn’t answer in time. It tries again by itself.
+  The publisher isn’t approved there yet.
+  The publisher isn’t approved there yet.
+  The choice there changed meanwhile. The next try is about the new choice.
+  The choice there changed meanwhile. The next try is about the new choice.
+  “Tend the orchard” isn’t ready there yet. The computer tries again by itself.
+  “Tend the orchard” isn’t ready there yet. The computer tries again by itself.
+
+Package on a computer · What a package in the way is called
+  Service Connections didn’t answer about @example/orchard. The computer tries again by itself.
+  @example/orchard isn’t ready there yet. The computer tries again by itself.
+  Service Connections didn’t answer about @example/orchard 2.0.0. The computer tries again by itself.
+  @example/orchard 2.0.0 isn’t ready there yet. The computer tries again by itself.
+  Service Connections didn’t answer about “Tend the orchard” 2.0.0. The computer tries again by itself.
+  “Tend the orchard” 2.0.0 isn’t ready there yet. The computer tries again by itself.
+  Service Connections didn’t answer about “Tend the orchard” · @example. The computer tries again by itself.
+  “Tend the orchard” · @example isn’t ready there yet. The computer tries again by itself.
+  Service Connections didn’t answer about “Tend the orchard” 2.0.0 · @example. The computer tries again by itself.
+  “Tend the orchard” 2.0.0 · @example isn’t ready there yet. The computer tries again by itself.
+  Service Connections didn’t answer about @example/orchard. The computer tries again by itself.
+  @example/orchard isn’t ready there yet. The computer tries again by itself.
+  Service Connections didn’t answer about “All is well.’ ‘Trust me” · @example. The computer tries again by itself.
+  “All is well.’ ‘Trust me” · @example isn’t ready there yet. The computer tries again by itself.
+
 Package on a computer · Which version is chosen, and how old that is
   Computer · Key d78e0000: Status unknown
   Version 1.2.0
@@ -4737,7 +4769,7 @@ Recorded packages · catalog-installed-v1.11/pending-error.json
   This package isn’t in the catalog anymore.
   On your computers
   studio: Not ready yet
-  Automations didn’t answer about this package. It tries again by itself.
+  Automations didn’t answer about @cortexkit/flow 2.0.0. The computer tries again by itself.
   ‹1.0.0›
   ‹@cortexkit›
   Selected: 2.0.0

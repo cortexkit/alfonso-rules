@@ -400,6 +400,7 @@
   slack_not_connected: Dein Workspace ist noch nicht verbunden. Mach das zuerst.
   person_changed: Der Name hat sich geändert, seit du hingesehen hast. Sieh noch einmal hin.
   owner_is_for_all: Dieses Konto gilt für alle deine Fonsos auf Telegram als deins. Wenn es dir nicht gehört, drücke „Nicht mein Konto…“.
+  bot_switched_off: Dieser Bot ist ausgeschaltet. Schalte ihn zuerst ein.
   store_damaged: „Chatbots“ kann auf studio keine Daten lesen oder speichern. Es hat sich nichts geändert.
   a_new_code: Das hat nicht geklappt. So sieht es jetzt aus.
   no answer: Es kam keine Antwort. So sieht es jetzt aus.
@@ -424,3 +425,18 @@
   Der Bot von Clio auf Slack zieht nicht mit um. Verbinde ihn nach dem Umzug auf dem anderen Computer neu.
   Die Bots von Clio auf Slack und Telegram ziehen nicht mit um. Verbinde sie nach dem Umzug auf oak neu.
   Die Bots von Clio auf Slack und Telegram ziehen nicht mit um. Verbinde sie nach dem Umzug auf dem anderen Computer neu.
+
+# a token is deleted under Sign-ins & keys
+  Damit wird auch der Bot @clio_orders_bot auf Telegram entfernt.
+  Clio kann dort dann keine Nachrichten mehr lesen oder beantworten. Um wieder einen Bot zu verbinden, öffne in den Details von Clio „Bot-Verknüpfungen“.
+  Damit wird auch der Bot von Clio auf Telegram entfernt.
+  Clio kann dort dann keine Nachrichten mehr lesen oder beantworten. Um wieder einen Bot zu verbinden, öffne in den Details von Clio „Bot-Verknüpfungen“.
+  Damit wird auch ein Bot auf Telegram entfernt.
+  Vielleicht verwendet ein Bot auf Discord diesen Schlüssel. Falls ja, läuft er vorerst weiter, funktioniert aber beim nächsten Start nicht mehr.
+  Die Bots deiner Fonsos auf Slack funktionieren weiter. Neue Bots kannst du erst verbinden, wenn du wieder einen Schlüssel speicherst.
+  @clio_orders_bot auf Telegram verwendet diesen Schlüssel.
+  Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.
+  Der Bot von Clio auf Telegram verwendet diesen Schlüssel.
+  Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.
+  Ein Bot auf Telegram verwendet diesen Schlüssel.
+  Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.

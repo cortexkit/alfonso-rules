@@ -27,8 +27,8 @@ already_waiting = { $computer ->
        *[other] Eine andere Anfrage von { $computer } ist noch offen.
     }
     .help = Sieh sie dir an, bevor du eine neue stellst.
-binding_pending = Die Verbindung mit GitHub wird noch bestätigt.
-    .help = Sieh in einer Minute noch einmal nach.
+binding_pending = Die Bestätigung der GitHub-Verbindung läuft noch.
+    .help = Versuch es später noch einmal.
 connected_devices_refused = { $computer ->
         [here] „{ -connected-devices }“ hat es abgelehnt, diesen Computer hinzuzufügen.
         [unnamed] „{ -connected-devices }“ hat es abgelehnt, den Computer hinzuzufügen.
@@ -46,17 +46,17 @@ credential_limit = Dieses Konto hat das Limit für GitHub-Verbindungen erreicht.
 enroll_limit = Für einen weiteren verbundenen Computer oder ein weiteres Telefon ist kein Platz mehr.
     .help = Entferne ein Gerät, das du nicht mehr verwendest: einen Computer oder ein Telefon. Melde dich dann neu an.
 enrollment_cancelled = { $computer ->
-        [here] Die Anfrage, diesen Computer hinzuzufügen, wurde abgebrochen.
-        [unnamed] Die Anfrage, einen Computer hinzuzufügen, wurde abgebrochen.
-       *[other] Die Anfrage, { $computer } hinzuzufügen, wurde abgebrochen.
+        [here] Die Anfrage, diesen Computer hinzuzufügen, endete ohne Genehmigung.
+        [unnamed] Die Anfrage, einen Computer hinzuzufügen, endete ohne Genehmigung.
+       *[other] Die Anfrage, { $computer } hinzuzufügen, endete ohne Genehmigung.
     }
     .help = Melde dich neu an, um eine neue Anfrage zu stellen.
 enrollment_cancelled_wait = { $computer ->
-        [here] Die Anfrage, diesen Computer hinzuzufügen, wurde abgebrochen.
-        [unnamed] Die Anfrage, einen Computer hinzuzufügen, wurde abgebrochen.
-       *[other] Die Anfrage, { $computer } hinzuzufügen, wurde abgebrochen.
+        [here] Die Anfrage, diesen Computer hinzuzufügen, endete ohne Genehmigung.
+        [unnamed] Die Anfrage, einen Computer hinzuzufügen, endete ohne Genehmigung.
+       *[other] Die Anfrage, { $computer } hinzuzufügen, endete ohne Genehmigung.
     }
-    .help = Melde dich neu an, wenn seit dem Abbruch 24 Stunden vergangen sind.
+    .help = Melde dich neu an, wenn seit dem Ende der Anfrage 24 Stunden vergangen sind.
 enrollment_cooldown = Eine frühere Anfrage wurde abgebrochen oder abgelehnt.
     .help = Warte etwas, bevor du noch einmal darum bittest, dem Konto beizutreten.
 enrollment_missing = { $computer ->
@@ -68,7 +68,7 @@ enrollment_missing = { $computer ->
 github_not_linked = Dein CortexKit-Konto ist nicht mit GitHub verknüpft.
     .help = Verknüpfe es zuerst mit GitHub.
 github_unavailable = GitHub ist im Moment nicht verfügbar.
-    .help = Sieh in einer Minute noch einmal nach.
+    .help = Versuch es später noch einmal.
 installation_not_authorized = Dein GitHub-Konto darf diese Organisation nicht verwalten.
     .help = Bitte die Inhaber der Organisation, sie zu verbinden.
 invalid_machine_name = { $computer ->
@@ -118,11 +118,11 @@ signin_context_required = Diese Anmeldung ist zu alt oder reicht nicht, um einen
 too_many_waiting = Zu viele Geräte warten darauf, deinem Konto beizutreten.
     .help = Genehmige auf einem deiner anderen Computer eine wartende Anfrage oder brich eine ab.
 unsupported_method = { $computer ->
-        [here] Ein Anmeldecode per E-Mail allein reicht nicht, um diesen Computer hinzuzufügen.
-        [unnamed] Ein Anmeldecode per E-Mail allein reicht nicht, um einen Computer hinzuzufügen.
-       *[other] Ein Anmeldecode per E-Mail allein reicht nicht, um { $computer } hinzuzufügen.
+        [here] Mit dieser Anmeldemethode kann dieser Computer nicht hinzugefügt werden.
+        [unnamed] Mit dieser Anmeldemethode kann kein Computer hinzugefügt werden.
+       *[other] Mit dieser Anmeldemethode kann { $computer } nicht hinzugefügt werden.
     }
-    .help = Verwende GitHub, Google, Apple oder einen Passkey, der mit deinem Konto verknüpft ist.
+    .help = Versuch es mit einer anderen Anmeldemethode, die mit deinem Konto verknüpft ist.
 vault_key_gone = { $computer ->
         [here] Der Kontoschlüssel dieses Computers liegt nicht mehr im Tresor.
         [unnamed] Der Kontoschlüssel des Computers liegt nicht mehr im Tresor.

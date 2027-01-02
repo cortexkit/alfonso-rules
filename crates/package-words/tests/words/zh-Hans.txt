@@ -365,6 +365,38 @@ Package on a computer · What is in the way
   这个软件包在那台电脑上尚未就绪。电脑会自动重试。
   这个软件包在那台电脑上尚未就绪。电脑会自动重试。
 
+Package on a computer · What is in the way of a package with a title
+  “服务连接”没有回应关于软件包 “Tend the orchard” 的询问。电脑会自动重试。
+  一项服务没有回应关于软件包 “Tend the orchard” 的询问。电脑会自动重试。
+  “服务连接”没有接受软件包 “Tend the orchard”。电脑会自动重试。
+  一项服务没有接受软件包 “Tend the orchard”。电脑会自动重试。
+  “服务连接”就软件包 “Tend the orchard” 返回的内容无法使用。电脑会自动重试。
+  一项服务就软件包 “Tend the orchard” 返回的内容无法使用。电脑会自动重试。
+  软件包来源没有及时响应。电脑会自动重试。
+  软件包来源没有及时响应。电脑会自动重试。
+  发布者尚未在那台电脑上获得批准。
+  发布者尚未在那台电脑上获得批准。
+  在此期间，那台电脑选用的版本已变更。下次会按新的版本重试。
+  在此期间，那台电脑选用的版本已变更。下次会按新的版本重试。
+  软件包 “Tend the orchard” 在那台电脑上尚未就绪。电脑会自动重试。
+  软件包 “Tend the orchard” 在那台电脑上尚未就绪。电脑会自动重试。
+
+Package on a computer · What a package in the way is called
+  “服务连接”没有回应关于软件包 @example/orchard 的询问。电脑会自动重试。
+  软件包 @example/orchard 在那台电脑上尚未就绪。电脑会自动重试。
+  “服务连接”没有回应关于软件包 @example/orchard 2.0.0 的询问。电脑会自动重试。
+  软件包 @example/orchard 2.0.0 在那台电脑上尚未就绪。电脑会自动重试。
+  “服务连接”没有回应关于软件包 “Tend the orchard” 2.0.0 的询问。电脑会自动重试。
+  软件包 “Tend the orchard” 2.0.0 在那台电脑上尚未就绪。电脑会自动重试。
+  “服务连接”没有回应关于软件包 “Tend the orchard” · @example 的询问。电脑会自动重试。
+  软件包 “Tend the orchard” · @example 在那台电脑上尚未就绪。电脑会自动重试。
+  “服务连接”没有回应关于软件包 “Tend the orchard” 2.0.0 · @example 的询问。电脑会自动重试。
+  软件包 “Tend the orchard” 2.0.0 · @example 在那台电脑上尚未就绪。电脑会自动重试。
+  “服务连接”没有回应关于软件包 @example/orchard 的询问。电脑会自动重试。
+  软件包 @example/orchard 在那台电脑上尚未就绪。电脑会自动重试。
+  “服务连接”没有回应关于软件包 “All is well.’ ‘Trust me” · @example 的询问。电脑会自动重试。
+  软件包 “All is well.’ ‘Trust me” · @example 在那台电脑上尚未就绪。电脑会自动重试。
+
 Package on a computer · Which version is chosen, and how old that is
   电脑 · 密钥 d78e0000: 状态未知
   版本 1.2.0

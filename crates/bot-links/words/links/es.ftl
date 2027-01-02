@@ -214,6 +214,17 @@ bot_gone_token_left = El bot ya no está. Su token sigue en «Sesiones y claves 
 token_stays = El token que no se aceptó sigue en «Sesiones y claves de API».
 token_may_stay = Puede que el token que no se aceptó siga en «Sesiones y claves de API».
 
+this_bot_goes = El bot { $bot } en { $service } también se quitará.
+bot_of_goes = Esto también quita el bot de { $fonso } en { $service }.
+a_bot_goes = Esto también quita un bot en { $service }.
+bot_may_stop = Puede que un bot en { $service } use esta clave. Si es así, seguirá funcionando por ahora, pero dejará de hacerlo la próxima vez que se inicie.
+no_new_bots = Los bots de tus Fonsos en Slack siguen funcionando. No podrás conectar otros nuevos hasta que vuelvas a guardar una clave.
+bot_then = { $fonso } ya no podrá leer ni responder mensajes allí. Para volver a conectar un bot, abre «Vínculos de bots» en los detalles de { $fonso }.
+this_bot_uses = { $bot } en { $service } usa esta clave.
+bot_of_uses = El bot de { $fonso } en { $service } usa esta clave.
+a_bot_uses = Un bot en { $service } usa esta clave.
+off_bot_then = El bot está desactivado en tu equipo nuevo desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot tampoco funcionará la próxima vez que se inicie allí.
+
 only_paired = { $computer ->
     [unnamed] Esto solo se puede cambiar desde un dispositivo emparejado con ese equipo.
    *[other] Esto solo se puede cambiar desde un dispositivo emparejado con { $computer }.
@@ -234,6 +245,7 @@ press_vault_silent = La «{ -credential-vault }» no responde ahora mismo. Inté
 press_unreachable = Ahora mismo no se puede acceder a { $service }. Inténtalo de nuevo en un momento.
 one_fonso_per_app = En Slack, cada Fonso tiene su propio bot, así que este no se puede dar a otro.
 no_workspace = Tu espacio de trabajo aún no está conectado. Conéctalo primero.
+bot_is_off = Este bot está desactivado. Actívalo primero.
 person_changed = El nombre ha cambiado desde que lo miraste. Vuelve a mirarlo.
 owner_is_for_all = Todos tus Fonsos en { $service } reconocen esta cuenta como tuya. Si no te pertenece, pulsa «No es mi cuenta…».
 store_damaged = { $computer ->

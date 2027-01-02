@@ -400,6 +400,7 @@
   slack_not_connected: Votre espace de travail n’est pas encore connecté. Connectez-le d’abord.
   person_changed: Le nom a changé depuis que vous l’avez regardé. Regardez à nouveau.
   owner_is_for_all: Tous vos Fonsos sur Telegram reconnaissent ce compte comme le vôtre. Si ce n’est pas votre compte, appuyez sur « Pas mon compte… ».
+  bot_switched_off: Ce bot est désactivé. Activez-le d’abord.
   store_damaged: « Robots de discussion » ne peut pas lire ou enregistrer ses données sur studio. Rien n’a changé.
   a_new_code: Cela n’a pas fonctionné. Voici la situation actuelle.
   no answer: Aucune réponse n’est arrivée. Voici la situation actuelle.
@@ -424,3 +425,18 @@
   Le bot de Clio sur Slack ne déménage pas. Après le déménagement, connectez-le à nouveau sur l’autre ordinateur.
   Les bots de Clio sur Slack et Telegram ne déménagent pas. Après le déménagement, connectez-les à nouveau sur oak.
   Les bots de Clio sur Slack et Telegram ne déménagent pas. Après le déménagement, connectez-les à nouveau sur l’autre ordinateur.
+
+# a token is deleted under Sign-ins & keys
+  Le bot @clio_orders_bot sur Telegram sera aussi retiré.
+  Clio ne pourra plus y lire de messages ni y répondre. Pour connecter à nouveau un bot, ouvrez « Liens de bots » dans les détails de Clio.
+  Cela retire aussi le bot de Clio sur Telegram.
+  Clio ne pourra plus y lire de messages ni y répondre. Pour connecter à nouveau un bot, ouvrez « Liens de bots » dans les détails de Clio.
+  Cela retire aussi un bot sur Telegram.
+  Un bot sur Discord utilise peut-être cette clé. Si c’est le cas, il continuera de fonctionner, mais pas à son prochain démarrage.
+  Les bots de vos Fonsos sur Slack continuent de fonctionner. Pour en connecter de nouveaux, vous devrez à nouveau enregistrer une clé.
+  @clio_orders_bot sur Telegram utilise cette clé.
+  Le bot est désactivé sur votre nouvel ordinateur depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera pas non plus la prochaine fois qu’il sera lancé sur l’ancien ordinateur.
+  Le bot de Clio sur Telegram utilise cette clé.
+  Le bot est désactivé sur votre nouvel ordinateur depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera pas non plus la prochaine fois qu’il sera lancé sur l’ancien ordinateur.
+  Un bot sur Telegram utilise cette clé.
+  Le bot est désactivé sur votre nouvel ordinateur depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera pas non plus la prochaine fois qu’il sera lancé sur l’ancien ordinateur.

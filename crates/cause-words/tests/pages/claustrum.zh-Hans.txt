@@ -476,8 +476,8 @@ transfer_request_unknown
         command: ck auth status
 
 transfer_sender_changed
-    all: 另一台电脑的信息在请求期间发生了变化。
-        help: 重试之前，请先在“已连接的设备”中查看另一台电脑。
+    all: 与另一台电脑的连接在请求期间发生了变化。比如，那台电脑可能重启了。
+        help: 请等那台电脑重新连接后再试。如果这种情况再次发生，请在“已连接的设备”中查看那台电脑。
 
 transfer_sender_unavailable
     all: 另一台电脑上的保险库没有回应。

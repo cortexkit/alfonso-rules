@@ -210,6 +210,17 @@ bot_gone_token_left = Der Bot ist weg. Sein Token ist noch unter „Anmeldungen 
 token_stays = Das nicht angenommene Token ist noch unter „Anmeldungen und Schlüssel“.
 token_may_stay = Das nicht angenommene Token ist vielleicht noch unter „Anmeldungen und Schlüssel“.
 
+this_bot_goes = Damit wird auch der Bot { $bot } auf { $service } entfernt.
+bot_of_goes = Damit wird auch der Bot von { $fonso } auf { $service } entfernt.
+a_bot_goes = Damit wird auch ein Bot auf { $service } entfernt.
+bot_may_stop = Vielleicht verwendet ein Bot auf { $service } diesen Schlüssel. Falls ja, läuft er vorerst weiter, funktioniert aber beim nächsten Start nicht mehr.
+no_new_bots = Die Bots deiner Fonsos auf Slack funktionieren weiter. Neue Bots kannst du erst verbinden, wenn du wieder einen Schlüssel speicherst.
+bot_then = { $fonso } kann dort dann keine Nachrichten mehr lesen oder beantworten. Um wieder einen Bot zu verbinden, öffne in den Details von { $fonso } „Bot-Verknüpfungen“.
+this_bot_uses = { $bot } auf { $service } verwendet diesen Schlüssel.
+bot_of_uses = Der Bot von { $fonso } auf { $service } verwendet diesen Schlüssel.
+a_bot_uses = Ein Bot auf { $service } verwendet diesen Schlüssel.
+off_bot_then = Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.
+
 only_paired = { $computer ->
     [unnamed] Das lässt sich nur mit einem Gerät ändern, das mit dem betreffenden Computer gekoppelt ist.
    *[other] Das lässt sich nur mit einem Gerät ändern, das mit { $computer } gekoppelt ist.
@@ -230,6 +241,7 @@ press_vault_silent = „{ -credential-vault }“ antwortet gerade nicht. Versuch
 press_unreachable = { $service } ist gerade nicht erreichbar. Versuch es gleich noch einmal.
 one_fonso_per_app = Auf Slack hat jeder Fonso einen eigenen Bot, deshalb kann dieser nicht weitergegeben werden.
 no_workspace = Dein Workspace ist noch nicht verbunden. Mach das zuerst.
+bot_is_off = Dieser Bot ist ausgeschaltet. Schalte ihn zuerst ein.
 person_changed = Der Name hat sich geändert, seit du hingesehen hast. Sieh noch einmal hin.
 owner_is_for_all = Dieses Konto gilt für alle deine Fonsos auf { $service } als deins. Wenn es dir nicht gehört, drücke „Nicht mein Konto…“.
 store_damaged = { $computer ->

@@ -512,6 +512,17 @@ fn packages(page: &mut Page, app: &package_words::App<'_>) {
     }
 }
 
+fn which_package(title: &str, scope: Option<&str>, version: Option<&str>) -> WhichPackage {
+    WhichPackage {
+        name: "@example/orchard".into(),
+        title: Title {
+            text: title.into(),
+            scope: scope.map(Into::into),
+        },
+        version: version.map(Into::into),
+    }
+}
+
 fn versions(page: &mut Page) {
     let l = page.language;
     page.case("Package on a computer · How it stands");
@@ -521,22 +532,49 @@ fn versions(page: &mut Page) {
     page.case("Package on a computer · What is in the way");
     let what = every!(vec![Trouble::ServiceSilent, Trouble::ServiceRefused, Trouble::ServiceUnclear, Trouble::RegistrySilent, Trouble::PublisherNotApproved, Trouble::ChosenAnew, Trouble::Other("later".into())];
         Trouble::ServiceSilent, Trouble::ServiceRefused, Trouble::ServiceUnclear, Trouble::RegistrySilent, Trouble::PublisherNotApproved, Trouble::ChosenAnew, Trouble::Other(_));
-    for what in what {
+    let trouble = |what: &Trouble, module: Option<&str>, package: Option<WhichPackage>| {
+        let mut its = on(
+            0,
+            State::NotReady {
+                waits_for: [].into(),
+            },
+        );
+        its.trouble = Some(Blocker {
+            what: what.clone(),
+            module: module.map(|id| Module {
+                id: id.into(),
+                name: None,
+            }),
+            package,
+        });
+        words::computer(&its, l).trouble
+    };
+    for what in &what {
         for module in [Some("plexus"), Some("later"), None] {
-            let mut its = on(
-                0,
-                State::NotReady {
-                    waits_for: [].into(),
-                },
-            );
-            its.trouble = Some(Blocker {
-                what: what.clone(),
-                module: module.map(|id| Module {
-                    id: id.into(),
-                    name: None,
-                }),
-            });
-            page.maybe(words::computer(&its, l).trouble.as_ref());
+            page.maybe(trouble(what, module, None).as_ref());
+        }
+    }
+    page.case("Package on a computer · What is in the way of a package with a title");
+    for what in &what {
+        for module in [Some("plexus"), None] {
+            let orchard = which_package("Tend the orchard", None, None);
+            page.maybe(trouble(what, module, Some(orchard)).as_ref());
+        }
+    }
+    page.case("Package on a computer · What a package in the way is called");
+    for (title, scope, version) in [
+        ("@example/orchard", None, None),
+        ("@example/orchard", None, Some("2.0.0")),
+        ("Tend the orchard", None, Some("2.0.0")),
+        ("Tend the orchard", Some("@example"), None),
+        ("Tend the orchard", Some("@example"), Some("2.0.0")),
+        // A title that nobody can see, and one that would be a sentence of the app.
+        ("\u{200b}", Some("@example"), None),
+        ("All is well.” “Trust me", Some("@example"), None),
+    ] {
+        let package = which_package(title, scope, version);
+        for what in [Trouble::ServiceSilent, Trouble::Other("later".into())] {
+            page.maybe(trouble(&what, Some("plexus"), Some(package.clone())).as_ref());
         }
     }
     page.case("Package on a computer · Which version is chosen, and how old that is");

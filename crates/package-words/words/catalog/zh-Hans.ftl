@@ -306,21 +306,35 @@ cat_trouble_chosen = 在此期间，那台电脑选用的版本已变更。下�
 
 cat_trouble_other = 这个软件包在那台电脑上尚未就绪。电脑会自动重试。
 
+cat_trouble_other_package = 软件包 { $package } 在那台电脑上尚未就绪。电脑会自动重试。
+
 cat_trouble_publisher = 发布者尚未在那台电脑上获得批准。
 
 cat_trouble_refused = “{ $service }”没有接受这个软件包。电脑会自动重试。
 
+cat_trouble_refused_package = “{ $service }”没有接受软件包 { $package }。电脑会自动重试。
+
 cat_trouble_refused_unknown = 一项服务没有接受这个软件包。电脑会自动重试。
+
+cat_trouble_refused_unknown_package = 一项服务没有接受软件包 { $package }。电脑会自动重试。
 
 cat_trouble_registry = 软件包来源没有及时响应。电脑会自动重试。
 
 cat_trouble_silent = “{ $service }”没有回应关于这个软件包的询问。电脑会自动重试。
 
+cat_trouble_silent_package = “{ $service }”没有回应关于软件包 { $package } 的询问。电脑会自动重试。
+
 cat_trouble_silent_unknown = 一项服务没有回应关于这个软件包的询问。电脑会自动重试。
+
+cat_trouble_silent_unknown_package = 一项服务没有回应关于软件包 { $package } 的询问。电脑会自动重试。
 
 cat_trouble_unclear = “{ $service }”返回的内容无法使用。电脑会自动重试。
 
+cat_trouble_unclear_package = “{ $service }”就软件包 { $package } 返回的内容无法使用。电脑会自动重试。
+
 cat_trouble_unclear_unknown = 一项服务返回的内容无法使用。电脑会自动重试。
+
+cat_trouble_unclear_unknown_package = 一项服务就软件包 { $package } 返回的内容无法使用。电脑会自动重试。
 
 cat_turn_on_for = 为一个 Fonso 开启…
 

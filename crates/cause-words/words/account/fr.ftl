@@ -28,7 +28,7 @@ already_waiting = { $computer ->
     }
     .help = Regardez-la avant d’en commencer une nouvelle.
 binding_pending = La connexion à GitHub est encore en cours de confirmation.
-    .help = Regardez à nouveau dans une minute.
+    .help = Réessayez plus tard.
 connected_devices_refused = { $computer ->
         [here] La fonction « { -connected-devices } » a refusé d’ajouter cet ordinateur.
         [unnamed] La fonction « { -connected-devices } » a refusé d’ajouter l’ordinateur.
@@ -46,17 +46,17 @@ credential_limit = Ce compte a atteint sa limite de connexions à GitHub.
 enroll_limit = Il n’y a plus de place pour un autre ordinateur ou téléphone connecté.
     .help = Retirez un ordinateur ou un téléphone que vous n’utilisez plus, puis reconnectez-vous.
 enrollment_cancelled = { $computer ->
-        [here] La demande d’ajout de cet ordinateur a été annulée.
-        [unnamed] La demande d’ajout d’un ordinateur a été annulée.
-       *[other] La demande d’ajout de { $computer } a été annulée.
+        [here] La demande d’ajout de cet ordinateur s’est terminée sans approbation.
+        [unnamed] La demande d’ajout d’un ordinateur s’est terminée sans approbation.
+       *[other] La demande d’ajout de l’ordinateur { $computer } s’est terminée sans approbation.
     }
     .help = Reconnectez-vous pour faire une nouvelle demande.
 enrollment_cancelled_wait = { $computer ->
-        [here] La demande d’ajout de cet ordinateur a été annulée.
-        [unnamed] La demande d’ajout d’un ordinateur a été annulée.
-       *[other] La demande d’ajout de { $computer } a été annulée.
+        [here] La demande d’ajout de cet ordinateur s’est terminée sans approbation.
+        [unnamed] La demande d’ajout d’un ordinateur s’est terminée sans approbation.
+       *[other] La demande d’ajout de l’ordinateur { $computer } s’est terminée sans approbation.
     }
-    .help = Reconnectez-vous une fois que 24 heures se sont écoulées depuis l’annulation.
+    .help = Reconnectez-vous au moins 24 heures après la fin de la demande.
 enrollment_cooldown = Une demande précédente a été annulée ou refusée.
     .help = Attendez avant de demander à nouveau à rejoindre le compte.
 enrollment_missing = { $computer ->
@@ -68,7 +68,7 @@ enrollment_missing = { $computer ->
 github_not_linked = Votre compte CortexKit n’est pas lié à GitHub.
     .help = Liez d’abord GitHub à votre compte.
 github_unavailable = GitHub n’est pas disponible en ce moment.
-    .help = Regardez à nouveau dans une minute.
+    .help = Réessayez plus tard.
 installation_not_authorized = Votre compte GitHub ne peut pas gérer cette organisation.
     .help = Demandez à un propriétaire de l’organisation de la connecter.
 invalid_machine_name = { $computer ->
@@ -118,11 +118,11 @@ signin_context_required = Cette session est trop ancienne ou ne permet pas d’a
 too_many_waiting = Trop d’appareils attendent de rejoindre votre compte.
     .help = Approuvez ou annulez une demande en attente depuis un autre de vos ordinateurs.
 unsupported_method = { $computer ->
-        [here] Un code de connexion reçu par e-mail ne suffit pas pour ajouter cet ordinateur.
-        [unnamed] Un code de connexion reçu par e-mail ne suffit pas pour ajouter un ordinateur.
-       *[other] Un code de connexion reçu par e-mail ne suffit pas pour ajouter { $computer }.
+        [here] Ce mode de connexion ne permet pas d’ajouter cet ordinateur.
+        [unnamed] Ce mode de connexion ne permet pas d’ajouter un ordinateur.
+       *[other] Ce mode de connexion ne permet pas d’ajouter { $computer }.
     }
-    .help = Utilisez GitHub, Google, Apple ou une clé d’accès liée à votre compte.
+    .help = Essayez un autre mode de connexion lié à votre compte.
 vault_key_gone = { $computer ->
         [here] La clé de compte de cet ordinateur n’est plus dans le coffre.
         [unnamed] La clé de compte de l’ordinateur n’est plus dans le coffre.

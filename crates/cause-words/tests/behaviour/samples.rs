@@ -83,11 +83,11 @@ fn a_browser_permission_on_hold_does_not_confirm_a_revocation() {
         if language == Language::English {
             assert_eq!(
                 reason,
-                "This computer is checking for changes to shared permissions. Until then, Fonsos ask again."
+                "This computer may have missed a change from your other computers. Until it knows, shared permissions don’t count here, and Fonsos ask again."
             );
             assert_eq!(
                 advice,
-                "If this lasts more than a few minutes, check your connection."
+                "If this lasts, the page “Computers” in Alfonso says why."
             );
         }
     }

@@ -23,6 +23,16 @@ pub(crate) fn refusal(bytes: &[u8]) -> Option<String> {
     Some(code.as_str().unwrap_or_default().to_owned())
 }
 
+/// The code in the body of a call that was refused. Empty if there's none that can be read.
+pub(crate) fn refusal_code(body: &[u8]) -> String {
+    refusal(body)
+        .or_else(|| {
+            let value: Value = serde_json::from_slice(body).ok()?;
+            Some(text(&value, "code")?.to_owned())
+        })
+        .unwrap_or_default()
+}
+
 /// A member that has to be there and hold something.
 pub(crate) fn text<'a>(of: &'a Value, member: &str) -> Option<&'a str> {
     of.get(member)?

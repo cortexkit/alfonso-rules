@@ -420,6 +420,36 @@ fn the_token_of_a_bot_that_is_switched_off_is_never_deleted() {
     }
 }
 
+/// After a removal that is done, its saved token is deleted.
+#[test]
+fn a_refused_call_is_never_taken_for_done() {
+    let bot = json!({"credential": "cred_1"});
+    let list = Chats::empty().with_bot("telegram", bot).read();
+    let remove = change(&behind(&clio(), &list, "cb_telegram").remove);
+    for body in [
+        &b""[..],
+        b"{}",
+        b"null",
+        b"[]",
+        b"no json",
+        br#"{"credential": "cred_1"}"#,
+        br#"{"code": ""}"#,
+        br#"{"code": 7, "message": "x"}"#,
+        br#"{"message": "x"}"#,
+        br#"{"error": {}}"#,
+        br#"{"code": "something_new"}"#,
+    ] {
+        let after = remove.refused_body(body);
+        assert!(after.delete.is_none(), "{}", body.escape_ascii());
+        assert!(!says(&after).is_empty() && after.again.is_some());
+    }
+    let named = remove.refused_body(br#"{"code": "operator_only"}"#);
+    assert_eq!(named, remove.refused("operator_only"));
+    // Somebody else was faster, so it's as the person wanted it.
+    let gone = remove.refused_body(br#"{"code": "not_found", "message": "x"}"#);
+    assert_eq!(gone, remove.refused("not_found"));
+}
+
 #[test]
 fn allowing_sends_what_stood_on_the_screen() {
     let chats = Chats::empty()

@@ -270,9 +270,10 @@ fn a_refusal_is_never_taken_for_an_answer() {
         }
         let error = &one["reply"]["body"];
         let code = error["code"].as_str().unwrap();
-        // An app can hand in the body as it came, or only the code.
-        let after = allow.answered(error.to_string().as_bytes(), 0);
+        // An app can hand in the body as it came, or only the code. And one that takes the body for an answer isn't told that it's done.
+        let after = allow.refused_body(error.to_string().as_bytes());
         assert_eq!(after, allow.refused(code), "{code}");
+        assert_eq!(after, allow.answered(error.to_string().as_bytes(), 0));
         assert!(List::read(error.to_string().as_bytes()).is_none());
         codes.insert(code.to_owned());
         sentences.insert(say(&words::after(Language::English, &after)[0]));

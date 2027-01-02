@@ -158,6 +158,8 @@ contain the statement, signature, request body or envelope.
 
 **Chat Bots is called like every other part,** with `{"method": …, "params": {…}}`. `Request::body` has that form now, so send it as it is, to this computer and to another one. The call for the list has it, too: `{"method": "chat_bots.list", "params": {}}`.
 
+**The body of a refused call goes to `Change::refused_body`,** or its code to `refused`, and never to `answered`: a body without a code would count as done there, and after a removal you would delete the saved key.
+
 **A bot goes together with its token.** On the page on which saved keys are deleted, ask `token_in_use` before you delete one. If it’s a bot’s, `words::deleting_token` has the text above the button, and `SavedToken::remove` is what to send first: a running bot keeps its token in memory and would go on answering until its next start.
 
 ### Moving to 0.64.0
@@ -165,7 +167,7 @@ contain the statement, signature, request body or envelope.
 **A Fonso’s own bots have a page of their own.** `bot-links` is new and changes nothing in the other crates. It reads what Service Connections says about the bot on GitHub (`github::Bot::read`) and what Chat Bots says about Slack, Discord and Telegram (`chats::List::read`). `page` has the rows of the page, `bot` and `github_bot` what stands behind one, `setup` the steps that connect a bot, and `stay_behind` what the move of a Fonso has to say about them. Every button says what it does (`Does`) and whether it has the check “Verify it’s you” (`asks_check`). For your app:
 
 1. Keep apart what you didn’t ask, what is being read, what didn’t answer and what did (`Source`). An answer that can’t be read never means “no bot”, and then nothing can be connected.
-2. Send a `Change` once. Hand its answer to `answered` or `refused`; the body of a refused call may go to either. If none came, read the list on a fresh connection and hand it to `lost`. `After` then says whether a button is back, whether to read anew, and which token has to go out of the vault. **Nothing is sent again without a press.**
+2. Send a `Change` once. Hand its answer to `answered`, and the code of a refused call to `refused`. If none came, read the list on a fresh connection and hand it to `lost`. `After` then says whether a button is back, whether to read anew, and which token has to go out of the vault. **Nothing is sent again without a press.**
 3. A token never comes into the crate. `Tokens::form` names the vault’s provider and fields, your vault form saves them, and the id that the vault answers goes into `Tokens::connect`. If the person leaves in between, `Tokens::leave` takes the token back.
 4. Draw `BotPage::switch_on` if it’s there: that bot came back with a restore and stays off until the person switches it on, because the old computer may still be using it.
 5. At the end of the row that leads to the page stands `PageWords::needs_you`, if there is something: bots that are switched off, or how many people wait for a yes. Put it nowhere else. Strangers can be among those people, so it’s no reason for a notice.

@@ -544,8 +544,8 @@ impl Change {
         }
     }
 
-    /// What came of it, when something came back: the answer, or a refusal as the service sent it. An app that gets a refusal in another way hands
-    /// its code to [`Change::refused`].
+    /// What came of it, when the call was answered. **The body of a call that was refused goes to [`Change::refused_body`],** because one without a
+    /// code looks like an answer here. A refusal that stands inside of an answer, as the vault sends it, is found.
     ///
     /// `now` is on the app's steady clock, for the end of a code.
     #[must_use]
@@ -603,7 +603,13 @@ impl Change {
         after
     }
 
-    /// What came of it when the service said no.
+    /// What came of it when the call was refused, with the body that came with that. It's never taken for done, whatever it holds.
+    #[must_use]
+    pub fn refused_body(&self, body: &[u8]) -> After {
+        self.refused(&read::refusal_code(body))
+    }
+
+    /// The same, when the app has the code itself. An empty one is a refusal, too.
     #[must_use]
     pub fn refused(&self, code: &str) -> After {
         if matches!(self.what, What::TakeBack(_)) {

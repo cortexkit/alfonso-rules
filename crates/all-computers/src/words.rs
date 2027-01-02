@@ -397,6 +397,12 @@ pub fn tick(language: Language, tick: &Tick) -> Sentence {
     }
 }
 
+/// Below the line of [`tick`], for a computer where somebody has to allow this device, too. `None` for all others.
+#[must_use]
+pub fn asks_first(language: Language, tick: &Tick) -> Option<Sentence> {
+    tick.asks_first.then(|| w::asks_first(language))
+}
+
 /// The title of the window while the computers are updated.
 #[must_use]
 pub fn updating(language: Language) -> Sentence {
@@ -450,6 +456,7 @@ pub fn run_line(language: Language, line: &RunLine) -> Sentence {
         },
         RunState::NothingChanged { .. } => w::nothing_changed(language),
         RunState::NotFinished { .. } => w::not_finished(language),
+        RunState::AllowThere => w::allow_there(language, computer_in(&line.id, &line.name)),
         RunState::OffNow => w::off_now(language),
         RunState::Busy => w::busy(language),
         RunState::DoesntStart => w::doesnt_start(language, computer_in(&line.id, &line.name)),
@@ -544,6 +551,7 @@ pub fn refused(language: Language, refusal: &Refusal, id: &str, name: &str) -> S
         Refusal::NotKept => w::refused_not_kept(language, computer()),
         Refusal::UpdateRunning => w::busy(language),
         Refusal::DoesntCount => w::doesnt_count(language, computer()),
+        Refusal::AllowThere => w::allow_there(language, computer()),
         Refusal::NotValid => w::refused_not_valid(language, computer()),
         Refusal::NothingToUpdate => w::up_to_date(language),
         Refusal::Not(why) => not_now(language, why),

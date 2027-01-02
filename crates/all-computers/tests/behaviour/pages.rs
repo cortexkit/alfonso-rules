@@ -4,7 +4,7 @@ use std::{fmt::Write as _, fs, path::Path};
 
 use all_computers::{
     Because, Below, Brief, Causes, Cell, ComputerName, Line, Next, Offer, OnComputer, Opens, Phase,
-    Progress, Reach, Refusal, RunLine, RunState, Seen, Shows, Stand, Standing, TroubledPart,
+    Progress, Reach, Refusal, RunLine, RunState, Seen, Shows, Stand, Standing, Tick, TroubledPart,
     Update, Which, Why, line, offer, parts, table, ticks, updates, with_updates,
     words::{self, Says},
 };
@@ -327,6 +327,18 @@ fn the_window(out: &mut String, seen: &[Seen<'_>], l: Language) {
         )
         .unwrap();
     }
+    let new_to_it = Tick {
+        id: "3".into(),
+        name: "Willow".into(),
+        plan_digest: Some("ab".repeat(32)),
+        offer: Offer::Updates {
+            count: 2,
+            plan_digest: Some("ab".repeat(32)),
+        },
+        asks_first: true,
+    };
+    let note = words::asks_first(l, &new_to_it).unwrap();
+    writeln!(out, "        below it: {}", text(&note)).unwrap();
     let mut say = |sentence: Sentence| writeln!(out, "  {}", text(&sentence)).unwrap();
     say(words::update_ticked(l, &some[..2]).unwrap());
     say(words::update_ticked(l, &[oak]).unwrap());
@@ -382,8 +394,10 @@ fn the_run(out: &mut String, l: Language) {
         ill.clone(),
         RunState::NothingChanged { says: None },
         unfinished.clone(),
+        RunState::AllowThere,
         RunState::OffNow,
         RunState::Busy,
+        RunState::DoesntStart,
         RunState::NotStarted,
     ];
     for state in &states {
@@ -438,6 +452,7 @@ fn the_run(out: &mut String, l: Language) {
         Refusal::NotKept,
         Refusal::UpdateRunning,
         Refusal::DoesntCount,
+        Refusal::AllowThere,
         Refusal::NotValid,
         Refusal::NothingToUpdate,
         Refusal::Not(Why::NoRoom),

@@ -236,6 +236,7 @@ The window that updates several computers
     [x] Oak server: 4 项更新
     [ ] Willow: 当前离线。重新上线后可更新。
     [x] Birch: 2 项更新
+        below it: 你还需要在那台电脑上允许此设备。
   更新 2 台电脑
   更新 Oak server
   更新电脑
@@ -258,8 +259,10 @@ How far they are
   Oak server: 已更新，但 Model Runner 需要你处理。
   Oak server: 更新失败。那台电脑上没有任何改动。
   Oak server: 更新未完成。请到那台电脑上查看。
+  Oak server: 请先在 Oak server 上允许此设备。授权请求已显示在那台电脑的屏幕上。
   Oak server: 当前离线。重新上线后可更新。
   Oak server: 另一项更新正在进行。
+  Oak server: Oak server 还没有开始更新。
   Oak server: 未开始。
   (no name): 电脑自 <at 1798737600000> 起一直没有恢复连接。
   Oak server 还没有恢复连接。仍要更新 Birch 吗？ [更新 Birch]
@@ -295,6 +298,8 @@ How far they are
   UpdateRunning: 另一项更新正在进行。
   DoesntCount: Oak server 还不接受你在此设备上的确认。
   DoesntCount: 那台电脑还不接受你在此设备上的确认。
+  AllowThere: 请先在 Oak server 上允许此设备。授权请求已显示在那台电脑的屏幕上。
+  AllowThere: 请先在电脑上允许此设备。授权请求已显示在那台电脑的屏幕上。
   NotValid: Oak server 没能接受你的确认，因此没有进行更新。
   NotValid: 电脑没能接受你的确认，因此没有进行更新。
   NothingToUpdate: 已是最新

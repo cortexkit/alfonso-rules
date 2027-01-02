@@ -8,7 +8,7 @@ use crate::{
     memory::{Confirmed, GoneOn, Run, Start},
     offer::offer,
     phone::ComputerName,
-    refused::{Refusal, Then, refused},
+    refused::{ALLOW_THERE, Refusal, Then, refused},
     rules::{Condition, FromHere, Reach, Seen, Which, in_order, name},
     snapshot::{Apply, CameTo, ItsWord, Progress, Served, Snapshot, Yes},
     together::{digest, order},
@@ -20,6 +20,8 @@ const HOUR: Millis = 60 * MINUTE;
 const RESTART: Millis = 5 * MINUTE;
 /// For so long a computer keeps a yes, from the moment in what was signed.
 const KEPT: Millis = 2 * HOUR;
+/// For so long a signed yes can be handed in, from the same moment.
+const FRESH: Millis = 10 * MINUTE;
 /// By so much the clocks of two computers may differ.
 const CLOCKS: Millis = 10 * MINUTE;
 /// After so many starts that came to nothing, the person decides. With ten seconds between two of them, and the time that each one takes, that's at least
@@ -87,6 +89,10 @@ pub enum RunState {
         /// What the computer says about it itself.
         says: Option<Served>,
     },
+    /// It hasn't taken the yes yet: somebody has to allow this device there first, and it asks that on its own screen now. Until then it's in nobody's
+    /// way. **Send it the same `updates.accept` again every ten seconds while its line says so,** and report each answer. Once it has taken the yes, it
+    /// gets its turn. After ten minutes the signature is too old, and the person is asked once more.
+    AllowThere,
     /// It went off before anything began there.
     OffNow,
     /// Another update is under way there, which wasn't confirmed here.
@@ -183,14 +189,13 @@ pub fn where_it_stands(seen: &[Seen<'_>], run: &Run, now_ms: Millis) -> Stand {
         })
         .collect();
     let is_missing = computers.len() < ids.len();
-    if !is_missing {
-        let is_any_ready = computers.iter().any(|place| place.fact == Fact::Ready);
-        let again = computers.iter().filter(|place| place.fact == Fact::Again);
-        let oldest_again = again.map(|place| place.one.turn).min();
-        for place in &mut computers {
-            if is_any_ready || oldest_again.is_some_and(|turn| turn < place.one.turn) {
-                place.has_to_be_there(now_ms);
-            }
+    // Without one of the computers nothing new begins, but a start can still go out once more.
+    let is_any_ready = !is_missing && computers.iter().any(|place| place.fact == Fact::Ready);
+    let again = computers.iter().filter(|place| place.fact == Fact::Again);
+    let oldest_again = again.map(|place| place.one.turn).min();
+    for place in &mut computers {
+        if is_any_ready || oldest_again.is_some_and(|turn| turn < place.one.turn) {
+            place.has_to_be_there(now_ms);
         }
     }
     let way = Way::of(&computers, at_work_besides(seen, run));
@@ -265,8 +270,9 @@ fn followed_to_its_end(
     match way.again {
         // Another one was started after it and can be at work, and nobody can be asked about that any more.
         Some(_) if way.after_again.is_some() || newest_gone > Some(way.again_turn) => Next::Wait,
-        Some(again) if again.is_current => Next::Start(again.id.to_owned()),
-        Some(_) => Next::Wait,
+        // What a connected one said before can be out of date: it may have begun to fail since then.
+        Some(_) if way.silent.is_some() => Next::Wait,
+        Some(again) => Next::Start(again.id.to_owned()),
         None if computers.iter().any(Place::may_be_at_work) => Next::Wait,
         None => Next::Over,
     }
@@ -516,7 +522,7 @@ impl<'s, 'a> Place<'s, 'a> {
     /// Whether it may come back from its update, or get its turn later with the yes that it keeps.
     fn can_still_change(&self) -> bool {
         match self.fact {
-            Fact::Is(RunState::Away { .. }) => true,
+            Fact::Is(RunState::Away { .. } | RunState::AllowThere) => true,
             Fact::Is(RunState::OffNow | RunState::NotStarted) => self.has_yes && !self.refuses(),
             _ => false,
         }
@@ -524,10 +530,18 @@ impl<'s, 'a> Place<'s, 'a> {
 
     /// Why nothing began there, for its line.
     fn refusal(&self, state: &RunState) -> Option<Refusal> {
-        let has_begun = !matches!(state, RunState::NotStarted | RunState::OffNow);
-        let refusal = refused(self.one.refused.as_deref().filter(|_| !has_begun)?);
-        // By now that other update can have ended.
-        (refusal != Refusal::UpdateRunning).then_some(refusal)
+        let has_begun = !matches!(
+            state,
+            RunState::NotStarted | RunState::OffNow | RunState::AllowThere
+        );
+        match refused(self.one.refused.as_deref().filter(|_| !has_begun)?) {
+            // By now that other update can have ended.
+            Refusal::UpdateRunning => None,
+            // Nobody has allowed it in time.
+            Refusal::AllowThere if *state == RunState::NotStarted => Some(Refusal::TooLate),
+            Refusal::AllowThere => None,
+            refusal => Some(refusal),
+        }
     }
 }
 
@@ -620,8 +634,16 @@ fn fact(
         // The start couldn't be sent, and the next one would wait for it until the yes ends.
         Reach::Connected if takes_no_start(seen) => Fact::Is(RunState::NotStarted),
         Reach::Connected if has_yes => Fact::Ready,
+        Reach::Connected if has_to_allow(one, now_ms) => Fact::Is(RunState::AllowThere),
         _ => Fact::Is(RunState::NotStarted),
     }
+}
+
+/// Whether it asks on its own screen for this device, and the signed yes can still be handed in.
+fn has_to_allow(one: &Confirmed, now_ms: Millis) -> bool {
+    one.start == Start::NotSent
+        && one.refused.as_deref() == Some(ALLOW_THERE)
+        && now_ms.saturating_sub(one.at_ms) < FRESH
 }
 
 /// Whether a connected computer doesn't let this device start an update, for example because somebody has switched that off there since.

@@ -459,3 +459,4 @@ replaced_computer = { $computer ->
            *[other] 请继续使用另一台电脑。如果重新使用 { $computer }，其中的 Fonso 及其聊天可能会被永久删除。
         }
 note_approvers_start_anew = 在你再次允许之前，你的设备无法在这里批准请求。
+note_approvers_place_adder = 任何人用此代码添加这台电脑后，也能批准或拒绝这台电脑上的请求。

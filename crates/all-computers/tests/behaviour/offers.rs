@@ -1,6 +1,8 @@
 //! A computer's line on the page with the updates.
 
-use all_computers::{FromHere, Offer, Phase, Progress, Reach, Seen, Why, offer};
+use all_computers::{
+    CountsThere, FromHere, Offer, Phase, Progress, Reach, Seen, Why, offer, ticks,
+};
 use serde_json::{Value, json};
 
 use crate::computers::{computer, off, on, read, report, with, with_updates};
@@ -32,7 +34,7 @@ fn what_stands_further_up_goes_first() {
     let snapshot = read(&everything);
     let seen = Seen {
         updates_from_here: FromHere::SwitchedOff,
-        counts_there: Some(false),
+        counts_there: CountsThere::No,
         ..on("oak-server", &snapshot)
     };
     let progress = Progress {
@@ -70,12 +72,18 @@ fn what_stands_further_up_goes_first() {
             ..on("oak-server", &idle)
         })
     };
-    assert_eq!(seen(FromHere::SwitchedOff, Some(false)), Offer::SwitchedOff);
-    assert_eq!(seen(FromHere::SwitchedOff, None), Offer::SwitchedOff);
-    assert_eq!(seen(FromHere::Offered, Some(false)), Offer::DoesntCount);
-    assert_eq!(seen(FromHere::TooOld, Some(false)), Offer::DoesntCount);
+    assert_eq!(
+        seen(FromHere::SwitchedOff, CountsThere::No),
+        Offer::SwitchedOff
+    );
+    assert_eq!(
+        seen(FromHere::SwitchedOff, CountsThere::NotKnown),
+        Offer::SwitchedOff
+    );
+    assert_eq!(seen(FromHere::Offered, CountsThere::No), Offer::DoesntCount);
+    assert_eq!(seen(FromHere::TooOld, CountsThere::No), Offer::DoesntCount);
     for from_here in [FromHere::Offered, FromHere::TooOld, FromHere::NotKnown] {
-        for counts_there in [Some(true), None] {
+        for counts_there in [CountsThere::Yes, CountsThere::NotKnown] {
             assert_eq!(seen(from_here, counts_there), Offer::Not(Why::AsksThere));
         }
     }
@@ -125,9 +133,9 @@ fn it_cant_be_started_as_long_as_somebody_doesnt_say_so() {
     };
     let snapshot = read(&with_updates());
     for (updates_from_here, counts_there) in [
-        (FromHere::TooOld, Some(true)),
-        (FromHere::NotKnown, Some(true)),
-        (FromHere::Offered, None),
+        (FromHere::TooOld, CountsThere::Yes),
+        (FromHere::NotKnown, CountsThere::Yes),
+        (FromHere::Offered, CountsThere::NotKnown),
     ] {
         let seen = Seen {
             updates_from_here,
@@ -205,7 +213,7 @@ fn one_that_is_up_to_date_says_only_that() {
     let snapshot = read(&with(computer(&[]), cant("asks_there")));
     let seen = Seen {
         updates_from_here: FromHere::SwitchedOff,
-        counts_there: Some(false),
+        counts_there: CountsThere::No,
         ..on("oak-server", &snapshot)
     };
     assert_eq!(offer(&seen), Offer::UpToDate);
@@ -218,7 +226,7 @@ fn this_computer_updates_itself() {
         offer(&Seen {
             here: true,
             updates_from_here: FromHere::SwitchedOff,
-            counts_there: Some(false),
+            counts_there: CountsThere::No,
             ..on("birch", &snapshot)
         })
     };
@@ -338,3 +346,49 @@ fn nobody_confirms_what_a_computer_would_refuse_for_its_clock() {
 }
 
 const HOUR_AHEAD: i64 = 60 * 60 * 1000;
+
+/// Otherwise the computer refuses the yes for good, and nobody has to confirm anything to learn that.
+#[test]
+fn one_that_asks_first_can_be_ticked_if_it_asks_when_the_yes_comes() {
+    for (cortexkit, devices, can_be_ticked) in [
+        (json!("0.25.84"), json!("0.1.26"), true),
+        (json!("0.26.0"), json!("0.2.0"), true),
+        (json!("0.25.83"), json!("0.1.26"), false),
+        (json!("0.25.84"), json!("0.1.25"), false),
+        (json!("newer"), json!("0.1.26"), false),
+        (json!("0.25.84"), json!(null), false),
+        (json!(null), json!("0.1.26"), false),
+    ] {
+        let mut one = with(with_updates(), json!({"cortexkit": {"version": cortexkit}}));
+        let parts = one["parts"].as_array_mut().unwrap();
+        parts.retain(|part| part["module_id"] != "callosum");
+        parts.push(
+            json!({"module_id": "callosum", "name": "Connected Devices", "version": devices}),
+        );
+        let snapshot = read(&one);
+        let seen = Seen {
+            counts_there: CountsThere::AsksFirst,
+            ..on("oak-server", &snapshot)
+        };
+        let tick = ticks(&[seen]).remove(0);
+        assert_eq!(tick.asks_first, can_be_ticked, "{cortexkit} {devices}");
+        assert_eq!(tick.plan_digest.is_some(), can_be_ticked);
+        assert_eq!(tick.offer == Offer::DoesntCount, !can_be_ticked);
+        let here = ticks(&[Seen { here: true, ..seen }]).remove(0);
+        assert!(here.plan_digest.is_some() && !here.asks_first);
+    }
+}
+
+#[test]
+fn what_a_computer_says_about_this_device() {
+    for (word, counts) in [
+        ("counts", CountsThere::Yes),
+        ("waits", CountsThere::AsksFirst),
+        ("not_listed", CountsThere::No),
+        ("not_known", CountsThere::NotKnown),
+        ("no_key", CountsThere::No),
+        ("tomorrow", CountsThere::NotKnown),
+    ] {
+        assert_eq!(CountsThere::of(word), counts, "{word}");
+    }
+}

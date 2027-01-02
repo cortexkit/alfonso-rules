@@ -530,3 +530,8 @@ replaced_computer = { $computer ->
 # Stands behind the question `start_as_new_computer` of Connected Devices, in the same window. The two together, with a space between them, have
 # room for 200 characters, and `service_questions.rs` checks that. Leave out neither what stops nor until when.
 note_approvers_start_anew = Your devices can’t approve here until you allow them again.
+
+# Stands behind the question `show_add_computer_code` of Connected Devices, in the same window, and the same limit of 200 characters holds for the
+# two together. “It” is the computer that the question names. What it “asks for” are requests that somebody approves or declines, so it’s a warning:
+# a stranger with the code could approve there.
+note_approvers_place_adder = Whoever adds it with this code can then also approve what this computer asks for.

@@ -3,8 +3,8 @@
 use std::cmp::Ordering;
 
 use all_computers::{
-    Below, Brief, Cell, FromHere, Line, Notes, Offer, Reach, Seen, Shows, Snapshot, Standing,
-    Table, home_lags, line, offer, parts, table, updates, with_updates,
+    Below, Brief, Cell, CountsThere, FromHere, Line, Notes, Offer, Reach, Seen, Shows, Snapshot,
+    Standing, Table, home_lags, line, offer, parts, table, updates, with_updates,
     words::{self, Says},
 };
 use sentences::{Language, Sentence, text};
@@ -296,7 +296,7 @@ fn check(seen: &[Seen<'_>], raw: &[Value]) {
         } = offer(this)
         {
             let may = this.updates_from_here == FromHere::Offered
-                && this.counts_there == Some(true)
+                && this.counts_there == CountsThere::Yes
                 && raw["update_from_here"]["possible"] == json!(true);
             assert!(this.here || may);
         }
@@ -394,7 +394,12 @@ fn whatever_the_computers_say_the_rules_hold() {
                     FromHere::TooOld,
                     FromHere::NotKnown,
                 ]),
-                counts_there: dice.one(&[Some(true), Some(true), Some(false), None]),
+                counts_there: dice.one(&[
+                    CountsThere::Yes,
+                    CountsThere::Yes,
+                    CountsThere::No,
+                    CountsThere::NotKnown,
+                ]),
                 clock_ahead_ms: None,
                 is_current: true,
             })

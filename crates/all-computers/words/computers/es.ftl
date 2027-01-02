@@ -162,6 +162,11 @@ nothing_changed = Falló la actualización. No cambió nada en ese equipo.
 not_finished = La actualización no terminó. Revísala en ese equipo.
 off_now = Sin conexión. Actualízalo cuando vuelva a conectarse.
 busy = Allí hay otra actualización en curso.
+asks_first = También tienes que permitir este dispositivo en ese equipo.
+allow_there = { $computer ->
+    [unnamed] Primero permite este dispositivo en ese equipo. Allí ya se muestra la solicitud.
+   *[other] Primero permite este dispositivo en { $computer }. Allí ya se muestra la solicitud.
+}
 doesnt_start = { $computer ->
     [unnamed] El equipo aún no ha iniciado su actualización.
    *[other] { $computer } aún no ha iniciado su actualización.

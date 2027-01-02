@@ -121,6 +121,11 @@ nothing_changed = 更新失败。那台电脑上没有任何改动。
 not_finished = 更新未完成。请到那台电脑上查看。
 off_now = 当前离线。重新上线后可更新。
 busy = 另一项更新正在进行。
+asks_first = 你还需要在那台电脑上允许此设备。
+allow_there = { $computer ->
+    [unnamed] 请先在电脑上允许此设备。授权请求已显示在那台电脑的屏幕上。
+   *[other] 请先在 { $computer } 上允许此设备。授权请求已显示在那台电脑的屏幕上。
+}
 doesnt_start = { $computer ->
     [unnamed] 电脑还没有开始更新。
    *[other] { $computer } 还没有开始更新。

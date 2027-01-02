@@ -236,6 +236,7 @@ The window that updates several computers
     [x] Oak server: 4 updates
     [ ] Willow: Off now. Update it when it’s on.
     [x] Birch: 2 updates
+        below it: You have to allow this device on that computer, too.
   Update 2 computers
   Update Oak server
   Update the computer
@@ -258,8 +259,10 @@ How far they are
   Oak server: Updated, but Model Runner needs attention there.
   Oak server: Didn’t work. Nothing changed there.
   Oak server: Didn’t finish. Look at it there.
+  Oak server: Allow this device on Oak server first. The question is on its screen now.
   Oak server: Off now. Update it when it’s on.
   Oak server: Another update is under way there.
+  Oak server: Oak server hasn’t started its update yet.
   Oak server: Not started.
   (no name): The computer hasn’t come back since <at 1798737600000>.
   Oak server hasn’t come back yet. Update Birch all the same? [Update Birch]
@@ -295,6 +298,8 @@ How far they are
   UpdateRunning: Another update is under way there.
   DoesntCount: Oak server doesn’t count what you confirm here yet.
   DoesntCount: That computer doesn’t count what you confirm here yet.
+  AllowThere: Allow this device on Oak server first. The question is on its screen now.
+  AllowThere: Allow this device on the computer first. The question is on its screen now.
   NotValid: Oak server couldn’t accept your confirmation, so it wasn’t updated.
   NotValid: The computer couldn’t accept your confirmation, so it wasn’t updated.
   NothingToUpdate: Up to date

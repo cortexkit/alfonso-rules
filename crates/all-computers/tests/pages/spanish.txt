@@ -236,6 +236,7 @@ The window that updates several computers
     [x] Oak server: 4 actualizaciones
     [ ] Willow: Sin conexión. Actualízalo cuando vuelva a conectarse.
     [x] Birch: 2 actualizaciones
+        below it: También tienes que permitir este dispositivo en ese equipo.
   Actualizar 2 equipos
   Actualizar Oak server
   Actualizar el equipo
@@ -258,8 +259,10 @@ How far they are
   Oak server: Actualizado, pero Model Runner requiere atención allí.
   Oak server: Falló la actualización. No cambió nada en ese equipo.
   Oak server: La actualización no terminó. Revísala en ese equipo.
+  Oak server: Primero permite este dispositivo en Oak server. Allí ya se muestra la solicitud.
   Oak server: Sin conexión. Actualízalo cuando vuelva a conectarse.
   Oak server: Allí hay otra actualización en curso.
+  Oak server: Oak server aún no ha iniciado su actualización.
   Oak server: No se inició.
   (no name): El equipo sigue sin conexión. Desde: <at 1798737600000>.
   Oak server aún no ha vuelto a conectarse. ¿Actualizar Birch de todos modos? [Actualizar Birch]
@@ -295,6 +298,8 @@ How far they are
   UpdateRunning: Allí hay otra actualización en curso.
   DoesntCount: Las confirmaciones que das aquí aún no cuentan en Oak server.
   DoesntCount: Las confirmaciones que das aquí aún no cuentan en ese equipo.
+  AllowThere: Primero permite este dispositivo en Oak server. Allí ya se muestra la solicitud.
+  AllowThere: Primero permite este dispositivo en ese equipo. Allí ya se muestra la solicitud.
   NotValid: Oak server no pudo aceptar tu confirmación, así que no se actualizó.
   NotValid: El equipo no pudo aceptar tu confirmación, así que no se actualizó.
   NothingToUpdate: Al día

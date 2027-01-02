@@ -411,5 +411,8 @@ ask_update_service (system_reason)
     who unknown: den CortexKit-Dienst ohne Neustart aktualisieren. Achtung: Das will ein unbekanntes Programm
         alone: Den CortexKit-Dienst ohne Neustart aktualisieren? Achtung: Das will ein unbekanntes Programm.
 
+note_approvers_place_adder (sentence)
+    all: Wer den Computer mit diesem Code hinzufügt, kann dort auch Anfragen genehmigen oder ablehnen.
+
 note_approvers_start_anew (sentence)
     all: Deine Geräte können hier nichts genehmigen, bis du es ihnen wieder erlaubst.

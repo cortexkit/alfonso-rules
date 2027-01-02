@@ -1,9 +1,9 @@
 //! Several computers, updated one after the other.
 
 use all_computers::{
-    Because, FromHere, Next, Offer, Reach, Refusal, Run, RunLine, RunState, Seen, Snapshot, Stand,
-    StartEnd, Then, TroubledPart, Why, offer, offers_all, opens, order, refused, ticks,
-    where_it_stands, words,
+    Because, CountsThere, FromHere, Next, Offer, Reach, Refusal, Run, RunLine, RunState, Seen,
+    Snapshot, Stand, StartEnd, Then, TroubledPart, Why, offer, offers_all, opens, order, refused,
+    ticks, where_it_stands, words,
 };
 use sentences::{Language, Piece, text};
 use serde_json::{Value, json};
@@ -815,7 +815,7 @@ fn one_computer_has_a_button_with_its_name() {
     let oak = named("2", "Oak server");
     // It can't be updated from here, so it has no button.
     let silent = Seen {
-        counts_there: None,
+        counts_there: CountsThere::NotKnown,
         ..named("3", "Willow")
     };
     let button = |seen: &[Seen<'_>]| {
@@ -921,7 +921,7 @@ fn what_can_be_ticked() {
             ..on("D", &waiting)
         },
         Seen {
-            counts_there: Some(false),
+            counts_there: CountsThere::No,
             ..on("E", &waiting)
         },
         Seen {
@@ -967,6 +967,7 @@ fn what_a_refusal_means() {
         ("not_accepted", Refusal::NotKept, Then::AskAgain),
         ("update_running", Refusal::UpdateRunning, Then::ReadAnew),
         ("not_an_approver", Refusal::DoesntCount, Then::Stop),
+        ("approver_waiting", Refusal::AllowThere, Then::SendAgain),
         ("bad_approval", Refusal::NotValid, Then::Stop),
         (
             "nothing_to_update",
@@ -989,6 +990,90 @@ fn what_a_refusal_means() {
         assert_eq!(refused(code), refusal, "{code}");
         assert_eq!(refusal.then(), then, "{code}");
     }
+}
+
+/// Birch has never heard of this device. The others don't wait for it, and it gets its turn after the yes there.
+#[test]
+fn one_that_has_to_allow_this_device_first_is_in_nobodys_way() {
+    let mut world = phone();
+    world.run = None;
+    world.at("birch").yes = None;
+    world.at("birch").refuses_me = Some("approver_waiting");
+    world.press(&["birch", "willow", "oak"]);
+    assert_eq!(
+        lines(&world),
+        [
+            "Birch: Allow this device on Birch first. The question is on its screen now.",
+            "Oak server: Starting…",
+            "Willow: Waits for Oak server",
+        ]
+    );
+    assert_eq!(world.stand().lines[0].refusal, None);
+    assert_eq!(world.go_on(), start("oak"));
+    world.after(4 * MINUTE);
+    assert_eq!(world.sends_again(), 1);
+    world.look();
+    assert_eq!(state(&world, "birch"), RunState::AllowThere);
+
+    // Somebody allows it there. By itself that changes nothing, and the same yes counts when it comes again.
+    world.at("birch").refuses_me = None;
+    world.look();
+    assert_eq!(state(&world, "birch"), RunState::AllowThere);
+    assert_eq!(world.sends_again(), 1);
+    world.look();
+    assert_eq!(lines(&world)[0], "Birch: Waits for Oak server");
+    assert_eq!(world.sends_again(), 0);
+    world.at("oak").succeeds();
+    assert_eq!(world.go_on(), start("birch"));
+}
+
+#[test]
+fn a_permission_that_comes_too_late_or_never() {
+    let mut first = phone();
+    first.run = None;
+    for id in ["birch", "willow", "oak"] {
+        first.at(id).yes = None;
+        first.at(id).refuses_me = Some("approver_waiting");
+    }
+    first.press(&["birch", "willow", "oak"]);
+    // All wait, and nothing else is left to do but to send it again.
+    assert_eq!(first.stand().next, Next::Done);
+
+    // It's too old after ten minutes, and says so.
+    let mut world = first.clone();
+    world.after(10 * MINUTE - SECOND);
+    assert_eq!(state(&world, "birch"), RunState::AllowThere);
+    world.after(SECOND);
+    assert_eq!(world.sends_again(), 0);
+    let stand = world.stand();
+    assert_eq!(stand.lines[0].state, RunState::NotStarted);
+    assert_eq!(stand.lines[0].refusal, Some(Refusal::TooLate));
+    assert!(matches!(&stand.next, Next::AskAgain { ids, .. } if ids.len() == 3));
+    world.at("birch").refuses_me = None;
+    world.press(&["birch"]);
+    assert_eq!(world.go_on(), start("birch"));
+
+    // Somebody says no there. Another press would end in the same place.
+    let mut world = first.clone();
+    world.at("birch").refuses_me = Some("not_an_approver");
+    world.sends_again();
+    world.look();
+    let stand = world.stand();
+    assert_eq!(stand.lines[0].state, RunState::NotStarted);
+    assert_eq!(stand.lines[0].refusal, Some(Refusal::DoesntCount));
+    world.after(10 * MINUTE);
+    assert!(matches!(&world.stand().next, Next::AskAgain { ids, .. } if *ids == ["oak", "willow"]));
+
+    // It goes off meanwhile, and comes back.
+    let mut world = first;
+    world.at("birch").is_connected = false;
+    world.look();
+    let stand = world.stand();
+    assert_eq!(stand.lines[0].state, RunState::OffNow);
+    assert_eq!(stand.lines[0].refusal, None);
+    world.at("birch").is_connected = true;
+    world.look();
+    assert_eq!(state(&world, "birch"), RunState::AllowThere);
 }
 
 #[test]
@@ -1568,6 +1653,42 @@ fn an_old_answer_lets_nothing_begin() {
     assert_eq!(without.stand().next, Next::Over);
     world.now_ms += 3 * HOUR;
     assert_eq!(world.stand().next, Next::Over);
+}
+
+/// The start of Birch was lost, and the person went on without it. Then somebody unpairs Willow, and Birch comes back.
+#[test]
+fn a_start_goes_out_once_more_only_if_the_later_ones_are_fine() {
+    let mut world = phone();
+    end(&mut world, "birch", Fate::IsLost);
+    world.at("birch").is_connected = false;
+    world.look();
+    world.after(5 * MINUTE);
+    world.goes_on("birch");
+    assert_eq!(world.go_on(), start("oak"));
+    world.at("oak").succeeds();
+    world.look();
+    world.at("willow").is_unpaired = true;
+    world.at("birch").is_connected = true;
+
+    // Oak server was updated and is gone. Nobody can be asked about it any more.
+    let mut gone = world.clone();
+    gone.at("oak").is_connected = false;
+    gone.look();
+    assert_eq!(gone.stand().next, Next::Wait);
+    gone.after(10 * MINUTE);
+    assert_eq!(gone.stand().next, Next::Wait);
+    gone.at("oak").is_connected = true;
+    gone.look();
+    assert_eq!(gone.stand().next, start("birch"));
+
+    // It's there, and hasn't said yet how it is now.
+    world.look();
+    world.close_and_open();
+    world.ask("birch");
+    world.all_arrive();
+    assert_eq!(world.stand().next, Next::Wait);
+    world.look();
+    assert_eq!(world.stand().next, start("birch"));
 }
 
 /// Somebody switches it off there for this phone, while the yes is still kept. The others would wait for two hours.

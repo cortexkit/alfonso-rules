@@ -2,7 +2,7 @@
 
 use std::{fs, path::Path};
 
-use all_computers::{FromHere, Reach, Seen, Snapshot};
+use all_computers::{CountsThere, FromHere, Reach, Seen, Snapshot};
 use serde_json::{Value, json};
 
 /// When the computer that's off was there last.
@@ -65,7 +65,7 @@ pub fn on<'a>(id: &'a str, snapshot: &'a Snapshot) -> Seen<'a> {
         reach: Reach::Connected,
         snapshot: Some(snapshot),
         updates_from_here: FromHere::Offered,
-        counts_there: Some(true),
+        counts_there: CountsThere::Yes,
         clock_ahead_ms: None,
         is_current: true,
     }

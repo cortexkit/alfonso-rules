@@ -162,6 +162,11 @@ nothing_changed = La mise à jour a échoué. Rien n’a changé sur cet ordinat
 not_finished = Mise à jour inachevée. Vérifiez sur l’ordinateur concerné.
 off_now = Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
 busy = Une autre mise à jour est en cours sur cet ordinateur.
+asks_first = Vous devez aussi autoriser cet appareil sur cet ordinateur.
+allow_there = { $computer ->
+    [unnamed] Autorisez d’abord cet appareil sur l’ordinateur. La question s’y affiche maintenant.
+   *[other] Autorisez d’abord cet appareil sur { $computer }. La question s’y affiche maintenant.
+}
 doesnt_start = { $computer ->
     [unnamed] L’ordinateur n’a pas encore lancé sa mise à jour.
    *[other] { $computer } n’a pas encore lancé sa mise à jour.

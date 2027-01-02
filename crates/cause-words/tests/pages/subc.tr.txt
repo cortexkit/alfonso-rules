@@ -411,5 +411,8 @@ ask_update_service (system_reason)
     who unknown: CortexKit hizmetini yeniden başlatmadan güncellemek. Dikkat: Bilinmeyen bir program istiyor
         alone: CortexKit hizmeti yeniden başlatılmadan güncellensin mi? Dikkat: Bilinmeyen bir program istiyor.
 
+note_approvers_place_adder (sentence)
+    all: Bu bilgisayarı bu kodla ekleyen herkes, buradaki istekleri de onaylayabilir veya reddedebilir.
+
 note_approvers_start_anew (sentence)
     all: Cihazlarınız, siz yeniden izin verene kadar burada onay veremez.

@@ -463,3 +463,4 @@ replaced_computer = { $computer ->
            *[other] Continuez avec l’autre ordinateur. Si vous réutilisez { $computer }, ses Fonsos et leurs discussions peuvent être supprimés définitivement.
         }
 note_approvers_start_anew = Vos appareils ne peuvent pas approuver ici avant que vous les autorisiez à nouveau.
+note_approvers_place_adder = Toute personne qui ajoute cet ordinateur avec ce code pourra aussi y approuver ou refuser des demandes.

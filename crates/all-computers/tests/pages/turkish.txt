@@ -236,6 +236,7 @@ The window that updates several computers
     [x] Oak server: 4 güncelleme
     [ ] Willow: Şu anda çevrimdışı. Çevrimiçi olduğunda güncelleyin.
     [x] Birch: 2 güncelleme
+        below it: Bu cihaza o bilgisayarda da izin vermeniz gerekiyor.
   2 bilgisayarı güncelle
   Oak server bilgisayarını güncelle
   Bilgisayarı güncelle
@@ -258,8 +259,10 @@ How far they are
   Oak server: Güncellendi, ama Model Runner ile ilgilenmeniz gerekiyor.
   Oak server: Güncelleme başarısız oldu. O bilgisayarda hiçbir şey değişmedi.
   Oak server: Güncelleme tamamlanmadı. O bilgisayarda kontrol edin.
+  Oak server: Önce Oak server bilgisayarında bu cihaza izin verin. İzin isteği şu anda o bilgisayarın ekranında.
   Oak server: Şu anda çevrimdışı. Çevrimiçi olduğunda güncelleyin.
   Oak server: O bilgisayarda başka bir güncelleme sürüyor.
+  Oak server: Oak server bilgisayarı güncellemesini henüz başlatmadı.
   Oak server: Başlatılmadı.
   (no name): Bilgisayar <at 1798737600000> sonrasında yeniden bağlanmadı.
   Oak server bilgisayarı henüz yeniden bağlanmadı. Birch yine de güncellensin mi? [Birch bilgisayarını güncelle]
@@ -295,6 +298,8 @@ How far they are
   UpdateRunning: O bilgisayarda başka bir güncelleme sürüyor.
   DoesntCount: Burada verdiğiniz onaylar Oak server bilgisayarında henüz geçerli değil.
   DoesntCount: Burada verdiğiniz onaylar o bilgisayarda henüz geçerli değil.
+  AllowThere: Önce Oak server bilgisayarında bu cihaza izin verin. İzin isteği şu anda o bilgisayarın ekranında.
+  AllowThere: Önce o bilgisayarda bu cihaza izin verin. İzin isteği şu anda o bilgisayarın ekranında.
   NotValid: Oak server onayınızı kabul edemedi, bu yüzden güncellenmedi.
   NotValid: Bilgisayar onayınızı kabul edemedi, bu yüzden güncellenmedi.
   NothingToUpdate: Güncel

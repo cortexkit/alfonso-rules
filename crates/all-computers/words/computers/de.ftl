@@ -148,6 +148,11 @@ nothing_changed = Update fehlgeschlagen. Dort hat sich nichts geändert.
 not_finished = Update nicht abgeschlossen. Sieh auf dem Computer nach.
 off_now = Offline. Aktualisiere den Computer, wenn er wieder online ist.
 busy = Dort läuft gerade ein anderes Update.
+asks_first = Du musst dieses Gerät auch auf dem Computer selbst erlauben.
+allow_there = { $computer ->
+    [unnamed] Erlaube dieses Gerät zuerst auf dem Computer. Dort wird die Anfrage gerade angezeigt.
+   *[other] Erlaube dieses Gerät zuerst auf { $computer }. Dort wird die Anfrage gerade angezeigt.
+}
 doesnt_start = { $computer ->
     [unnamed] Der Computer hat das Update noch nicht gestartet.
    *[other] { $computer } hat das Update noch nicht gestartet.

@@ -31,8 +31,8 @@ pub struct Seen<'a> {
     pub snapshot: Option<&'a Snapshot>,
     /// Whether it offers this device to update it. For the computer that the app runs on, this and the next one don't count.
     pub updates_from_here: FromHere,
-    /// Whether what the person confirms on this device counts there. `None` if this device doesn't know it.
-    pub counts_there: Option<bool>,
+    /// Whether what the person confirms on this device counts there.
+    pub counts_there: CountsThere,
     /// By how much its clock is ahead of this device's: [`Snapshot::read_at_ms`] less the time on this device when that answer came. Negative if it's
     /// behind, `None` if nobody knows. An answer that was kept says nothing about it. A computer refuses what was confirmed by a clock that differs
     /// by more than five minutes from its own.
@@ -48,6 +48,35 @@ pub struct Seen<'a> {
     /// `false` here. As [`Reach::Off`] its line would say for a moment that it's gone. One that is connected and hasn't answered for three minutes is
     /// [`Reach::Off`], counted from its last answer and not from the start of the connection.
     pub is_current: bool,
+}
+
+/// Whether what the person confirms on this device counts on a computer. It's what `callosum.approval_key_standing` says there.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum CountsThere {
+    /// This device doesn't know it.
+    NotKnown,
+    /// It counts.
+    Yes,
+    /// Somebody has to allow this device on the computer itself first (`waits`). If its CortexKit and its Connected Devices can ask for that, it takes
+    /// updates all the same: it asks when the yes arrives ([`Refusal::AllowThere`](crate::Refusal::AllowThere)).
+    AsksFirst,
+    /// It doesn't count, and nobody is asked (`not_listed`, `no_key`).
+    No,
+}
+
+impl CountsThere {
+    /// From the member `approving` of that answer. That this device's key is registered there proves nothing: somebody may still have to allow it.
+    #[must_use]
+    pub fn of(approving: &str) -> Self {
+        match approving {
+            "counts" => Self::Yes,
+            "waits" => Self::AsksFirst,
+            // With `no_key` the computer has no key of this device, so nothing that it signs can count.
+            "not_listed" | "no_key" => Self::No,
+            // `not_known`, and whatever comes later.
+            _ => Self::NotKnown,
+        }
+    }
 }
 
 /// Whether another computer offers this device to update it.

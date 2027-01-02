@@ -24,6 +24,8 @@ struct Seldom {
     shown_late: u32,
     refused_yes: u32,
     lost_yes: u32,
+    /// A yes that went out once more, because somebody had to allow this device there first.
+    sent_again: u32,
     old_answers: u32,
     unpaired: u32,
     /// The same start once more, without one of the computers.
@@ -64,6 +66,7 @@ fn computers(dice: &mut Dice) -> Vec<Computer> {
             clock_ms: if at == here { 0 } else { dice.one(&clocks) },
             leaves_plan_out: dice.next(3) == 0,
             never_starts: dice.next(8) == 0,
+            refuses_me: (dice.next(6) == 0).then_some("approver_waiting"),
             ..Computer::new(id, name, 10 * (at as u64 + 1))
         })
         .collect()
@@ -304,6 +307,8 @@ impl Life<'_> {
                 computer.is_unpaired = !computer.is_unpaired;
                 self.count.unpaired += u32::from(computer.is_unpaired);
             }
+            26 | 27 => computer.refuses_me = None,
+            28 if computer.refuses_me.is_some() => computer.refuses_me = Some("not_an_approver"),
             22 if dice.next(4) == 0 => {
                 world.clock_is_set_back(dice.one(&[2 * SECOND, 20 * MINUTE]));
                 self.count.clock_back += 1;
@@ -546,6 +551,9 @@ impl Life<'_> {
                 self.confirms_some();
             }
             for _ in 0..3 {
+                if self.world.run.is_some() && self.dice.next(2) == 0 {
+                    self.count.sent_again += self.world.sends_again();
+                }
                 self.goes_on();
                 self.answers_arrive();
             }
@@ -557,7 +565,7 @@ impl Life<'_> {
     fn ends_well(&mut self) {
         for computer in &mut self.world.computers {
             (computer.is_connected, computer.is_unpaired) = (true, false);
-            computer.never_starts = false;
+            (computer.never_starts, computer.refuses_me) = (false, None);
         }
         if self.world.run.is_none() {
             return;
@@ -583,6 +591,7 @@ impl Life<'_> {
                     let ids: Vec<&str> = ids.iter().map(String::as_str).collect();
                     self.world.press(&ids);
                 }
+                Next::Done if self.world.sends_again() > 0 => {}
                 Next::Done => panic!("nobody is away, and nobody has to come back: {stand:?}"),
                 Next::Over => {
                     let is_late = self.world.now_ms - self.newest_ms >= 3 * HOUR;

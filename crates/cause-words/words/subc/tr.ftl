@@ -477,3 +477,4 @@ replaced_computer = { $computer ->
            *[other] Diğer bilgisayarla devam edin. { $computer } bilgisayarını yeniden kullanırsanız oradaki Fonsolar ve sohbetleri kalıcı olarak silinebilir.
         }
 note_approvers_start_anew = Cihazlarınız, siz yeniden izin verene kadar burada onay veremez.
+note_approvers_place_adder = Bu bilgisayarı bu kodla ekleyen herkes, buradaki istekleri de onaylayabilir veya reddedebilir.

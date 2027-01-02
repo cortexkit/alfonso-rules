@@ -411,5 +411,8 @@ ask_update_service (system_reason)
     who unknown: update the CortexKit service without restarting it. Warning: an unknown program wants this
         alone: Update the CortexKit service without restarting it? Warning: an unknown program wants this.
 
+note_approvers_place_adder (sentence)
+    all: Whoever adds it with this code can then also approve what this computer asks for.
+
 note_approvers_start_anew (sentence)
     all: Your devices can’t approve here until you allow them again.

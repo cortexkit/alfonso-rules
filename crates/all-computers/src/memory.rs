@@ -19,7 +19,7 @@ const VERSION: u32 = 1;
 /// What an app does, in this order:
 ///
 /// 1. After the person has confirmed: [`Run::new`] or [`Run::confirmed_again`]. Store it, and only then send `updates.accept` to each computer.
-///    Report each refusal with [`Run::accept_refused`].
+///    Report each refusal with [`Run::accept_refused`]. To a computer that says [`RunState::AllowThere`], send the same one again.
 /// 2. Before every start: [`Run::starts`]. **Store it, and only then send the start. If it can't be stored, keep the old run and send nothing:**
 ///    after the app was closed, nobody would know that this computer may be at work.
 /// 3. When the start has ended, however it did: [`Run::start_ended`].

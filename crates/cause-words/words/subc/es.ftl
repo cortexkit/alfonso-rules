@@ -463,3 +463,4 @@ replaced_computer = { $computer ->
            *[other] Sigue con el otro equipo. Si vuelves a usar { $computer }, sus Fonsos y los chats de estos pueden eliminarse para siempre.
         }
 note_approvers_start_anew = Tus dispositivos no podrán aprobar nada aquí hasta que vuelvas a permitírselo.
+note_approvers_place_adder = Quien lo añada con este código también podrá aprobar o rechazar solicitudes de este equipo.

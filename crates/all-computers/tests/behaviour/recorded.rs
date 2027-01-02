@@ -199,6 +199,7 @@ fn each_recorded_refusal_has_its_own_meaning() {
         serde_json::from_slice(&recorded("update-consent-v1", "operations.json")).unwrap();
     let meant = |code: &str| match code {
         "approval_expired" => Refusal::TooLate,
+        "approver_waiting" => Refusal::AllowThere,
         "bad_approval" => Refusal::NotValid,
         "clocks_differ" => Refusal::ClocksDiffer,
         "not_accepted" => Refusal::NotKept,

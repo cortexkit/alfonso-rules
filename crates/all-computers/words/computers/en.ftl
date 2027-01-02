@@ -240,6 +240,14 @@ not_finished = Didn’t finish. Look at it there.
 off_now = Off now. Update it when it’s on.
 # Somebody started another update on that computer, or from another device.
 busy = Another update is under way there.
+# In the window before, below a computer that can be ticked: somebody has to say yes on that computer itself as well, because this device is new to it.
+asks_first = You have to allow this device on that computer, too.
+# The computer has asked on its own screen whether this device may confirm something there. Its update begins after a yes there. Nothing has to be
+# done here meanwhile.
+allow_there = { $computer ->
+    [unnamed] Allow this device on the computer first. The question is on its screen now.
+   *[other] Allow this device on { $computer } first. The question is on its screen now.
+}
 # It’s connected and was told to start its update many times, and nothing has begun. Also the beginning of a question, see “all_the_same”.
 doesnt_start = { $computer ->
     [unnamed] The computer hasn’t started its update yet.

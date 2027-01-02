@@ -3,7 +3,7 @@
 use crate::{
     offer::{Offer, offer},
     phone::ComputerName,
-    rules::{Reach, Seen, in_order},
+    rules::{CountsThere, Reach, Seen, in_order},
 };
 
 /// One computer in the window "Update all computers?". At first, all that can be ticked are ticked.
@@ -17,6 +17,9 @@ pub struct Tick {
     pub plan_digest: Option<String>,
     /// What stands beside it: how many updates it has, or why it can't be ticked. [`words::tick`](crate::words::tick) says it.
     pub offer: Offer,
+    /// It can be ticked, and somebody has to allow this device on that computer as well. [`words::asks_first`](crate::words::asks_first) says it
+    /// below.
+    pub asks_first: bool,
 }
 
 /// The ids in the order in which the computers are updated: the others by name, then the main computer, then the one that the app runs on.
@@ -46,10 +49,14 @@ pub fn ticks(seen: &[Seen<'_>]) -> Vec<Tick> {
         .filter(|seen| !is_up_to_date(seen))
         .map(|seen| {
             let offer = offer(seen);
+            let plan_digest = digest(&offer).map(str::to_owned);
             Tick {
                 id: seen.id.to_owned(),
                 name: seen.name.to_owned(),
-                plan_digest: digest(&offer).map(str::to_owned),
+                asks_first: plan_digest.is_some()
+                    && !seen.here
+                    && seen.counts_there == CountsThere::AsksFirst,
+                plan_digest,
                 offer,
             }
         })

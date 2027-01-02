@@ -236,6 +236,7 @@ The window that updates several computers
     [x] Oak server: 4 mises à jour
     [ ] Willow: Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
     [x] Birch: 2 mises à jour
+        below it: Vous devez aussi autoriser cet appareil sur cet ordinateur.
   Mettre à jour 2 ordinateurs
   Mettre à jour Oak server
   Mettre à jour l’ordinateur
@@ -258,8 +259,10 @@ How far they are
   Oak server: Mise à jour terminée, mais Model Runner demande votre attention.
   Oak server: La mise à jour a échoué. Rien n’a changé sur cet ordinateur.
   Oak server: Mise à jour inachevée. Vérifiez sur l’ordinateur concerné.
+  Oak server: Autorisez d’abord cet appareil sur Oak server. La question s’y affiche maintenant.
   Oak server: Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
   Oak server: Une autre mise à jour est en cours sur cet ordinateur.
+  Oak server: Oak server n’a pas encore lancé sa mise à jour.
   Oak server: Mise à jour non lancée.
   (no name): L’ordinateur est toujours hors ligne. Depuis : <at 1798737600000>.
   Oak server n’est pas encore revenu en ligne. Mettre à jour Birch malgré tout ? [Mettre à jour Birch]
@@ -295,6 +298,8 @@ How far they are
   UpdateRunning: Une autre mise à jour est en cours sur cet ordinateur.
   DoesntCount: Oak server ne tient pas encore compte de ce que vous confirmez ici.
   DoesntCount: L’ordinateur ne tient pas encore compte de ce que vous confirmez ici.
+  AllowThere: Autorisez d’abord cet appareil sur Oak server. La question s’y affiche maintenant.
+  AllowThere: Autorisez d’abord cet appareil sur l’ordinateur. La question s’y affiche maintenant.
   NotValid: Votre confirmation n’a pas pu être acceptée sur Oak server. La mise à jour n’a donc pas eu lieu.
   NotValid: Votre confirmation n’a pas pu être acceptée sur l’ordinateur. La mise à jour n’a donc pas eu lieu.
   NothingToUpdate: À jour

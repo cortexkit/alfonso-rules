@@ -1,7 +1,8 @@
 //! What's new, once for all computers.
 
 use all_computers::{
-    Brief, FromHere, Reach, Seen, Snapshot, Update, Which, line, updates, with_updates, words,
+    Brief, CountsThere, FromHere, Reach, Seen, Snapshot, Update, Which, line, updates,
+    with_updates, words,
 };
 use sentences::{Language, text};
 use serde_json::{Value, json};
@@ -176,7 +177,7 @@ fn the_row_names_every_computer_that_has_updates() {
     // Whether an update can be started from here doesn't matter: it's there.
     let locked = Seen {
         updates_from_here: FromHere::SwitchedOff,
-        counts_there: Some(false),
+        counts_there: CountsThere::No,
         main: true,
         ..on("z", &some)
     };

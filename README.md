@@ -154,6 +154,16 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.68.0
+
+**A computer can ask its person first whether this device may update it** (`all-computers`, CortexKit from 0.25.84 on, with Connected Devices from 0.1.26 on). The same yes counts as soon as somebody has allowed the device there, for ten minutes.
+
+- `Seen::counts_there` is a `CountsThere` now. Get it with `CountsThere::of` from the member `approving` of `callosum.approval_key_standing`, and take `NotKnown` as long as nobody has said it. That the computer knows this device's key isn't enough. With `AsksFirst` a computer can be ticked if both are new enough there, and `words::asks_first` has the sentence for below its line.
+- **`RunState::AllowThere` is new.** While a line says so, send that computer the same `updates.accept` again every ten seconds, report each answer and read it after that. It's in nobody's way, and it gets its turn once it has taken the yes. After ten minutes, or if the app doesn't have the signed bytes any more, the person is asked once more.
+- `Refusal::AllowThere` and `Then::SendAgain` are the same for a single update.
+
+**Two rare cases in which a second update could begin too early,** both only after somebody had unpaired a computer in the middle of a run. A lost start doesn't go out once more now while a computer that was started after it is gone, or hasn't said yet how it is. Nothing to do.
+
 ### Moving to 0.67.0
 
 **The Catalog says “at least” while a computer hasn't heard from the others** (`uses_behind`, from Fonsos and Projects 0.1.192 on), and never that nobody uses a package. Nothing to do.

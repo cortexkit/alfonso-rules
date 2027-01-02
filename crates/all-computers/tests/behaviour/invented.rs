@@ -3,8 +3,8 @@
 //! No computer has ever said any of this. The clocks of the computers differ, as they do in reality.
 
 use all_computers::{
-    FromHere, Next, Reach, Run, RunState, Seen, Snapshot, Stand, StartEnd, order, ticks,
-    where_it_stands,
+    CountsThere, FromHere, Next, Reach, Run, RunState, Seen, Snapshot, Stand, StartEnd, order,
+    ticks, where_it_stands,
 };
 use serde_json::{Value, json};
 
@@ -71,6 +71,8 @@ pub struct Computer {
     pub leaves_plan_out: bool,
     /// No start ever reaches its CortexKit, and everything else does.
     pub never_starts: bool,
+    /// What it says to a yes of this device as long as somebody hasn't allowed the device there.
+    pub refuses_me: Option<&'static str>,
 }
 
 impl Computer {
@@ -91,6 +93,7 @@ impl Computer {
             is_well: true,
             leaves_plan_out: false,
             never_starts: false,
+            refuses_me: None,
         }
     }
 
@@ -138,6 +141,9 @@ impl Computer {
     ) -> Result<(), &'static str> {
         if self.is_at_work() {
             return Err("update_running");
+        }
+        if let Some(code) = self.refuses_me.filter(|_| by == ME) {
+            return Err(code);
         }
         let current = self.plan.ok_or("nothing_to_update")?;
         if digest(current) != plan {
@@ -545,7 +551,7 @@ impl World {
                 reach: known.reach.unwrap_or(Reach::Off { since_ms: None }),
                 snapshot: known.snapshot.as_ref(),
                 updates_from_here: FromHere::Offered,
-                counts_there: Some(true),
+                counts_there: CountsThere::Yes,
                 clock_ahead_ms: None,
                 is_current: known.is_current(),
             })
@@ -594,10 +600,44 @@ impl World {
         for (id, plan) in plans {
             let computer = self.at(id);
             if computer.is_connected && !computer.here {
-                computer.accept(ME, now_ms, &plan, now_ms).ok();
+                let answer = computer.accept(ME, now_ms, &plan, now_ms);
+                self.takes_the_answer(id, answer);
             }
         }
         self.look();
+    }
+
+    fn takes_the_answer(&mut self, id: &str, answer: Result<(), &'static str>) {
+        if let Err(code) = answer {
+            self.change(|run| run.accept_refused(id, code));
+        }
+    }
+
+    /// The app sends the same yes again to each computer that waits for a permission, and reads it after that. Returns to how many.
+    pub fn sends_again(&mut self) -> u32 {
+        let now_ms = self.now_ms;
+        let lines = self.stand().lines.into_iter();
+        let waiting: Vec<_> = lines
+            .filter(|line| line.state == RunState::AllowThere)
+            .collect();
+        for line in &waiting {
+            let run = self.run.as_ref().unwrap();
+            let plan = run.computers().find(|(one, _)| *one == line.id).unwrap().1;
+            let plan = plan.to_owned();
+            let signed_ms = self.known_of(&line.id).confirmed_ms.unwrap();
+            let computer = self.at(&line.id);
+            // With five minutes more, because the clocks of two computers differ.
+            let is_late = now_ms + computer.clock_ms >= signed_ms + 15 * MINUTE;
+            let answer = if is_late {
+                Err("approval_expired")
+            } else {
+                computer.accept(ME, signed_ms, &plan, now_ms)
+            };
+            let id = computer.id;
+            self.takes_the_answer(id, answer);
+            self.ask(id);
+        }
+        u32::try_from(waiting.len()).unwrap()
     }
 
     pub fn stand(&self) -> Stand {

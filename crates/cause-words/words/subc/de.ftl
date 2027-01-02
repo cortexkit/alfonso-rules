@@ -461,3 +461,4 @@ replaced_computer = { $computer ->
            *[other] Mach mit dem anderen Computer weiter. Wenn du { $computer } wieder verwendest, können die Fonsos dort und ihre Chats endgültig gelöscht werden.
         }
 note_approvers_start_anew = Deine Geräte können hier nichts genehmigen, bis du es ihnen wieder erlaubst.
+note_approvers_place_adder = Wer den Computer mit diesem Code hinzufügt, kann dort auch Anfragen genehmigen oder ablehnen.

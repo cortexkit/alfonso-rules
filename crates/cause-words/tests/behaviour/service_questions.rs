@@ -219,19 +219,22 @@ fn one_tool_and_several_have_the_right_words() {
     }
 }
 
-/// The CortexKit service puts its own sentence behind a question of Connected Devices when the yes also empties the list of approving devices.
+/// The CortexKit service puts its own sentence behind a question of Connected Devices when the yes also changes who may approve on this computer.
 #[test]
-fn a_new_identity_and_what_it_does_to_the_approving_devices_fit_into_one_window() {
-    for language in Language::ALL {
+fn a_question_and_what_it_does_to_the_approving_devices_fit_into_one_window() {
+    let pairs = [
+        ("start_as_new_computer", "note_approvers_start_anew"),
+        ("show_add_computer_code", "note_approvers_place_adder"),
+    ];
+    for (language, (question, note)) in Language::ALL
+        .into_iter()
+        .flat_map(|language| pairs.map(|pair| (language, pair)))
+    {
         let reader = Reader {
             language,
             names: &(),
         };
-        let [question, note] = [
-            ("start_as_new_computer", "callosum"),
-            ("note_approvers_start_anew", "subc"),
-        ]
-        .map(|(code, module)| {
+        let [question, note] = [(question, "callosum"), (note, "subc")].map(|(code, module)| {
             let said = phrase(&Phrase::new(code), module, Some(&Where::Here), &reader).unwrap();
             assert_eq!(said.language, language, "{code}");
             text(&said)

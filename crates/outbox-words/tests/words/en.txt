@@ -239,7 +239,7 @@ Held: Vault unreachable
     The Credential Vault on this computer can’t be reached right now.
 
 Held: Shared room
-  Waiting for the shared room’s computer
+  Waiting for your main computer
 
 Held: Other
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named

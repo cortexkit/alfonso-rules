@@ -2,8 +2,8 @@
 
 use all_computers::{
     Because, CountsThere, FromHere, Next, Offer, Reach, Refusal, Run, RunLine, RunState, Seen,
-    Snapshot, Stand, StartEnd, Then, TroubledPart, Why, offer, offers_all, opens, order, refused,
-    ticks, where_it_stands, words,
+    Snapshot, Stand, StartEnd, Stop, Then, TroubledPart, Why, offer, offers_all, opens, order,
+    refused, ticks, where_it_stands, words,
 };
 use sentences::{Language, Piece, text};
 use serde_json::{Value, json};
@@ -300,6 +300,174 @@ fn what_got_worse_stops_the_next_one() {
     world.at("birch").is_well = true;
     assert_eq!(world.go_on(), start("oak"));
     assert_eq!(lines(&world)[0], "Birch: Updated");
+}
+
+#[test]
+fn a_run_can_be_stopped_after_the_one_at_work() {
+    let stop = |world: &World| world.stand().stop;
+    let names = |world: &World| match world.stand().stop {
+        Stop::No => "-".to_owned(),
+        Stop::Possible(one) => text(&words::stop_after(Language::English, &one)),
+        Stop::After { computer, others } => {
+            text(&words::stops_after(Language::English, &computer, others))
+        }
+    };
+    let mut world = phone();
+    world.go_on();
+    world.look();
+    assert_eq!(names(&world), "Stop after Birch");
+    let not_stopped = world.clone();
+    world.stops("birch");
+    assert_eq!(
+        names(&world),
+        "Birch is finished first. The others stay as they are."
+    );
+    assert_eq!(world.stand().next, Next::Wait);
+    assert_eq!(
+        lines(&world)[1..],
+        ["Oak server: Not started.", "Willow: Not started."]
+    );
+    // It counts after the app was closed as well, and nobody is asked for what the others could still do.
+    world.close_and_open();
+    world.look();
+    world.at("birch").succeeds();
+    world.look();
+    assert_eq!(world.stand().next, Next::Over);
+    assert_eq!(stop(&world), Stop::No);
+    assert_eq!(
+        lines(&world),
+        [
+            "Birch: Updated",
+            "Oak server: Not started.",
+            "Willow: Not started."
+        ]
+    );
+
+    // It went wrong. That's for the person to see, and there's nothing to go on with.
+    let mut wrong = not_stopped.clone();
+    wrong.stops("birch");
+    wrong.at("birch").succeeds_badly();
+    wrong.look();
+    assert_eq!(wrong.stand().next, Next::Over);
+
+    // Its start is refused, because something else is at work there. It isn't started again after that.
+    let mut refused = phone();
+    assert_eq!(refused.stand().next, start("birch"));
+    assert_eq!(stop(&refused), Stop::No, "its start hasn't gone out yet");
+    let now_ms = refused.now_ms;
+    refused.at("birch").begin(9, None, now_ms);
+    refused.change(|run| run.starts("birch"));
+    assert_eq!(names(&refused), "Stop after Birch");
+    refused.stops("birch");
+    refused.change(|run| run.start_ended("birch", StartEnd::Refused("update_running")));
+    refused.look();
+    assert_eq!(refused.stand().next, Next::Wait);
+    refused.at("birch").succeeds();
+    refused.look();
+    assert_eq!(refused.stand().next, Next::Over);
+
+    // The last one has nobody after it.
+    let mut last = not_stopped.clone();
+    for id in ["birch", "oak"] {
+        last.at(id).succeeds();
+        last.go_on();
+    }
+    last.look();
+    assert!(matches!(
+        state(&last, "willow"),
+        RunState::Working(_) | RunState::Starts
+    ));
+    assert_eq!(stop(&last), Stop::No);
+
+    // An id that isn't in the run changes nothing.
+    let mut other = not_stopped;
+    other.stops("elm");
+    assert_eq!(names(&other), "Stop after Birch");
+}
+
+/// The one at work doesn't come back. The others can be confirmed anew, and then the person is asked about it as always.
+#[test]
+fn a_stopped_run_that_waits_for_one_that_is_away_lets_others_join() {
+    let mut world = phone();
+    world.go_on();
+    world.look();
+    world.stops("birch");
+    world.at("birch").is_connected = false;
+    world.notice();
+    world.after(10 * 60 * SECOND);
+    world.look();
+    assert!(matches!(state(&world, "birch"), RunState::Away { .. }));
+    assert_eq!(world.stand().next, Next::Done);
+    world.press(&["oak"]);
+    assert_eq!(world.stand().next, ask("birch", "oak"));
+    assert_eq!(state(&world, "willow"), RunState::NotStarted);
+    world.goes_on("birch");
+    assert_eq!(world.go_on(), start("oak"));
+    world.at("oak").succeeds();
+    world.look();
+    assert_eq!(world.stand().next, Next::Done);
+    assert_eq!(state(&world, "willow"), RunState::NotStarted);
+}
+
+/// Somebody has to allow this device there first. The app doesn't send the yes again once the person has stopped it.
+#[test]
+fn a_stopped_run_asks_nobody_to_allow_this_device() {
+    let mut world = phone();
+    world.run = world
+        .run
+        .as_ref()
+        .map(|run| run.accept_refused("oak", "approver_waiting"));
+    world.at("oak").yes = None;
+    world.go_on();
+    world.look();
+    assert_eq!(state(&world, "oak"), RunState::AllowThere);
+    world.stops("birch");
+    assert_eq!(state(&world, "oak"), RunState::NotStarted);
+    assert_eq!(world.stand().lines[1].refusal, None);
+}
+
+/// Right after an update the computer can already say that it's over, while a part is still starting.
+#[test]
+fn a_part_that_is_still_coming_up_is_no_trouble_yet() {
+    let mut world = phone();
+    world.go_on();
+    let now_ms = world.now_ms;
+    world.at("birch").clock_ms = 4 * 60 * SECOND;
+    world.at("birch").succeeds_slowly(now_ms);
+    world.look();
+    assert_eq!(world.stand().next, Next::Wait);
+    assert_eq!(
+        lines(&world)[..2],
+        ["Birch: Checking…", "Oak server: Waits for Birch"]
+    );
+    let mut soon = world.clone();
+    soon.after(20 * SECOND);
+    soon.at("birch").is_well = true;
+    assert_eq!(soon.go_on(), start("oak"));
+    assert_eq!(lines(&soon)[0], "Birch: Updated");
+
+    // It fails surely, and nobody has to wait for that minute.
+    let mut failed = world.clone();
+    failed.at("birch").is_coming_up = false;
+    failed.look();
+    assert_eq!(failed.stand().next, ask("birch", "oak"));
+
+    // The connection is lost meanwhile, so nobody can look any more.
+    let mut gone = world.clone();
+    gone.at("birch").is_connected = false;
+    gone.look();
+    assert_eq!(gone.stand().next, ask("birch", "oak"));
+
+    world.after(59 * SECOND);
+    world.look();
+    assert_eq!(world.stand().next, Next::Wait);
+    world.after(SECOND);
+    world.look();
+    assert_eq!(world.stand().next, ask("birch", "oak"));
+    assert_eq!(
+        lines(&world)[0],
+        "Birch: Updated, but Model Runner needs attention there."
+    );
 }
 
 /// Birch is updated, its part `broca` is as in `broca`, and `worse` is what it says.

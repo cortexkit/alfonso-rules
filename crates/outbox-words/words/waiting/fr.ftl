@@ -120,7 +120,7 @@ post_reply_wait = { $reason } Votre message partira quand la réponse reprendra.
 
 post_spend_check = En attente : vos dépenses ne peuvent pas être vérifiées pour le moment.
 
-post_hub = En attente de l’ordinateur du salon partagé
+post_hub = En attente de votre ordinateur principal
 
 post_taken_waits = { $computer ->
      [here] Cet ordinateur l’a reçu et le transmettra à { $recipient } dès que possible.

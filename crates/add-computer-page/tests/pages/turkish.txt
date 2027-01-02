@@ -71,6 +71,7 @@ the same network
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Ekle
   button  Reddet
@@ -84,6 +85,7 @@ the same network, on a tablet
      -    Test VM
              yeniden açılınca
      -    Bu tablet
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Ekle
   button  Reddet
@@ -97,6 +99,7 @@ the same network, on a computer
      -    Test VM
              yeniden açılınca
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Kimlik doğrulamasıyla ekle
   button  Reddet
@@ -110,6 +113,7 @@ one that asks somebody there first
      -    Test VM
              yeniden açılınca
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Kimlik doğrulamasıyla ekle
   button  Reddet
@@ -123,6 +127,7 @@ done, and one asks somebody there first
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   button  Bitti
 
@@ -136,6 +141,7 @@ another network
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
@@ -151,6 +157,7 @@ another network, on a tablet
      -    Test VM
              yeniden açılınca
      -    Bu tablet
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
@@ -166,6 +173,7 @@ another network, on a computer
      -    Test VM
              yeniden açılınca
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
@@ -181,6 +189,7 @@ another network, no place
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
@@ -196,6 +205,7 @@ another network, only the country
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
@@ -211,6 +221,7 @@ another network, after the first press
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   check   Eklemek için yeniden bas
@@ -220,6 +231,7 @@ the first computer of a phone, the same network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu telefonla aynı ağda.
   below   Bu telefonun ilk bilgisayarı. Bu telefon onu hemen kullanabilir ve sorularını cevaplayabilir.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   check   Ekle
   button  Reddet
 
@@ -228,6 +240,7 @@ the first computer of a phone, another network
   strong  Bilgisayar bu telefonla aynı ağda değil.
   text    Yalnızca onu kendiniz kuruyorsanız ekleyin. Bu kodu size biri gönderdiyse eklemeyin.
   below   Bu telefonun ilk bilgisayarı. Bu telefon onu on dakika sonra kullanabilir ve sorularını cevaplayabilir. O zamana kadar onu kaldırabilirsiniz.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   button  Yine de ekle
   button  Reddet
 
@@ -235,6 +248,7 @@ the first computer of a tablet, the same network
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu tabletle aynı ağda.
   below   Bu tabletin ilk bilgisayarı. Bu tablet onu hemen kullanabilir ve sorularını cevaplayabilir.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   check   Ekle
   button  Reddet
 
@@ -243,6 +257,7 @@ the first computer of a tablet, another network
   strong  Bilgisayar bu tabletle aynı ağda değil.
   text    Yalnızca onu kendiniz kuruyorsanız ekleyin. Bu kodu size biri gönderdiyse eklemeyin.
   below   Bu tabletin ilk bilgisayarı. Bu tablet onu on dakika sonra kullanabilir ve sorularını cevaplayabilir. O zamana kadar onu kaldırabilirsiniz.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   button  Yine de ekle
   button  Reddet
 
@@ -251,6 +266,7 @@ the first computer of a computer, the same network
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu bilgisayarla aynı ağda.
   heading Birlikte çalışacağı cihazlar
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Kimlik doğrulamasıyla ekle
   button  Reddet
@@ -261,6 +277,7 @@ the first computer of a computer, another network
   text    Yalnızca onu kendiniz kuruyorsanız ekleyin. Bu kodu size biri gönderdiyse eklemeyin.
   heading Birlikte çalışacağı cihazlar
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   button  Yine de ekle
@@ -273,6 +290,7 @@ a very long name
      -    The big old computer from the office on the second floor by the window · a
              şu anda açık
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınızdan birinin adı da aynı.
   check   Ekle
@@ -384,6 +402,7 @@ a very long name, 50 computers
      -    The big old computer from the office on the second floor by the window · 00000049
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   below   Diğer bilgisayarlarınızdan birinin adı da aynı.
@@ -397,6 +416,7 @@ one computer
      -    mac-studio
              şu anda açık
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Ekle
   button  Reddet
@@ -412,6 +432,7 @@ one that can’t take the yes
      -    den
              şu anda açık
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Şu bilgisayarla bağlantı yok: server. Bağlantıyı daha sonra orada kurabilirsiniz.
   check   Ekle
@@ -426,6 +447,7 @@ two that can’t take the yes
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Şu bilgisayarlarla bağlantı yok: server ve den. Bağlantıyı daha sonra her birinde kurabilirsiniz.
   check   Ekle
@@ -435,6 +457,7 @@ none can take the yes
   title   “Test Mac” bilgisayarlarınıza eklensin mi?
   text    Yalnızca bilgisayar sizinse ve onu şu anda kuruyorsanız. Yeni bilgisayar bu telefonla aynı ağda.
   below   Bu telefon onu hemen kullanabilir ve sorularını cevaplayabilir.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Şu bilgisayarlarla bağlantı yok: mac-studio, Test VM, server ve den. Bağlantıyı daha sonra her birinde kurabilirsiniz.
   check   Ekle
   button  Reddet
@@ -444,6 +467,7 @@ none can take the yes, another network
   strong  Bilgisayar bu telefonla aynı ağda değil.
   text    Yalnızca onu kendiniz kuruyorsanız ekleyin. Bu kodu size biri gönderdiyse eklemeyin.
   below   Bu telefon onu on dakika sonra kullanabilir ve sorularını cevaplayabilir. O zamana kadar onu kaldırabilirsiniz.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Şu bilgisayarlarla bağlantı yok: mac-studio, Test VM, server ve den. Bağlantıyı daha sonra her birinde kurabilirsiniz.
   button  Yine de ekle
   button  Reddet
@@ -453,6 +477,7 @@ none can take the yes, it only gets connected
   strong  Bilgisayar bu telefonla aynı ağda değil.
   text    Yalnızca onu kendiniz kuruyorsanız bağlayın. Bu kodu size biri gönderdiyse bağlamayın.
   below   Bu telefon onu on dakika sonra kullanabilir ve sorularını cevaplayabilir.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Şu bilgisayarlarla bağlantı yok: mac-studio, Test VM, server ve den. Bağlantıyı daha sonra her birinde kurabilirsiniz.
   button  Yine de bağla
   button  Şimdi değil
@@ -464,6 +489,7 @@ an earlier entry
      -    mac-studio
              şu anda açık
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Önceki “Test VM” kaydının yerini alır.
   check   Ekle
@@ -478,6 +504,7 @@ only connect
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   check   Bağla
   button  Şimdi değil
@@ -492,6 +519,7 @@ only connect, another network
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder.
   button  Yine de bağla
@@ -507,6 +535,7 @@ only connect, another network, after the first press
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder.
   check   Bağlamak için yeniden bas
@@ -522,6 +551,7 @@ only connect, only the country
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder.
   button  Yine de bağla
@@ -532,6 +562,7 @@ only connect, the first computer, another network
   strong  Bilgisayar bu telefonla aynı ağda değil.
   text    Yalnızca onu kendiniz kuruyorsanız bağlayın. Bu kodu size biri gönderdiyse bağlamayın.
   below   Bu telefonun ilk bilgisayarı. Bu telefon onu on dakika sonra kullanabilir ve sorularını cevaplayabilir.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   button  Yine de bağla
   button  Şimdi değil
 
@@ -544,6 +575,7 @@ the check is open
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   gray    Ekle
   button  Reddet
@@ -557,6 +589,7 @@ the check couldn’t reach the service
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu telefon CortexKit’e ulaşamıyor.
   check   Ekle
@@ -571,6 +604,7 @@ the device has no lock
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu telefonda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir parola belirleyin.
   check   Ekle
@@ -585,6 +619,7 @@ the device has no lock
      -    Test VM
              yeniden açılınca
      -    Bu tablet
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu tablette ekran kilidi yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir ekran kilidi ayarlayın.
   check   Ekle
@@ -599,6 +634,7 @@ the device has no lock
      -    Test VM
              yeniden açılınca
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   note    Bu bilgisayarda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce bir parola belirleyin.
   check   Kimlik doğrulamasıyla ekle
@@ -613,6 +649,7 @@ adding
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   gray    Ekle
   button  Kapat
@@ -627,6 +664,7 @@ adding, another network
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   gray    Yine de ekle
@@ -641,6 +679,7 @@ almost done
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınız onu on dakika sonra kabul eder. O zamana kadar onu kaldırabilirsiniz.
   gray    Yine de ekle
@@ -655,6 +694,7 @@ connecting
      -    Test VM
              yeniden açılınca
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   gray    Bağla
   button  Kapat
@@ -668,6 +708,7 @@ can connect
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   button  Bitti
   button  “Test Mac” sayfasını aç
@@ -681,6 +722,7 @@ done
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   button  Bitti
   button  “Test Mac” sayfasını aç
@@ -694,6 +736,7 @@ done, on a computer
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   button  Bitti
 
@@ -715,6 +758,7 @@ done, after “Continue”
      -    den 4
              şu anda açık
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   button  Bitti
   button  “Test Mac” sayfasını aç
@@ -737,6 +781,7 @@ done, and four didn’t take it
      -    den 4
              şu anda açık
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   mac-studio “Test Mac” bilgisayarını kabul etmedi: Biri onu orada kaldırmış.
   below   Test VM “Test Mac” bilgisayarını kabul etmedi: İki bilgisayar zaten birbiriyle eşleştirilmiş.
@@ -749,12 +794,14 @@ done, the first computer, another network
   title   “Test Mac” eklendi
   text    Şimdi “Test Mac” bilgisayarında “Devam et” düğmesine basın.
   below   Bu telefon onu saat 18:42 itibarıyla kullanabilir. O zamana kadar onu kaldırabilirsiniz.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   button  Bitti
   button  Kaldır
 
 removing, the first computer
   title   “Test Mac” kaldırılıyor…
   below   Bu telefon onu saat 18:42 itibarıyla kullanabilir.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   button  Kapat
   gray    Kaldır
 
@@ -767,6 +814,7 @@ done, another network
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42. O zamana kadar onu kaldırabilirsiniz.
   button  Bitti
@@ -780,6 +828,7 @@ removing
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
   button  Kapat
@@ -799,6 +848,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
   note    Bu telefonda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir parola belirleyin.
@@ -814,6 +864,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu tablet
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu tablet onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
   note    Bu tablette ekran kilidi yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce Ayarlar’dan bir ekran kilidi ayarlayın.
@@ -829,6 +880,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu bilgisayar
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu bilgisayar onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
   note    Bu bilgisayarda parola yok, bu yüzden siz olduğunuz doğrulanamıyor. Önce bir parola belirleyin.
@@ -844,6 +896,7 @@ removing was stopped after a lost answer
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Diğer bilgisayarlarınızla çalışmaya başlayacağı saat: 18:42.
   button  Kapat
@@ -858,6 +911,7 @@ the ten minutes are over, and nobody answers
      -    Test VM
              yeniden açılınca bağlanır
      -    Bu telefon
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   below   Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. Bu telefon onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
   below   Neredeyse bitti. Bu telefonun hâlâ CortexKit’e ulaşması gerekiyor.
   button  Bitti
@@ -867,6 +921,7 @@ the ten minutes of the first computer are over, and nobody answers
   title   “Test Mac” eklendi
   text    Şimdi “Test Mac” bilgisayarında “Devam et” düğmesine basın.
   below   Neredeyse bitti. Bu telefonun hâlâ CortexKit’e ulaşması gerekiyor.
+  below   Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
   button  Bitti
   button  Kaldır
 

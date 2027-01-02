@@ -831,9 +831,9 @@ list_not_usable
         help: Versuch es später noch einmal.
 
 lists_parted
-    all: studio und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
+    all: studio ist nicht mehr mit deinen anderen Computern synchron: Jeder hat deine Fonsos und Projekte separat geändert. Es ist nichts verloren.
         help: Aktualisiere „Fonsos und Projekte“ und versuch es dann noch einmal.
-    computer without a name: Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
+    computer without a name: Deine Computer sind nicht mehr synchron: Jeder hat deine Fonsos und Projekte separat geändert. Es ist nichts verloren.
         help: Aktualisiere „Fonsos und Projekte“ und versuch es dann noch einmal.
 
 look_at_permissions
@@ -1952,12 +1952,12 @@ space_unknown
         short: Platzbedarf unbekannt. Nichts geändert.
 
 split_blocked
-    all: Die geteilten Listen der Fonsos und Projekte wurden nicht zusammengeführt.
+    all: Deine Computer wurden nicht wieder synchronisiert.
         help: Versuch es noch einmal. Wenn es weiterhin nicht klappt, sende einen Diagnosebericht.
 
 split_report_changed
-    all: Die geteilten Listen der Fonsos und Projekte haben sich noch einmal geändert, während du sie angesehen hast.
-        help: Sieh dir die neuen Listen an, bevor du sie zusammenführst.
+    all: Deine Fonsos oder Projekte haben sich noch einmal geändert, während du dir die Unterschiede angesehen hast.
+        help: Sieh dir die neuen Unterschiede an, bevor du wieder synchronisierst.
 
 stack_container_unproven
     all: Claude Code wurde nicht gestoppt, weil nicht sicher ist, ob es zu dieser Installation gehört.

@@ -905,21 +905,21 @@ back_in_account (value)
     target without a name: c2, seit dem 15/01/2027 wieder in deinem Konto
 
 choose_computer_hub (sentence)
-    choice set: „studio“ zur Zentrale für alle deine Computer machen?
-    choice clear: Keine Zentrale mehr für deine Computer verwenden?
-    choice rejoin: „studio“ als Zentrale nutzen? Nur dieser Computer wechselt.
-    choice rejoin, on Laptop: Soll Laptop den Computer „studio“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-    choice rejoin, on one without a name: Soll der anfragende Computer „studio“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-    choice rejoin_unnamed: Soll dieser Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-    choice rejoin_unnamed, on Laptop: Soll Laptop den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-    choice rejoin_unnamed, on one without a name: Soll der anfragende Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-    choice leave: Soll dieser Computer statt „studio“ wieder die eigene Zentrale nutzen? Nur er wechselt.
-    choice leave, on Laptop: Soll Laptop nicht mehr „studio“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
-    choice leave, on one without a name: Soll der anfragende Computer nicht mehr „studio“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
-    choice leave_unnamed: Den anderen Computer nicht mehr als Zentrale nutzen und stattdessen wieder die eigene Zentrale dieses Computers verwenden? Für deine anderen Computer ändert sich nichts.
-    choice leave_unnamed, on Laptop: Soll Laptop nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
-    choice leave_unnamed, on one without a name: Soll der anfragende Computer nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
-    choice set, but no target: Einen Computer zur Zentrale für alle deine Computer machen?
+    choice set: „studio“ zum Hauptcomputer für alle deine Computer machen?
+    choice clear: Ohne Hauptcomputer weitermachen? Deine Computer bleiben dann nicht synchron.
+    choice rejoin: Diesen Computer ab jetzt mit „studio“ synchron halten? Nur dieser Computer ändert sich.
+    choice rejoin, on Laptop: Laptop ab jetzt mit „studio“ synchron halten? Deine anderen Computer ändern sich nicht.
+    choice rejoin, on one without a name: Den Computer, der um Zustimmung bittet, ab jetzt mit „studio“ synchron halten? Deine anderen Computer ändern sich nicht.
+    choice rejoin_unnamed: Diesen Computer ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
+    choice rejoin_unnamed, on Laptop: Laptop ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
+    choice rejoin_unnamed, on one without a name: Den Computer, der um Zustimmung bittet, ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
+    choice leave: Aufs Synchronisieren dieses Computers mit „studio“ verzichten? Nur hier ändert sich etwas: Der alte Stand gilt wieder.
+    choice leave, on Laptop: Darauf verzichten, den Computer Laptop mit „studio“ zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+    choice leave, on one without a name: Darauf verzichten, den Computer, der um Zustimmung bittet, mit „studio“ zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+    choice leave_unnamed: Darauf verzichten, diesen Computer mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+    choice leave_unnamed, on Laptop: Darauf verzichten, den Computer Laptop mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+    choice leave_unnamed, on one without a name: Darauf verzichten, den Computer, der um Zustimmung bittet, mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+    choice set, but no target: Einen Computer zum Hauptcomputer für alle deine Computer machen?
 
 confirm_pairing_with_other_computer (sentence)
     class phone, platform ios: „Pixel 9“ (iOS, Schlüssel 4f7k) mit „studio“ koppeln? Bestätige nur, wenn auf „Pixel 9“ der Code 482913 steht. Das Gerät bekommt auf „studio“ den Standardzugriff für Telefone. Um Anmeldungen und Schlüssel zu verwenden, braucht es dort eine Bestätigung.

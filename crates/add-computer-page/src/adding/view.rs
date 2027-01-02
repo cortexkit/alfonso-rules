@@ -376,7 +376,8 @@ impl Adding {
         let is_first = ask.apart.is_empty() && ask.replaces.is_none();
         let mut texts = Vec::new();
         if has_list {
-            texts.push(Text::Gives);
+            // Right below the list, because it says more about that.
+            texts.extend([Text::LaterOnes, Text::Gives]);
         }
         texts.extend(match later {
             Later::Now if has_list => None,
@@ -392,6 +393,9 @@ impl Adding {
                 others: has_list,
             }),
         });
+        if !has_list {
+            texts.push(Text::LaterOnes);
+        }
         texts.extend(
             ask.replaces
                 .as_ref()

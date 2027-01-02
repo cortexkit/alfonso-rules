@@ -135,6 +135,17 @@ update_one = { $computer ->
 updating_computers = Mise à jour de vos ordinateurs
 may_close_window = Vous pouvez fermer cette fenêtre. Les mises à jour continuent.
 may_close_app = Vous pouvez fermer Alfonso. Rouvrez l’app pour mettre à jour l’ordinateur suivant.
+stop_after = { $computer ->
+    [unnamed] Arrêter après cet ordinateur
+   *[other] Arrêter après { $computer }
+}
+stops_after = { $computer ->
+    [unnamed] La mise à jour de cet ordinateur se termine d’abord.
+   *[other] La mise à jour sur { $computer } se termine d’abord.
+} { $count ->
+    [one] L’autre ordinateur reste tel quel.
+   *[other] Les autres restent tels quels.
+}
 
 waits_for = { $computer ->
     [unnamed] Attend un autre ordinateur

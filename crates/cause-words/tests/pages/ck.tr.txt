@@ -831,9 +831,9 @@ list_not_usable
         help: Daha sonra yeniden deneyin.
 
 lists_parted
-    all: studio ile diğer bilgisayarlarınız paylaştıkları Fonso ve proje listelerini ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
+    all: studio diğer bilgisayarlarınızla artık eşitlenmiş değil: Her biri Fonsolarınızı ve projelerinizi ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
         help: “Fonsolar ve Projeler” bölümünü güncelleyin, ardından yeniden deneyin.
-    computer without a name: Bilgisayarlarınız paylaştıkları Fonso ve proje listelerini ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
+    computer without a name: Bilgisayarlarınız artık eşitlenmiş değil: Her biri Fonsolarınızı ve projelerinizi ayrı ayrı değiştirdi. Hiçbir şey kaybolmadı.
         help: “Fonsolar ve Projeler” bölümünü güncelleyin, ardından yeniden deneyin.
 
 look_at_permissions
@@ -1952,12 +1952,12 @@ space_unknown
         short: Gereken alan bilinmiyor. Hiçbir şey değişmedi.
 
 split_blocked
-    all: Paylaşılan Fonso ve proje listeleri birleştirilmedi.
+    all: Bilgisayarlarınız yeniden eşitlenmedi.
         help: Yeniden deneyin. Sorun sürerse tanılama raporu gönderin.
 
 split_report_changed
-    all: Paylaşılan Fonso ve proje listeleri siz incelerken yeniden değişti.
-        help: Listeleri birleştirmeden önce yeni hâllerine bakın.
+    all: Siz farklara bakarken Fonsolarınız veya projeleriniz yeniden değişti.
+        help: Yeniden eşitlemeden önce yeni farklara bakın.
 
 stack_container_unproven
     all: Claude Code, bu kuruluma ait olup olmadığı kesin olmadığı için durdurulmadı.

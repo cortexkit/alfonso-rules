@@ -239,7 +239,7 @@ Held: Vault unreachable
     Der „Zugangsdaten-Tresor“ auf diesem Computer ist gerade nicht erreichbar.
 
 Held: Shared room
-  Wartet auf den Computer des geteilten Raums
+  Wartet auf deinen Hauptcomputer
 
 Held: Other
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named

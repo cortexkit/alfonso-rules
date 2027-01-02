@@ -243,6 +243,12 @@ The window that updates several computers
   Bilgisayarlarınız güncelleniyor
   Bu pencereyi kapatabilirsiniz. Güncellemeler devam eder.
   Alfonso uygulamasını kapatabilirsiniz. Sıradaki bilgisayarı güncellemek için uygulamayı yeniden açın.
+  Oak server bilgisayarından sonra dur
+  Önce Oak server bilgisayarının güncellemesi tamamlanır. Diğeri olduğu gibi kalır.
+  Önce Oak server bilgisayarının güncellemesi tamamlanır. Diğerleri olduğu gibi kalır.
+  Bu bilgisayardan sonra dur
+  Önce bu bilgisayarın güncellemesi tamamlanır. Diğeri olduğu gibi kalır.
+  Önce bu bilgisayarın güncellemesi tamamlanır. Diğerleri olduğu gibi kalır.
 
 How far they are
   Oak server: Oak server bilgisayarını bekliyor

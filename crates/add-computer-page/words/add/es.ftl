@@ -35,6 +35,7 @@ asks_there = antes pregunta a alguien allí
 didnt_take = no lo aceptó
 needs_update = antes necesita una actualización
 
+later_ones = El equipo nuevo también se conecta con los equipos que añadas más adelante.
 gives = A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. { WORDS($device, -add-this-device-first) } puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
 first = Es el primer equipo de { WORDS($device, -add-this-device) }. { WORDS($device, -add-this-device-first) } puede usarlo enseguida y responder a sus preguntas.
 first_later = Es el primer equipo de { WORDS($device, -add-this-device) }. { WORDS($device, -add-this-device-first) } puede usarlo después de diez minutos y responder a sus preguntas. Hasta entonces todavía puedes quitarlo.

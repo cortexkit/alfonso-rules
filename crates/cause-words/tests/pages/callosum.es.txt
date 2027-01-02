@@ -926,21 +926,21 @@ back_in_account (value)
     target without a name: c2, de vuelta en tu cuenta desde el 15/01/2027
 
 choose_computer_hub (sentence)
-    choice set: ¿Convertir «studio» en el centro de todos tus equipos?
-    choice clear: ¿Dejar de usar un centro para tus equipos?
-    choice rejoin: ¿Usar «studio» como centro de este equipo? Los demás no cambian.
-    choice rejoin, on Laptop: ¿Usar «studio» como centro de Laptop? Tus otros equipos no cambiarán.
-    choice rejoin, on one without a name: ¿Usar «studio» como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
-    choice rejoin_unnamed: ¿Usar el otro equipo como centro de este equipo? Tus otros equipos no cambiarán.
-    choice rejoin_unnamed, on Laptop: ¿Usar el otro equipo como centro de Laptop? Tus otros equipos no cambiarán.
-    choice rejoin_unnamed, on one without a name: ¿Usar el otro equipo como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
-    choice leave: ¿Volver al centro propio de este equipo en vez de «studio»? Los demás no cambian.
-    choice leave, on Laptop: ¿Volver a usar el centro propio de Laptop en vez de «studio»? Tus otros equipos no cambiarán.
-    choice leave, on one without a name: ¿Dejar de usar «studio» como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
-    choice leave_unnamed: ¿Dejar de usar el otro equipo como centro y volver a usar el centro propio de este equipo? Tus otros equipos no cambiarán.
-    choice leave_unnamed, on Laptop: ¿Volver a usar el centro propio de Laptop en vez del otro equipo? Tus otros equipos no cambiarán.
-    choice leave_unnamed, on one without a name: ¿Dejar de usar el otro equipo como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
-    choice set, but no target: ¿Convertir un equipo en el centro de todos tus equipos?
+    choice set: ¿Convertir «studio» en el equipo principal de todos tus equipos?
+    choice clear: ¿Seguir sin equipo principal? Tus equipos no se mantendrán sincronizados.
+    choice rejoin: ¿Mantener este equipo sincronizado con «studio» a partir de ahora? Los demás no cambian.
+    choice rejoin, on Laptop: ¿Mantener el equipo Laptop sincronizado con «studio» a partir de ahora? Tus otros equipos no cambian.
+    choice rejoin, on one without a name: ¿Mantener el equipo que pide la aprobación sincronizado con «studio» a partir de ahora? Tus otros equipos no cambian.
+    choice rejoin_unnamed: ¿Mantener este equipo sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
+    choice rejoin_unnamed, on Laptop: ¿Mantener el equipo Laptop sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
+    choice rejoin_unnamed, on one without a name: ¿Mantener el equipo que pide la aprobación sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
+    choice leave: ¿Renunciar a sincronizar este equipo con «studio»? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+    choice leave, on Laptop: ¿Renunciar a sincronizar Laptop con «studio»? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+    choice leave, on one without a name: ¿Renunciar a sincronizar el equipo que pide la aprobación con «studio»? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+    choice leave_unnamed: ¿Renunciar a sincronizar este equipo con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+    choice leave_unnamed, on Laptop: ¿Renunciar a sincronizar Laptop con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+    choice leave_unnamed, on one without a name: ¿Renunciar a sincronizar el equipo que pide la aprobación con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+    choice set, but no target: ¿Convertir un equipo en el principal de todos tus equipos?
 
 confirm_pairing_with_other_computer (sentence)
     class phone, platform ios: ¿Vincular «Pixel 9» (iOS, clave 4f7k) con «studio»? Confirma solo si en «Pixel 9» aparece el código 482913. El dispositivo tendrá en «studio» el acceso estándar de los teléfonos. Para usar las sesiones y las claves de API, necesitará una confirmación allí.

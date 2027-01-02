@@ -71,6 +71,7 @@ the same network
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Ajouter
   button  Ne pas ajouter
@@ -84,6 +85,7 @@ the same network, on a tablet
      -    Test VM
              quand il sera rallumé
      -    Cette tablette
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cette tablette peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Ajouter
   button  Ne pas ajouter
@@ -97,6 +99,7 @@ the same network, on a computer
      -    Test VM
              quand il sera rallumé
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Ajouter, puis confirmer que c’est vous
   button  Ne pas ajouter
@@ -110,6 +113,7 @@ one that asks somebody there first
      -    Test VM
              quand il sera rallumé
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Ajouter, puis confirmer que c’est vous
   button  Ne pas ajouter
@@ -123,6 +127,7 @@ done, and one asks somebody there first
      -    Test VM
              se connecte quand il sera rallumé
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   button  Terminé
 
@@ -136,6 +141,7 @@ another network
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   button  Ajouter quand même
@@ -151,6 +157,7 @@ another network, on a tablet
      -    Test VM
              quand il sera rallumé
      -    Cette tablette
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cette tablette peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   button  Ajouter quand même
@@ -166,6 +173,7 @@ another network, on a computer
      -    Test VM
              quand il sera rallumé
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   button  Ajouter quand même
@@ -181,6 +189,7 @@ another network, no place
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   button  Ajouter quand même
@@ -196,6 +205,7 @@ another network, only the country
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   button  Ajouter quand même
@@ -211,6 +221,7 @@ another network, after the first press
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   check   Appuyer encore pour l’ajouter
@@ -220,6 +231,7 @@ the first computer of a phone, the same network
   title   Ajouter « Test Mac » à vos ordinateurs ?
   text    Seulement s’il est à vous et que vous êtes en train de l’installer. Il est sur le réseau de ce téléphone.
   below   C’est le premier ordinateur de ce téléphone. Ce téléphone peut l’utiliser tout de suite et répondre à ses questions.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   check   Ajouter
   button  Ne pas ajouter
 
@@ -228,6 +240,7 @@ the first computer of a phone, another network
   strong  Il n’est pas sur le réseau de ce téléphone.
   text    Ne l’ajoutez que si vous l’installez vous-même. Si quelqu’un vous a envoyé ce code, ne le faites pas.
   below   C’est le premier ordinateur de ce téléphone. Ce téléphone peut l’utiliser au bout de dix minutes et répondre à ses questions. D’ici là, vous pouvez encore le retirer.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   button  Ajouter quand même
   button  Ne pas ajouter
 
@@ -235,6 +248,7 @@ the first computer of a tablet, the same network
   title   Ajouter « Test Mac » à vos ordinateurs ?
   text    Seulement s’il est à vous et que vous êtes en train de l’installer. Il est sur le réseau de cette tablette.
   below   C’est le premier ordinateur de cette tablette. Cette tablette peut l’utiliser tout de suite et répondre à ses questions.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   check   Ajouter
   button  Ne pas ajouter
 
@@ -243,6 +257,7 @@ the first computer of a tablet, another network
   strong  Il n’est pas sur le réseau de cette tablette.
   text    Ne l’ajoutez que si vous l’installez vous-même. Si quelqu’un vous a envoyé ce code, ne le faites pas.
   below   C’est le premier ordinateur de cette tablette. Cette tablette peut l’utiliser au bout de dix minutes et répondre à ses questions. D’ici là, vous pouvez encore le retirer.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   button  Ajouter quand même
   button  Ne pas ajouter
 
@@ -251,6 +266,7 @@ the first computer of a computer, the same network
   text    Seulement s’il est à vous et que vous êtes en train de l’installer. Il est sur le réseau de cet ordinateur.
   heading Il fonctionne avec
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Ajouter, puis confirmer que c’est vous
   button  Ne pas ajouter
@@ -261,6 +277,7 @@ the first computer of a computer, another network
   text    Ne l’ajoutez que si vous l’installez vous-même. Si quelqu’un vous a envoyé ce code, ne le faites pas.
   heading Il fonctionne avec
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   button  Ajouter quand même
@@ -273,6 +290,7 @@ a very long name
      -    The big old computer from the office on the second floor by the window · a
              allumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Un autre de vos ordinateurs porte le même nom.
   check   Ajouter
@@ -384,6 +402,7 @@ a very long name, 50 computers
      -    The big old computer from the office on the second floor by the window · 00000049
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   below   Un autre de vos ordinateurs porte le même nom.
@@ -397,6 +416,7 @@ one computer
      -    mac-studio
              allumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Ajouter
   button  Ne pas ajouter
@@ -412,6 +432,7 @@ one that can’t take the yes
      -    den
              allumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Pas de connexion avec server. Vous pourrez établir la connexion plus tard sur cet ordinateur.
   check   Ajouter
@@ -426,6 +447,7 @@ two that can’t take the yes
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Pas de connexion avec server et den. Vous pourrez établir la connexion plus tard sur chacun d’eux.
   check   Ajouter
@@ -435,6 +457,7 @@ none can take the yes
   title   Ajouter « Test Mac » à vos ordinateurs ?
   text    Seulement s’il est à vous et que vous êtes en train de l’installer. Il est sur le réseau de ce téléphone.
   below   Ce téléphone peut l’utiliser tout de suite et répondre à ses questions.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Pas de connexion avec mac-studio, Test VM, server et den. Vous pourrez établir la connexion plus tard sur chacun d’eux.
   check   Ajouter
   button  Ne pas ajouter
@@ -444,6 +467,7 @@ none can take the yes, another network
   strong  Il n’est pas sur le réseau de ce téléphone.
   text    Ne l’ajoutez que si vous l’installez vous-même. Si quelqu’un vous a envoyé ce code, ne le faites pas.
   below   Ce téléphone peut l’utiliser au bout de dix minutes et répondre à ses questions. D’ici là, vous pouvez encore le retirer.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Pas de connexion avec mac-studio, Test VM, server et den. Vous pourrez établir la connexion plus tard sur chacun d’eux.
   button  Ajouter quand même
   button  Ne pas ajouter
@@ -453,6 +477,7 @@ none can take the yes, it only gets connected
   strong  Il n’est pas sur le réseau de ce téléphone.
   text    Ne le connectez que si vous l’installez vous-même. Si quelqu’un vous a envoyé ce code, ne le faites pas.
   below   Ce téléphone peut l’utiliser au bout de dix minutes et répondre à ses questions.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Pas de connexion avec mac-studio, Test VM, server et den. Vous pourrez établir la connexion plus tard sur chacun d’eux.
   button  Connecter quand même
   button  Pas maintenant
@@ -464,6 +489,7 @@ an earlier entry
      -    mac-studio
              allumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Il remplace l’ancienne entrée « Test VM ».
   check   Ajouter
@@ -478,6 +504,7 @@ only connect
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   check   Connecter
   button  Pas maintenant
@@ -492,6 +519,7 @@ only connect, another network
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes.
   button  Connecter quand même
@@ -507,6 +535,7 @@ only connect, another network, after the first press
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes.
   check   Appuyer encore pour le connecter
@@ -522,6 +551,7 @@ only connect, only the country
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes.
   button  Connecter quand même
@@ -532,6 +562,7 @@ only connect, the first computer, another network
   strong  Il n’est pas sur le réseau de ce téléphone.
   text    Ne le connectez que si vous l’installez vous-même. Si quelqu’un vous a envoyé ce code, ne le faites pas.
   below   C’est le premier ordinateur de ce téléphone. Ce téléphone peut l’utiliser au bout de dix minutes et répondre à ses questions.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   button  Connecter quand même
   button  Pas maintenant
 
@@ -544,6 +575,7 @@ the check is open
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   gray    Ajouter
   button  Ne pas ajouter
@@ -557,6 +589,7 @@ the check couldn’t reach the service
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   note    Ce téléphone ne peut pas joindre CortexKit.
   check   Ajouter
@@ -571,6 +604,7 @@ the device has no lock
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   note    Ce téléphone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans Réglages.
   check   Ajouter
@@ -585,6 +619,7 @@ the device has no lock
      -    Test VM
              quand il sera rallumé
      -    Cette tablette
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cette tablette peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   note    Cette tablette n’a pas de verrouillage de l’écran et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans les paramètres.
   check   Ajouter
@@ -599,6 +634,7 @@ the device has no lock
      -    Test VM
              quand il sera rallumé
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   note    Cet ordinateur n’a pas de mot de passe et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un.
   check   Ajouter, puis confirmer que c’est vous
@@ -613,6 +649,7 @@ adding
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   gray    Ajouter
   button  Fermer
@@ -627,6 +664,7 @@ adding, another network
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   gray    Ajouter quand même
@@ -641,6 +679,7 @@ almost done
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Vos autres ordinateurs l’acceptent au bout de dix minutes. D’ici là, vous pouvez encore le retirer.
   gray    Ajouter quand même
@@ -655,6 +694,7 @@ connecting
      -    Test VM
              quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   gray    Connecter
   button  Fermer
@@ -668,6 +708,7 @@ can connect
      -    Test VM
              se connecte quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   button  Terminé
   button  Ouvrir « Test Mac »
@@ -681,6 +722,7 @@ done
      -    Test VM
              se connecte quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   button  Terminé
   button  Ouvrir « Test Mac »
@@ -694,6 +736,7 @@ done, on a computer
      -    Test VM
              se connecte quand il sera rallumé
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   button  Terminé
 
@@ -715,6 +758,7 @@ done, after “Continue”
      -    den 4
              allumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   button  Terminé
   button  Ouvrir « Test Mac »
@@ -737,6 +781,7 @@ done, and four didn’t take it
      -    den 4
              allumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   mac-studio n’a pas accepté « Test Mac » : quelqu’un l’a retiré là-bas.
   below   Test VM n’a pas accepté « Test Mac » : les deux ordinateurs sont déjà associés.
@@ -749,12 +794,14 @@ done, the first computer, another network
   title   L’ordinateur « Test Mac » a été ajouté
   text    Sur l’ordinateur « Test Mac », appuyez maintenant sur « Continuer ».
   below   Ce téléphone peut l’utiliser à partir de 18:42. D’ici là, vous pouvez encore le retirer.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   button  Terminé
   button  Retirer
 
 removing, the first computer
   title   Retrait de « Test Mac »…
   below   Ce téléphone peut l’utiliser à partir de 18:42.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   button  Fermer
   gray    Retirer
 
@@ -767,6 +814,7 @@ done, another network
      -    Test VM
              se connecte quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Il fonctionne avec vos autres ordinateurs à partir de 18:42. D’ici là, vous pouvez encore le retirer.
   button  Terminé
@@ -780,6 +828,7 @@ removing
      -    Test VM
              se connecte quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
   button  Fermer
@@ -799,6 +848,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              se connecte quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
   note    Ce téléphone n’a pas de code et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans Réglages.
@@ -814,6 +864,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              se connecte quand il sera rallumé
      -    Cette tablette
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cette tablette peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
   note    Cette tablette n’a pas de verrouillage de l’écran et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un dans les paramètres.
@@ -829,6 +880,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              se connecte quand il sera rallumé
      -    Cet ordinateur
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Cet ordinateur peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
   note    Cet ordinateur n’a pas de mot de passe et ne peut donc pas confirmer que c’est vous. Définissez-en d’abord un.
@@ -844,6 +896,7 @@ removing was stopped after a lost answer
      -    Test VM
              se connecte quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   Il fonctionne avec vos autres ordinateurs à partir de 18:42.
   button  Fermer
@@ -858,6 +911,7 @@ the ten minutes are over, and nobody answers
      -    Test VM
              se connecte quand il sera rallumé
      -    Ce téléphone
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   below   Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. Ce téléphone peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
   below   C’est presque terminé. Ce téléphone doit encore joindre CortexKit.
   button  Terminé
@@ -867,6 +921,7 @@ the ten minutes of the first computer are over, and nobody answers
   title   L’ordinateur « Test Mac » a été ajouté
   text    Sur l’ordinateur « Test Mac », appuyez maintenant sur « Continuer ».
   below   C’est presque terminé. Ce téléphone doit encore joindre CortexKit.
+  below   Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
   button  Terminé
   button  Retirer
 

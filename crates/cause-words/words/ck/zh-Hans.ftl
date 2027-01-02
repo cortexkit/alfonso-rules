@@ -474,17 +474,17 @@ join_unconfirmed = 无法确定是否已开始让你的电脑加入同一组。
 list_not_usable = 未能使用新版本的列表。
     .help = 请稍后重试。
 lists_parted = { $computer ->
-        [missing] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
-        [unnamed] 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
-       *[other] { $computer } 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
+        [missing] 你的电脑之间已不同步：每台电脑都各自更改了你的 Fonso 和项目。没有丢失任何内容。
+        [unnamed] 你的电脑之间已不同步：每台电脑都各自更改了你的 Fonso 和项目。没有丢失任何内容。
+       *[other] { $computer } 与你的其他电脑已不同步：每台电脑都各自更改了你的 Fonso 和项目。没有丢失任何内容。
     }
     .help = 请更新“{ -fonsos-and-projects }”，然后重试。
 permission_recovery_unavailable = 需要更高版本的“{ -connected-devices }”才能恢复权限。
     .help = 请更新“{ -connected-devices }”，然后重试。
-split_blocked = 共享的 Fonso 和项目列表没有合并。
+split_blocked = 你的电脑没有重新同步。
     .help = 请重试。如果仍然不行，请发送诊断报告。
-split_report_changed = 你查看期间，共享的 Fonso 和项目列表又发生了变化。
-    .help = 请先查看新的列表，再合并。
+split_report_changed = 你查看差异期间，你的 Fonso 或项目又发生了变化。
+    .help = 请先查看新的差异，再重新同步。
 message_hub_missing = 还不能共享聊天室、文件夹和记忆，因为你的电脑中还没有主电脑。
     .help = 请选择你的主电脑。
 message_hub_not_chosen = 你已配对的电脑中还没有主电脑。

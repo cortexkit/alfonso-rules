@@ -971,44 +971,44 @@ allow_unnamed_computer_to_add_devices = { $devices ->
     }
 choose_computer_hub = { $choice ->
         [set] { $target ->
-                [missing] ¿Convertir un equipo en el centro de todos tus equipos?
-               *[other] ¿Convertir «{ $target }» en el centro de todos tus equipos?
+                [missing] ¿Convertir un equipo en el principal de todos tus equipos?
+               *[other] ¿Convertir «{ $target }» en el equipo principal de todos tus equipos?
             }
         [rejoin] { $target ->
                 [missing] { $computer ->
-                        [here] ¿Usar el otro equipo como centro de este equipo? Tus otros equipos no cambiarán.
-                        [unnamed] ¿Usar el otro equipo como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
-                       *[other] ¿Usar el otro equipo como centro de { $computer }? Tus otros equipos no cambiarán.
+                        [here] ¿Mantener este equipo sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
+                        [unnamed] ¿Mantener el equipo que pide la aprobación sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
+                       *[other] ¿Mantener el equipo { $computer } sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
                     }
                *[other] { $computer ->
-                        [here] ¿Usar «{ $target }» como centro de este equipo? Los demás no cambian.
-                        [unnamed] ¿Usar «{ $target }» como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
-                       *[other] ¿Usar «{ $target }» como centro de { $computer }? Tus otros equipos no cambiarán.
+                        [here] ¿Mantener este equipo sincronizado con «{ $target }» a partir de ahora? Los demás no cambian.
+                        [unnamed] ¿Mantener el equipo que pide la aprobación sincronizado con «{ $target }» a partir de ahora? Tus otros equipos no cambian.
+                       *[other] ¿Mantener el equipo { $computer } sincronizado con «{ $target }» a partir de ahora? Tus otros equipos no cambian.
                     }
             }
         [rejoin_unnamed] { $computer ->
-                [here] ¿Usar el otro equipo como centro de este equipo? Tus otros equipos no cambiarán.
-                [unnamed] ¿Usar el otro equipo como centro del equipo que pide permiso? Tus otros equipos no cambiarán.
-               *[other] ¿Usar el otro equipo como centro de { $computer }? Tus otros equipos no cambiarán.
+                [here] ¿Mantener este equipo sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
+                [unnamed] ¿Mantener el equipo que pide la aprobación sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
+               *[other] ¿Mantener el equipo { $computer } sincronizado con el otro equipo a partir de ahora? Tus otros equipos no cambian.
             }
         [leave] { $target ->
                 [missing] { $computer ->
-                        [here] ¿Dejar de usar el otro equipo como centro y volver a usar el centro propio de este equipo? Tus otros equipos no cambiarán.
-                        [unnamed] ¿Dejar de usar el otro equipo como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
-                       *[other] ¿Volver a usar el centro propio de { $computer } en vez del otro equipo? Tus otros equipos no cambiarán.
+                        [here] ¿Renunciar a sincronizar este equipo con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+                        [unnamed] ¿Renunciar a sincronizar el equipo que pide la aprobación con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+                       *[other] ¿Renunciar a sincronizar { $computer } con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
                     }
                *[other] { $computer ->
-                        [here] ¿Volver al centro propio de este equipo en vez de «{ $target }»? Los demás no cambian.
-                        [unnamed] ¿Dejar de usar «{ $target }» como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
-                       *[other] ¿Volver a usar el centro propio de { $computer } en vez de «{ $target }»? Tus otros equipos no cambiarán.
+                        [here] ¿Renunciar a sincronizar este equipo con «{ $target }»? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+                        [unnamed] ¿Renunciar a sincronizar el equipo que pide la aprobación con «{ $target }»? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+                       *[other] ¿Renunciar a sincronizar { $computer } con «{ $target }»? Volverá a lo que tenía antes. Tus otros equipos no cambian.
                     }
             }
         [leave_unnamed] { $computer ->
-                [here] ¿Dejar de usar el otro equipo como centro y volver a usar el centro propio de este equipo? Tus otros equipos no cambiarán.
-                [unnamed] ¿Dejar de usar el otro equipo como centro del equipo que pide permiso y volver a usar el centro propio de ese equipo? Tus otros equipos no cambiarán.
-               *[other] ¿Volver a usar el centro propio de { $computer } en vez del otro equipo? Tus otros equipos no cambiarán.
+                [here] ¿Renunciar a sincronizar este equipo con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+                [unnamed] ¿Renunciar a sincronizar el equipo que pide la aprobación con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
+               *[other] ¿Renunciar a sincronizar { $computer } con el otro equipo? Volverá a lo que tenía antes. Tus otros equipos no cambian.
             }
-       *[clear] ¿Dejar de usar un centro para tus equipos?
+       *[clear] ¿Seguir sin equipo principal? Tus equipos no se mantendrán sincronizados.
     }
 confirm_pairing_with_other_computer = ¿Vincular «{ $device }» ({ $platform ->
         [ios] iOS

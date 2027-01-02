@@ -239,7 +239,7 @@ Held: Vault unreachable
     目前无法连接这台电脑上的“凭据保险库”。
 
 Held: Shared room
-  正在等待共享聊天室的电脑
+  正在等待你的主电脑
 
 Held: Other
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named

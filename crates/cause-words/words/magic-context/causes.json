@@ -40,12 +40,12 @@
     {
       "code": "database_damaged",
       "group": "disk",
-      "about": "One of Magic Context's own databases is damaged. No chat can go on with it. The person can choose a backup with ck restore, or send a report without one. The file must not be deleted, because its contents may still be recoverable."
+      "about": "One of Magic Context's own databases is damaged, so no chat can go on with it. The person chooses a backup to restore, or sends a report without one. The damaged file must not be deleted, because its contents may still be recoverable."
     },
     {
       "code": "database_missing",
       "group": "disk",
-      "about": "The file mc.db with memories, notes and summaries can't be found, although there are saved chats. No chat can go on. If the person moved it, they put it back. Otherwise they choose a backup with ck restore, or send a report without one."
+      "about": "The file with the memories, notes and summaries is gone although there are saved chats, so no chat can go on. Somebody who moved it puts it back. Otherwise the person chooses a backup to restore, or sends a report without one."
     },
     {
       "code": "fonso_not_made_here",

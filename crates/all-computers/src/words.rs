@@ -427,6 +427,22 @@ pub fn may_close(language: Language, device: Device) -> Sentence {
     }
 }
 
+/// The button of [`Stop::Possible`](crate::Stop::Possible).
+#[must_use]
+pub fn stop_after(language: Language, computer: &ComputerName) -> Sentence {
+    w::stop_after(language, computer_in(&computer.id, &computer.name))
+}
+
+/// Below that title after the button was pressed, for [`Stop::After`](crate::Stop::After): this one is finished first, and `others` stay as they are.
+#[must_use]
+pub fn stops_after(language: Language, computer: &ComputerName, others: u32) -> Sentence {
+    w::stops_after(
+        language,
+        computer_in(&computer.id, &computer.name),
+        u64::from(others),
+    )
+}
+
 /// How far a computer is. What it says about a failure itself can stand below.
 #[must_use]
 pub fn run_line(language: Language, line: &RunLine) -> Sentence {

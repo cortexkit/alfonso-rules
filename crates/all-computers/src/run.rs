@@ -5,12 +5,12 @@
 use sentences::Millis;
 
 use crate::{
-    memory::{Confirmed, GoneOn, Run, Start},
+    memory::{Confirmed, GoneOn, Run, Start, Stopped},
     offer::{Offer, offer},
     phone::ComputerName,
     refused::{ALLOW_THERE, Refusal, Then, refused},
     rules::{Condition, FromHere, Reach, Seen, Which, in_order, name},
-    snapshot::{Apply, CameTo, ItsWord, Progress, Served, Snapshot, Yes},
+    snapshot::{Apply, CameTo, ItsWord, Phase, Progress, Served, Snapshot, Yes},
     together::{digest, order},
 };
 
@@ -27,6 +27,8 @@ const CLOCKS: Millis = 10 * MINUTE;
 /// For so long after an update that didn't begin because the list had changed, the computer may still show the old list. It looks for the new one about
 /// a second after such an end.
 const NEW_LIST: Millis = MINUTE;
+/// For so long after an update its parts may still be coming up. One that isn't well yet is no trouble until then.
+const COMING_UP: Millis = MINUTE;
 /// After so many starts that came to nothing, the person decides. With ten seconds between two of them, and the time that each one takes, that's at least
 /// three minutes.
 const TRIES: u8 = 15;
@@ -41,6 +43,25 @@ pub struct Stand {
     pub lines: Vec<RunLine>,
     /// What the app does now.
     pub next: Next,
+    /// Whether the person can stop the run, or has done that.
+    pub stop: Stop,
+}
+
+/// Whether the run can end after the computer that is being updated, so that the others stay as they are.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Stop {
+    /// There's no button and nothing to say: nothing is under way, or nothing would begin after it anyway.
+    No,
+    /// The button can stand there. It stops the run after this one: [`words::stop_after`](crate::words::stop_after) and [`Run::stops`].
+    Possible(ComputerName),
+    /// The person has pressed it, and this one isn't finished yet. [`words::stops_after`](crate::words::stops_after) stands in the place of
+    /// [`words::may_close`](crate::words::may_close) then.
+    After {
+        /// The one that is finished first.
+        computer: ComputerName,
+        /// How many stay as they are.
+        others: u32,
+    },
 }
 
 /// One computer in the window that shows the progress.
@@ -66,7 +87,7 @@ pub enum RunState {
     Waits(ComputerName),
     /// It's its turn. The start goes out now, or is on its way, or nobody knows yet what came of it.
     Starts,
-    /// It's being updated.
+    /// It's being updated. Also right after that, for a minute at most, as long as a part is still coming up: with [`Phase::Check`] then.
     Working(Progress),
     /// The connection was lost during its update, which belongs to every update. Also if it's connected and has said nothing yet.
     Restarting,
@@ -227,6 +248,7 @@ pub fn where_it_stands(seen: &[Seen<'_>], run: &Run, now_ms: Millis) -> Stand {
                 Fact::Is(state) => state.clone(),
                 Fact::Again | Fact::Ready if next.starts(place.seen) => RunState::Starts,
                 Fact::Again | Fact::Ready if next == Next::Over => RunState::NotStarted,
+                Fact::Again if way.keeps_back_again() => RunState::DoesntStart,
                 Fact::Again => {
                     let others = [way.at_work, way.again, way.after_again];
                     let mut others = others.into_iter().flatten();
@@ -251,7 +273,38 @@ pub fn where_it_stands(seen: &[Seen<'_>], run: &Run, now_ms: Millis) -> Stand {
             }
         })
         .collect();
-    Stand { lines, next }
+    let stop = stop(&computers, &next, is_missing);
+    Stand { lines, next, stop }
+}
+
+fn stop(computers: &[Place<'_, '_>], next: &Next, is_missing: bool) -> Stop {
+    // Only once its start has gone out. Before that, another one can still turn out to be in the way.
+    let is_under_way = |place: &&Place<'_, '_>| {
+        let is_at_work = matches!(
+            place.fact,
+            Fact::Is(RunState::Starts | RunState::Working(_) | RunState::Restarting)
+        );
+        place.one.start.may_have_begun() && (is_at_work || next.starts(place.seen))
+    };
+    let Some(this) = computers.iter().find(is_under_way) else {
+        return Stop::No;
+    };
+    let computer = ComputerName::of(this.seen);
+    let mut others = computers.iter().filter(|one| one.seen.id != this.seen.id);
+    match this.one.stopped {
+        Stopped::AfterThis => Stop::After {
+            computer,
+            others: others
+                .filter(|one| one.fact == Fact::Is(RunState::NotStarted))
+                .count()
+                .try_into()
+                .unwrap_or(u32::MAX),
+        },
+        Stopped::No if !is_missing && others.any(Place::may_still_begin) => {
+            Stop::Possible(computer)
+        }
+        Stopped::No | Stopped::BeforeThis => Stop::No,
+    }
 }
 
 fn waits(place: &Place<'_, '_>, other: Option<&Seen<'_>>) -> RunState {
@@ -288,8 +341,9 @@ fn followed_to_its_end(
 /// The next thing while nothing is at work and every computer has said how it is now.
 fn what_begins(computers: &[Place<'_, '_>], way: &Way<'_, '_>, now_ms: Millis) -> Next {
     let id = |seen: &Seen<'_>| seen.id.to_owned();
+    // After the person has stopped the run, nobody is asked. The one in doubt has to become clear first, unless something new was confirmed.
     // That one was decided already, so nobody is asked about it, unless another one was started since then.
-    if let Some(again) = way.again {
+    if let Some(again) = way.again.filter(|_| !way.keeps_back_again()) {
         return match way.after_again {
             None => Next::Start(id(again)),
             Some(doubtful) => Next::AskToGoOn {
@@ -381,6 +435,8 @@ struct Way<'s, 'a> {
     again: Option<&'s Seen<'a>>,
     /// Which start that was.
     again_turn: u32,
+    /// Whether `again` is the one after which the person has stopped the run.
+    is_last: bool,
     /// Like `doubtful`, and it was started after `again`.
     after_again: Option<&'s Seen<'a>>,
     /// The person wasn't asked about it yet.
@@ -400,6 +456,9 @@ impl<'s, 'a> Way<'s, 'a> {
                 .find(|place| is(place))
                 .map(|place| place.seen)
         };
+        let is_any_left = computers
+            .iter()
+            .any(|place| matches!(place.fact, Fact::Ready | Fact::Again));
         let is_again = |place: &&Place<'_, '_>| place.fact == Fact::Again;
         let again = computers
             .iter()
@@ -414,12 +473,23 @@ impl<'s, 'a> Way<'s, 'a> {
             is_surely_at_work: besides.is_some() || computers.iter().any(is_surely),
             again: again.map(|place| place.seen),
             again_turn: again.map_or(0, |place| place.one.turn),
+            is_last: again.is_some_and(|place| place.one.stopped == Stopped::AfterThis),
             after_again: first(&is_after),
             doubtful: first(&|place| place.is_doubtful()),
             ready: first(&|place| place.fact == Fact::Ready),
-            silent: first(&|place| place.seen.reach == Reach::Connected && !place.seen.is_current),
+            // One on which the person has stopped the run doesn't have to say anything, unless another one would begin beside it.
+            silent: first(&|place| {
+                place.seen.reach == Reach::Connected
+                    && !place.seen.is_current
+                    && (is_any_left || place.one.stopped != Stopped::BeforeThis)
+            }),
             changed: first(&|place| place.has_changed()),
         }
+    }
+
+    /// Whether the last start of `again` doesn't go out once more, because that would take a question and the person has stopped the run.
+    fn keeps_back_again(&self) -> bool {
+        self.is_last && self.after_again.is_some() && self.ready.is_none()
     }
 
     /// The one that is in the way of this one before all others.
@@ -560,6 +630,9 @@ impl<'s, 'a> Place<'s, 'a> {
 
     /// What can be confirmed once more, with the plan that it has now.
     fn to_confirm(&self) -> Option<(&'s Confirmed, String)> {
+        if self.one.stopped != Stopped::No {
+            return None;
+        }
         // Confirmed once more, it would refuse once more.
         if self.refuses() || self.refuses_this_device() || self.looks_for_its_list() {
             return None;
@@ -620,11 +693,24 @@ impl<'s, 'a> Place<'s, 'a> {
 
     /// Whether it may come back from its update, or get its turn later with the yes that it keeps.
     fn can_still_change(&self) -> bool {
+        let is_stopped = self.one.stopped != Stopped::No;
         match self.fact {
-            Fact::Is(RunState::Away { .. } | RunState::AllowThere) => true,
-            _ if self.may_have_another_list() => true,
-            Fact::Is(RunState::OffNow | RunState::NotStarted) => self.has_yes && !self.refuses(),
-            _ => false,
+            Fact::Is(RunState::Away { .. }) => true,
+            // Nobody is asked about it, but one of its starts can still arrive there.
+            Fact::Is(RunState::DoesntStart) => is_stopped && self.may_be_at_work(),
+            _ if self.may_have_another_list() => !is_stopped,
+            _ => self.may_still_begin(),
+        }
+    }
+
+    /// Whether its update can begin without a new yes, now or later.
+    fn may_still_begin(&self) -> bool {
+        match self.fact {
+            Fact::Ready | Fact::Again | Fact::Is(RunState::AllowThere) => true,
+            Fact::Is(RunState::OffNow | RunState::NotStarted) => {
+                self.has_yes && !self.refuses() && self.one.stopped == Stopped::No
+            }
+            Fact::Is(_) => false,
         }
     }
 
@@ -645,7 +731,11 @@ impl<'s, 'a> Place<'s, 'a> {
             // By now that other update can have ended.
             Refusal::UpdateRunning => None,
             // Nobody has allowed it in time.
-            Refusal::AllowThere if *state == RunState::NotStarted => Some(Refusal::TooLate),
+            Refusal::AllowThere
+                if *state == RunState::NotStarted && self.one.stopped == Stopped::No =>
+            {
+                Some(Refusal::TooLate)
+            }
             Refusal::AllowThere => None,
             refusal => Some(refusal),
         }
@@ -717,11 +807,20 @@ fn fact(
             _ => RunState::Busy,
         }));
     }
+    // The one that is still followed has been started. If that came to nothing for certain, nothing begins there either.
+    let is_stopped = match one.stopped {
+        Stopped::No => false,
+        Stopped::AfterThis => one.start == Start::NotSent,
+        Stopped::BeforeThis => true,
+    };
     match one.start {
+        Start::NotSent if is_stopped && (has_yes || ours.is_none()) => {
+            return Fact::Is(RunState::NotStarted);
+        }
         Start::UnderWay | Start::Unclear(_) => return working(Fact::Is(RunState::Starts)),
         // By now it takes no start from this device, so the last one begins nothing any more either.
         Start::Again if has_yes && takes_no_start(seen) => return Fact::Is(RunState::NotStarted),
-        Start::Again if has_yes && one.tries >= TRIES => {
+        Start::Again if has_yes && (one.tries >= TRIES || is_stopped) => {
             return working(Fact::Is(RunState::DoesntStart));
         }
         Start::Again if has_yes => return working(Fact::Again),
@@ -730,7 +829,15 @@ fn fact(
         Start::NotSent | Start::Again | Start::Refused => {}
     }
     if !has_yes && let Some(apply) = ours {
-        return Fact::Is(ended(all, snapshot, apply));
+        let state = ended(all, snapshot, apply);
+        return Fact::Is(if is_connected && is_coming_up(apply, &state) {
+            RunState::Working(Progress {
+                phase: Phase::Check,
+                percent: None,
+            })
+        } else {
+            state
+        });
     }
     match seen.reach {
         Reach::Off { .. } => Fact::Is(RunState::OffNow),
@@ -819,6 +926,18 @@ fn gone(reach: Reach, now_ms: Millis) -> RunState {
     } else {
         RunState::Away { since_ms }
     }
+}
+
+/// Whether what isn't well after an update may only need a moment more. A part that surely doesn't run counts at once.
+fn is_coming_up(apply: &Apply, state: &RunState) -> bool {
+    let RunState::Trouble { parts } = state else {
+        return false;
+    };
+    let is_just_over = apply
+        .over_for_ms
+        // Also if its clock was set back since.
+        .is_some_and(|ms| ms.unsigned_abs() < COMING_UP.unsigned_abs());
+    apply.came_to == CameTo::Succeeded && is_just_over && parts.iter().all(|part| !part.not_running)
 }
 
 fn ended(all: &[Seen<'_>], snapshot: &Snapshot, apply: &Apply) -> RunState {

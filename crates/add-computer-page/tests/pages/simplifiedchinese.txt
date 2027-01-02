@@ -71,6 +71,7 @@ the same network
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   添加
   button  不添加
@@ -84,6 +85,7 @@ the same network, on a tablet
      -    Test VM
              再次开机时
      -    这台平板电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台平板电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   添加
   button  不添加
@@ -97,6 +99,7 @@ the same network, on a computer
      -    Test VM
              再次开机时
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   添加，随后请验证身份
   button  不添加
@@ -110,6 +113,7 @@ one that asks somebody there first
      -    Test VM
              再次开机时
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   添加，随后请验证身份
   button  不添加
@@ -123,6 +127,7 @@ done, and one asks somebody there first
      -    Test VM
              再次开机时连接
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   button  完成
 
@@ -136,6 +141,7 @@ another network
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   button  仍要添加
@@ -151,6 +157,7 @@ another network, on a tablet
      -    Test VM
              再次开机时
      -    这台平板电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台平板电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   button  仍要添加
@@ -166,6 +173,7 @@ another network, on a computer
      -    Test VM
              再次开机时
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   button  仍要添加
@@ -181,6 +189,7 @@ another network, no place
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   button  仍要添加
@@ -196,6 +205,7 @@ another network, only the country
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   button  仍要添加
@@ -211,6 +221,7 @@ another network, after the first press
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   check   再按一次以添加
@@ -220,6 +231,7 @@ the first computer of a phone, the same network
   title   要将“Test Mac”添加到你的电脑中吗？
   text    仅当它是你的电脑，并且你正在设置它时才添加。它与这部手机在同一网络中。
   below   这是这部手机的第一台电脑。这部手机可以立即使用它并回答它的问题。
+  below   新电脑也会连接到你以后添加的电脑。
   check   添加
   button  不添加
 
@@ -228,6 +240,7 @@ the first computer of a phone, another network
   strong  它与这部手机不在同一网络中。
   text    仅当你正在亲自设置它时才添加。如果这个代码是别人发给你的，请不要添加。
   below   这是这部手机的第一台电脑。这部手机可以在十分钟后使用它并回答它的问题。在此之前，你仍可以移除它。
+  below   新电脑也会连接到你以后添加的电脑。
   button  仍要添加
   button  不添加
 
@@ -235,6 +248,7 @@ the first computer of a tablet, the same network
   title   要将“Test Mac”添加到你的电脑中吗？
   text    仅当它是你的电脑，并且你正在设置它时才添加。它与这台平板电脑在同一网络中。
   below   这是这台平板电脑的第一台电脑。这台平板电脑可以立即使用它并回答它的问题。
+  below   新电脑也会连接到你以后添加的电脑。
   check   添加
   button  不添加
 
@@ -243,6 +257,7 @@ the first computer of a tablet, another network
   strong  它与这台平板电脑不在同一网络中。
   text    仅当你正在亲自设置它时才添加。如果这个代码是别人发给你的，请不要添加。
   below   这是这台平板电脑的第一台电脑。这台平板电脑可以在十分钟后使用它并回答它的问题。在此之前，你仍可以移除它。
+  below   新电脑也会连接到你以后添加的电脑。
   button  仍要添加
   button  不添加
 
@@ -251,6 +266,7 @@ the first computer of a computer, the same network
   text    仅当它是你的电脑，并且你正在设置它时才添加。它与这台电脑在同一网络中。
   heading 它将与以下设备协同工作
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   添加，随后请验证身份
   button  不添加
@@ -261,6 +277,7 @@ the first computer of a computer, another network
   text    仅当你正在亲自设置它时才添加。如果这个代码是别人发给你的，请不要添加。
   heading 它将与以下设备协同工作
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   button  仍要添加
@@ -273,6 +290,7 @@ a very long name
      -    The big old computer from the office on the second floor by the window · a
              已开机
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的另一台电脑也叫这个名字。
   check   添加
@@ -384,6 +402,7 @@ a very long name, 50 computers
      -    The big old computer from the office on the second floor by the window · 00000049
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   below   你的另一台电脑也叫这个名字。
@@ -397,6 +416,7 @@ one computer
      -    mac-studio
              已开机
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   添加
   button  不添加
@@ -412,6 +432,7 @@ one that can’t take the yes
      -    den
              已开机
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   不会与 server 连接。你可以稍后在那台电脑上连接。
   check   添加
@@ -426,6 +447,7 @@ two that can’t take the yes
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   不会与 server 和 den 连接。你可以稍后分别在这些电脑上连接。
   check   添加
@@ -435,6 +457,7 @@ none can take the yes
   title   要将“Test Mac”添加到你的电脑中吗？
   text    仅当它是你的电脑，并且你正在设置它时才添加。它与这部手机在同一网络中。
   below   这部手机可以立即使用它并回答它的问题。
+  below   新电脑也会连接到你以后添加的电脑。
   below   不会与 mac-studio、Test VM、server 和 den 连接。你可以稍后分别在这些电脑上连接。
   check   添加
   button  不添加
@@ -444,6 +467,7 @@ none can take the yes, another network
   strong  它与这部手机不在同一网络中。
   text    仅当你正在亲自设置它时才添加。如果这个代码是别人发给你的，请不要添加。
   below   这部手机可以在十分钟后使用它并回答它的问题。在此之前，你仍可以移除它。
+  below   新电脑也会连接到你以后添加的电脑。
   below   不会与 mac-studio、Test VM、server 和 den 连接。你可以稍后分别在这些电脑上连接。
   button  仍要添加
   button  不添加
@@ -453,6 +477,7 @@ none can take the yes, it only gets connected
   strong  它与这部手机不在同一网络中。
   text    仅当你正在亲自设置它时才连接。如果这个代码是别人发给你的，请不要连接。
   below   这部手机可以在十分钟后使用它并回答它的问题。
+  below   新电脑也会连接到你以后添加的电脑。
   below   不会与 mac-studio、Test VM、server 和 den 连接。你可以稍后分别在这些电脑上连接。
   button  仍要连接
   button  暂不
@@ -464,6 +489,7 @@ an earlier entry
      -    mac-studio
              已开机
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   它将替换之前的条目“Test VM”。
   check   添加
@@ -478,6 +504,7 @@ only connect
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   check   连接
   button  暂不
@@ -492,6 +519,7 @@ only connect, another network
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。
   button  仍要连接
@@ -507,6 +535,7 @@ only connect, another network, after the first press
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。
   check   再按一次以连接
@@ -522,6 +551,7 @@ only connect, only the country
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。
   button  仍要连接
@@ -532,6 +562,7 @@ only connect, the first computer, another network
   strong  它与这部手机不在同一网络中。
   text    仅当你正在亲自设置它时才连接。如果这个代码是别人发给你的，请不要连接。
   below   这是这部手机的第一台电脑。这部手机可以在十分钟后使用它并回答它的问题。
+  below   新电脑也会连接到你以后添加的电脑。
   button  仍要连接
   button  暂不
 
@@ -544,6 +575,7 @@ the check is open
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   gray    添加
   button  不添加
@@ -557,6 +589,7 @@ the check couldn’t reach the service
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   note    这部手机无法连接到 CortexKit。
   check   添加
@@ -571,6 +604,7 @@ the device has no lock
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   note    这部手机没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
   check   添加
@@ -585,6 +619,7 @@ the device has no lock
      -    Test VM
              再次开机时
      -    这台平板电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台平板电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   note    这台平板电脑没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
   check   添加
@@ -599,6 +634,7 @@ the device has no lock
      -    Test VM
              再次开机时
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   note    这台电脑没有设定密码，因此无法验证你的身份。请先设定。
   check   添加，随后请验证身份
@@ -613,6 +649,7 @@ adding
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   gray    添加
   button  关闭
@@ -627,6 +664,7 @@ adding, another network
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   gray    仍要添加
@@ -641,6 +679,7 @@ almost done
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   你的其他电脑会在十分钟后接受它。在此之前，你仍可以移除它。
   gray    仍要添加
@@ -655,6 +694,7 @@ connecting
      -    Test VM
              再次开机时
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   gray    连接
   button  关闭
@@ -668,6 +708,7 @@ can connect
      -    Test VM
              再次开机时连接
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   button  完成
   button  打开“Test Mac”
@@ -681,6 +722,7 @@ done
      -    Test VM
              再次开机时连接
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   button  完成
   button  打开“Test Mac”
@@ -694,6 +736,7 @@ done, on a computer
      -    Test VM
              再次开机时连接
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   button  完成
 
@@ -715,6 +758,7 @@ done, after “Continue”
      -    den 4
              已开机
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   button  完成
   button  打开“Test Mac”
@@ -737,6 +781,7 @@ done, and four didn’t take it
      -    den 4
              已开机
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   mac-studio 未接受“Test Mac”：有人在那边移除了它。
   below   Test VM 未接受“Test Mac”：两台电脑已互相配对。
@@ -749,12 +794,14 @@ done, the first computer, another network
   title   “Test Mac”已添加
   text    现在请在“Test Mac”上按“继续”。
   below   这部手机从 18:42 起可以使用它。在此之前，你仍可以移除它。
+  below   新电脑也会连接到你以后添加的电脑。
   button  完成
   button  移除
 
 removing, the first computer
   title   正在移除“Test Mac”…
   below   这部手机从 18:42 起可以使用它。
+  below   新电脑也会连接到你以后添加的电脑。
   button  关闭
   gray    移除
 
@@ -767,6 +814,7 @@ done, another network
      -    Test VM
              再次开机时连接
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   它将从 18:42 起与你的其他电脑协同工作。在此之前，你仍可以移除它。
   button  完成
@@ -780,6 +828,7 @@ removing
      -    Test VM
              再次开机时连接
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   它将从 18:42 起与你的其他电脑协同工作。
   button  关闭
@@ -799,6 +848,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              再次开机时连接
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   它将从 18:42 起与你的其他电脑协同工作。
   note    这部手机没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
@@ -814,6 +864,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              再次开机时连接
      -    这台平板电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台平板电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   它将从 18:42 起与你的其他电脑协同工作。
   note    这台平板电脑没有设定锁屏密码，因此无法验证你的身份。请先在“设置”中设定。
@@ -829,6 +880,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              再次开机时连接
      -    这台电脑
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这台电脑可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   它将从 18:42 起与你的其他电脑协同工作。
   note    这台电脑没有设定密码，因此无法验证你的身份。请先设定。
@@ -844,6 +896,7 @@ removing was stopped after a lost answer
      -    Test VM
              再次开机时连接
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   它将从 18:42 起与你的其他电脑协同工作。
   button  关闭
@@ -858,6 +911,7 @@ the ten minutes are over, and nobody answers
      -    Test VM
              再次开机时连接
      -    这部手机
+  below   新电脑也会连接到你以后添加的电脑。
   below   添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。这部手机可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
   below   即将完成。这部手机还需要连接到 CortexKit。
   button  完成
@@ -867,6 +921,7 @@ the ten minutes of the first computer are over, and nobody answers
   title   “Test Mac”已添加
   text    现在请在“Test Mac”上按“继续”。
   below   即将完成。这部手机还需要连接到 CortexKit。
+  below   新电脑也会连接到你以后添加的电脑。
   button  完成
   button  移除
 

@@ -243,6 +243,12 @@ The window that updates several computers
   正在更新你的电脑
   你可以关闭此窗口。更新会继续进行。
   你可以关闭 Alfonso。更新下一台电脑前，请重新打开应用。
+  更新完 Oak server 后停止
+  会先完成 Oak server 的更新。其他电脑保持不变。
+  会先完成 Oak server 的更新。其他电脑保持不变。
+  更新完这台电脑后停止
+  会先完成这台电脑的更新。其他电脑保持不变。
+  会先完成这台电脑的更新。其他电脑保持不变。
 
 How far they are
   Oak server: 正在等待 Oak server

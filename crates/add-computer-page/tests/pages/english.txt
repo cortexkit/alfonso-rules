@@ -71,6 +71,7 @@ the same network
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Add
   button  Don’t add
@@ -84,6 +85,7 @@ the same network, on a tablet
      -    Test VM
              when it’s on again
      -    This tablet
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This tablet can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Add
   button  Don’t add
@@ -97,6 +99,7 @@ the same network, on a computer
      -    Test VM
              when it’s on again
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Add, then verify it’s you
   button  Don’t add
@@ -110,6 +113,7 @@ one that asks somebody there first
      -    Test VM
              when it’s on again
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Add, then verify it’s you
   button  Don’t add
@@ -123,6 +127,7 @@ done, and one asks somebody there first
      -    Test VM
              connects when it’s on again
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   button  Done
 
@@ -136,6 +141,7 @@ another network
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   button  Add it anyway
@@ -151,6 +157,7 @@ another network, on a tablet
      -    Test VM
              when it’s on again
      -    This tablet
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This tablet can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   button  Add it anyway
@@ -166,6 +173,7 @@ another network, on a computer
      -    Test VM
              when it’s on again
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   button  Add it anyway
@@ -181,6 +189,7 @@ another network, no place
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   button  Add it anyway
@@ -196,6 +205,7 @@ another network, only the country
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   button  Add it anyway
@@ -211,6 +221,7 @@ another network, after the first press
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   check   Press again to add it
@@ -220,6 +231,7 @@ the first computer of a phone, the same network
   title   Add “Test Mac” to your computers?
   text    Only if it’s yours and you’re setting it up right now. It’s in this phone’s network.
   below   It’s this phone’s first computer. This phone can use it at once and answer its questions.
+  below   It also connects with computers that you add later.
   check   Add
   button  Don’t add
 
@@ -228,6 +240,7 @@ the first computer of a phone, another network
   strong  It isn’t in this phone’s network.
   text    Add it only if you’re setting it up yourself. If somebody sent you this code, don’t.
   below   It’s this phone’s first computer. This phone can use it after ten minutes and answer its questions. Until then you can still remove it.
+  below   It also connects with computers that you add later.
   button  Add it anyway
   button  Don’t add
 
@@ -235,6 +248,7 @@ the first computer of a tablet, the same network
   title   Add “Test Mac” to your computers?
   text    Only if it’s yours and you’re setting it up right now. It’s in this tablet’s network.
   below   It’s this tablet’s first computer. This tablet can use it at once and answer its questions.
+  below   It also connects with computers that you add later.
   check   Add
   button  Don’t add
 
@@ -243,6 +257,7 @@ the first computer of a tablet, another network
   strong  It isn’t in this tablet’s network.
   text    Add it only if you’re setting it up yourself. If somebody sent you this code, don’t.
   below   It’s this tablet’s first computer. This tablet can use it after ten minutes and answer its questions. Until then you can still remove it.
+  below   It also connects with computers that you add later.
   button  Add it anyway
   button  Don’t add
 
@@ -251,6 +266,7 @@ the first computer of a computer, the same network
   text    Only if it’s yours and you’re setting it up right now. It’s in this computer’s network.
   heading It works together with
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Add, then verify it’s you
   button  Don’t add
@@ -261,6 +277,7 @@ the first computer of a computer, another network
   text    Add it only if you’re setting it up yourself. If somebody sent you this code, don’t.
   heading It works together with
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   button  Add it anyway
@@ -273,6 +290,7 @@ a very long name
      -    The big old computer from the office on the second floor by the window · a
              on now
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Another one of your computers has the same name.
   check   Add
@@ -384,6 +402,7 @@ a very long name, 50 computers
      -    The big old computer from the office on the second floor by the window · 00000049
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   below   Another one of your computers has the same name.
@@ -397,6 +416,7 @@ one computer
      -    mac-studio
              on now
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Add
   button  Don’t add
@@ -412,6 +432,7 @@ one that can’t take the yes
      -    den
              on now
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Not connected with server. You can do that there later.
   check   Add
@@ -426,6 +447,7 @@ two that can’t take the yes
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Not connected with server and den. You can do that on each of them later.
   check   Add
@@ -435,6 +457,7 @@ none can take the yes
   title   Add “Test Mac” to your computers?
   text    Only if it’s yours and you’re setting it up right now. It’s in this phone’s network.
   below   This phone can use it at once and answer its questions.
+  below   It also connects with computers that you add later.
   below   Not connected with mac-studio, Test VM, server and den. You can do that on each of them later.
   check   Add
   button  Don’t add
@@ -444,6 +467,7 @@ none can take the yes, another network
   strong  It isn’t in this phone’s network.
   text    Add it only if you’re setting it up yourself. If somebody sent you this code, don’t.
   below   This phone can use it after ten minutes and answer its questions. Until then you can still remove it.
+  below   It also connects with computers that you add later.
   below   Not connected with mac-studio, Test VM, server and den. You can do that on each of them later.
   button  Add it anyway
   button  Don’t add
@@ -453,6 +477,7 @@ none can take the yes, it only gets connected
   strong  It isn’t in this phone’s network.
   text    Connect it only if you’re setting it up yourself. If somebody sent you this code, don’t.
   below   This phone can use it after ten minutes and answer its questions.
+  below   It also connects with computers that you add later.
   below   Not connected with mac-studio, Test VM, server and den. You can do that on each of them later.
   button  Connect it anyway
   button  Not now
@@ -464,6 +489,7 @@ an earlier entry
      -    mac-studio
              on now
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   It replaces the earlier entry “Test VM”.
   check   Add
@@ -478,6 +504,7 @@ only connect
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   check   Connect
   button  Not now
@@ -492,6 +519,7 @@ only connect, another network
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes.
   button  Connect it anyway
@@ -507,6 +535,7 @@ only connect, another network, after the first press
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes.
   check   Press again to connect it
@@ -522,6 +551,7 @@ only connect, only the country
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes.
   button  Connect it anyway
@@ -532,6 +562,7 @@ only connect, the first computer, another network
   strong  It isn’t in this phone’s network.
   text    Connect it only if you’re setting it up yourself. If somebody sent you this code, don’t.
   below   It’s this phone’s first computer. This phone can use it after ten minutes and answer its questions.
+  below   It also connects with computers that you add later.
   button  Connect it anyway
   button  Not now
 
@@ -544,6 +575,7 @@ the check is open
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   gray    Add
   button  Don’t add
@@ -557,6 +589,7 @@ the check couldn’t reach the service
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   note    This phone can’t reach CortexKit.
   check   Add
@@ -571,6 +604,7 @@ the device has no lock
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   note    This phone has no passcode, so it can’t check that it’s you. Set one up in Settings first.
   check   Add
@@ -585,6 +619,7 @@ the device has no lock
      -    Test VM
              when it’s on again
      -    This tablet
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This tablet can use it and answer its questions, and Alfonso there shows your Fonsos.
   note    This tablet has no screen lock, so it can’t check that it’s you. Set one up in Settings first.
   check   Add
@@ -599,6 +634,7 @@ the device has no lock
      -    Test VM
              when it’s on again
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   note    This computer has no password, so it can’t check that it’s you. Set one up first.
   check   Add, then verify it’s you
@@ -613,6 +649,7 @@ adding
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   gray    Add
   button  Close
@@ -627,6 +664,7 @@ adding, another network
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   gray    Add it anyway
@@ -641,6 +679,7 @@ almost done
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Your other computers let it in after ten minutes. Until then you can still remove it.
   gray    Add it anyway
@@ -655,6 +694,7 @@ connecting
      -    Test VM
              when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   gray    Connect
   button  Close
@@ -668,6 +708,7 @@ can connect
      -    Test VM
              connects when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   button  Done
   button  Open “Test Mac”
@@ -681,6 +722,7 @@ done
      -    Test VM
              connects when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   button  Done
   button  Open “Test Mac”
@@ -694,6 +736,7 @@ done, on a computer
      -    Test VM
              connects when it’s on again
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   button  Done
 
@@ -715,6 +758,7 @@ done, after “Continue”
      -    den 4
              on now
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   button  Done
   button  Open “Test Mac”
@@ -737,6 +781,7 @@ done, and four didn’t take it
      -    den 4
              on now
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   mac-studio didn’t take “Test Mac”: somebody removed it there.
   below   Test VM didn’t take “Test Mac”: it’s paired with that machine already.
@@ -749,12 +794,14 @@ done, the first computer, another network
   title   “Test Mac” is added
   text    Now press Continue on “Test Mac”.
   below   This phone can use it from 18:42. Until then you can still remove it.
+  below   It also connects with computers that you add later.
   button  Done
   button  Remove
 
 removing, the first computer
   title   Removing “Test Mac”…
   below   This phone can use it from 18:42.
+  below   It also connects with computers that you add later.
   button  Close
   gray    Remove
 
@@ -767,6 +814,7 @@ done, another network
      -    Test VM
              connects when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   It works with your other computers from 18:42. Until then you can still remove it.
   button  Done
@@ -780,6 +828,7 @@ removing
      -    Test VM
              connects when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   It works with your other computers from 18:42.
   button  Close
@@ -799,6 +848,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              connects when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   It works with your other computers from 18:42.
   note    This phone has no passcode, so it can’t check that it’s you. Set one up in Settings first.
@@ -814,6 +864,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              connects when it’s on again
      -    This tablet
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This tablet can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   It works with your other computers from 18:42.
   note    This tablet has no screen lock, so it can’t check that it’s you. Set one up in Settings first.
@@ -829,6 +880,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              connects when it’s on again
      -    This computer
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This computer can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   It works with your other computers from 18:42.
   note    This computer has no password, so it can’t check that it’s you. Set one up first.
@@ -844,6 +896,7 @@ removing was stopped after a lost answer
      -    Test VM
              connects when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   It works with your other computers from 18:42.
   button  Close
@@ -858,6 +911,7 @@ the ten minutes are over, and nobody answers
      -    Test VM
              connects when it’s on again
      -    This phone
+  below   It also connects with computers that you add later.
   below   It can then use your sign-ins, your saved keys and your Fonsos. This phone can use it and answer its questions, and Alfonso there shows your Fonsos.
   below   Almost done. This phone still has to reach CortexKit.
   button  Done
@@ -867,6 +921,7 @@ the ten minutes of the first computer are over, and nobody answers
   title   “Test Mac” is added
   text    Now press Continue on “Test Mac”.
   below   Almost done. This phone still has to reach CortexKit.
+  below   It also connects with computers that you add later.
   button  Done
   button  Remove
 

@@ -905,21 +905,21 @@ back_in_account (value)
     target without a name: c2, 15/01/2027 tarihinden beri yeniden hesabınızda
 
 choose_computer_hub (sentence)
-    choice set: “studio” bilgisayarı tüm bilgisayarlarınızın merkezi olsun mu?
-    choice clear: Bilgisayarlarınız için merkez kullanımı durdurulsun mu?
-    choice rejoin: Bu bilgisayarın merkezi “studio” olsun mu? Diğer bilgisayarlarınız değişmez.
-    choice rejoin, on Laptop: “Laptop” bilgisayarının merkezi “studio” olsun mu? Diğer bilgisayarlarınız değişmez.
-    choice rejoin, on one without a name: Onay isteyen bilgisayarın merkezi “studio” olsun mu? Diğer bilgisayarlarınız değişmez.
-    choice rejoin_unnamed: Bu bilgisayar merkez olarak diğer bilgisayarı kullansın mı? Diğer bilgisayarlarınızda hiçbir şey değişmeyecek.
-    choice rejoin_unnamed, on Laptop: “Laptop” bilgisayarının merkezi diğer bilgisayar olsun mu? Diğer bilgisayarlarınız değişmez.
-    choice rejoin_unnamed, on one without a name: Onay isteyen bilgisayarın merkezi diğer bilgisayar olsun mu? Diğer bilgisayarlarınız değişmez.
-    choice leave: Bu bilgisayar “studio” yerine kendi merkezine dönsün mü? Diğer bilgisayarlarınız değişmez.
-    choice leave, on Laptop: “Laptop” bilgisayarı, “studio” bilgisayarını merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
-    choice leave, on one without a name: Onay isteyen bilgisayar “studio” bilgisayarını merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
-    choice leave_unnamed: Bu bilgisayar diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınızda hiçbir şey değişmeyecek.
-    choice leave_unnamed, on Laptop: “Laptop” bilgisayarı, diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
-    choice leave_unnamed, on one without a name: Onay isteyen bilgisayar diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
-    choice set, but no target: Bir bilgisayar tüm bilgisayarlarınızın merkezi olsun mu?
+    choice set: “studio” tüm bilgisayarlarınızın ana bilgisayarı yapılsın mı?
+    choice clear: Ana bilgisayar olmadan devam edilsin mi? Bu durumda bilgisayarlarınız eşitlenmez.
+    choice rejoin: Bu bilgisayar bundan sonra “studio” ile eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+    choice rejoin, on Laptop: Laptop bundan sonra “studio” ile eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+    choice rejoin, on one without a name: Onay isteyen bilgisayar bundan sonra “studio” ile eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+    choice rejoin_unnamed: Bu bilgisayar bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+    choice rejoin_unnamed, on Laptop: Laptop bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+    choice rejoin_unnamed, on one without a name: Onay isteyen bilgisayar bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+    choice leave: Bu bilgisayar, “studio” ile eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+    choice leave, on Laptop: Laptop, “studio” ile eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+    choice leave, on one without a name: Onay isteyen bilgisayar, “studio” ile eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+    choice leave_unnamed: Bu bilgisayar, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+    choice leave_unnamed, on Laptop: Laptop, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+    choice leave_unnamed, on one without a name: Onay isteyen bilgisayar, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+    choice set, but no target: Bir bilgisayar tüm bilgisayarlarınızın ana bilgisayarı yapılsın mı?
 
 confirm_pairing_with_other_computer (sentence)
     class phone, platform ios: “Pixel 9” cihazı (iOS, anahtarı: 4f7k) “studio” bilgisayarıyla eşleştirilsin mi? Yalnızca “Pixel 9” cihazında 482913 kodu görünüyorsa onaylayın. Cihaz, “studio” bilgisayarında telefonlara verilen standart erişimi alır. Oturumları ve anahtarları kullanması için orada onay gerekir.

@@ -4,8 +4,8 @@ use std::{fmt::Write as _, fs, path::Path};
 
 use all_computers::{
     Because, Below, Brief, Causes, Cell, ComputerName, Line, Next, Offer, OnComputer, Opens, Phase,
-    Progress, Reach, Refusal, RunLine, RunState, Seen, Shows, Stand, Standing, Tick, TroubledPart,
-    Update, Which, Why, line, offer, parts, table, ticks, updates, with_updates,
+    Progress, Reach, Refusal, RunLine, RunState, Seen, Shows, Stand, Standing, Stop, Tick,
+    TroubledPart, Update, Which, Why, line, offer, parts, table, ticks, updates, with_updates,
     words::{self, Says},
 };
 use sentences::{Language, Sentence, text};
@@ -346,6 +346,12 @@ fn the_window(out: &mut String, seen: &[Seen<'_>], l: Language) {
     say(words::updating(l));
     say(words::may_close(l, Device::Computer));
     say(words::may_close(l, Device::Phone));
+    for computer in [named("Oak server"), named("")] {
+        say(words::stop_after(l, &computer));
+        for others in [1, 2] {
+            say(words::stops_after(l, &computer, others));
+        }
+    }
 }
 
 fn trouble(parts: &[(&str, bool)]) -> RunState {
@@ -417,6 +423,7 @@ fn the_run(out: &mut String, l: Language) {
                     about: "1".into(),
                     then: "2".into(),
                 },
+                stop: Stop::No,
             };
             let button = ComputerName {
                 id: "2".into(),
@@ -441,6 +448,7 @@ fn the_run(out: &mut String, l: Language) {
                     .map(|id| of(id, id, &RunState::NotStarted))
                     .collect(),
                 next: Next::AskAgain { ids, because },
+                stop: Stop::No,
             };
             writeln!(out, "  {}", or_nothing(words::ask_again(l, &stand))).unwrap();
         }

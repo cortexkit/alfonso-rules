@@ -104,7 +104,7 @@ pub use offer::{Offer, Why, offer};
 pub use phone::{Below, Brief, ComputerName, Group, PartRow, Parts, home_lags, line, parts};
 pub use refused::{Refusal, Then, refused};
 pub use rules::{Cell, CountsThere, FromHere, Line, Reach, Seen, Shows, Standing, Which};
-pub use run::{Because, Next, RunLine, RunState, Stand, TroubledPart, where_it_stands};
+pub use run::{Because, Next, RunLine, RunState, Stand, Stop, TroubledPart, where_it_stands};
 pub use snapshot::{Phase, Progress, Served, Snapshot, Unreadable};
 pub use table::{Column, Table, TableRow, table};
 pub use together::{Opens, Tick, offers_all, opens, order, ticks};

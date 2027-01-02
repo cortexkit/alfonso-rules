@@ -41,7 +41,8 @@ devices.change_records_max_mb
     older: Espacio máximo para los cambios | Maximum change-record storage
 
 devices.confirm_hub_change
-    Verificar tu identidad para cambiar el centro | Verify it's you to change the message hub
+    Verificar tu identidad para cambiar el equipo principal | Verify it's you to change the main computer
+    older: Verificar tu identidad para cambiar el equipo principal | Verify it's you to change the message hub
 
 devices.confirm_sharing_on
     Verificar tu identidad para empezar a compartir | Verify it's you to turn on sharing

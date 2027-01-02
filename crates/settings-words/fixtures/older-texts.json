@@ -153,6 +153,10 @@
      "title": "Maximum change-record storage"
     },
     {
+     "path": "devices.confirm_hub_change",
+     "title": "Verify it's you to change the message hub"
+    },
+    {
      "path": "devices.max_message_mb",
      "title": "Maximum message size"
     },

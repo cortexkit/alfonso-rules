@@ -185,7 +185,7 @@ post_reply_wait = { $reason }上一条回复继续后，你的消息就会发出
 
 post_spend_check = 正在等待：目前无法检查你的支出。
 
-post_hub = 正在等待共享聊天室的电脑
+post_hub = 正在等待你的主电脑
 
 post_taken_waits = { $computer ->
      [here] { $recipient ->

@@ -243,6 +243,12 @@ The window that updates several computers
   Updating your computers
   You can close this window. The updates go on.
   You can close Alfonso. Open it again for the next computer.
+  Stop after Oak server
+  Oak server is finished first. The other one stays as it is.
+  Oak server is finished first. The others stay as they are.
+  Stop after this computer
+  This computer is finished first. The other one stays as it is.
+  This computer is finished first. The others stay as they are.
 
 How far they are
   Oak server: Waits for Oak server

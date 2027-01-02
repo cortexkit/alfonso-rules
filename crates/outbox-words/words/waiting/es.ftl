@@ -120,7 +120,7 @@ post_reply_wait = { $reason } Tu mensaje se enviará cuando se reanude la respue
 
 post_spend_check = En espera: tus gastos no se pueden comprobar en este momento.
 
-post_hub = En espera del equipo de la sala compartida
+post_hub = En espera de tu equipo principal
 
 post_taken_waits = { $computer ->
      [here] Este equipo tiene el mensaje y se lo entregará a { $recipient } en cuanto pueda.

@@ -71,6 +71,7 @@ the same network
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Hinzufügen
   button  Nicht hinzufügen
@@ -84,6 +85,7 @@ the same network, on a tablet
      -    Test VM
              sobald er wieder an ist
      -    Dieses Tablet
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Tablet kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Hinzufügen
   button  Nicht hinzufügen
@@ -97,6 +99,7 @@ the same network, on a computer
      -    Test VM
              sobald er wieder an ist
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Hinzufügen, dann bestätigen, dass du es bist
   button  Nicht hinzufügen
@@ -110,6 +113,7 @@ one that asks somebody there first
      -    Test VM
              sobald er wieder an ist
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Hinzufügen, dann bestätigen, dass du es bist
   button  Nicht hinzufügen
@@ -123,6 +127,7 @@ done, and one asks somebody there first
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   button  Fertig
 
@@ -136,6 +141,7 @@ another network
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   button  Trotzdem hinzufügen
@@ -151,6 +157,7 @@ another network, on a tablet
      -    Test VM
              sobald er wieder an ist
      -    Dieses Tablet
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Tablet kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   button  Trotzdem hinzufügen
@@ -166,6 +173,7 @@ another network, on a computer
      -    Test VM
              sobald er wieder an ist
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   button  Trotzdem hinzufügen
@@ -181,6 +189,7 @@ another network, no place
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   button  Trotzdem hinzufügen
@@ -196,6 +205,7 @@ another network, only the country
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   button  Trotzdem hinzufügen
@@ -211,6 +221,7 @@ another network, after the first press
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   check   Zum Hinzufügen noch einmal drücken
@@ -220,6 +231,7 @@ the first computer of a phone, the same network
   title   „Test Mac“ zu deinen Computern hinzufügen?
   text    Nur wenn er dir gehört und du ihn gerade einrichtest. Er ist im Netzwerk dieses Telefons.
   below   Es ist der erste Computer dieses Telefons. Dieses Telefon kann ihn sofort verwenden und seine Fragen beantworten.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   check   Hinzufügen
   button  Nicht hinzufügen
 
@@ -228,6 +240,7 @@ the first computer of a phone, another network
   strong  Er ist nicht im Netzwerk dieses Telefons.
   text    Füge ihn nur hinzu, wenn du ihn selbst einrichtest. Füge ihn nicht hinzu, wenn dir jemand diesen Code geschickt hat.
   below   Es ist der erste Computer dieses Telefons. Dieses Telefon kann ihn nach zehn Minuten verwenden und seine Fragen beantworten. Bis dahin kannst du ihn noch entfernen.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   button  Trotzdem hinzufügen
   button  Nicht hinzufügen
 
@@ -235,6 +248,7 @@ the first computer of a tablet, the same network
   title   „Test Mac“ zu deinen Computern hinzufügen?
   text    Nur wenn er dir gehört und du ihn gerade einrichtest. Er ist im Netzwerk dieses Tablets.
   below   Es ist der erste Computer dieses Tablets. Dieses Tablet kann ihn sofort verwenden und seine Fragen beantworten.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   check   Hinzufügen
   button  Nicht hinzufügen
 
@@ -243,6 +257,7 @@ the first computer of a tablet, another network
   strong  Er ist nicht im Netzwerk dieses Tablets.
   text    Füge ihn nur hinzu, wenn du ihn selbst einrichtest. Füge ihn nicht hinzu, wenn dir jemand diesen Code geschickt hat.
   below   Es ist der erste Computer dieses Tablets. Dieses Tablet kann ihn nach zehn Minuten verwenden und seine Fragen beantworten. Bis dahin kannst du ihn noch entfernen.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   button  Trotzdem hinzufügen
   button  Nicht hinzufügen
 
@@ -251,6 +266,7 @@ the first computer of a computer, the same network
   text    Nur wenn er dir gehört und du ihn gerade einrichtest. Er ist im Netzwerk dieses Computers.
   heading Er arbeitet zusammen mit
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Hinzufügen, dann bestätigen, dass du es bist
   button  Nicht hinzufügen
@@ -261,6 +277,7 @@ the first computer of a computer, another network
   text    Füge ihn nur hinzu, wenn du ihn selbst einrichtest. Füge ihn nicht hinzu, wenn dir jemand diesen Code geschickt hat.
   heading Er arbeitet zusammen mit
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   button  Trotzdem hinzufügen
@@ -273,6 +290,7 @@ a very long name
      -    The big old computer from the office on the second floor by the window · a
              jetzt an
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Ein anderer deiner Computer heißt genauso.
   check   Hinzufügen
@@ -384,6 +402,7 @@ a very long name, 50 computers
      -    The big old computer from the office on the second floor by the window · 00000049
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   below   Ein anderer deiner Computer heißt genauso.
@@ -397,6 +416,7 @@ one computer
      -    mac-studio
              jetzt an
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Hinzufügen
   button  Nicht hinzufügen
@@ -412,6 +432,7 @@ one that can’t take the yes
      -    den
              jetzt an
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Nicht verbunden mit server. Das kannst du später dort tun.
   check   Hinzufügen
@@ -426,6 +447,7 @@ two that can’t take the yes
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Nicht verbunden mit server und den. Das kannst du später auf jedem davon tun.
   check   Hinzufügen
@@ -435,6 +457,7 @@ none can take the yes
   title   „Test Mac“ zu deinen Computern hinzufügen?
   text    Nur wenn er dir gehört und du ihn gerade einrichtest. Er ist im Netzwerk dieses Telefons.
   below   Dieses Telefon kann ihn sofort verwenden und seine Fragen beantworten.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Nicht verbunden mit mac-studio, Test VM, server und den. Das kannst du später auf jedem davon tun.
   check   Hinzufügen
   button  Nicht hinzufügen
@@ -444,6 +467,7 @@ none can take the yes, another network
   strong  Er ist nicht im Netzwerk dieses Telefons.
   text    Füge ihn nur hinzu, wenn du ihn selbst einrichtest. Füge ihn nicht hinzu, wenn dir jemand diesen Code geschickt hat.
   below   Dieses Telefon kann ihn nach zehn Minuten verwenden und seine Fragen beantworten. Bis dahin kannst du ihn noch entfernen.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Nicht verbunden mit mac-studio, Test VM, server und den. Das kannst du später auf jedem davon tun.
   button  Trotzdem hinzufügen
   button  Nicht hinzufügen
@@ -453,6 +477,7 @@ none can take the yes, it only gets connected
   strong  Er ist nicht im Netzwerk dieses Telefons.
   text    Verbinde ihn nur, wenn du ihn selbst einrichtest. Verbinde ihn nicht, wenn dir jemand diesen Code geschickt hat.
   below   Dieses Telefon kann ihn nach zehn Minuten verwenden und seine Fragen beantworten.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Nicht verbunden mit mac-studio, Test VM, server und den. Das kannst du später auf jedem davon tun.
   button  Trotzdem verbinden
   button  Jetzt nicht
@@ -464,6 +489,7 @@ an earlier entry
      -    mac-studio
              jetzt an
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Er ersetzt den früheren Eintrag „Test VM“.
   check   Hinzufügen
@@ -478,6 +504,7 @@ only connect
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   check   Verbinden
   button  Jetzt nicht
@@ -492,6 +519,7 @@ only connect, another network
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein.
   button  Trotzdem verbinden
@@ -507,6 +535,7 @@ only connect, another network, after the first press
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein.
   check   Zum Verbinden noch einmal drücken
@@ -522,6 +551,7 @@ only connect, only the country
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein.
   button  Trotzdem verbinden
@@ -532,6 +562,7 @@ only connect, the first computer, another network
   strong  Er ist nicht im Netzwerk dieses Telefons.
   text    Verbinde ihn nur, wenn du ihn selbst einrichtest. Verbinde ihn nicht, wenn dir jemand diesen Code geschickt hat.
   below   Es ist der erste Computer dieses Telefons. Dieses Telefon kann ihn nach zehn Minuten verwenden und seine Fragen beantworten.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   button  Trotzdem verbinden
   button  Jetzt nicht
 
@@ -544,6 +575,7 @@ the check is open
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   gray    Hinzufügen
   button  Nicht hinzufügen
@@ -557,6 +589,7 @@ the check couldn’t reach the service
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   note    Dieses Telefon erreicht CortexKit nicht.
   check   Hinzufügen
@@ -571,6 +604,7 @@ the device has no lock
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   note    Dieses Telefon hat keinen Code und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen einen ein.
   check   Hinzufügen
@@ -585,6 +619,7 @@ the device has no lock
      -    Test VM
              sobald er wieder an ist
      -    Dieses Tablet
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Tablet kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   note    Dieses Tablet hat keine Bildschirmsperre und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen eine ein.
   check   Hinzufügen
@@ -599,6 +634,7 @@ the device has no lock
      -    Test VM
              sobald er wieder an ist
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   note    Dieser Computer hat kein Passwort und kann deshalb nicht prüfen, ob du es bist. Richte zuerst eins ein.
   check   Hinzufügen, dann bestätigen, dass du es bist
@@ -613,6 +649,7 @@ adding
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   gray    Hinzufügen
   button  Schließen
@@ -627,6 +664,7 @@ adding, another network
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   gray    Trotzdem hinzufügen
@@ -641,6 +679,7 @@ almost done
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Deine anderen Computer lassen ihn nach zehn Minuten herein. Bis dahin kannst du ihn noch entfernen.
   gray    Trotzdem hinzufügen
@@ -655,6 +694,7 @@ connecting
      -    Test VM
              sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   gray    Verbinden
   button  Schließen
@@ -668,6 +708,7 @@ can connect
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   button  Fertig
   button  „Test Mac“ öffnen
@@ -681,6 +722,7 @@ done
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   button  Fertig
   button  „Test Mac“ öffnen
@@ -694,6 +736,7 @@ done, on a computer
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   button  Fertig
 
@@ -715,6 +758,7 @@ done, after “Continue”
      -    den 4
              jetzt an
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   button  Fertig
   button  „Test Mac“ öffnen
@@ -737,6 +781,7 @@ done, and four didn’t take it
      -    den 4
              jetzt an
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   mac-studio hat „Test Mac“ nicht angenommen: Jemand hat ihn dort entfernt.
   below   Test VM hat „Test Mac“ nicht angenommen: Die beiden Computer sind schon miteinander gekoppelt.
@@ -749,12 +794,14 @@ done, the first computer, another network
   title   „Test Mac“ wurde hinzugefügt
   text    Drücke jetzt „Weiter“ auf dem Computer „Test Mac“.
   below   Dieses Telefon kann ihn ab 18:42 verwenden. Bis dahin kannst du ihn noch entfernen.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   button  Fertig
   button  Entfernen
 
 removing, the first computer
   title   „Test Mac“ wird entfernt…
   below   Dieses Telefon kann ihn ab 18:42 verwenden.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   button  Schließen
   gray    Entfernen
 
@@ -767,6 +814,7 @@ done, another network
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen. Bis dahin kannst du ihn noch entfernen.
   button  Fertig
@@ -780,6 +828,7 @@ removing
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
   button  Schließen
@@ -799,6 +848,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
   note    Dieses Telefon hat keinen Code und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen einen ein.
@@ -814,6 +864,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Tablet
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Tablet kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
   note    Dieses Tablet hat keine Bildschirmsperre und kann deshalb nicht prüfen, ob du es bist. Richte zuerst in den Einstellungen eine ein.
@@ -829,6 +880,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieser Computer
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieser Computer kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
   note    Dieser Computer hat kein Passwort und kann deshalb nicht prüfen, ob du es bist. Richte zuerst eins ein.
@@ -844,6 +896,7 @@ removing was stopped after a lost answer
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Er arbeitet ab 18:42 mit deinen anderen Computern zusammen.
   button  Schließen
@@ -858,6 +911,7 @@ the ten minutes are over, and nobody answers
      -    Test VM
              verbindet sich, sobald er wieder an ist
      -    Dieses Telefon
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   below   Der neue Computer kann dann deine Anmeldungen, deine gespeicherten Schlüssel und deine Fonsos verwenden. Dieses Telefon kann ihn verwenden und seine Fragen beantworten. Alfonso zeigt deine Fonsos auf dem neuen Computer an.
   below   Fast fertig. Dieses Telefon muss noch CortexKit erreichen.
   button  Fertig
@@ -867,6 +921,7 @@ the ten minutes of the first computer are over, and nobody answers
   title   „Test Mac“ wurde hinzugefügt
   text    Drücke jetzt „Weiter“ auf dem Computer „Test Mac“.
   below   Fast fertig. Dieses Telefon muss noch CortexKit erreichen.
+  below   Der neue Computer verbindet sich auch mit Computern, die du später hinzufügst.
   button  Fertig
   button  Entfernen
 

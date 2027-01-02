@@ -120,7 +120,7 @@ post_reply_wait = { $reason } Yanıt devam edince mesajınız gönderilecek.
 
 post_spend_check = Bekliyor: harcamalarınız şu anda kontrol edilemiyor.
 
-post_hub = Paylaşılan odanın bilgisayarı bekleniyor
+post_hub = Ana bilgisayarınız bekleniyor
 
 post_taken_waits = { $computer ->
      [here] Mesaj şu anda bu bilgisayarda. { $recipient } mesajı ilk fırsatta alacak.

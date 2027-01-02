@@ -50,6 +50,30 @@ pub(crate) struct Confirmed {
     /// The newest code with which it refused the yes or the start.
     pub(crate) refused: Option<String>,
     pub(crate) gone_on: Option<GoneOn>,
+    #[serde(default, skip_serializing_if = "Stopped::is_no")]
+    pub(crate) stopped: Stopped,
+}
+
+/// What it means for one computer that the person has stopped the run ([`Run::stops`]). It's written as shortly as it can be, because an app may have only
+/// so much room for a run of many computers.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub(crate) enum Stopped {
+    /// Nobody has stopped it, or this one was confirmed after that.
+    #[default]
+    #[serde(rename = "no")]
+    No,
+    /// This one is still followed to its end.
+    #[serde(rename = "last")]
+    AfterThis,
+    /// Nothing begins here any more.
+    #[serde(rename = "yes")]
+    BeforeThis,
+}
+
+impl Stopped {
+    fn is_no(&self) -> bool {
+        *self == Self::No
+    }
 }
 
 /// What is known about a start.
@@ -193,6 +217,7 @@ impl Run {
                 turn: 0,
                 refused: None,
                 gone_on: None,
+                stopped: Stopped::No,
             };
             match run.computers.iter_mut().find(|one| one.id == id) {
                 Some(before) if before.start.is_unread() => {}
@@ -276,6 +301,27 @@ impl Run {
             return self.clone();
         };
         self.changed(&line.id, |one| one.gone_on = Some(gone_on))
+    }
+
+    /// The person has pressed the button of [`Stop::Possible`](crate::Stop::Possible). `after` is the id of the computer in it. Store the result. Nothing
+    /// has to be sent.
+    ///
+    /// That one is followed to its end, and its start can go out once more until then, if the last one was lost. Nothing begins on the others any more, also
+    /// after the app was closed, and nobody is asked about them. Then the run is over. The yes that they keep ends by itself after two hours at the
+    /// latest, and only this app could have begun something with it.
+    #[must_use]
+    pub fn stops(&self, after: &str) -> Self {
+        let mut run = self.clone();
+        if run.computers().any(|(id, _)| id == after) {
+            for one in &mut run.computers {
+                one.stopped = if one.id == after {
+                    Stopped::AfterThis
+                } else {
+                    Stopped::BeforeThis
+                };
+            }
+        }
+        run
     }
 
     /// The ids and plans, in the order in which they were confirmed. In which order they're updated, [`where_it_stands`](crate::where_it_stands) says.

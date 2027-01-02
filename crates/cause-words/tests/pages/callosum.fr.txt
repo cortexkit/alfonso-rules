@@ -926,21 +926,21 @@ back_in_account (value)
     target without a name: c2, de retour dans votre compte depuis le 15/01/2027
 
 choose_computer_hub (sentence)
-    choice set: Faire de « studio » le centre de tous vos ordinateurs ?
-    choice clear: Arrêter d’utiliser un centre pour vos ordinateurs ?
-    choice rejoin: Utiliser « studio » comme centre ? Seul cet ordinateur change de centre.
-    choice rejoin, on Laptop: Utiliser « studio » comme centre pour Laptop ? Rien ne change pour vos autres ordinateurs.
-    choice rejoin, on one without a name: Utiliser « studio » comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
-    choice rejoin_unnamed: Utiliser l’autre ordinateur comme centre pour cet ordinateur ? Rien ne change pour vos autres ordinateurs.
-    choice rejoin_unnamed, on Laptop: Utiliser l’autre ordinateur comme centre pour Laptop ? Rien ne change pour vos autres ordinateurs.
-    choice rejoin_unnamed, on one without a name: Utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
-    choice leave: Revenir au centre propre à cet ordinateur au lieu de « studio » ? Seul cet ordinateur change.
-    choice leave, on Laptop: Revenir au centre propre à Laptop au lieu de « studio » ? Rien ne change pour vos autres ordinateurs.
-    choice leave, on one without a name: Ne plus utiliser « studio » comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
-    choice leave_unnamed: Ne plus utiliser l’autre ordinateur comme centre et réutiliser le centre propre à cet ordinateur ? Rien ne change pour vos autres ordinateurs.
-    choice leave_unnamed, on Laptop: Revenir au centre propre à Laptop au lieu de l’autre ordinateur ? Rien ne change pour vos autres ordinateurs.
-    choice leave_unnamed, on one without a name: Ne plus utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
-    choice set, but no target: Faire d’un ordinateur le centre de tous vos ordinateurs ?
+    choice set: Faire de « studio » l’ordinateur principal de tous vos ordinateurs ?
+    choice clear: Continuer sans ordinateur principal ? Vos ordinateurs ne resteront alors pas synchronisés.
+    choice rejoin: Garder cet ordinateur synchronisé avec « studio » ? Les autres ne changent pas.
+    choice rejoin, on Laptop: Garder l’ordinateur Laptop synchronisé avec « studio » à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+    choice rejoin, on one without a name: Garder l’ordinateur qui demande l’accord synchronisé avec « studio » à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+    choice rejoin_unnamed: Garder cet ordinateur synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+    choice rejoin_unnamed, on Laptop: Garder l’ordinateur Laptop synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+    choice rejoin_unnamed, on one without a name: Garder l’ordinateur qui demande l’accord synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+    choice leave: Renoncer à synchroniser cet ordinateur avec « studio » ? Il reprend ce qu’il avait avant. Les autres ne changent pas.
+    choice leave, on Laptop: Renoncer à synchroniser l’ordinateur Laptop avec « studio » ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+    choice leave, on one without a name: Renoncer à synchroniser l’ordinateur qui demande l’accord avec « studio » ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+    choice leave_unnamed: Renoncer à synchroniser cet ordinateur avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+    choice leave_unnamed, on Laptop: Renoncer à synchroniser l’ordinateur Laptop avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+    choice leave_unnamed, on one without a name: Renoncer à synchroniser l’ordinateur qui demande l’accord avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+    choice set, but no target: Faire d’un ordinateur l’ordinateur principal de tous vos ordinateurs ?
 
 confirm_pairing_with_other_computer (sentence)
     class phone, platform ios: Associer « Pixel 9 » (iOS, clé 4f7k) à « studio » ? Confirmez seulement si « Pixel 9 » affiche le code 482913. L’appareil aura sur « studio » l’accès standard des téléphones. Pour utiliser les sessions et les clés, il lui faudra une confirmation là-bas.

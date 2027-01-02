@@ -71,6 +71,7 @@ the same network
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Añadir
   button  No añadir
@@ -84,6 +85,7 @@ the same network, on a tablet
      -    Test VM
              cuando vuelva a encenderse
      -    Esta tableta
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Esta tableta puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Añadir
   button  No añadir
@@ -97,6 +99,7 @@ the same network, on a computer
      -    Test VM
              cuando vuelva a encenderse
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Añadir y luego verificar que eres tú
   button  No añadir
@@ -110,6 +113,7 @@ one that asks somebody there first
      -    Test VM
              cuando vuelva a encenderse
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Añadir y luego verificar que eres tú
   button  No añadir
@@ -123,6 +127,7 @@ done, and one asks somebody there first
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   button  Listo
 
@@ -136,6 +141,7 @@ another network
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   button  Añadir de todos modos
@@ -151,6 +157,7 @@ another network, on a tablet
      -    Test VM
              cuando vuelva a encenderse
      -    Esta tableta
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Esta tableta puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   button  Añadir de todos modos
@@ -166,6 +173,7 @@ another network, on a computer
      -    Test VM
              cuando vuelva a encenderse
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   button  Añadir de todos modos
@@ -181,6 +189,7 @@ another network, no place
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   button  Añadir de todos modos
@@ -196,6 +205,7 @@ another network, only the country
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   button  Añadir de todos modos
@@ -211,6 +221,7 @@ another network, after the first press
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   check   Pulsar otra vez para añadirlo
@@ -220,6 +231,7 @@ the first computer of a phone, the same network
   title   ¿Añadir «Test Mac» a tus equipos?
   text    Solo si es tuyo y lo estás configurando ahora mismo. Está en la red de este teléfono.
   below   Es el primer equipo de este teléfono. Este teléfono puede usarlo enseguida y responder a sus preguntas.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   check   Añadir
   button  No añadir
 
@@ -228,6 +240,7 @@ the first computer of a phone, another network
   strong  No está en la red de este teléfono.
   text    Añádelo solo si lo estás configurando tú. Si alguien te envió este código, no lo hagas.
   below   Es el primer equipo de este teléfono. Este teléfono puede usarlo después de diez minutos y responder a sus preguntas. Hasta entonces todavía puedes quitarlo.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   button  Añadir de todos modos
   button  No añadir
 
@@ -235,6 +248,7 @@ the first computer of a tablet, the same network
   title   ¿Añadir «Test Mac» a tus equipos?
   text    Solo si es tuyo y lo estás configurando ahora mismo. Está en la red de esta tableta.
   below   Es el primer equipo de esta tableta. Esta tableta puede usarlo enseguida y responder a sus preguntas.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   check   Añadir
   button  No añadir
 
@@ -243,6 +257,7 @@ the first computer of a tablet, another network
   strong  No está en la red de esta tableta.
   text    Añádelo solo si lo estás configurando tú. Si alguien te envió este código, no lo hagas.
   below   Es el primer equipo de esta tableta. Esta tableta puede usarlo después de diez minutos y responder a sus preguntas. Hasta entonces todavía puedes quitarlo.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   button  Añadir de todos modos
   button  No añadir
 
@@ -251,6 +266,7 @@ the first computer of a computer, the same network
   text    Solo si es tuyo y lo estás configurando ahora mismo. Está en la red de este equipo.
   heading Funciona junto con
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Añadir y luego verificar que eres tú
   button  No añadir
@@ -261,6 +277,7 @@ the first computer of a computer, another network
   text    Añádelo solo si lo estás configurando tú. Si alguien te envió este código, no lo hagas.
   heading Funciona junto con
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   button  Añadir de todos modos
@@ -273,6 +290,7 @@ a very long name
      -    The big old computer from the office on the second floor by the window · a
              encendido ahora
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Otro de tus equipos tiene el mismo nombre.
   check   Añadir
@@ -384,6 +402,7 @@ a very long name, 50 computers
      -    The big old computer from the office on the second floor by the window · 00000049
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   below   Otro de tus equipos tiene el mismo nombre.
@@ -397,6 +416,7 @@ one computer
      -    mac-studio
              encendido ahora
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Añadir
   button  No añadir
@@ -412,6 +432,7 @@ one that can’t take the yes
      -    den
              encendido ahora
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Sin conexión con server. Puedes conectarlo allí más tarde.
   check   Añadir
@@ -426,6 +447,7 @@ two that can’t take the yes
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Sin conexión con server y den. Puedes conectarlo más tarde en cada uno de ellos.
   check   Añadir
@@ -435,6 +457,7 @@ none can take the yes
   title   ¿Añadir «Test Mac» a tus equipos?
   text    Solo si es tuyo y lo estás configurando ahora mismo. Está en la red de este teléfono.
   below   Este teléfono puede usarlo enseguida y responder a sus preguntas.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   Sin conexión con mac-studio, Test VM, server y den. Puedes conectarlo más tarde en cada uno de ellos.
   check   Añadir
   button  No añadir
@@ -444,6 +467,7 @@ none can take the yes, another network
   strong  No está en la red de este teléfono.
   text    Añádelo solo si lo estás configurando tú. Si alguien te envió este código, no lo hagas.
   below   Este teléfono puede usarlo después de diez minutos y responder a sus preguntas. Hasta entonces todavía puedes quitarlo.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   Sin conexión con mac-studio, Test VM, server y den. Puedes conectarlo más tarde en cada uno de ellos.
   button  Añadir de todos modos
   button  No añadir
@@ -453,6 +477,7 @@ none can take the yes, it only gets connected
   strong  No está en la red de este teléfono.
   text    Conéctalo solo si lo estás configurando tú. Si alguien te envió este código, no lo hagas.
   below   Este teléfono puede usarlo después de diez minutos y responder a sus preguntas.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   Sin conexión con mac-studio, Test VM, server y den. Puedes conectarlo más tarde en cada uno de ellos.
   button  Conectar de todos modos
   button  Ahora no
@@ -464,6 +489,7 @@ an earlier entry
      -    mac-studio
              encendido ahora
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Sustituye la entrada anterior «Test VM».
   check   Añadir
@@ -478,6 +504,7 @@ only connect
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   check   Conectar
   button  Ahora no
@@ -492,6 +519,7 @@ only connect, another network
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos.
   button  Conectar de todos modos
@@ -507,6 +535,7 @@ only connect, another network, after the first press
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos.
   check   Pulsar otra vez para conectarlo
@@ -522,6 +551,7 @@ only connect, only the country
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos.
   button  Conectar de todos modos
@@ -532,6 +562,7 @@ only connect, the first computer, another network
   strong  No está en la red de este teléfono.
   text    Conéctalo solo si lo estás configurando tú. Si alguien te envió este código, no lo hagas.
   below   Es el primer equipo de este teléfono. Este teléfono puede usarlo después de diez minutos y responder a sus preguntas.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   button  Conectar de todos modos
   button  Ahora no
 
@@ -544,6 +575,7 @@ the check is open
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   gray    Añadir
   button  No añadir
@@ -557,6 +589,7 @@ the check couldn’t reach the service
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   note    Este teléfono no puede conectar con CortexKit.
   check   Añadir
@@ -571,6 +604,7 @@ the device has no lock
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   note    Este teléfono no tiene código, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
   check   Añadir
@@ -585,6 +619,7 @@ the device has no lock
      -    Test VM
              cuando vuelva a encenderse
      -    Esta tableta
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Esta tableta puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   note    Esta tableta no tiene bloqueo de pantalla, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
   check   Añadir
@@ -599,6 +634,7 @@ the device has no lock
      -    Test VM
              cuando vuelva a encenderse
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   note    Este equipo no tiene contraseña, así que no puede verificar que eres tú. Configura antes una.
   check   Añadir y luego verificar que eres tú
@@ -613,6 +649,7 @@ adding
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   gray    Añadir
   button  Cerrar
@@ -627,6 +664,7 @@ adding, another network
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   gray    Añadir de todos modos
@@ -641,6 +679,7 @@ almost done
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Tus otros equipos lo dejan entrar después de diez minutos. Hasta entonces todavía puedes quitarlo.
   gray    Añadir de todos modos
@@ -655,6 +694,7 @@ connecting
      -    Test VM
              cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   gray    Conectar
   button  Cerrar
@@ -668,6 +708,7 @@ can connect
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   button  Listo
   button  Abrir «Test Mac»
@@ -681,6 +722,7 @@ done
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   button  Listo
   button  Abrir «Test Mac»
@@ -694,6 +736,7 @@ done, on a computer
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   button  Listo
 
@@ -715,6 +758,7 @@ done, after “Continue”
      -    den 4
              encendido ahora
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   button  Listo
   button  Abrir «Test Mac»
@@ -737,6 +781,7 @@ done, and four didn’t take it
      -    den 4
              encendido ahora
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   mac-studio no aceptó «Test Mac»: alguien lo quitó allí.
   below   Test VM no aceptó «Test Mac»: los dos equipos ya están vinculados.
@@ -749,12 +794,14 @@ done, the first computer, another network
   title   Se añadió «Test Mac»
   text    Ahora pulsa «Continuar» en «Test Mac».
   below   Este teléfono puede usarlo a partir de las 18:42. Hasta entonces todavía puedes quitarlo.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   button  Listo
   button  Quitar
 
 removing, the first computer
   title   Quitando «Test Mac»…
   below   Este teléfono puede usarlo a partir de las 18:42.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   button  Cerrar
   gray    Quitar
 
@@ -767,6 +814,7 @@ done, another network
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Funciona con tus otros equipos a partir de las 18:42. Hasta entonces todavía puedes quitarlo.
   button  Listo
@@ -780,6 +828,7 @@ removing
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Funciona con tus otros equipos a partir de las 18:42.
   button  Cerrar
@@ -799,6 +848,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Funciona con tus otros equipos a partir de las 18:42.
   note    Este teléfono no tiene código, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
@@ -814,6 +864,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Esta tableta
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Esta tableta puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Funciona con tus otros equipos a partir de las 18:42.
   note    Esta tableta no tiene bloqueo de pantalla, así que no puede verificar que eres tú. Configura antes uno en Ajustes.
@@ -829,6 +880,7 @@ removing wasn’t possible, and the page was closed
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este equipo
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este equipo puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Funciona con tus otros equipos a partir de las 18:42.
   note    Este equipo no tiene contraseña, así que no puede verificar que eres tú. Configura antes una.
@@ -844,6 +896,7 @@ removing was stopped after a lost answer
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Funciona con tus otros equipos a partir de las 18:42.
   button  Cerrar
@@ -858,6 +911,7 @@ the ten minutes are over, and nobody answers
      -    Test VM
              se conecta cuando vuelva a encenderse
      -    Este teléfono
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   below   A partir de entonces, el equipo nuevo puede usar tus sesiones, tus claves de API guardadas y tus Fonsos. Este teléfono puede usarlo y responder a sus preguntas. Alfonso muestra tus Fonsos en el equipo nuevo.
   below   Ya casi está. Este teléfono todavía tiene que conectar con CortexKit.
   button  Listo
@@ -867,6 +921,7 @@ the ten minutes of the first computer are over, and nobody answers
   title   Se añadió «Test Mac»
   text    Ahora pulsa «Continuar» en «Test Mac».
   below   Ya casi está. Este teléfono todavía tiene que conectar con CortexKit.
+  below   El equipo nuevo también se conecta con los equipos que añadas más adelante.
   button  Listo
   button  Quitar
 

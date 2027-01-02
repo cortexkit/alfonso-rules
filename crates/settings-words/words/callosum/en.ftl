@@ -49,8 +49,10 @@ devices--change_records_max_mb = Maximum change-record storage (MB)
 # The name until Connected Devices 0.1.17. Remove it when nobody has that version any more.
 devices--change_records_max_mb---older = Maximum change-record storage
 
-# A protection: on this computer the person has to verify that it’s them before another computer becomes the message hub. The hub keeps the rooms together.
-devices--confirm_hub_change = Verify it’s you to change the message hub
+# A protection: on this computer the person has to verify that it’s them before another computer becomes the main computer, through which the person’s computers stay in sync.
+devices--confirm_hub_change = Verify it’s you to change the main computer
+# The name until Connected Devices 0.1.26. Remove it when nobody has that version any more.
+devices--confirm_hub_change---older = Verify it’s you to change the message hub
 
 # A protection: on this computer the person has to verify that it’s them before anything of it is shared with other devices.
 devices--confirm_sharing_on = Verify it’s you to turn on sharing

@@ -41,7 +41,8 @@ devices.change_records_max_mb
     older: Espace maximal des journaux de changements | Maximum change-record storage
 
 devices.confirm_hub_change
-    Confirmer votre identité pour changer de centre | Verify it's you to change the message hub
+    Confirmer votre identité pour changer d’ordinateur principal | Verify it's you to change the main computer
+    older: Confirmer votre identité pour changer d’ordinateur principal | Verify it's you to change the message hub
 
 devices.confirm_sharing_on
     Confirmer votre identité pour activer le partage | Verify it's you to turn on sharing

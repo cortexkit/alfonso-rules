@@ -123,7 +123,7 @@ post_reply_wait = { $reason } Deine Nachricht wird gesendet, sobald die Antwort 
 
 post_spend_check = Wartet: Deine Ausgaben können gerade nicht geprüft werden.
 
-post_hub = Wartet auf den Computer des geteilten Raums
+post_hub = Wartet auf deinen Hauptcomputer
 
 post_taken_waits = { $computer ->
      [here] Dieser Computer hat die Nachricht und gibt sie an { $recipient } weiter, sobald es geht.

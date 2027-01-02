@@ -100,6 +100,17 @@ update_one = { $computer ->
 updating_computers = Bilgisayarlarınız güncelleniyor
 may_close_window = Bu pencereyi kapatabilirsiniz. Güncellemeler devam eder.
 may_close_app = Alfonso uygulamasını kapatabilirsiniz. Sıradaki bilgisayarı güncellemek için uygulamayı yeniden açın.
+stop_after = { $computer ->
+    [unnamed] Bu bilgisayardan sonra dur
+   *[other] { $computer } bilgisayarından sonra dur
+}
+stops_after = { $computer ->
+    [unnamed] Önce bu bilgisayarın güncellemesi tamamlanır.
+   *[other] Önce { $computer } bilgisayarının güncellemesi tamamlanır.
+} { $count ->
+    [one] Diğeri olduğu gibi kalır.
+   *[other] Diğerleri olduğu gibi kalır.
+}
 
 waits_for = { $computer ->
     [unnamed] Başka bir bilgisayarı bekliyor

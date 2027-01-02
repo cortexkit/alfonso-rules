@@ -968,44 +968,44 @@ allow_unnamed_computer_to_add_devices = { $devices ->
     }
 choose_computer_hub = { $choice ->
         [set] { $target ->
-                [missing] Einen Computer zur Zentrale für alle deine Computer machen?
-               *[other] „{ $target }“ zur Zentrale für alle deine Computer machen?
+                [missing] Einen Computer zum Hauptcomputer für alle deine Computer machen?
+               *[other] „{ $target }“ zum Hauptcomputer für alle deine Computer machen?
             }
         [rejoin] { $target ->
                 [missing] { $computer ->
-                        [here] Soll dieser Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-                        [unnamed] Soll der anfragende Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-                       *[other] Soll { $computer } den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                        [here] Diesen Computer ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
+                        [unnamed] Den Computer, der um Zustimmung bittet, ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
+                       *[other] { $computer } ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
                     }
                *[other] { $computer ->
-                        [here] „{ $target }“ als Zentrale nutzen? Nur dieser Computer wechselt.
-                        [unnamed] Soll der anfragende Computer „{ $target }“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-                       *[other] Soll { $computer } den Computer „{ $target }“ als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                        [here] Diesen Computer ab jetzt mit „{ $target }“ synchron halten? Nur dieser Computer ändert sich.
+                        [unnamed] Den Computer, der um Zustimmung bittet, ab jetzt mit „{ $target }“ synchron halten? Deine anderen Computer ändern sich nicht.
+                       *[other] { $computer } ab jetzt mit „{ $target }“ synchron halten? Deine anderen Computer ändern sich nicht.
                     }
             }
         [rejoin_unnamed] { $computer ->
-                [here] Soll dieser Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-                [unnamed] Soll der anfragende Computer den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
-               *[other] Soll { $computer } den anderen Computer als Zentrale verwenden? Für deine anderen Computer ändert sich nichts.
+                [here] Diesen Computer ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
+                [unnamed] Den Computer, der um Zustimmung bittet, ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
+               *[other] { $computer } ab jetzt mit dem anderen Computer synchron halten? Deine anderen Computer ändern sich nicht.
             }
         [leave] { $target ->
                 [missing] { $computer ->
-                        [here] Den anderen Computer nicht mehr als Zentrale nutzen und stattdessen wieder die eigene Zentrale dieses Computers verwenden? Für deine anderen Computer ändert sich nichts.
-                        [unnamed] Soll der anfragende Computer nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
-                       *[other] Soll { $computer } nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+                        [here] Darauf verzichten, diesen Computer mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+                        [unnamed] Darauf verzichten, den Computer, der um Zustimmung bittet, mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+                       *[other] Darauf verzichten, den Computer { $computer } mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
                     }
                *[other] { $computer ->
-                        [here] Soll dieser Computer statt „{ $target }“ wieder die eigene Zentrale nutzen? Nur er wechselt.
-                        [unnamed] Soll der anfragende Computer nicht mehr „{ $target }“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
-                       *[other] Soll { $computer } nicht mehr „{ $target }“ als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+                        [here] Aufs Synchronisieren dieses Computers mit „{ $target }“ verzichten? Nur hier ändert sich etwas: Der alte Stand gilt wieder.
+                        [unnamed] Darauf verzichten, den Computer, der um Zustimmung bittet, mit „{ $target }“ zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+                       *[other] Darauf verzichten, den Computer { $computer } mit „{ $target }“ zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
                     }
             }
         [leave_unnamed] { $computer ->
-                [here] Den anderen Computer nicht mehr als Zentrale nutzen und stattdessen wieder die eigene Zentrale dieses Computers verwenden? Für deine anderen Computer ändert sich nichts.
-                [unnamed] Soll der anfragende Computer nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
-               *[other] Soll { $computer } nicht mehr den anderen Computer als Zentrale verwenden, sondern wieder die eigene? Für deine anderen Computer ändert sich nichts.
+                [here] Darauf verzichten, diesen Computer mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+                [unnamed] Darauf verzichten, den Computer, der um Zustimmung bittet, mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
+               *[other] Darauf verzichten, den Computer { $computer } mit dem anderen Computer zu synchronisieren? Er kehrt zu seinem früheren Stand zurück. Deine anderen Computer ändern sich nicht.
             }
-       *[clear] Keine Zentrale mehr für deine Computer verwenden?
+       *[clear] Ohne Hauptcomputer weitermachen? Deine Computer bleiben dann nicht synchron.
     }
 confirm_pairing_with_other_computer = „{ $device }“ ({ $platform ->
         [ios] iOS

@@ -1016,44 +1016,44 @@ allow_unnamed_computer_to_add_devices = { $devices ->
     }
 choose_computer_hub = { $choice ->
         [set] { $target ->
-                [missing] Faire d’un ordinateur le centre de tous vos ordinateurs ?
-               *[other] Faire de « { $target } » le centre de tous vos ordinateurs ?
+                [missing] Faire d’un ordinateur l’ordinateur principal de tous vos ordinateurs ?
+               *[other] Faire de « { $target } » l’ordinateur principal de tous vos ordinateurs ?
             }
         [rejoin] { $target ->
                 [missing] { $computer ->
-                        [here] Utiliser l’autre ordinateur comme centre pour cet ordinateur ? Rien ne change pour vos autres ordinateurs.
-                        [unnamed] Utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
-                       *[other] Utiliser l’autre ordinateur comme centre pour { $computer } ? Rien ne change pour vos autres ordinateurs.
+                        [here] Garder cet ordinateur synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+                        [unnamed] Garder l’ordinateur qui demande l’accord synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+                       *[other] Garder l’ordinateur { $computer } synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
                     }
                *[other] { $computer ->
-                        [here] Utiliser « { $target } » comme centre ? Seul cet ordinateur change de centre.
-                        [unnamed] Utiliser « { $target } » comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
-                       *[other] Utiliser « { $target } » comme centre pour { $computer } ? Rien ne change pour vos autres ordinateurs.
+                        [here] Garder cet ordinateur synchronisé avec « { $target } » ? Les autres ne changent pas.
+                        [unnamed] Garder l’ordinateur qui demande l’accord synchronisé avec « { $target } » à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+                       *[other] Garder l’ordinateur { $computer } synchronisé avec « { $target } » à partir de maintenant ? Vos autres ordinateurs ne changent pas.
                     }
             }
         [rejoin_unnamed] { $computer ->
-                [here] Utiliser l’autre ordinateur comme centre pour cet ordinateur ? Rien ne change pour vos autres ordinateurs.
-                [unnamed] Utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord ? Rien ne change pour vos autres ordinateurs.
-               *[other] Utiliser l’autre ordinateur comme centre pour { $computer } ? Rien ne change pour vos autres ordinateurs.
+                [here] Garder cet ordinateur synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+                [unnamed] Garder l’ordinateur qui demande l’accord synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
+               *[other] Garder l’ordinateur { $computer } synchronisé avec l’autre ordinateur à partir de maintenant ? Vos autres ordinateurs ne changent pas.
             }
         [leave] { $target ->
                 [missing] { $computer ->
-                        [here] Ne plus utiliser l’autre ordinateur comme centre et réutiliser le centre propre à cet ordinateur ? Rien ne change pour vos autres ordinateurs.
-                        [unnamed] Ne plus utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
-                       *[other] Revenir au centre propre à { $computer } au lieu de l’autre ordinateur ? Rien ne change pour vos autres ordinateurs.
+                        [here] Renoncer à synchroniser cet ordinateur avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+                        [unnamed] Renoncer à synchroniser l’ordinateur qui demande l’accord avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+                       *[other] Renoncer à synchroniser l’ordinateur { $computer } avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
                     }
                *[other] { $computer ->
-                        [here] Revenir au centre propre à cet ordinateur au lieu de « { $target } » ? Seul cet ordinateur change.
-                        [unnamed] Ne plus utiliser « { $target } » comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
-                       *[other] Revenir au centre propre à { $computer } au lieu de « { $target } » ? Rien ne change pour vos autres ordinateurs.
+                        [here] Renoncer à synchroniser cet ordinateur avec « { $target } » ? Il reprend ce qu’il avait avant. Les autres ne changent pas.
+                        [unnamed] Renoncer à synchroniser l’ordinateur qui demande l’accord avec « { $target } » ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+                       *[other] Renoncer à synchroniser l’ordinateur { $computer } avec « { $target } » ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
                     }
             }
         [leave_unnamed] { $computer ->
-                [here] Ne plus utiliser l’autre ordinateur comme centre et réutiliser le centre propre à cet ordinateur ? Rien ne change pour vos autres ordinateurs.
-                [unnamed] Ne plus utiliser l’autre ordinateur comme centre pour l’ordinateur qui demande votre accord et lui faire réutiliser son propre centre ? Rien ne change pour vos autres ordinateurs.
-               *[other] Revenir au centre propre à { $computer } au lieu de l’autre ordinateur ? Rien ne change pour vos autres ordinateurs.
+                [here] Renoncer à synchroniser cet ordinateur avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+                [unnamed] Renoncer à synchroniser l’ordinateur qui demande l’accord avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
+               *[other] Renoncer à synchroniser l’ordinateur { $computer } avec l’autre ordinateur ? Il reprend ce qu’il avait avant. Vos autres ordinateurs ne changent pas.
             }
-       *[clear] Arrêter d’utiliser un centre pour vos ordinateurs ?
+       *[clear] Continuer sans ordinateur principal ? Vos ordinateurs ne resteront alors pas synchronisés.
     }
 confirm_pairing_with_other_computer = Associer « { $device } » ({ $platform ->
         [ios] iOS

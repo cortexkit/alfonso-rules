@@ -239,7 +239,7 @@ Held: Vault unreachable
     Le « Coffre d’identifiants » sur cet ordinateur est injoignable pour le moment.
 
 Held: Shared room
-  En attente de l’ordinateur du salon partagé
+  En attente de votre ordinateur principal
 
 Held: Other
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named

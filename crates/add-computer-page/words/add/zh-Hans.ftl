@@ -35,6 +35,7 @@ asks_there = 会先询问那边的人
 didnt_take = 未接受它
 needs_update = 需要先更新
 
+later_ones = 新电脑也会连接到你以后添加的电脑。
 gives = 添加或连接后，新电脑可以使用你的登录状态、已保存的密钥和 Fonso。{ WORDS($device, -add-this-device) }可以使用新电脑并回答它的问题。新电脑上的 Alfonso 会显示你的 Fonso。
 first = 这是{ WORDS($device, -add-this-device) }的第一台电脑。{ WORDS($device, -add-this-device) }可以立即使用它并回答它的问题。
 first_later = 这是{ WORDS($device, -add-this-device) }的第一台电脑。{ WORDS($device, -add-this-device) }可以在十分钟后使用它并回答它的问题。在此之前，你仍可以移除它。

@@ -70,6 +70,8 @@ pub struct Computer {
     pub apply: Option<Apply>,
     /// Whether its part `broca` runs.
     pub is_well: bool,
+    /// Its part `broca` starts, and isn't well before it has.
+    pub is_coming_up: bool,
     /// Its answers leave out the plan of an update that was confirmed on this device, as the service may. They still say who confirmed it and when.
     pub leaves_plan_out: bool,
     /// No start ever reaches its CortexKit, and everything else does.
@@ -96,6 +98,7 @@ impl Computer {
             is_unpaired: false,
             apply: None,
             is_well: true,
+            is_coming_up: false,
             leaves_plan_out: false,
             never_starts: false,
             newer: None,
@@ -258,6 +261,13 @@ impl Computer {
         self.is_well = false;
     }
 
+    /// It's updated, and its part `broca` is still starting.
+    pub fn succeeds_slowly(&mut self, now_ms: i64) {
+        self.succeeds_badly();
+        self.is_coming_up = true;
+        self.apply.as_mut().unwrap().finished_at_ms = Some(now_ms + self.clock_ms);
+    }
+
     pub fn fails(&mut self, state: &'static str, result: Option<&'static str>) {
         self.end(state, result);
     }
@@ -266,6 +276,8 @@ impl Computer {
     pub fn says(&self, now_ms: i64) -> Value {
         let broca = if self.is_well {
             json!({"name": "Model Runner"})
+        } else if self.is_coming_up {
+            json!({"name": "Model Runner", "state": "starting", "health": "unknown"})
         } else {
             json!({"name": "Model Runner", "state": "failed", "health": "unknown"})
         };
@@ -480,7 +492,7 @@ impl World {
         self.step
     }
 
-    fn change(&mut self, change: impl FnOnce(&Run) -> Run) {
+    pub fn change(&mut self, change: impl FnOnce(&Run) -> Run) {
         self.run = self.run.as_ref().map(change);
     }
 
@@ -696,6 +708,11 @@ impl World {
         self.said.push((id, line.state.clone()));
     }
 
+    /// The person stops the run after this one.
+    pub fn stops(&mut self, after: &str) {
+        self.change(|run| run.stops(after));
+    }
+
     /// The app sends the start, and this becomes of it. Its answer is on its way then.
     pub fn send(&mut self, id: &str, fate: Fate) {
         let run = self.run.as_ref().unwrap();
@@ -803,6 +820,13 @@ impl World {
         let now_ms = self.now_ms;
         if ms >= SECOND {
             self.computers.iter_mut().for_each(Computer::finds_its_list);
+        }
+        // However slow it is, what it has accepted shows before the yes would have ended.
+        for computer in &mut self.computers {
+            let until = computer.yes.as_ref().map(|yes| yes.good_until_ms);
+            if until.is_some_and(|until| until <= now_ms + computer.clock_ms + MINUTE) {
+                computer.shows_its_start(now_ms);
+            }
         }
         if ms >= MINUTE {
             for computer in &mut self.computers {

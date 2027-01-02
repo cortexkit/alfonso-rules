@@ -154,6 +154,22 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.70.0
+
+**An update of several computers can be stopped after the one that is being updated** (`all-computers`). `Stand::stop` is new:
+
+- `Stop::Possible(computer)`: the button can stand there, with `words::stop_after`. When it’s pressed, take `Run::stops(&computer.id)` and store the run. Nothing has to be sent.
+- `Stop::After { computer, others }`: it was pressed, and this one is finished first. `words::stops_after` stands in the place of `words::may_close` until then, and there’s no button.
+- `Stop::No`: neither.
+
+The others say “Not started.” at once, and no question comes any more. Then the run is `Over`. If the one at work stays away, it’s `Done`, so that others can be confirmed meanwhile. It also holds after the app was closed. The yes that the others keep ends by itself. An app that makes a `Stand` itself, for example in a test, needs the new field.
+
+**The page that adds a computer says one thing more** (`add-computer-page`): “It also connects with computers that you add later.” The new computer keeps that with the person’s yes, from Connected Devices 0.1.27 on, and doesn’t ask about each of them. `Text::LaterOnes` stands below the list, before and after the yes. An app that draws the sentences of `page.below` has nothing to do; one that matches `Text` needs the new case.
+
+**A part that is still coming up after an update is no trouble yet** (`all-computers`). For a minute after the update’s end, the computer’s line says “Checking…” and the run waits, instead of asking whether to go on without it. A part that surely doesn’t run counts at once. It’s `RunState::Working` with `Phase::Check`, so there’s no new type.
+
+**Computers are “in sync” or “out of sync”** in all sentences (`cause-words`, `card-words`, `settings-words`, `outbox-words`). They share Fonsos, projects, rooms, memories and permissions through the main computer, and no sentence speaks of shared lists or a hub any more. The question of Connected Devices for choosing the main computer has the English of 0.1.27. A card of an older version has another English, so it’s shown as it came. Codes, operations and commands have their old names.
+
 ### Moving to 0.69.0
 
 **A run of updates no longer says “Didn’t finish” about a computer on which nothing began** (`all-computers`). For some minutes after a release, a computer still shows its old list. It finds the new one when its update starts, and then ends with `plan_stale` before it has changed anything.

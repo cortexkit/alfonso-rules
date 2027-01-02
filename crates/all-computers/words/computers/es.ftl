@@ -135,6 +135,17 @@ update_one = { $computer ->
 updating_computers = Actualizando tus equipos
 may_close_window = Puedes cerrar esta ventana. Las actualizaciones continúan.
 may_close_app = Puedes cerrar Alfonso. Vuelve a abrir la app para actualizar el siguiente equipo.
+stop_after = { $computer ->
+    [unnamed] Detener después de este equipo
+   *[other] Detener después de { $computer }
+}
+stops_after = { $computer ->
+    [unnamed] Primero se completará la actualización de este equipo.
+   *[other] Primero se completará la actualización de { $computer }.
+} { $count ->
+    [one] El otro se queda como está.
+   *[other] Los demás se quedan como están.
+}
 
 waits_for = { $computer ->
     [unnamed] Espera a otro equipo

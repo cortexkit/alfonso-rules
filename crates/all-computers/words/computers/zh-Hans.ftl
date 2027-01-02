@@ -100,6 +100,14 @@ update_one = { $computer ->
 updating_computers = 正在更新你的电脑
 may_close_window = 你可以关闭此窗口。更新会继续进行。
 may_close_app = 你可以关闭 Alfonso。更新下一台电脑前，请重新打开应用。
+stop_after = { $computer ->
+    [unnamed] 更新完这台电脑后停止
+   *[other] 更新完 { $computer } 后停止
+}
+stops_after = { $computer ->
+    [unnamed] 会先完成这台电脑的更新。
+   *[other] 会先完成 { $computer } 的更新。
+}其他电脑保持不变。
 
 waits_for = { $computer ->
     [unnamed] 正在等待另一台电脑

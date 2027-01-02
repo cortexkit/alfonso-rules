@@ -1200,49 +1200,49 @@ allow_unnamed_computer_to_add_devices = { $devices ->
             }
     }
 
-# Asked when changing the hub for a person's computers. Yes makes the named target computer the hub or stops using a hub, depending on choice.
+# Asked when changing the main computer. Set and clear concern all the person's computers. Rejoin keeps only this computer in sync with the other one. Leave takes
+# only this computer back to what it had before: a yes means that it's not synced. The unnamed choices come without the other computer's name.
 choose_computer_hub = { $choice ->
         [set] { $target ->
-                [missing] Make a computer the hub for all your computers?
-               *[other] Make “{ $target }” the hub for all your computers?
+                [missing] Make a computer the main computer for all your computers?
+               *[other] Make “{ $target }” the main computer for all your computers?
             }
         [rejoin] { $target ->
                 [missing] { $computer ->
-                        [here] Make this computer use the other computer as its hub? Your other computers don’t change.
-                        [unnamed] Make the computer asking for approval use the other computer as its hub? Your other computers don’t change.
-                       *[other] Make { $computer } use the other computer as its hub? Your other computers don’t change.
+                        [here] Keep this computer in sync with the other computer from now on? Your other computers don’t change.
+                        [unnamed] Keep the computer asking for approval in sync with the other computer from now on? Your other computers don’t change.
+                       *[other] Keep { $computer } in sync with the other computer from now on? Your other computers don’t change.
                     }
                *[other] { $computer ->
-                        [here] Make this computer use “{ $target }” as its hub? Your other computers don’t change.
-                        [unnamed] Make the computer asking for approval use “{ $target }” as its hub? Your other computers don’t change.
-                       *[other] Make { $computer } use “{ $target }” as its hub? Your other computers don’t change.
+                        [here] Keep this computer in sync with “{ $target }” from now on? Your other computers don’t change.
+                        [unnamed] Keep the computer asking for approval in sync with “{ $target }” from now on? Your other computers don’t change.
+                       *[other] Keep { $computer } in sync with “{ $target }” from now on? Your other computers don’t change.
                     }
             }
         [rejoin_unnamed] { $computer ->
-                [here] Make this computer use the other computer as its hub? Your other computers don’t change.
-                [unnamed] Make the computer asking for approval use the other computer as its hub? Your other computers don’t change.
-               *[other] Make { $computer } use the other computer as its hub? Your other computers don’t change.
+                [here] Keep this computer in sync with the other computer from now on? Your other computers don’t change.
+                [unnamed] Keep the computer asking for approval in sync with the other computer from now on? Your other computers don’t change.
+               *[other] Keep { $computer } in sync with the other computer from now on? Your other computers don’t change.
             }
         [leave] { $target ->
                 [missing] { $computer ->
-                        [here] Stop joining the other computer and use this computer’s own hub again? Your other computers don’t change.
-                        [unnamed] Have the computer asking for approval stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
-                       *[other] Have { $computer } stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
+                        [here] Don’t sync this computer with the other computer after all? It goes on with what it had before. Your other computers don’t change.
+                        [unnamed] Don’t sync the computer asking for approval with the other computer after all? It goes on with what it had before. Your other computers don’t change.
+                       *[other] Don’t sync { $computer } with the other computer after all? It goes on with what it had before. Your other computers don’t change.
                     }
                *[other] { $computer ->
-                        [here] Stop joining “{ $target }” and use this computer’s own hub again? Your other computers don’t change.
-                        [unnamed] Have the computer asking for approval stop using “{ $target }” as its hub and use its own hub again? Your other computers don’t change.
-                       *[other] Have { $computer } stop using “{ $target }” as its hub and use its own hub again? Your other computers don’t change.
+                        [here] Don’t sync this computer with “{ $target }” after all? It goes on with what it had before. Your other computers don’t change.
+                        [unnamed] Don’t sync the computer asking for approval with “{ $target }” after all? It goes on with what it had before. Your other computers don’t change.
+                       *[other] Don’t sync { $computer } with “{ $target }” after all? It goes on with what it had before. Your other computers don’t change.
                     }
             }
         [leave_unnamed] { $computer ->
-                [here] Stop joining the other computer and use this computer’s own hub again? Your other computers don’t change.
-                [unnamed] Have the computer asking for approval stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
-               *[other] Have { $computer } stop using the other computer as its hub and use its own hub again? Your other computers don’t change.
+                [here] Don’t sync this computer with the other computer after all? It goes on with what it had before. Your other computers don’t change.
+                [unnamed] Don’t sync the computer asking for approval with the other computer after all? It goes on with what it had before. Your other computers don’t change.
+               *[other] Don’t sync { $computer } with the other computer after all? It goes on with what it had before. Your other computers don’t change.
             }
-       *[clear] Stop using a hub for your computers?
+       *[clear] Go on without a main computer? Your computers then don’t stay in sync.
     }
-
 # Asked while pairing a device to another computer. Yes pairs it if the displayed digits match. Device and target are names; platform is the device's operating system, key its short fingerprint. Class says whether the device is a phone or desktop app and how it can gain access to sign-ins and keys.
 confirm_pairing_with_other_computer = Pair “{ $device }” ({ $platform ->
         [ios] iOS

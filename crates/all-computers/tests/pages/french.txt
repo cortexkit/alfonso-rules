@@ -243,6 +243,12 @@ The window that updates several computers
   Mise à jour de vos ordinateurs
   Vous pouvez fermer cette fenêtre. Les mises à jour continuent.
   Vous pouvez fermer Alfonso. Rouvrez l’app pour mettre à jour l’ordinateur suivant.
+  Arrêter après Oak server
+  La mise à jour sur Oak server se termine d’abord. L’autre ordinateur reste tel quel.
+  La mise à jour sur Oak server se termine d’abord. Les autres restent tels quels.
+  Arrêter après cet ordinateur
+  La mise à jour de cet ordinateur se termine d’abord. L’autre ordinateur reste tel quel.
+  La mise à jour de cet ordinateur se termine d’abord. Les autres restent tels quels.
 
 How far they are
   Oak server: Attend Oak server

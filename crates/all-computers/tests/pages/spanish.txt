@@ -243,6 +243,12 @@ The window that updates several computers
   Actualizando tus equipos
   Puedes cerrar esta ventana. Las actualizaciones continúan.
   Puedes cerrar Alfonso. Vuelve a abrir la app para actualizar el siguiente equipo.
+  Detener después de Oak server
+  Primero se completará la actualización de Oak server. El otro se queda como está.
+  Primero se completará la actualización de Oak server. Los demás se quedan como están.
+  Detener después de este equipo
+  Primero se completará la actualización de este equipo. El otro se queda como está.
+  Primero se completará la actualización de este equipo. Los demás se quedan como están.
 
 How far they are
   Oak server: Espera a Oak server

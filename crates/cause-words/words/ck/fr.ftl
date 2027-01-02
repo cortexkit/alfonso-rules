@@ -498,17 +498,17 @@ join_unconfirmed = On ne sait pas si le regroupement de vos ordinateurs a commen
 list_not_usable = La liste des nouvelles versions n’a pas pu être utilisée.
     .help = Réessayez plus tard.
 lists_parted = { $computer ->
-        [missing] Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
-        [unnamed] Vos ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
-       *[other] { $computer } et vos autres ordinateurs ont modifié chacun de leur côté leurs listes partagées de Fonsos et de projets. Rien n’est perdu.
+        [missing] Vos ordinateurs ne sont plus synchronisés : chacun a modifié vos Fonsos et vos projets de son côté. Rien n’est perdu.
+        [unnamed] Vos ordinateurs ne sont plus synchronisés : chacun a modifié vos Fonsos et vos projets de son côté. Rien n’est perdu.
+       *[other] { $computer } n’est plus synchronisé avec vos autres ordinateurs : chacun a modifié vos Fonsos et vos projets de son côté. Rien n’est perdu.
     }
     .help = Mettez à jour « { -fonsos-and-projects } », puis réessayez.
 permission_recovery_unavailable = Pour récupérer les autorisations, il faut une version plus récente d’« { -connected-devices } ».
     .help = Mettez à jour « { -connected-devices } », puis réessayez.
-split_blocked = Les listes partagées de Fonsos et de projets n’ont pas été réunies.
+split_blocked = Vos ordinateurs n’ont pas été resynchronisés.
     .help = Réessayez. Si cela ne fonctionne toujours pas, envoyez un rapport de diagnostic.
-split_report_changed = Les listes partagées de Fonsos et de projets ont encore changé pendant que vous les consultiez.
-    .help = Consultez les nouvelles listes avant de les réunir.
+split_report_changed = Vos Fonsos ou vos projets ont encore changé pendant que vous consultiez les différences.
+    .help = Consultez les nouvelles différences avant de resynchroniser vos ordinateurs.
 message_hub_missing = Les salons, les dossiers et les souvenirs ne peuvent pas encore être partagés, car aucun de vos ordinateurs n’est l’ordinateur principal.
     .help = Choisissez votre ordinateur principal.
 message_hub_not_chosen = Aucun de vos ordinateurs associés n’est encore l’ordinateur principal.

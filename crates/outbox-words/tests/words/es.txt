@@ -239,7 +239,7 @@ Held: Vault unreachable
     No se puede conectar ahora con la «Bóveda de credenciales» de este equipo.
 
 Held: Shared room
-  En espera del equipo de la sala compartida
+  En espera de tu equipo principal
 
 Held: Other
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named

@@ -268,6 +268,7 @@ impl<Zone: TimeZone> Say<'_, Zone> {
             Text::SeenAt(place) => self.seen(place),
             Text::OnlyYourself => self.seen(&Place::default()),
             Text::Gives => w::gives(l, device),
+            Text::LaterOnes => w::later_ones(l),
             Text::First => w::first(l, device),
             Text::FirstLater { can_remove: true } => w::first_later(l, device),
             Text::FirstLater { can_remove: false } => w::first_later_only(l, device),

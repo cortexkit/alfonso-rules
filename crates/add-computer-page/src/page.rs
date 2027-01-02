@@ -111,6 +111,9 @@ pub enum Text {
     OnlyYourself,
     /// Everything that the yes gives.
     Gives,
+    /// It also connects with computers that are added later, and nobody is asked on it about each of them. That belongs to the yes, so it stands on every
+    /// page on which the yes is given.
+    LaterOnes,
     /// Instead of the rows and [`Text::Gives`]: it's the first computer of this device.
     First,
     /// The same from another network.

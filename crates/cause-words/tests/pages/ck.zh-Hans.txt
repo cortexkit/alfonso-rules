@@ -831,9 +831,9 @@ list_not_usable
         help: 请稍后重试。
 
 lists_parted
-    all: studio 和你的其他电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
+    all: studio 与你的其他电脑已不同步：每台电脑都各自更改了你的 Fonso 和项目。没有丢失任何内容。
         help: 请更新“Fonso 与项目”，然后重试。
-    computer without a name: 你的电脑各自更改了共享的 Fonso 和项目列表。没有丢失任何内容。
+    computer without a name: 你的电脑之间已不同步：每台电脑都各自更改了你的 Fonso 和项目。没有丢失任何内容。
         help: 请更新“Fonso 与项目”，然后重试。
 
 look_at_permissions
@@ -1952,12 +1952,12 @@ space_unknown
         short: 所需空间不明。没有任何更改。
 
 split_blocked
-    all: 共享的 Fonso 和项目列表没有合并。
+    all: 你的电脑没有重新同步。
         help: 请重试。如果仍然不行，请发送诊断报告。
 
 split_report_changed
-    all: 你查看期间，共享的 Fonso 和项目列表又发生了变化。
-        help: 请先查看新的列表，再合并。
+    all: 你查看差异期间，你的 Fonso 或项目又发生了变化。
+        help: 请先查看新的差异，再重新同步。
 
 stack_container_unproven
     all: 没有停止 Claude Code，因为无法确定它是否属于此次安装的 CortexKit。

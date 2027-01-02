@@ -35,6 +35,7 @@ asks_there = demande d’abord à quelqu’un sur place
 didnt_take = ne l’a pas accepté
 needs_update = doit d’abord être mis à jour
 
+later_ones = Le nouvel ordinateur se connecte aussi aux ordinateurs que vous ajouterez plus tard.
 gives = Le nouvel ordinateur pourra alors utiliser vos sessions, vos clés enregistrées et vos Fonsos. { WORDS($device, -add-this-device-first) } peut l’utiliser et répondre à ses questions. Alfonso affiche vos Fonsos sur le nouvel ordinateur.
 first = C’est le premier ordinateur de { WORDS($device, -add-this-device) }. { WORDS($device, -add-this-device-first) } peut l’utiliser tout de suite et répondre à ses questions.
 first_later = C’est le premier ordinateur de { WORDS($device, -add-this-device) }. { WORDS($device, -add-this-device-first) } peut l’utiliser au bout de dix minutes et répondre à ses questions. D’ici là, vous pouvez encore le retirer.

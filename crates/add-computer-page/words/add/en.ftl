@@ -78,6 +78,8 @@ needs_update = needs an update first
 
 ## Below the rows of the question. They stay there after the yes.
 
+# Right below the list, before the next one. Below “first” and “only_this” as well. The new computer saves with this yes that it accepts computers that the same person adds later, and doesn’t ask about each of them. It’s part of what the person says yes to.
+later_ones = It also connects with computers that you add later.
 # Everything that the yes gives.
 gives = It can then use your sign-ins, your saved keys and your Fonsos. { WORDS($device, -add-this-device-first) } can use it and answer its questions, and Alfonso there shows your Fonsos.
 # In the place of the rows: this phone isn’t paired with any computer yet.

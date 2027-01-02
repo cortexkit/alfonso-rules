@@ -35,6 +35,7 @@ asks_there = önce oradaki kişiye sorar
 didnt_take = kabul etmedi
 needs_update = önce güncellenmeli
 
+later_ones = Yeni bilgisayar, sonradan ekleyeceğiniz bilgisayarlara da bağlanır.
 gives = Yeni bilgisayar bundan sonra oturumlarınızı, kayıtlı anahtarlarınızı ve Fonsolarınızı kullanabilir. { WORDS($device, -add-this-device-first) } onu kullanabilir ve sorularını cevaplayabilir. Yeni bilgisayardaki Alfonso da Fonsolarınızı gösterir.
 first = { WORDS($device, -add-this-device-first-of) } ilk bilgisayarı. { WORDS($device, -add-this-device-first) } onu hemen kullanabilir ve sorularını cevaplayabilir.
 first_later = { WORDS($device, -add-this-device-first-of) } ilk bilgisayarı. { WORDS($device, -add-this-device-first) } onu on dakika sonra kullanabilir ve sorularını cevaplayabilir. O zamana kadar onu kaldırabilirsiniz.

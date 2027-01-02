@@ -572,21 +572,21 @@ join_unconfirmed = It isn’t clear whether joining your computers has begun.
 list_not_usable = The list of new versions couldn’t be used.
     .help = Try again later.
 lists_parted = { $computer ->
-        [missing] Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
-        [unnamed] Your computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
-       *[other] { $computer } and your other computers have changed their shared lists of Fonsos and projects separately. Nothing is lost.
+        [missing] Your computers are out of sync: each of them has changed your Fonsos and projects on its own. Nothing is lost.
+        [unnamed] Your computers are out of sync: each of them has changed your Fonsos and projects on its own. Nothing is lost.
+       *[other] { $computer } is out of sync with your other computers: each has changed your Fonsos and projects on its own. Nothing is lost.
     }
     .help = Update { -fonsos-and-projects }, then try again.
-# While shared lists that went apart are joined, some permissions have to be got back from the other computers. An older part can’t do that.
+# While computers that are out of sync are synced again, some permissions have to be got back from the other computers. An older part can’t do that.
 permission_recovery_unavailable = Getting the permissions back needs a newer version of { -connected-devices }.
     .help = Update { -connected-devices }, then try again.
-# Joining lists that went apart didn’t happen. The service has several reasons for it and gives none here, so nothing is said about why, or about what
+# Syncing computers again that are out of sync didn’t happen. The service has several reasons for it and gives none here, so nothing is said about why, or about what
 # was changed.
-split_blocked = The shared lists of Fonsos and projects weren’t joined.
+split_blocked = Your computers weren’t synced again.
     .help = Try again. If it still doesn’t work, send a diagnostic report.
-# The lists were shown side by side, and one of them changed before the yes.
-split_report_changed = The shared lists of Fonsos and projects changed again while you were looking at them.
-    .help = Look at the new lists before you join them.
+# The differences between the computers were shown, and something changed there before the yes.
+split_report_changed = Your Fonsos or projects changed again while you were looking at the differences.
+    .help = Look at the new differences before you sync again.
 message_hub_missing = Rooms, folders and memories can’t be shared yet, because none of your computers is the main computer.
     .help = Choose your main computer.
 message_hub_not_chosen = None of your paired computers is the main computer yet.

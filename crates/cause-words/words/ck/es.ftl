@@ -498,17 +498,17 @@ join_unconfirmed = No está claro si la unión de tus equipos ha empezado.
 list_not_usable = No se pudo usar la lista de versiones nuevas.
     .help = Vuelve a intentarlo más tarde.
 lists_parted = { $computer ->
-        [missing] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
-        [unnamed] Tus equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
-       *[other] { $computer } y tus otros equipos han modificado por separado sus listas compartidas de Fonsos y proyectos. No se ha perdido nada.
+        [missing] Tus equipos ya no están sincronizados: cada uno ha modificado tus Fonsos y proyectos por su cuenta. No se ha perdido nada.
+        [unnamed] Tus equipos ya no están sincronizados: cada uno ha modificado tus Fonsos y proyectos por su cuenta. No se ha perdido nada.
+       *[other] { $computer } ya no está sincronizado con tus otros equipos: cada uno ha modificado tus Fonsos y proyectos por su cuenta. No se ha perdido nada.
     }
     .help = Actualiza «{ -fonsos-and-projects }» y vuelve a intentarlo.
 permission_recovery_unavailable = Para recuperar los permisos hace falta una versión más reciente de «{ -connected-devices }».
     .help = Actualiza «{ -connected-devices }» y vuelve a intentarlo.
-split_blocked = No se han unido las listas compartidas de Fonsos y proyectos.
+split_blocked = No se han vuelto a sincronizar tus equipos.
     .help = Vuelve a intentarlo. Si sigue sin funcionar, envía un informe de diagnóstico.
-split_report_changed = Las listas compartidas de Fonsos y proyectos han vuelto a cambiar mientras las revisabas.
-    .help = Mira las listas nuevas antes de unirlas.
+split_report_changed = Tus Fonsos o proyectos han vuelto a cambiar mientras mirabas las diferencias.
+    .help = Mira las diferencias nuevas antes de volver a sincronizar.
 message_hub_missing = Aún no se pueden compartir salas, carpetas ni recuerdos, porque ninguno de tus equipos es el equipo principal.
     .help = Elige tu equipo principal.
 message_hub_not_chosen = Ninguno de tus equipos vinculados es todavía el equipo principal.

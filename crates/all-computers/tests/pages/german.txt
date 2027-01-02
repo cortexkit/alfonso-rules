@@ -243,6 +243,12 @@ The window that updates several computers
   Deine Computer werden aktualisiert
   Du kannst dieses Fenster schließen. Die Updates laufen weiter.
   Du kannst Alfonso schließen. Öffne die App wieder, um den nächsten Computer zu aktualisieren.
+  Nach Oak server anhalten
+  Das Update von Oak server läuft noch zu Ende. Der andere Computer bleibt, wie er ist.
+  Das Update von Oak server läuft noch zu Ende. Die anderen bleiben, wie sie sind.
+  Nach diesem Computer anhalten
+  Das Update dieses Computers läuft noch zu Ende. Der andere Computer bleibt, wie er ist.
+  Das Update dieses Computers läuft noch zu Ende. Die anderen bleiben, wie sie sind.
 
 How far they are
   Oak server: Wartet auf Oak server

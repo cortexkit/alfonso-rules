@@ -239,7 +239,7 @@ Held: Vault unreachable
     Bu bilgisayardaki Kimlik Bilgileri Kasası bölümüne şu anda ulaşılamıyor.
 
 Held: Shared room
-  Paylaşılan odanın bilgisayarı bekleniyor
+  Ana bilgisayarınız bekleniyor
 
 Held: Other
   Fonso / Android named, Fonso / iPhone named, Fonso / iPad named, Fonso / computer remote named

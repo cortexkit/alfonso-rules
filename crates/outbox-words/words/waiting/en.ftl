@@ -124,7 +124,7 @@ post_reply_wait = { $reason } Your message goes out when the reply goes on.
 
 post_spend_check = Waiting: your spending can’t be checked right now.
 
-post_hub = Waiting for the shared room’s computer
+post_hub = Waiting for your main computer
 
 post_taken_waits = { $computer ->
      [here] This computer has it and gives it to { $recipient } as soon as it can.

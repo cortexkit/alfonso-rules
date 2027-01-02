@@ -958,44 +958,44 @@ allow_unnamed_computer_to_add_devices = { $devices ->
     }
 choose_computer_hub = { $choice ->
         [set] { $target ->
-                [missing] Bir bilgisayar tüm bilgisayarlarınızın merkezi olsun mu?
-               *[other] “{ $target }” bilgisayarı tüm bilgisayarlarınızın merkezi olsun mu?
+                [missing] Bir bilgisayar tüm bilgisayarlarınızın ana bilgisayarı yapılsın mı?
+               *[other] “{ $target }” tüm bilgisayarlarınızın ana bilgisayarı yapılsın mı?
             }
         [rejoin] { $target ->
                 [missing] { $computer ->
-                        [here] Bu bilgisayar merkez olarak diğer bilgisayarı kullansın mı? Diğer bilgisayarlarınızda hiçbir şey değişmeyecek.
-                        [unnamed] Onay isteyen bilgisayarın merkezi diğer bilgisayar olsun mu? Diğer bilgisayarlarınız değişmez.
-                       *[other] “{ $computer }” bilgisayarının merkezi diğer bilgisayar olsun mu? Diğer bilgisayarlarınız değişmez.
+                        [here] Bu bilgisayar bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+                        [unnamed] Onay isteyen bilgisayar bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+                       *[other] { $computer } bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
                     }
                *[other] { $computer ->
-                        [here] Bu bilgisayarın merkezi “{ $target }” olsun mu? Diğer bilgisayarlarınız değişmez.
-                        [unnamed] Onay isteyen bilgisayarın merkezi “{ $target }” olsun mu? Diğer bilgisayarlarınız değişmez.
-                       *[other] “{ $computer }” bilgisayarının merkezi “{ $target }” olsun mu? Diğer bilgisayarlarınız değişmez.
+                        [here] Bu bilgisayar bundan sonra “{ $target }” ile eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+                        [unnamed] Onay isteyen bilgisayar bundan sonra “{ $target }” ile eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+                       *[other] { $computer } bundan sonra “{ $target }” ile eşitlensin mi? Diğer bilgisayarlarınız değişmez.
                     }
             }
         [rejoin_unnamed] { $computer ->
-                [here] Bu bilgisayar merkez olarak diğer bilgisayarı kullansın mı? Diğer bilgisayarlarınızda hiçbir şey değişmeyecek.
-                [unnamed] Onay isteyen bilgisayarın merkezi diğer bilgisayar olsun mu? Diğer bilgisayarlarınız değişmez.
-               *[other] “{ $computer }” bilgisayarının merkezi diğer bilgisayar olsun mu? Diğer bilgisayarlarınız değişmez.
+                [here] Bu bilgisayar bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+                [unnamed] Onay isteyen bilgisayar bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
+               *[other] { $computer } bundan sonra diğer bilgisayarla eşitlensin mi? Diğer bilgisayarlarınız değişmez.
             }
         [leave] { $target ->
                 [missing] { $computer ->
-                        [here] Bu bilgisayar diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınızda hiçbir şey değişmeyecek.
-                        [unnamed] Onay isteyen bilgisayar diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
-                       *[other] “{ $computer }” bilgisayarı, diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
+                        [here] Bu bilgisayar, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+                        [unnamed] Onay isteyen bilgisayar, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+                       *[other] { $computer }, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
                     }
                *[other] { $computer ->
-                        [here] Bu bilgisayar “{ $target }” yerine kendi merkezine dönsün mü? Diğer bilgisayarlarınız değişmez.
-                        [unnamed] Onay isteyen bilgisayar “{ $target }” bilgisayarını merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
-                       *[other] “{ $computer }” bilgisayarı, “{ $target }” bilgisayarını merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
+                        [here] Bu bilgisayar, “{ $target }” ile eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+                        [unnamed] Onay isteyen bilgisayar, “{ $target }” ile eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+                       *[other] { $computer }, “{ $target }” ile eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
                     }
             }
         [leave_unnamed] { $computer ->
-                [here] Bu bilgisayar diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınızda hiçbir şey değişmeyecek.
-                [unnamed] Onay isteyen bilgisayar diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
-               *[other] “{ $computer }” bilgisayarı, diğer bilgisayarı merkez olarak kullanmayı bırakıp yeniden kendi merkezini kullansın mı? Diğer bilgisayarlarınız değişmez.
+                [here] Bu bilgisayar, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+                [unnamed] Onay isteyen bilgisayar, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
+               *[other] { $computer }, diğer bilgisayarla eşitlenmekten vazgeçsin mi? Önceki içeriğiyle devam eder. Diğer bilgisayarlarınız değişmez.
             }
-       *[clear] Bilgisayarlarınız için merkez kullanımı durdurulsun mu?
+       *[clear] Ana bilgisayar olmadan devam edilsin mi? Bu durumda bilgisayarlarınız eşitlenmez.
     }
 confirm_pairing_with_other_computer = “{ $device }” cihazı ({ $platform ->
         [ios] iOS

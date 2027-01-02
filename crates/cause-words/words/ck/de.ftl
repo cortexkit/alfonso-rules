@@ -488,17 +488,17 @@ join_unconfirmed = Es ist nicht klar, ob das Zusammenführen deiner Computer beg
 list_not_usable = Die Liste der neuen Versionen war nicht verwendbar.
     .help = Versuch es später noch einmal.
 lists_parted = { $computer ->
-        [missing] Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
-        [unnamed] Deine Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
-       *[other] { $computer } und deine anderen Computer haben ihre geteilten Listen der Fonsos und Projekte getrennt voneinander geändert. Es ist nichts verloren.
+        [missing] Deine Computer sind nicht mehr synchron: Jeder hat deine Fonsos und Projekte separat geändert. Es ist nichts verloren.
+        [unnamed] Deine Computer sind nicht mehr synchron: Jeder hat deine Fonsos und Projekte separat geändert. Es ist nichts verloren.
+       *[other] { $computer } ist nicht mehr mit deinen anderen Computern synchron: Jeder hat deine Fonsos und Projekte separat geändert. Es ist nichts verloren.
     }
     .help = Aktualisiere „{ -fonsos-and-projects }“ und versuch es dann noch einmal.
 permission_recovery_unavailable = Um die Berechtigungen zurückzuholen, ist eine neuere Version von „{ -connected-devices }“ nötig.
     .help = Aktualisiere „{ -connected-devices }“ und versuch es dann noch einmal.
-split_blocked = Die geteilten Listen der Fonsos und Projekte wurden nicht zusammengeführt.
+split_blocked = Deine Computer wurden nicht wieder synchronisiert.
     .help = Versuch es noch einmal. Wenn es weiterhin nicht klappt, sende einen Diagnosebericht.
-split_report_changed = Die geteilten Listen der Fonsos und Projekte haben sich noch einmal geändert, während du sie angesehen hast.
-    .help = Sieh dir die neuen Listen an, bevor du sie zusammenführst.
+split_report_changed = Deine Fonsos oder Projekte haben sich noch einmal geändert, während du dir die Unterschiede angesehen hast.
+    .help = Sieh dir die neuen Unterschiede an, bevor du wieder synchronisierst.
 message_hub_missing = Räume, Ordner und Gedächtniseinträge lassen sich noch nicht teilen, weil keiner deiner Computer der Hauptcomputer ist.
     .help = Wähle deinen Hauptcomputer.
 message_hub_not_chosen = Noch ist keiner deiner gekoppelten Computer der Hauptcomputer.

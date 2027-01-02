@@ -201,6 +201,19 @@ updating_computers = Updating your computers
 may_close_window = You can close this window. The updates go on.
 # Below that, on a phone. The update that is under way goes on without the phone, and only the phone starts the next one.
 may_close_app = You can close Alfonso. Open it again for the next computer.
+# A button below the lines, while one computer is being updated and others would follow. After it was pressed, that one is finished, and the others aren’t updated. $computer: the one that is being updated.
+stop_after = { $computer ->
+    [unnamed] Stop after this computer
+   *[other] Stop after { $computer }
+}
+# In the place of “You can close this window.” after that button was pressed, until $computer is finished. $count: how many computers aren’t updated.
+stops_after = { $computer ->
+    [unnamed] This computer is finished first.
+   *[other] { $computer } is finished first.
+} { $count ->
+    [one] The other one stays as it is.
+   *[other] The others stay as they are.
+}
 
 ## One line for each computer in that window. The computer’s name stands in front of it or above it.
 

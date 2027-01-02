@@ -84,6 +84,7 @@ fn page_4_asks_in_the_same_network() {
             "- mac-studio | on now",
             "- Test VM | when it’s on again",
             "- This phone | ",
+            "It also connects with computers that you add later.",
             GIVES,
             "[Add]",
             "[Don’t add]"
@@ -107,6 +108,7 @@ fn page_5_warns_about_another_network() {
             "- mac-studio | on now",
             "- Test VM | when it’s on again",
             "- This phone | ",
+            "It also connects with computers that you add later.",
             GIVES,
             "Your other computers let it in after ten minutes. Until then you can still remove it.",
             "[Add it anyway]",
@@ -150,6 +152,7 @@ fn page_6_is_for_the_first_computer() {
             "Add “Test Mac” to your computers?",
             "Only if it’s yours and you’re setting it up right now. It’s in this phone’s network.",
             "It’s this phone’s first computer. This phone can use it at once and answer its questions.",
+            "It also connects with computers that you add later.",
             "[Add]",
             "[Don’t add]"
         ]
@@ -238,6 +241,7 @@ fn page_9_is_done() {
             "- mac-studio | connected",
             "- Test VM | connects when it’s on again",
             "- This phone | ",
+            "It also connects with computers that you add later.",
             GIVES,
             "[Done]",
             "[Open “Test Mac”]"

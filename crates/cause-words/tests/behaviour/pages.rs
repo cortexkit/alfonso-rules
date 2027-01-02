@@ -19,7 +19,7 @@ use crate::{history, questions, told_when};
 #[test]
 fn a_hub_question_fits_with_the_whole_name_sent_by_the_computer() {
     let mut over = Vec::new();
-    for (choice, limit) in [("rejoin", 128), ("leave", 111)] {
+    for (choice, limit) in [("rejoin", 118), ("leave", 86)] {
         for target in ["山".repeat(limit), format!("{}…", "a".repeat(limit - 1))] {
             let input =
                 json!({"code":"choose_computer_hub", "values":{"choice":choice,"target":target}});

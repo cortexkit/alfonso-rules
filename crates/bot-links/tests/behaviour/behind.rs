@@ -432,7 +432,7 @@ fn removing_a_bot_says_what_goes_and_what_stays() {
     let (_, [_, text, ..]) = remove(Chats::empty().with_bot("telegram", json!({})), "telegram");
     assert_eq!(
         text,
-        "Its token is deleted. People there can’t write to Clio any more. The bot itself stays at Telegram until you delete it there."
+        "Its token is deleted on all your computers. People there can’t write to Clio any more. The bot itself stays at Telegram until you delete it there."
     );
     let begun = Chats::empty().with_state("discord", "needs_you", "not_in_a_server");
     let (button, [title, _, yes, _]) = remove(begun, "discord");
@@ -445,6 +445,35 @@ fn removing_a_bot_says_what_goes_and_what_stays() {
     assert!(
         text.ends_with("If Slack has made the app already, it stays there until you delete it.")
     );
+}
+
+/// On a phone the vault asks before it deletes the saved token. The sign for that stands on the yes of the question, because the press leads there, and
+/// the change itself doesn't wait for an answer.
+#[test]
+fn a_removal_on_a_phone_shows_the_check_if_a_saved_token_goes_with_it() {
+    let saved = || json!({"credential": "apikey:juniper"});
+    for (device, service, more, shows) in [
+        (Device::Phone, "telegram", saved(), true),
+        (Device::Phone, "telegram", json!({}), false),
+        // For Slack the computer deletes the tokens itself.
+        (Device::Phone, "slack", saved(), false),
+        (Device::ItsComputer, "telegram", saved(), false),
+        (Device::OtherComputer, "telegram", saved(), false),
+    ] {
+        let fonso = fonso_on("agent_clio", "Clio", device);
+        let list = Chats::empty().with_bot(service, more).read();
+        let page = behind(&fonso, &list, &format!("cb_{service}"));
+        let Does::Ask(question) = &page.remove.does else {
+            panic!("it asks first")
+        };
+        assert!(!page.remove.asks_check());
+        assert_eq!(question.yes.asks_check(), shows, "{device:?} {service}");
+        let change = change(&page.remove);
+        assert_eq!(
+            (change.asks_check(), change.asks_afterwards()),
+            (false, shows)
+        );
+    }
 }
 
 /// Somebody who keeps the old computer running removes only what the new one has of the bot, and the bot still answers from the old one.

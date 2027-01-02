@@ -319,6 +319,12 @@ Package · Where it can be removed
   Abre Alfonso en un equipo para quitarlo.
   Abre Alfonso en un equipo para quitarlo.
 
+Package · By a link from the website
+  Leyendo el catálogo…
+  No hay ningún «@example/flow-board» en el catálogo.
+  Ahora no se puede conectar con el catálogo.
+  Reintentar
+
 Package · Why there's no button
   Comprobando…
   Este paquete ya no está en el catálogo.

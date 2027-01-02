@@ -10,6 +10,19 @@ agent_moving
     all: The Fonso is moving to another computer.
         help: No new runs start during the move. Some automations may need approval afterwards.
 
+agent_rests
+    all: This computer was removed from your account, so this Fonso rests here for now.
+        help: Its automations go on by themselves once you let it work there again.
+    on studio: studio was removed from your account, so this Fonso rests there for now.
+        help: Its automations go on by themselves once you let it work there again.
+    on one without a name: That computer was removed from your account, so this Fonso rests there for now.
+        help: Its automations go on by themselves once you let it work there again.
+
+agent_rests_other
+    all: This Fonso rests on this computer for now.
+    on studio: This Fonso rests on studio for now.
+    on one without a name: This Fonso rests on that computer for now.
+
 agent_retired
     all: This automation needs a Fonso that has been retired.
         help: Ask a Fonso to set it up without the retired Fonso.

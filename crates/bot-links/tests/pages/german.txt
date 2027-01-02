@@ -198,7 +198,7 @@
       ? Für alle deine Fonsos auf Telegram zulassen? / Pia kann dann allen deinen Fonsos mit einem Bot auf Telegram Aufgaben geben, auch denen, die dort erst später einen Bot bekommen. / Für alle meine Fonsos auf Telegram zulassen / Abbrechen
   Clio antwortet allen anderen auf Englisch, dass nur die Personen Anfragen schicken können, die du zugelassen hast. Was deine Zustimmung braucht, beantwortest du nie auf Telegram, sondern nur in Alfonso.
   [Diesen Bot entfernen…]
-      ? Bot von Clio auf Telegram entfernen? / Das Token des Bots wird gelöscht. Dort kann dann niemand mehr Clio schreiben. Der Bot selbst bleibt bei Telegram, bis du ihn dort löschst. / Entfernen / Abbrechen
+      ? Bot von Clio auf Telegram entfernen? / Das Token des Bots wird auf allen deinen Computern gelöscht. Dort kann dann niemand mehr Clio schreiben. Der Bot selbst bleibt bei Telegram, bis du ihn dort löschst. / Entfernen / Abbrechen
 
 # behind Discord, which doesn't know the person
   Auf 1 Server
@@ -208,13 +208,13 @@
   [Das bin ich (check)]
   Clio antwortet allen anderen auf Englisch, dass nur die Personen Anfragen schicken können, die du zugelassen hast. Was deine Zustimmung braucht, beantwortest du nie auf Discord, sondern nur in Alfonso.
   [Diesen Bot entfernen…]
-      ? Bot von Clio auf Discord entfernen? / Das Token des Bots wird gelöscht. Dort kann dann niemand mehr Clio schreiben. Der Bot selbst bleibt bei Discord, bis du ihn dort löschst. / Entfernen / Abbrechen
+      ? Bot von Clio auf Discord entfernen? / Das Token des Bots wird auf allen deinen Computern gelöscht. Dort kann dann niemand mehr Clio schreiben. Der Bot selbst bleibt bei Discord, bis du ihn dort löschst. / Entfernen / Abbrechen
 
 # not_in_a_server
   Der Bot ist noch auf keinem Server
   [Server auswählen]
   [Einrichtung abbrechen…]
-      ? Einrichtung des Bots von Clio auf Discord abbrechen? / Das Token des Bots wird gelöscht. Der Bot selbst bleibt bei Discord, bis du ihn dort löschst. / Einrichtung abbrechen / Abbrechen
+      ? Einrichtung des Bots von Clio auf Discord abbrechen? / Das Token des Bots wird auf allen deinen Computern gelöscht. Der Bot selbst bleibt bei Discord, bis du ihn dort löschst. / Einrichtung abbrechen / Abbrechen
 
 # approval_in_slack
   Slack muss den Bot noch installieren
@@ -288,7 +288,7 @@
   4. Zeig, dass du es bist (Later)
   Schreib diesen Code an Clio auf Discord, in einer Direktnachricht.
   [Einrichtung abbrechen…]
-      ? Einrichtung des Bots von Clio auf Discord abbrechen? / Das Token des Bots wird gelöscht. Der Bot selbst bleibt bei Discord, bis du ihn dort löschst. / Einrichtung abbrechen / Abbrechen
+      ? Einrichtung des Bots von Clio auf Discord abbrechen? / Das Token des Bots wird auf allen deinen Computern gelöscht. Der Bot selbst bleibt bei Discord, bis du ihn dort löschst. / Einrichtung abbrechen / Abbrechen
 
 # connect Slack
   Slack verbinden

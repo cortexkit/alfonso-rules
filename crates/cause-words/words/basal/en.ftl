@@ -4,6 +4,20 @@ agent_moved = The Fonso has moved to another computer.
     .help = Manage this automation on that computer.
 agent_moving = The Fonso is moving to another computer.
     .help = No new runs start during the move. Some automations may need approval afterwards.
+# The Fonso that owns the automation does nothing on this computer until somebody lets it work there again. It has nothing to do with Sleep, which
+# a person chooses for a Fonso. Say that it doesn't work there for now, and no word for sleeping or for switching off.
+agent_rests = { $computer ->
+        [here] This computer was removed from your account, so this Fonso rests here for now.
+        [unnamed] That computer was removed from your account, so this Fonso rests there for now.
+       *[other] { $computer } was removed from your account, so this Fonso rests there for now.
+    }
+    .help = Its automations go on by themselves once you let it work there again.
+# The same for a reason that this version doesn't know.
+agent_rests_other = { $computer ->
+        [here] This Fonso rests on this computer for now.
+        [unnamed] This Fonso rests on that computer for now.
+       *[other] This Fonso rests on { $computer } for now.
+    }
 # “Retired” is what the button says that ends a Fonso for good.
 agent_retired = This automation needs a Fonso that has been retired.
     .help = Ask a Fonso to set it up without the retired Fonso.

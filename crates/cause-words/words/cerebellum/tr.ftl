@@ -1218,6 +1218,8 @@ card_allow_public_always = { $where ->
    *[unsaid] Herkese açık tüm web sitelerinde her zaman izin ver
  }
 card_site_public_type_not_send = Fonso orada yazı yazabilir, ama bir şey gönderemez.
+card_site_public_chat_exception = Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+card_chat_write_as_you = Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
 card_app_question = { $app ->
     [missing] { $fonso ->
         [missing] Bu Fonso, adı okunamayan bir uygulamayı kullanabilsin mi?
@@ -1266,6 +1268,8 @@ card_computer_for_minutes = Bilgisayarın tamamına { $time } boyunca izin ver
 card_computer_for_minutes_detail = Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
 card_computer_always = Terminaller hariç bilgisayarın tamamına her zaman izin ver
 card_computer_always_detail = Diğer her uygulamayı, ayrıca farenizi ve klavyenizi kapsar.
+card_computer_always_with_exceptions = İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+card_computer_always_exceptions_detail = Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
 card_login_capture_question = { $site } oturumunuz { -credential-vault } bölümüne kaydedilsin mi?
 card_login_new_window = Oturumu yeni bir tarayıcı penceresinde kendiniz açarsınız.
 card_login_may_sign_out = Bazı web siteleri bundan sonra diğer tarayıcılarınızdaki oturumunuzu kapatır.

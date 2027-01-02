@@ -198,7 +198,7 @@
       ? Allow for all your Fonsos on Telegram? / Pia can then give work to every Fonso of yours that has a bot on Telegram, also to ones that get a bot later. / Allow for all my Fonsos on Telegram / Cancel
   Clio answers everybody else: “Only people that my owner allows can ask me.” What needs your approval is never answered on Telegram, only in Alfonso.
   [Remove this bot…]
-      ? Remove Clio’s bot on Telegram? / Its token is deleted. People there can’t write to Clio any more. The bot itself stays at Telegram until you delete it there. / Remove / Cancel
+      ? Remove Clio’s bot on Telegram? / Its token is deleted on all your computers. People there can’t write to Clio any more. The bot itself stays at Telegram until you delete it there. / Remove / Cancel
 
 # behind Discord, which doesn't know the person
   On 1 server
@@ -208,13 +208,13 @@
   [This is me (check)]
   Clio answers everybody else: “Only people that my owner allows can ask me.” What needs your approval is never answered on Discord, only in Alfonso.
   [Remove this bot…]
-      ? Remove Clio’s bot on Discord? / Its token is deleted. People there can’t write to Clio any more. The bot itself stays at Discord until you delete it there. / Remove / Cancel
+      ? Remove Clio’s bot on Discord? / Its token is deleted on all your computers. People there can’t write to Clio any more. The bot itself stays at Discord until you delete it there. / Remove / Cancel
 
 # not_in_a_server
   It isn’t on a server yet
   [Choose a server]
   [Stop setting up…]
-      ? Stop setting up Clio’s bot on Discord? / Its token is deleted. The bot itself stays at Discord until you delete it there. / Stop / Cancel
+      ? Stop setting up Clio’s bot on Discord? / Its token is deleted on all your computers. The bot itself stays at Discord until you delete it there. / Stop / Cancel
 
 # approval_in_slack
   Slack still has to install it
@@ -288,7 +288,7 @@
   4. Show that it’s you (Later)
   Write this code to Clio on Discord, in a direct message.
   [Stop setting up…]
-      ? Stop setting up Clio’s bot on Discord? / Its token is deleted. The bot itself stays at Discord until you delete it there. / Stop / Cancel
+      ? Stop setting up Clio’s bot on Discord? / Its token is deleted on all your computers. The bot itself stays at Discord until you delete it there. / Stop / Cancel
 
 # connect Slack
   Connect Slack

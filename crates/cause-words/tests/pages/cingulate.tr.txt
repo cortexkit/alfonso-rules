@@ -256,6 +256,12 @@ by_plugin_off (value)
 by_plugin_on (value)
     all: Eklenti açılarak
 
+by_plugin_only_read (value)
+    all: “Yalnızca oku” seçilerek
+
+by_plugin_read_and_write (value)
+    all: “Oku ve yaz” seçilerek
+
 by_rule_added (value)
     all: Kural eklenerek
 

@@ -1,0 +1,26 @@
+[package]
+name = "project-move"
+description = "Moving a project into another workspace from its page: what the person reads before, when a press counts, and what became of it, with the words in six languages"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+# Says in the person's language why a project can't be moved.
+cause-words.workspace = true
+sentences.workspace = true
+service-answers.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+
+[build-dependencies]
+sentences-build.workspace = true
+
+# One test program, so that a change in the library links once and not once for each topic.
+[[test]]
+name = "behaviour"
+path = "tests/behaviour/main.rs"

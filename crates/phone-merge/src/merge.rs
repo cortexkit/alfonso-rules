@@ -6,7 +6,7 @@ use crate::changes::Keyed;
 use crate::dock::{DockView, Need};
 use crate::ids::{ApprovalKey, ComputerKey, FonsoId, QuestionId};
 use crate::known::{BoardState, Carried, Known, Millis, NameRow, RunRow};
-use crate::memory::{Memory, without_unpaired};
+use crate::memory::{Claims, Memory, without_unpaired};
 use crate::place::{Found, Indexed, Location, find};
 use crate::rooms::{RoomRow, merge_rooms};
 use crate::waiting::{
@@ -154,21 +154,21 @@ pub fn merge_counting_work<C: Carried>(
     let mut standings: HashMap<&FonsoId, Standing> = HashMap::new();
     let mut found = Vec::new();
     for (index, name) in names(known, &work) {
-        let remembered = without_unpaired(memory.holders.get(&name.fonso), is_paired);
+        let remembered = without_unpaired(memory.claims.get(&name.fonso), is_paired);
         let Found {
             location,
             holder,
             epoch,
             run,
             place,
-            holders,
+            claims,
         } = find(&name.fonso, &paired, remembered, &work);
         standings.insert(
             &name.fonso,
             Standing {
                 holder,
                 epoch,
-                holders,
+                claims,
             },
         );
         found.push((index, name, location, run, place));
@@ -238,18 +238,18 @@ pub fn merge_counting_work<C: Carried>(
         .all(|computer| computer.directory.is_some());
     let is_gone = |fonso: &FonsoId| all_names_read && !standings.contains_key(fonso);
     questions_read.retain(|fonso, _| !is_gone(fonso));
-    let mut holders: BTreeMap<FonsoId, BTreeMap<ComputerKey, i64>> = memory
-        .holders
+    let mut claims: BTreeMap<FonsoId, Claims> = memory
+        .claims
         .iter()
         .filter(|(fonso, _)| !standings.contains_key(fonso) && !is_gone(fonso))
         .map(|(fonso, computers)| (fonso.clone(), without_unpaired(Some(computers), is_paired)))
         .collect();
-    holders.extend(
+    claims.extend(
         standings
             .into_iter()
-            .map(|(fonso, standing)| (fonso.clone(), standing.holders)),
+            .map(|(fonso, standing)| (fonso.clone(), standing.claims)),
     );
-    holders.retain(|_, computers| !computers.is_empty());
+    claims.retain(|_, computers| !computers.is_empty());
 
     let (rooms, serving) = merge_rooms(computers, &memory.rooms, &work);
     let bell = Bell {
@@ -287,7 +287,7 @@ pub fn merge_counting_work<C: Carried>(
     (
         merged,
         Memory {
-            holders,
+            claims,
             questions_read,
             rooms: serving,
             shown,

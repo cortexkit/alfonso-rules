@@ -1,0 +1,21 @@
+let @sam (Sam 'Ortiz') on Slack ask the Fonso with the ID "agent-juniper"
+    „@sam (Sam 'Ortiz')“ erlauben, künftig auf Slack mit dem Fonso mit der ID „agent-juniper“ Nachrichten auszutauschen
+    Darf „@sam (Sam 'Ortiz')“ künftig auf Slack mit dem Fonso mit der ID „agent-juniper“ Nachrichten austauschen?
+let Pat Ellis on Telegram ask all Fonsos
+    „Pat Ellis“ erlauben, künftig auf Telegram mit jedem deiner Fonsos Nachrichten auszutauschen
+    Darf „Pat Ellis“ künftig auf Telegram mit jedem deiner Fonsos Nachrichten austauschen?
+connect a new Telegram bot to the Fonso with the ID "agent-juniper"
+    einen neuen Telegram-Bot mit dem Fonso mit der ID „agent-juniper“ verbinden
+    Einen neuen Telegram-Bot mit dem Fonso mit der ID „agent-juniper“ verbinden?
+connect your Slack workspace to Chat Bots
+    deinen Slack-Arbeitsbereich mit „Chatbots“ verbinden
+    Deinen Slack-Arbeitsbereich mit „Chatbots“ verbinden?
+link your account on Telegram to the bot "Juniper" for the Fonso with the ID "agent-juniper"
+    dein eigenes Konto bei Telegram mit dem Bot „Juniper“ für den Fonso mit der ID „agent-juniper“ verknüpfen
+    Dein eigenes Konto bei Telegram mit dem Bot „Juniper“ für den Fonso mit der ID „agent-juniper“ verknüpfen?
+set up the Slack bot for Fonso
+    den Slack-Bot für Fonso einrichten
+    Den Slack-Bot für Fonso einrichten?
+switch on the Discord bot "'Oak'" for the Fonso with the ID "agent-juniper"
+    den Discord-Bot „'Oak'“ für den Fonso mit der ID „agent-juniper“ einschalten
+    Den Discord-Bot „'Oak'“ für den Fonso mit der ID „agent-juniper“ einschalten?

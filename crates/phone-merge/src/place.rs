@@ -4,10 +4,11 @@
 //! number. All statements are collected first, and then compared once: the highest number wins. Only when there is no
 //! statement at all does it count who says that the Fonso runs there.
 
-use std::collections::{BTreeMap, HashMap};
+use std::collections::{HashMap, HashSet};
 
 use crate::ids::{BoxId, ComputerKey, FonsoId};
 use crate::known::{Carried, Computer, Place, PlaceStatus, RunRow};
+use crate::memory::{Claim, Claims};
 use crate::work::Work;
 
 /// Where a Fonso is, as far as the phone can tell.
@@ -15,6 +16,9 @@ use crate::work::Work;
 pub enum Location {
     /// On this paired computer. Only what this computer says about the Fonso counts.
     On(ComputerKey),
+    /// On this paired computer but inactive until someone ends the rest. The key is for display, not a holder or a
+    /// destination: an app must not send anything to the Fonso while its location is `Resting`.
+    Resting(ComputerKey),
     /// It has never moved and runs nowhere. No computer can be named, because each one has a copy of its name. With one
     /// paired computer this doesn't happen: the Fonso is on that one and has stopped.
     NotRunning,
@@ -69,8 +73,8 @@ pub(crate) struct Found<'a, C: Carried> {
     pub run: Option<&'a RunRow<C::Run>>,
     /// The answer that says where it is.
     pub place: Option<&'a Place<C::Place>>,
-    /// The computers that are known to have had it, for the next merge.
-    pub holders: BTreeMap<ComputerKey, i64>,
+    /// The claims about this Fonso that the next merge can rely on.
+    pub claims: Claims,
 }
 
 /// What one computer says about a Fonso at one number of its moves.
@@ -86,6 +90,8 @@ struct Statement<'a, C: Carried> {
 enum Says<'a> {
     /// This paired computer has it.
     On(usize),
+    /// It rests on the computer that answered.
+    Resting,
     /// "I don't have it", without naming a paired computer beyond doubt: the answer may name none, one that this phone
     /// isn't paired with, or one whose box id two paired computers share.
     NotHere(Option<&'a BoxId>),
@@ -94,11 +100,11 @@ enum Says<'a> {
     Unclear,
 }
 
-/// Finds the place of one Fonso. `remembered` holds the computers that are known to have had it.
+/// Finds the place of one Fonso from the latest answers and the claims remembered about it.
 pub(crate) fn find<'a, C: Carried>(
     fonso: &FonsoId,
     paired: &[Indexed<'a, C>],
-    remembered: BTreeMap<ComputerKey, i64>,
+    remembered: Claims,
     work: &Work,
 ) -> Found<'a, C> {
     let answers: Vec<Option<&Place<C::Place>>> = work
@@ -106,8 +112,9 @@ pub(crate) fn find<'a, C: Carried>(
         .map(|computer| computer.places.get(fonso).copied())
         .collect();
     let statements = collect(paired, &answers, &remembered, work);
-    let holders = remember(paired, &answers, &statements, remembered, work);
-    let (location, holder, epoch) = match highest(&statements) {
+    let claims = remember(paired, &answers, &statements, remembered, work);
+    let highest = highest(&statements);
+    let (location, holder, epoch) = match highest {
         Some(epoch) => {
             let top: Vec<_> = work
                 .each(&statements)
@@ -129,13 +136,19 @@ pub(crate) fn find<'a, C: Carried>(
         _ => None,
     };
     let place = match (&location, holder) {
-        (_, Some(holder)) => {
-            answers[holder].filter(|answer| answer.status == PlaceStatus::HeldHere)
-        }
+        (_, Some(holder)) => answers[holder]
+            .filter(|answer| answer.status == PlaceStatus::HeldHere && !answer.is_resting()),
+        (Location::Resting(key), None) => statements.iter().find_map(|statement| {
+            (statement.says == Says::Resting
+                && Some(statement.epoch) == highest
+                && paired[statement.by].computer.key == *key)
+                .then_some(statement.answer)
+                .flatten()
+        }),
         (Location::Archived | Location::Elsewhere { .. }, None) => {
             let mut top = statements
                 .iter()
-                .filter(|statement| Some(statement.epoch) == highest(&statements));
+                .filter(|statement| Some(statement.epoch) == highest);
             top.find_map(|statement| statement.answer)
         }
         _ => None,
@@ -146,7 +159,7 @@ pub(crate) fn find<'a, C: Carried>(
         epoch,
         run,
         place,
-        holders,
+        claims,
     }
 }
 
@@ -154,28 +167,33 @@ pub(crate) fn find<'a, C: Carried>(
 fn collect<'a, C: Carried>(
     paired: &[Indexed<'a, C>],
     answers: &[Option<&'a Place<C::Place>>],
-    remembered: &BTreeMap<ComputerKey, i64>,
+    remembered: &Claims,
     work: &Work,
 ) -> Vec<Statement<'a, C>> {
     let mut statements = Vec::new();
     for (by, answer) in work.each(answers.iter().enumerate()) {
-        let Some(answer) = answer.filter(|answer| !answer.stale && answer.speaks_of_a_move())
-        else {
+        let Some(answer) = answer.filter(|answer| !answer.stale) else {
             continue;
         };
-        let says = match answer.status {
-            PlaceStatus::HeldHere => Says::On(by),
-            PlaceStatus::HeldElsewhere => {
-                match paired_with_box(paired, answer.holder_box.as_ref(), work) {
-                    // It says that it doesn't have the Fonso, and names itself as the one that has it. That says nothing.
-                    Some(holder) if holder == by => continue,
-                    Some(holder) => Says::On(holder),
-                    None => Says::NotHere(answer.holder_box.as_ref()),
+        let says = if answer.is_resting() {
+            Says::Resting
+        } else if !answer.speaks_of_a_move() {
+            continue;
+        } else {
+            match answer.status {
+                PlaceStatus::HeldHere => Says::On(by),
+                PlaceStatus::HeldElsewhere => {
+                    match paired_with_box(paired, answer.holder_box.as_ref(), work) {
+                        // It says that it doesn't have the Fonso, and names itself as the one that has it. That says nothing.
+                        Some(holder) if holder == by => continue,
+                        Some(holder) => Says::On(holder),
+                        None => Says::NotHere(answer.holder_box.as_ref()),
+                    }
                 }
+                PlaceStatus::Archived => Says::Archived,
+                PlaceStatus::Other => Says::Unclear,
+                PlaceStatus::Unclaimed => continue,
             }
-            PlaceStatus::Archived => Says::Archived,
-            PlaceStatus::Other => Says::Unclear,
-            PlaceStatus::Unclaimed => continue,
         };
         statements.push(Statement {
             epoch: answer.epoch,
@@ -190,28 +208,52 @@ fn collect<'a, C: Carried>(
     let certain = statements.len();
     for (by, computer) in work.each(paired.iter().enumerate()) {
         let in_memory = remembered.get(&computer.computer.key).copied();
-        let epoch = match answers[by] {
-            None if computer.computer.places.is_none() => in_memory,
-            Some(answer) if has_just_started(answer) => in_memory,
-            Some(answer)
-                if answer.stale
-                    && answer.status == PlaceStatus::HeldHere
-                    && answer.speaks_of_a_move() =>
+        let answer = answers[by];
+        if answer.is_some_and(|answer| !answer.stale) {
+            continue;
+        }
+        let claim = answer.and_then(|answer| {
+            let told = work
+                .each(&statements[..certain])
+                .filter_map(|statement| (statement.says == Says::On(by)).then_some(statement.epoch))
+                .max();
+            let rest_could_have_ended = match in_memory {
+                Some(Claim::Resting(epoch)) => told.is_some_and(|told| told > epoch),
+                _ => true,
+            };
+            let claim = if answer.is_resting() {
+                Claim::Resting(answer.epoch)
+            } else if answer.status == PlaceStatus::HeldHere
+                && answer.speaks_of_a_move()
+                && rest_could_have_ended
             {
-                let told = work
-                    .each(&statements[..certain])
-                    .filter(|statement| statement.says == Says::On(by));
-                let confirmed = told.map(|statement| statement.epoch).chain(in_memory).max();
-                Some(answer.epoch).filter(|epoch| stale_claim_counts(*epoch, confirmed))
-            }
-            _ => None,
-        };
-        if let Some(epoch) = epoch {
+                Claim::Held(answer.epoch)
+            } else {
+                return None;
+            };
+            let confirmed = told.max(in_memory.map(Claim::epoch));
+            stale_claim_counts(claim.epoch(), confirmed).then_some((claim, Some(answer)))
+        });
+        // A missing or unsure answer cannot end a known rest. In particular, an old "held here" read before the rest
+        // must not supply a destination just because the resting computer has not caught up yet.
+        let claim = claim.or_else(|| {
+            in_memory
+                .filter(|claim| {
+                    matches!(claim, Claim::Resting(_))
+                        || computer.computer.places.is_none()
+                        || answer.is_some_and(has_just_started)
+                })
+                .map(|claim| (claim, None))
+        });
+        if let Some((claim, answer)) = claim {
             statements.push(Statement {
-                epoch,
+                epoch: claim.epoch(),
                 by,
-                says: Says::On(by),
-                answer: answers[by],
+                says: match claim {
+                    Claim::Held(_) => Says::On(by),
+                    Claim::Resting(_) => Says::Resting,
+                },
+                answer,
             });
         }
     }
@@ -231,7 +273,7 @@ fn stale_claim_counts(epoch: i64, confirmed: Option<i64>) -> bool {
 /// Whether the computer answers from the first moments after its start, when it hasn't looked at its own records yet.
 /// It then says "unclaimed" about every Fonso, also about those it has. That is no more than not having answered.
 fn has_just_started<T>(answer: &Place<T>) -> bool {
-    answer.stale && !answer.known && answer.status == PlaceStatus::Unclaimed
+    answer.stale && !answer.known && answer.status == PlaceStatus::Unclaimed && !answer.is_resting()
 }
 
 /// The paired computer with this box id, if there is exactly one.
@@ -280,22 +322,50 @@ fn compare<C: Carried>(paired: &[Indexed<C>], top: &[&Statement<C>]) -> (Locatio
             None,
         );
     }
-    let mut named = top.iter().filter_map(|statement| match statement.says {
-        Says::On(holder) => Some(holder),
-        _ => None,
-    });
+    let resting: HashSet<_> = top
+        .iter()
+        .filter_map(|statement| (statement.says == Says::Resting).then_some(statement.by))
+        .collect();
+    // At the same epoch a sure "here" wins over a rest and over copies that only repeat where the resting Fonso was.
+    // The usual agreement check still applies to every independent claim.
+    let sure_here = |statement: &Statement<C>| {
+        statement.says == Says::On(statement.by)
+            && statement.answer.is_some_and(|answer| !answer.stale)
+    };
+    let live_wins = !resting.is_empty() && top.iter().any(|statement| sure_here(statement));
+    let counts = |statement: &&Statement<C>| {
+        !live_wins
+            || match statement.says {
+                Says::Resting => false,
+                Says::On(holder) if !sure_here(statement) => !resting.contains(&holder),
+                _ => true,
+            }
+    };
+    let mut named =
+        top.iter()
+            .copied()
+            .filter(counts)
+            .filter_map(|statement| match statement.says {
+                Says::On(holder) => Some(holder),
+                Says::Resting => Some(statement.by),
+                _ => None,
+            });
     let Some(holder) = named.next() else {
         return (elsewhere(paired, top), None);
     };
-    let could_be_holder = |statement: &&Statement<C>| match statement.says {
+    let could_be_holder = |statement: &Statement<C>| match statement.says {
         Says::On(other) => other == holder,
+        Says::Resting => statement.by == holder,
         Says::NotHere(box_id) => {
             let its_box = paired[holder].computer.box_id.as_ref();
             statement.by != holder && (box_id.is_none() || its_box.is_none() || box_id == its_box)
         }
         Says::Archived | Says::Unclear => false,
     };
-    if top.iter().all(could_be_holder) {
+    if top.iter().copied().filter(counts).all(could_be_holder) {
+        if !live_wins && resting.contains(&holder) {
+            return (Location::Resting(paired[holder].computer.key.clone()), None);
+        }
         (
             Location::On(paired[holder].computer.key.clone()),
             Some(holder),
@@ -349,13 +419,15 @@ fn without_statement<C: Carried>(
             || answers
                 .iter()
                 .flatten()
-                .all(|answer| answer.status == PlaceStatus::Unclaimed))
+                .all(|answer| answer.status == PlaceStatus::Unclaimed && !answer.is_resting()))
     {
         return on(0);
     }
     // It has never moved when all who know it say so. A single other answer means that a move has touched it.
     let mut known = work.each(answers).flatten().peekable();
-    if known.peek().is_none() || !known.all(|answer| answer.status == PlaceStatus::Unclaimed) {
+    if known.peek().is_none()
+        || !known.all(|answer| answer.status == PlaceStatus::Unclaimed && !answer.is_resting())
+    {
         return (Location::Unknown, None);
     }
     let rows = || paired.iter().map(|computer| computer.running.get(fonso));
@@ -389,34 +461,38 @@ fn hasnt_said_where<C: Carried>(only: &Computer<C>) -> bool {
     only.places.is_none()
 }
 
-/// The computers that are known to have had the Fonso, for the next merge.
+/// Keeps each computer's evidence separately. A rest and a live claim at the same epoch aren't interchangeable.
 fn remember<C: Carried>(
     paired: &[Indexed<C>],
     answers: &[Option<&Place<C::Place>>],
     statements: &[Statement<C>],
-    remembered: BTreeMap<ComputerKey, i64>,
+    mut claims: Claims,
     work: &Work,
-) -> BTreeMap<ComputerKey, i64> {
-    let mut holders = remembered;
+) -> Claims {
     for (index, computer) in work.each(paired.iter().enumerate()) {
         let sure = answers[index].filter(|answer| !answer.stale);
         let told = work
             .each(statements)
-            .filter(|statement| statement.says == Says::On(index))
             // A computer knows best about itself, unless the other one speaks about a later move.
             .filter(|statement| {
                 statement.by == index || sure.is_none_or(|sure| statement.epoch > sure.epoch)
             })
-            .map(|statement| statement.epoch)
-            .max();
+            .filter_map(|statement| match statement.says {
+                Says::On(holder) if holder == index => Some(Claim::Held(statement.epoch)),
+                Says::Resting if statement.by == index => Some(Claim::Resting(statement.epoch)),
+                _ => None,
+            });
         // A sure answer of its own puts an end to what was remembered. Without one, the number only rises: another
         // computer may still speak about an earlier move.
-        let before = holders
+        let before = claims
             .remove(&computer.computer.key)
             .filter(|_| sure.is_none());
-        if let Some(epoch) = told.max(before) {
-            holders.insert(computer.computer.key.clone(), epoch);
+        let newest = told
+            .chain(before)
+            .max_by_key(|claim| (claim.epoch(), matches!(claim, Claim::Resting(_))));
+        if let Some(claim) = newest {
+            claims.insert(computer.computer.key.clone(), claim);
         }
     }
-    holders
+    claims
 }

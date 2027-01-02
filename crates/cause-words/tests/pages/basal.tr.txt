@@ -10,6 +10,19 @@ agent_moving
     all: Fonso başka bir bilgisayara taşınıyor.
         help: Taşınma sırasında yeni çalıştırma başlamaz. Sonrasında bazı otomasyonlar için onayınız gerekebilir.
 
+agent_rests
+    all: Bu bilgisayar hesabınızdan kaldırıldı. Bu yüzden bu Fonso şimdilik burada çalışmıyor.
+        help: Orada yeniden çalışmasına izin verdiğinizde otomasyonları kendiliğinden devam eder.
+    on studio: studio hesabınızdan kaldırıldı. Bu yüzden bu Fonso şimdilik orada çalışmıyor.
+        help: Orada yeniden çalışmasına izin verdiğinizde otomasyonları kendiliğinden devam eder.
+    on one without a name: O bilgisayar hesabınızdan kaldırıldı. Bu yüzden bu Fonso şimdilik orada çalışmıyor.
+        help: Orada yeniden çalışmasına izin verdiğinizde otomasyonları kendiliğinden devam eder.
+
+agent_rests_other
+    all: Bu Fonso şimdilik bu bilgisayarda çalışmıyor.
+    on studio: Bu Fonso şimdilik studio bilgisayarında çalışmıyor.
+    on one without a name: Bu Fonso şimdilik o bilgisayarda çalışmıyor.
+
 agent_retired
     all: Bu otomasyona gereken Fonso emekli edilmiş.
         help: Bir Fonso ile konuşup otomasyonu emekli Fonso olmadan kurmasını isteyin.

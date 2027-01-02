@@ -10,6 +10,9 @@ publish.workspace = true
 [lints]
 workspace = true
 
+[dev-dependencies]
+serde_json.workspace = true
+
 # One test program for all behaviour, so that a change in the library links once and not once per topic.
 [[test]]
 name = "behaviour"

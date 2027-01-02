@@ -21,7 +21,7 @@ impl Button {
     #[must_use]
     pub fn asks_check(&self) -> bool {
         match &self.does {
-            Does::Send(change) => change.asks_check(),
+            Does::Send(change) => change.asks_check() || change.asks_afterwards(),
             // Saving asks for nothing. The change that follows does.
             Does::Save(_) => true,
             Does::Ask(_)

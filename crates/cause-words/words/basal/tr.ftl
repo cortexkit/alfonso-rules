@@ -4,6 +4,17 @@ agent_moved = Fonso başka bir bilgisayara taşındı.
     .help = Bu otomasyonu o bilgisayarda yönetin.
 agent_moving = Fonso başka bir bilgisayara taşınıyor.
     .help = Taşınma sırasında yeni çalıştırma başlamaz. Sonrasında bazı otomasyonlar için onayınız gerekebilir.
+agent_rests = { $computer ->
+        [here] Bu bilgisayar hesabınızdan kaldırıldı. Bu yüzden bu Fonso şimdilik burada çalışmıyor.
+        [unnamed] O bilgisayar hesabınızdan kaldırıldı. Bu yüzden bu Fonso şimdilik orada çalışmıyor.
+       *[other] { $computer } hesabınızdan kaldırıldı. Bu yüzden bu Fonso şimdilik orada çalışmıyor.
+    }
+    .help = Orada yeniden çalışmasına izin verdiğinizde otomasyonları kendiliğinden devam eder.
+agent_rests_other = { $computer ->
+        [here] Bu Fonso şimdilik bu bilgisayarda çalışmıyor.
+        [unnamed] Bu Fonso şimdilik o bilgisayarda çalışmıyor.
+       *[other] Bu Fonso şimdilik { $computer } bilgisayarında çalışmıyor.
+    }
 agent_retired = Bu otomasyona gereken Fonso emekli edilmiş.
     .help = Bir Fonso ile konuşup otomasyonu emekli Fonso olmadan kurmasını isteyin.
 approval_declined = Bu otomasyonu çalıştırma isteğini reddettiniz.

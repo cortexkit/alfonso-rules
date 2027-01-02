@@ -664,6 +664,117 @@ accept_new_account_key = { $computer ->
         [unnamed] ¿Aceptar en uno de tus equipos la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
        *[other] ¿Aceptar en { $computer } la nueva clave de firma de tu cuenta de CortexKit? Confirma solo si el equipo de soporte de CortexKit te lo pidió. Si no, es posible que alguien se esté haciendo pasar por el servicio de cuentas.
     }
+add_computer_that_may_add = { $network ->
+        [other] { $replacement ->
+                [yes] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API, funcionará con este equipo y otros y podrá añadir otros después.
+                                        [unnamed] Podrá usar tus sesiones y claves de API, funcionará con el equipo que pide permiso y otros y podrá añadir otros después.
+                                       *[other] Podrá usar tus sesiones y claves de API, funcionará con { $computer } y otros equipos y podrá añadir otros después.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API, funcionará con este equipo y uno más y podrá añadir otros después.
+                                        [unnamed] Podrá usar tus sesiones y claves de API, funcionará con el equipo que pide permiso y uno más y podrá añadir otros después.
+                                       *[other] Podrá usar tus sesiones y claves de API, funcionará con { $computer } y un equipo más y podrá añadir otros después.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API, funcionará con este equipo y { $others } más y podrá añadir otros después.
+                                        [unnamed] Podrá usar tus sesiones y claves de API, funcionará con el equipo que pide permiso y { $others } más y podrá añadir otros después.
+                                       *[other] Podrá usar tus sesiones y claves de API, funcionará con { $computer } y { $others } equipos más y podrá añadir otros después.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API, funcionará con este equipo y podrá añadir otros después.
+                                [unnamed] Podrá usar tus sesiones y claves de API, funcionará con el equipo que pide permiso y podrá añadir otros después.
+                               *[other] Podrá usar tus sesiones y claves de API, funcionará con { $computer } y podrá añadir otros equipos después.
+                            }
+                    } Otra red: debe esperar 10 min. { $replaces ->
+                        [missing] Sustituye una entrada anterior.
+                       *[other] Sustituye a «{ $replaces }».
+                    }
+               *[no] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otros. Podrá añadir otros equipos más adelante.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otro. Podrá añadir otros equipos más adelante.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y { $others } más. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y { $others } más. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y { $others } más. Podrá añadir otros equipos más adelante.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Podrá añadir otros equipos más adelante.
+                                [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Podrá añadir otros equipos más adelante.
+                               *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer }. Podrá añadir otros equipos más adelante.
+                            }
+                    } Está en otra red y esperará diez minutos.
+            }
+       *[same] { $replacement ->
+                [yes] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otros. Podrá añadir otros equipos más adelante.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otro. Podrá añadir otros equipos más adelante.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y { $others } más. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y { $others } más. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y { $others } más. Podrá añadir otros equipos más adelante.
+                                    }
+                            } { $replaces ->
+                                [missing] Sustituye una entrada anterior.
+                               *[other] Sustituye la entrada «{ $replaces }».
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Podrá añadir otros equipos más adelante.
+                                [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Podrá añadir otros equipos más adelante.
+                               *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer }. Podrá añadir otros equipos más adelante.
+                            } { $replaces ->
+                                [missing] Sustituye una entrada anterior.
+                               *[other] Sustituye la entrada anterior «{ $replaces }».
+                            }
+                    }
+               *[no] ¿Añadir «{ $name }»? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otros. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otros. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otros. Podrá añadir otros equipos más adelante.
+                                    }
+                                [1] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y otro. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y otro. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y otro. Podrá añadir otros equipos más adelante.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo y { $others } más. Podrá añadir otros equipos más adelante.
+                                        [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso y { $others } más. Podrá añadir otros equipos más adelante.
+                                       *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer } y { $others } más. Podrá añadir otros equipos más adelante.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Podrá usar tus sesiones y claves de API y funcionará junto con este equipo. Podrá añadir otros equipos más adelante.
+                                [unnamed] Podrá usar tus sesiones y claves de API y funcionará junto con el equipo que pide permiso. Podrá añadir otros equipos más adelante.
+                               *[other] Podrá usar tus sesiones y claves de API y funcionará junto con { $computer }. Podrá añadir otros equipos más adelante.
+                            }
+                    }
+            }
+    }
 add_computer_to_account = { $network ->
         [other] { $replacement ->
                 [yes] ¿Añadir «{ $name }»? { $scope ->

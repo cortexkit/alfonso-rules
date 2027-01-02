@@ -10,11 +10,19 @@ agents_and_projects_too_old
     all: Actualiza primero «Fonsos y proyectos»
         help: Después, vuelve a seleccionar la nueva carpeta del proyecto.
 
+computer_removed
+    all: Este equipo se quitó de tu cuenta, así que sus Fonsos no trabajan aquí por ahora.
+        help: Quizá ya estén trabajando en otro de tus equipos. Si quieres que vuelvan a trabajar aquí, abre «Equipos» en este equipo y permítelo.
+    on studio: studio se quitó de tu cuenta, así que sus Fonsos no trabajan allí por ahora.
+        help: Quizá ya estén trabajando en otro de tus equipos. Si quieres que vuelvan a trabajar en studio, abre «Equipos» allí y permítelo.
+    on one without a name: Ese equipo se quitó de tu cuenta, así que sus Fonsos no trabajan allí por ahora.
+        help: Quizá ya estén trabajando en otro de tus equipos. Si quieres que vuelvan a trabajar en ese equipo, abre «Equipos» allí y permítelo.
+
 connect_first
     all: Conecta primero el equipo con model.json
-        help: El equipo perdido compartía sus Fonsos con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con model.json y vuelve a iniciar la restauración.
+        help: El equipo perdido estaba sincronizado con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con model.json y vuelve a iniciar la restauración.
     without computer: Conecta primero el equipo con otro de tus equipos
-        help: El equipo perdido compartía sus Fonsos con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con uno de ellos y vuelve a iniciar la restauración.
+        help: El equipo perdido estaba sincronizado con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con uno de ellos y vuelve a iniciar la restauración.
 
 fonsos_not_taken_over
     all: Traspasar los Fonsos de la copia de seguridad
@@ -23,6 +31,24 @@ fonsos_not_taken_over
 fonsos_waiting_for_fleet
     all: Espera a que se pueda conectar con tu equipo principal
         help: Entonces los Fonsos del equipo perdido volverán por sí solos. Si el equipo principal está apagado, enciéndelo.
+
+join_residence_unknown
+    all: Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: a.txt, b.txt y c.txt.
+        help: El anterior equipo principal de este equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    on studio: studio no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: a.txt, b.txt y c.txt.
+        help: El anterior equipo principal de studio podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    on one without a name: Ese equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: a.txt, b.txt y c.txt.
+        help: El anterior equipo principal de ese equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    fonsos 1 of 1: Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipo trabaja este Fonso: a.txt.
+        help: El anterior equipo principal de este equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    fonsos 2 of 2: Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: a.txt y b.txt.
+        help: El anterior equipo principal de este equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    fonsos 2 of 3: Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: a.txt, b.txt y 1 más.
+        help: El anterior equipo principal de este equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    fonsos 2 of 7: Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: a.txt, b.txt y 5 más.
+        help: El anterior equipo principal de este equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    fonsos 2 of 1000002: Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: a.txt, b.txt y 1000000 más.
+        help: El anterior equipo principal de este equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
 
 more_reports_across_workspaces
     all: 2 Fonsos más dependen de alguien que no se mueve con el proyecto.
@@ -41,9 +67,17 @@ name_taken_in_workspace
     without project: En el espacio de trabajo «model.json» ya hay un Fonso llamado model.json.
         help: En el proyecto que quieres mover hay un Fonso con el mismo nombre. Cambia el nombre de uno de los dos y vuelve a mover el proyecto.
 
+not_resting
+    all: Los Fonsos ya pueden trabajar en este equipo.
+        help: No hace falta que les permitas de nuevo trabajar aquí.
+    on studio: Los Fonsos ya pueden trabajar en studio.
+        help: No hace falta que les permitas de nuevo trabajar allí.
+    on one without a name: Los Fonsos ya pueden trabajar en ese equipo.
+        help: No hace falta que les permitas de nuevo trabajar allí.
+
 other_group
-    all: Esta copia de seguridad no se puede restaurar en un equipo que ya forma parte de un grupo con otros equipos.
-        help: Restáurala en un equipo que no esté agrupado con ningún otro.
+    all: Esta copia de seguridad no se puede restaurar en un equipo que ya está sincronizado con otros.
+        help: Restáurala en un equipo que no esté sincronizado con ningún otro.
 
 projects_need_folder
     all: Elige carpetas para los proyectos a.txt, b.txt y c.txt
@@ -72,6 +106,22 @@ reports_across_workspaces
         help: Los dos tienen que estar en el mismo espacio de trabajo. Haz que model.json dependa de otro Fonso y vuelve a mover el proyecto.
     without workspace: model.json depende de model.json, que no se mueve con el proyecto.
         help: Los dos tienen que estar en el mismo espacio de trabajo. Haz que model.json dependa de otro Fonso y vuelve a mover el proyecto.
+
+rest_changed
+    all: Algo relacionado con este equipo ha cambiado desde que abriste «Equipos».
+        help: Vuelve a abrir «Equipos» y comprueba si los Fonsos siguen sin poder trabajar aquí. Si es así, puedes permitir que vuelvan a trabajar aquí.
+    on studio: Algo relacionado con studio ha cambiado desde que abriste «Equipos».
+        help: Vuelve a abrir «Equipos» en studio y comprueba si sus Fonsos siguen sin poder trabajar allí. Si es así, puedes permitir que vuelvan a trabajar allí.
+    on one without a name: Algo relacionado con ese equipo ha cambiado desde que abriste «Equipos».
+        help: Vuelve a abrir «Equipos» en ese equipo y comprueba si sus Fonsos siguen sin poder trabajar allí. Si es así, puedes permitir que vuelvan a trabajar allí.
+
+shared_list_not_reached
+    all: Los datos sobre Fonsos y proyectos que hay en este equipo se copiaron de otro equipo. Aún no se pueden usar porque no se puede conectar con ninguno de los equipos con los que estaban sincronizados.
+        help: Enciende uno de ellos y asegúrate de que esté conectado con este equipo. No se ha cambiado nada.
+    on studio: Los datos sobre Fonsos y proyectos que hay en studio se copiaron de otro equipo. Aún no se pueden usar porque no se puede conectar con ninguno de los equipos con los que estaban sincronizados.
+        help: Enciende uno de ellos y asegúrate de que esté conectado con studio. No se ha cambiado nada.
+    on one without a name: Los datos sobre Fonsos y proyectos que hay en ese equipo se copiaron de otro equipo. Aún no se pueden usar porque no se puede conectar con ninguno de los equipos con los que estaban sincronizados.
+        help: Enciende uno de ellos y asegúrate de que esté conectado con el equipo que tiene los datos copiados. No se ha cambiado nada.
 
 Phrases
 
@@ -105,6 +155,9 @@ ask_mail_assign (sentence)
 ask_mail_assign_and_limit (sentence)
     all: ¿Permitir que «model.json» lea en «model.json» el correo que llega a «model.json» y quitarle el acceso al resto del correo en todos los equipos?
 
+ask_mail_end_all_and_lift (sentence)
+    all: ¿Permitir de nuevo a «model.json» leer todo el correo autorizado? Dejará de ocuparse de «model.json».
+
 ask_mail_lift_limit (sentence)
     all: ¿Permitir que «model.json» vuelva a usar todo el correo mediante Gmail y Apple Mail, en cada equipo que lo permita?
 
@@ -116,6 +169,16 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: ¿Permitir que «model.json» lea en «model.json» correo que llega a «model.json» y que hasta ahora no podía leer?
+
+ask_move_project_and_end_links (sentence)
+    all: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json» («model.json»); «model.json», no de «model.json» («model.json»), y 2 Fonsos más.
+    without report_workspace: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json»; «model.json», no de «model.json» («model.json»), y 2 Fonsos más.
+    without report_workspace_2: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json» («model.json»); «model.json», no de «model.json», y 2 Fonsos más.
+    more 0: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json» («model.json»); «model.json», no de «model.json» («model.json»), y 0 Fonsos más.
+    more 1: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json» («model.json»); «model.json», no de «model.json» («model.json»), y un Fonso más.
+    more 5: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json» («model.json»); «model.json», no de «model.json» («model.json»), y 5 Fonsos más.
+    more 1000000: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json» («model.json»); «model.json», no de «model.json» («model.json»), y 1000000 de Fonsos más.
+    without more: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»? Dependerán de ti: «model.json», no de «model.json» («model.json»); «model.json», no de «model.json» («model.json»).
 
 ask_move_project_to_workspace (sentence)
     all: ¿Mover en «model.json» el proyecto «model.json» al espacio de trabajo «model.json»?

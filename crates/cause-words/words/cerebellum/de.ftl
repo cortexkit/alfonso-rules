@@ -1268,6 +1268,8 @@ card_allow_public_always = { $where ->
    *[unsaid] Auf allen öffentlichen Websites immer erlauben
  }
 card_site_public_type_not_send = Dort darf der Fonso Text eingeben, aber nichts absenden.
+card_site_public_chat_exception = In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+card_chat_write_as_you = Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
 card_app_question = { $app ->
     [missing] { $fonso ->
         [missing] Darf dieser Fonso eine App ohne lesbaren Namen verwenden?
@@ -1316,6 +1318,8 @@ card_computer_for_minutes = Den ganzen Computer für { $time } erlauben
 card_computer_for_minutes_detail = Gilt für jede App sowie für deine Maus und Tastatur.
 card_computer_always = Den ganzen Computer immer erlauben, außer Terminals
 card_computer_always_detail = Gilt für jede andere App sowie für deine Maus und Tastatur.
+card_computer_always_with_exceptions = Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+card_computer_always_exceptions_detail = Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
 card_login_capture_question = Deinen Login für { $site } im „{ -credential-vault }“ speichern?
 card_login_new_window = Du meldest dich selbst in einem neuen Browserfenster an.
 card_login_may_sign_out = Manche Websites melden dich dann in deinen anderen Browsern ab.

@@ -124,6 +124,9 @@ cat_no_button_unclear = The computer’s answer is incomplete, so nothing can be
 
 cat_no_match = Nothing in the catalog matches “{ $query }”.
 
+# A link from the catalog’s website led here, and the whole catalog was read. $name: the exact name in the link, such as @cortexkit/plugin-notion. It never gets an ending.
+cat_not_found = There’s no “{ $name }” in the catalog.
+
 cat_no_packages = No packages to show.
 
 # Only when every computer has said who uses it. Otherwise it’s “Use unknown”.

@@ -249,6 +249,37 @@ The window that updates several computers
   Bu bilgisayardan sonra dur
   Önce bu bilgisayarın güncellemesi tamamlanır. Diğeri olduğu gibi kalır.
   Önce bu bilgisayarın güncellemesi tamamlanır. Diğerleri olduğu gibi kalır.
+  Şimdilik Oak server bilgisayarında çalışmıyor
+  Oak server bilgisayarı hesabınızdan kaldırıldığı için bu Fonso şimdilik orada çalışmıyor.
+  Yeniden çalışmasını istiyorsanız o bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açın.
+  Bu Fonso şimdilik Oak server bilgisayarında çalışmıyor.
+  Şimdilik çalışmıyor
+  Bu Fonso, hesabınızdan kaldırılan bilgisayarda şimdilik çalışmıyor.
+  Yeniden çalışmasını istiyorsanız o bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açın.
+  Bu Fonso şimdilik çalışmıyor.
+  Bu bilgisayar hesabınızdan kaldırıldı
+  Juniper artık başka bir bilgisayarda çalışıyor olabilir. Bu yüzden şimdilik burada çalışmıyor. Otomasyonları da burada çalışmıyor. Ona gönderilen mesajlar bekliyor. Bu bilgisayarı yeniden eklerseniz her şey kendiliğinden devam eder.
+  Bu bilgisayarı ekle…
+  Burada çalışmasına izin ver
+  Bu Fonso başka hiçbir bilgisayarda yoksa burada çalışmasına izin verin. Başka bir bilgisayarda zaten çalışıyorsa aynı Fonso iki bilgisayarda birden çalışır.
+  Bu bilgisayar hesabınızdan kaldırıldı
+  Bu bilgisayardaki Fonso artık başka bir bilgisayarda çalışıyor olabilir. Bu yüzden şimdilik burada çalışmıyor. Otomasyonları da burada çalışmıyor. Ona gönderilen mesajlar bekliyor. Bu bilgisayarı yeniden eklerseniz her şey kendiliğinden devam eder.
+  Bu bilgisayarı ekle…
+  Burada çalışmasına izin ver
+  Bu Fonso başka hiçbir bilgisayarda yoksa burada çalışmasına izin verin. Başka bir bilgisayarda zaten çalışıyorsa aynı Fonso iki bilgisayarda birden çalışır.
+  Bu bilgisayar hesabınızdan kaldırıldı
+  Bu bilgisayardaki 3 Fonso artık başka bir bilgisayarda çalışıyor olabilir. Bu yüzden şimdilik burada çalışmıyorlar. Otomasyonları da burada çalışmıyor. Onlara gönderilen mesajlar bekliyor. Bu bilgisayarı yeniden eklerseniz her şey kendiliğinden devam eder.
+  Bu bilgisayarı ekle…
+  Burada çalışmalarına izin ver
+  Fonsoların hiçbiri başka bir bilgisayarda yoksa burada çalışmalarına izin verin. Başka bir bilgisayarda zaten çalışan her Fonso iki bilgisayarda birden çalışır.
+  Şimdilik burada çalışmıyor
+  Bu bilgisayar hesabınızdan kaldırıldığı için şimdilik burada çalışmıyor.
+  Bu bilgisayar hesabınızdan kaldırıldığı için Juniper şimdilik burada çalışmıyor. Mesajlarınız bekliyor.
+  “Bilgisayarlar” sayfasını aç
+  Bekliyor. Juniper şimdilik burada çalışmıyor.
+  Bu bilgisayar hesabınızdan kaldırıldığı için bu Fonso şimdilik burada çalışmıyor. Mesajlarınız bekliyor.
+  “Bilgisayarlar” sayfasını aç
+  Bekliyor. Bu Fonso şimdilik burada çalışmıyor.
 
 How far they are
   Oak server: Oak server bilgisayarını bekliyor
@@ -265,6 +296,7 @@ How far they are
   Oak server: Güncellendi, ama Model Runner ile ilgilenmeniz gerekiyor.
   Oak server: Güncelleme başarısız oldu. O bilgisayarda hiçbir şey değişmedi.
   Oak server: Güncelleme tamamlanmadı. O bilgisayarda kontrol edin.
+  Oak server: Henüz bitmedi. Güncellemeyi bir kez daha başlatın.
   Oak server: Önce Oak server bilgisayarında bu cihaza izin verin. İzin isteği şu anda o bilgisayarın ekranında.
   Oak server: Şu anda çevrimdışı. Çevrimiçi olduğunda güncelleyin.
   Oak server: O bilgisayarda başka bir güncelleme sürüyor.

@@ -182,7 +182,7 @@ workspace_refused = Slack ya no acepta los tokens de tu espacio de trabajo. Pega
 
 remove_bot_title = ¿Quitar el bot de { $fonso } en { $service }?
 remove_from_slack = El bot se elimina de Slack y se borra su token. Ya nadie podrá escribir a { $fonso } desde Slack.
-remove_from_other = Se borra el token del bot. Ya nadie podrá escribir allí a { $fonso }. El bot en sí sigue en { $service } hasta que lo elimines allí.
+remove_from_other = Se borra el token del bot en todos tus equipos. Ya nadie podrá escribir allí a { $fonso }. El bot en sí sigue en { $service } hasta que lo elimines allí.
 remove_unclear = Ya nadie podrá escribir allí a { $fonso }. Si Slack ya ha creado la aplicación, seguirá allí hasta que la elimines.
 remove_restored_slack = { $computer ->
     [here] El bot solo se quitará de este equipo. Si el equipo anterior todavía lo usa, el bot seguirá respondiendo desde allí.
@@ -196,7 +196,7 @@ remove_restored_other = { $computer ->
 }
 stop_title = ¿Dejar de configurar el bot de { $fonso } en { $service }?
 stop_in_slack = El bot se elimina de Slack y se borra su token.
-stop_in_other = El token del bot se elimina. El bot en sí sigue en { $service } hasta que lo elimines allí.
+stop_in_other = Se borra el token del bot en todos tus equipos. El bot en sí sigue en { $service } hasta que lo elimines allí.
 not_me_title = ¿Esta cuenta de { $service } no es tuya?
 not_me_text = Ninguno de tus Fonsos en { $service } sabrá que los mensajes son tuyos hasta que vuelvas a confirmar qué cuenta te pertenece. Lo que un Fonso ya ha empezado sigue adelante.
 allow_all_title = ¿Permitir para todos tus Fonsos en { $service }?

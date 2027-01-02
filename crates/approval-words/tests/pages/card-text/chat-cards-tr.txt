@@ -1,0 +1,405 @@
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, Editor uygulamasını kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+Target: Editor
+Yayıncı: Example Publisher
+Uygulama: com.example.Editor
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, com.example.Editor uygulamasını kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+Target: com.example.Editor
+Yayıncı: bilinmiyor
+Uygulama: com.example.Editor
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar OK, Editor? Publisher Example OK uygulamasını kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+Target: Editor? Publisher Example OK
+Yayıncı: Example (Publisher) Ltd…079ba6adbde381ca…
+Uygulama: com.example.Editor
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bu Fonso, Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… uygulamasını kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+Yayıncı: Example Publisher
+Uygulama: com.example.Editor
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bu Fonso, adı okunamayan bir uygulamayı kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+Target: Adı okunamayan bir uygulama
+Yayıncı: Example Publisher
+Uygulama: bilinmiyor
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== app ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bu Fonso, Editor uygulamasını kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+Target: Editor
+Yayıncı: Example Publisher
+Uygulama: com.example.Editor
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== chat-app-for-a-named-fonso ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, Slack uygulamasını kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+Target: Slack
+Yayıncı: Example Publisher
+Uygulama: com.tinyspeck.slackmacgap
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İzin verme
+
+=== chat-app ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bu Fonso, Slack uygulamasını kullanabilsin mi?
+Card question: Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+Target: Slack
+Yayıncı: Example Publisher
+Uygulama: com.tinyspeck.slackmacgap
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İzin verme
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar farenizi ve klavyenizi kullanabilsin mi?
+Card question: Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+Target: Fareniz ve klavyeniz
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: Bir kez izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Bu Fonso farenizi ve klavyenizi kullanabilsin mi?
+Card question: Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+Target: Fareniz ve klavyeniz
+End: Süresi <left until 5300000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: Bir kez izin ver
+Option: Bilgisayarın tamamına <1800000 ms> boyunca izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+Option: İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver
+Detail: Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== website-browse ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde gezinebilsin mi?
+Card question: Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+Target: example.com
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== website-edit-more ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde yazı yazabilsin mi?
+Card question: Fonso bunun için kendi tarayıcısını kullanır. Şimdiye kadar orada yalnızca gezinebiliyordu. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+Target: example.com
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== website-edit ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde yazı yazabilsin mi?
+Card question: Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+Target: example.com
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== website-full-more ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde her şeyi yapabilsin mi?
+Card question: Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+Target: example.com
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== website-full ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde her şeyi yapabilsin mi?
+Card question: Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+Target: example.com
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde yazı yazabilsin mi?
+Card question: Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+Target: example.com
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde yazı yazabilsin mi?
+Card question: Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+Target: example.com
+End: Süresi <left until 6800000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver (yalnızca bu bilgisayarda)
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde gezinebilsin mi?
+Card question: Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+Target: https://example.com
+End: Süresi <left until 5120000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== your-chrome-edit-chat ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, app.slack.com sitesinde yazı yazabilsin mi?
+Card question: Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+Target: https://app.slack.com
+End: Süresi <left until 5120000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: slack.com sitesinde ve tüm alt alan adlarında da geçerlidir.
+Option: İzin verme
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde yazı yazabilsin mi?
+Card question: Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+Target: https://example.com
+End: Süresi <left until 5120000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme
+
+=== your-chrome-full-chat ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, app.slack.com sitesinde her şeyi yapabilsin mi?
+Card question: Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+Target: https://app.slack.com
+End: Süresi <left until 5120000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: slack.com sitesinde ve tüm alt alan adlarında da geçerlidir.
+Option: İzin verme
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use onay istiyor
+Place: studio bilgisayarında
+Card title: Cedar, example.com sitesinde her şeyi yapabilsin mi?
+Card question: Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+Target: https://example.com
+End: Süresi <left until 5120000> sonra doluyor
+Without an answer: Cevaplamazsanız: “İzin verme”
+Danger: Tehlikeli seçenekler
+Explanation: Bunlar, bu isteğin kapsamından çok daha fazlasına izin verir.
+Option: <1800000 ms> boyunca izin ver
+Option: Her zaman izin ver
+Detail: Bu sitenin tüm alt alan adlarında da geçerlidir.
+Option: Herkese açık tüm web sitelerinde <1800000 ms> boyunca izin ver
+Detail: Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: Herkese açık tüm web sitelerinde her zaman izin ver
+Detail: Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+Option: İzin verme

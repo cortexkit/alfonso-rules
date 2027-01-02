@@ -122,6 +122,8 @@ cat_no_button_unclear = Bilgisayarın yanıtı eksik, bu yüzden şu anda burada
 
 cat_no_match = Katalogda “{ $query }” ile eşleşen bir şey yok.
 
+cat_not_found = Katalogda “{ $name }” yok.
+
 cat_no_packages = Gösterilecek paket yok.
 
 cat_not_in_use = Yüklü · Kullanılmıyor

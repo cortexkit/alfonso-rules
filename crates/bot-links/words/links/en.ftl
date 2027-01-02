@@ -268,7 +268,7 @@ workspace_refused = Slack doesn’t take the tokens of your workspace any more. 
 remove_bot_title = Remove { $fonso }’s bot on { $service }?
 remove_from_slack = It leaves Slack, and its token is deleted. People there can’t write to { $fonso } any more.
 # On Telegram and Discord.
-remove_from_other = Its token is deleted. People there can’t write to { $fonso } any more. The bot itself stays at { $service } until you delete it there.
+remove_from_other = Its token is deleted on all your computers. People there can’t write to { $fonso } any more. The bot itself stays at { $service } until you delete it there.
 # Nobody knows whether Slack has made the app.
 remove_unclear = People there can’t write to { $fonso } any more. If Slack has made the app already, it stays there until you delete it.
 # For a bot that came back with a backup and is switched off. The person has restored a backup on a new computer and may still have the old one running. This removes only what the new one has of the bot, and nothing at the service. So never say that nobody can write to the Fonso any more. $computer: the new computer, on which the Fonso lives now, never the old one. “It” is the bot.
@@ -285,7 +285,7 @@ remove_restored_other = { $computer ->
 }
 stop_title = Stop setting up { $fonso }’s bot on { $service }?
 stop_in_slack = It leaves Slack, and its token is deleted.
-stop_in_other = Its token is deleted. The bot itself stays at { $service } until you delete it there.
+stop_in_other = Its token is deleted on all your computers. The bot itself stays at { $service } until you delete it there.
 not_me_title = Is this { $service } account not yours?
 # What has been started isn’t stopped by this. Never say that nothing runs any more.
 not_me_text = None of your Fonsos on { $service } will recognize your messages as yours, until you show again that it’s you. What a Fonso has already started goes on.

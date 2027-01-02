@@ -170,11 +170,18 @@ pub struct Place<T> {
     pub holder_box: Option<BoxId>,
     /// The name that computer gave itself. Only for showing; two computers can have the same.
     pub holder_name: Option<String>,
+    /// Why the Fonso rests on the answering computer, copied as sent. Any nonempty string means resting, including a
+    /// reason this version doesn't know. `None` and the empty string mean no rest was reported.
+    pub rests: Option<String>,
     /// The caller's value.
     pub carry: T,
 }
 
 impl<T> Place<T> {
+    pub(crate) fn is_resting(&self) -> bool {
+        self.rests.as_ref().is_some_and(|reason| !reason.is_empty())
+    }
+
     /// Whether this speaks about a real move. A record is only written by a move, and the first one has the number 1.
     pub(crate) fn speaks_of_a_move(&self) -> bool {
         self.known && self.epoch >= 1
@@ -226,7 +233,11 @@ impl<T> Read<T> {
         let held = places_before
             .unwrap_or_default()
             .iter()
-            .filter(|place| place.status == PlaceStatus::HeldHere && place.speaks_of_a_move())
+            .filter(|place| {
+                place.status == PlaceStatus::HeldHere
+                    && place.speaks_of_a_move()
+                    && !place.is_resting()
+            })
             .map(|place| {
                 let held = Held {
                     epoch: place.epoch,

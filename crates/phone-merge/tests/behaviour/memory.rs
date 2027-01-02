@@ -21,6 +21,7 @@ fn the_memory_becomes_plain_values_and_back() {
     };
     let expected = SavedMemory {
         holders: vec![holder("ada", "studio", 3), holder("bo", "home-pc", 2)],
+        rests: vec![],
         questions_read: vec![SavedQuestionsRead {
             fonso: "ada".to_owned(),
             epoch: 3,

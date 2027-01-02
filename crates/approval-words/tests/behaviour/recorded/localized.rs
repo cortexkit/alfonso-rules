@@ -495,9 +495,15 @@ fn the_cards_for_one_change_say_everything_around_their_text_in_each_language() 
 /// title are one running text there, so they have to be read together and beside the buttons.
 #[test]
 fn the_calm_cards_about_websites_and_apps_read_whole_on_the_page_in_each_language() {
-    let folder = manifest().join("../card-words/fixtures/calm-cards-1");
     let of_the_page = |name: &str| !name.starts_with("ability-") && !name.starts_with("organizer-");
-    for language in Language::ALL {
+    let recordings = [
+        ("calm-cards-1", "calm-cards"),
+        ("calm-cards-2", "chat-cards"),
+    ];
+    for (language, (recording, pages)) in
+        (Language::ALL.into_iter()).flat_map(|language| recordings.map(|one| (language, one)))
+    {
+        let folder = manifest().join("../card-words/fixtures").join(recording);
         let app = App { language, ..APP };
         let mut body = String::new();
         for file in files(&folder) {
@@ -527,7 +533,7 @@ fn the_calm_cards_about_websites_and_apps_read_whole_on_the_page_in_each_languag
             writeln!(body, "{}", snapshot::write(reading.page(), &shown)).unwrap();
         }
         body.pop();
-        check_file(&format!("calm-cards-{}.txt", language.tag()), &body);
+        check_file(&format!("{pages}-{}.txt", language.tag()), &body);
     }
 }
 

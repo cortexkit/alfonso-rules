@@ -12,7 +12,7 @@ use cortexkit_causes::{CauseList, PhraseDefinition, Text, ThingOf, ValueSpec, Va
 use sentences::{Language, Of, Piece, Sentence, TimeForm};
 use serde_json::{Map, Value, json};
 
-use crate::{history, questions, told_when};
+use crate::{chat_bots, history, questions, told_when};
 
 /// Connected Devices trims the name to fit the English prompt. Other languages must keep
 /// that same name, including any ellipsis, within the system's 200-character limit.
@@ -172,6 +172,7 @@ fn all_sentences_read_as_they_did() {
             ("subc", module("subc", language)),
             ("synapse", module("synapse", language)),
             ("thalamus-harness", module("thalamus-harness", language)),
+            ("wernicke", module("wernicke", language)),
             ("example", module("example", language)),
         ] {
             let name = format!("{module}.{}.txt", language.tag());
@@ -433,7 +434,10 @@ fn module(module: &str, language: Language) -> String {
             .then(|| history::samples(&definition.code, language))
             .flatten();
         let is_permission = permissions.is_some();
-        let mut samples = match questions.or(permissions) {
+        let of_chat_bots = (module == "wernicke").then(|| chat_bots::samples(definition));
+        // Every one of these samples is a whole question, as its service sends it, so each has to be read.
+        let is_whole = is_question || is_permission || of_chat_bots.is_some();
+        let mut samples = match questions.or(permissions).or(of_chat_bots) {
             Some(all) if is_question => {
                 let named = cause_words::on_computer("Laptop", Some("c2"), language);
                 let unnamed = cause_words::on_computer("", None, language);
@@ -579,8 +583,7 @@ fn module(module: &str, language: Language) -> String {
                 Err(PhraseProblem::Untranslated) => "(not translated)".to_owned(),
                 // An optional value can belong to only some of the forms, and nobody sends it with the others.
                 Err(PhraseProblem::Unused(name))
-                    if !is_question
-                        && !is_permission
+                    if !is_whole
                         && definition
                             .values
                             .iter()

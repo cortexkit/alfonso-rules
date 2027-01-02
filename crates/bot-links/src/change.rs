@@ -6,7 +6,7 @@ use sentences::Millis;
 use serde_json::{Value, json};
 
 use crate::{
-    Fonso, Link, PersonKey, Private, Service,
+    Device, Fonso, Link, PersonKey, Private, Service,
     button::Who,
     chats::{Bot, Kind, List, Person, Reach, Role, State, WorkspaceState},
     label, read,
@@ -55,6 +55,8 @@ enum What {
         /// The bot is switched off since a restore. The computers of an account share its saved token, and the old one may still need it, so the
         /// entry is never deleted, also if the answer has its id.
         keeps_token: bool,
+        /// A phone is asked before it deletes the entry, and a computer isn't.
+        then_asks: bool,
     },
     /// Starts a bot that is switched off since a restore.
     SwitchOn {
@@ -355,6 +357,7 @@ impl Change {
         let bot_id = bot.id.clone();
         let what = What::RemoveBot {
             bot: bot_id,
+            then_asks: credential.is_some() && fonso.device == Device::Phone,
             credential,
             keeps_token,
         };
@@ -402,7 +405,7 @@ impl Change {
     }
 
     /// Whether the check “Verify it’s you” belongs to it: for everything that lets somebody in or starts a bot. Taking away never
-    /// asks.
+    /// asks, but what follows it can: see [`asks_afterwards`](Self::asks_afterwards).
     #[must_use]
     pub const fn asks_check(&self) -> bool {
         matches!(
@@ -413,6 +416,19 @@ impl Change {
                 | What::SwitchOn { .. }
                 | What::LinkMe { .. }
                 | What::Allow { .. }
+        )
+    }
+
+    /// Whether the check comes with the next step, which the same press leads to: on a phone, [`After::delete`] asks. The question for that
+    /// belongs to the vault and not to this change, so an app doesn't wait for one while this change is out.
+    #[must_use]
+    pub const fn asks_afterwards(&self) -> bool {
+        matches!(
+            self.what,
+            What::RemoveBot {
+                then_asks: true,
+                ..
+            }
         )
     }
 

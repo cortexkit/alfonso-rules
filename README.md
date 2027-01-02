@@ -43,6 +43,7 @@
 | [`phone-catalog`](crates/phone-catalog) | The Catalog of plugins, personas, skills and automations: the list, its search and filters, the page of a package, and the switch for automatic updates | Android; the iPhone and computers next |
 | [`phone-install`](crates/phone-install) | What a package may do, before a person installs, updates or approves it, and what became of the request | Android; the iPhone and computers next |
 | [`phone-project`](crates/phone-project) | The page of a project on one computer: its folders, Fonsos, kind and memory pack, and changing the last two | Android; the iPhone and computers next |
+| [`project-move`](crates/project-move) | Moving a project into another workspace from its page: the row, the list of workspaces, what the move does before the person presses, when a press counts, and what became of it when no answer came. With its words in six languages. The connection and the check of the person stay with the app | iPhone, Android, computers |
 | [`new-fonso`](crates/new-fonso) | Where a new Fonso works: the rows in which a person picks a workspace and a project or makes new ones, their order, the search and the words, in six languages. It makes nothing itself | iPhone, Android, computers |
 | [`package-words`](crates/package-words) | The words for these three, in six languages. It decides nothing | iPhone, Android, computers |
 | [`alfonso-chat`](crates/alfonso-chat) | The state of an open chat: what is held, how a screen follows it, and how the words appear. It also gives apps the rows and facts below. | computers, Android |
@@ -153,6 +154,33 @@ return `Event::Signed` with `SignEnd::NotPossible(NoCheck::Other)`. Don't draw a
 stays available only if offered and its label renders. Verify both the withheld button and the withheld system prompt end to end before
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
+
+### Moving to 0.71.0
+
+**A Fonso can rest** (`phone-merge`). When a computer was removed from the person’s account, its Fonsos do nothing there until somebody lets them work again, from Fonsos and Projects 0.1.193 on.
+
+- `Place::rests` is new: hand in the member `rests` of the answer as it came, or `None`.
+- `Location::Resting(computer)` is new. The computer is only for what the app says. **Nothing may be sent to such a Fonso,** and everything else treats it like one that is `Elsewhere`: it has no holder and no run, and the approvals of that computer stay.
+- `SavedMemory::rests` is new. Write it to the disk with the rest of the memory. For one from an older version it’s empty.
+- `all_computers::words::rests_on` is the line below its name, and `rests_because` the sentences for its empty chat; hand in the same `rests`.
+
+**A link from the Catalog’s website opens a package** (`phone-catalog`, `package-words`). `linked(address)` reads exactly `https://cortexkit.io/catalog/@scope/name` and nothing else, and `Catalog::named(name)` says which package that is, that the list is still being read, or that it isn’t there. `package_words::catalog::named` has the line and the button for it. Such a link only shows the page. It never installs anything, and it never covers a question or a text that somebody is writing.
+
+**A project can be moved into another workspace from its page** (`project-move`, new). The crate says what the row, the list and the sheet show, what to send and when, and what became of a press whose answer got lost. It needs Fonsos and Projects 0.1.193 on the computer; without it there’s no button.
+
+**An update that did a part of it says what to do** (`all-computers`). If nothing is worse than before, the computer’s line says “Not finished yet. Start the update once more.” instead of “Didn’t finish. Look at it there.” `RunState::NotFinished` has `once_more` for that; an app that only matches it with `..` has nothing to do.
+
+**A phone shows the question of “Verify it’s you” as a whole one** (`card-words`). Some services write the end of a sentence that macOS begins, such as “let Mila use the tool Search without asking”, and a phone showed it like that. Call `question_beside` in the place of `read_beside`, with the same arguments: it gives “Let Mila use the tool Search without asking?”. `read_beside` is as it was, for comparing a question.
+
+**Removing a bot on a phone shows the check** (`bot-links`). The vault asks a phone before it deletes the bot’s saved token, so `asks_check` is true for the yes of that question and of “Stop setting up…”. The removal itself isn’t asked about: `Change::asks_check` stays false, and `Change::asks_afterwards` says that a question follows with `After::delete`. The text says that the token is deleted on all computers.
+
+**New in six languages,** with nothing to do for an app:
+
+- Slack, Discord and Telegram always ask before a Fonso writes there, and the two widest permissions name them as exceptions (Browser and Computer Use, after 0.6.0).
+- The question before a new computer is added says that it may add others later (`add_computer_that_may_add`, Connected Devices 0.1.27).
+- The history of permissions names the level that somebody chose on a plugin’s page (Approvals 0.104.0).
+- Why a Fonso doesn’t work on a computer that was removed from the account, in Fonsos and Projects 0.1.193 and Automations 0.1.10, and the question before a project moves away from a Fonso to whom others report.
+- The seven questions that Chat Bots asks before it lets somebody in, such as “Let Pat Ellis on Telegram ask all Fonsos?” (Chat Bots 0.1.0).
 
 ### Moving to 0.70.0
 

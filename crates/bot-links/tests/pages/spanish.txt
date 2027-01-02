@@ -198,7 +198,7 @@
       ? ¿Permitir para todos tus Fonsos en Telegram? / Pia podrá encargar tareas a todos tus Fonsos con bot en Telegram, incluidos los que tengan un bot allí más adelante. / Permitir para todos mis Fonsos en Telegram / Cancelar
   A los demás, Clio les responde en inglés que solo pueden hacerle peticiones las personas a las que das permiso. Las solicitudes que requieren tu aprobación solo se responden en Alfonso, nunca en Telegram.
   [Quitar este bot…]
-      ? ¿Quitar el bot de Clio en Telegram? / Se borra el token del bot. Ya nadie podrá escribir allí a Clio. El bot en sí sigue en Telegram hasta que lo elimines allí. / Quitar / Cancelar
+      ? ¿Quitar el bot de Clio en Telegram? / Se borra el token del bot en todos tus equipos. Ya nadie podrá escribir allí a Clio. El bot en sí sigue en Telegram hasta que lo elimines allí. / Quitar / Cancelar
 
 # behind Discord, which doesn't know the person
   En 1 servidor
@@ -208,13 +208,13 @@
   [Soy yo (check)]
   A los demás, Clio les responde en inglés que solo pueden hacerle peticiones las personas a las que das permiso. Las solicitudes que requieren tu aprobación solo se responden en Alfonso, nunca en Discord.
   [Quitar este bot…]
-      ? ¿Quitar el bot de Clio en Discord? / Se borra el token del bot. Ya nadie podrá escribir allí a Clio. El bot en sí sigue en Discord hasta que lo elimines allí. / Quitar / Cancelar
+      ? ¿Quitar el bot de Clio en Discord? / Se borra el token del bot en todos tus equipos. Ya nadie podrá escribir allí a Clio. El bot en sí sigue en Discord hasta que lo elimines allí. / Quitar / Cancelar
 
 # not_in_a_server
   Aún no está en ningún servidor
   [Elegir un servidor]
   [Dejar de configurar…]
-      ? ¿Dejar de configurar el bot de Clio en Discord? / El token del bot se elimina. El bot en sí sigue en Discord hasta que lo elimines allí. / Dejar de configurar / Cancelar
+      ? ¿Dejar de configurar el bot de Clio en Discord? / Se borra el token del bot en todos tus equipos. El bot en sí sigue en Discord hasta que lo elimines allí. / Dejar de configurar / Cancelar
 
 # approval_in_slack
   Falta instalar el bot en Slack
@@ -288,7 +288,7 @@
   4. Confirma que eres tú (Later)
   Envía este código a Clio por mensaje directo en Discord.
   [Dejar de configurar…]
-      ? ¿Dejar de configurar el bot de Clio en Discord? / El token del bot se elimina. El bot en sí sigue en Discord hasta que lo elimines allí. / Dejar de configurar / Cancelar
+      ? ¿Dejar de configurar el bot de Clio en Discord? / Se borra el token del bot en todos tus equipos. El bot en sí sigue en Discord hasta que lo elimines allí. / Dejar de configurar / Cancelar
 
 # connect Slack
   Conectar Slack

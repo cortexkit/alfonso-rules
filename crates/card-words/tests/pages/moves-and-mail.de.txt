@@ -1,0 +1,48 @@
+Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home").
+    Auf „this computer“ Projekt „Juniper's project“ in Arbeitsbereich „Workshop“ verschieben? „Juniper“ berichtet dann an dich, nicht mehr an „Cedar“ („Home“).
+Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home").
+    Auf „this computer“ Projekt „Juniper's project“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“).
+Move project "J…ct" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
+    Auf „this computer“ Projekt „J…ct“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“); 2 weitere Fonsos.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar".
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? „Mira“ berichtet dann an dich, nicht mehr an „Cedar“.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan".
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; „Juniper“ statt an „Rowan“.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan" ("Attic").
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; „Juniper“ statt an „Rowan“ („Attic“).
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic").
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? „Mira“ berichtet dann an dich, nicht mehr an „Cedar“ („Attic“).
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan".
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); „Juniper“ statt an „Rowan“.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan" ("Attic").
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); „Juniper“ statt an „Rowan“ („Attic“).
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". So does one more Fonso.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; ein weiterer Fonso.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan". So does one more Fonso.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; „Juniper“ statt an „Rowan“; ein weiterer Fonso.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan" ("Attic"). So does one more Fonso.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; „Juniper“ statt an „Rowan“ („Attic“); ein weiterer Fonso.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). So does one more Fonso.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); ein weiterer Fonso.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan". So does one more Fonso.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); „Juniper“ statt an „Rowan“; ein weiterer Fonso.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan" ("Attic"). So does one more Fonso.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); „Juniper“ statt an „Rowan“ („Attic“); ein weiterer Fonso.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". So do 3 more Fonsos.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; 3 weitere Fonsos.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan". So do 3 more Fonsos.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; „Juniper“ statt an „Rowan“; 3 weitere Fonsos.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan" ("Attic"). So do 3 more Fonsos.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; „Juniper“ statt an „Rowan“ („Attic“); 3 weitere Fonsos.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). So do 3 more Fonsos.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); 3 weitere Fonsos.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan". So do 3 more Fonsos.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); „Juniper“ statt an „Rowan“; 3 weitere Fonsos.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan" ("Attic"). So do 3 more Fonsos.
+    Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); „Juniper“ statt an „Rowan“ („Attic“); 3 weitere Fonsos.
+Move project "A very lo…he garden" into the workspace "Home" on "studio"? "A ver…arden" then reports to you, not to "The h…brary" ("a-rather…ple.org").
+    Auf „studio“ Projekt „A very lo…he garden“ in Arbeitsbereich „Home“ verschieben? „A ver…arden“ berichtet dann an dich, nicht mehr an „The h…brary“ („a-rather…ple.org“).
+Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org".
+    Darf „Ada“ wieder alle zum Lesen freigegebenen E-Mails lesen? Damit endet die Zuständigkeit für „office@example.org“.
+Let "A very long …in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-that-still-belongs-to-somebody@department.example.org".
+    Darf „A very long …in the garden“ wieder alle zum Lesen freigegebenen E-Mails lesen? Damit endet die Zuständigkeit für „a-rather-long-address-that-still-belongs-to-somebody@department.example.org“.

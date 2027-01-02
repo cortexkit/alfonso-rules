@@ -669,6 +669,134 @@ accept_new_account_key = { $computer ->
         [unnamed] Accepter la nouvelle clé de signature de votre compte CortexKit sur l’un de vos ordinateurs ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
        *[other] Accepter la nouvelle clé de signature de votre compte CortexKit sur { $computer } ? Confirmez seulement si l’assistance CortexKit vous l’a demandé. Sinon, quelqu’un se fait peut-être passer pour le service des comptes.
     }
+add_computer_that_may_add = { $network ->
+        [other] { $replacement ->
+                [yes] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et d’autres et en ajouter plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et d’autres et en ajouter plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et d’autres ordinateurs et en ajouter plus tard.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et un autre et en ajouter plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et un autre et en ajouter plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et un autre ordinateur et en ajouter plus tard.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et { $others } autres et en ajouter plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et { $others } autres et en ajouter plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et { $others } autres ordinateurs et en ajouter plus tard.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et { $others } autres et en ajouter plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et { $others } autres et en ajouter plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et { $others } autres ordinateurs et en ajouter plus tard.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et en ajouter d’autres ensuite.
+                                [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et en ajouter d’autres ensuite.
+                               *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et ajouter d’autres ordinateurs ensuite.
+                            }
+                    } Autre réseau : attente 10 min. { $replaces ->
+                        [missing] Il remplace une ancienne entrée.
+                       *[other] Il remplace « { $replaces } ».
+                    }
+               *[no] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et d’autres et en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et d’autres et en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et d’autres ordinateurs et en ajouter d’autres plus tard.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et un autre et en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et un autre et en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et un autre ordinateur et en ajouter d’autres plus tard.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et { $others } autres et en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et { $others } autres et en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et { $others } autres ordinateurs et en ajouter d’autres plus tard.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés, fonctionner avec cet ordinateur et { $others } autres et en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés, fonctionner avec l’ordinateur qui demande votre accord et { $others } autres et en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés, fonctionner avec { $computer } et { $others } autres ordinateurs et en ajouter d’autres plus tard.
+                                    }
+                            } Il est sur un autre réseau et attendra 10 min.
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il pourra en ajouter d’autres plus tard.
+                                [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il pourra en ajouter d’autres plus tard.
+                               *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer }. Il pourra ajouter d’autres ordinateurs plus tard.
+                            } Il est sur un autre réseau et attendra 10 minutes.
+                    }
+            }
+       *[same] { $replacement ->
+                [yes] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et d’autres. Il pourra en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et d’autres. Il pourra en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et d’autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il pourra en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il pourra en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et un autre. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres. Il pourra en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres. Il pourra en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres. Il pourra en ajouter d’autres plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres. Il pourra en ajouter d’autres plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il pourra ajouter d’autres ordinateurs plus tard.
+                                [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il pourra ajouter d’autres ordinateurs plus tard.
+                               *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer }. Il pourra ajouter d’autres ordinateurs plus tard.
+                            }
+                    } { $replaces ->
+                        [missing] Il remplace une ancienne entrée.
+                       *[other] Il remplace « { $replaces } ».
+                    }
+               *[no] Ajouter « { $name } » ? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et d’autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et d’autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et d’autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                                [1] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et un autre. Il pourra ajouter d’autres ordinateurs plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et un autre. Il pourra ajouter d’autres ordinateurs plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et un autre. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                                [many] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                        [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                       *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer } et { $others } autres. Il pourra ajouter d’autres ordinateurs plus tard.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Il pourra utiliser vos sessions et clés et fonctionnera avec cet ordinateur. Il pourra ajouter d’autres ordinateurs plus tard.
+                                [unnamed] Il pourra utiliser vos sessions et clés et fonctionnera avec l’ordinateur qui demande votre accord. Il pourra ajouter d’autres ordinateurs plus tard.
+                               *[other] Il pourra utiliser vos sessions et clés et fonctionnera avec { $computer }. Il pourra ajouter d’autres ordinateurs plus tard.
+                            }
+                    }
+            }
+    }
 add_computer_to_account = { $network ->
         [other] { $replacement ->
                 [yes] Ajouter « { $name } » ? { $scope ->

@@ -1,0 +1,112 @@
+{
+  "default": "deny",
+  "expires_in_ms": 300000,
+  "facts": [],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_once",
+      "label": "Allow once"
+    },
+    {
+      "detail": "Every app, with your mouse and keyboard. In a terminal it can run any command as you.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "computer_30m",
+      "label": "Allow the whole computer for 30 minutes"
+    },
+    {
+      "detail": "Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.",
+      "effect": "grant",
+      "group": "danger",
+      "id": "computer_always",
+      "label": "Always allow the whole computer, with exceptions"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.",
+  "scope": {
+    "takeover": "machine"
+  },
+  "target": {
+    "kind": "machine",
+    "label": "your mouse and keyboard"
+  },
+  "title": "Let Cedar use your mouse and keyboard?",
+  "urgency": "high",
+  "words": {
+    "options": {
+      "allow_once": {
+        "label": {
+          "code": "card_allow_once"
+        }
+      },
+      "computer_30m": {
+        "detail": {
+          "join": "sentences",
+          "of": [
+            {
+              "code": "card_computer_for_minutes_detail"
+            },
+            {
+              "code": "card_terminal_access"
+            }
+          ]
+        },
+        "label": {
+          "code": "card_computer_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "computer_always": {
+        "detail": {
+          "code": "card_computer_always_exceptions_detail"
+        },
+        "label": {
+          "code": "card_computer_always_with_exceptions"
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_mouse_keyboard_access"
+        },
+        {
+          "code": "card_mouse_stop"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "your_mouse_and_keyboard"
+      }
+    },
+    "title": {
+      "code": "card_mouse_keyboard_question",
+      "values": {
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

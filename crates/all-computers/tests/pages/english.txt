@@ -249,6 +249,37 @@ The window that updates several computers
   Stop after this computer
   This computer is finished first. The other one stays as it is.
   This computer is finished first. The others stay as they are.
+  Resting on Oak server
+  This Fonso rests on Oak server, because that computer was removed from your account.
+  To let it work again, open Computers in Alfonso there.
+  This Fonso rests on Oak server for now.
+  Resting for now
+  This Fonso rests on a computer that was removed from your account.
+  To let it work again, open Computers in Alfonso there.
+  This Fonso rests for now.
+  This computer was removed from your account
+  Juniper may work on another computer now, so it and its automations rest here. Messages to it wait. Add this computer again, and it goes on by itself.
+  Add this computer…
+  Let it work here
+  Let it work here only if no other computer has it. Otherwise two would work at the same time.
+  This computer was removed from your account
+  This computer’s Fonso may work on another computer now, so it and its automations rest here. Messages to it wait. Add this computer again, and it goes on by itself.
+  Add this computer…
+  Let it work here
+  Let it work here only if no other computer has it. Otherwise two would work at the same time.
+  This computer was removed from your account
+  Its 3 Fonsos may work on another computer now, so they and their automations rest here. Messages to them wait. Add this computer again, and they go on by themselves.
+  Add this computer…
+  Let them work here
+  Let them work here only if no other computer has them. Otherwise two of each would work at the same time.
+  Resting
+  Rests here, because this computer was removed from your account.
+  Juniper rests here, because this computer was removed from your account. Your messages wait.
+  Open Computers
+  Waits. Juniper rests here.
+  This Fonso rests here, because this computer was removed from your account. Your messages wait.
+  Open Computers
+  Waits. This Fonso rests here.
 
 How far they are
   Oak server: Waits for Oak server
@@ -265,6 +296,7 @@ How far they are
   Oak server: Updated, but Model Runner needs attention there.
   Oak server: Didn’t work. Nothing changed there.
   Oak server: Didn’t finish. Look at it there.
+  Oak server: Not finished yet. Start the update once more.
   Oak server: Allow this device on Oak server first. The question is on its screen now.
   Oak server: Off now. Update it when it’s on.
   Oak server: Another update is under way there.

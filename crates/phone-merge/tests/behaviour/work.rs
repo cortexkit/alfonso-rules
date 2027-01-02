@@ -79,6 +79,7 @@ fn world(fonsos: usize, computers: usize, copied: &Rc<Cell<u64>>) -> Known<Count
             epoch: 3,
             holder_box: Some("box-0".into()),
             holder_name: None,
+            rests: None,
             carry: carry(),
         };
         computer.places = Some(ids.iter().map(place).collect());

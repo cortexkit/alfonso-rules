@@ -10,6 +10,19 @@ agent_moving
     all: Der Fonso wird gerade auf einen anderen Computer verschoben.
         help: Bis er dort ist, beginnen keine neuen Durchläufe. Danach brauchen manche Automatisierungen vielleicht eine Genehmigung.
 
+agent_rests
+    all: Dieser Computer wurde aus deinem Konto entfernt. Deshalb arbeitet dieser Fonso hier vorerst nicht.
+        help: Seine Automationen laufen von selbst weiter, sobald du ihn dort wieder arbeiten lässt.
+    on studio: studio wurde aus deinem Konto entfernt. Deshalb arbeitet dieser Fonso dort vorerst nicht.
+        help: Seine Automationen laufen von selbst weiter, sobald du ihn dort wieder arbeiten lässt.
+    on one without a name: Der Computer wurde aus deinem Konto entfernt. Deshalb arbeitet dieser Fonso dort vorerst nicht.
+        help: Seine Automationen laufen von selbst weiter, sobald du ihn dort wieder arbeiten lässt.
+
+agent_rests_other
+    all: Dieser Fonso arbeitet auf diesem Computer vorerst nicht.
+    on studio: Dieser Fonso arbeitet auf studio vorerst nicht.
+    on one without a name: Dieser Fonso arbeitet auf dem Computer vorerst nicht.
+
 agent_retired
     all: Diese Automatisierung braucht einen Fonso, der im Ruhestand ist.
         help: Bitte einen Fonso, sie so einzurichten, dass sie ohne den Fonso im Ruhestand auskommt.

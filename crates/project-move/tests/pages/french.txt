@@ -1,0 +1,244 @@
+The row before anything was read
+  Espace de travail: – []
+
+The row
+  Espace de travail: Home [Modifier]
+
+The row of a project without a workspace
+  Espace de travail: Sans espace de travail [Modifier]
+
+The list
+  Espace de travail: Home [Modifier]
+  Espace de travail
+  Sur studio. Choisissez où placer Harbour walk.
+    ( ) Espace de travail sans nom | 0 projet
+    (~) Garden | 1 projet
+    (x) Home | 3 projets : Bakery, Harbour walk, …
+    ( ) Home | 2 projets : Pears, Plums
+
+The list on the app's own computer
+  Espace de travail: Home [Modifier]
+  Espace de travail
+  Sur cet ordinateur. Choisissez où placer ce projet.
+    ( ) Espace de travail sans nom | 0 projet
+    (~) Garden | 1 projet
+    (x) Home | 3 projets : Bakery, Letters, …
+    ( ) Home | 2 projets : Pears, Plums
+
+The list on a computer without a name
+  Espace de travail: Home [Modifier]
+  Espace de travail
+  Sur l’ordinateur. Choisissez où placer Harbour walk.
+    ( ) Espace de travail sans nom | 0 projet
+    (~) Garden | 1 projet
+    (x) Home | 3 projets : Bakery, Harbour walk, …
+    ( ) Home | 2 projets : Pears, Plums
+
+No Fonso
+  Déplacer Harbour walk vers Garden ?
+    Le projet garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+  [Déplacer (check)]  [Annuler]
+
+One Fonso
+  Déplacer Harbour walk vers Garden ?
+    Juniper suit le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+  [Déplacer (check)]  [Annuler]
+
+Two Fonsos, one link
+  Déplacer Harbour walk vers Garden ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+Three Fonsos, two links
+  Déplacer Harbour walk vers Garden ?
+    Juniper, Wren et Maple suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+    Wren dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Wren dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+Four Fonsos, three links
+  Déplacer Harbour walk vers Garden ?
+    Juniper, Wren, Maple et 1 autre suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+    Wren dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Wren dépendra alors de vous.
+    1 autre Fonso dépend d’un responsable qui ne sera pas déplacé avec le projet. Ce lien prend fin lui aussi. Ce Fonso dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+Five Fonsos, five links
+  Déplacer Harbour walk vers Garden ?
+    Juniper, Wren, Maple et 2 autres suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+    Wren dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Wren dépendra alors de vous.
+    3 autres Fonsos dépendent d’un responsable qui ne sera pas déplacé avec le projet. Ces liens prennent fin eux aussi. Ces Fonsos dépendront alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+From no workspace
+  Déplacer Harbour walk vers Garden ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+A link to nowhere
+  Déplacer Harbour walk vers Garden ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+No name can be seen
+  Déplacer ce projet vers cet espace de travail ?
+    2 Fonsos suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’ancien espace de travail y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs du nouvel espace de travail.
+    1 Fonso dépend d’un responsable qui ne sera pas déplacé avec le projet. Ce lien prend fin avec le déplacement. Ce Fonso dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+The old workspace has no name
+  Déplacer Harbour walk vers Garden ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’ancien espace de travail y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+The new workspace has no name
+  Déplacer Harbour walk vers cet espace de travail ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs du nouvel espace de travail.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+One Fonso without a name, from no workspace
+  Déplacer Harbour walk vers cet espace de travail ?
+    1 Fonso suit le projet, qui garde ses dossiers et ses propres souvenirs.
+    Après le déplacement, le projet utilisera les règles et les souvenirs communs du nouvel espace de travail.
+    1 Fonso dépend d’un responsable qui ne sera pas déplacé avec le projet. Ce lien prend fin avec le déplacement. Ce Fonso dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+Names in Chinese
+  Déplacer Harbour walk vers 花园 ?
+    小明 et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail 花园.
+    小明 dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. 小明 dépendra alors de vous.
+  [Déplacer (check)]  [Annuler]
+
+Two names are taken
+  Déplacer Harbour walk vers Garden ?
+    L’espace de travail « Garden » a déjà un Fonso nommé Juniper, dans le projet « Beds ».
+    L’espace de travail « Garden » a déjà un Fonso nommé Wren, dans le projet « Beds ».
+    Un Fonso du projet que vous voulez déplacer porte le même nom. Donnez un autre nom à l’un des deux, puis déplacez à nouveau le projet.
+  [Fermer]
+
+An older rule about links
+  Déplacer Harbour walk vers Garden ?
+    Juniper dépend de Cedar, qui reste dans l’espace de travail « Home ».
+    Les deux doivent être dans le même espace de travail. Faites dépendre Juniper d’un autre Fonso, puis déplacez à nouveau le projet.
+  [Fermer]
+
+An unknown cause with the computer's sentence
+  Déplacer Harbour walk vers Garden ?
+    Harbour walk is being restored.
+  [Fermer]
+
+An unknown cause
+  Déplacer Harbour walk vers Garden ?
+    « Fonsos et projets » a besoin d’un instant. Vous n’avez rien à faire.
+  [Fermer]
+
+Something that is no cause
+  Déplacer Harbour walk vers Garden ?
+    Le projet n’a pas pu être déplacé.
+  [Fermer]
+
+A preview that can't be read
+  Déplacer Harbour walk vers Garden ?
+    Impossible de voir pour le moment ce que le déplacement changerait.
+  [Réessayer]  [Fermer]
+
+On its way
+  Déplacer Harbour walk vers Garden ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+    (working)
+  [Déplacer (check) (off)]  [Fermer]
+
+Moved
+  Espace de travail: Garden [Modifier]
+
+Something has changed
+  Déplacer Harbour walk vers Garden ?
+    Quelque chose a changé entre-temps. Regardez à nouveau.
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+  [Déplacer (check)]  [Annuler]
+
+Declined
+  Déplacer Harbour walk vers Garden ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+    (working)
+  [Déplacer (check) (off)]  [Annuler]
+
+Refused: hub_unavailable
+  Déplacer Harbour walk vers Garden ?
+    Vos ordinateurs ne peuvent pas se mettre d’accord pour le moment. Rien n’a été déplacé. Réessayez dans un instant.
+  [Réessayer]  [Fermer]
+
+Refused: not_found
+  Déplacer Harbour walk vers Garden ?
+    Ce projet n’existe plus.
+  [Fermer]
+
+Refused: unknown_workspace
+  Déplacer Harbour walk vers Garden ?
+    Cet espace de travail n’existe plus. Choisissez-en un autre.
+  [Fermer]
+
+Refused: write_not_permitted
+  Déplacer Harbour walk vers Garden ?
+    Cet appareil n’est pas autorisé à déplacer des projets sur studio.
+  [Fermer]
+
+Refused: odd
+  Déplacer Harbour walk vers Garden ?
+    The computer's own sentence.
+  [Fermer]
+
+Refused: odd
+  Déplacer Harbour walk vers Garden ?
+    Le projet n’a pas pu être déplacé.
+  [Fermer]
+
+Refused here: write_not_permitted
+  Déplacer Harbour walk vers Garden ?
+    Cet appareil n’est pas autorisé à déplacer des projets sur cet ordinateur.
+  [Fermer]
+
+Refused on a computer without a name: write_not_permitted
+  Déplacer Harbour walk vers Garden ?
+    Cet appareil n’est pas autorisé à déplacer des projets sur l’ordinateur.
+  [Fermer]
+
+The answer got lost
+  Déplacer Harbour walk vers Garden ?
+    Juniper et Wren suivent le projet, qui garde ses dossiers et ses propres souvenirs.
+    Les règles et les souvenirs communs de l’espace de travail Home y restent. Après le déplacement, le projet utilisera les règles et les souvenirs communs de l’espace de travail Garden.
+    Juniper dépend de Cedar, qui est dans l’espace de travail Home. Ce lien prend fin avec le déplacement. Juniper dépendra alors de vous.
+    (working)
+  [Déplacer (check) (off)]  [Fermer]
+
+Nobody knows
+  Déplacer Harbour walk vers Garden ?
+    On ne sait pas encore si le projet a été déplacé.
+  [Réessayer (check)]  [Fermer]
+
+Somebody has moved it since
+  Espace de travail: Orchard [Modifier]

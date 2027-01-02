@@ -256,6 +256,12 @@ by_plugin_off (value)
 by_plugin_on (value)
     all: Einschalten des Plugins
 
+by_plugin_only_read (value)
+    all: Auswählen von „Nur lesen“
+
+by_plugin_read_and_write (value)
+    all: Auswählen von „Lesen und schreiben“
+
 by_rule_added (value)
     all: Hinzufügen der Regel
 

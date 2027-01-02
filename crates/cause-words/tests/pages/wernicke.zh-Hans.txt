@@ -1,0 +1,117 @@
+switch_on_bots
+    all: 从备份恢复的 2 个机器人已关闭。
+        help: 要开启机器人，请打开对应 Fonso 的详情页，再打开“机器人关联”。请先确保旧电脑不再使用这个机器人。
+    count 0: 从备份恢复的机器人已关闭。
+        help: 要开启机器人，请打开对应 Fonso 的详情页，再打开“机器人关联”。请先确保旧电脑不再使用这个机器人。
+    count 1: 从备份恢复的 1 个机器人已关闭。
+        help: 要开启机器人，请打开对应 Fonso 的详情页，再打开“机器人关联”。请先确保旧电脑不再使用这个机器人。
+    count 5: 从备份恢复的 5 个机器人已关闭。
+        help: 要开启机器人，请打开对应 Fonso 的详情页，再打开“机器人关联”。请先确保旧电脑不再使用这个机器人。
+    count 1000000: 从备份恢复的 1000000 个机器人已关闭。
+        help: 要开启机器人，请打开对应 Fonso 的详情页，再打开“机器人关联”。请先确保旧电脑不再使用这个机器人。
+
+Phrases
+
+allow_to_ask (system_reason)
+    telegram, with a handle, a Fonso by name: 允许 Telegram 上的“@sam_o（Sam Ortiz）”今后给 Clio 发消息并获得回复
+        alone: 允许 Telegram 上的“@sam_o（Sam Ortiz）”今后给 Clio 发消息并获得回复吗？
+    telegram, with a handle, a Fonso by id: 允许 Telegram 上的“@sam_o（Sam Ortiz）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复
+        alone: 允许 Telegram 上的“@sam_o（Sam Ortiz）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复吗？
+    telegram, without a handle, a Fonso by name: 允许 Telegram 上的“Sam Ortiz”今后给 Clio 发消息并获得回复
+        alone: 允许 Telegram 上的“Sam Ortiz”今后给 Clio 发消息并获得回复吗？
+    telegram, without a handle, a Fonso by id: 允许 Telegram 上的“Sam Ortiz”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复
+        alone: 允许 Telegram 上的“Sam Ortiz”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复吗？
+    discord, with a handle, a Fonso by name: 允许 Discord 上的“@sam_o（Sam Ortiz）”今后给 Clio 发消息并获得回复
+        alone: 允许 Discord 上的“@sam_o（Sam Ortiz）”今后给 Clio 发消息并获得回复吗？
+    discord, with a handle, a Fonso by id: 允许 Discord 上的“@sam_o（Sam Ortiz）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复
+        alone: 允许 Discord 上的“@sam_o（Sam Ortiz）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复吗？
+    discord, without a handle, a Fonso by name: 允许 Discord 上的“Sam Ortiz”今后给 Clio 发消息并获得回复
+        alone: 允许 Discord 上的“Sam Ortiz”今后给 Clio 发消息并获得回复吗？
+    discord, without a handle, a Fonso by id: 允许 Discord 上的“Sam Ortiz”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复
+        alone: 允许 Discord 上的“Sam Ortiz”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复吗？
+    slack, with a handle, a Fonso by name: 允许 Slack 上的“@sam_o（Sam Ortiz）”今后给 Clio 发消息并获得回复
+        alone: 允许 Slack 上的“@sam_o（Sam Ortiz）”今后给 Clio 发消息并获得回复吗？
+    slack, with a handle, a Fonso by id: 允许 Slack 上的“@sam_o（Sam Ortiz）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复
+        alone: 允许 Slack 上的“@sam_o（Sam Ortiz）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复吗？
+    slack, without a handle, a Fonso by name: 允许 Slack 上的“Sam Ortiz”今后给 Clio 发消息并获得回复
+        alone: 允许 Slack 上的“Sam Ortiz”今后给 Clio 发消息并获得回复吗？
+    slack, without a handle, a Fonso by id: 允许 Slack 上的“Sam Ortiz”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复
+        alone: 允许 Slack 上的“Sam Ortiz”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复吗？
+
+allow_to_ask_all (system_reason)
+    telegram, with a handle: 允许 Telegram 上的“@sam_o（Sam Ortiz）”今后给你的所有 Fonso 发消息并获得回复
+        alone: 允许 Telegram 上的“@sam_o（Sam Ortiz）”今后给你的所有 Fonso 发消息并获得回复吗？
+    telegram, without a handle: 允许 Telegram 上的“Sam Ortiz”今后给你的所有 Fonso 发消息并获得回复
+        alone: 允许 Telegram 上的“Sam Ortiz”今后给你的所有 Fonso 发消息并获得回复吗？
+    discord, with a handle: 允许 Discord 上的“@sam_o（Sam Ortiz）”今后给你的所有 Fonso 发消息并获得回复
+        alone: 允许 Discord 上的“@sam_o（Sam Ortiz）”今后给你的所有 Fonso 发消息并获得回复吗？
+    discord, without a handle: 允许 Discord 上的“Sam Ortiz”今后给你的所有 Fonso 发消息并获得回复
+        alone: 允许 Discord 上的“Sam Ortiz”今后给你的所有 Fonso 发消息并获得回复吗？
+    slack, with a handle: 允许 Slack 上的“@sam_o（Sam Ortiz）”今后给你的所有 Fonso 发消息并获得回复
+        alone: 允许 Slack 上的“@sam_o（Sam Ortiz）”今后给你的所有 Fonso 发消息并获得回复吗？
+    slack, without a handle: 允许 Slack 上的“Sam Ortiz”今后给你的所有 Fonso 发消息并获得回复
+        alone: 允许 Slack 上的“Sam Ortiz”今后给你的所有 Fonso 发消息并获得回复吗？
+
+connect_bot (system_reason)
+    telegram, a new bot, a Fonso by name: 将一个新的 Telegram 机器人连接到 Clio
+        alone: 将一个新的 Telegram 机器人连接到 Clio 吗？
+    telegram, a new bot, a Fonso by id: 将一个新的 Telegram 机器人连接到 ID 为“agent-juniper”的 Fonso
+        alone: 将一个新的 Telegram 机器人连接到 ID 为“agent-juniper”的 Fonso 吗？
+    telegram, a bot with a name, a Fonso by name: 将 Telegram 机器人“Juniper Bot”连接到 Clio
+        alone: 将 Telegram 机器人“Juniper Bot”连接到 Clio 吗？
+    telegram, a bot with a name, a Fonso by id: 将 Telegram 机器人“Juniper Bot”连接到 ID 为“agent-juniper”的 Fonso
+        alone: 将 Telegram 机器人“Juniper Bot”连接到 ID 为“agent-juniper”的 Fonso 吗？
+    discord, a new bot, a Fonso by name: 将一个新的 Discord 机器人连接到 Clio
+        alone: 将一个新的 Discord 机器人连接到 Clio 吗？
+    discord, a new bot, a Fonso by id: 将一个新的 Discord 机器人连接到 ID 为“agent-juniper”的 Fonso
+        alone: 将一个新的 Discord 机器人连接到 ID 为“agent-juniper”的 Fonso 吗？
+    discord, a bot with a name, a Fonso by name: 将 Discord 机器人“Juniper Bot”连接到 Clio
+        alone: 将 Discord 机器人“Juniper Bot”连接到 Clio 吗？
+    discord, a bot with a name, a Fonso by id: 将 Discord 机器人“Juniper Bot”连接到 ID 为“agent-juniper”的 Fonso
+        alone: 将 Discord 机器人“Juniper Bot”连接到 ID 为“agent-juniper”的 Fonso 吗？
+    slack, a new bot, a Fonso by name: 将一个新的 Slack 机器人连接到 Clio
+        alone: 将一个新的 Slack 机器人连接到 Clio 吗？
+    slack, a new bot, a Fonso by id: 将一个新的 Slack 机器人连接到 ID 为“agent-juniper”的 Fonso
+        alone: 将一个新的 Slack 机器人连接到 ID 为“agent-juniper”的 Fonso 吗？
+    slack, a bot with a name, a Fonso by name: 将 Slack 机器人“Juniper Bot”连接到 Clio
+        alone: 将 Slack 机器人“Juniper Bot”连接到 Clio 吗？
+    slack, a bot with a name, a Fonso by id: 将 Slack 机器人“Juniper Bot”连接到 ID 为“agent-juniper”的 Fonso
+        alone: 将 Slack 机器人“Juniper Bot”连接到 ID 为“agent-juniper”的 Fonso 吗？
+
+connect_slack_workspace (system_reason)
+    all: 将你的 Slack 工作区连接到“聊天机器人”
+        alone: 将你的 Slack 工作区连接到“聊天机器人”吗？
+
+make_chat_code (system_reason)
+    telegram, a Fonso by name: 将你自己的 Telegram 账户与 Clio 的机器人“Juniper Bot”关联
+        alone: 将你自己的 Telegram 账户与 Clio 的机器人“Juniper Bot”关联吗？
+    telegram, a Fonso by id: 将你自己的 Telegram 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper Bot”关联
+        alone: 将你自己的 Telegram 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper Bot”关联吗？
+    discord, a Fonso by name: 将你自己的 Discord 账户与 Clio 的机器人“Juniper Bot”关联
+        alone: 将你自己的 Discord 账户与 Clio 的机器人“Juniper Bot”关联吗？
+    discord, a Fonso by id: 将你自己的 Discord 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper Bot”关联
+        alone: 将你自己的 Discord 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper Bot”关联吗？
+    slack, a Fonso by name: 将你自己的 Slack 账户与 Clio 的机器人“Juniper Bot”关联
+        alone: 将你自己的 Slack 账户与 Clio 的机器人“Juniper Bot”关联吗？
+    slack, a Fonso by id: 将你自己的 Slack 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper Bot”关联
+        alone: 将你自己的 Slack 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper Bot”关联吗？
+
+set_up_slack_bot (system_reason)
+    a Fonso by name: 给 Clio 设置 Slack 机器人
+        alone: 给 Clio 设置 Slack 机器人吗？
+    a Fonso by id: 给 ID 为“agent-juniper”的 Fonso 设置 Slack 机器人
+        alone: 给 ID 为“agent-juniper”的 Fonso 设置 Slack 机器人吗？
+
+switch_on_bot (system_reason)
+    telegram, a Fonso by name: 开启 Clio 的 Telegram 机器人“Juniper Bot”
+        alone: 开启 Clio 的 Telegram 机器人“Juniper Bot”吗？
+    telegram, a Fonso by id: 开启 ID 为“agent-juniper”的 Fonso 的 Telegram 机器人“Juniper Bot”
+        alone: 开启 ID 为“agent-juniper”的 Fonso 的 Telegram 机器人“Juniper Bot”吗？
+    discord, a Fonso by name: 开启 Clio 的 Discord 机器人“Juniper Bot”
+        alone: 开启 Clio 的 Discord 机器人“Juniper Bot”吗？
+    discord, a Fonso by id: 开启 ID 为“agent-juniper”的 Fonso 的 Discord 机器人“Juniper Bot”
+        alone: 开启 ID 为“agent-juniper”的 Fonso 的 Discord 机器人“Juniper Bot”吗？
+    slack, a Fonso by name: 开启 Clio 的 Slack 机器人“Juniper Bot”
+        alone: 开启 Clio 的 Slack 机器人“Juniper Bot”吗？
+    slack, a Fonso by id: 开启 ID 为“agent-juniper”的 Fonso 的 Slack 机器人“Juniper Bot”
+        alone: 开启 ID 为“agent-juniper”的 Fonso 的 Slack 机器人“Juniper Bot”吗？

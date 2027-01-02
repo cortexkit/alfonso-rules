@@ -10,11 +10,19 @@ agents_and_projects_too_old
     all: Önce “Fonsolar ve Projeler”i güncelleyin
         help: Ardından projenin yeni klasörünü tekrar seçin.
 
+computer_removed
+    all: Bu bilgisayar hesabınızdan kaldırıldı. Bu yüzden Fonsoları şimdilik burada çalışmıyor.
+        help: Belki başka bir bilgisayarınızda çalışmaya başladılar bile. Yeniden burada çalışmalarını istiyorsanız bu bilgisayarda “Bilgisayarlar” sayfasını açıp buna izin verin.
+    on studio: studio hesabınızdan kaldırıldı. Bu yüzden Fonsoları şimdilik orada çalışmıyor.
+        help: Belki başka bir bilgisayarınızda çalışmaya başladılar bile. Yeniden studio bilgisayarında çalışmalarını istiyorsanız orada “Bilgisayarlar” sayfasını açıp buna izin verin.
+    on one without a name: O bilgisayar hesabınızdan kaldırıldı. Bu yüzden Fonsoları şimdilik orada çalışmıyor.
+        help: Belki başka bir bilgisayarınızda çalışmaya başladılar bile. Yeniden o bilgisayarda çalışmalarını istiyorsanız orada “Bilgisayarlar” sayfasını açıp buna izin verin.
+
 connect_first
     all: Bilgisayarı önce model.json bilgisayarına bağlayın
-        help: Kaybolan bilgisayar Fonsolarını diğer bilgisayarlarınızla paylaşıyordu. Yedeğin geri yükleneceği bilgisayarı model.json bilgisayarına bağlayın, sonra geri yüklemeyi yeniden başlatın.
+        help: Kaybolan bilgisayar başka bilgisayarlarınızla eşitleniyordu. Yedeğin geri yükleneceği bilgisayarı model.json bilgisayarına bağlayın, sonra geri yüklemeyi yeniden başlatın.
     without computer: Bilgisayarı önce diğer bilgisayarlarınızdan birine bağlayın
-        help: Kaybolan bilgisayar Fonsolarını diğer bilgisayarlarınızla paylaşıyordu. Yedeğin geri yükleneceği bilgisayarı bunlardan birine bağlayın, sonra geri yüklemeyi yeniden başlatın.
+        help: Kaybolan bilgisayar başka bilgisayarlarınızla eşitleniyordu. Yedeğin geri yükleneceği bilgisayarı bunlardan birine bağlayın, sonra geri yüklemeyi yeniden başlatın.
 
 fonsos_not_taken_over
     all: Yedekteki Fonsoları devralmak
@@ -23,6 +31,24 @@ fonsos_not_taken_over
 fonsos_waiting_for_fleet
     all: Ana bilgisayarınız erişilebilir olana kadar bekleyin
         help: O zaman kaybolan bilgisayarın Fonsoları kendiliğinden geri gelir. Ana bilgisayar kapalıysa açın.
+
+join_residence_unknown
+    all: Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: a.txt, b.txt ve c.txt.
+        help: Bu bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    on studio: studio diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: a.txt, b.txt ve c.txt.
+        help: studio bilgisayarının önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    on one without a name: O bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: a.txt, b.txt ve c.txt.
+        help: O bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    fonsos 1 of 1: Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsonun hangi bilgisayarda çalıştığı bilinmiyor: a.txt.
+        help: Bu bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    fonsos 2 of 2: Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: a.txt ve b.txt.
+        help: Bu bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    fonsos 2 of 3: Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: a.txt, b.txt ve 1 tane daha.
+        help: Bu bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    fonsos 2 of 7: Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: a.txt, b.txt ve 5 tane daha.
+        help: Bu bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    fonsos 2 of 1000002: Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: a.txt, b.txt ve 1000000 tane daha.
+        help: Bu bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
 
 more_reports_across_workspaces
     all: Yöneticisi projeyle birlikte taşınmayan 2 Fonso daha var.
@@ -41,9 +67,17 @@ name_taken_in_workspace
     without project: “model.json” adlı çalışma alanında model.json adlı bir Fonso zaten var.
         help: Taşımak istediğiniz projede de aynı adda bir Fonso var. İkisinden birine başka bir ad verin, sonra projeyi yeniden taşıyın.
 
+not_resting
+    all: Fonsolar bu bilgisayarda zaten çalışabiliyor.
+        help: Burada çalışmalarına yeniden izin vermeniz gerekmiyor.
+    on studio: Fonsolar studio bilgisayarında zaten çalışabiliyor.
+        help: Orada çalışmalarına yeniden izin vermeniz gerekmiyor.
+    on one without a name: Fonsolar o bilgisayarda zaten çalışabiliyor.
+        help: Orada çalışmalarına yeniden izin vermeniz gerekmiyor.
+
 other_group
-    all: Bu yedek, zaten başka bilgisayarlarla aynı grupta olan bir bilgisayara geri yüklenemez.
-        help: Yedeği başka hiçbir bilgisayarla aynı grupta olmayan bir bilgisayara geri yükleyin.
+    all: Bu yedek, zaten başka bilgisayarlarla eşitlenen bir bilgisayara geri yüklenemez.
+        help: Yedeği başka hiçbir bilgisayarla eşitlenmeyen bir bilgisayara geri yükleyin.
 
 projects_need_folder
     all: Her proje için bir klasör seçin: a.txt, b.txt ve c.txt
@@ -72,6 +106,22 @@ reports_across_workspaces
         help: İkisinin aynı çalışma alanında olması gerekiyor. model.json için başka bir yönetici seçin, sonra projeyi yeniden taşıyın.
     without workspace: model.json adlı Fonsonun yöneticisi olan model.json, projeyle birlikte taşınmıyor.
         help: İkisinin aynı çalışma alanında olması gerekiyor. model.json için başka bir yönetici seçin, sonra projeyi yeniden taşıyın.
+
+rest_changed
+    all: “Bilgisayarlar” sayfasını açtığınızdan beri bu bilgisayarla ilgili bir şey değişti.
+        help: Sayfayı yeniden açıp Fonsoların burada çalışmasına izin var mı diye bakın. İzin yoksa burada yeniden çalışmalarına izin verebilirsiniz.
+    on studio: “Bilgisayarlar” sayfasını açtığınızdan beri studio bilgisayarıyla ilgili bir şey değişti.
+        help: Sayfayı studio bilgisayarında yeniden açıp Fonsoların orada çalışmasına izin var mı diye bakın. İzin yoksa orada yeniden çalışmalarına izin verebilirsiniz.
+    on one without a name: “Bilgisayarlar” sayfasını açtığınızdan beri o bilgisayarla ilgili bir şey değişti.
+        help: Sayfayı o bilgisayarda yeniden açıp Fonsoların orada çalışmasına izin var mı diye bakın. İzin yoksa orada yeniden çalışmalarına izin verebilirsiniz.
+
+shared_list_not_reached
+    all: Bu bilgisayardaki Fonso ve proje verileri başka bir bilgisayardan kopyalandı. Bu veriler henüz kullanılamıyor, çünkü eşitlendikleri bilgisayarların hiçbirine ulaşılamıyor.
+        help: Bunlardan birini açın ve bu bilgisayara bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
+    on studio: studio bilgisayarındaki Fonso ve proje verileri başka bir bilgisayardan kopyalandı. Bu veriler henüz kullanılamıyor, çünkü eşitlendikleri bilgisayarların hiçbirine ulaşılamıyor.
+        help: Bunlardan birini açın ve studio bilgisayarına bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
+    on one without a name: O bilgisayardaki Fonso ve proje verileri başka bir bilgisayardan kopyalandı. Bu veriler henüz kullanılamıyor, çünkü eşitlendikleri bilgisayarların hiçbirine ulaşılamıyor.
+        help: Bunlardan birini açın ve kopyalanan verilerin bulunduğu bilgisayara bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
 
 Phrases
 
@@ -105,6 +155,9 @@ ask_mail_assign (sentence)
 ask_mail_assign_and_limit (sentence)
     all: “model.json”, “model.json” bilgisayarında “model.json” adresine gelen e-postaları okuyabilsin ve tüm bilgisayarlarda diğer e-postalara erişimi kaldırılsın mı?
 
+ask_mail_end_all_and_lift (sentence)
+    all: “model.json”, izin verilen tüm e-postaları yeniden okuyabilsin mi? “model.json” artık bu Fonsonun sorumluluğunda olmaz.
+
 ask_mail_lift_limit (sentence)
     all: “model.json”, buna izin veren her bilgisayarda Gmail ve Apple Mail üzerinden tüm e-postalara yeniden erişebilsin mi?
 
@@ -116,6 +169,16 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: “model.json”, “model.json” bilgisayarında “model.json” adresine gelen ve şu anda okuyamadığı e-postaları okuyabilsin mi?
+
+ask_move_project_and_end_links (sentence)
+    all: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” (“model.json”) yerine; “model.json”, “model.json” (“model.json”) yerine; 2 Fonso daha.
+    without report_workspace: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” yerine; “model.json”, “model.json” (“model.json”) yerine; 2 Fonso daha.
+    without report_workspace_2: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” (“model.json”) yerine; “model.json”, “model.json” yerine; 2 Fonso daha.
+    more 0: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” (“model.json”) yerine; “model.json”, “model.json” (“model.json”) yerine; 0 Fonso daha.
+    more 1: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” (“model.json”) yerine; “model.json”, “model.json” (“model.json”) yerine; bir Fonso daha.
+    more 5: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” (“model.json”) yerine; “model.json”, “model.json” (“model.json”) yerine; 5 Fonso daha.
+    more 1000000: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” (“model.json”) yerine; “model.json”, “model.json” (“model.json”) yerine; 1000000 Fonso daha.
+    without more: “model.json” bilgisayarında “model.json” projesi “model.json” çalışma alanına taşınsın mı? Artık size bağlı olur: “model.json”, “model.json” (“model.json”) yerine; “model.json”, “model.json” (“model.json”) yerine.
 
 ask_move_project_to_workspace (sentence)
     all: “model.json” bilgisayarında “model.json” adlı proje “model.json” çalışma alanına taşınsın mı?

@@ -319,6 +319,12 @@ Package · Where it can be removed
   请在电脑上的 Alfonso 中移除。
   请在电脑上的 Alfonso 中移除。
 
+Package · By a link from the website
+  正在读取“目录”…
+  “目录”中没有“@example/flow-board”。
+  目前无法连接“目录”。
+  再试一次
+
 Package · Why there's no button
   正在检查…
   “目录”中已没有这个软件包。

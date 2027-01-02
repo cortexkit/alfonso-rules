@@ -198,7 +198,7 @@
       ? Telegram üzerindeki tüm Fonsolarınız için izin verilsin mi? / Pia, Telegram üzerinde botu olan tüm Fonsolarınıza iş verebilir. Buna daha sonra orada botu olacak Fonsolarınız da dahil. / Telegram üzerindeki tüm Fonsolarım için izin ver / Vazgeç
   Clio, diğer herkese İngilizce olarak yalnızca izin verdiğiniz kişilerin soru sorabileceğini söyler. Onayınızı gerektiren şeyler asla Telegram üzerinde yanıtlanmaz, yalnızca Alfonso’da yanıtlanır.
   [Bu botu kaldır…]
-      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Botun tokeni silinir. Oradaki kişiler artık Clio ile yazışamaz. Siz orada silene kadar botun kendisi Telegram üzerinde kalır. / Kaldır / Vazgeç
+      ? Clio için Telegram üzerindeki bot kaldırılsın mı? / Botun tokeni tüm bilgisayarlarınızdan silinir. Oradaki kişiler artık Clio ile yazışamaz. Siz orada silene kadar botun kendisi Telegram üzerinde kalır. / Kaldır / Vazgeç
 
 # behind Discord, which doesn't know the person
   1 sunucuda
@@ -208,13 +208,13 @@
   [Bu benim (check)]
   Clio, diğer herkese İngilizce olarak yalnızca izin verdiğiniz kişilerin soru sorabileceğini söyler. Onayınızı gerektiren şeyler asla Discord üzerinde yanıtlanmaz, yalnızca Alfonso’da yanıtlanır.
   [Bu botu kaldır…]
-      ? Clio için Discord üzerindeki bot kaldırılsın mı? / Botun tokeni silinir. Oradaki kişiler artık Clio ile yazışamaz. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kaldır / Vazgeç
+      ? Clio için Discord üzerindeki bot kaldırılsın mı? / Botun tokeni tüm bilgisayarlarınızdan silinir. Oradaki kişiler artık Clio ile yazışamaz. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kaldır / Vazgeç
 
 # not_in_a_server
   Henüz bir sunucuda değil
   [Sunucu seç]
   [Kurulumu bırak…]
-      ? Clio için Discord üzerindeki botun kurulumu bırakılsın mı? / Botun tokeni silinir. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kurulumu bırak / Vazgeç
+      ? Clio için Discord üzerindeki botun kurulumu bırakılsın mı? / Botun tokeni tüm bilgisayarlarınızdan silinir. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kurulumu bırak / Vazgeç
 
 # approval_in_slack
   Botun Slack’e yüklenmesi gerekiyor
@@ -288,7 +288,7 @@
   4. Siz olduğunuzu gösterin (Later)
   Bu kodu Discord üzerinde Clio ile olan özel sohbete yazın.
   [Kurulumu bırak…]
-      ? Clio için Discord üzerindeki botun kurulumu bırakılsın mı? / Botun tokeni silinir. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kurulumu bırak / Vazgeç
+      ? Clio için Discord üzerindeki botun kurulumu bırakılsın mı? / Botun tokeni tüm bilgisayarlarınızdan silinir. Siz orada silene kadar botun kendisi Discord üzerinde kalır. / Kurulumu bırak / Vazgeç
 
 # connect Slack
   Slack bağlantısı

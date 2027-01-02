@@ -10,11 +10,19 @@ agents_and_projects_too_old
     all: Zuerst „Fonsos und Projekte“ aktualisieren
         help: Wähle danach den neuen Projektordner noch einmal aus.
 
+computer_removed
+    all: Dieser Computer wurde aus deinem Konto entfernt. Deshalb arbeiten seine Fonsos hier vorerst nicht.
+        help: Vielleicht arbeiten sie schon auf einem anderen deiner Computer. Wenn sie wieder hier arbeiten sollen, öffne auf diesem Computer die Seite „Computer“ und erlaube es.
+    on studio: studio wurde aus deinem Konto entfernt. Deshalb arbeiten die Fonsos dort vorerst nicht.
+        help: Vielleicht arbeiten sie schon auf einem anderen deiner Computer. Wenn sie wieder auf studio arbeiten sollen, öffne dort die Seite „Computer“ und erlaube es.
+    on one without a name: Der Computer wurde aus deinem Konto entfernt. Deshalb arbeiten seine Fonsos dort vorerst nicht.
+        help: Vielleicht arbeiten sie schon auf einem anderen deiner Computer. Wenn sie wieder auf dem entfernten Computer arbeiten sollen, öffne dort die Seite „Computer“ und erlaube es.
+
 connect_first
     all: Den Computer zuerst mit model.json verbinden
-        help: Der verlorene Computer hat seine Fonsos mit deinen anderen Computern geteilt. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit model.json. Starte die Wiederherstellung danach noch einmal.
+        help: Der verlorene Computer war mit anderen deiner Computer synchron. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit model.json. Starte die Wiederherstellung danach noch einmal.
     without computer: Den Computer zuerst mit einem deiner anderen Computer verbinden
-        help: Der verlorene Computer hat seine Fonsos mit deinen anderen Computern geteilt. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit einem davon. Starte die Wiederherstellung danach noch einmal.
+        help: Der verlorene Computer war mit anderen deiner Computer synchron. Verbinde den Computer, auf dem du die Sicherung wiederherstellen willst, mit einem davon. Starte die Wiederherstellung danach noch einmal.
 
 fonsos_not_taken_over
     all: Die Fonsos aus der Sicherung übernehmen
@@ -23,6 +31,24 @@ fonsos_not_taken_over
 fonsos_waiting_for_fleet
     all: Warten, bis dein Hauptcomputer erreichbar ist
         help: Dann kommen die Fonsos des verlorenen Computers von selbst zurück. Falls der Hauptcomputer ausgeschaltet ist, schalte ihn ein.
+
+join_residence_unknown
+    all: Dieser Computer lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchen Computern diese Fonsos arbeiten: a.txt, b.txt und c.txt.
+        help: Der frühere Hauptcomputer dieses Computers könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
+    on studio: studio lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchen Computern diese Fonsos arbeiten: a.txt, b.txt und c.txt.
+        help: Der frühere Hauptcomputer von studio könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
+    on one without a name: Der Computer lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchen Computern diese Fonsos arbeiten: a.txt, b.txt und c.txt.
+        help: Der frühere Hauptcomputer des Computers könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
+    fonsos 1 of 1: Dieser Computer lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchem Computer dieser Fonso arbeitet: a.txt.
+        help: Der frühere Hauptcomputer dieses Computers könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
+    fonsos 2 of 2: Dieser Computer lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchen Computern diese Fonsos arbeiten: a.txt und b.txt.
+        help: Der frühere Hauptcomputer dieses Computers könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
+    fonsos 2 of 3: Dieser Computer lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchen Computern diese Fonsos arbeiten: a.txt, b.txt und noch 1.
+        help: Der frühere Hauptcomputer dieses Computers könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
+    fonsos 2 of 7: Dieser Computer lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchen Computern diese Fonsos arbeiten: a.txt, b.txt und noch 5.
+        help: Der frühere Hauptcomputer dieses Computers könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
+    fonsos 2 of 1000002: Dieser Computer lässt sich nicht mit deinen anderen Computern synchronisieren, weil nicht bekannt ist, auf welchen Computern diese Fonsos arbeiten: a.txt, b.txt und noch 1000000.
+        help: Der frühere Hauptcomputer dieses Computers könnte es sagen, ist aber nicht erreichbar. Falls du ihn noch hast, schalte ihn ein und versuch es noch einmal.
 
 more_reports_across_workspaces
     all: 2 weitere Fonsos berichten an jemanden, der nicht mit umzieht.
@@ -41,9 +67,17 @@ name_taken_in_workspace
     without project: Im Arbeitsbereich „model.json“ gibt es schon einen Fonso namens model.json.
         help: Ein Fonso in dem Projekt, das du verschieben willst, heißt genauso. Gib einem der beiden einen anderen Namen und verschiebe das Projekt dann noch einmal.
 
+not_resting
+    all: Die Fonsos dürfen auf diesem Computer schon arbeiten.
+        help: Du musst ihnen die Arbeit hier nicht noch einmal erlauben.
+    on studio: Die Fonsos dürfen auf studio schon arbeiten.
+        help: Du musst ihnen die Arbeit dort nicht noch einmal erlauben.
+    on one without a name: Die Fonsos dürfen auf dem Computer schon arbeiten.
+        help: Du musst ihnen die Arbeit dort nicht noch einmal erlauben.
+
 other_group
-    all: Diese Sicherung lässt sich nicht auf einem Computer wiederherstellen, der schon zu einem Verbund mit anderen Computern gehört.
-        help: Stelle sie auf einem Computer wieder her, der zu keinem solchen Verbund gehört.
+    all: Diese Sicherung lässt sich nicht auf einem Computer wiederherstellen, der schon mit anderen Computern synchronisiert ist.
+        help: Stelle sie auf einem Computer wieder her, der mit keinem anderen synchron gehalten wird.
 
 projects_need_folder
     all: Ordner für diese Projekte auswählen: a.txt, b.txt und c.txt
@@ -72,6 +106,22 @@ reports_across_workspaces
         help: Beide müssen im selben Arbeitsbereich sein. Ändere, an wen model.json berichtet, und verschiebe das Projekt dann noch einmal.
     without workspace: model.json berichtet an model.json, und model.json zieht nicht mit um.
         help: Beide müssen im selben Arbeitsbereich sein. Ändere, an wen model.json berichtet, und verschiebe das Projekt dann noch einmal.
+
+rest_changed
+    all: Bei diesem Computer hat sich etwas geändert, seit du die Seite „Computer“ geöffnet hast.
+        help: Öffne die Seite noch einmal und sieh nach, ob die Fonsos hier vorerst nicht arbeiten. Falls ja, kannst du sie hier wieder arbeiten lassen.
+    on studio: Bei studio hat sich etwas geändert, seit du die Seite „Computer“ geöffnet hast.
+        help: Öffne die Seite auf studio noch einmal und sieh nach, ob die Fonsos dort vorerst nicht arbeiten. Falls ja, kannst du sie dort wieder arbeiten lassen.
+    on one without a name: Bei dem Computer hat sich etwas geändert, seit du die Seite „Computer“ geöffnet hast.
+        help: Öffne die Seite auf dem Computer noch einmal und sieh nach, ob seine Fonsos dort vorerst nicht arbeiten. Falls ja, kannst du sie dort wieder arbeiten lassen.
+
+shared_list_not_reached
+    all: Die Daten zu Fonsos und Projekten auf diesem Computer wurden von einem anderen Computer kopiert. Sie lassen sich noch nicht verwenden, weil keiner der Computer erreichbar ist, mit denen sie synchron waren.
+        help: Schalte einen davon ein und achte darauf, dass er mit diesem Computer verbunden ist. Es wurde nichts geändert.
+    on studio: Die Daten zu Fonsos und Projekten auf studio wurden von einem anderen Computer kopiert. Sie lassen sich noch nicht verwenden, weil keiner der Computer erreichbar ist, mit denen sie synchron waren.
+        help: Schalte einen davon ein und achte darauf, dass er mit studio verbunden ist. Es wurde nichts geändert.
+    on one without a name: Die Daten zu Fonsos und Projekten auf dem Computer wurden von einem anderen Computer kopiert. Sie lassen sich noch nicht verwenden, weil keiner der Computer erreichbar ist, mit denen sie synchron waren.
+        help: Schalte einen davon ein und achte darauf, dass er mit dem Computer mit den kopierten Daten verbunden ist. Es wurde nichts geändert.
 
 Phrases
 
@@ -105,6 +155,9 @@ ask_mail_assign (sentence)
 ask_mail_assign_and_limit (sentence)
     all: „model.json“ erlauben, auf „model.json“ die E-Mails an „model.json“ zu lesen, und ihm auf allen Computern den Zugriff auf andere E-Mails entziehen?
 
+ask_mail_end_all_and_lift (sentence)
+    all: Darf „model.json“ wieder alle zum Lesen freigegebenen E-Mails lesen? Damit endet die Zuständigkeit für „model.json“.
+
 ask_mail_lift_limit (sentence)
     all: Darf „model.json“ wieder alle E-Mails über Gmail und Apple Mail nutzen, auf jedem Computer, der es erlaubt?
 
@@ -116,6 +169,16 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: „model.json“ auf „model.json“ erlauben, E-Mails an „model.json“ zu lesen, auf die er derzeit keinen Zugriff hat?
+
+ask_move_project_and_end_links (sentence)
+    all: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“ („model.json“); „model.json“ statt an „model.json“ („model.json“); 2 weitere Fonsos.
+    without report_workspace: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“; „model.json“ statt an „model.json“ („model.json“); 2 weitere Fonsos.
+    without report_workspace_2: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“ („model.json“); „model.json“ statt an „model.json“; 2 weitere Fonsos.
+    more 0: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“ („model.json“); „model.json“ statt an „model.json“ („model.json“); 0 weitere Fonsos.
+    more 1: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“ („model.json“); „model.json“ statt an „model.json“ („model.json“); ein weiterer Fonso.
+    more 5: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“ („model.json“); „model.json“ statt an „model.json“ („model.json“); 5 weitere Fonsos.
+    more 1000000: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“ („model.json“); „model.json“ statt an „model.json“ („model.json“); 1000000 weitere Fonsos.
+    without more: Auf „model.json“ Projekt „model.json“ in Arbeitsbereich „model.json“ verschieben? Dann berichten an dich: „model.json“ statt an „model.json“ („model.json“); „model.json“ statt an „model.json“ („model.json“).
 
 ask_move_project_to_workspace (sentence)
     all: Auf „model.json“ das Projekt „model.json“ in den Arbeitsbereich „model.json“ verschieben?

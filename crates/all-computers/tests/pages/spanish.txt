@@ -249,6 +249,37 @@ The window that updates several computers
   Detener después de este equipo
   Primero se completará la actualización de este equipo. El otro se queda como está.
   Primero se completará la actualización de este equipo. Los demás se quedan como están.
+  Por ahora no trabaja en Oak server
+  Este Fonso no trabaja por ahora en Oak server porque ese equipo se quitó de tu cuenta.
+  Si quieres que vuelva a trabajar, abre «Equipos» en Alfonso en ese equipo.
+  Este Fonso no trabaja por ahora en Oak server.
+  No trabaja por ahora
+  Este Fonso no trabaja por ahora en el equipo que se quitó de tu cuenta.
+  Si quieres que vuelva a trabajar, abre «Equipos» en Alfonso en ese equipo.
+  Este Fonso no trabaja por ahora.
+  Este equipo se quitó de tu cuenta
+  Juniper quizá trabaje ya en otro equipo, así que por ahora no trabaja aquí. Sus automatizaciones tampoco se ejecutan aquí. Los mensajes para este Fonso quedan en espera. Vuelve a añadir este equipo y todo continuará por sí solo.
+  Añadir este equipo…
+  Permitir que trabaje aquí
+  Permite que este Fonso trabaje aquí solo si no está en ningún otro equipo. Si ya trabaja en otro, el mismo Fonso trabajará en los dos a la vez.
+  Este equipo se quitó de tu cuenta
+  El Fonso de este equipo quizá trabaje ya en otro, así que por ahora no trabaja aquí. Sus automatizaciones tampoco se ejecutan aquí. Los mensajes para este Fonso quedan en espera. Vuelve a añadir este equipo y todo continuará por sí solo.
+  Añadir este equipo…
+  Permitir que trabaje aquí
+  Permite que este Fonso trabaje aquí solo si no está en ningún otro equipo. Si ya trabaja en otro, el mismo Fonso trabajará en los dos a la vez.
+  Este equipo se quitó de tu cuenta
+  Los 3 Fonsos de este equipo quizá trabajen ya en otro, así que por ahora no trabajan aquí. Sus automatizaciones tampoco se ejecutan aquí. Los mensajes para estos Fonsos quedan en espera. Vuelve a añadir este equipo y todo continuará por sí solo.
+  Añadir este equipo…
+  Permitir que trabajen aquí
+  Permite que los Fonsos trabajen aquí solo si ninguno está en otro equipo. Cualquier Fonso que ya trabaje en otro equipo trabajará en los dos a la vez.
+  No trabaja aquí por ahora
+  No trabaja aquí por ahora porque este equipo se quitó de tu cuenta.
+  Juniper no trabaja aquí por ahora porque este equipo se quitó de tu cuenta. Tus mensajes esperan.
+  Abrir «Equipos»
+  En espera. Juniper no trabaja aquí por ahora.
+  Este Fonso no trabaja aquí por ahora porque este equipo se quitó de tu cuenta. Tus mensajes esperan.
+  Abrir «Equipos»
+  En espera. Este Fonso no trabaja aquí por ahora.
 
 How far they are
   Oak server: Espera a Oak server
@@ -265,6 +296,7 @@ How far they are
   Oak server: Actualizado, pero Model Runner requiere atención allí.
   Oak server: Falló la actualización. No cambió nada en ese equipo.
   Oak server: La actualización no terminó. Revísala en ese equipo.
+  Oak server: Aún no ha terminado. Inicia la actualización otra vez.
   Oak server: Primero permite este dispositivo en Oak server. Allí ya se muestra la solicitud.
   Oak server: Sin conexión. Actualízalo cuando vuelva a conectarse.
   Oak server: Allí hay otra actualización en curso.

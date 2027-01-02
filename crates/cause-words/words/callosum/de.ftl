@@ -666,6 +666,117 @@ accept_new_account_key = { $computer ->
         [unnamed] Den neuen Signaturschlüssel deines CortexKit-Kontos auf einem deiner Computer akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
        *[other] Den neuen Signaturschlüssel deines CortexKit-Kontos auf { $computer } akzeptieren? Bestätige nur, wenn der CortexKit-Support dich darum gebeten hat. Sonst gibt sich vielleicht jemand als der Kontodienst aus.
     }
+add_computer_that_may_add = { $network ->
+        [other] { $replacement ->
+                [yes] „{ $name }“ hinzufügen? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem und anderen Computern, darf später neue hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden und anderen Computern, darf später neue hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und anderen Computern, darf später neue hinzufügen.
+                                    }
+                                [1] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem und noch 1 Computer, darf später neue hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden und noch 1 Computer, darf später neue hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und noch 1 Computer, darf später neue hinzufügen.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem und { $others } Computern, darf später neue hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden und { $others } anderen Computern, darf später neue hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und { $others } anderen Computern, darf später neue hinzufügen.
+                                    }
+                            } Anderes Netz: wartet 10 Min. { $replaces ->
+                                [missing] Ersetzt einen früheren Eintrag.
+                               *[other] Ersetzt „{ $replaces }“.
+                            }
+                       *[this_only] { $computer ->
+                                [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer, darf später neue hinzufügen.
+                                [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer, darf später neue hinzufügen.
+                               *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer }, darf später neue Computer hinzufügen.
+                            } Anderes Netz: Er wartet 10 Min. { $replaces ->
+                                [missing] Er ersetzt einen früheren Eintrag.
+                               *[other] Er ersetzt „{ $replaces }“.
+                            }
+                    }
+               *[no] „{ $name }“ hinzufügen? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und anderen und darf später weitere hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer und anderen und darf später weitere hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und anderen Computern und darf später weitere hinzufügen.
+                                    }
+                                [1] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und noch einem und darf später weitere hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer und noch einem und darf später weitere hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und noch einem Computer und darf später weitere hinzufügen.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und { $others } anderen und darf später weitere hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer und { $others } anderen und darf später weitere hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und { $others } anderen Computern und darf später weitere hinzufügen.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer zusammen und darf später weitere Computer hinzufügen.
+                                [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer zusammen und darf später weitere Computer hinzufügen.
+                               *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } zusammen und darf später weitere Computer hinzufügen.
+                            }
+                    } Anderes Netz: Er wartet 10 Minuten.
+            }
+       *[same] { $replacement ->
+                [yes] „{ $name }“ hinzufügen? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und anderen zusammen und darf später weitere hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer und anderen zusammen und darf später weitere hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und anderen Computern zusammen und darf später weitere hinzufügen.
+                                    }
+                                [1] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und noch einem zusammen und darf später weitere hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer und noch einem zusammen und darf später weitere hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und noch einem Computer zusammen und darf später weitere hinzufügen.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und { $others } anderen zusammen und darf später weitere hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit dem anfragenden Computer und { $others } anderen zusammen und darf später weitere hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit { $computer } und { $others } anderen Computern zusammen und darf später weitere hinzufügen.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Er darf später weitere Computer hinzufügen.
+                                [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer zusammen. Er darf später weitere Computer hinzufügen.
+                               *[other] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit { $computer } zusammen. Er darf später weitere Computer hinzufügen.
+                            }
+                    } { $replaces ->
+                        [missing] Er ersetzt einen früheren Eintrag.
+                       *[other] Er ersetzt „{ $replaces }“.
+                    }
+               *[no] „{ $name }“ hinzufügen? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit { $computer } und anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                    }
+                                [1] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und einem anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und einem anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit { $computer } und einem anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und { $others } anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                        [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer und { $others } anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                       *[other] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit { $computer } und { $others } anderen zusammen. Er darf später weitere Computer hinzufügen.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Er darf später weitere Computer hinzufügen.
+                                [unnamed] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit dem anfragenden Computer zusammen. Er darf später weitere Computer hinzufügen.
+                               *[other] Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit { $computer } zusammen. Er darf später weitere Computer hinzufügen.
+                            }
+                    }
+            }
+    }
 add_computer_to_account = { $network ->
         [other] { $replacement ->
                 [yes] „{ $name }“ hinzufügen? { $scope ->

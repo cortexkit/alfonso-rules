@@ -1,0 +1,116 @@
+{
+  "default": "deny",
+  "expires_in_ms": 120000,
+  "facts": [],
+  "kind": "consent",
+  "late_execution": "execute",
+  "material_damage": true,
+  "module": "cerebellum",
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow_30m",
+      "label": "Allow for 30 minutes"
+    },
+    {
+      "detail": "Also on slack.com and its subdomains.",
+      "effect": "grant",
+      "id": "allow_origin_always",
+      "label": "Always allow"
+    },
+    {
+      "effect": "decline",
+      "id": "deny",
+      "label": "Don't allow"
+    }
+  ],
+  "prompt": "In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting. It can write to anybody there in your name, also to your other Fonsos.",
+  "scope": {
+    "browser": "user",
+    "hazards": [
+      "credential_form_submit",
+      "financial_form_submit",
+      "unverified_form_contents"
+    ],
+    "origins": [
+      "https://app.slack.com"
+    ],
+    "severity_tier": 4
+  },
+  "target": {
+    "kind": "site",
+    "label": "https://app.slack.com"
+  },
+  "title": "Let Cedar do everything on app.slack.com?",
+  "urgency": "high",
+  "words": {
+    "options": {
+      "allow_30m": {
+        "label": {
+          "code": "card_allow_for_minutes",
+          "values": {
+            "time": 1800000
+          }
+        }
+      },
+      "allow_origin_always": {
+        "detail": {
+          "code": "card_site_subdomains_of_domains",
+          "values": {
+            "domains": {
+              "names": [
+                "slack.com"
+              ],
+              "total": 1
+            }
+          }
+        },
+        "label": {
+          "code": "card_allow_always",
+          "values": {
+            "where": "unsaid"
+          }
+        }
+      },
+      "deny": {
+        "label": {
+          "code": "dont_allow"
+        }
+      }
+    },
+    "prompt": {
+      "join": "sentences",
+      "of": [
+        {
+          "code": "card_site_chrome"
+        },
+        {
+          "code": "card_site_full"
+        },
+        {
+          "code": "card_chat_write_as_you"
+        }
+      ]
+    },
+    "target": {
+      "label": "as_written"
+    },
+    "title": {
+      "code": "card_site_question",
+      "values": {
+        "access": "full",
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        },
+        "sites": {
+          "names": [
+            "app.slack.com"
+          ],
+          "total": 1
+        }
+      }
+    }
+  }
+}

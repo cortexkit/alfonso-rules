@@ -175,7 +175,7 @@ workspace_refused = Slack nimmt die Tokens deines Workspace nicht mehr an. Füge
 
 remove_bot_title = Bot von { $fonso } auf { $service } entfernen?
 remove_from_slack = Der Bot wird aus Slack entfernt und sein Token wird gelöscht. Dort kann dann niemand mehr { $fonso } schreiben.
-remove_from_other = Das Token des Bots wird gelöscht. Dort kann dann niemand mehr { $fonso } schreiben. Der Bot selbst bleibt bei { $service }, bis du ihn dort löschst.
+remove_from_other = Das Token des Bots wird auf allen deinen Computern gelöscht. Dort kann dann niemand mehr { $fonso } schreiben. Der Bot selbst bleibt bei { $service }, bis du ihn dort löschst.
 remove_unclear = Dort kann dann niemand mehr { $fonso } schreiben. Falls Slack die App schon erstellt hat, bleibt sie dort, bis du sie löschst.
 remove_restored_slack = { $computer ->
     [here] Der Bot wird nur von diesem Computer entfernt. Falls der alte Computer ihn noch verwendet, antwortet der Bot von dort aus weiter.
@@ -189,7 +189,7 @@ remove_restored_other = { $computer ->
 }
 stop_title = Einrichtung des Bots von { $fonso } auf { $service } abbrechen?
 stop_in_slack = Der Bot wird aus Slack entfernt und sein Token wird gelöscht.
-stop_in_other = Das Token des Bots wird gelöscht. Der Bot selbst bleibt bei { $service }, bis du ihn dort löschst.
+stop_in_other = Das Token des Bots wird auf allen deinen Computern gelöscht. Der Bot selbst bleibt bei { $service }, bis du ihn dort löschst.
 not_me_title = Gehört dieses Konto bei { $service } nicht dir?
 not_me_text = Auf { $service } erkennt dann keiner deiner Fonsos mehr, dass die Nachrichten von dir kommen, bis du dein Konto erneut bestätigst. Was ein Fonso schon begonnen hat, läuft weiter.
 allow_all_title = Für alle deine Fonsos auf { $service } zulassen?

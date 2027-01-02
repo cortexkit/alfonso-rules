@@ -1485,6 +1485,13 @@ card_allow_public_always = { $where ->
 # The second line of the two buttons for all public websites, when the title asks for everything on one site. “There” is all those websites. The yes is smaller than the title there: it allows typing and not sending.
 card_site_public_type_not_send = There it can type, but not send.
 
+# Below the two buttons for all public websites. “It” is the Fonso. These three stay out of the permission.
+card_site_public_chat_exception = In Slack, Discord and Telegram, it still asks you before it types.
+
+# On a card for Slack, Discord or Telegram, as an app or as a website in the person’s Chrome. “It” is the Fonso that asks, “there” is that app or website. Whoever
+# reads the message there takes it for the person’s own, and other Fonsos do, too. That’s the danger, so it’s said in full.
+card_chat_write_as_you = It can write to anybody there in your name, also to your other Fonsos.
+
 # The title of a card about a program on the person’s computer, and the question that they answer. An app without a readable name has to read as that, not as an app of this name.
 card_app_question = { $app ->
     [missing] { $fonso ->
@@ -1568,6 +1575,12 @@ card_computer_always = Always allow the whole computer, except terminals
 
 # The second line of the button above. “Other” is every app that isn’t a terminal, which the button has just left out.
 card_computer_always_detail = Every other app, with your mouse and keyboard.
+
+# From the version after 0.6.0 on, in the place of `card_computer_always`. The exceptions stand in the line below.
+card_computer_always_with_exceptions = Always allow the whole computer, with exceptions
+
+# The line below the button above. “It” is the Fonso that asks. It asks the person each time before it uses a terminal, Slack, Discord or Telegram.
+card_computer_always_exceptions_detail = Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
 
 # The title of a card: the person signs in once, and the sign-in is kept in the Credential Vault for Fonsos to use. Not a password that is saved.
 card_login_capture_question = Save your { $site } login in the Credential Vault?

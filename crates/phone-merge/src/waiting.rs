@@ -5,6 +5,7 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use crate::changes::Keyed;
 use crate::ids::{ApprovalKey, ComputerKey, FonsoId, QuestionId};
 use crate::known::{Carried, Computer, Millis, Question};
+use crate::memory::{Claim, Claims};
 use crate::work::Work;
 
 /// A question that waits for the person. It's in the list once, however many computers list it.
@@ -93,8 +94,8 @@ pub(crate) struct Standing {
     pub holder: Option<usize>,
     /// The number of the move that brought it there.
     pub epoch: Option<i64>,
-    /// The computers that are known to have had it.
-    pub holders: BTreeMap<ComputerKey, i64>,
+    /// What is remembered about the computers that have had it.
+    pub claims: Claims,
 }
 
 impl Standing {
@@ -144,8 +145,8 @@ pub(crate) fn how_far_read<C: Carried>(
         let held = computer.questions.iter().flat_map(|list| &list.held);
         for (fonso, held) in work.each(held) {
             let is_known_to_have_it = || {
-                let known = standings.get(fonso)?.holders.get(&computer.key)?;
-                Some(*known >= held.epoch)
+                let known = standings.get(fonso)?.claims.get(&computer.key)?;
+                Some(known.held_epoch()? >= held.epoch)
             };
             if !held.is_sure && is_known_to_have_it() != Some(true) {
                 continue;
@@ -191,8 +192,13 @@ pub(crate) fn merge_questions<C: Carried>(
         };
         let standing = &standings[&fonso];
         let read = read.get(&fonso).copied();
-        match (standing.holders.get(&computers[index].key), standing.epoch) {
-            (Some(had_it), _) => read.is_some_and(|read| read > *had_it),
+        let had_it = standing
+            .claims
+            .get(&computers[index].key)
+            .copied()
+            .and_then(Claim::held_epoch);
+        match (had_it, standing.epoch) {
+            (Some(had_it), _) => read.is_some_and(|read| read > had_it),
             // When it isn't known which move had brought the Fonso to the silent computer, only the list of the
             // computer that has it now is certain to be a later one.
             (None, Some(now)) => read.is_some_and(|read| read >= now),

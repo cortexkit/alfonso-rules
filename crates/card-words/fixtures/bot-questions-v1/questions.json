@@ -1,0 +1,170 @@
+{
+  "samples": [
+    {
+      "confirm": {
+        "op": "operator.confirm",
+        "route_channel": 7,
+        "route_epoch": 1,
+        "summary": "let @sam (Sam 'Ortiz') on Slack ask the Fonso with the ID \"agent-juniper\"",
+        "words": {
+          "code": "allow_to_ask",
+          "module": "wernicke",
+          "values": {
+            "fonso_id": "agent-juniper",
+            "handle": "sam",
+            "name": "Sam 'Ortiz'",
+            "service": "slack"
+          }
+        }
+      },
+      "request": {
+        "method": "chat_people.allow",
+        "params": {
+          "agent_id": "agent-juniper",
+          "person_id": "cp_0123456789ab",
+          "shown": {
+            "handle": "@sam",
+            "name": "Sam \"Ortiz\""
+          }
+        }
+      }
+    },
+    {
+      "confirm": {
+        "op": "operator.confirm",
+        "route_channel": 7,
+        "route_epoch": 1,
+        "summary": "let Pat Ellis on Telegram ask all Fonsos",
+        "words": {
+          "code": "allow_to_ask_all",
+          "module": "wernicke",
+          "values": {
+            "name": "Pat Ellis",
+            "service": "telegram"
+          }
+        }
+      },
+      "request": {
+        "method": "chat_people.allow",
+        "params": {
+          "all": true,
+          "person_id": "cp_0123456789ac",
+          "shown": {
+            "name": "Pat Ellis"
+          }
+        }
+      }
+    },
+    {
+      "confirm": {
+        "op": "operator.confirm",
+        "route_channel": 7,
+        "route_epoch": 1,
+        "summary": "connect a new Telegram bot to the Fonso with the ID \"agent-juniper\"",
+        "words": {
+          "code": "connect_bot",
+          "module": "wernicke",
+          "values": {
+            "fonso_id": "agent-juniper",
+            "service": "telegram"
+          }
+        }
+      },
+      "request": {
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent-juniper",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
+      }
+    },
+    {
+      "confirm": {
+        "op": "operator.confirm",
+        "route_channel": 7,
+        "route_epoch": 1,
+        "summary": "connect your Slack workspace to Chat Bots",
+        "words": {
+          "code": "connect_slack_workspace",
+          "module": "wernicke"
+        }
+      },
+      "request": {
+        "method": "chat_bots.connect",
+        "params": {
+          "credential": "apikey:oak-manager",
+          "service": "slack"
+        }
+      }
+    },
+    {
+      "confirm": {
+        "op": "operator.confirm",
+        "route_channel": 7,
+        "route_epoch": 1,
+        "summary": "link your account on Telegram to the bot \"Juniper\" for the Fonso with the ID \"agent-juniper\"",
+        "words": {
+          "code": "make_chat_code",
+          "module": "wernicke",
+          "values": {
+            "bot": "Juniper",
+            "fonso_id": "agent-juniper",
+            "service": "telegram"
+          }
+        }
+      },
+      "request": {
+        "method": "chat_people.link_me",
+        "params": {
+          "bot_id": "cb_0123456789ab"
+        }
+      }
+    },
+    {
+      "confirm": {
+        "op": "operator.confirm",
+        "route_channel": 7,
+        "route_epoch": 1,
+        "summary": "set up the Slack bot for Fonso",
+        "words": {
+          "code": "set_up_slack_bot",
+          "module": "wernicke",
+          "values": {
+            "fonso": "Fonso"
+          }
+        }
+      },
+      "request": {
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_fixture",
+          "service": "slack"
+        }
+      }
+    },
+    {
+      "confirm": {
+        "op": "operator.confirm",
+        "route_channel": 7,
+        "route_epoch": 1,
+        "summary": "switch on the Discord bot \"'Oak'\" for the Fonso with the ID \"agent-juniper\"",
+        "words": {
+          "code": "switch_on_bot",
+          "module": "wernicke",
+          "values": {
+            "bot": "'Oak'",
+            "fonso_id": "agent-juniper",
+            "service": "discord"
+          }
+        }
+      },
+      "request": {
+        "method": "chat_bots.switch_on",
+        "params": {
+          "bot_id": "cb_0123456789ac"
+        }
+      }
+    }
+  ]
+}

@@ -117,6 +117,7 @@ fn place(fonso: &str, status: PlaceStatus, epoch: i64) -> APlace {
         epoch,
         holder_box: None,
         holder_name: None,
+        rests: None,
         carry: String::new(),
     }
 }
@@ -128,6 +129,13 @@ pub fn here(fonso: &str, epoch: i64) -> APlace {
 /// "On another computer", without saying which.
 pub fn elsewhere(fonso: &str, epoch: i64) -> APlace {
     place(fonso, PlaceStatus::HeldElsewhere, epoch)
+}
+
+pub fn resting(fonso: &str, epoch: i64) -> APlace {
+    APlace {
+        rests: Some("removed_from_account".to_owned()),
+        ..elsewhere(fonso, epoch)
+    }
 }
 
 /// "On the computer with this box id, which calls itself by this name."
@@ -338,6 +346,7 @@ pub fn fonso_in<'a>(list: &'a Merged<Texts>, fonso: &str) -> &'a FonsoRow<Texts>
 pub fn place_in(list: &Merged<Texts>, fonso: &str) -> String {
     match &fonso_in(list, fonso).location {
         Location::On(computer) => computer.to_string(),
+        Location::Resting(computer) => format!("resting on {computer}"),
         Location::NotRunning => "not running".to_owned(),
         Location::Archived => "archive".to_owned(),
         Location::Elsewhere { .. } => "elsewhere".to_owned(),

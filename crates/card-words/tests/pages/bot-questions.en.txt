@@ -1,0 +1,21 @@
+let @sam (Sam 'Ortiz') on Slack ask the Fonso with the ID "agent-juniper"
+    let @sam (Sam 'Ortiz') on Slack ask the Fonso with the ID “agent-juniper”
+    Let @sam (Sam 'Ortiz') on Slack ask the Fonso with the ID “agent-juniper”?
+let Pat Ellis on Telegram ask all Fonsos
+    let Pat Ellis on Telegram ask all Fonsos
+    Let Pat Ellis on Telegram ask all Fonsos?
+connect a new Telegram bot to the Fonso with the ID "agent-juniper"
+    connect a new Telegram bot to the Fonso with the ID “agent-juniper”
+    Connect a new Telegram bot to the Fonso with the ID “agent-juniper”?
+connect your Slack workspace to Chat Bots
+    connect your Slack workspace to Chat Bots
+    Connect your Slack workspace to Chat Bots?
+link your account on Telegram to the bot "Juniper" for the Fonso with the ID "agent-juniper"
+    link your account on Telegram to the bot “Juniper” for the Fonso with the ID “agent-juniper”
+    Link your account on Telegram to the bot “Juniper” for the Fonso with the ID “agent-juniper”?
+set up the Slack bot for Fonso
+    set up the Slack bot for Fonso
+    Set up the Slack bot for Fonso?
+switch on the Discord bot "'Oak'" for the Fonso with the ID "agent-juniper"
+    switch on the Discord bot “'Oak'” for the Fonso with the ID “agent-juniper”
+    Switch on the Discord bot “'Oak'” for the Fonso with the ID “agent-juniper”?

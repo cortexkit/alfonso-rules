@@ -14,6 +14,10 @@ use crate::questions;
 
 const WINDOW: usize = 200;
 /// The names that fit in every form of a question, and those that fit in the forms that are asked most.
+///
+/// The service itself writes one form of its English so long that less than `EVERY_FORM` is left, and the English can't change here. It
+/// shortens the names until that English fits, so in such a form a translation always fits if it has at least as much room as the English.
+/// That's why each form needs `EVERY_FORM`, or the room of the English if that is smaller, in every language.
 const EVERY_FORM: usize = 16;
 const COMMON_FORM: usize = 20;
 /// The longest name that a person can give to a computer.
@@ -22,6 +26,8 @@ const LONGEST_NAME: usize = 64;
 const KEY: &str = "ab12 cd34";
 
 const ADD: &str = "add_computer_to_account";
+/// The question that version 0.1.27 and later ask instead of `ADD`. A yes also lets the new computer add others.
+const ADD_NOW: &str = "add_computer_that_may_add";
 const LEAVE: &str = "leave_account_on_this_computer";
 /// The same since version 0.1.22.
 const LEAVE_NOW: &str = "leave_account_keeps_keys";
@@ -40,7 +46,7 @@ use Asked::{Often, Seldom};
 /// How many characters each name can have if all are equally long, in the order of `Language::ALL`. Where the question counts other computers,
 /// the room is measured with 1 and with 99 of them, and the smaller one stands here. A change of the words shows in this table how much room
 /// it has taken or given.
-const ROOM: [(&str, &str, Asked, [usize; 6]); 20] = [
+const ROOM: [(&str, &str, Asked, [usize; 6]); 28] = [
     (
         ADD,
         r#"{"network":"same","replacement":"no","scope":"this_only"}"#,
@@ -88,6 +94,54 @@ const ROOM: [(&str, &str, Asked, [usize; 6]); 20] = [
         r#"{"network":"other","replacement":"yes","scope":"more"}"#,
         Seldom,
         [20, 17, 16, 17, 16, 58],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"same","replacement":"no","scope":"this_only"}"#,
+        Often,
+        [103, 53, 72, 52, 59, 148],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"same","replacement":"no","scope":"more"}"#,
+        Often,
+        [89, 27, 63, 34, 46, 137],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"same","replacement":"yes","scope":"this_only"}"#,
+        Seldom,
+        [43, 18, 19, 18, 20, 68],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"same","replacement":"yes","scope":"more"}"#,
+        Seldom,
+        [36, 20, 19, 17, 18, 62],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"other","replacement":"no","scope":"this_only"}"#,
+        Seldom,
+        [56, 25, 30, 19, 17, 126],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"other","replacement":"no","scope":"more"}"#,
+        Seldom,
+        [42, 19, 21, 22, 19, 115],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"other","replacement":"yes","scope":"this_only"}"#,
+        Seldom,
+        [20, 17, 22, 16, 16, 57],
+    ),
+    (
+        ADD_NOW,
+        r#"{"network":"other","replacement":"yes","scope":"more"}"#,
+        Seldom,
+        [13, 16, 17, 13, 13, 51],
     ),
     (
         LEAVE,
@@ -168,9 +222,9 @@ static DEFINITIONS: LazyLock<Vec<PhraseDefinition>> = LazyLock::new(|| {
     let list = CauseList::parse(include_str!("../../words/callosum/causes.json")).unwrap();
     let mut all = list.phrases;
     all.retain(|phrase| {
-        [ADD, LEAVE, LEAVE_NOW, APPROVED, INTRODUCED, SHOW].contains(&phrase.code.as_str())
+        [ADD, ADD_NOW, LEAVE, LEAVE_NOW, APPROVED, INTRODUCED, SHOW].contains(&phrase.code.as_str())
     });
-    assert_eq!(all.len(), 6);
+    assert_eq!(all.len(), 7);
     all
 });
 
@@ -187,7 +241,7 @@ fn combinations(definition: &PhraseDefinition) -> Vec<(String, Map<String, Value
         .iter()
         .filter_map(|value| value.options.as_ref());
     // With more computers, the question is asked once for one of them and once for several.
-    let counted = if definition.code == ADD {
+    let counted = if [ADD, ADD_NOW].contains(&definition.code.as_str()) {
         (2 + 1) * 4
     } else {
         choices.map(Vec::len).product()
@@ -239,6 +293,14 @@ fn named(
 fn length(code: &str, values: &Map<String, Value>, characters: usize, language: Language) -> usize {
     let (values, _) = named(code, values, characters);
     said(code, &values, &Where::Here, language).chars().count()
+}
+
+/// How many characters each name can have in this sentence if all are equally long.
+fn room(code: &str, values: &Map<String, Value>, language: Language) -> usize {
+    (1..WINDOW)
+        .take_while(|characters| length(code, values, *characters, language) <= WINDOW)
+        .last()
+        .unwrap_or(0)
 }
 
 #[test]
@@ -317,8 +379,9 @@ fn every_combination_fits_into_a_window_in_each_language() {
             if values.get("others") == Some(&json!(5)) {
                 values.insert("others".to_owned(), json!(99));
             }
+            let least = EVERY_FORM.min(room(code, &values, Language::English));
             for language in Language::ALL {
-                let length = length(code, &values, EVERY_FORM, language);
+                let length = length(code, &values, least, language);
                 assert!(
                     length <= WINDOW,
                     "{code} in {language:?} has {length}: {label}"
@@ -347,22 +410,21 @@ fn each_language_leaves_as_much_room_for_the_names_as_it_did() {
                 way.insert("others".to_owned(), json!(99));
             }
         }
-        let room = Language::ALL.map(|language| {
-            let fits = |characters: &usize| {
-                (ways.iter()).all(|way| length(code, way, *characters, language) <= WINDOW)
-            };
-            (1..WINDOW).take_while(fits).last().unwrap_or(0)
-        });
+        let smallest = |language| {
+            let rooms = ways.iter().map(|way| room(code, way, language));
+            rooms.min().unwrap()
+        };
+        let all = Language::ALL.map(smallest);
         let least = if asked == Often {
             COMMON_FORM
         } else {
-            EVERY_FORM
+            EVERY_FORM.min(smallest(Language::English))
         };
         assert!(
-            room.iter().all(|room| *room >= least),
-            "{code} {values:?}: {room:?}"
+            all.iter().all(|room| *room >= least),
+            "{code} {values:?}: {all:?}"
         );
-        room
+        all
     });
     let before = ROOM.map(|(_, _, _, room)| room);
     assert_eq!(rooms, before, "{rooms:?}");

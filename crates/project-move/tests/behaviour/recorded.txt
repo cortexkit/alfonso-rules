@@ -1,0 +1,107 @@
+preview-clear
+  (row) Home
+  Move Juniper's project into Workshop?
+    Juniper comes along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Workshop count.
+  [Move] [Cancel]
+preview-already-there
+  (row) Workshop
+preview-unknown-project
+  (row) Home
+  Move Missing into Workshop?
+    This project isn’t there any more.
+  [Close]
+preview-unknown-workspace
+  (row) Home
+  Move Juniper's project into Missing?
+    This workspace isn’t there any more. Pick another one.
+  [Close]
+preview-taken-name
+  (row) Home
+  Move Juniper's project into Workshop?
+    The workspace “Workshop” already has a Fonso named JUNIPER.
+    A Fonso in the project that you want to move has the same name. Give one of the two another name, then move the project again.
+  [Close]
+preview-link-and-taken-name
+  (row) Home
+  Move Juniper's project into Workshop?
+    The workspace “Workshop” already has a Fonso named JUNIPER.
+    A Fonso in the project that you want to move has the same name. Give one of the two another name, then move the project again.
+  [Close]
+name-still-blocks-move
+  (row) Home
+  Move Juniper's project into Workshop?
+    The workspace “Workshop” already has a Fonso named JUNIPER.
+    A Fonso in the project that you want to move has the same name. Give one of the two another name, then move the project again.
+  [Close]
+preview-link
+  (row) Home
+  Move Juniper's project into Workshop?
+    Juniper comes along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Workshop count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+  [Move] [Cancel]
+end-not-authorized
+  (row) Home
+  Move Juniper's project into Workshop?
+    Juniper reports to Cedar, who stays in the workspace “Home”.
+    Both have to be in the same workspace. Change who Juniper reports to, then move the project again.
+  [Close]
+invalid-crossing-links
+  (row) Home
+  Move Juniper's project into Workshop?
+    unknown variant `keep`, expected `end`
+  [Close]
+missing-plan-digest
+  (row) Home
+  Move Juniper's project into Workshop?
+    crossingLinks requires planDigest
+  [Close]
+end-without-destination
+  (row) Home
+  Move Juniper's project into Workshop?
+    planDigest requires a destination workspace
+  [Close]
+invalid-plan-digest
+  (row) Home
+  Move Juniper's project into Workshop?
+    planDigest must be 64 hexadecimal digits
+  [Close]
+digest-stale-before-question
+  (row) Home
+  Move Juniper's project into Workshop?
+    Something has changed in the meantime. Look at it again.
+  [Cancel]
+digest-stale-during-question
+  (row) Home
+  Move Juniper's project into Workshop?
+    Something has changed in the meantime. Look at it again.
+  [Cancel]
+one-link-question
+  (question) ask_move_project_and_end_links
+move-ending-link
+  (row) Workshop
+repeat-known-key
+  (row) Workshop
+repeat-without-crossing-links
+  (row) Home
+  Move Juniper's project into Workshop?
+    request key has different creation arguments
+  [Close]
+repeat-with-other-destination
+  (row) Home
+  Move Juniper's project into Workshop?
+    request key has different creation arguments
+  [Close]
+preview-unplaced
+  (row) No workspace
+  Move Notes into Workshop?
+    Its folders and its own memories stay with it.
+    From now on, the rules and memories that all of Workshop shares count.
+  [Move] [Cancel]
+move-without-links
+  (row) Workshop
+two-link-question
+  (question) ask_move_project_and_end_links
+four-link-question
+  (question) ask_move_project_and_end_links

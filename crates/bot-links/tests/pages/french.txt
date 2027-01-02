@@ -198,7 +198,7 @@
       ? Autoriser pour tous vos Fonsos sur Telegram ? / Pia pourra confier des tâches à tous vos Fonsos qui ont un bot sur Telegram, y compris à ceux qui en auront un plus tard sur ce service. / Autoriser pour tous mes Fonsos sur Telegram / Annuler
   Clio répond en anglais aux autres personnes que seules celles que vous autorisez peuvent lui faire des demandes. Vous répondez aux demandes qui nécessitent votre accord uniquement dans Alfonso, jamais sur Telegram.
   [Retirer ce bot…]
-      ? Retirer le bot de Clio sur Telegram ? / Le jeton du bot est supprimé. Plus personne ne pourra y écrire à Clio. Le bot lui-même reste sur Telegram jusqu’à ce que vous l’y supprimiez. / Retirer / Annuler
+      ? Retirer le bot de Clio sur Telegram ? / Le jeton du bot est supprimé sur tous vos ordinateurs. Plus personne ne pourra y écrire à Clio. Le bot lui-même reste sur Telegram jusqu’à ce que vous l’y supprimiez. / Retirer / Annuler
 
 # behind Discord, which doesn't know the person
   Sur 1 serveur
@@ -208,13 +208,13 @@
   [C’est moi (check)]
   Clio répond en anglais aux autres personnes que seules celles que vous autorisez peuvent lui faire des demandes. Vous répondez aux demandes qui nécessitent votre accord uniquement dans Alfonso, jamais sur Discord.
   [Retirer ce bot…]
-      ? Retirer le bot de Clio sur Discord ? / Le jeton du bot est supprimé. Plus personne ne pourra y écrire à Clio. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Retirer / Annuler
+      ? Retirer le bot de Clio sur Discord ? / Le jeton du bot est supprimé sur tous vos ordinateurs. Plus personne ne pourra y écrire à Clio. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Retirer / Annuler
 
 # not_in_a_server
   Il n’est encore sur aucun serveur
   [Choisir un serveur]
   [Abandonner la configuration…]
-      ? Abandonner la configuration du bot de Clio sur Discord ? / Le jeton du bot est supprimé. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Abandonner / Annuler
+      ? Abandonner la configuration du bot de Clio sur Discord ? / Le jeton du bot est supprimé sur tous vos ordinateurs. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Abandonner / Annuler
 
 # approval_in_slack
   Le bot doit encore être installé dans Slack
@@ -288,7 +288,7 @@
   4. Montrez que c’est vous (Later)
   Envoyez ce code à Clio par message privé sur Discord.
   [Abandonner la configuration…]
-      ? Abandonner la configuration du bot de Clio sur Discord ? / Le jeton du bot est supprimé. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Abandonner / Annuler
+      ? Abandonner la configuration du bot de Clio sur Discord ? / Le jeton du bot est supprimé sur tous vos ordinateurs. Le bot lui-même reste sur Discord jusqu’à ce que vous l’y supprimiez. / Abandonner / Annuler
 
 # connect Slack
   Connecter Slack

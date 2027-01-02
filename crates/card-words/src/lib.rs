@@ -669,6 +669,31 @@ pub fn read_beside(
     }
 }
 
+/// The question of "Verify it's you" as a phone shows it: [`read_beside`], and where the service wrote the end of a sentence that macOS begins
+/// ("allow the change of 3 settings"), the whole question for it ("Allow the change of 3 settings?"). On a phone nothing stands before it.
+///
+/// `None` means: show the text, as English. Only for showing: what is signed is the text.
+pub fn question_beside(
+    text: &str,
+    words: &Value,
+    filed_by: &str,
+    on: &Where,
+    reader: &Reader<'_>,
+) -> Option<Vec<Paragraph>> {
+    let said = read_beside(text, words, filed_by, on, reader)?;
+    let Ok(cortexkit_causes::Text::Phrase(phrase)) = cortexkit_causes::Text::from_json(words)
+    else {
+        return Some(said);
+    };
+    let whole = system_question(&phrase, filed_by, reader)
+        .filter(|sentence| sentence.language == reader.language);
+    Some(whole.map_or(said, |sentence| {
+        vec![Paragraph {
+            lines: vec![sentence],
+        }]
+    }))
+}
+
 /// Reads for a test or a filer's proof, including in English. Uses only the filed names, and keeps
 /// the filed text with the result so it can be compared letter for letter.
 pub fn explain(card: &Value, filed_by: &str, reader: &Reader<'_>) -> Result<Words, Unreadable> {

@@ -663,6 +663,114 @@ accept_new_account_key = { $computer ->
         [unnamed] CortexKit hesabınızın yeni imza anahtarı bilgisayarlarınızdan birinde kabul edilsin mi? Yalnızca CortexKit destek ekibi sizden bunu istediyse onaylayın. Aksi hâlde biri kendini hesap hizmeti gibi gösteriyor olabilir.
        *[other] CortexKit hesabınızın yeni imza anahtarı { $computer } bilgisayarında kabul edilsin mi? Yalnızca CortexKit destek ekibi sizden bunu istediyse onaylayın. Aksi hâlde biri kendini hesap hizmeti gibi gösteriyor olabilir.
     }
+add_computer_that_may_add = { $network ->
+        [other] { $replacement ->
+                [yes] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve diğer bilgisayarlarla çalışır, sonra bilgisayar da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla çalışır, sonra bilgisayar da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla çalışır, sonra bilgisayar da ekleyebilir.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve başka bir bilgisayarla çalışır, sonra bilgisayar da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla çalışır, sonra bilgisayar da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla çalışır, sonra bilgisayar da ekleyebilir.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve diğer { $others } bilgisayarla çalışır, sonra bilgisayar da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla çalışır, sonra bilgisayar da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla çalışır, sonra bilgisayar da ekleyebilir.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla çalışır, sonra başka bilgisayarları da ekleyebilir.
+                                [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla çalışır, sonra başka bilgisayarları da ekleyebilir.
+                               *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla çalışır, sonra başka bilgisayarları da ekleyebilir.
+                            }
+                    } Başka ağ: 10 dk. bekler. { $replaces ->
+                        [missing] Önceki bir kaydın yerini alır.
+                       *[other] “{ $replaces }” yerine geçer.
+                    }
+               *[no] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve diğer bilgisayarlarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve başka bir bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve diğer { $others } bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                            } Başka ağda olduğu için 10 dk. bekler.
+                       *[this_only] { $computer ->
+                                [here] Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                               *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                            } Başka bir ağda olduğu için on dakika bekler.
+                    }
+            }
+       *[same] { $replacement ->
+                [yes] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve diğer bilgisayarlarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve başka bir bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturum ve anahtarlarınızı kullanabilir, bu ve diğer { $others } bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturum ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturum ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                               *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                            }
+                    } { $replaces ->
+                        [missing] Önceki bir kaydın yerini alır.
+                       *[other] “{ $replaces }” yerine geçer.
+                    }
+               *[no] “{ $name }” eklensin mi? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer bilgisayarlarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer bilgisayarlarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer bilgisayarlarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                                [1] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve başka bir bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve başka bir bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                               *[other] { $computer ->
+                                        [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                        [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla ve diğer { $others } bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                       *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla ve diğer { $others } bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                                [unnamed] Oturumlarınızı ve anahtarlarınızı kullanabilir, onay isteyen bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                               *[other] Oturumlarınızı ve anahtarlarınızı kullanabilir, { $computer } bilgisayarıyla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.
+                            }
+                    }
+            }
+    }
 add_computer_to_account = { $network ->
         [other] { $replacement ->
                 [yes] “{ $name }” eklensin mi? { $scope ->

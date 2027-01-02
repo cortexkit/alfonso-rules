@@ -127,6 +127,7 @@ updated_not_running = 已更新，但 { $parts } 未运行。
 updated_need_attention = 已更新，但 { $parts } 需要你处理。
 nothing_changed = 更新失败。那台电脑上没有任何改动。
 not_finished = 更新未完成。请到那台电脑上查看。
+not_finished_yet = 更新尚未完成。请再启动一次更新。
 off_now = 当前离线。重新上线后可更新。
 busy = 另一项更新正在进行。
 asks_first = 你还需要在那台电脑上允许此设备。
@@ -181,3 +182,38 @@ refused_not_valid = { $computer ->
     [unnamed] 电脑没能接受你的确认，因此没有进行更新。
    *[other] { $computer } 没能接受你的确认，因此没有进行更新。
 }
+rests_on = { $computer ->
+        [unnamed] 暂时不工作
+       *[other] 暂时不在 { $computer } 上工作
+    }
+rests_removed = { $computer ->
+        [unnamed] 那台电脑已从你的账户中移除，因此这个 Fonso 暂时不在那台电脑上工作。
+       *[other] { $computer } 已从你的账户中移除，因此这个 Fonso 暂时不在那里工作。
+    }
+rests_open_there = 如果想让它重新工作，请在那台电脑的 Alfonso 中打开“电脑”页面。
+rests_for_now = { $computer ->
+        [unnamed] 这个 Fonso 暂时不工作。
+       *[other] 这个 Fonso 暂时不在 { $computer } 上工作。
+    }
+removed_here = 这台电脑已从你的账户中移除
+rest_here_one = { $fonso ->
+        [unnamed] 这台电脑上的 Fonso 可能已经在另一台电脑上工作，因此它暂时不在这里工作，它的自动化也不会在这里运行。发给它的消息会暂时搁置。重新添加这台电脑后，一切会自行继续。
+       *[other] { $fonso } 可能已经在另一台电脑上工作，因此暂时不在这里工作，它的自动化也不会在这里运行。发给它的消息会暂时搁置。重新添加这台电脑后，一切会自行继续。
+    }
+rest_here_several = 这台电脑上的 { $count } 个 Fonso 可能已经在另一台电脑上工作，因此它们暂时不在这里工作，它们的自动化也不会在这里运行。发给它们的消息会暂时搁置。重新添加这台电脑后，一切会自行继续。
+add_again = 添加这台电脑…
+let_one_work = 允许它在这里工作
+let_several_work = 允许它们在这里工作
+only_if_one = 如果其他电脑上有这个 Fonso，就不要允许它在这里工作。否则，同一个 Fonso 可能会同时在两台电脑上工作。
+only_if_several = 只要其中有一个 Fonso 在别的电脑上，就不要允许它们在这里工作。否则，已经在别的电脑上工作的 Fonso 就会同时在两台电脑上工作。
+rests_here = 暂时不在这里工作
+rests_here_because = 这台电脑已从你的账户中移除，因此暂时不在这里工作。
+rests_here_in_chat = { $fonso ->
+        [unnamed] 这台电脑已从你的账户中移除，因此这个 Fonso 暂时不在这里工作。你的消息会暂时搁置。
+       *[other] 这台电脑已从你的账户中移除，因此 { $fonso } 暂时不在这里工作。你的消息会暂时搁置。
+    }
+open_computers = 打开“电脑”页面
+waits_while_resting = { $fonso ->
+        [unnamed] 等待中。这个 Fonso 暂时不在这里工作。
+       *[other] 等待中。{ $fonso } 暂时不在这里工作。
+    }

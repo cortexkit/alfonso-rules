@@ -2,7 +2,7 @@
 
 use approval_words::outside;
 use phone_catalog::{
-    Blocker, Button, CheckTrouble, Chosen, ComputerName, Filter, GitHub, Kind, List, Newer,
+    Blocker, Button, CheckTrouble, Chosen, ComputerName, Filter, GitHub, Kind, List, Named, Newer,
     NoButton, Note, OnComputer, OneVersion, Package, Platform, Public, Published, Publisher,
     Reason, Row, Seen, State, Switch, SwitchStatus, Title, Trouble, UpdateHow, Used, Users, View,
     WhichComputer, WhichPackage,
@@ -240,6 +240,36 @@ pub fn page(list: &List, view: &View, app: &App<'_>) -> PageSays {
         notes,
         try_again: (can_help && !list.public.is_reading).then(|| outside::try_again(l)),
     }
+}
+
+/// What stands in the place of a package's page while somebody has come by a link and the package isn't found yet.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct NamedSays {
+    /// The name, as the link has it.
+    pub name: String,
+    /// What is so.
+    pub line: Sentence,
+    /// The button that reads the catalog once more, if that can help.
+    pub try_again: Option<Sentence>,
+}
+
+/// The same for [`Named`]. `None` if the package is there, and with it its page.
+pub fn named(name: &str, named: &Named, lang: Language) -> Option<NamedSays> {
+    let (line, can_help) = match named {
+        Named::Here(_) => return None,
+        Named::Reading => (w::cat_public_reading(lang), false),
+        // The name comes from a link that anybody can have made.
+        Named::Missing => match Filling::quote(lang, name, None) {
+            Some(name) => (w::cat_not_found(lang, name), false),
+            None => (w::cat_no_button_not_listed(lang), false),
+        },
+        Named::NotKnown => (w::cat_public_unreachable(lang), true),
+    };
+    Some(NamedSays {
+        name: name.to_owned(),
+        line,
+        try_again: can_help.then(|| outside::try_again(lang)),
+    })
 }
 
 /// How the public list stands, beside its rows and on the page of a package.

@@ -319,6 +319,12 @@ Package · Where it can be removed
   Entferne es in Alfonso auf einem Computer.
   Entferne es in Alfonso auf einem Computer.
 
+Package · By a link from the website
+  Katalog wird geladen…
+  „@example/flow-board“ gibt es im Katalog nicht.
+  Der Katalog ist im Moment nicht erreichbar.
+  Erneut versuchen
+
 Package · Why there's no button
   Wird geprüft…
   Dieses Paket ist nicht mehr im Katalog.

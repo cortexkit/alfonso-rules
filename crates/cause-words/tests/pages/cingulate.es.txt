@@ -256,6 +256,12 @@ by_plugin_off (value)
 by_plugin_on (value)
     all: Activación del complemento
 
+by_plugin_only_read (value)
+    all: Selección de «Solo lectura»
+
+by_plugin_read_and_write (value)
+    all: Selección de «Lectura y escritura»
+
 by_rule_added (value)
     all: Adición de la regla
 

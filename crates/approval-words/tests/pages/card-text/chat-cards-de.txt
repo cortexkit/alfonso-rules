@@ -1,0 +1,405 @@
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App com.example.Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: com.example.Editor
+Herausgeber: unbekannt
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar OK die App Editor? Publisher Example OK verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor? Publisher Example OK
+Herausgeber: Example (Publisher) Ltd…079ba6adbde381ca…
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso eine App ohne lesbaren Namen verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: App ohne lesbaren Namen
+Herausgeber: Example Publisher
+App: unbekannt
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== app ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Editor verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+Target: Editor
+Herausgeber: Example Publisher
+App: com.example.Editor
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== chat-app-for-a-named-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar die App Slack verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+Target: Slack
+Herausgeber: Example Publisher
+App: com.tinyspeck.slackmacgap
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Nicht erlauben
+
+=== chat-app ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso die App Slack verwenden?
+Card question: Der Fonso kann sehen, was die App anzeigt, und sie bedienen. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+Target: Slack
+Herausgeber: Example Publisher
+App: com.tinyspeck.slackmacgap
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Nicht erlauben
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar deine Maus und Tastatur verwenden?
+Card question: Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+Target: Deine Maus und Tastatur
+End: Noch <left until 5300000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Einmal erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf dieser Fonso deine Maus und Tastatur verwenden?
+Card question: Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+Target: Deine Maus und Tastatur
+End: Noch <left until 5300000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Einmal erlauben
+Option: Den ganzen Computer für <1800000 ms> erlauben
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+Option: Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen
+Detail: Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+Option: Nicht erlauben
+
+=== website-browse ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com surfen?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== website-edit-more ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Bisher darf er dort nur surfen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== website-edit ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== website-full-more ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== website-full ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: example.com
+End: Noch <left until 6800000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben (nur auf diesem Computer)
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer)
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com surfen?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== your-chrome-edit-chat ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf app.slack.com Text eingeben?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+Target: https://app.slack.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf slack.com mit allen Subdomains.
+Option: Nicht erlauben
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com Text eingeben?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben
+
+=== your-chrome-full-chat ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf app.slack.com alles tun?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+Target: https://app.slack.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf slack.com mit allen Subdomains.
+Option: Nicht erlauben
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use fragt
+Place: Auf studio
+Card title: Darf Cedar auf example.com alles tun?
+Card question: Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+Target: https://example.com
+End: Noch <left until 5120000> zum Antworten
+Without an answer: Wenn du nicht antwortest: „Nicht erlauben“
+Danger: Gefahrenbereich
+Explanation: Diese Optionen erlauben viel mehr, als diese Anfrage verlangt.
+Option: Für <1800000 ms> erlauben
+Option: Immer erlauben
+Detail: Auch auf allen Subdomains dieser Website.
+Option: Auf allen öffentlichen Websites für <1800000 ms> erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Auf allen öffentlichen Websites immer erlauben
+Detail: Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+Option: Nicht erlauben

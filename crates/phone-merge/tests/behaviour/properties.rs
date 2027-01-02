@@ -3,7 +3,7 @@
 //! The answers are drawn from a few values each, so that they often contradict each other. That is much worse than what
 //! real computers say, and the rules have to hold all the same.
 
-use phone_merge::{ComputerKey, Known, Memory, Merged, merge};
+use phone_merge::{ComputerKey, Known, Location, Memory, Merged, merge};
 
 use crate::changes::Row;
 use crate::support::*;
@@ -27,12 +27,13 @@ fn some<T>(
 
 fn any_place(random: &mut Random, fonso: &str) -> APlace {
     let epoch = random.below(4) as i64;
-    let place = match random.below(9) {
+    let place = match random.below(10) {
         0..=2 => here(fonso, epoch),
         3 | 4 => on(fonso, epoch, KEYS[random.below(3)]),
         5 => elsewhere(fonso, epoch),
         6 => on_box(fonso, epoch, "box-far-away", "Workshop machine"),
         7 => unclaimed(fonso),
+        8 => resting(fonso, epoch),
         _ if random.once_in(2) => archived(fonso, epoch),
         _ => other_word(fonso, epoch),
     };
@@ -179,6 +180,11 @@ fn the_order_of_arrival_doesnt_matter() {
                 at_once.1.saved().holders,
                 "{arrivals:?}\nof {known:#?}"
             );
+            assert_eq!(
+                result.1.saved().rests,
+                at_once.1.saved().rests,
+                "{arrivals:?}\nof {known:#?}"
+            );
         }
     });
 }
@@ -237,6 +243,9 @@ fn what_is_shown_belongs_together() {
             );
         }
         for row in &list.fonsos {
+            if matches!(row.location, Location::Resting(_)) {
+                assert!(row.epoch.is_none() && row.run.is_none() && row.silent_since.is_none());
+            }
             let holder = known
                 .computers
                 .iter()
@@ -258,6 +267,58 @@ fn what_is_shown_belongs_together() {
             assert!(row.badge.stopping <= row.badge.waiting);
         }
     });
+}
+
+#[test]
+fn after_the_rest_the_same_answers_give_the_same_locations() {
+    cases(
+        "after_the_rest_the_same_answers_give_the_same_locations",
+        200,
+        |random| {
+            let all: Vec<_> = KEYS[..1 + random.below(KEYS.len())]
+                .iter()
+                .enumerate()
+                .map(|(index, key)| {
+                    let mut computer = computer(key).names(index as i64, &FONSOS);
+                    for part in 1..PARTS {
+                        computer = answer(random, computer, part);
+                    }
+                    let mut places = computer.places.take().unwrap();
+                    places.retain(|place| place.fonso.as_str() != "ada");
+                    // A fresh answer ends the rest. The real service says "unclaimed" at zero, not "held here".
+                    let epoch = random.below(4) as i64;
+                    let ada = if epoch == 0 {
+                        unclaimed("ada")
+                    } else {
+                        here("ada", epoch)
+                    };
+                    computer.at(places.into_iter().chain([ada]))
+                })
+                .collect();
+            let on_rest = random.below(all.len());
+            let mut resting_computers = all.clone();
+            let row = resting_computers[on_rest]
+                .places
+                .as_mut()
+                .unwrap()
+                .last_mut()
+                .unwrap();
+            *row = resting("ada", row.epoch);
+            let mut phone = Phone::new(resting_computers);
+            if random.once_in(2) {
+                phone.starts_again();
+            }
+            let mut order: Vec<_> = (0..all.len()).collect();
+            random.shuffle(&mut order);
+            for index in order {
+                phone.hears(all[index].key.as_str(), |_| all[index].clone());
+            }
+            assert_eq!(
+                phone.fonso("ada").location,
+                fonso_in(&merged(all), "ada").location
+            );
+        },
+    );
 }
 
 #[test]

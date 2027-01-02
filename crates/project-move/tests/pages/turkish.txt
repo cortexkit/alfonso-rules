@@ -1,0 +1,244 @@
+The row before anything was read
+  Çalışma alanı: – []
+
+The row
+  Çalışma alanı: Home [Değiştir]
+
+The row of a project without a workspace
+  Çalışma alanı: Çalışma alanı yok [Değiştir]
+
+The list
+  Çalışma alanı: Home [Değiştir]
+  Çalışma alanı
+  studio bilgisayarında. Harbour walk projesinin ait olacağı çalışma alanını seçin.
+    ( ) Adsız çalışma alanı | 0 proje
+    (~) Garden | 1 proje
+    (x) Home | 3 proje: Bakery, Harbour walk, …
+    ( ) Home | 2 proje: Pears, Plums
+
+The list on the app's own computer
+  Çalışma alanı: Home [Değiştir]
+  Çalışma alanı
+  Bu bilgisayarda. Bu projenin ait olacağı çalışma alanını seçin.
+    ( ) Adsız çalışma alanı | 0 proje
+    (~) Garden | 1 proje
+    (x) Home | 3 proje: Bakery, Letters, …
+    ( ) Home | 2 proje: Pears, Plums
+
+The list on a computer without a name
+  Çalışma alanı: Home [Değiştir]
+  Çalışma alanı
+  O bilgisayarda. Harbour walk projesinin ait olacağı çalışma alanını seçin.
+    ( ) Adsız çalışma alanı | 0 proje
+    (~) Garden | 1 proje
+    (x) Home | 3 proje: Bakery, Harbour walk, …
+    ( ) Home | 2 proje: Pears, Plums
+
+No Fonso
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+  [Taşı (check)]  [Vazgeç]
+
+One Fonso
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+  [Taşı (check)]  [Vazgeç]
+
+Two Fonsos, one link
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+Three Fonsos, two links
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper, Wren ve Maple projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+    Wren şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Wren size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+Four Fonsos, three links
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper, Wren, Maple ve 1 tane daha projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+    Wren şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Wren size bağlı olur.
+    Yöneticisi projeyle birlikte taşınmayan 1 Fonso daha var. Proje taşınınca bu bağ da sona erer ve o Fonso size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+Five Fonsos, five links
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper, Wren, Maple ve 2 tane daha projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+    Wren şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Wren size bağlı olur.
+    Yöneticisi projeyle birlikte taşınmayan 3 Fonso daha var. Proje taşınınca bu bağlar da sona erer ve o Fonsolar size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+From no workspace
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+A link to nowhere
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+No name can be seen
+  Bu proje o çalışma alanına taşınsın mı?
+    2 Fonso projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Önceki çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca yeni çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Yöneticisi projeyle birlikte taşınmayan 1 Fonso var. Proje taşınınca bu bağ sona erer ve o Fonso size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+The old workspace has no name
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Önceki çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+The new workspace has no name
+  Harbour walk projesi o çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca yeni çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+One Fonso without a name, from no workspace
+  Harbour walk projesi o çalışma alanına taşınsın mı?
+    1 Fonso projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Proje taşınınca yeni çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Yöneticisi projeyle birlikte taşınmayan 1 Fonso var. Proje taşınınca bu bağ sona erer ve o Fonso size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+Names in Chinese
+  Harbour walk projesi 花园 çalışma alanına taşınsın mı?
+    小明 ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca 花园 çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    小明 şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve 小明 size bağlı olur.
+  [Taşı (check)]  [Vazgeç]
+
+Two names are taken
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    “Garden” adlı çalışma alanındaki “Beds” adlı projede Juniper adlı bir Fonso zaten var.
+    “Garden” adlı çalışma alanındaki “Beds” adlı projede Wren adlı bir Fonso zaten var.
+    Taşımak istediğiniz projede de aynı adda bir Fonso var. İkisinden birine başka bir ad verin, sonra projeyi yeniden taşıyın.
+  [Kapat]
+
+An older rule about links
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper adlı Fonsonun yöneticisi olan Cedar, “Home” adlı çalışma alanında kalıyor.
+    İkisinin aynı çalışma alanında olması gerekiyor. Juniper için başka bir yönetici seçin, sonra projeyi yeniden taşıyın.
+  [Kapat]
+
+An unknown cause with the computer's sentence
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Harbour walk is being restored.
+  [Kapat]
+
+An unknown cause
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Fonsolar ve Projeler biraz zaman istiyor. Bir şey yapmanız gerekmiyor.
+  [Kapat]
+
+Something that is no cause
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Proje taşınamadı.
+  [Kapat]
+
+A preview that can't be read
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Proje taşınırsa nelerin değişeceği şu anda görülemiyor.
+  [Yeniden dene]  [Kapat]
+
+On its way
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+    (working)
+  [Taşı (check) (off)]  [Kapat]
+
+Moved
+  Çalışma alanı: Garden [Değiştir]
+
+Something has changed
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Bu arada bir şey değişti. Yeniden bakın.
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+  [Taşı (check)]  [Vazgeç]
+
+Declined
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+    (working)
+  [Taşı (check) (off)]  [Vazgeç]
+
+Refused: hub_unavailable
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Bilgisayarlarınız şu anda bu konuda anlaşamıyor. Hiçbir şey taşınmadı. Birazdan yeniden deneyin.
+  [Yeniden dene]  [Kapat]
+
+Refused: not_found
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Bu proje artık yok.
+  [Kapat]
+
+Refused: unknown_workspace
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Bu çalışma alanı artık yok. Başka birini seçin.
+  [Kapat]
+
+Refused: write_not_permitted
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Bu cihazın studio bilgisayarında proje taşıma izni yok.
+  [Kapat]
+
+Refused: odd
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    The computer's own sentence.
+  [Kapat]
+
+Refused: odd
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Proje taşınamadı.
+  [Kapat]
+
+Refused here: write_not_permitted
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Bu cihazın bu bilgisayarda proje taşıma izni yok.
+  [Kapat]
+
+Refused on a computer without a name: write_not_permitted
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Bu cihazın o bilgisayarda proje taşıma izni yok.
+  [Kapat]
+
+The answer got lost
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Juniper ve Wren projeyle birlikte taşınır. Klasörler ve projeye özel bellek kayıtları projede kalır.
+    Home çalışma alanının ortak kuralları ve bellek kayıtları orada kalır. Proje taşınınca Garden çalışma alanının ortak kuralları ve bellek kayıtları bu proje için geçerli olur.
+    Juniper şu anda Home çalışma alanındaki Cedar adlı Fonsoya bağlı. Proje taşınınca bu bağ sona erer ve Juniper size bağlı olur.
+    (working)
+  [Taşı (check) (off)]  [Kapat]
+
+Nobody knows
+  Harbour walk projesi Garden çalışma alanına taşınsın mı?
+    Projenin taşınıp taşınmadığı henüz bilinmiyor.
+  [Yeniden dene (check)]  [Kapat]
+
+Somebody has moved it since
+  Çalışma alanı: Orchard [Değiştir]

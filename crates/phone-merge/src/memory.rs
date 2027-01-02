@@ -11,12 +11,12 @@ use crate::known::{Carried, Question};
 /// [`Memory::from_saved`]; the very first time, take [`Memory::default`].
 #[derive(Clone, Debug, PartialEq)]
 pub struct Memory<C: Carried> {
-    /// For each Fonso, the computers that are known to have had it, each with the highest number of a move that was
-    /// certain. A computer that isn't sure of itself right after its start is believed only on the ground of this.
+    /// For each Fonso, the computers that are known to have had it or to be resting it, with their epochs. A computer
+    /// that isn't sure of itself right after its start is believed only on the ground of this.
     ///
     /// All computers are in here and not just the last one. Otherwise it would depend on the order of the answers
     /// whether an unsure computer is believed.
-    pub(crate) holders: BTreeMap<FonsoId, BTreeMap<ComputerKey, i64>>,
+    pub(crate) claims: BTreeMap<FonsoId, Claims>,
     /// For each Fonso, the highest number of a move whose computer has delivered its questions since. An older list of
     /// a silent computer has nothing to add for that Fonso.
     pub(crate) questions_read: BTreeMap<FonsoId, i64>,
@@ -30,10 +30,33 @@ pub struct Memory<C: Carried> {
 impl<C: Carried> Default for Memory<C> {
     fn default() -> Self {
         Self {
-            holders: BTreeMap::new(),
+            claims: BTreeMap::new(),
             questions_read: BTreeMap::new(),
             rooms: BTreeMap::new(),
             shown: BTreeMap::new(),
+        }
+    }
+}
+
+pub(crate) type Claims = BTreeMap<ComputerKey, Claim>;
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub(crate) enum Claim {
+    Held(i64),
+    Resting(i64),
+}
+
+impl Claim {
+    pub(crate) fn epoch(self) -> i64 {
+        match self {
+            Self::Held(epoch) | Self::Resting(epoch) => epoch,
+        }
+    }
+
+    pub(crate) fn held_epoch(self) -> Option<i64> {
+        match self {
+            Self::Held(epoch) => Some(epoch),
+            Self::Resting(_) => None,
         }
     }
 }
@@ -45,6 +68,8 @@ impl<C: Carried> Default for Memory<C> {
 pub struct SavedMemory {
     /// Which computers are known to have had a Fonso.
     pub holders: Vec<SavedHolder>,
+    /// Which computers last reported a rest. Use an empty list when loading a save from before rests were recorded.
+    pub rests: Vec<SavedRest>,
     /// How far the questions of a Fonso have been read.
     pub questions_read: Vec<SavedQuestionsRead>,
     /// Which computer serves a room.
@@ -59,6 +84,17 @@ pub struct SavedHolder {
     /// The computer's key.
     pub computer: String,
     /// The number of the move that brought it there.
+    pub epoch: i64,
+}
+
+/// A rest that mustn't be mistaken for an active holder while the computer has no fresh answer.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct SavedRest {
+    /// The Fonso's id.
+    pub fonso: String,
+    /// The computer's key.
+    pub computer: String,
+    /// The Fonso's epoch when the computer reported the rest, including zero for a Fonso that never moved.
     pub epoch: i64,
 }
 
@@ -83,18 +119,27 @@ pub struct SavedRoom {
 impl<C: Carried> Memory<C> {
     /// The part that belongs on the disk.
     pub fn saved(&self) -> SavedMemory {
-        SavedMemory {
-            holders: self
-                .holders
-                .iter()
-                .flat_map(|(fonso, computers)| {
-                    computers.iter().map(|(computer, epoch)| SavedHolder {
+        let mut holders = Vec::new();
+        let mut rests = Vec::new();
+        for (fonso, computers) in &self.claims {
+            for (computer, claim) in computers {
+                match *claim {
+                    Claim::Held(epoch) => holders.push(SavedHolder {
                         fonso: fonso.to_string(),
                         computer: computer.to_string(),
-                        epoch: *epoch,
-                    })
-                })
-                .collect(),
+                        epoch,
+                    }),
+                    Claim::Resting(epoch) => rests.push(SavedRest {
+                        fonso: fonso.to_string(),
+                        computer: computer.to_string(),
+                        epoch,
+                    }),
+                }
+            }
+        }
+        SavedMemory {
+            holders,
+            rests,
             questions_read: self
                 .questions_read
                 .iter()
@@ -119,10 +164,17 @@ impl<C: Carried> Memory<C> {
         let mut memory = Self::default();
         for holder in saved.holders {
             memory
-                .holders
+                .claims
                 .entry(holder.fonso.into())
                 .or_default()
-                .insert(holder.computer.into(), holder.epoch);
+                .insert(holder.computer.into(), Claim::Held(holder.epoch));
+        }
+        for rest in saved.rests {
+            memory
+                .claims
+                .entry(rest.fonso.into())
+                .or_default()
+                .insert(rest.computer.into(), Claim::Resting(rest.epoch));
         }
         memory.questions_read = saved
             .questions_read
@@ -143,20 +195,22 @@ impl<C: Carried> Memory<C> {
 /// What an unpaired computer told goes with it. So do the entries of other computers for an **older** move: the Fonso is
 /// known to have left them, and one that wakes up unsure of itself would otherwise get it back for a moment.
 pub(crate) fn without_unpaired(
-    holders: Option<&BTreeMap<ComputerKey, i64>>,
+    claims: Option<&Claims>,
     is_paired: impl Fn(&ComputerKey) -> bool,
-) -> BTreeMap<ComputerKey, i64> {
-    let Some(holders) = holders else {
+) -> Claims {
+    let Some(claims) = claims else {
         return BTreeMap::new();
     };
-    let gone = holders
+    let gone = claims
         .iter()
         .filter(|(computer, _)| !is_paired(computer))
-        .map(|(_, epoch)| *epoch)
+        .map(|(_, claim)| claim.epoch())
         .max();
-    holders
+    claims
         .iter()
-        .filter(|(computer, epoch)| is_paired(computer) && gone.is_none_or(|gone| **epoch >= gone))
-        .map(|(computer, epoch)| (computer.clone(), *epoch))
+        .filter(|(computer, claim)| {
+            is_paired(computer) && gone.is_none_or(|gone| claim.epoch() >= gone)
+        })
+        .map(|(computer, claim)| (computer.clone(), *claim))
         .collect()
 }

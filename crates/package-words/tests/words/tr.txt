@@ -319,6 +319,12 @@ Package · Where it can be removed
   Bir bilgisayardaki Alfonso uygulamasında kaldırın.
   Bir bilgisayardaki Alfonso uygulamasında kaldırın.
 
+Package · By a link from the website
+  Katalog okunuyor…
+  Katalogda “@example/flow-board” yok.
+  Kataloğa şu anda ulaşılamıyor.
+  Yeniden dene
+
 Package · Why there's no button
   Kontrol ediliyor…
   Bu paket artık katalogda yok.

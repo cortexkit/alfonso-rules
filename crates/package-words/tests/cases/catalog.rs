@@ -498,6 +498,16 @@ fn packages(page: &mut Page, app: &package_words::App<'_>) {
             page.maybe(words::package(&its, app).remove.as_ref());
         }
     }
+    page.case("Package · By a link from the website");
+    let name = "@example/flow-board";
+    let here = Named::Here(a_package(a_row("flow")).row.id.clone());
+    assert_eq!(words::named(name, &here, app.language), None);
+    for named in [Named::Reading, Named::Missing, Named::NotKnown] {
+        let says = words::named(name, &named, app.language).unwrap();
+        assert_eq!(says.name, name);
+        page.words(&says.line);
+        page.maybe(says.try_again.as_ref());
+    }
     page.case("Package · Why there's no button");
     for why in every!(vec![NoButton::Installed, NoButton::Checking, NoButton::NotInTheCatalog, NoButton::ListingIsOld, NoButton::NoComputerAnswers, NoButton::NoComputer, NoButton::NotFromThePhone, NoButton::Unclear, NoButton::NotUnderstood];
         NoButton::Installed, NoButton::Checking, NoButton::NotInTheCatalog, NoButton::ListingIsOld, NoButton::NoComputerAnswers, NoButton::NoComputer, NoButton::NotFromThePhone, NoButton::Unclear, NoButton::NotUnderstood)

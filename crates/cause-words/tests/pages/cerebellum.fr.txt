@@ -1146,11 +1146,20 @@ card_browser_profiles_question (title)
 card_browser_started (label)
     all: Ouverture
 
+card_chat_write_as_you (sentence)
+    all: Là, le Fonso peut écrire à n’importe qui en votre nom, y compris à vos autres Fonsos.
+
 card_computer_always (button)
     all: Toujours autoriser l’accès à tout l’ordinateur, sauf les terminaux
 
 card_computer_always_detail (sentence)
     all: Le Fonso peut utiliser toutes les autres applications, ainsi que votre souris et votre clavier.
+
+card_computer_always_exceptions_detail (sentence)
+    all: Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+
+card_computer_always_with_exceptions (button)
+    all: Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions
 
 card_computer_for_minutes (button)
     all: Autoriser l’accès à tout l’ordinateur pendant 1:30
@@ -1234,6 +1243,9 @@ card_site_local_network (sentence)
 
 card_site_own_browser (sentence)
     all: Le Fonso utilise pour cela son propre navigateur.
+
+card_site_public_chat_exception (sentence)
+    all: Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
 
 card_site_public_type_not_send (sentence)
     all: Là, le Fonso peut saisir du texte, mais ne peut rien envoyer.

@@ -753,6 +753,50 @@ accept_new_account_key (sentence)
     all, on Laptop: Accept the new signing key of your CortexKit account on Laptop? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
     all, on one without a name: Accept the new signing key of your CortexKit account on one of your computers? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
 
+add_computer_that_may_add (sentence)
+    network same, replacement no, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It may add others later.
+    network same, replacement no, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It may add others later.
+    network same, replacement no, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later.
+    network same, others 1, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other. It may add others later.
+    network same, others 1, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other. It may add others later.
+    network same, others 1, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later.
+    network same, replacement yes, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It may add others later. It replaces “old studio”.
+    network same, replacement yes, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It may add others later. It replaces “old studio”.
+    network same, replacement yes, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later. It replaces “old studio”.
+    network same, others 1, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other. It may add others later. It replaces “old studio”.
+    network same, others 1, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other. It may add others later. It replaces “old studio”.
+    network same, others 1, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later. It replaces “old studio”.
+    network same, others 5, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later.
+    network same, others 5, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others. It may add others later.
+    network same, others 5, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others. It may add others later.
+    network same, others 5, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later. It replaces “old studio”.
+    network same, others 5, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others. It may add others later. It replaces “old studio”.
+    network same, others 5, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others. It may add others later. It replaces “old studio”.
+    network other, replacement no, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It may add others later. It’s on another network and waits ten minutes.
+    network other, replacement no, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It may add others later. It’s on another network and waits ten minutes.
+    network other, replacement no, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later. It’s on another network and waits ten minutes.
+    network other, others 1, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other. It may add others later. It’s on another network and waits ten minutes.
+    network other, others 1, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other. It may add others later. It’s on another network and waits ten minutes.
+    network other, others 1, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later. It’s on another network and waits ten minutes.
+    network other, replacement yes, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, replacement yes, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, replacement yes, scope this_only, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, others 1, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and one other. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, others 1, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and one other. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, others 1, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, others 5, replacement no, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later. It’s on another network and waits ten minutes.
+    network other, others 5, replacement no, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others. It may add others later. It’s on another network and waits ten minutes.
+    network other, others 5, replacement no, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others. It may add others later. It’s on another network and waits ten minutes.
+    network other, others 5, replacement yes, scope more: Add “workshop”? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, others 5, replacement yes, scope more, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and 5 others. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network other, others 5, replacement yes, scope more, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and 5 others. It may add others later. It’s on another network and waits ten minutes. It replaces “old studio”.
+    network same, replacement no, scope more, but no others: Add “workshop”? It can use your sign-ins and keys, and works with this computer and others. It may add others later.
+    network same, replacement no, scope more, but no others, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop and others. It may add others later.
+    network same, replacement no, scope more, but no others, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval and others. It may add others later.
+    network same, replacement yes, scope this_only, but no replaces: Add “workshop”? It can use your sign-ins and keys, and works with this computer. It may add others later. It replaces an earlier entry.
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop. It may add others later. It replaces an earlier entry.
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: Add “workshop”? It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later. It replaces an earlier entry.
+
 add_computer_to_account (sentence)
     network same, replacement no, scope this_only: Add “workshop”? It can use your sign-ins and keys, and works with this computer.
     network same, replacement no, scope this_only, on Laptop: Add “workshop”? It can use your sign-ins and keys, and works with Laptop.

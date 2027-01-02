@@ -607,6 +607,26 @@ fn only_a_computer_that_says_so_has_changed_nothing() {
     }
 }
 
+/// It says that nothing is worse, so nobody has to look for anything there: the rest comes with the next start. Everything else has to be looked at.
+#[test]
+fn an_update_that_did_a_part_of_it_is_only_started_once_more() {
+    for (worse, line) in [
+        (
+            vec![],
+            "Birch: Not finished yet. Start the update once more.",
+        ),
+        (vec!["broca"], "Birch: Didn’t finish. Look at it there."),
+    ] {
+        let mut world = phone();
+        world.go_on();
+        world.at("birch").stops_halfway(worse);
+        world.look();
+        assert_eq!(lines(&world)[0], line);
+        // The next computer doesn't begin by itself in either case.
+        assert_eq!(world.stand().next, ask("birch", "oak"));
+    }
+}
+
 /// After every release a computer shows its old list for some minutes. It finds the new one when its update begins, and doesn't update then.
 #[test]
 fn a_list_that_has_changed_is_asked_about_before_anything_begins() {

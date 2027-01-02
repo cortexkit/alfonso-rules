@@ -122,6 +122,8 @@ cat_no_button_unclear = 电脑返回的信息不完整，因此目前无法从�
 
 cat_no_match = “目录”中没有与“{ $query }”匹配的内容。
 
+cat_not_found = “目录”中没有“{ $name }”。
+
 cat_no_packages = 没有可显示的软件包。
 
 cat_not_in_use = 已安装 · 未使用

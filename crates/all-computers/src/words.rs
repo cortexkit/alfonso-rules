@@ -33,6 +33,109 @@ fn version(text: &str) -> Filling {
     Filling::name(text, Of::Address, None).unwrap_or_else(|| Filling::unnamed("…", "…"))
 }
 
+/// Below the name of a Fonso that rests on a computer, in a list.
+#[must_use]
+pub fn rests_on(language: Language, computer: &ComputerName) -> Sentence {
+    w::rests_on(language, computer_in(&computer.id, &computer.name))
+}
+
+/// In the empty chat of a Fonso that rests: why, and below it how it can work again. `reason` is the word that the computer sent for it. For one
+/// that this version doesn't know, the sentence gives no reason, and there is no second one.
+#[must_use]
+pub fn rests_because(
+    language: Language,
+    computer: &ComputerName,
+    reason: &str,
+) -> (Sentence, Option<Sentence>) {
+    let on = computer_in(&computer.id, &computer.name);
+    if reason == "removed_from_account" {
+        (
+            w::rests_removed(language, on),
+            Some(w::rests_open_there(language)),
+        )
+    } else {
+        (w::rests_for_now(language, on), None)
+    }
+}
+
+/// The Fonsos that rest on the computer on which the app runs, because it was removed from the person's account.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum RestingHere {
+    /// One, with its id and the name that the person gave it. The name can be empty.
+    One {
+        /// Its id.
+        id: String,
+        /// Its name.
+        name: String,
+    },
+    /// This many, two or more.
+    Several(u64),
+}
+
+/// The card on the page "Computers" of a computer that was removed from the account.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RestCard {
+    /// Its heading.
+    pub title: Sentence,
+    /// What that means for the Fonsos, and the good way on.
+    pub text: Sentence,
+    /// The button for the good way.
+    pub add: Sentence,
+    /// The button that lets them work here without it.
+    pub let_work: Sentence,
+    /// What stands below the two buttons.
+    pub only_if: Sentence,
+}
+
+/// The card on the computer itself.
+#[must_use]
+pub fn rest_card(language: Language, who: &RestingHere) -> RestCard {
+    let (text, let_work, only_if) = match who {
+        RestingHere::One { id, name } => (
+            w::rest_here_one(language, fonso_in(id, name)),
+            w::let_one_work(language),
+            w::only_if_one(language),
+        ),
+        RestingHere::Several(count) => (
+            w::rest_here_several(language, Filling::count(*count)),
+            w::let_several_work(language),
+            w::only_if_several(language),
+        ),
+    };
+    RestCard {
+        title: w::removed_here(language),
+        text,
+        add: w::add_again(language),
+        let_work,
+        only_if,
+    }
+}
+
+/// In the list of Fonsos on that computer, and what the mouse shows over it.
+#[must_use]
+pub fn rests_here(language: Language) -> (Sentence, Sentence) {
+    (w::rests_here(language), w::rests_here_because(language))
+}
+
+/// Above the field for a message, in the chat of a Fonso that rests on this computer, and the button to the page "Computers".
+#[must_use]
+pub fn rests_here_in_chat(language: Language, id: &str, name: &str) -> (Sentence, Sentence) {
+    (
+        w::rests_here_in_chat(language, fonso_in(id, name)),
+        w::open_computers(language),
+    )
+}
+
+/// Below a message that waits for such a Fonso.
+#[must_use]
+pub fn waits_while_resting(language: Language, id: &str, name: &str) -> Sentence {
+    w::waits_while_resting(language, fonso_in(id, name))
+}
+
+fn fonso_in(id: &str, name: &str) -> Filling {
+    Filling::name(name, Of::Fonso, Some(id)).unwrap_or_else(|| Filling::unnamed("", ""))
+}
+
 /// A computer's name by itself, or the words for one without a name.
 #[must_use]
 pub fn computer(language: Language, id: &str, name: &str) -> Sentence {
@@ -471,6 +574,9 @@ pub fn run_line(language: Language, line: &RunLine) -> Sentence {
             }
         },
         RunState::NothingChanged { .. } => w::nothing_changed(language),
+        RunState::NotFinished {
+            once_more: true, ..
+        } => w::not_finished_yet(language),
         RunState::NotFinished { .. } => w::not_finished(language),
         RunState::AllowThere => w::allow_there(language, computer_in(&line.id, &line.name)),
         RunState::OffNow => w::off_now(language),

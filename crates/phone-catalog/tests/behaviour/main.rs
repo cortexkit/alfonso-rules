@@ -1,6 +1,7 @@
 //! One program for all behaviour of the crate.
 
 mod costs;
+mod links;
 mod listing;
 mod metadata;
 mod packages;

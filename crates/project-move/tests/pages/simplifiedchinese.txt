@@ -1,0 +1,244 @@
+The row before anything was read
+  工作区: – []
+
+The row
+  工作区: Home [更改]
+
+The row of a project without a workspace
+  工作区: 无工作区 [更改]
+
+The list
+  工作区: Home [更改]
+  工作区
+  在 studio 上。请选择要将 Harbour walk 移到哪个工作区。
+    ( ) 未命名的工作区 | 0 个项目
+    (~) Garden | 1 个项目
+    (x) Home | 3 个项目：Bakery、Harbour walk 等
+    ( ) Home | 2 个项目：Pears、Plums
+
+The list on the app's own computer
+  工作区: Home [更改]
+  工作区
+  在这台电脑上。请选择要将这个项目移到哪个工作区。
+    ( ) 未命名的工作区 | 0 个项目
+    (~) Garden | 1 个项目
+    (x) Home | 3 个项目：Bakery、Letters 等
+    ( ) Home | 2 个项目：Pears、Plums
+
+The list on a computer without a name
+  工作区: Home [更改]
+  工作区
+  在那台电脑上。请选择要将 Harbour walk 移到哪个工作区。
+    ( ) 未命名的工作区 | 0 个项目
+    (~) Garden | 1 个项目
+    (x) Home | 3 个项目：Bakery、Harbour walk 等
+    ( ) Home | 2 个项目：Pears、Plums
+
+No Fonso
+  要将 Harbour walk 移到 Garden 吗？
+    项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+  [移动 (check)]  [取消]
+
+One Fonso
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+  [移动 (check)]  [取消]
+
+Two Fonsos, one link
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+Three Fonsos, two links
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper、Wren 和 Maple 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+    Wren 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Wren 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+Four Fonsos, three links
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper、Wren、Maple 以及另外 1 个会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+    Wren 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Wren 将改为向你汇报。
+    还有 1 个 Fonso 目前向不会随项目移动的上级汇报。移动项目后，这一汇报关系也会结束，这个 Fonso 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+Five Fonsos, five links
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper、Wren、Maple 以及另外 2 个会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+    Wren 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Wren 将改为向你汇报。
+    还有 3 个 Fonso 目前向不会随项目移动的上级汇报。移动项目后，这些汇报关系也会结束，这些 Fonso 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+From no workspace
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+A link to nowhere
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+No name can be seen
+  要将这个项目移到这个工作区吗？
+    2 个 Fonso 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    原工作区共用的规则和记忆会留在那里。移动后，项目将使用新工作区共用的规则和记忆。
+    有 1 个 Fonso 目前向不会随项目移动的上级汇报。移动项目后，这一汇报关系会结束，这个 Fonso 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+The old workspace has no name
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    原工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+The new workspace has no name
+  要将 Harbour walk 移到这个工作区吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用新工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+One Fonso without a name, from no workspace
+  要将 Harbour walk 移到这个工作区吗？
+    1 个 Fonso 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    移动后，项目将使用新工作区共用的规则和记忆。
+    有 1 个 Fonso 目前向不会随项目移动的上级汇报。移动项目后，这一汇报关系会结束，这个 Fonso 将改为向你汇报。
+  [移动 (check)]  [取消]
+
+Names in Chinese
+  要将 Harbour walk 移到花园吗？
+    小明和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用花园工作区共用的规则和记忆。
+    小明目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，小明将改为向你汇报。
+  [移动 (check)]  [取消]
+
+Two names are taken
+  要将 Harbour walk 移到 Garden 吗？
+    工作区“Garden”的项目“Beds”中已有名为 Juniper 的 Fonso。
+    工作区“Garden”的项目“Beds”中已有名为 Wren 的 Fonso。
+    你要移动的项目中也有同名的 Fonso。请为其中一个改名，然后再移动项目。
+  [关闭]
+
+An older rule about links
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 向 Cedar 汇报，但 Cedar 会留在工作区“Home”中。
+    这两个 Fonso 必须在同一个工作区。请更改 Juniper 的汇报对象，然后再移动项目。
+  [关闭]
+
+An unknown cause with the computer's sentence
+  要将 Harbour walk 移到 Garden 吗？
+    Harbour walk is being restored.
+  [关闭]
+
+An unknown cause
+  要将 Harbour walk 移到 Garden 吗？
+    “Fonso 与项目”需要一点时间。你什么都不用做。
+  [关闭]
+
+Something that is no cause
+  要将 Harbour walk 移到 Garden 吗？
+    项目未能移动。
+  [关闭]
+
+A preview that can't be read
+  要将 Harbour walk 移到 Garden 吗？
+    目前无法查看移动项目后会有哪些变化。
+  [再试一次]  [关闭]
+
+On its way
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+    (working)
+  [移动 (check) (off)]  [关闭]
+
+Moved
+  工作区: Garden [更改]
+
+Something has changed
+  要将 Harbour walk 移到 Garden 吗？
+    情况有变。请再看一下。
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+  [移动 (check)]  [取消]
+
+Declined
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+    (working)
+  [移动 (check) (off)]  [取消]
+
+Refused: hub_unavailable
+  要将 Harbour walk 移到 Garden 吗？
+    你的电脑目前无法就此达成一致。没有移动任何内容。请稍后再试。
+  [再试一次]  [关闭]
+
+Refused: not_found
+  要将 Harbour walk 移到 Garden 吗？
+    这个项目已不存在。
+  [关闭]
+
+Refused: unknown_workspace
+  要将 Harbour walk 移到 Garden 吗？
+    此工作区已不存在。请选择其他工作区。
+  [关闭]
+
+Refused: write_not_permitted
+  要将 Harbour walk 移到 Garden 吗？
+    这台设备无权在 studio 上移动项目。
+  [关闭]
+
+Refused: odd
+  要将 Harbour walk 移到 Garden 吗？
+    The computer's own sentence.
+  [关闭]
+
+Refused: odd
+  要将 Harbour walk 移到 Garden 吗？
+    项目未能移动。
+  [关闭]
+
+Refused here: write_not_permitted
+  要将 Harbour walk 移到 Garden 吗？
+    这台设备无权在这台电脑上移动项目。
+  [关闭]
+
+Refused on a computer without a name: write_not_permitted
+  要将 Harbour walk 移到 Garden 吗？
+    这台设备无权在那台电脑上移动项目。
+  [关闭]
+
+The answer got lost
+  要将 Harbour walk 移到 Garden 吗？
+    Juniper 和 Wren 会随项目一起移动。项目的文件夹和专属记忆会随项目保留。
+    Home 工作区共用的规则和记忆会留在那里。移动后，项目将使用 Garden 工作区共用的规则和记忆。
+    Juniper 目前向 Home 中的 Cedar 汇报。移动后这一关系会结束，Juniper 将改为向你汇报。
+    (working)
+  [移动 (check) (off)]  [关闭]
+
+Nobody knows
+  要将 Harbour walk 移到 Garden 吗？
+    目前还不清楚项目是否已移动。
+  [再试一次 (check)]  [关闭]
+
+Somebody has moved it since
+  工作区: Orchard [更改]

@@ -10,6 +10,19 @@ agent_moving
     all: El Fonso se está trasladando a otro equipo.
         help: Durante el traslado no empiezan ejecuciones nuevas. Después, es posible que algunas automatizaciones necesiten aprobación.
 
+agent_rests
+    all: Este equipo se quitó de tu cuenta, así que este Fonso no trabaja aquí por ahora.
+        help: Sus automatizaciones continuarán por sí solas cuando le permitas volver a trabajar allí.
+    on studio: studio se quitó de tu cuenta, así que este Fonso no trabaja allí por ahora.
+        help: Sus automatizaciones continuarán por sí solas cuando le permitas volver a trabajar allí.
+    on one without a name: Ese equipo se quitó de tu cuenta, así que este Fonso no trabaja allí por ahora.
+        help: Sus automatizaciones continuarán por sí solas cuando le permitas volver a trabajar allí.
+
+agent_rests_other
+    all: Este Fonso no trabaja en este equipo por ahora.
+    on studio: Este Fonso no trabaja en studio por ahora.
+    on one without a name: Este Fonso no trabaja en ese equipo por ahora.
+
 agent_retired
     all: Esta automatización necesita un Fonso que está jubilado.
         help: Pídele a un Fonso que la configure sin el Fonso jubilado.

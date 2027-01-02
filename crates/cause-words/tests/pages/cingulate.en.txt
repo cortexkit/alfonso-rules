@@ -256,6 +256,12 @@ by_plugin_off (value)
 by_plugin_on (value)
     all: Switching the plugin on
 
+by_plugin_only_read (value)
+    all: Choosing “Only read”
+
+by_plugin_read_and_write (value)
+    all: Choosing “Read and write”
+
 by_rule_added (value)
     all: Adding the rule
 

@@ -4,6 +4,17 @@ agent_moved = 这个 Fonso 已迁移到另一台电脑。
     .help = 请在那台电脑上管理这个自动化。
 agent_moving = 这个 Fonso 正在迁移到另一台电脑。
     .help = 迁移期间不会开始新的运行。之后，有些自动化可能需要批准。
+agent_rests = { $computer ->
+        [here] 这台电脑已从你的账户中移除，因此这个 Fonso 暂时不在这里工作。
+        [unnamed] 那台电脑已从你的账户中移除，因此这个 Fonso 暂时不在那里工作。
+       *[other] { $computer } 已从你的账户中移除，因此这个 Fonso 暂时不在那里工作。
+    }
+    .help = 你允许它重新在那里工作后，它的自动化会自行继续。
+agent_rests_other = { $computer ->
+        [here] 这个 Fonso 暂时不在这台电脑上工作。
+        [unnamed] 这个 Fonso 暂时不在那台电脑上工作。
+       *[other] 这个 Fonso 暂时不在 { $computer } 上工作。
+    }
 agent_retired = 这个自动化需要的 Fonso 已经退休。
     .help = 请让一个 Fonso 重新设置它，不再使用已退休的 Fonso。
 approval_declined = 你拒绝了运行这个自动化的请求。

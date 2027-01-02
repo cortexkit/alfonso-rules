@@ -276,6 +276,7 @@ fn history_replies() -> Vec<String> {
                 "server-added",
             ],
         ),
+        of("plugin-levels-v1", &["only-read", "read-and-write"]),
     ]
     .concat()
 }
@@ -332,7 +333,7 @@ fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
     for reply in history_replies() {
         words_in(&json_at(&reply), "answeredAtMs", &mut history);
     }
-    assert_eq!(history.len(), 57 + 59 + 10 + 11 + 2);
+    assert_eq!(history.len(), 57 + 59 + 10 + 11 + 2 + 2);
     for words in &history {
         walk(words, &mut codes, &mut levels);
     }
@@ -360,7 +361,7 @@ fn each_phrase_of_approvals_is_recorded_or_rendered_from_typed_facts() {
     .into_iter()
     .map(str::to_owned)
     .collect();
-    assert_eq!(listed.len(), 213 + typed.len());
+    assert_eq!(listed.len(), 215 + typed.len());
     assert!(codes.contains("program_file"));
     assert!(codes.is_disjoint(&typed));
     assert_eq!(

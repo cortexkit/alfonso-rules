@@ -122,6 +122,8 @@ cat_no_button_unclear = La réponse de l’ordinateur est incomplète. Rien ne p
 
 cat_no_match = Rien dans le Catalogue ne correspond à « { $query } ».
 
+cat_not_found = Il n’y a pas de « { $name } » dans le Catalogue.
+
 cat_no_packages = Aucun paquet à afficher.
 
 cat_not_in_use = Installé · Non utilisé

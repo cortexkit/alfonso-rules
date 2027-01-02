@@ -249,6 +249,8 @@ updated_need_attention = { $count ->
 nothing_changed = Didn’t work. Nothing changed there.
 # The update failed or was cut off, and something may be half done. The person has to look on that computer.
 not_finished = Didn’t finish. Look at it there.
+# Some parts are updated, others still have their old version, and nothing is worse than before. Starting the update again finishes the rest.
+not_finished_yet = Not finished yet. Start the update once more.
 # The computer is off, so it can’t be updated now. Also in the window before, for a computer that can’t be ticked.
 off_now = Off now. Update it when it’s on.
 # Somebody started another update on that computer, or from another device.
@@ -347,3 +349,50 @@ refused_not_valid = { $computer ->
     [unnamed] The computer couldn’t accept your confirmation, so it wasn’t updated.
    *[other] { $computer } couldn’t accept your confirmation, so it wasn’t updated.
 }
+# In the list of Fonsos on a phone, below the Fonso's name. The computer was removed from the person's account, and the Fonso does nothing there
+# until somebody lets it work again. It isn't Sleep, which a person chooses for a Fonso. Say that it doesn't work there for now, and no word for
+# sleeping or for switching off.
+rests_on = { $computer ->
+        [unnamed] Resting for now
+       *[other] Resting on { $computer }
+    }
+# The same Fonso, in its empty chat. “Computers” is a page of Alfonso on that computer, with the button that lets its Fonsos work again.
+rests_removed = { $computer ->
+        [unnamed] This Fonso rests on a computer that was removed from your account.
+       *[other] This Fonso rests on { $computer }, because that computer was removed from your account.
+    }
+rests_open_there = To let it work again, open Computers in Alfonso there.
+# The same for a reason that this version doesn't know.
+rests_for_now = { $computer ->
+        [unnamed] This Fonso rests for now.
+       *[other] This Fonso rests on { $computer } for now.
+    }
+# The five below stand on the page “Computers” of a computer that was removed from the person's account, on that computer itself. Its Fonsos do
+# nothing there until the person decides. They may work on another computer already, so nobody may think that they are lost. “It” is the Fonso.
+removed_here = This computer was removed from your account
+rest_here_one = { $fonso ->
+        [unnamed] This computer’s Fonso may work on another computer now, so it and its automations rest here. Messages to it wait. Add this computer again, and it goes on by itself.
+       *[other] { $fonso } may work on another computer now, so it and its automations rest here. Messages to it wait. Add this computer again, and it goes on by itself.
+    }
+rest_here_several = Its { $count } Fonsos may work on another computer now, so they and their automations rest here. Messages to them wait. Add this computer again, and they go on by themselves.
+add_again = Add this computer…
+# A button. Afterwards they work on this computer again, without adding it to the account.
+let_one_work = Let it work here
+let_several_work = Let them work here
+# Below that button, for one Fonso and for several. The danger is that the same Fonso then works on two computers.
+only_if_one = Let it work here only if no other computer has it. Otherwise two would work at the same time.
+only_if_several = Let them work here only if no other computer has them. Otherwise two of each would work at the same time.
+# In the list of Fonsos on that computer, and what the mouse shows over it.
+rests_here = Resting
+rests_here_because = Rests here, because this computer was removed from your account.
+# In the chat of such a Fonso on that computer, above the field for a message. The button leads to the page “Computers”.
+rests_here_in_chat = { $fonso ->
+        [unnamed] This Fonso rests here, because this computer was removed from your account. Your messages wait.
+       *[other] { $fonso } rests here, because this computer was removed from your account. Your messages wait.
+    }
+open_computers = Open Computers
+# Below a message that the person wrote to it.
+waits_while_resting = { $fonso ->
+        [unnamed] Waits. This Fonso rests here.
+       *[other] Waits. { $fonso } rests here.
+    }

@@ -879,6 +879,126 @@ accept_new_account_key = { $computer ->
        *[other] Accept the new signing key of your CortexKit account on { $computer }? Say yes only if CortexKit support asked you to. Otherwise somebody may be pretending to be the account service.
     }
 
+# The successor of the question below, which older versions still ask. It has the same values and adds one fact.
+# Asked on a device that the person has already, after the code of a new computer was entered there. Yes puts that computer into the account and
+# pairs it. A wrong yes lets a stranger use everything, so what it gets stands right after the question and is never softened.
+# $name: what the new computer calls itself. Whoever sits there chose that name, so it stands in quotation marks. “It” is always the new
+# computer. $scope and $others: whether it works only with the computer that asks, or also with so many others.
+# “It may add others later”: “others” are other computers, and “may” means that it’s allowed to, not that it perhaps will. It can add them by
+# itself, and the computer that asks now doesn’t ask again. Use words that can’t mean keys, people or a maybe.
+# $network: a computer on another network than the one that asks waits for ten minutes because of that, and this is a warning.
+# $replaces: the computer whose pairing ends with this yes. It can have the same name as the new one.
+# A window of the system shows no more than 200 characters with the names, so the forms with several additions may be shorter than the others,
+# but they leave nothing out. A test counts.
+add_computer_that_may_add = { $network ->
+        [other] { $replacement ->
+                [yes] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others. It may add others later.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other. It may add others later.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others. It may add others later.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer. It may add others later.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }. It may add others later.
+                            }
+                    } It’s on another network and waits ten minutes. { $replaces ->
+                        [missing] It replaces an earlier entry.
+                       *[other] It replaces “{ $replaces }”.
+                    }
+               *[no] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others. It may add others later.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other. It may add others later.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others. It may add others later.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer. It may add others later.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }. It may add others later.
+                            }
+                    } It’s on another network and waits ten minutes.
+            }
+       *[same] { $replacement ->
+                [yes] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others. It may add others later.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other. It may add others later.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others. It may add others later.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer. It may add others later.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }. It may add others later.
+                            }
+                    } { $replaces ->
+                        [missing] It replaces an earlier entry.
+                       *[other] It replaces “{ $replaces }”.
+                    }
+               *[no] Add “{ $name }”? { $scope ->
+                        [more] { $others ->
+                                [missing] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and others. It may add others later.
+                                    }
+                                [1] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and one other. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and one other. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and one other. It may add others later.
+                                    }
+                               *[other] { $computer ->
+                                        [here] It can use your sign-ins and keys, and works with this computer and { $others } others. It may add others later.
+                                        [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval and { $others } others. It may add others later.
+                                       *[other] It can use your sign-ins and keys, and works with { $computer } and { $others } others. It may add others later.
+                                    }
+                            }
+                       *[this_only] { $computer ->
+                                [here] It can use your sign-ins and keys, and works with this computer. It may add others later.
+                                [unnamed] It can use your sign-ins and keys, and works with the computer asking for approval. It may add others later.
+                               *[other] It can use your sign-ins and keys, and works with { $computer }. It may add others later.
+                            }
+                    }
+            }
+    }
+
 # Asked on a device that the person has already, after the code of a new computer was entered there. Yes puts that computer into the account and
 # pairs it. A wrong yes lets a stranger use everything, so what it gets stands right after the question and is never softened.
 # $name: what the new computer calls itself. Whoever sits there chose that name, so it stands in quotation marks. “It” is always the new

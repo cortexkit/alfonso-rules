@@ -18,9 +18,14 @@
       "about": "Update Fonsos and Projects before relocating this folder."
     },
     {
+      "code": "computer_removed",
+      "group": "wait",
+      "about": "This computer was removed from your account, so its Fonsos may work on another computer now. They rest here."
+    },
+    {
       "code": "connect_first",
       "group": "other",
-      "about": "Connect this computer with one of the computers that shared with the lost computer, then start the restore again.",
+      "about": "Connect this computer with one of the computers that were in sync with the lost computer, then start the restore again.",
       "values": [
         {
           "name": "computer",
@@ -32,12 +37,23 @@
     {
       "code": "fonsos_not_taken_over",
       "group": "other",
-      "about": "The joined restore skipped taking over Fonsos because the backup did not record which computer it came from. The user can take them over under Computers."
+      "about": "The restore did not take over the Fonsos because the backup does not say which computer it came from. The user can take them over under Computers."
     },
     {
       "code": "fonsos_waiting_for_fleet",
       "group": "wait",
-      "about": "The lost computer's Fonsos come back when this computer reaches its fleet."
+      "about": "The lost computer's Fonsos come back when this computer reaches your main computer."
+    },
+    {
+      "code": "join_residence_unknown",
+      "group": "other",
+      "about": "Nobody can say any more where these Fonsos run: this computer's former main computer can't be reached.",
+      "values": [
+        {
+          "name": "fonsos",
+          "type": "names"
+        }
+      ]
     },
     {
       "code": "more_reports_across_workspaces",
@@ -86,9 +102,14 @@
       ]
     },
     {
+      "code": "not_resting",
+      "group": "other",
+      "about": "The Fonsos on this computer are not resting."
+    },
+    {
       "code": "other_group",
       "group": "other",
-      "about": "Restore the backup on a computer that does not share with other computers."
+      "about": "Restore the backup on a computer that is not in sync with other computers."
     },
     {
       "code": "projects_need_folder",
@@ -135,6 +156,16 @@
           "optional": true
         }
       ]
+    },
+    {
+      "code": "rest_changed",
+      "group": "other",
+      "about": "The computer's removal changed. Check whether its Fonsos are resting and try again."
+    },
+    {
+      "code": "shared_list_not_reached",
+      "group": "wait",
+      "about": "Connect this computer with one of the computers that the copied database was in sync with before using the database here."
     }
   ],
   "phrases": [
@@ -269,6 +300,21 @@
       ]
     },
     {
+      "code": "ask_mail_end_all_and_lift",
+      "as": "sentence",
+      "about": "Asked on a paired phone before a Fonso can read all mail again wherever allowed and stops looking after these addresses.",
+      "values": [
+        {
+          "name": "fonso",
+          "type": "name"
+        },
+        {
+          "name": "addresses",
+          "type": "name"
+        }
+      ]
+    },
+    {
       "code": "ask_mail_lift_limit",
       "as": "sentence",
       "about": "Asked on a paired phone before a Fonso that could read assigned mail only may use all mail again, wherever mail is allowed for it.",
@@ -333,6 +379,58 @@
         {
           "name": "computer",
           "type": "name"
+        }
+      ]
+    },
+    {
+      "code": "ask_move_project_and_end_links",
+      "as": "sentence",
+      "about": "Asked before moving a project into a workspace and ending one or more reporting links. Name the first Fonso and who they no longer report to, then the second if present. Include each person's workspace and the count of any further links when present.",
+      "values": [
+        {
+          "name": "name",
+          "type": "name"
+        },
+        {
+          "name": "workspace",
+          "type": "name"
+        },
+        {
+          "name": "computer",
+          "type": "name"
+        },
+        {
+          "name": "fonso",
+          "type": "name"
+        },
+        {
+          "name": "supervisor",
+          "type": "name"
+        },
+        {
+          "name": "report_workspace",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "fonso_2",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "supervisor_2",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "report_workspace_2",
+          "type": "name",
+          "optional": true
+        },
+        {
+          "name": "more",
+          "type": "count",
+          "optional": true
         }
       ]
     },

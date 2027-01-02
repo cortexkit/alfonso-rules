@@ -753,6 +753,50 @@ accept_new_account_key (sentence)
     all, on Laptop: 要在 Laptop 上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
     all, on one without a name: 要在你的一台电脑上接受你的 CortexKit 账户的新签名密钥吗？请仅在 CortexKit 支持人员要求你这样做时确认。否则，可能有人在冒充账户服务。
 
+add_computer_that_may_add (sentence)
+    network same, replacement no, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。以后它还可以添加其他电脑。
+    network same, replacement no, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。以后它还可以添加其他电脑。
+    network same, replacement no, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。以后它还可以添加其他电脑。
+    network same, others 1, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。
+    network same, others 1, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。
+    network same, others 1, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。
+    network same, replacement yes, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, replacement yes, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, replacement yes, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, others 1, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, others 1, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, others 1, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, others 5, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。
+    network same, others 5, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。
+    network same, others 5, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。
+    network same, others 5, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, others 5, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network same, others 5, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的条目“old studio”。
+    network other, replacement no, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, replacement no, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, replacement no, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, others 1, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, others 1, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, others 1, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, replacement yes, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, replacement yes, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, replacement yes, scope this_only, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 1, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 1, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 1, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 1 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 5, replacement no, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, others 5, replacement no, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, others 5, replacement no, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。
+    network other, others 5, replacement yes, scope more: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 5, replacement yes, scope more, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network other, others 5, replacement yes, scope more, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及另外 5 台电脑协同工作。以后它还可以添加其他电脑。它在另一个网络中，因此需要等待 10 分钟。它将替换之前的条目“old studio”。
+    network same, replacement no, scope more, but no others: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑以及其他电脑协同工作。以后它还可以添加其他电脑。
+    network same, replacement no, scope more, but no others, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 以及其他电脑协同工作。以后它还可以添加其他电脑。
+    network same, replacement no, scope more, but no others, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑以及其他电脑协同工作。以后它还可以添加其他电脑。
+    network same, replacement yes, scope this_only, but no replaces: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。以后它还可以添加其他电脑。它将替换之前的一个条目。
+    network same, replacement yes, scope this_only, but no replaces, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。以后它还可以添加其他电脑。它将替换之前的一个条目。
+    network same, replacement yes, scope this_only, but no replaces, on one without a name: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与请求批准的电脑协同工作。以后它还可以添加其他电脑。它将替换之前的一个条目。
+
 add_computer_to_account (sentence)
     network same, replacement no, scope this_only: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与这台电脑协同工作。
     network same, replacement no, scope this_only, on Laptop: 要将“workshop”添加到你的账户吗？它可以使用你的登录状态和密钥，并与 Laptop 协同工作。

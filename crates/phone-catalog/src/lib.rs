@@ -105,6 +105,7 @@ mod events;
 mod installed;
 mod json;
 mod limits;
+mod link;
 mod list;
 mod names;
 mod offers;
@@ -125,6 +126,7 @@ pub use events::{
 };
 pub use installed::{CheckTrouble, FailedCheck, Reason, Trouble, UpdateCheck, UpdateHow};
 pub use json::Unexpected;
+pub use link::{Named, linked};
 pub use list::{Filter, View};
 pub use names::{Kind, PackageId, Version as PackageVersion};
 pub use page::*;

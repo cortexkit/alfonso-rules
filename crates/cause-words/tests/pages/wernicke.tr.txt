@@ -1,0 +1,117 @@
+switch_on_bots
+    all: Yedeğinizden geri yüklenen 2 bot kapalı.
+        help: Bir botu açmak için Fonsosunun ayrıntılarında “Bot bağlantıları” sayfasını açın. Önce eski bilgisayarın bu botu artık kullanmadığından emin olun.
+    count 0: Yedeğinizden geri yüklenen botlar kapalı.
+        help: Bir botu açmak için Fonsosunun ayrıntılarında “Bot bağlantıları” sayfasını açın. Önce eski bilgisayarın bu botu artık kullanmadığından emin olun.
+    count 1: Yedeğinizden geri yüklenen 1 bot kapalı.
+        help: Bir botu açmak için Fonsosunun ayrıntılarında “Bot bağlantıları” sayfasını açın. Önce eski bilgisayarın bu botu artık kullanmadığından emin olun.
+    count 5: Yedeğinizden geri yüklenen 5 bot kapalı.
+        help: Bir botu açmak için Fonsosunun ayrıntılarında “Bot bağlantıları” sayfasını açın. Önce eski bilgisayarın bu botu artık kullanmadığından emin olun.
+    count 1000000: Yedeğinizden geri yüklenen 1000000 bot kapalı.
+        help: Bir botu açmak için Fonsosunun ayrıntılarında “Bot bağlantıları” sayfasını açın. Önce eski bilgisayarın bu botu artık kullanmadığından emin olun.
+
+Phrases
+
+allow_to_ask (system_reason)
+    telegram, with a handle, a Fonso by name: “@sam_o (Sam Ortiz)” adlı Telegram kullanıcısına artık Clio adlı Fonsoyla yazışma izni vermek
+        alone: Telegram kullanıcısı “@sam_o (Sam Ortiz)” artık Clio adlı Fonsoyla yazışabilsin mi?
+    telegram, with a handle, a Fonso by id: “@sam_o (Sam Ortiz)” adlı Telegram kullanıcısına artık “agent-juniper” ID’li Fonsoyla yazışma izni vermek
+        alone: Telegram kullanıcısı “@sam_o (Sam Ortiz)” artık “agent-juniper” ID’li Fonsoyla yazışabilsin mi?
+    telegram, without a handle, a Fonso by name: “Sam Ortiz” adlı Telegram kullanıcısına artık Clio adlı Fonsoyla yazışma izni vermek
+        alone: Telegram kullanıcısı “Sam Ortiz” artık Clio adlı Fonsoyla yazışabilsin mi?
+    telegram, without a handle, a Fonso by id: “Sam Ortiz” adlı Telegram kullanıcısına artık “agent-juniper” ID’li Fonsoyla yazışma izni vermek
+        alone: Telegram kullanıcısı “Sam Ortiz” artık “agent-juniper” ID’li Fonsoyla yazışabilsin mi?
+    discord, with a handle, a Fonso by name: “@sam_o (Sam Ortiz)” adlı Discord kullanıcısına artık Clio adlı Fonsoyla yazışma izni vermek
+        alone: Discord kullanıcısı “@sam_o (Sam Ortiz)” artık Clio adlı Fonsoyla yazışabilsin mi?
+    discord, with a handle, a Fonso by id: “@sam_o (Sam Ortiz)” adlı Discord kullanıcısına artık “agent-juniper” ID’li Fonsoyla yazışma izni vermek
+        alone: Discord kullanıcısı “@sam_o (Sam Ortiz)” artık “agent-juniper” ID’li Fonsoyla yazışabilsin mi?
+    discord, without a handle, a Fonso by name: “Sam Ortiz” adlı Discord kullanıcısına artık Clio adlı Fonsoyla yazışma izni vermek
+        alone: Discord kullanıcısı “Sam Ortiz” artık Clio adlı Fonsoyla yazışabilsin mi?
+    discord, without a handle, a Fonso by id: “Sam Ortiz” adlı Discord kullanıcısına artık “agent-juniper” ID’li Fonsoyla yazışma izni vermek
+        alone: Discord kullanıcısı “Sam Ortiz” artık “agent-juniper” ID’li Fonsoyla yazışabilsin mi?
+    slack, with a handle, a Fonso by name: “@sam_o (Sam Ortiz)” adlı Slack kullanıcısına artık Clio adlı Fonsoyla yazışma izni vermek
+        alone: Slack kullanıcısı “@sam_o (Sam Ortiz)” artık Clio adlı Fonsoyla yazışabilsin mi?
+    slack, with a handle, a Fonso by id: “@sam_o (Sam Ortiz)” adlı Slack kullanıcısına artık “agent-juniper” ID’li Fonsoyla yazışma izni vermek
+        alone: Slack kullanıcısı “@sam_o (Sam Ortiz)” artık “agent-juniper” ID’li Fonsoyla yazışabilsin mi?
+    slack, without a handle, a Fonso by name: “Sam Ortiz” adlı Slack kullanıcısına artık Clio adlı Fonsoyla yazışma izni vermek
+        alone: Slack kullanıcısı “Sam Ortiz” artık Clio adlı Fonsoyla yazışabilsin mi?
+    slack, without a handle, a Fonso by id: “Sam Ortiz” adlı Slack kullanıcısına artık “agent-juniper” ID’li Fonsoyla yazışma izni vermek
+        alone: Slack kullanıcısı “Sam Ortiz” artık “agent-juniper” ID’li Fonsoyla yazışabilsin mi?
+
+allow_to_ask_all (system_reason)
+    telegram, with a handle: “@sam_o (Sam Ortiz)” adlı Telegram kullanıcısına artık tüm Fonsolarınızla yazışma izni vermek
+        alone: Telegram kullanıcısı “@sam_o (Sam Ortiz)” artık tüm Fonsolarınızla yazışabilsin mi?
+    telegram, without a handle: “Sam Ortiz” adlı Telegram kullanıcısına artık tüm Fonsolarınızla yazışma izni vermek
+        alone: Telegram kullanıcısı “Sam Ortiz” artık tüm Fonsolarınızla yazışabilsin mi?
+    discord, with a handle: “@sam_o (Sam Ortiz)” adlı Discord kullanıcısına artık tüm Fonsolarınızla yazışma izni vermek
+        alone: Discord kullanıcısı “@sam_o (Sam Ortiz)” artık tüm Fonsolarınızla yazışabilsin mi?
+    discord, without a handle: “Sam Ortiz” adlı Discord kullanıcısına artık tüm Fonsolarınızla yazışma izni vermek
+        alone: Discord kullanıcısı “Sam Ortiz” artık tüm Fonsolarınızla yazışabilsin mi?
+    slack, with a handle: “@sam_o (Sam Ortiz)” adlı Slack kullanıcısına artık tüm Fonsolarınızla yazışma izni vermek
+        alone: Slack kullanıcısı “@sam_o (Sam Ortiz)” artık tüm Fonsolarınızla yazışabilsin mi?
+    slack, without a handle: “Sam Ortiz” adlı Slack kullanıcısına artık tüm Fonsolarınızla yazışma izni vermek
+        alone: Slack kullanıcısı “Sam Ortiz” artık tüm Fonsolarınızla yazışabilsin mi?
+
+connect_bot (system_reason)
+    telegram, a new bot, a Fonso by name: yeni bir Telegram botunu Clio adlı Fonsoya bağlamak
+        alone: Yeni bir Telegram botu Clio adlı Fonsoya bağlansın mı?
+    telegram, a new bot, a Fonso by id: yeni bir Telegram botunu “agent-juniper” ID’li Fonsoya bağlamak
+        alone: Yeni bir Telegram botu “agent-juniper” ID’li Fonsoya bağlansın mı?
+    telegram, a bot with a name, a Fonso by name: “Juniper Bot” adlı Telegram botunu Clio adlı Fonsoya bağlamak
+        alone: “Juniper Bot” adlı Telegram botu Clio adlı Fonsoya bağlansın mı?
+    telegram, a bot with a name, a Fonso by id: “Juniper Bot” adlı Telegram botunu “agent-juniper” ID’li Fonsoya bağlamak
+        alone: “Juniper Bot” adlı Telegram botu “agent-juniper” ID’li Fonsoya bağlansın mı?
+    discord, a new bot, a Fonso by name: yeni bir Discord botunu Clio adlı Fonsoya bağlamak
+        alone: Yeni bir Discord botu Clio adlı Fonsoya bağlansın mı?
+    discord, a new bot, a Fonso by id: yeni bir Discord botunu “agent-juniper” ID’li Fonsoya bağlamak
+        alone: Yeni bir Discord botu “agent-juniper” ID’li Fonsoya bağlansın mı?
+    discord, a bot with a name, a Fonso by name: “Juniper Bot” adlı Discord botunu Clio adlı Fonsoya bağlamak
+        alone: “Juniper Bot” adlı Discord botu Clio adlı Fonsoya bağlansın mı?
+    discord, a bot with a name, a Fonso by id: “Juniper Bot” adlı Discord botunu “agent-juniper” ID’li Fonsoya bağlamak
+        alone: “Juniper Bot” adlı Discord botu “agent-juniper” ID’li Fonsoya bağlansın mı?
+    slack, a new bot, a Fonso by name: yeni bir Slack botunu Clio adlı Fonsoya bağlamak
+        alone: Yeni bir Slack botu Clio adlı Fonsoya bağlansın mı?
+    slack, a new bot, a Fonso by id: yeni bir Slack botunu “agent-juniper” ID’li Fonsoya bağlamak
+        alone: Yeni bir Slack botu “agent-juniper” ID’li Fonsoya bağlansın mı?
+    slack, a bot with a name, a Fonso by name: “Juniper Bot” adlı Slack botunu Clio adlı Fonsoya bağlamak
+        alone: “Juniper Bot” adlı Slack botu Clio adlı Fonsoya bağlansın mı?
+    slack, a bot with a name, a Fonso by id: “Juniper Bot” adlı Slack botunu “agent-juniper” ID’li Fonsoya bağlamak
+        alone: “Juniper Bot” adlı Slack botu “agent-juniper” ID’li Fonsoya bağlansın mı?
+
+connect_slack_workspace (system_reason)
+    all: Slack çalışma alanınızı Sohbet Botları bölümüne bağlamak
+        alone: Slack çalışma alanınız Sohbet Botları bölümüne bağlansın mı?
+
+make_chat_code (system_reason)
+    telegram, a Fonso by name: kendi Telegram hesabınızı Clio adlı Fonsonun “Juniper Bot” adlı botuna bağlamak
+        alone: Kendi Telegram hesabınız Clio adlı Fonsonun “Juniper Bot” adlı botuna bağlansın mı?
+    telegram, a Fonso by id: kendi Telegram hesabınızı “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı botuna bağlamak
+        alone: Kendi Telegram hesabınız “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı botuna bağlansın mı?
+    discord, a Fonso by name: kendi Discord hesabınızı Clio adlı Fonsonun “Juniper Bot” adlı botuna bağlamak
+        alone: Kendi Discord hesabınız Clio adlı Fonsonun “Juniper Bot” adlı botuna bağlansın mı?
+    discord, a Fonso by id: kendi Discord hesabınızı “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı botuna bağlamak
+        alone: Kendi Discord hesabınız “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı botuna bağlansın mı?
+    slack, a Fonso by name: kendi Slack hesabınızı Clio adlı Fonsonun “Juniper Bot” adlı botuna bağlamak
+        alone: Kendi Slack hesabınız Clio adlı Fonsonun “Juniper Bot” adlı botuna bağlansın mı?
+    slack, a Fonso by id: kendi Slack hesabınızı “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı botuna bağlamak
+        alone: Kendi Slack hesabınız “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı botuna bağlansın mı?
+
+set_up_slack_bot (system_reason)
+    a Fonso by name: Clio adlı Fonso için Slack botunu kurmak
+        alone: Clio adlı Fonso için Slack botu kurulsun mu?
+    a Fonso by id: “agent-juniper” ID’li Fonso için Slack botunu kurmak
+        alone: “agent-juniper” ID’li Fonso için Slack botu kurulsun mu?
+
+switch_on_bot (system_reason)
+    telegram, a Fonso by name: Clio adlı Fonsonun “Juniper Bot” adlı Telegram botunu açmak
+        alone: Clio adlı Fonsonun “Juniper Bot” adlı Telegram botu açılsın mı?
+    telegram, a Fonso by id: “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı Telegram botunu açmak
+        alone: “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı Telegram botu açılsın mı?
+    discord, a Fonso by name: Clio adlı Fonsonun “Juniper Bot” adlı Discord botunu açmak
+        alone: Clio adlı Fonsonun “Juniper Bot” adlı Discord botu açılsın mı?
+    discord, a Fonso by id: “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı Discord botunu açmak
+        alone: “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı Discord botu açılsın mı?
+    slack, a Fonso by name: Clio adlı Fonsonun “Juniper Bot” adlı Slack botunu açmak
+        alone: Clio adlı Fonsonun “Juniper Bot” adlı Slack botu açılsın mı?
+    slack, a Fonso by id: “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı Slack botunu açmak
+        alone: “agent-juniper” ID’li Fonsonun “Juniper Bot” adlı Slack botu açılsın mı?

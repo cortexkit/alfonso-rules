@@ -1193,6 +1193,8 @@ card_allow_public_always = { $where ->
    *[unsaid] 在所有公开网站上始终允许
  }
 card_site_public_type_not_send = 在那些网站上，Fonso 可以输入内容，但不能发送。
+card_site_public_chat_exception = 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+card_chat_write_as_you = Fonso 可以在那里以你的名义给任何人写消息，也包括你的其他 Fonso。
 card_app_question = { $app ->
     [missing] { $fonso ->
         [missing] 允许这个 Fonso 使用一个名称无法读取的应用吗？
@@ -1241,6 +1243,8 @@ card_computer_for_minutes = 允许使用整台电脑 { $time }
 card_computer_for_minutes_detail = Fonso 可以使用所有应用，也能控制你的鼠标和键盘。
 card_computer_always = 始终允许使用整台电脑，但不包括终端
 card_computer_always_detail = Fonso 可以使用其他所有应用，也能控制你的鼠标和键盘。
+card_computer_always_with_exceptions = 始终允许使用整台电脑，但有例外
+card_computer_always_exceptions_detail = Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
 card_login_capture_question = 把你在 { $site } 的登录状态保存到“{ -credential-vault }”中吗？
 card_login_new_window = 由你自己在一个新的浏览器窗口中登录。
 card_login_may_sign_out = 之后，有些网站会让你在其他浏览器中退出登录。

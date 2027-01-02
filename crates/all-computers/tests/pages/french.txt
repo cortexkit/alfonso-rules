@@ -249,6 +249,37 @@ The window that updates several computers
   Arrêter après cet ordinateur
   La mise à jour de cet ordinateur se termine d’abord. L’autre ordinateur reste tel quel.
   La mise à jour de cet ordinateur se termine d’abord. Les autres restent tels quels.
+  Ne travaille pas pour l’instant sur Oak server
+  Ce Fonso ne travaille pas pour l’instant sur Oak server, car cet ordinateur a été retiré de votre compte.
+  Pour qu’il travaille de nouveau, ouvrez « Ordinateurs » dans Alfonso sur cet ordinateur.
+  Ce Fonso ne travaille pas pour l’instant sur Oak server.
+  Ne travaille pas pour l’instant
+  Ce Fonso ne travaille pas pour l’instant sur l’ordinateur qui a été retiré de votre compte.
+  Pour qu’il travaille de nouveau, ouvrez « Ordinateurs » dans Alfonso sur cet ordinateur.
+  Ce Fonso ne travaille pas pour l’instant.
+  Cet ordinateur a été retiré de votre compte
+  Juniper travaille peut-être déjà sur un autre ordinateur et ne travaille donc pas ici pour l’instant. Ses automatisations ne s’exécutent pas non plus ici. Les messages qui lui sont destinés restent en attente. Ajoutez de nouveau cet ordinateur, et tout reprendra de soi-même.
+  Ajouter cet ordinateur…
+  Laisser travailler ici
+  N’autorisez ce Fonso à travailler ici que s’il n’est sur aucun autre ordinateur. S’il travaille déjà sur un autre ordinateur, le même Fonso travaillerait sur les deux à la fois.
+  Cet ordinateur a été retiré de votre compte
+  Le Fonso de cet ordinateur travaille peut-être déjà sur un autre et ne travaille donc pas ici pour l’instant. Ses automatisations ne s’exécutent pas non plus ici. Les messages qui lui sont destinés restent en attente. Ajoutez de nouveau cet ordinateur, et tout reprendra de soi-même.
+  Ajouter cet ordinateur…
+  Laisser travailler ici
+  N’autorisez ce Fonso à travailler ici que s’il n’est sur aucun autre ordinateur. S’il travaille déjà sur un autre ordinateur, le même Fonso travaillerait sur les deux à la fois.
+  Cet ordinateur a été retiré de votre compte
+  Les 3 Fonsos de cet ordinateur travaillent peut-être déjà sur un autre et ne travaillent donc pas ici pour l’instant. Leurs automatisations ne s’exécutent pas non plus ici. Les messages qui leur sont destinés restent en attente. Ajoutez de nouveau cet ordinateur, et tout reprendra de soi-même.
+  Ajouter cet ordinateur…
+  Laisser travailler ici
+  N’autorisez les Fonsos à travailler ici que si aucun n’est sur un autre ordinateur. Tout Fonso qui travaille déjà sur un autre ordinateur travaillerait sur les deux à la fois.
+  Ne travaille pas ici pour l’instant
+  Ne travaille pas ici pour l’instant, car cet ordinateur a été retiré de votre compte.
+  Juniper ne travaille pas ici pour l’instant, car cet ordinateur a été retiré de votre compte. Vos messages attendent.
+  Ouvrir « Ordinateurs »
+  En attente. Juniper ne travaille pas ici pour l’instant.
+  Ce Fonso ne travaille pas ici pour l’instant, car cet ordinateur a été retiré de votre compte. Vos messages attendent.
+  Ouvrir « Ordinateurs »
+  En attente. Ce Fonso ne travaille pas ici pour l’instant.
 
 How far they are
   Oak server: Attend Oak server
@@ -265,6 +296,7 @@ How far they are
   Oak server: Mise à jour terminée, mais Model Runner demande votre attention.
   Oak server: La mise à jour a échoué. Rien n’a changé sur cet ordinateur.
   Oak server: Mise à jour inachevée. Vérifiez sur l’ordinateur concerné.
+  Oak server: Pas encore terminé. Relancez la mise à jour.
   Oak server: Autorisez d’abord cet appareil sur Oak server. La question s’y affiche maintenant.
   Oak server: Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
   Oak server: Une autre mise à jour est en cours sur cet ordinateur.

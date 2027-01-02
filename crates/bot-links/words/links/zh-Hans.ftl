@@ -157,7 +157,7 @@ workspace_refused = Slack 不再接受你的工作区的令牌。请粘贴新的
 
 remove_bot_title = 移除 { $fonso } 在 { $service } 上的机器人？
 remove_from_slack = 机器人会从 Slack 中移除，令牌也会被删除。那里的人将无法再给 { $fonso } 发消息。
-remove_from_other = 机器人的令牌会被删除。那里的人将无法再给 { $fonso } 发消息。机器人本身会保留在 { $service } 上，直到你在该服务中将它删除。
+remove_from_other = 机器人的令牌会从你所有的电脑上删除。那里的人将无法再给 { $fonso } 发消息。机器人本身会保留在 { $service } 上，直到你在该服务中将它删除。
 remove_unclear = 那里的人将无法再给 { $fonso } 发消息。如果 Slack 已经创建了应用，它会留在那里，直到你删除它。
 remove_restored_slack = { $computer ->
     [here] 这个机器人只会从这台电脑上移除。如果旧电脑仍在使用它，机器人就会继续从那里回复。
@@ -171,7 +171,7 @@ remove_restored_other = { $computer ->
 }
 stop_title = 停止设置 { $fonso } 在 { $service } 上的机器人？
 stop_in_slack = 机器人会从 Slack 中移除，令牌也会被删除。
-stop_in_other = 机器人的令牌会被删除。机器人本身会保留在 { $service } 上，直到你在该服务中将它删除。
+stop_in_other = 机器人的令牌会从你所有的电脑上删除。机器人本身会保留在 { $service } 上，直到你在该服务中将它删除。
 not_me_title = 这个 { $service } 账户不是你的吗？
 not_me_text = 在你重新确认自己的账户前，你在 { $service } 上的 Fonso 都不会再把消息认作是你发的。已经开始的 Fonso 任务会继续进行。
 allow_all_title = 允许此人给你在 { $service } 上的所有 Fonso 发消息？

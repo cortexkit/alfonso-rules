@@ -15,11 +15,11 @@ connect_first = { $computer ->
        *[other] Conecta primero el equipo con { $computer }
     }
     .help = { $computer ->
-        [missing] El equipo perdido compartía sus Fonsos con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con uno de ellos y vuelve a iniciar la restauración.
-       *[other] El equipo perdido compartía sus Fonsos con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con { $computer } y vuelve a iniciar la restauración.
+        [missing] El equipo perdido estaba sincronizado con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con uno de ellos y vuelve a iniciar la restauración.
+       *[other] El equipo perdido estaba sincronizado con otros equipos tuyos. Conecta el equipo donde vas a restaurar la copia con { $computer } y vuelve a iniciar la restauración.
     }
-other_group = Esta copia de seguridad no se puede restaurar en un equipo que ya forma parte de un grupo con otros equipos.
-    .help = Restáurala en un equipo que no esté agrupado con ningún otro.
+other_group = Esta copia de seguridad no se puede restaurar en un equipo que ya está sincronizado con otros.
+    .help = Restáurala en un equipo que no esté sincronizado con ningún otro.
 fonsos_waiting_for_fleet = Espera a que se pueda conectar con tu equipo principal
     .help = Entonces los Fonsos del equipo perdido volverán por sí solos. Si el equipo principal está apagado, enciéndelo.
 projects_need_folder = { $projects ->
@@ -58,17 +58,126 @@ more_reports_across_workspaces = { $count ->
         [many] { $count } de Fonsos más dependen de alguien que no se mueve con el proyecto.
        *[other] { $count } Fonsos más dependen de alguien que no se mueve con el proyecto.
     }
+computer_removed = { $computer ->
+        [here] Este equipo se quitó de tu cuenta, así que sus Fonsos no trabajan aquí por ahora.
+        [unnamed] Ese equipo se quitó de tu cuenta, así que sus Fonsos no trabajan allí por ahora.
+       *[other] { $computer } se quitó de tu cuenta, así que sus Fonsos no trabajan allí por ahora.
+    }
+    .help = { $computer ->
+        [here] Quizá ya estén trabajando en otro de tus equipos. Si quieres que vuelvan a trabajar aquí, abre «Equipos» en este equipo y permítelo.
+        [unnamed] Quizá ya estén trabajando en otro de tus equipos. Si quieres que vuelvan a trabajar en ese equipo, abre «Equipos» allí y permítelo.
+       *[other] Quizá ya estén trabajando en otro de tus equipos. Si quieres que vuelvan a trabajar en { $computer }, abre «Equipos» allí y permítelo.
+    }
+rest_changed = { $computer ->
+        [here] Algo relacionado con este equipo ha cambiado desde que abriste «Equipos».
+        [unnamed] Algo relacionado con ese equipo ha cambiado desde que abriste «Equipos».
+       *[other] Algo relacionado con { $computer } ha cambiado desde que abriste «Equipos».
+    }
+    .help = { $computer ->
+        [here] Vuelve a abrir «Equipos» y comprueba si los Fonsos siguen sin poder trabajar aquí. Si es así, puedes permitir que vuelvan a trabajar aquí.
+        [unnamed] Vuelve a abrir «Equipos» en ese equipo y comprueba si sus Fonsos siguen sin poder trabajar allí. Si es así, puedes permitir que vuelvan a trabajar allí.
+       *[other] Vuelve a abrir «Equipos» en { $computer } y comprueba si sus Fonsos siguen sin poder trabajar allí. Si es así, puedes permitir que vuelvan a trabajar allí.
+    }
+not_resting = { $computer ->
+        [here] Los Fonsos ya pueden trabajar en este equipo.
+        [unnamed] Los Fonsos ya pueden trabajar en ese equipo.
+       *[other] Los Fonsos ya pueden trabajar en { $computer }.
+    }
+    .help = { $computer ->
+        [here] No hace falta que les permitas de nuevo trabajar aquí.
+        [unnamed] No hace falta que les permitas de nuevo trabajar allí.
+       *[other] No hace falta que les permitas de nuevo trabajar allí.
+    }
+join_residence_unknown = { $computer ->
+        [here] { $fonsos ->
+                [one] Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipo trabaja este Fonso: { $fonsos }.
+               *[other] Este equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: { $fonsos }.
+            }
+        [unnamed] { $fonsos ->
+                [one] Ese equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipo trabaja este Fonso: { $fonsos }.
+               *[other] Ese equipo no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: { $fonsos }.
+            }
+       *[other] { $fonsos ->
+                [one] { $computer } no se puede sincronizar con tus otros equipos porque no se sabe en qué equipo trabaja este Fonso: { $fonsos }.
+               *[other] { $computer } no se puede sincronizar con tus otros equipos porque no se sabe en qué equipos trabajan estos Fonsos: { $fonsos }.
+            }
+    }
+    .help = { $computer ->
+        [here] El anterior equipo principal de este equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+        [unnamed] El anterior equipo principal de ese equipo podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+       *[other] El anterior equipo principal de { $computer } podría indicarlo, pero no se puede conectar con él. Si aún lo tienes, enciéndelo y vuelve a intentarlo.
+    }
+shared_list_not_reached = { $computer ->
+        [here] Los datos sobre Fonsos y proyectos que hay en este equipo se copiaron de otro equipo. Aún no se pueden usar porque no se puede conectar con ninguno de los equipos con los que estaban sincronizados.
+        [unnamed] Los datos sobre Fonsos y proyectos que hay en ese equipo se copiaron de otro equipo. Aún no se pueden usar porque no se puede conectar con ninguno de los equipos con los que estaban sincronizados.
+       *[other] Los datos sobre Fonsos y proyectos que hay en { $computer } se copiaron de otro equipo. Aún no se pueden usar porque no se puede conectar con ninguno de los equipos con los que estaban sincronizados.
+    }
+    .help = { $computer ->
+        [here] Enciende uno de ellos y asegúrate de que esté conectado con este equipo. No se ha cambiado nada.
+        [unnamed] Enciende uno de ellos y asegúrate de que esté conectado con el equipo que tiene los datos copiados. No se ha cambiado nada.
+       *[other] Enciende uno de ellos y asegúrate de que esté conectado con { $computer }. No se ha cambiado nada.
+    }
 ask_create_project = ¿Crear el proyecto «{ $name }» en «{ $computer }»?
 ask_create_project_in = ¿Crear el proyecto «{ $name }» en el espacio de trabajo «{ $workspace }» de «{ $computer }»?
 ask_create_project_and_workspace = ¿Crear en «{ $computer }» el espacio de trabajo «{ $workspace }» y, dentro de él, el proyecto «{ $name }»?
 ask_create_workspace = ¿Crear el espacio de trabajo «{ $name }» en «{ $computer }»?
 ask_move_project_to_workspace = ¿Mover en «{ $computer }» el proyecto «{ $name }» al espacio de trabajo «{ $workspace }»?
+ask_move_project_and_end_links = ¿Mover en «{ $computer }» el proyecto «{ $name }» al espacio de trabajo «{ $workspace }»? { $fonso_2 ->
+        [missing] { $report_workspace ->
+                [missing] { $more ->
+                        [missing] «{ $fonso }» dependerá de ti, no de «{ $supervisor }».
+                        [1] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }», y un Fonso más.
+                        [many] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }», y { $more } de Fonsos más.
+                       *[other] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }», y { $more } Fonsos más.
+                    }
+               *[other] { $more ->
+                        [missing] «{ $fonso }» dependerá de ti, no de «{ $supervisor }» («{ $report_workspace }»).
+                        [1] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»), y un Fonso más.
+                        [many] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»), y { $more } de Fonsos más.
+                       *[other] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»), y { $more } Fonsos más.
+                    }
+            }
+       *[other] { $supervisor_2 ->
+                [missing] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de otro Fonso.
+               *[other] { $report_workspace ->
+                        [missing] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }».
+                                        [1] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }», y un Fonso más.
+                                        [many] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }», y { $more } de Fonsos más.
+                                       *[other] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }», y { $more } Fonsos más.
+                                    }
+                               *[other] { $more ->
+                                        [missing] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»).
+                                        [1] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»), y un Fonso más.
+                                        [many] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»), y { $more } de Fonsos más.
+                                       *[other] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }»; «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»), y { $more } Fonsos más.
+                                    }
+                            }
+                       *[other] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }».
+                                        [1] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }», y un Fonso más.
+                                        [many] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }», y { $more } de Fonsos más.
+                                       *[other] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }», y { $more } Fonsos más.
+                                    }
+                               *[other] { $more ->
+                                        [missing] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»).
+                                        [1] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»), y un Fonso más.
+                                        [many] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»), y { $more } de Fonsos más.
+                                       *[other] Dependerán de ti: «{ $fonso }», no de «{ $supervisor }» («{ $report_workspace }»); «{ $fonso_2 }», no de «{ $supervisor_2 }» («{ $report_workspace_2 }»), y { $more } Fonsos más.
+                                    }
+                            }
+                    }
+            }
+    }
 ask_mail_assign = ¿Permitir que «{ $fonso }» lea en «{ $computer }» el correo que llega a «{ $address }»?
 ask_mail_assign_and_limit = ¿Permitir que «{ $fonso }» lea en «{ $computer }» el correo que llega a «{ $address }» y quitarle el acceso al resto del correo en todos los equipos?
 ask_mail_move = ¿Reasignar a «{ $fonso }» el correo que llega a «{ $address }» en «{ $computer }»?
 ask_mail_move_and_limit = ¿Reasignar a «{ $fonso }» el correo que llega a «{ $address }» en «{ $computer }» y quitarle el acceso al resto del correo en todos los equipos?
 ask_mail_widen = ¿Permitir que «{ $fonso }» lea en «{ $computer }» correo que llega a «{ $address }» y que hasta ahora no podía leer?
 ask_mail_lift_limit = ¿Permitir que «{ $fonso }» vuelva a usar todo el correo mediante Gmail y Apple Mail, en cada equipo que lo permita?
+ask_mail_end_all_and_lift = ¿Permitir de nuevo a «{ $fonso }» leer todo el correo autorizado? Dejará de ocuparse de «{ $addresses }».
 
 always_approve_for_workspace = Permitir siempre añadir proyectos a este espacio de trabajo
 approve_once = Permitir una vez

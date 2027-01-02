@@ -10,11 +10,19 @@ agents_and_projects_too_old
     all: 请先更新“Fonso 与项目”
         help: 然后重新选择项目的新文件夹。
 
+computer_removed
+    all: 这台电脑已从你的账户中移除，因此它的 Fonso 暂时不在这里工作。
+        help: 它们可能已经在你的另一台电脑上工作。如果你想让它们重新在这里工作，请在这台电脑上打开“电脑”页面并允许它们工作。
+    on studio: studio 已从你的账户中移除，因此它的 Fonso 暂时不在那里工作。
+        help: 它们可能已经在你的另一台电脑上工作。如果你想让它们重新在 studio 上工作，请在那里打开“电脑”页面并允许它们工作。
+    on one without a name: 那台电脑已从你的账户中移除，因此它的 Fonso 暂时不在那里工作。
+        help: 它们可能已经在你的另一台电脑上工作。如果你想让它们重新在那台电脑上工作，请在那里打开“电脑”页面并允许它们工作。
+
 connect_first
     all: 请先将该电脑与 model.json 连接
-        help: 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与 model.json 连接，然后重新开始恢复。
+        help: 丢失的电脑曾与你的其他电脑保持同步。请把要恢复备份的电脑与 model.json 连接，然后重新开始恢复。
     without computer: 请先将该电脑与你的另一台电脑连接
-        help: 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与其中一台连接，然后重新开始恢复。
+        help: 丢失的电脑曾与你的其他电脑保持同步。请把要恢复备份的电脑与其中一台连接，然后重新开始恢复。
 
 fonsos_not_taken_over
     all: 接管备份中的 Fonso
@@ -23,6 +31,24 @@ fonsos_not_taken_over
 fonsos_waiting_for_fleet
     all: 等到可以连上你的主电脑
         help: 届时，丢失的电脑上的 Fonso 会自动回来。如果主电脑已关机，请将其开机。
+
+join_residence_unknown
+    all: 这台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt、b.txt 和 c.txt。
+        help: 这台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    on studio: studio 无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt、b.txt 和 c.txt。
+        help: studio 以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    on one without a name: 那台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt、b.txt 和 c.txt。
+        help: 那台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    fonsos 1 of 1: 这台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt。
+        help: 这台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    fonsos 2 of 2: 这台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt 和 b.txt。
+        help: 这台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    fonsos 2 of 3: 这台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt、b.txt 以及另外 1 个。
+        help: 这台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    fonsos 2 of 7: 这台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt、b.txt 以及另外 5 个。
+        help: 这台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    fonsos 2 of 1000002: 这台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：a.txt、b.txt 以及另外 1000000 个。
+        help: 这台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
 
 more_reports_across_workspaces
     all: 还有 2 个 Fonso 的汇报对象不会随项目一起移动。
@@ -41,9 +67,17 @@ name_taken_in_workspace
     without project: 工作区“model.json”中已有名为 model.json 的 Fonso。
         help: 你要移动的项目中也有同名的 Fonso。请为其中一个改名，然后再移动项目。
 
+not_resting
+    all: Fonso 已经可以在这台电脑上工作。
+        help: 你不需要再次允许它们在这里工作。
+    on studio: Fonso 已经可以在 studio 上工作。
+        help: 你不需要再次允许它们在那里工作。
+    on one without a name: Fonso 已经可以在那台电脑上工作。
+        help: 你不需要再次允许它们在那里工作。
+
 other_group
-    all: 无法将此备份恢复到已与其他电脑同组的电脑上。
-        help: 请换一台未与其他电脑同组的电脑来恢复此备份。
+    all: 无法将此备份恢复到已与其他电脑同步的电脑上。
+        help: 请换一台未与其他电脑同步的电脑来恢复此备份。
 
 projects_need_folder
     all: 为以下项目分别选择文件夹：a.txt、b.txt 和 c.txt
@@ -72,6 +106,22 @@ reports_across_workspaces
         help: 这两个 Fonso 必须在同一个工作区。请更改 model.json 的汇报对象，然后再移动项目。
     without workspace: model.json 向 model.json 汇报，但 model.json 不会随项目一起移动。
         help: 这两个 Fonso 必须在同一个工作区。请更改 model.json 的汇报对象，然后再移动项目。
+
+rest_changed
+    all: 你打开“电脑”页面之后，这台电脑的情况发生了变化。
+        help: 请重新打开“电脑”页面，查看 Fonso 是否仍不能在这里工作。如果是，你可以允许它们重新在这里工作。
+    on studio: 你打开“电脑”页面之后，studio 的情况发生了变化。
+        help: 请在 studio 上重新打开“电脑”页面，查看 Fonso 是否仍不能在那里工作。如果是，你可以允许它们重新在那里工作。
+    on one without a name: 你打开“电脑”页面之后，那台电脑的情况发生了变化。
+        help: 请在那台电脑上重新打开“电脑”页面，查看 Fonso 是否仍不能在那里工作。如果是，你可以允许它们重新在那里工作。
+
+shared_list_not_reached
+    all: 这台电脑上关于 Fonso 和项目的数据是从另一台电脑复制来的。这些数据暂时无法使用，因为曾与它们保持同步的电脑都无法连接。
+        help: 请将其中一台开机，并确保它已与这台电脑连接。没有做任何更改。
+    on studio: studio 上关于 Fonso 和项目的数据是从另一台电脑复制来的。这些数据暂时无法使用，因为曾与它们保持同步的电脑都无法连接。
+        help: 请将其中一台开机，并确保它已与 studio 连接。没有做任何更改。
+    on one without a name: 那台电脑上关于 Fonso 和项目的数据是从另一台电脑复制来的。这些数据暂时无法使用，因为曾与它们保持同步的电脑都无法连接。
+        help: 请将其中一台开机，并确保它已与存有复制数据的那台电脑连接。没有做任何更改。
 
 Phrases
 
@@ -105,6 +155,9 @@ ask_mail_assign (sentence)
 ask_mail_assign_and_limit (sentence)
     all: 要允许“model.json”在“model.json”上读取发送到“model.json”的邮件，并收回它在所有电脑上读取其他邮件的权限吗？
 
+ask_mail_end_all_and_lift (sentence)
+    all: 要重新允许“model.json”读取它有权访问的所有邮件吗？之后它不再负责“model.json”。
+
 ask_mail_lift_limit (sentence)
     all: 要让“model.json”在允许这样做的每台电脑上再次通过 Gmail 和 Apple Mail 访问所有邮件吗？
 
@@ -116,6 +169,16 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: 要允许“model.json”在“model.json”上读取发往“model.json”但它目前无法读取的邮件吗？
+
+ask_move_project_and_end_links (sentence)
+    all: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”（“model.json”）汇报，“model.json”不再向“model.json”（“model.json”）汇报，都改为向你汇报。另有 2 个 Fonso 也改为向你汇报。
+    without report_workspace: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”汇报，“model.json”不再向“model.json”（“model.json”）汇报，都改为向你汇报。另有 2 个 Fonso 也改为向你汇报。
+    without report_workspace_2: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”（“model.json”）汇报，“model.json”不再向“model.json”汇报，都改为向你汇报。另有 2 个 Fonso 也改为向你汇报。
+    more 0: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”（“model.json”）汇报，“model.json”不再向“model.json”（“model.json”）汇报，都改为向你汇报。另有 0 个 Fonso 也改为向你汇报。
+    more 1: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”（“model.json”）汇报，“model.json”不再向“model.json”（“model.json”）汇报，都改为向你汇报。另有 1 个 Fonso 也改为向你汇报。
+    more 5: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”（“model.json”）汇报，“model.json”不再向“model.json”（“model.json”）汇报，都改为向你汇报。另有 5 个 Fonso 也改为向你汇报。
+    more 1000000: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”（“model.json”）汇报，“model.json”不再向“model.json”（“model.json”）汇报，都改为向你汇报。另有 1000000 个 Fonso 也改为向你汇报。
+    without more: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？之后“model.json”不再向“model.json”（“model.json”）汇报，“model.json”不再向“model.json”（“model.json”）汇报，都改为向你汇报。
 
 ask_move_project_to_workspace (sentence)
     all: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？

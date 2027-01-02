@@ -240,7 +240,10 @@ pub(crate) enum CameTo {
     PlanChanged,
     /// Only if the computer says exactly that. Every other failure can have left something half done.
     NothingChanged,
-    NotFinished,
+    NotFinished {
+        /// Some parts are updated and nothing is worse than before. Starting the update once more finishes it.
+        once_more: bool,
+    },
 }
 
 /// What a computer keeps after somebody has confirmed an update on another device.
@@ -551,7 +554,13 @@ fn read_apply(raw: &RawValue, read_at_ms: Option<Millis>) -> Option<Apply> {
             CameTo::PlanChanged
         }
         (_, Some("nothing_changed")) => CameTo::NothingChanged,
-        _ => CameTo::NotFinished,
+        (_, result) => CameTo::NotFinished {
+            once_more: result == Some("partly")
+                && fields
+                    .one("worse")
+                    .and_then(|raw| plain::<Vec<String>>(raw).ok())
+                    .is_some_and(|worse| worse.is_empty()),
+        },
     };
     Some(Apply {
         digest: digest(&fields),

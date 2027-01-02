@@ -1,0 +1,48 @@
+Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home").
+    ¿Mover en «this computer» el proyecto «Juniper's project» al espacio de trabajo «Workshop»? «Juniper» dependerá de ti, no de «Cedar» («Home»).
+Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home").
+    ¿Mover en «this computer» el proyecto «Juniper's project» al espacio de trabajo «Workshop»? Dependerán de ti: «Juniper», no de «Cedar» («Home»); «Larch», no de «Cedar» («Home»).
+Move project "J…ct" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
+    ¿Mover en «this computer» el proyecto «J…ct» al espacio de trabajo «Workshop»? Dependerán de ti: «Juniper», no de «Cedar» («Home»); «Larch», no de «Cedar» («Home»), y 2 Fonsos más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar".
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? «Mira» dependerá de ti, no de «Cedar».
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan".
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar»; «Juniper», no de «Rowan».
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan" ("Attic").
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar»; «Juniper», no de «Rowan» («Attic»).
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic").
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? «Mira» dependerá de ti, no de «Cedar» («Attic»).
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan".
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»); «Juniper», no de «Rowan».
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan" ("Attic").
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»); «Juniper», no de «Rowan» («Attic»).
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". So does one more Fonso.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar», y un Fonso más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan". So does one more Fonso.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar»; «Juniper», no de «Rowan», y un Fonso más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan" ("Attic"). So does one more Fonso.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar»; «Juniper», no de «Rowan» («Attic»), y un Fonso más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). So does one more Fonso.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»), y un Fonso más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan". So does one more Fonso.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»); «Juniper», no de «Rowan», y un Fonso más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan" ("Attic"). So does one more Fonso.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»); «Juniper», no de «Rowan» («Attic»), y un Fonso más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". So do 3 more Fonsos.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar», y 3 Fonsos más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan". So do 3 more Fonsos.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar»; «Juniper», no de «Rowan», y 3 Fonsos más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan" ("Attic"). So do 3 more Fonsos.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar»; «Juniper», no de «Rowan» («Attic»), y 3 Fonsos más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). So do 3 more Fonsos.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»), y 3 Fonsos más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan". So do 3 more Fonsos.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»); «Juniper», no de «Rowan», y 3 Fonsos más.
+Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar" ("Attic"). "Juniper" then reports to you, not to "Rowan" ("Attic"). So do 3 more Fonsos.
+    ¿Mover en «studio» el proyecto «Garden» al espacio de trabajo «Home»? Dependerán de ti: «Mira», no de «Cedar» («Attic»); «Juniper», no de «Rowan» («Attic»), y 3 Fonsos más.
+Move project "A very lo…he garden" into the workspace "Home" on "studio"? "A ver…arden" then reports to you, not to "The h…brary" ("a-rather…ple.org").
+    ¿Mover en «studio» el proyecto «A very lo…he garden» al espacio de trabajo «Home»? «A ver…arden» dependerá de ti, no de «The h…brary» («a-rather…ple.org»).
+Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org".
+    ¿Permitir de nuevo a «Ada» leer todo el correo autorizado? Dejará de ocuparse de «office@example.org».
+Let "A very long …in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-that-still-belongs-to-somebody@department.example.org".
+    ¿Permitir de nuevo a «A very long …in the garden» leer todo el correo autorizado? Dejará de ocuparse de «a-rather-long-address-that-still-belongs-to-somebody@department.example.org».

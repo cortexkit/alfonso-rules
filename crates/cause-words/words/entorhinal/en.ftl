@@ -14,21 +14,21 @@ agents_and_projects_too_old = Update Fonsos and Projects first
 fonsos_not_taken_over = Take over the Fonsos from the backup
     .help = The backup doesn’t say which computer it’s from, so they weren’t taken over automatically. You can do it under Computers.
 
-# A row of “What’s left to do”, or the answer when a restore can’t begin yet: a title that says what to do. The lost computer shared its Fonsos with
-# others of the person. The computer that gets the backup has to belong to them first.
+# A row of “What’s left to do”, or the answer when a restore can’t begin yet: a title that says what to do. The lost computer was in sync with others
+# of the person. The computer that gets the backup has to be connected with one of them first.
 # $computer is the one of these others that it has to be connected with. Older versions don’t send it; then any of them will do.
 connect_first = { $computer ->
         [missing] Connect the computer with one of your others first
        *[other] Connect the computer with { $computer } first
     }
     .help = { $computer ->
-        [missing] The lost computer shared its Fonsos with others of yours. The computer on which you want to restore the backup has to be connected with one of them. Connect the two, then start the restore again.
-       *[other] The lost computer shared its Fonsos with others of yours. The computer on which you want to restore the backup has to be connected with { $computer }. Connect the two, then start the restore again.
+        [missing] The lost computer was in sync with others of yours. The computer on which you want to restore the backup has to be connected with one of them. Connect the two, then start the restore again.
+       *[other] The lost computer was in sync with others of yours. The computer on which you want to restore the backup has to be connected with { $computer }. Connect the two, then start the restore again.
     }
 
-# The restore was refused and changed nothing. The computer shares with others that the lost one never knew, so the backup can’t take its place.
-other_group = This backup can’t be restored on a computer that already shares its Fonsos with others.
-    .help = Restore it on a computer that isn’t connected with any other.
+# The restore was refused and changed nothing. The computer is in sync with others that the lost one never knew, so the backup can’t take its place.
+other_group = This backup can’t be restored on a computer that’s already in sync with others.
+    .help = Restore it on a computer that isn’t in sync with any other.
 
 # A row of “What’s left to do” after a restore, so the first text is a title. Nothing is wrong: who lives where is settled by the main computer.
 fonsos_waiting_for_fleet = Wait until your main computer can be reached
@@ -90,6 +90,80 @@ more_reports_across_workspaces = { $count ->
        *[other] { $count } more Fonsos report to somebody who stays behind.
     }
 
+# The answer where somebody writes to a Fonso or starts work on a computer that was removed from the account. Its Fonsos may work on another computer
+# by now, so nothing runs on the removed one until the person allows it there. The page “Computers” has the button for that.
+# “Rest” here isn’t Sleep, which the person chooses for a Fonso and ends by waking it up. Use a word that nobody takes for that, and the same one in
+# the next two sentences.
+computer_removed = { $computer ->
+        [here] This computer was removed from your account, so its Fonsos rest here for now.
+        [unnamed] That computer was removed from your account, so its Fonsos rest there for now.
+       *[other] { $computer } was removed from your account, so its Fonsos rest there for now.
+    }
+    .help = { $computer ->
+        [here] They might already be working on another of your computers. If you want them to work here again, open the page “Computers” on this computer and allow it.
+        [unnamed] They might already be working on another of your computers. If you want them to work on that computer again, open the page “Computers” there and allow it.
+       *[other] They might already be working on another of your computers. If you want them to work on { $computer } again, open the page “Computers” there and allow it.
+    }
+
+# The person wanted to let the Fonsos of a removed computer work there again. Meanwhile somebody else did so, or the computer was removed once more.
+rest_changed = { $computer ->
+        [here] Something about this computer has changed since you opened the page “Computers”.
+        [unnamed] Something about that computer has changed since you opened the page “Computers”.
+       *[other] Something about { $computer } has changed since you opened the page “Computers”.
+    }
+    .help = { $computer ->
+        [here] Open the page again and check whether the Fonsos still rest here. If they do, you can let them work again.
+        [unnamed] Open the page again on that computer and check whether its Fonsos still rest. If they do, you can let them work again.
+       *[other] Open the page again on { $computer } and check whether its Fonsos still rest. If they do, you can let them work again.
+    }
+
+# The person wanted to let the Fonsos of a computer work there again, but nothing keeps them from it.
+not_resting = { $computer ->
+        [here] The Fonsos on this computer aren’t resting.
+        [unnamed] The Fonsos on that computer aren’t resting.
+       *[other] The Fonsos on { $computer } aren’t resting.
+    }
+    .help = { $computer ->
+        [here] You don’t need to allow them to work here again.
+        [unnamed] You don’t need to allow them to work there again.
+       *[other] You don’t need to allow them to work there again.
+    }
+
+# The computer is to be kept in sync with others of the person. For that it has to be known which Fonso works on which computer. Its former main
+# computer had the answer, and no other computer knows it. $fonsos is one or more names; a long list is cut, as in “A, B and 3 more”.
+join_residence_unknown = { $computer ->
+        [here] { $fonsos ->
+                [one] This computer can’t get in sync with your other computers, because it isn’t known on which computer this Fonso works: { $fonsos }.
+               *[other] This computer can’t get in sync with your other computers, because it isn’t known on which computers these Fonsos work: { $fonsos }.
+            }
+        [unnamed] { $fonsos ->
+                [one] That computer can’t get in sync with your other computers, because it isn’t known on which computer this Fonso works: { $fonsos }.
+               *[other] That computer can’t get in sync with your other computers, because it isn’t known on which computers these Fonsos work: { $fonsos }.
+            }
+       *[other] { $fonsos ->
+                [one] { $computer } can’t get in sync with your other computers, because it isn’t known on which computer this Fonso works: { $fonsos }.
+               *[other] { $computer } can’t get in sync with your other computers, because it isn’t known on which computers these Fonsos work: { $fonsos }.
+            }
+    }
+    .help = { $computer ->
+        [here] The former main computer of this computer could tell, but it can’t be reached. If you still have it, turn it on and try again.
+        [unnamed] The former main computer of that computer could tell, but it can’t be reached. If you still have it, turn it on and try again.
+       *[other] The former main computer of { $computer } could tell, but it can’t be reached. If you still have it, turn it on and try again.
+    }
+
+# The database with the person’s Fonsos and projects came from another computer as a copy. Before it’s used here, this computer has to be connected with
+# one of the computers that the database was in sync with, and none of them can be reached.
+shared_list_not_reached = { $computer ->
+        [here] The data about Fonsos and projects on this computer was copied from another computer. It can’t be used yet, because none of the computers that it was in sync with can be reached.
+        [unnamed] The data about Fonsos and projects on that computer was copied from another computer. It can’t be used yet, because none of the computers that it was in sync with can be reached.
+       *[other] The data about Fonsos and projects on { $computer } was copied from another computer. It can’t be used yet, because none of the computers that it was in sync with can be reached.
+    }
+    .help = { $computer ->
+        [here] Turn one of them on and make sure that it’s connected with this computer. Nothing was changed.
+        [unnamed] Turn one of them on and make sure that it’s connected with that computer. Nothing was changed.
+       *[other] Turn one of them on and make sure that it’s connected with { $computer }. Nothing was changed.
+    }
+
 # Questions in “Verify it’s you”, asked by a paired phone’s own change. $computer is the computer on which it happens.
 # Before a new project without a folder is made. $name is the project.
 ask_create_project = Create project “{ $name }” on “{ $computer }”?
@@ -105,6 +179,53 @@ ask_create_workspace = Create workspace “{ $name }” on “{ $computer }”?
 
 # Before a project is moved into a workspace that is there already. It stays on the same computer.
 ask_move_project_to_workspace = Move project “{ $name }” into the workspace “{ $workspace }” on “{ $computer }”?
+
+# The same, and some Fonsos of the project report to one who stays behind. That ends with a yes, and then they report to the person. $fonso reports to
+# $supervisor, who works in the workspace $report_workspace. The names with _2 are a second such pair, and $more counts all others. Keep it as short
+# as you can: the window has room for 200 characters with the names.
+ask_move_project_and_end_links = Move project “{ $name }” into the workspace “{ $workspace }” on “{ $computer }”? { $fonso_2 ->
+        [missing] { $report_workspace ->
+                [missing] { $more ->
+                        [missing] “{ $fonso }” then reports to you, not to “{ $supervisor }”.
+                        [1] “{ $fonso }” then reports to you, not to “{ $supervisor }”. So does one more Fonso.
+                       *[other] “{ $fonso }” then reports to you, not to “{ $supervisor }”. So do { $more } more Fonsos.
+                    }
+               *[other] { $more ->
+                        [missing] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”).
+                        [1] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). So does one more Fonso.
+                       *[other] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). So do { $more } more Fonsos.
+                    }
+            }
+       *[other] { $supervisor_2 ->
+                [missing] “{ $fonso }” then reports to you, not to “{ $supervisor }”. “{ $fonso_2 }” then reports to you, not to another Fonso.
+               *[other] { $report_workspace ->
+                        [missing] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] “{ $fonso }” then reports to you, not to “{ $supervisor }”. “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }”.
+                                        [1] “{ $fonso }” then reports to you, not to “{ $supervisor }”. “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }”. So does one more Fonso.
+                                       *[other] “{ $fonso }” then reports to you, not to “{ $supervisor }”. “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }”. So do { $more } more Fonsos.
+                                    }
+                               *[other] { $more ->
+                                        [missing] “{ $fonso }” then reports to you, not to “{ $supervisor }”. “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }” (“{ $report_workspace_2 }”).
+                                        [1] “{ $fonso }” then reports to you, not to “{ $supervisor }”. “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }” (“{ $report_workspace_2 }”). So does one more Fonso.
+                                       *[other] “{ $fonso }” then reports to you, not to “{ $supervisor }”. “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }” (“{ $report_workspace_2 }”). So do { $more } more Fonsos.
+                                    }
+                            }
+                       *[other] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }”.
+                                        [1] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }”. So does one more Fonso.
+                                       *[other] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }”. So do { $more } more Fonsos.
+                                    }
+                               *[other] { $more ->
+                                        [missing] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }” (“{ $report_workspace_2 }”).
+                                        [1] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }” (“{ $report_workspace_2 }”). So does one more Fonso.
+                                       *[other] “{ $fonso }” then reports to you, not to “{ $supervisor }” (“{ $report_workspace }”). “{ $fonso_2 }” then reports to you, not to “{ $supervisor_2 }” (“{ $report_workspace_2 }”). So do { $more } more Fonsos.
+                                    }
+                            }
+                    }
+            }
+    }
 
 # Before a Fonso gets the mail of one address. It’s limited to assigned mail already, or its other access doesn’t change.
 ask_mail_assign = Let “{ $fonso }” read the mail of “{ $address }” on “{ $computer }”?
@@ -123,6 +244,11 @@ ask_mail_widen = Let “{ $fonso }” read mail of “{ $address }” on “{ $c
 
 # Before a Fonso that could read only assigned mail may use all mail again. The phones don’t offer it yet.
 ask_mail_lift_limit = Let “{ $fonso }” use all mail again through Gmail and Apple Mail, on every computer that allows it?
+
+# Before a Fonso may read all mail again that it’s allowed to read at all, and not only that of its addresses. It’s no longer responsible for these
+# addresses then. $addresses is a finished text that can be shortened, such as “bills@example.com, … (12)”. Keep it as short as you can: the window
+# has room for 200 characters with the names.
+ask_mail_end_all_and_lift = Let “{ $fonso }” read all the mail it’s allowed to again? It then stops looking after “{ $addresses }”.
 
 ## The cards on which a Fonso asks to create a workspace, to add a project or to install packages.
 

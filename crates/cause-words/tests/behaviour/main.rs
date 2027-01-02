@@ -2,6 +2,7 @@
 
 mod account_move;
 mod added_computer;
+mod chat_bots;
 mod details;
 mod goes_on;
 mod history;

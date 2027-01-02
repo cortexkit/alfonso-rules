@@ -1,0 +1,410 @@
+=== app
+
+Bu Fonso, Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== app-for-a-named-fonso
+
+Cedar, Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== app-of-an-unknown-publisher
+
+Cedar, com.example.Editor uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+com.example.Editor
+
+    Yayıncı | bilinmiyor
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== app-with-a-hostile-name
+
+Cedar OK, Editor? Publisher Example OK uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor? Publisher Example OK
+
+    Yayıncı | Example (Publisher) Ltd…079ba6adbde381ca…
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== app-with-a-long-name
+
+Bu Fonso, Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Yayıncı | Example Publisher
+    Uygulama | com.example.Editor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== app-without-a-readable-name
+
+Bu Fonso, adı okunamayan bir uygulamayı kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir.
+
+Adı okunamayan bir uygulama
+
+    Yayıncı | Example Publisher
+    Uygulama | bilinmiyor
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== chat-app
+
+Bu Fonso, Slack uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+
+Slack
+
+    Yayıncı | Example Publisher
+    Uygulama | com.tinyspeck.slackmacgap
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İzin verme ]
+
+
+=== chat-app-for-a-named-fonso
+
+Cedar, Slack uygulamasını kullanabilsin mi?
+
+Fonso bu uygulamanın içeriğini okuyabilir ve uygulamada işlem yapabilir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+
+Slack
+
+    Yayıncı | Example Publisher
+    Uygulama | com.tinyspeck.slackmacgap
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İzin verme ]
+
+
+=== mouse-and-keyboard
+
+Bu Fonso farenizi ve klavyenizi kullanabilsin mi?
+
+Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+
+Fareniz ve klavyeniz
+
+
+[ Bir kez izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Cedar farenizi ve klavyenizi kullanabilsin mi?
+
+Fonso her uygulamayı öne getirebilir, yazı yazabilir ve fare imlecinizi hareket ettirebilir. Fonsoyu durdurmak için fareyi hareket ettirin veya bir tuşa basın.
+
+Fareniz ve klavyeniz
+
+
+[ Bir kez izin ver ]
+[ Bilgisayarın tamamına 30 minutes boyunca izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso bir terminalde istediği her komutu hesabınızın yetkileriyle çalıştırabilir.
+[ İstisnalar dışında bilgisayarın tamamını kullanmasına her zaman izin ver ]
+    Her uygulamayı, ayrıca farenizi ve klavyenizi kapsar. Fonso, bir terminali, Slack, Discord veya Telegram’ı kullanmadan önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== website-browse
+
+Cedar, example.com sitesinde gezinebilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== website-edit
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== website-edit-more
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. Şimdiye kadar orada yalnızca gezinebiliyordu. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== website-full
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== website-full-more
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== website-on-all-computers
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Her zaman izin ver (yalnızca bu bilgisayarda)
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda)
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== website-on-this-computer
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso bunun için kendi tarayıcısını kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver (yalnızca bu bilgisayarda) ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver (yalnızca bu bilgisayarda) ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== your-chrome-browse
+
+Cedar, example.com sitesinde gezinebilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz sayfaları okuyabilir, sıradan bağlantıları ve düğmeleri kullanabilir. Bazı web sitelerinde tek bir tıklama bile bir şeyin kaydedilmesine yol açabilir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== your-chrome-edit
+
+Cedar, example.com sitesinde yazı yazabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]
+
+
+=== your-chrome-edit-chat
+
+Cedar, app.slack.com sitesinde yazı yazabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz okuyabilir, tıklayabilir ve alanları doldurabilir. Fonso bir formu göndermeden önce size yeniden sorar, ama yalnızca tarayıcı formu tanırsa. Bazı web sitelerinde yalnızca tıklamak veya yazmak bile bir şeyin kaydedilmesine yol açabilir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+
+https://app.slack.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    slack.com sitesinde ve tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-full-chat
+
+Cedar, app.slack.com sitesinde her şeyi yapabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir. Fonso orada sizin adınıza herkese yazabilir, diğer Fonsolarınıza da.
+
+https://app.slack.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    slack.com sitesinde ve tüm alt alan adlarında da geçerlidir.
+[ İzin verme ]
+
+
+=== your-chrome-full-more
+
+Cedar, example.com sitesinde her şeyi yapabilsin mi?
+
+Fonso sizin Chrome tarayıcınızı ve orada açık olan oturumlarınızı kullanır. İzin verirseniz orada sizin yapabildiğiniz her şeyi yapabilir; oturum açmak, ödeme yapmak, bir şeyler göndermek ve paylaşmak da buna dahildir.
+
+https://example.com
+
+
+[ 30 minutes boyunca izin ver ]
+[ Her zaman izin ver ]
+    Bu sitenin tüm alt alan adlarında da geçerlidir.
+[ Herkese açık tüm web sitelerinde 30 minutes boyunca izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ Herkese açık tüm web sitelerinde her zaman izin ver ]
+    Fonso orada yazı yazabilir, ama bir şey gönderemez. Fonso, Slack, Discord ve Telegram’da metin girmeden önce her seferinde sizden izin ister.
+[ İzin verme ]

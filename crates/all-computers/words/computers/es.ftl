@@ -171,6 +171,7 @@ updated_need_attention = { $count ->
 }
 nothing_changed = Falló la actualización. No cambió nada en ese equipo.
 not_finished = La actualización no terminó. Revísala en ese equipo.
+not_finished_yet = Aún no ha terminado. Inicia la actualización otra vez.
 off_now = Sin conexión. Actualízalo cuando vuelva a conectarse.
 busy = Allí hay otra actualización en curso.
 asks_first = También tienes que permitir este dispositivo en ese equipo.
@@ -249,3 +250,38 @@ refused_not_valid = { $computer ->
     [unnamed] El equipo no pudo aceptar tu confirmación, así que no se actualizó.
    *[other] { $computer } no pudo aceptar tu confirmación, así que no se actualizó.
 }
+rests_on = { $computer ->
+        [unnamed] No trabaja por ahora
+       *[other] Por ahora no trabaja en { $computer }
+    }
+rests_removed = { $computer ->
+        [unnamed] Este Fonso no trabaja por ahora en el equipo que se quitó de tu cuenta.
+       *[other] Este Fonso no trabaja por ahora en { $computer } porque ese equipo se quitó de tu cuenta.
+    }
+rests_open_there = Si quieres que vuelva a trabajar, abre «Equipos» en Alfonso en ese equipo.
+rests_for_now = { $computer ->
+        [unnamed] Este Fonso no trabaja por ahora.
+       *[other] Este Fonso no trabaja por ahora en { $computer }.
+    }
+removed_here = Este equipo se quitó de tu cuenta
+rest_here_one = { $fonso ->
+        [unnamed] El Fonso de este equipo quizá trabaje ya en otro, así que por ahora no trabaja aquí. Sus automatizaciones tampoco se ejecutan aquí. Los mensajes para este Fonso quedan en espera. Vuelve a añadir este equipo y todo continuará por sí solo.
+       *[other] { $fonso } quizá trabaje ya en otro equipo, así que por ahora no trabaja aquí. Sus automatizaciones tampoco se ejecutan aquí. Los mensajes para este Fonso quedan en espera. Vuelve a añadir este equipo y todo continuará por sí solo.
+    }
+rest_here_several = Los { $count } Fonsos de este equipo quizá trabajen ya en otro, así que por ahora no trabajan aquí. Sus automatizaciones tampoco se ejecutan aquí. Los mensajes para estos Fonsos quedan en espera. Vuelve a añadir este equipo y todo continuará por sí solo.
+add_again = Añadir este equipo…
+let_one_work = Permitir que trabaje aquí
+let_several_work = Permitir que trabajen aquí
+only_if_one = Permite que este Fonso trabaje aquí solo si no está en ningún otro equipo. Si ya trabaja en otro, el mismo Fonso trabajará en los dos a la vez.
+only_if_several = Permite que los Fonsos trabajen aquí solo si ninguno está en otro equipo. Cualquier Fonso que ya trabaje en otro equipo trabajará en los dos a la vez.
+rests_here = No trabaja aquí por ahora
+rests_here_because = No trabaja aquí por ahora porque este equipo se quitó de tu cuenta.
+rests_here_in_chat = { $fonso ->
+        [unnamed] Este Fonso no trabaja aquí por ahora porque este equipo se quitó de tu cuenta. Tus mensajes esperan.
+       *[other] { $fonso } no trabaja aquí por ahora porque este equipo se quitó de tu cuenta. Tus mensajes esperan.
+    }
+open_computers = Abrir «Equipos»
+waits_while_resting = { $fonso ->
+        [unnamed] En espera. Este Fonso no trabaja aquí por ahora.
+       *[other] En espera. { $fonso } no trabaja aquí por ahora.
+    }

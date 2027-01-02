@@ -157,6 +157,7 @@ updated_need_attention = { $count ->
 }
 nothing_changed = Update fehlgeschlagen. Dort hat sich nichts geändert.
 not_finished = Update nicht abgeschlossen. Sieh auf dem Computer nach.
+not_finished_yet = Noch nicht fertig. Starte das Update noch einmal.
 off_now = Offline. Aktualisiere den Computer, wenn er wieder online ist.
 busy = Dort läuft gerade ein anderes Update.
 asks_first = Du musst dieses Gerät auch auf dem Computer selbst erlauben.
@@ -223,3 +224,38 @@ refused_not_valid = { $computer ->
     [unnamed] Der Computer konnte deine Bestätigung nicht annehmen und wurde deshalb nicht aktualisiert.
    *[other] { $computer } konnte deine Bestätigung nicht annehmen und wurde deshalb nicht aktualisiert.
 }
+rests_on = { $computer ->
+        [unnamed] Arbeitet vorerst nicht
+       *[other] Arbeitet auf { $computer } vorerst nicht
+    }
+rests_removed = { $computer ->
+        [unnamed] Auf dem Computer, der aus deinem Konto entfernt wurde, arbeitet dieser Fonso vorerst nicht.
+       *[other] Dieser Fonso arbeitet auf { $computer } vorerst nicht, weil der Computer aus deinem Konto entfernt wurde.
+    }
+rests_open_there = Wenn er wieder arbeiten soll, öffne dort in Alfonso die Seite „Computer“.
+rests_for_now = { $computer ->
+        [unnamed] Dieser Fonso arbeitet vorerst nicht.
+       *[other] Dieser Fonso arbeitet auf { $computer } vorerst nicht.
+    }
+removed_here = Dieser Computer wurde aus deinem Konto entfernt
+rest_here_one = { $fonso ->
+        [unnamed] Der Fonso dieses Computers arbeitet vielleicht schon auf einem anderen Computer und deshalb hier vorerst nicht. Auch seine Automationen laufen hier nicht, und Nachrichten an ihn warten. Füge diesen Computer wieder hinzu, dann geht alles von selbst weiter.
+       *[other] { $fonso } arbeitet vielleicht schon auf einem anderen Computer und deshalb hier vorerst nicht. Auch die Automationen laufen hier nicht, und Nachrichten an diesen Fonso warten. Füge diesen Computer wieder hinzu, dann geht alles von selbst weiter.
+    }
+rest_here_several = Die { $count } Fonsos dieses Computers arbeiten vielleicht schon auf einem anderen Computer und deshalb hier vorerst nicht. Auch ihre Automationen laufen hier nicht, und Nachrichten an sie warten. Füge diesen Computer wieder hinzu, dann geht alles von selbst weiter.
+add_again = Diesen Computer hinzufügen…
+let_one_work = Hier arbeiten lassen
+let_several_work = Hier arbeiten lassen
+only_if_one = Lass den Fonso hier nur arbeiten, wenn es ihn auf keinem anderen Computer gibt. Arbeitet er schon auf einem anderen Computer, würde derselbe Fonso auf beiden gleichzeitig arbeiten.
+only_if_several = Lass die Fonsos hier nur arbeiten, wenn keiner von ihnen auf einem anderen Computer ist. Wer schon auf einem anderen Computer arbeitet, würde auf beiden gleichzeitig arbeiten.
+rests_here = Arbeitet hier vorerst nicht
+rests_here_because = Arbeitet hier vorerst nicht, weil dieser Computer aus deinem Konto entfernt wurde.
+rests_here_in_chat = { $fonso ->
+        [unnamed] Dieser Fonso arbeitet hier vorerst nicht, weil dieser Computer aus deinem Konto entfernt wurde. Deine Nachrichten warten.
+       *[other] { $fonso } arbeitet hier vorerst nicht, weil dieser Computer aus deinem Konto entfernt wurde. Deine Nachrichten warten.
+    }
+open_computers = „Computer“ öffnen
+waits_while_resting = { $fonso ->
+        [unnamed] Wartet. Dieser Fonso arbeitet hier vorerst nicht.
+       *[other] Wartet. { $fonso } arbeitet hier vorerst nicht.
+    }

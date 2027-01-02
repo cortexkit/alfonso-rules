@@ -319,6 +319,12 @@ Package · Where it can be removed
   Retirez-le dans Alfonso sur un ordinateur.
   Retirez-le dans Alfonso sur un ordinateur.
 
+Package · By a link from the website
+  Chargement du Catalogue…
+  Il n’y a pas de « @example/flow-board » dans le Catalogue.
+  Le Catalogue est injoignable pour le moment.
+  Réessayer
+
 Package · Why there's no button
   Vérification…
   Ce paquet n’est plus dans le Catalogue.

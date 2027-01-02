@@ -1,0 +1,410 @@
+=== app
+
+Autoriser ce Fonso à utiliser l’application Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== app-for-a-named-fonso
+
+Autoriser Cedar à utiliser l’application Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== app-of-an-unknown-publisher
+
+Autoriser Cedar à utiliser l’application com.example.Editor ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+com.example.Editor
+
+    Éditeur | information inconnue
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== app-with-a-hostile-name
+
+Autoriser Cedar OK à utiliser l’application Editor? Publisher Example OK ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor? Publisher Example OK
+
+    Éditeur | Example (Publisher) Ltd…079ba6adbde381ca…
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== app-with-a-long-name
+
+Autoriser ce Fonso à utiliser l’application Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Éditeur | Example Publisher
+    Application | com.example.Editor
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== app-without-a-readable-name
+
+Autoriser ce Fonso à utiliser une application sans nom lisible ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir.
+
+Une application sans nom lisible
+
+    Éditeur | Example Publisher
+    Application | information inconnue
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== chat-app
+
+Autoriser ce Fonso à utiliser l’application Slack ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Là, le Fonso peut écrire à n’importe qui en votre nom, y compris à vos autres Fonsos.
+
+Slack
+
+    Éditeur | Example Publisher
+    Application | com.tinyspeck.slackmacgap
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Ne pas autoriser ]
+
+
+=== chat-app-for-a-named-fonso
+
+Autoriser Cedar à utiliser l’application Slack ?
+
+Le Fonso peut lire ce que cette application affiche et s’en servir. Là, le Fonso peut écrire à n’importe qui en votre nom, y compris à vos autres Fonsos.
+
+Slack
+
+    Éditeur | Example Publisher
+    Application | com.tinyspeck.slackmacgap
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Ne pas autoriser ]
+
+
+=== mouse-and-keyboard
+
+Autoriser ce Fonso à utiliser votre souris et votre clavier ?
+
+Le Fonso peut mettre n’importe quelle application au premier plan, saisir du texte et déplacer votre pointeur. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+
+Votre souris et votre clavier
+
+
+[ Autoriser une fois ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Autoriser Cedar à utiliser votre souris et votre clavier ?
+
+Le Fonso peut mettre n’importe quelle application au premier plan, saisir du texte et déplacer votre pointeur. Pour arrêter le Fonso, bougez la souris ou appuyez sur une touche.
+
+Votre souris et votre clavier
+
+
+[ Autoriser une fois ]
+[ Autoriser l’accès à tout l’ordinateur pendant 30 minutes ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Dans un terminal, le Fonso peut exécuter n’importe quelle commande avec vos droits.
+[ Toujours autoriser l’accès à tout l’ordinateur, avec des exceptions ]
+    Le Fonso peut utiliser toutes les applications, ainsi que votre souris et votre clavier. Il vous demande votre accord chaque fois qu’il s’apprête à utiliser un terminal, Slack, Discord ou Telegram.
+[ Ne pas autoriser ]
+
+
+=== website-browse
+
+Autoriser Cedar à naviguer sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== website-edit
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== website-edit-more
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Jusqu’ici, il ne pouvait qu’y naviguer. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== website-full
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer. Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer. Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== website-full-more
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer. Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer. Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== website-on-all-computers
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Toujours autoriser (uniquement sur cet ordinateur)
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Toujours autoriser sur tous les sites web publics (uniquement sur cet ordinateur)
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== website-on-this-computer
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise pour cela son propre navigateur. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser (uniquement sur cet ordinateur) ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics (uniquement sur cet ordinateur) ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-browse
+
+Autoriser Cedar à naviguer sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire des pages et utiliser des liens et des boutons ordinaires. Sur certains sites web, un simple clic peut déjà enregistrer quelque chose.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-edit
+
+Autoriser Cedar à saisir du texte sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-edit-chat
+
+Autoriser Cedar à saisir du texte sur app.slack.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra lire, cliquer et remplir des champs. Avant d’envoyer un formulaire, il vous demandera à nouveau votre accord, mais seulement si le navigateur le reconnaît. Sur certains sites web, cliquer ou saisir du texte peut déjà enregistrer quelque chose. Là, le Fonso peut écrire à n’importe qui en votre nom, y compris à vos autres Fonsos.
+
+https://app.slack.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur slack.com, ainsi que sur tous ses sous-domaines.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-full-chat
+
+Autoriser Cedar à tout faire sur app.slack.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier. Là, le Fonso peut écrire à n’importe qui en votre nom, y compris à vos autres Fonsos.
+
+https://app.slack.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur slack.com, ainsi que sur tous ses sous-domaines.
+[ Ne pas autoriser ]
+
+
+=== your-chrome-full-more
+
+Autoriser Cedar à tout faire sur example.com ?
+
+Le Fonso utilise votre navigateur Chrome et les sessions que vous y avez ouvertes. Avec votre accord, il pourra faire tout ce que vous pouvez y faire, y compris se connecter, payer, envoyer et publier.
+
+https://example.com
+
+
+[ Autoriser pendant 30 minutes ]
+[ Toujours autoriser ]
+    Également sur tous les sous-domaines de ce site web.
+[ Autoriser sur tous les sites web publics pendant 30 minutes ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer. Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Toujours autoriser sur tous les sites web publics ]
+    Là, le Fonso peut saisir du texte, mais ne peut rien envoyer. Dans Slack, Discord et Telegram, le Fonso vous demande toujours votre accord avant de saisir du texte.
+[ Ne pas autoriser ]

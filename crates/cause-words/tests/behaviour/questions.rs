@@ -11,7 +11,14 @@ use serde_json::{Map, Value, json};
 
 /// Phrase, value, choice, words: the value is there with these words of the choice, and with no other. If a choice is itself brought by
 /// another one, it stands before the values that it brings.
-const COMES_WITH: [(&str, &str, &str, &[&str]); 22] = [
+const COMES_WITH: [(&str, &str, &str, &[&str]); 24] = [
+    ("add_computer_that_may_add", "others", "scope", &["more"]),
+    (
+        "add_computer_that_may_add",
+        "replaces",
+        "replacement",
+        &["yes"],
+    ),
     ("add_computer_to_account", "others", "scope", &["more"]),
     (
         "add_computer_to_account",

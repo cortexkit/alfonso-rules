@@ -182,7 +182,7 @@ workspace_refused = Slack n’accepte plus les jetons de votre espace de travail
 
 remove_bot_title = Retirer le bot de { $fonso } sur { $service } ?
 remove_from_slack = Le bot quitte Slack et son jeton est supprimé. Plus personne ne pourra y écrire à { $fonso }.
-remove_from_other = Le jeton du bot est supprimé. Plus personne ne pourra y écrire à { $fonso }. Le bot lui-même reste sur { $service } jusqu’à ce que vous l’y supprimiez.
+remove_from_other = Le jeton du bot est supprimé sur tous vos ordinateurs. Plus personne ne pourra y écrire à { $fonso }. Le bot lui-même reste sur { $service } jusqu’à ce que vous l’y supprimiez.
 remove_unclear = Plus personne ne pourra y écrire à { $fonso }. Si Slack a déjà créé l’application, elle y reste jusqu’à ce que vous la supprimiez.
 remove_restored_slack = { $computer ->
     [here] Le bot sera retiré uniquement de cet ordinateur. Il continuera de répondre depuis l’ancien ordinateur si celui-ci l’utilise encore.
@@ -196,7 +196,7 @@ remove_restored_other = { $computer ->
 }
 stop_title = Abandonner la configuration du bot de { $fonso } sur { $service } ?
 stop_in_slack = Le bot quitte Slack et son jeton est supprimé.
-stop_in_other = Le jeton du bot est supprimé. Le bot lui-même reste sur { $service } jusqu’à ce que vous l’y supprimiez.
+stop_in_other = Le jeton du bot est supprimé sur tous vos ordinateurs. Le bot lui-même reste sur { $service } jusqu’à ce que vous l’y supprimiez.
 not_me_title = Ce compte { $service } n’est pas le vôtre ?
 not_me_text = Sur { $service }, aucun de vos Fonsos ne saura que les messages viennent de vous tant que vous n’aurez pas confirmé à nouveau quel compte est le vôtre. Ce qu’un Fonso a déjà commencé se poursuit.
 allow_all_title = Autoriser pour tous vos Fonsos sur { $service } ?

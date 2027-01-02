@@ -15,11 +15,11 @@ connect_first = { $computer ->
        *[other] 请先将该电脑与 { $computer } 连接
     }
     .help = { $computer ->
-        [missing] 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与其中一台连接，然后重新开始恢复。
-       *[other] 丢失的电脑曾与你的其他电脑共享 Fonso。请把要恢复备份的电脑与 { $computer } 连接，然后重新开始恢复。
+        [missing] 丢失的电脑曾与你的其他电脑保持同步。请把要恢复备份的电脑与其中一台连接，然后重新开始恢复。
+       *[other] 丢失的电脑曾与你的其他电脑保持同步。请把要恢复备份的电脑与 { $computer } 连接，然后重新开始恢复。
     }
-other_group = 无法将此备份恢复到已与其他电脑同组的电脑上。
-    .help = 请换一台未与其他电脑同组的电脑来恢复此备份。
+other_group = 无法将此备份恢复到已与其他电脑同步的电脑上。
+    .help = 请换一台未与其他电脑同步的电脑来恢复此备份。
 fonsos_waiting_for_fleet = 等到可以连上你的主电脑
     .help = 届时，丢失的电脑上的 Fonso 会自动回来。如果主电脑已关机，请将其开机。
 projects_need_folder = { $projects ->
@@ -56,17 +56,105 @@ more_reports_across_workspaces = { $count ->
         [0] 还有其他 Fonso 的汇报对象不会随项目一起移动。
        *[other] 还有 { $count } 个 Fonso 的汇报对象不会随项目一起移动。
     }
+computer_removed = { $computer ->
+        [here] 这台电脑已从你的账户中移除，因此它的 Fonso 暂时不在这里工作。
+        [unnamed] 那台电脑已从你的账户中移除，因此它的 Fonso 暂时不在那里工作。
+       *[other] { $computer } 已从你的账户中移除，因此它的 Fonso 暂时不在那里工作。
+    }
+    .help = { $computer ->
+        [here] 它们可能已经在你的另一台电脑上工作。如果你想让它们重新在这里工作，请在这台电脑上打开“电脑”页面并允许它们工作。
+        [unnamed] 它们可能已经在你的另一台电脑上工作。如果你想让它们重新在那台电脑上工作，请在那里打开“电脑”页面并允许它们工作。
+       *[other] 它们可能已经在你的另一台电脑上工作。如果你想让它们重新在 { $computer } 上工作，请在那里打开“电脑”页面并允许它们工作。
+    }
+rest_changed = { $computer ->
+        [here] 你打开“电脑”页面之后，这台电脑的情况发生了变化。
+        [unnamed] 你打开“电脑”页面之后，那台电脑的情况发生了变化。
+       *[other] 你打开“电脑”页面之后，{ $computer } 的情况发生了变化。
+    }
+    .help = { $computer ->
+        [here] 请重新打开“电脑”页面，查看 Fonso 是否仍不能在这里工作。如果是，你可以允许它们重新在这里工作。
+        [unnamed] 请在那台电脑上重新打开“电脑”页面，查看 Fonso 是否仍不能在那里工作。如果是，你可以允许它们重新在那里工作。
+       *[other] 请在 { $computer } 上重新打开“电脑”页面，查看 Fonso 是否仍不能在那里工作。如果是，你可以允许它们重新在那里工作。
+    }
+not_resting = { $computer ->
+        [here] Fonso 已经可以在这台电脑上工作。
+        [unnamed] Fonso 已经可以在那台电脑上工作。
+       *[other] Fonso 已经可以在 { $computer } 上工作。
+    }
+    .help = { $computer ->
+        [here] 你不需要再次允许它们在这里工作。
+        [unnamed] 你不需要再次允许它们在那里工作。
+       *[other] 你不需要再次允许它们在那里工作。
+    }
+join_residence_unknown = { $computer ->
+        [here] 这台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：{ $fonsos }。
+        [unnamed] 那台电脑无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：{ $fonsos }。
+       *[other] { $computer } 无法与你的其他电脑同步，因为不知道以下 Fonso 在哪台电脑上工作：{ $fonsos }。
+    }
+    .help = { $computer ->
+        [here] 这台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+        [unnamed] 那台电脑以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+       *[other] { $computer } 以前的主电脑可能知道，但现在无法连接到它。如果你还有那台主电脑，请将其开机，然后重试。
+    }
+shared_list_not_reached = { $computer ->
+        [here] 这台电脑上关于 Fonso 和项目的数据是从另一台电脑复制来的。这些数据暂时无法使用，因为曾与它们保持同步的电脑都无法连接。
+        [unnamed] 那台电脑上关于 Fonso 和项目的数据是从另一台电脑复制来的。这些数据暂时无法使用，因为曾与它们保持同步的电脑都无法连接。
+       *[other] { $computer } 上关于 Fonso 和项目的数据是从另一台电脑复制来的。这些数据暂时无法使用，因为曾与它们保持同步的电脑都无法连接。
+    }
+    .help = { $computer ->
+        [here] 请将其中一台开机，并确保它已与这台电脑连接。没有做任何更改。
+        [unnamed] 请将其中一台开机，并确保它已与存有复制数据的那台电脑连接。没有做任何更改。
+       *[other] 请将其中一台开机，并确保它已与 { $computer } 连接。没有做任何更改。
+    }
 ask_create_project = 要在“{ $computer }”上创建项目“{ $name }”吗？
 ask_create_project_in = 要在“{ $computer }”上的工作区“{ $workspace }”中创建项目“{ $name }”吗？
 ask_create_project_and_workspace = 要在“{ $computer }”上新建工作区“{ $workspace }”，并在其中创建项目“{ $name }”吗？
 ask_create_workspace = 要在“{ $computer }”上创建工作区“{ $name }”吗？
 ask_move_project_to_workspace = 要在“{ $computer }”上将项目“{ $name }”移到工作区“{ $workspace }”吗？
+ask_move_project_and_end_links = 要在“{ $computer }”上将项目“{ $name }”移到工作区“{ $workspace }”吗？{ $fonso_2 ->
+        [missing] { $report_workspace ->
+                [missing] { $more ->
+                        [missing] 之后“{ $fonso }”改为向你汇报，不再向“{ $supervisor }”汇报。
+                       *[other] 之后“{ $fonso }”改为向你汇报，不再向“{ $supervisor }”汇报。另有 { $more } 个 Fonso 也改为向你汇报。
+                    }
+               *[other] { $more ->
+                        [missing] 之后“{ $fonso }”改为向你汇报，不再向“{ $supervisor }”（“{ $report_workspace }”）汇报。
+                       *[other] 之后“{ $fonso }”改为向你汇报，不再向“{ $supervisor }”（“{ $report_workspace }”）汇报。另有 { $more } 个 Fonso 也改为向你汇报。
+                    }
+            }
+       *[other] { $supervisor_2 ->
+                [missing] 之后“{ $fonso }”不再向“{ $supervisor }”汇报，“{ $fonso_2 }”不再向另一个 Fonso 汇报，都改向你汇报。
+               *[other] { $report_workspace ->
+                        [missing] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] 之后“{ $fonso }”不再向“{ $supervisor }”汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”汇报，都改为向你汇报。
+                                       *[other] 之后“{ $fonso }”不再向“{ $supervisor }”汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”汇报，都改为向你汇报。另有 { $more } 个 Fonso 也改为向你汇报。
+                                    }
+                               *[other] { $more ->
+                                        [missing] 之后“{ $fonso }”不再向“{ $supervisor }”汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”（“{ $report_workspace_2 }”）汇报，都改为向你汇报。
+                                       *[other] 之后“{ $fonso }”不再向“{ $supervisor }”汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”（“{ $report_workspace_2 }”）汇报，都改为向你汇报。另有 { $more } 个 Fonso 也改为向你汇报。
+                                    }
+                            }
+                       *[other] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] 之后“{ $fonso }”不再向“{ $supervisor }”（“{ $report_workspace }”）汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”汇报，都改为向你汇报。
+                                       *[other] 之后“{ $fonso }”不再向“{ $supervisor }”（“{ $report_workspace }”）汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”汇报，都改为向你汇报。另有 { $more } 个 Fonso 也改为向你汇报。
+                                    }
+                               *[other] { $more ->
+                                        [missing] 之后“{ $fonso }”不再向“{ $supervisor }”（“{ $report_workspace }”）汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”（“{ $report_workspace_2 }”）汇报，都改为向你汇报。
+                                       *[other] 之后“{ $fonso }”不再向“{ $supervisor }”（“{ $report_workspace }”）汇报，“{ $fonso_2 }”不再向“{ $supervisor_2 }”（“{ $report_workspace_2 }”）汇报，都改为向你汇报。另有 { $more } 个 Fonso 也改为向你汇报。
+                                    }
+                            }
+                    }
+            }
+    }
 ask_mail_assign = 要允许“{ $fonso }”在“{ $computer }”上读取发送到“{ $address }”的邮件吗？
 ask_mail_assign_and_limit = 要允许“{ $fonso }”在“{ $computer }”上读取发送到“{ $address }”的邮件，并收回它在所有电脑上读取其他邮件的权限吗？
 ask_mail_move = 要在“{ $computer }”上将发往“{ $address }”的邮件重新分配给“{ $fonso }”吗？
 ask_mail_move_and_limit = 要在“{ $computer }”上将发往“{ $address }”的邮件重新分配给“{ $fonso }”，并收回它在所有电脑上读取其他邮件的权限吗？
 ask_mail_widen = 要允许“{ $fonso }”在“{ $computer }”上读取发往“{ $address }”但它目前无法读取的邮件吗？
 ask_mail_lift_limit = 要让“{ $fonso }”在允许这样做的每台电脑上再次通过 Gmail 和 Apple Mail 访问所有邮件吗？
+ask_mail_end_all_and_lift = 要重新允许“{ $fonso }”读取它有权访问的所有邮件吗？之后它不再负责“{ $addresses }”。
 
 always_approve_for_workspace = 始终允许向此工作区添加项目
 approve_once = 允许一次

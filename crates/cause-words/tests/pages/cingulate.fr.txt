@@ -256,6 +256,12 @@ by_plugin_off (value)
 by_plugin_on (value)
     all: Activation de l’extension
 
+by_plugin_only_read (value)
+    all: Choix de « Lecture seule »
+
+by_plugin_read_and_write (value)
+    all: Choix de « Lecture et écriture »
+
 by_rule_added (value)
     all: Ajout de la règle
 

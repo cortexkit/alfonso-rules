@@ -45,7 +45,7 @@ pub use known::{
     PlaceStatus, Question, Read, Room, RunRow,
 };
 pub use member::{AccountMembers, MemberComputer};
-pub use memory::{Memory, SavedHolder, SavedMemory, SavedQuestionsRead, SavedRoom};
+pub use memory::{Memory, SavedHolder, SavedMemory, SavedQuestionsRead, SavedRest, SavedRoom};
 #[doc(hidden)]
 pub use merge::merge_counting_work;
 pub use merge::{Bell, FonsoRow, Merged, SilentComputer, merge};

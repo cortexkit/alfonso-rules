@@ -4,6 +4,17 @@ agent_moved = Der Fonso wurde auf einen anderen Computer verschoben.
     .help = Verwalte diese Automatisierung dort.
 agent_moving = Der Fonso wird gerade auf einen anderen Computer verschoben.
     .help = Bis er dort ist, beginnen keine neuen Durchläufe. Danach brauchen manche Automatisierungen vielleicht eine Genehmigung.
+agent_rests = { $computer ->
+        [here] Dieser Computer wurde aus deinem Konto entfernt. Deshalb arbeitet dieser Fonso hier vorerst nicht.
+        [unnamed] Der Computer wurde aus deinem Konto entfernt. Deshalb arbeitet dieser Fonso dort vorerst nicht.
+       *[other] { $computer } wurde aus deinem Konto entfernt. Deshalb arbeitet dieser Fonso dort vorerst nicht.
+    }
+    .help = Seine Automationen laufen von selbst weiter, sobald du ihn dort wieder arbeiten lässt.
+agent_rests_other = { $computer ->
+        [here] Dieser Fonso arbeitet auf diesem Computer vorerst nicht.
+        [unnamed] Dieser Fonso arbeitet auf dem Computer vorerst nicht.
+       *[other] Dieser Fonso arbeitet auf { $computer } vorerst nicht.
+    }
 agent_retired = Diese Automatisierung braucht einen Fonso, der im Ruhestand ist.
     .help = Bitte einen Fonso, sie so einzurichten, dass sie ohne den Fonso im Ruhestand auskommt.
 approval_declined = Du hast die Anfrage abgelehnt, diese Automatisierung ausführen zu lassen.

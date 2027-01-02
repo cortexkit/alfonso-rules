@@ -1,0 +1,244 @@
+The row before anything was read
+  Arbeitsbereich: – []
+
+The row
+  Arbeitsbereich: Home [Ändern]
+
+The row of a project without a workspace
+  Arbeitsbereich: Ohne Arbeitsbereich [Ändern]
+
+The list
+  Arbeitsbereich: Home [Ändern]
+  Arbeitsbereich
+  Auf studio. Wähle, wohin Harbour walk gehört.
+    ( ) Arbeitsbereich ohne Namen | 0 Projekte
+    (~) Garden | 1 Projekt
+    (x) Home | 3 Projekte: Bakery, Harbour walk, …
+    ( ) Home | 2 Projekte: Pears, Plums
+
+The list on the app's own computer
+  Arbeitsbereich: Home [Ändern]
+  Arbeitsbereich
+  Auf diesem Computer. Wähle, wohin dieses Projekt gehört.
+    ( ) Arbeitsbereich ohne Namen | 0 Projekte
+    (~) Garden | 1 Projekt
+    (x) Home | 3 Projekte: Bakery, Letters, …
+    ( ) Home | 2 Projekte: Pears, Plums
+
+The list on a computer without a name
+  Arbeitsbereich: Home [Ändern]
+  Arbeitsbereich
+  Auf dem Computer. Wähle, wohin Harbour walk gehört.
+    ( ) Arbeitsbereich ohne Namen | 0 Projekte
+    (~) Garden | 1 Projekt
+    (x) Home | 3 Projekte: Bakery, Harbour walk, …
+    ( ) Home | 2 Projekte: Pears, Plums
+
+No Fonso
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+  [Verschieben (check)]  [Abbrechen]
+
+One Fonso
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper kommt mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+  [Verschieben (check)]  [Abbrechen]
+
+Two Fonsos, one link
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+Three Fonsos, two links
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper, Wren und Maple kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+    Wren berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Wren an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+Four Fonsos, three links
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper, Wren, Maple und noch 1 kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+    Wren berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Wren an dich.
+    1 weiterer Fonso berichtet an jemanden, der nicht mitkommt. Auch dieses Verhältnis endet. Danach berichtet dieser Fonso an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+Five Fonsos, five links
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper, Wren, Maple und noch 2 kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+    Wren berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Wren an dich.
+    3 weitere Fonsos berichten an jemanden, der nicht mitkommt. Auch diese Verhältnisse enden. Danach berichten diese Fonsos an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+From no workspace
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Von da an gelten die gemeinsamen Regeln und Gedächtniseinträge von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+A link to nowhere
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+No name can be seen
+  Dieses Projekt in diesen Arbeitsbereich verschieben?
+    2 Fonsos kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge des bisherigen Arbeitsbereichs bleiben dort. Von da an gelten die des neuen.
+    1 Fonso berichtet an jemanden, der nicht mitkommt. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet dieser Fonso an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+The old workspace has no name
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge des bisherigen Arbeitsbereichs bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+The new workspace has no name
+  Harbour walk in diesen Arbeitsbereich verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die des neuen Arbeitsbereichs.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+One Fonso without a name, from no workspace
+  Harbour walk in diesen Arbeitsbereich verschieben?
+    1 Fonso kommt mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Von da an gelten die gemeinsamen Regeln und Gedächtniseinträge des neuen Arbeitsbereichs.
+    1 Fonso berichtet an jemanden, der nicht mitkommt. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet dieser Fonso an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+Names in Chinese
+  Harbour walk in den Arbeitsbereich 花园 verschieben?
+    小明 und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von 花园.
+    小明 berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet 小明 an dich.
+  [Verschieben (check)]  [Abbrechen]
+
+Two names are taken
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Im Arbeitsbereich „Garden“ gibt es schon einen Fonso namens Juniper, und zwar im Projekt „Beds“.
+    Im Arbeitsbereich „Garden“ gibt es schon einen Fonso namens Wren, und zwar im Projekt „Beds“.
+    Ein Fonso in dem Projekt, das du verschieben willst, heißt genauso. Gib einem der beiden einen anderen Namen und verschiebe das Projekt dann noch einmal.
+  [Schließen]
+
+An older rule about links
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper berichtet an Cedar, und Cedar bleibt im Arbeitsbereich „Home“.
+    Beide müssen im selben Arbeitsbereich sein. Ändere, an wen Juniper berichtet, und verschiebe das Projekt dann noch einmal.
+  [Schließen]
+
+An unknown cause with the computer's sentence
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Harbour walk is being restored.
+  [Schließen]
+
+An unknown cause
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    „Fonsos und Projekte“ braucht einen Moment. Du musst nichts tun.
+  [Schließen]
+
+Something that is no cause
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Das Projekt konnte nicht verschoben werden.
+  [Schließen]
+
+A preview that can't be read
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Gerade lässt sich nicht anzeigen, was sich durch das Verschieben ändern würde.
+  [Erneut versuchen]  [Schließen]
+
+On its way
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+    (working)
+  [Verschieben (check) (off)]  [Schließen]
+
+Moved
+  Arbeitsbereich: Garden [Ändern]
+
+Something has changed
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Inzwischen hat sich etwas geändert. Sieh es dir noch einmal an.
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+  [Verschieben (check)]  [Abbrechen]
+
+Declined
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+    (working)
+  [Verschieben (check) (off)]  [Abbrechen]
+
+Refused: hub_unavailable
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Deine Computer können sich darüber gerade nicht einigen. Es wurde nichts verschoben. Versuch es gleich noch einmal.
+  [Erneut versuchen]  [Schließen]
+
+Refused: not_found
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Dieses Projekt gibt es nicht mehr.
+  [Schließen]
+
+Refused: unknown_workspace
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Diesen Arbeitsbereich gibt es nicht mehr. Wähle einen anderen aus.
+  [Schließen]
+
+Refused: write_not_permitted
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Dieses Gerät darf auf studio keine Projekte verschieben.
+  [Schließen]
+
+Refused: odd
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    The computer's own sentence.
+  [Schließen]
+
+Refused: odd
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Das Projekt konnte nicht verschoben werden.
+  [Schließen]
+
+Refused here: write_not_permitted
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Dieses Gerät darf auf diesem Computer keine Projekte verschieben.
+  [Schließen]
+
+Refused on a computer without a name: write_not_permitted
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Dieses Gerät darf auf dem Computer keine Projekte verschieben.
+  [Schließen]
+
+The answer got lost
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Juniper und Wren kommen mit. Das Projekt behält seine Ordner und seine eigenen Gedächtniseinträge.
+    Die gemeinsamen Regeln und Gedächtniseinträge von Home bleiben dort. Von da an gelten die von Garden.
+    Juniper berichtet an Cedar aus dem Arbeitsbereich Home. Mit dem Verschieben endet dieses Verhältnis. Danach berichtet Juniper an dich.
+    (working)
+  [Verschieben (check) (off)]  [Schließen]
+
+Nobody knows
+  Harbour walk in den Arbeitsbereich Garden verschieben?
+    Es ist noch nicht bekannt, ob das Projekt verschoben wurde.
+  [Erneut versuchen (check)]  [Schließen]
+
+Somebody has moved it since
+  Arbeitsbereich: Orchard [Ändern]

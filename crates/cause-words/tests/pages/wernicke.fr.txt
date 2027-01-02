@@ -1,0 +1,117 @@
+switch_on_bots
+    all: 2 bots de votre sauvegarde sont désactivés.
+        help: Pour activer un bot, ouvrez « Liens de bots » dans les détails de son Fonso. Assurez-vous d’abord que l’ancien ordinateur n’utilise plus ce bot.
+    count 0: Les bots de votre sauvegarde sont désactivés.
+        help: Pour activer un bot, ouvrez « Liens de bots » dans les détails de son Fonso. Assurez-vous d’abord que l’ancien ordinateur n’utilise plus ce bot.
+    count 1: 1 bot de votre sauvegarde est désactivé.
+        help: Pour activer un bot, ouvrez « Liens de bots » dans les détails de son Fonso. Assurez-vous d’abord que l’ancien ordinateur n’utilise plus ce bot.
+    count 5: 5 bots de votre sauvegarde sont désactivés.
+        help: Pour activer un bot, ouvrez « Liens de bots » dans les détails de son Fonso. Assurez-vous d’abord que l’ancien ordinateur n’utilise plus ce bot.
+    count 1000000: 1000000 de bots de votre sauvegarde sont désactivés.
+        help: Pour activer un bot, ouvrez « Liens de bots » dans les détails de son Fonso. Assurez-vous d’abord que l’ancien ordinateur n’utilise plus ce bot.
+
+Phrases
+
+allow_to_ask (system_reason)
+    telegram, with a handle, a Fonso by name: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Telegram avec Clio
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Telegram avec Clio ?
+    telegram, with a handle, a Fonso by id: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Telegram avec le Fonso qui a l’ID « agent-juniper »
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Telegram avec le Fonso qui a l’ID « agent-juniper » ?
+    telegram, without a handle, a Fonso by name: laisser « Sam Ortiz » échanger désormais des messages sur Telegram avec Clio
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Telegram avec Clio ?
+    telegram, without a handle, a Fonso by id: laisser « Sam Ortiz » échanger désormais des messages sur Telegram avec le Fonso qui a l’ID « agent-juniper »
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Telegram avec le Fonso qui a l’ID « agent-juniper » ?
+    discord, with a handle, a Fonso by name: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Discord avec Clio
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Discord avec Clio ?
+    discord, with a handle, a Fonso by id: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Discord avec le Fonso qui a l’ID « agent-juniper »
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Discord avec le Fonso qui a l’ID « agent-juniper » ?
+    discord, without a handle, a Fonso by name: laisser « Sam Ortiz » échanger désormais des messages sur Discord avec Clio
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Discord avec Clio ?
+    discord, without a handle, a Fonso by id: laisser « Sam Ortiz » échanger désormais des messages sur Discord avec le Fonso qui a l’ID « agent-juniper »
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Discord avec le Fonso qui a l’ID « agent-juniper » ?
+    slack, with a handle, a Fonso by name: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Slack avec Clio
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Slack avec Clio ?
+    slack, with a handle, a Fonso by id: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Slack avec le Fonso qui a l’ID « agent-juniper »
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Slack avec le Fonso qui a l’ID « agent-juniper » ?
+    slack, without a handle, a Fonso by name: laisser « Sam Ortiz » échanger désormais des messages sur Slack avec Clio
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Slack avec Clio ?
+    slack, without a handle, a Fonso by id: laisser « Sam Ortiz » échanger désormais des messages sur Slack avec le Fonso qui a l’ID « agent-juniper »
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Slack avec le Fonso qui a l’ID « agent-juniper » ?
+
+allow_to_ask_all (system_reason)
+    telegram, with a handle: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Telegram avec chacun de vos Fonsos
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Telegram avec chacun de vos Fonsos ?
+    telegram, without a handle: laisser « Sam Ortiz » échanger désormais des messages sur Telegram avec chacun de vos Fonsos
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Telegram avec chacun de vos Fonsos ?
+    discord, with a handle: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Discord avec chacun de vos Fonsos
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Discord avec chacun de vos Fonsos ?
+    discord, without a handle: laisser « Sam Ortiz » échanger désormais des messages sur Discord avec chacun de vos Fonsos
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Discord avec chacun de vos Fonsos ?
+    slack, with a handle: laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Slack avec chacun de vos Fonsos
+        alone: Laisser « @sam_o (Sam Ortiz) » échanger désormais des messages sur Slack avec chacun de vos Fonsos ?
+    slack, without a handle: laisser « Sam Ortiz » échanger désormais des messages sur Slack avec chacun de vos Fonsos
+        alone: Laisser « Sam Ortiz » échanger désormais des messages sur Slack avec chacun de vos Fonsos ?
+
+connect_bot (system_reason)
+    telegram, a new bot, a Fonso by name: connecter un nouveau bot Telegram à Clio
+        alone: Connecter un nouveau bot Telegram à Clio ?
+    telegram, a new bot, a Fonso by id: connecter un nouveau bot Telegram au Fonso dont l’ID est « agent-juniper »
+        alone: Connecter un nouveau bot Telegram au Fonso dont l’ID est « agent-juniper » ?
+    telegram, a bot with a name, a Fonso by name: connecter le bot Telegram « Juniper Bot » à Clio
+        alone: Connecter le bot Telegram « Juniper Bot » à Clio ?
+    telegram, a bot with a name, a Fonso by id: connecter le bot Telegram « Juniper Bot » au Fonso dont l’ID est « agent-juniper »
+        alone: Connecter le bot Telegram « Juniper Bot » au Fonso dont l’ID est « agent-juniper » ?
+    discord, a new bot, a Fonso by name: connecter un nouveau bot Discord à Clio
+        alone: Connecter un nouveau bot Discord à Clio ?
+    discord, a new bot, a Fonso by id: connecter un nouveau bot Discord au Fonso dont l’ID est « agent-juniper »
+        alone: Connecter un nouveau bot Discord au Fonso dont l’ID est « agent-juniper » ?
+    discord, a bot with a name, a Fonso by name: connecter le bot Discord « Juniper Bot » à Clio
+        alone: Connecter le bot Discord « Juniper Bot » à Clio ?
+    discord, a bot with a name, a Fonso by id: connecter le bot Discord « Juniper Bot » au Fonso dont l’ID est « agent-juniper »
+        alone: Connecter le bot Discord « Juniper Bot » au Fonso dont l’ID est « agent-juniper » ?
+    slack, a new bot, a Fonso by name: connecter un nouveau bot Slack à Clio
+        alone: Connecter un nouveau bot Slack à Clio ?
+    slack, a new bot, a Fonso by id: connecter un nouveau bot Slack au Fonso dont l’ID est « agent-juniper »
+        alone: Connecter un nouveau bot Slack au Fonso dont l’ID est « agent-juniper » ?
+    slack, a bot with a name, a Fonso by name: connecter le bot Slack « Juniper Bot » à Clio
+        alone: Connecter le bot Slack « Juniper Bot » à Clio ?
+    slack, a bot with a name, a Fonso by id: connecter le bot Slack « Juniper Bot » au Fonso dont l’ID est « agent-juniper »
+        alone: Connecter le bot Slack « Juniper Bot » au Fonso dont l’ID est « agent-juniper » ?
+
+connect_slack_workspace (system_reason)
+    all: connecter votre espace de travail Slack à « Robots de discussion »
+        alone: Connecter votre espace de travail Slack à « Robots de discussion » ?
+
+make_chat_code (system_reason)
+    telegram, a Fonso by name: lier votre propre compte Telegram au bot « Juniper Bot » pour Clio
+        alone: Lier votre propre compte Telegram au bot « Juniper Bot » pour Clio ?
+    telegram, a Fonso by id: lier votre propre compte Telegram au bot « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper »
+        alone: Lier votre propre compte Telegram au bot « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper » ?
+    discord, a Fonso by name: lier votre propre compte Discord au bot « Juniper Bot » pour Clio
+        alone: Lier votre propre compte Discord au bot « Juniper Bot » pour Clio ?
+    discord, a Fonso by id: lier votre propre compte Discord au bot « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper »
+        alone: Lier votre propre compte Discord au bot « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper » ?
+    slack, a Fonso by name: lier votre propre compte Slack au bot « Juniper Bot » pour Clio
+        alone: Lier votre propre compte Slack au bot « Juniper Bot » pour Clio ?
+    slack, a Fonso by id: lier votre propre compte Slack au bot « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper »
+        alone: Lier votre propre compte Slack au bot « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper » ?
+
+set_up_slack_bot (system_reason)
+    a Fonso by name: configurer le bot Slack pour Clio
+        alone: Configurer le bot Slack pour Clio ?
+    a Fonso by id: configurer le bot Slack pour le Fonso dont l’ID est « agent-juniper »
+        alone: Configurer le bot Slack pour le Fonso dont l’ID est « agent-juniper » ?
+
+switch_on_bot (system_reason)
+    telegram, a Fonso by name: activer le bot Telegram « Juniper Bot » pour Clio
+        alone: Activer le bot Telegram « Juniper Bot » pour Clio ?
+    telegram, a Fonso by id: activer le bot Telegram « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper »
+        alone: Activer le bot Telegram « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper » ?
+    discord, a Fonso by name: activer le bot Discord « Juniper Bot » pour Clio
+        alone: Activer le bot Discord « Juniper Bot » pour Clio ?
+    discord, a Fonso by id: activer le bot Discord « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper »
+        alone: Activer le bot Discord « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper » ?
+    slack, a Fonso by name: activer le bot Slack « Juniper Bot » pour Clio
+        alone: Activer le bot Slack « Juniper Bot » pour Clio ?
+    slack, a Fonso by id: activer le bot Slack « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper »
+        alone: Activer le bot Slack « Juniper Bot » pour le Fonso dont l’ID est « agent-juniper » ?

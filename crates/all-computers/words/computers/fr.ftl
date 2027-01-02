@@ -171,6 +171,7 @@ updated_need_attention = { $count ->
 }
 nothing_changed = La mise à jour a échoué. Rien n’a changé sur cet ordinateur.
 not_finished = Mise à jour inachevée. Vérifiez sur l’ordinateur concerné.
+not_finished_yet = Pas encore terminé. Relancez la mise à jour.
 off_now = Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
 busy = Une autre mise à jour est en cours sur cet ordinateur.
 asks_first = Vous devez aussi autoriser cet appareil sur cet ordinateur.
@@ -249,3 +250,38 @@ refused_not_valid = { $computer ->
     [unnamed] Votre confirmation n’a pas pu être acceptée sur l’ordinateur. La mise à jour n’a donc pas eu lieu.
    *[other] Votre confirmation n’a pas pu être acceptée sur { $computer }. La mise à jour n’a donc pas eu lieu.
 }
+rests_on = { $computer ->
+        [unnamed] Ne travaille pas pour l’instant
+       *[other] Ne travaille pas pour l’instant sur { $computer }
+    }
+rests_removed = { $computer ->
+        [unnamed] Ce Fonso ne travaille pas pour l’instant sur l’ordinateur qui a été retiré de votre compte.
+       *[other] Ce Fonso ne travaille pas pour l’instant sur { $computer }, car cet ordinateur a été retiré de votre compte.
+    }
+rests_open_there = Pour qu’il travaille de nouveau, ouvrez « Ordinateurs » dans Alfonso sur cet ordinateur.
+rests_for_now = { $computer ->
+        [unnamed] Ce Fonso ne travaille pas pour l’instant.
+       *[other] Ce Fonso ne travaille pas pour l’instant sur { $computer }.
+    }
+removed_here = Cet ordinateur a été retiré de votre compte
+rest_here_one = { $fonso ->
+        [unnamed] Le Fonso de cet ordinateur travaille peut-être déjà sur un autre et ne travaille donc pas ici pour l’instant. Ses automatisations ne s’exécutent pas non plus ici. Les messages qui lui sont destinés restent en attente. Ajoutez de nouveau cet ordinateur, et tout reprendra de soi-même.
+       *[other] { $fonso } travaille peut-être déjà sur un autre ordinateur et ne travaille donc pas ici pour l’instant. Ses automatisations ne s’exécutent pas non plus ici. Les messages qui lui sont destinés restent en attente. Ajoutez de nouveau cet ordinateur, et tout reprendra de soi-même.
+    }
+rest_here_several = Les { $count } Fonsos de cet ordinateur travaillent peut-être déjà sur un autre et ne travaillent donc pas ici pour l’instant. Leurs automatisations ne s’exécutent pas non plus ici. Les messages qui leur sont destinés restent en attente. Ajoutez de nouveau cet ordinateur, et tout reprendra de soi-même.
+add_again = Ajouter cet ordinateur…
+let_one_work = Laisser travailler ici
+let_several_work = Laisser travailler ici
+only_if_one = N’autorisez ce Fonso à travailler ici que s’il n’est sur aucun autre ordinateur. S’il travaille déjà sur un autre ordinateur, le même Fonso travaillerait sur les deux à la fois.
+only_if_several = N’autorisez les Fonsos à travailler ici que si aucun n’est sur un autre ordinateur. Tout Fonso qui travaille déjà sur un autre ordinateur travaillerait sur les deux à la fois.
+rests_here = Ne travaille pas ici pour l’instant
+rests_here_because = Ne travaille pas ici pour l’instant, car cet ordinateur a été retiré de votre compte.
+rests_here_in_chat = { $fonso ->
+        [unnamed] Ce Fonso ne travaille pas ici pour l’instant, car cet ordinateur a été retiré de votre compte. Vos messages attendent.
+       *[other] { $fonso } ne travaille pas ici pour l’instant, car cet ordinateur a été retiré de votre compte. Vos messages attendent.
+    }
+open_computers = Ouvrir « Ordinateurs »
+waits_while_resting = { $fonso ->
+        [unnamed] En attente. Ce Fonso ne travaille pas ici pour l’instant.
+       *[other] En attente. { $fonso } ne travaille pas ici pour l’instant.
+    }

@@ -319,6 +319,12 @@ Package · Where it can be removed
   Remove it in Alfonso on a computer.
   Remove it in Alfonso on a computer.
 
+Package · By a link from the website
+  Reading the catalog…
+  There’s no “@example/flow-board” in the catalog.
+  The catalog can’t be reached right now.
+  Try again
+
 Package · Why there's no button
   Checking…
   This package isn’t in the catalog anymore.

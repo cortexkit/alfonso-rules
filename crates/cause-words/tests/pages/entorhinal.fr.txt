@@ -10,11 +10,19 @@ agents_and_projects_too_old
     all: Mettez d’abord à jour « Fonsos et projets »
         help: Ensuite, resélectionnez le nouveau dossier du projet.
 
+computer_removed
+    all: Cet ordinateur a été retiré de votre compte. Ses Fonsos n’y travaillent donc pas pour l’instant.
+        help: Ils travaillent peut-être déjà sur un autre de vos ordinateurs. Si vous voulez les laisser travailler de nouveau ici, ouvrez « Ordinateurs » sur cet ordinateur pour les y autoriser.
+    on studio: studio a été retiré de votre compte. Ses Fonsos n’y travaillent donc pas pour l’instant.
+        help: Ils travaillent peut-être déjà sur un autre de vos ordinateurs. Si vous voulez les laisser travailler de nouveau sur studio, ouvrez-y « Ordinateurs » pour les y autoriser.
+    on one without a name: L’ordinateur a été retiré de votre compte. Ses Fonsos n’y travaillent donc pas pour l’instant.
+        help: Ils travaillent peut-être déjà sur un autre de vos ordinateurs. Si vous voulez les laisser travailler de nouveau sur l’ordinateur retiré, ouvrez-y « Ordinateurs » pour les y autoriser.
+
 connect_first
     all: Connectez d’abord l’ordinateur à model.json
-        help: L’ordinateur perdu partageait ses Fonsos avec d’autres de vos ordinateurs. Connectez l’ordinateur sur lequel vous voulez restaurer la sauvegarde à model.json, puis relancez la restauration.
+        help: L’ordinateur perdu était synchronisé avec d’autres de vos ordinateurs. Connectez l’ordinateur sur lequel vous voulez restaurer la sauvegarde à model.json, puis relancez la restauration.
     without computer: Connectez d’abord l’ordinateur à un autre des vôtres
-        help: L’ordinateur perdu partageait ses Fonsos avec d’autres de vos ordinateurs. Connectez l’ordinateur sur lequel vous voulez restaurer la sauvegarde à l’un d’eux, puis relancez la restauration.
+        help: L’ordinateur perdu était synchronisé avec d’autres de vos ordinateurs. Connectez l’ordinateur sur lequel vous voulez restaurer la sauvegarde à l’un d’eux, puis relancez la restauration.
 
 fonsos_not_taken_over
     all: Reprendre les Fonsos de la sauvegarde
@@ -23,6 +31,24 @@ fonsos_not_taken_over
 fonsos_waiting_for_fleet
     all: Attendez que votre ordinateur principal soit joignable
         help: Les Fonsos de l’ordinateur perdu reviendront alors automatiquement. Si l’ordinateur principal est éteint, allumez-le.
+
+join_residence_unknown
+    all: Cet ordinateur ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quels ordinateurs travaillent ces Fonsos : a.txt, b.txt et c.txt.
+        help: L’ancien ordinateur principal de cet ordinateur pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
+    on studio: studio ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quels ordinateurs travaillent ces Fonsos : a.txt, b.txt et c.txt.
+        help: L’ancien ordinateur principal de studio pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
+    on one without a name: L’ordinateur ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quels ordinateurs travaillent ces Fonsos : a.txt, b.txt et c.txt.
+        help: L’ancien ordinateur principal de l’ordinateur concerné pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
+    fonsos 1 of 1: Cet ordinateur ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quel ordinateur travaille ce Fonso : a.txt.
+        help: L’ancien ordinateur principal de cet ordinateur pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
+    fonsos 2 of 2: Cet ordinateur ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quels ordinateurs travaillent ces Fonsos : a.txt et b.txt.
+        help: L’ancien ordinateur principal de cet ordinateur pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
+    fonsos 2 of 3: Cet ordinateur ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quels ordinateurs travaillent ces Fonsos : a.txt, b.txt et 1 autre.
+        help: L’ancien ordinateur principal de cet ordinateur pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
+    fonsos 2 of 7: Cet ordinateur ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quels ordinateurs travaillent ces Fonsos : a.txt, b.txt et 5 autres.
+        help: L’ancien ordinateur principal de cet ordinateur pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
+    fonsos 2 of 1000002: Cet ordinateur ne peut pas être synchronisé avec vos autres ordinateurs, car on ne sait pas sur quels ordinateurs travaillent ces Fonsos : a.txt, b.txt et 1000000 d’autres.
+        help: L’ancien ordinateur principal de cet ordinateur pourrait l’indiquer, mais il n’est pas joignable. Si vous l’avez encore, allumez-le, puis réessayez.
 
 more_reports_across_workspaces
     all: 2 autres Fonsos dépendent de quelqu’un qui reste dans son espace de travail.
@@ -41,9 +67,17 @@ name_taken_in_workspace
     without project: L’espace de travail « model.json » a déjà un Fonso nommé model.json.
         help: Un Fonso du projet que vous voulez déplacer porte le même nom. Donnez un autre nom à l’un des deux, puis déplacez à nouveau le projet.
 
+not_resting
+    all: Les Fonsos peuvent déjà travailler sur cet ordinateur.
+        help: Vous n’avez pas besoin de les autoriser à nouveau à travailler ici.
+    on studio: Les Fonsos peuvent déjà travailler sur studio.
+        help: Vous n’avez pas besoin de les autoriser à nouveau à y travailler.
+    on one without a name: Les Fonsos peuvent déjà travailler sur l’ordinateur.
+        help: Vous n’avez pas besoin de les autoriser à nouveau à y travailler.
+
 other_group
-    all: Cette sauvegarde ne peut pas être restaurée sur un ordinateur qui fait déjà partie d’un groupe avec d’autres ordinateurs.
-        help: Restaurez-la sur un ordinateur qui ne fait pas partie d’un tel groupe.
+    all: Cette sauvegarde ne peut pas être restaurée sur un ordinateur déjà synchronisé avec d’autres.
+        help: Restaurez-la sur un ordinateur qui n’est synchronisé avec aucun autre.
 
 projects_need_folder
     all: Choisissez des dossiers pour les projets a.txt, b.txt et c.txt
@@ -72,6 +106,22 @@ reports_across_workspaces
         help: Les deux doivent être dans le même espace de travail. Faites dépendre model.json d’un autre Fonso, puis déplacez à nouveau le projet.
     without workspace: model.json dépend de model.json, qui reste dans son espace de travail.
         help: Les deux doivent être dans le même espace de travail. Faites dépendre model.json d’un autre Fonso, puis déplacez à nouveau le projet.
+
+rest_changed
+    all: La situation de cet ordinateur a changé depuis que vous avez ouvert « Ordinateurs ».
+        help: Rouvrez « Ordinateurs » et vérifiez si les Fonsos ne peuvent toujours pas travailler ici. Si c’est le cas, vous pouvez les y autoriser de nouveau.
+    on studio: La situation de studio a changé depuis que vous avez ouvert « Ordinateurs ».
+        help: Rouvrez « Ordinateurs » sur studio et vérifiez si ses Fonsos ne peuvent toujours pas y travailler. Si c’est le cas, vous pouvez les y autoriser de nouveau.
+    on one without a name: La situation de l’ordinateur a changé depuis que vous avez ouvert « Ordinateurs ».
+        help: Rouvrez « Ordinateurs » sur l’ordinateur concerné et vérifiez si ses Fonsos ne peuvent toujours pas y travailler. Si c’est le cas, vous pouvez les y autoriser de nouveau.
+
+shared_list_not_reached
+    all: Les données sur les Fonsos et les projets qui se trouvent sur cet ordinateur ont été copiées depuis un autre ordinateur. Elles ne sont pas encore utilisables, car aucun des ordinateurs avec lesquels elles étaient synchronisées n’est joignable.
+        help: Allumez l’un d’eux et assurez-vous qu’il est connecté à cet ordinateur. Rien n’a été modifié.
+    on studio: Les données sur les Fonsos et les projets qui se trouvent sur studio ont été copiées depuis un autre ordinateur. Elles ne sont pas encore utilisables, car aucun des ordinateurs avec lesquels elles étaient synchronisées n’est joignable.
+        help: Allumez l’un d’eux et assurez-vous qu’il est connecté à studio. Rien n’a été modifié.
+    on one without a name: Les données sur les Fonsos et les projets qui se trouvent sur l’ordinateur ont été copiées depuis un autre ordinateur. Elles ne sont pas encore utilisables, car aucun des ordinateurs avec lesquels elles étaient synchronisées n’est joignable.
+        help: Allumez l’un d’eux et assurez-vous qu’il est connecté à l’ordinateur qui a les données copiées. Rien n’a été modifié.
 
 Phrases
 
@@ -105,6 +155,9 @@ ask_mail_assign (sentence)
 ask_mail_assign_and_limit (sentence)
     all: Autoriser « model.json » à lire les e-mails adressés à « model.json » sur « model.json » et lui retirer l’accès aux autres e-mails sur tous les ordinateurs ?
 
+ask_mail_end_all_and_lift (sentence)
+    all: Laisser « model.json » lire à nouveau tous ses e-mails autorisés ? Ce Fonso ne s’occupera plus de « model.json ».
+
 ask_mail_lift_limit (sentence)
     all: Autoriser « model.json » à utiliser de nouveau tous les e-mails via Gmail et Apple Mail, sur chaque ordinateur qui le permet ?
 
@@ -116,6 +169,16 @@ ask_mail_move_and_limit (sentence)
 
 ask_mail_widen (sentence)
     all: Autoriser « model.json » à lire sur « model.json » des e-mails adressés à « model.json » auxquels il n’a pas accès actuellement ?
+
+ask_move_project_and_end_links (sentence)
+    all: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 2 autres.
+    without report_workspace: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » ; « model.json », non de « model.json » (« model.json ») ; 2 autres.
+    without report_workspace_2: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » ; 2 autres.
+    more 0: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 0 autres.
+    more 1: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; un autre.
+    more 5: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 5 autres.
+    more 1000000: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 1000000 d’autres.
+    without more: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json »).
 
 ask_move_project_to_workspace (sentence)
     all: Sur « model.json », déplacer le projet « model.json » dans l’espace de travail « model.json » ?

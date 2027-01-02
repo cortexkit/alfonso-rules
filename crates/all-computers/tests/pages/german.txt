@@ -249,6 +249,37 @@ The window that updates several computers
   Nach diesem Computer anhalten
   Das Update dieses Computers läuft noch zu Ende. Der andere Computer bleibt, wie er ist.
   Das Update dieses Computers läuft noch zu Ende. Die anderen bleiben, wie sie sind.
+  Arbeitet auf Oak server vorerst nicht
+  Dieser Fonso arbeitet auf Oak server vorerst nicht, weil der Computer aus deinem Konto entfernt wurde.
+  Wenn er wieder arbeiten soll, öffne dort in Alfonso die Seite „Computer“.
+  Dieser Fonso arbeitet auf Oak server vorerst nicht.
+  Arbeitet vorerst nicht
+  Auf dem Computer, der aus deinem Konto entfernt wurde, arbeitet dieser Fonso vorerst nicht.
+  Wenn er wieder arbeiten soll, öffne dort in Alfonso die Seite „Computer“.
+  Dieser Fonso arbeitet vorerst nicht.
+  Dieser Computer wurde aus deinem Konto entfernt
+  Juniper arbeitet vielleicht schon auf einem anderen Computer und deshalb hier vorerst nicht. Auch die Automationen laufen hier nicht, und Nachrichten an diesen Fonso warten. Füge diesen Computer wieder hinzu, dann geht alles von selbst weiter.
+  Diesen Computer hinzufügen…
+  Hier arbeiten lassen
+  Lass den Fonso hier nur arbeiten, wenn es ihn auf keinem anderen Computer gibt. Arbeitet er schon auf einem anderen Computer, würde derselbe Fonso auf beiden gleichzeitig arbeiten.
+  Dieser Computer wurde aus deinem Konto entfernt
+  Der Fonso dieses Computers arbeitet vielleicht schon auf einem anderen Computer und deshalb hier vorerst nicht. Auch seine Automationen laufen hier nicht, und Nachrichten an ihn warten. Füge diesen Computer wieder hinzu, dann geht alles von selbst weiter.
+  Diesen Computer hinzufügen…
+  Hier arbeiten lassen
+  Lass den Fonso hier nur arbeiten, wenn es ihn auf keinem anderen Computer gibt. Arbeitet er schon auf einem anderen Computer, würde derselbe Fonso auf beiden gleichzeitig arbeiten.
+  Dieser Computer wurde aus deinem Konto entfernt
+  Die 3 Fonsos dieses Computers arbeiten vielleicht schon auf einem anderen Computer und deshalb hier vorerst nicht. Auch ihre Automationen laufen hier nicht, und Nachrichten an sie warten. Füge diesen Computer wieder hinzu, dann geht alles von selbst weiter.
+  Diesen Computer hinzufügen…
+  Hier arbeiten lassen
+  Lass die Fonsos hier nur arbeiten, wenn keiner von ihnen auf einem anderen Computer ist. Wer schon auf einem anderen Computer arbeitet, würde auf beiden gleichzeitig arbeiten.
+  Arbeitet hier vorerst nicht
+  Arbeitet hier vorerst nicht, weil dieser Computer aus deinem Konto entfernt wurde.
+  Juniper arbeitet hier vorerst nicht, weil dieser Computer aus deinem Konto entfernt wurde. Deine Nachrichten warten.
+  „Computer“ öffnen
+  Wartet. Juniper arbeitet hier vorerst nicht.
+  Dieser Fonso arbeitet hier vorerst nicht, weil dieser Computer aus deinem Konto entfernt wurde. Deine Nachrichten warten.
+  „Computer“ öffnen
+  Wartet. Dieser Fonso arbeitet hier vorerst nicht.
 
 How far they are
   Oak server: Wartet auf Oak server
@@ -265,6 +296,7 @@ How far they are
   Oak server: Aktualisiert, aber Model Runner braucht dort Aufmerksamkeit.
   Oak server: Update fehlgeschlagen. Dort hat sich nichts geändert.
   Oak server: Update nicht abgeschlossen. Sieh auf dem Computer nach.
+  Oak server: Noch nicht fertig. Starte das Update noch einmal.
   Oak server: Erlaube dieses Gerät zuerst auf Oak server. Dort wird die Anfrage gerade angezeigt.
   Oak server: Offline. Aktualisiere den Computer, wenn er wieder online ist.
   Oak server: Dort läuft gerade ein anderes Update.

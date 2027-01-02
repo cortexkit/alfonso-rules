@@ -15,11 +15,11 @@ connect_first = { $computer ->
        *[other] Bilgisayarı önce { $computer } bilgisayarına bağlayın
     }
     .help = { $computer ->
-        [missing] Kaybolan bilgisayar Fonsolarını diğer bilgisayarlarınızla paylaşıyordu. Yedeğin geri yükleneceği bilgisayarı bunlardan birine bağlayın, sonra geri yüklemeyi yeniden başlatın.
-       *[other] Kaybolan bilgisayar Fonsolarını diğer bilgisayarlarınızla paylaşıyordu. Yedeğin geri yükleneceği bilgisayarı { $computer } bilgisayarına bağlayın, sonra geri yüklemeyi yeniden başlatın.
+        [missing] Kaybolan bilgisayar başka bilgisayarlarınızla eşitleniyordu. Yedeğin geri yükleneceği bilgisayarı bunlardan birine bağlayın, sonra geri yüklemeyi yeniden başlatın.
+       *[other] Kaybolan bilgisayar başka bilgisayarlarınızla eşitleniyordu. Yedeğin geri yükleneceği bilgisayarı { $computer } bilgisayarına bağlayın, sonra geri yüklemeyi yeniden başlatın.
     }
-other_group = Bu yedek, zaten başka bilgisayarlarla aynı grupta olan bir bilgisayara geri yüklenemez.
-    .help = Yedeği başka hiçbir bilgisayarla aynı grupta olmayan bir bilgisayara geri yükleyin.
+other_group = Bu yedek, zaten başka bilgisayarlarla eşitlenen bir bilgisayara geri yüklenemez.
+    .help = Yedeği başka hiçbir bilgisayarla eşitlenmeyen bir bilgisayara geri yükleyin.
 fonsos_waiting_for_fleet = Ana bilgisayarınız erişilebilir olana kadar bekleyin
     .help = O zaman kaybolan bilgisayarın Fonsoları kendiliğinden geri gelir. Ana bilgisayar kapalıysa açın.
 projects_need_folder = { $projects ->
@@ -57,17 +57,120 @@ more_reports_across_workspaces = { $count ->
         [one] Yöneticisi projeyle birlikte taşınmayan bir Fonso daha var.
        *[other] Yöneticisi projeyle birlikte taşınmayan { $count } Fonso daha var.
     }
+computer_removed = { $computer ->
+        [here] Bu bilgisayar hesabınızdan kaldırıldı. Bu yüzden Fonsoları şimdilik burada çalışmıyor.
+        [unnamed] O bilgisayar hesabınızdan kaldırıldı. Bu yüzden Fonsoları şimdilik orada çalışmıyor.
+       *[other] { $computer } hesabınızdan kaldırıldı. Bu yüzden Fonsoları şimdilik orada çalışmıyor.
+    }
+    .help = { $computer ->
+        [here] Belki başka bir bilgisayarınızda çalışmaya başladılar bile. Yeniden burada çalışmalarını istiyorsanız bu bilgisayarda “Bilgisayarlar” sayfasını açıp buna izin verin.
+        [unnamed] Belki başka bir bilgisayarınızda çalışmaya başladılar bile. Yeniden o bilgisayarda çalışmalarını istiyorsanız orada “Bilgisayarlar” sayfasını açıp buna izin verin.
+       *[other] Belki başka bir bilgisayarınızda çalışmaya başladılar bile. Yeniden { $computer } bilgisayarında çalışmalarını istiyorsanız orada “Bilgisayarlar” sayfasını açıp buna izin verin.
+    }
+rest_changed = { $computer ->
+        [here] “Bilgisayarlar” sayfasını açtığınızdan beri bu bilgisayarla ilgili bir şey değişti.
+        [unnamed] “Bilgisayarlar” sayfasını açtığınızdan beri o bilgisayarla ilgili bir şey değişti.
+       *[other] “Bilgisayarlar” sayfasını açtığınızdan beri { $computer } bilgisayarıyla ilgili bir şey değişti.
+    }
+    .help = { $computer ->
+        [here] Sayfayı yeniden açıp Fonsoların burada çalışmasına izin var mı diye bakın. İzin yoksa burada yeniden çalışmalarına izin verebilirsiniz.
+        [unnamed] Sayfayı o bilgisayarda yeniden açıp Fonsoların orada çalışmasına izin var mı diye bakın. İzin yoksa orada yeniden çalışmalarına izin verebilirsiniz.
+       *[other] Sayfayı { $computer } bilgisayarında yeniden açıp Fonsoların orada çalışmasına izin var mı diye bakın. İzin yoksa orada yeniden çalışmalarına izin verebilirsiniz.
+    }
+not_resting = { $computer ->
+        [here] Fonsolar bu bilgisayarda zaten çalışabiliyor.
+        [unnamed] Fonsolar o bilgisayarda zaten çalışabiliyor.
+       *[other] Fonsolar { $computer } bilgisayarında zaten çalışabiliyor.
+    }
+    .help = { $computer ->
+        [here] Burada çalışmalarına yeniden izin vermeniz gerekmiyor.
+        [unnamed] Orada çalışmalarına yeniden izin vermeniz gerekmiyor.
+       *[other] Orada çalışmalarına yeniden izin vermeniz gerekmiyor.
+    }
+join_residence_unknown = { $computer ->
+        [here] { $fonsos ->
+                [one] Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsonun hangi bilgisayarda çalıştığı bilinmiyor: { $fonsos }.
+               *[other] Bu bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: { $fonsos }.
+            }
+        [unnamed] { $fonsos ->
+                [one] O bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsonun hangi bilgisayarda çalıştığı bilinmiyor: { $fonsos }.
+               *[other] O bilgisayar diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: { $fonsos }.
+            }
+       *[other] { $fonsos ->
+                [one] { $computer } diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsonun hangi bilgisayarda çalıştığı bilinmiyor: { $fonsos }.
+               *[other] { $computer } diğer bilgisayarlarınızla eşitlenemiyor, çünkü şu Fonsoların hangi bilgisayarlarda çalıştığı bilinmiyor: { $fonsos }.
+            }
+    }
+    .help = { $computer ->
+        [here] Bu bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+        [unnamed] O bilgisayarın önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+       *[other] { $computer } bilgisayarının önceki ana bilgisayarı bunu bildirebilirdi, ama ona ulaşılamıyor. Hâlâ sizdeyse onu açıp yeniden deneyin.
+    }
+shared_list_not_reached = { $computer ->
+        [here] Bu bilgisayardaki Fonso ve proje verileri başka bir bilgisayardan kopyalandı. Bu veriler henüz kullanılamıyor, çünkü eşitlendikleri bilgisayarların hiçbirine ulaşılamıyor.
+        [unnamed] O bilgisayardaki Fonso ve proje verileri başka bir bilgisayardan kopyalandı. Bu veriler henüz kullanılamıyor, çünkü eşitlendikleri bilgisayarların hiçbirine ulaşılamıyor.
+       *[other] { $computer } bilgisayarındaki Fonso ve proje verileri başka bir bilgisayardan kopyalandı. Bu veriler henüz kullanılamıyor, çünkü eşitlendikleri bilgisayarların hiçbirine ulaşılamıyor.
+    }
+    .help = { $computer ->
+        [here] Bunlardan birini açın ve bu bilgisayara bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
+        [unnamed] Bunlardan birini açın ve kopyalanan verilerin bulunduğu bilgisayara bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
+       *[other] Bunlardan birini açın ve { $computer } bilgisayarına bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
+    }
 ask_create_project = “{ $computer }” bilgisayarında “{ $name }” adlı proje oluşturulsun mu?
 ask_create_project_in = “{ $computer }” bilgisayarındaki “{ $workspace }” adlı çalışma alanında “{ $name }” adlı proje oluşturulsun mu?
 ask_create_project_and_workspace = “{ $computer }” bilgisayarında “{ $workspace }” adlı yeni bir çalışma alanı ve içinde “{ $name }” adlı proje oluşturulsun mu?
 ask_create_workspace = “{ $computer }” bilgisayarında “{ $name }” adlı çalışma alanı oluşturulsun mu?
 ask_move_project_to_workspace = “{ $computer }” bilgisayarında “{ $name }” adlı proje “{ $workspace }” çalışma alanına taşınsın mı?
+ask_move_project_and_end_links = “{ $computer }” bilgisayarında “{ $name }” projesi “{ $workspace }” çalışma alanına taşınsın mı? { $fonso_2 ->
+        [missing] { $report_workspace ->
+                [missing] { $more ->
+                        [missing] “{ $fonso }” artık “{ $supervisor }” yerine size bağlı olur.
+                        [1] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; bir Fonso daha.
+                       *[other] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; { $more } Fonso daha.
+                    }
+               *[other] { $more ->
+                        [missing] “{ $fonso }” artık “{ $supervisor }” (“{ $report_workspace }”) yerine size bağlı olur.
+                        [1] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; bir Fonso daha.
+                       *[other] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; { $more } Fonso daha.
+                    }
+            }
+       *[other] { $supervisor_2 ->
+                [missing] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; “{ $fonso_2 }”, başka bir Fonso yerine.
+               *[other] { $report_workspace ->
+                        [missing] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” yerine.
+                                        [1] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” yerine; bir Fonso daha.
+                                       *[other] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” yerine; { $more } Fonso daha.
+                                    }
+                               *[other] { $more ->
+                                        [missing] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” (“{ $report_workspace_2 }”) yerine.
+                                        [1] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” (“{ $report_workspace_2 }”) yerine; bir Fonso daha.
+                                       *[other] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” (“{ $report_workspace_2 }”) yerine; { $more } Fonso daha.
+                                    }
+                            }
+                       *[other] { $report_workspace_2 ->
+                                [missing] { $more ->
+                                        [missing] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” yerine.
+                                        [1] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” yerine; bir Fonso daha.
+                                       *[other] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” yerine; { $more } Fonso daha.
+                                    }
+                               *[other] { $more ->
+                                        [missing] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” (“{ $report_workspace_2 }”) yerine.
+                                        [1] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” (“{ $report_workspace_2 }”) yerine; bir Fonso daha.
+                                       *[other] Artık size bağlı olur: “{ $fonso }”, “{ $supervisor }” (“{ $report_workspace }”) yerine; “{ $fonso_2 }”, “{ $supervisor_2 }” (“{ $report_workspace_2 }”) yerine; { $more } Fonso daha.
+                                    }
+                            }
+                    }
+            }
+    }
 ask_mail_assign = “{ $fonso }”, “{ $computer }” bilgisayarında “{ $address }” adresine gelen e-postaları okuyabilsin mi?
 ask_mail_assign_and_limit = “{ $fonso }”, “{ $computer }” bilgisayarında “{ $address }” adresine gelen e-postaları okuyabilsin ve tüm bilgisayarlarda diğer e-postalara erişimi kaldırılsın mı?
 ask_mail_move = “{ $computer }” bilgisayarında “{ $address }” adresine gelen e-postalar artık “{ $fonso }” adlı Fonsoya atansın mı?
 ask_mail_move_and_limit = “{ $computer }” bilgisayarında “{ $address }” adresine gelen e-postalar artık “{ $fonso }” adlı Fonsoya atansın ve bu Fonso için tüm bilgisayarlarda diğer e-postalara erişim kaldırılsın mı?
 ask_mail_widen = “{ $fonso }”, “{ $computer }” bilgisayarında “{ $address }” adresine gelen ve şu anda okuyamadığı e-postaları okuyabilsin mi?
 ask_mail_lift_limit = “{ $fonso }”, buna izin veren her bilgisayarda Gmail ve Apple Mail üzerinden tüm e-postalara yeniden erişebilsin mi?
+ask_mail_end_all_and_lift = “{ $fonso }”, izin verilen tüm e-postaları yeniden okuyabilsin mi? “{ $addresses }” artık bu Fonsonun sorumluluğunda olmaz.
 
 always_approve_for_workspace = Bu çalışma alanına proje eklemeye her zaman izin ver
 approve_once = Bir kez izin ver

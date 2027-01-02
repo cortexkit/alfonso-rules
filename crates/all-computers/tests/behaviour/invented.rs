@@ -272,6 +272,11 @@ impl Computer {
         self.end(state, result);
     }
 
+    /// Some parts are updated, and it says which ones aren't well any more.
+    pub fn stops_halfway(&mut self, worse: Vec<&'static str>) {
+        self.end("failed", Some("partly")).worse = Some(worse);
+    }
+
     /// Its answer to `computer.read`.
     pub fn says(&self, now_ms: i64) -> Value {
         let broca = if self.is_well {

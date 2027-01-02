@@ -1,0 +1,244 @@
+The row before anything was read
+  Workspace: – []
+
+The row
+  Workspace: Home [Change]
+
+The row of a project without a workspace
+  Workspace: No workspace [Change]
+
+The list
+  Workspace: Home [Change]
+  Workspace
+  On studio. Choose where Harbour walk belongs.
+    ( ) Unnamed workspace | 0 projects
+    (~) Garden | 1 project
+    (x) Home | 3 projects: Bakery, Harbour walk, …
+    ( ) Home | 2 projects: Pears, Plums
+
+The list on the app's own computer
+  Workspace: Home [Change]
+  Workspace
+  On this computer. Choose where this project belongs.
+    ( ) Unnamed workspace | 0 projects
+    (~) Garden | 1 project
+    (x) Home | 3 projects: Bakery, Letters, …
+    ( ) Home | 2 projects: Pears, Plums
+
+The list on a computer without a name
+  Workspace: Home [Change]
+  Workspace
+  On that computer. Choose where Harbour walk belongs.
+    ( ) Unnamed workspace | 0 projects
+    (~) Garden | 1 project
+    (x) Home | 3 projects: Bakery, Harbour walk, …
+    ( ) Home | 2 projects: Pears, Plums
+
+No Fonso
+  Move Harbour walk into Garden?
+    Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+  [Move (check)]  [Cancel]
+
+One Fonso
+  Move Harbour walk into Garden?
+    Juniper comes along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+  [Move (check)]  [Cancel]
+
+Two Fonsos, one link
+  Move Harbour walk into Garden?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+  [Move (check)]  [Cancel]
+
+Three Fonsos, two links
+  Move Harbour walk into Garden?
+    Juniper, Wren and Maple come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+    Wren reports to Cedar in Home. That ends with the move, and Wren then reports to you.
+  [Move (check)]  [Cancel]
+
+Four Fonsos, three links
+  Move Harbour walk into Garden?
+    Juniper, Wren, Maple and 1 more come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+    Wren reports to Cedar in Home. That ends with the move, and Wren then reports to you.
+    1 more Fonso reports to somebody who stays behind. That ends too, and that Fonso then reports to you.
+  [Move (check)]  [Cancel]
+
+Five Fonsos, five links
+  Move Harbour walk into Garden?
+    Juniper, Wren, Maple and 2 more come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+    Wren reports to Cedar in Home. That ends with the move, and Wren then reports to you.
+    3 more Fonsos report to somebody who stays behind. That ends too, and they then report to you.
+  [Move (check)]  [Cancel]
+
+From no workspace
+  Move Harbour walk into Garden?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    From now on, the rules and memories that all of Garden shares count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+  [Move (check)]  [Cancel]
+
+A link to nowhere
+  Move Harbour walk into Garden?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar. That ends with the move, and Juniper then reports to you.
+  [Move (check)]  [Cancel]
+
+No name can be seen
+  Move this project into that workspace?
+    2 Fonsos come along. Its folders and its own memories stay with it.
+    Rules and memories that all of the old workspace shares stay there. From now on, those of the new one count.
+    1 Fonso reports to somebody who stays behind. That ends with the move, and that Fonso then reports to you.
+  [Move (check)]  [Cancel]
+
+The old workspace has no name
+  Move Harbour walk into Garden?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of the old workspace shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar. That ends with the move, and Juniper then reports to you.
+  [Move (check)]  [Cancel]
+
+The new workspace has no name
+  Move Harbour walk into that workspace?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of the new workspace count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+  [Move (check)]  [Cancel]
+
+One Fonso without a name, from no workspace
+  Move Harbour walk into that workspace?
+    1 Fonso comes along. Its folders and its own memories stay with it.
+    From now on, the rules and memories that all of the new workspace shares count.
+    1 Fonso reports to somebody who stays behind. That ends with the move, and that Fonso then reports to you.
+  [Move (check)]  [Cancel]
+
+Names in Chinese
+  Move Harbour walk into 花园?
+    小明 and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of 花园 count.
+    小明 reports to Cedar in Home. That ends with the move, and 小明 then reports to you.
+  [Move (check)]  [Cancel]
+
+Two names are taken
+  Move Harbour walk into Garden?
+    The workspace “Garden” already has a Fonso named Juniper, in the project “Beds”.
+    The workspace “Garden” already has a Fonso named Wren, in the project “Beds”.
+    A Fonso in the project that you want to move has the same name. Give one of the two another name, then move the project again.
+  [Close]
+
+An older rule about links
+  Move Harbour walk into Garden?
+    Juniper reports to Cedar, who stays in the workspace “Home”.
+    Both have to be in the same workspace. Change who Juniper reports to, then move the project again.
+  [Close]
+
+An unknown cause with the computer's sentence
+  Move Harbour walk into Garden?
+    Harbour walk is being restored.
+  [Close]
+
+An unknown cause
+  Move Harbour walk into Garden?
+    Fonsos and Projects needs a moment. You don’t have to do anything.
+  [Close]
+
+Something that is no cause
+  Move Harbour walk into Garden?
+    It couldn’t be moved.
+  [Close]
+
+A preview that can't be read
+  Move Harbour walk into Garden?
+    It can’t be read right now what the move would change.
+  [Try again]  [Close]
+
+On its way
+  Move Harbour walk into Garden?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+    (working)
+  [Move (check) (off)]  [Close]
+
+Moved
+  Workspace: Garden [Change]
+
+Something has changed
+  Move Harbour walk into Garden?
+    Something has changed in the meantime. Look at it again.
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+  [Move (check)]  [Cancel]
+
+Declined
+  Move Harbour walk into Garden?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+    (working)
+  [Move (check) (off)]  [Cancel]
+
+Refused: hub_unavailable
+  Move Harbour walk into Garden?
+    Your computers can’t agree on it right now. Nothing was moved. Try again in a moment.
+  [Try again]  [Close]
+
+Refused: not_found
+  Move Harbour walk into Garden?
+    This project isn’t there any more.
+  [Close]
+
+Refused: unknown_workspace
+  Move Harbour walk into Garden?
+    This workspace isn’t there any more. Pick another one.
+  [Close]
+
+Refused: write_not_permitted
+  Move Harbour walk into Garden?
+    This device may not move projects on studio.
+  [Close]
+
+Refused: odd
+  Move Harbour walk into Garden?
+    The computer's own sentence.
+  [Close]
+
+Refused: odd
+  Move Harbour walk into Garden?
+    It couldn’t be moved.
+  [Close]
+
+Refused here: write_not_permitted
+  Move Harbour walk into Garden?
+    This device may not move projects on this computer.
+  [Close]
+
+Refused on a computer without a name: write_not_permitted
+  Move Harbour walk into Garden?
+    This device may not move projects on that computer.
+  [Close]
+
+The answer got lost
+  Move Harbour walk into Garden?
+    Juniper and Wren come along. Its folders and its own memories stay with it.
+    Rules and memories that all of Home shares stay there. From now on, those of Garden count.
+    Juniper reports to Cedar in Home. That ends with the move, and Juniper then reports to you.
+    (working)
+  [Move (check) (off)]  [Close]
+
+Nobody knows
+  Move Harbour walk into Garden?
+    It isn’t known yet whether it was moved.
+  [Try again (check)]  [Close]
+
+Somebody has moved it since
+  Workspace: Orchard [Change]

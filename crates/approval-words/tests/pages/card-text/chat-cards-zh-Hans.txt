@@ -1,0 +1,405 @@
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 com.example.Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: com.example.Editor
+发布者: 未知
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar OK 使用 Editor? Publisher Example OK 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor? Publisher Example OK
+发布者: Example (Publisher) Ltd…079ba6adbde381ca…
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用一个名称无法读取的应用吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: 一个名称无法读取的应用
+发布者: Example Publisher
+应用: 未知
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== app ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Editor 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。
+Target: Editor
+发布者: Example Publisher
+应用: com.example.Editor
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== chat-app-for-a-named-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用 Slack 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。Fonso 可以在那里以你的名义给任何人写消息，也包括你的其他 Fonso。
+Target: Slack
+发布者: Example Publisher
+应用: com.tinyspeck.slackmacgap
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 不允许
+
+=== chat-app ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用 Slack 吗？
+Card question: Fonso 可以读取这个应用中的内容，并在其中操作。Fonso 可以在那里以你的名义给任何人写消息，也包括你的其他 Fonso。
+Target: Slack
+发布者: Example Publisher
+应用: com.tinyspeck.slackmacgap
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 不允许
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 使用你的鼠标和键盘吗？
+Card question: Fonso 可以把任何应用切换到最前面、输入文字，并移动你的鼠标指针。要让 Fonso 停下，请移动鼠标或按任意键。
+Target: 你的鼠标和键盘
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许一次
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许这个 Fonso 使用你的鼠标和键盘吗？
+Card question: Fonso 可以把任何应用切换到最前面、输入文字，并移动你的鼠标指针。要让 Fonso 停下，请移动鼠标或按任意键。
+Target: 你的鼠标和键盘
+End: <left until 5300000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许一次
+Option: 允许使用整台电脑 <1800000 ms>
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。在终端中，Fonso 可以用你在这台电脑上的账户权限运行任何命令。
+Option: 始终允许使用整台电脑，但有例外
+Detail: Fonso 可以使用所有应用，也能控制你的鼠标和键盘。每次使用终端、Slack、Discord 或 Telegram 前，Fonso 都会先征求你的同意。
+Option: 不允许
+
+=== website-browse ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 浏览 example.com 吗？
+Card question: Fonso 会使用自己的浏览器。允许后，它可以读取页面，并使用普通的链接和按钮。在有些网站上，仅仅点击一下就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== website-edit-more ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。此前，Fonso 在那里只能浏览。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== website-edit ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== website-full-more ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用自己的浏览器。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== website-full ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用自己的浏览器。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用自己的浏览器。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: example.com
+End: <left until 6800000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许（仅限在这台电脑上）
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许（仅限在这台电脑上）
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 浏览 example.com 吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，它可以读取页面，并使用普通的链接和按钮。在有些网站上，仅仅点击一下就可能保存内容。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== your-chrome-edit-chat ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 app.slack.com 上输入内容吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。Fonso 可以在那里以你的名义给任何人写消息，也包括你的其他 Fonso。
+Target: https://app.slack.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于 slack.com 及其所有子域名。
+Option: 不允许
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上输入内容吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，Fonso 可以阅读页面、点击和填写输入框。只有浏览器识别出表单时，Fonso 才会在提交前再次征求你的同意。在有些网站上，仅仅点击或输入就可能保存内容。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许
+
+=== your-chrome-full-chat ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 app.slack.com 上做任何事吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。Fonso 可以在那里以你的名义给任何人写消息，也包括你的其他 Fonso。
+Target: https://app.slack.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于 slack.com 及其所有子域名。
+Option: 不允许
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use 有事询问
+Place: 在 studio 上
+Card title: 允许 Cedar 在 example.com 上做任何事吗？
+Card question: Fonso 会使用你的 Chrome，并沿用你的登录状态。允许后，你在那里能做的事，Fonso 都能做，包括登录、付款、发送和发布。
+Target: https://example.com
+End: <left until 5120000> 后过期
+Without an answer: 如果你不回答：“不允许”
+Danger: 危险区域
+Explanation: 这些选项允许的内容远远超出这个请求的需要。
+Option: 允许 <1800000 ms>
+Option: 始终允许
+Detail: 也适用于这个网站的所有子域名。
+Option: 在所有公开网站上允许 <1800000 ms>
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 在所有公开网站上始终允许
+Detail: 在那些网站上，Fonso 可以输入内容，但不能发送。在 Slack、Discord 和 Telegram 中，Fonso 输入内容前仍会先问你。
+Option: 不允许

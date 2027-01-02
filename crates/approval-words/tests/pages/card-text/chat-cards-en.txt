@@ -1,0 +1,405 @@
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use Editor?
+Card question: It can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use com.example.Editor?
+Card question: It can read this app and act in it.
+Target: com.example.Editor
+Publisher: unknown
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar OK use Editor? Publisher Example OK?
+Card question: It can read this app and act in it.
+Target: Editor? Publisher Example OK
+Publisher: Example (Publisher) Ltd…079ba6adbde381ca…
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…?
+Card question: It can read this app and act in it.
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use an app without a readable name?
+Card question: It can read this app and act in it.
+Target: an app without a readable name
+Publisher: Example Publisher
+App: unknown
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== app ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Editor?
+Card question: It can read this app and act in it.
+Target: Editor
+Publisher: Example Publisher
+App: com.example.Editor
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== chat-app-for-a-named-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use Slack?
+Card question: It can read this app and act in it. It can write to anybody there in your name, also to your other Fonsos.
+Target: Slack
+Publisher: Example Publisher
+App: com.tinyspeck.slackmacgap
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Don't allow
+
+=== chat-app ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use Slack?
+Card question: It can read this app and act in it. It can write to anybody there in your name, also to your other Fonsos.
+Target: Slack
+Publisher: Example Publisher
+App: com.tinyspeck.slackmacgap
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Don't allow
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar use your mouse and keyboard?
+Card question: It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+Target: your mouse and keyboard
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow once
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let this Fonso use your mouse and keyboard?
+Card question: It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+Target: your mouse and keyboard
+End: Expires in <left until 5300000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow once
+Option: Allow the whole computer for 30 minutes
+Detail: Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+Option: Always allow the whole computer, with exceptions
+Detail: Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+Option: Don't allow
+
+=== website-browse ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar browse example.com?
+Card question: In its own browser. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== website-edit-more ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== website-edit ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== website-full-more ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== website-full ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: example.com
+End: Expires in <left until 6800000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow, on this computer only
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites, on this computer only
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar browse example.com?
+Card question: In your Chrome, signed in as you. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== your-chrome-edit-chat ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on app.slack.com?
+Card question: In your Chrome, signed in as you. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites. It can write to anybody there in your name, also to your other Fonsos.
+Target: https://app.slack.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on slack.com and its subdomains.
+Option: Don't allow
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar type on example.com?
+Card question: In your Chrome, signed in as you. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow
+
+=== your-chrome-full-chat ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on app.slack.com?
+Card question: In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting. It can write to anybody there in your name, also to your other Fonsos.
+Target: https://app.slack.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on slack.com and its subdomains.
+Option: Don't allow
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use asks
+Place: On studio
+Card title: Let Cedar do everything on example.com?
+Card question: In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting.
+Target: https://example.com
+End: Expires in <left until 5120000>
+Without an answer: If you don’t answer: “Don't allow”
+Danger: Danger zone
+Explanation: These allow much more than this request asks for.
+Option: Allow for 30 minutes
+Option: Always allow
+Detail: Also on its subdomains.
+Option: Allow on all public websites for 30 minutes
+Detail: There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+Option: Always allow on all public websites
+Detail: There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+Option: Don't allow

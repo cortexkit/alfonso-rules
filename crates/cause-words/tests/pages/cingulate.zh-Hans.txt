@@ -256,6 +256,12 @@ by_plugin_off (value)
 by_plugin_on (value)
     all: 开启该插件
 
+by_plugin_only_read (value)
+    all: 选择“只读”
+
+by_plugin_read_and_write (value)
+    all: 选择“读写”
+
 by_rule_added (value)
     all: 添加规则
 

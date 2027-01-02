@@ -1,0 +1,21 @@
+let @sam (Sam 'Ortiz') on Slack ask the Fonso with the ID "agent-juniper"
+    允许 Slack 上的“@sam（Sam 'Ortiz'）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复
+    允许 Slack 上的“@sam（Sam 'Ortiz'）”今后给 ID 为“agent-juniper”的 Fonso 发消息并获得回复吗？
+let Pat Ellis on Telegram ask all Fonsos
+    允许 Telegram 上的“Pat Ellis”今后给你的所有 Fonso 发消息并获得回复
+    允许 Telegram 上的“Pat Ellis”今后给你的所有 Fonso 发消息并获得回复吗？
+connect a new Telegram bot to the Fonso with the ID "agent-juniper"
+    将一个新的 Telegram 机器人连接到 ID 为“agent-juniper”的 Fonso
+    将一个新的 Telegram 机器人连接到 ID 为“agent-juniper”的 Fonso 吗？
+connect your Slack workspace to Chat Bots
+    将你的 Slack 工作区连接到“聊天机器人”
+    将你的 Slack 工作区连接到“聊天机器人”吗？
+link your account on Telegram to the bot "Juniper" for the Fonso with the ID "agent-juniper"
+    将你自己的 Telegram 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper”关联
+    将你自己的 Telegram 账户与 ID 为“agent-juniper”的 Fonso 的机器人“Juniper”关联吗？
+set up the Slack bot for Fonso
+    给 Fonso 设置 Slack 机器人
+    给 Fonso 设置 Slack 机器人吗？
+switch on the Discord bot "'Oak'" for the Fonso with the ID "agent-juniper"
+    开启 ID 为“agent-juniper”的 Fonso 的 Discord 机器人“'Oak'”
+    开启 ID 为“agent-juniper”的 Fonso 的 Discord 机器人“'Oak'”吗？

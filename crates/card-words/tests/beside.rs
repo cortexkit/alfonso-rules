@@ -2,7 +2,7 @@
 
 use std::{collections::BTreeSet, fs, path::Path};
 
-use card_words::{Paragraph, Reader, Where, on_computer, read_beside};
+use card_words::{Paragraph, Reader, Where, on_computer, question_beside, read_beside};
 use sentences::{EnglishZone, Language, english};
 use serde_json::{Value, json};
 
@@ -314,6 +314,82 @@ fn the_questions_for_a_new_computer_are_said_in_each_language() {
     }
 }
 
+/// Every form of the question whose yes also lets the new computer add others, as the service files it from version 0.1.27 on. If one weren’t
+/// recognized, the person would read it in English without a word about why.
+#[test]
+fn a_new_computer_that_may_add_others_is_asked_about_in_german_and_turkish() {
+    let forms = [
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It may add others later."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Er darf später weitere Computer hinzufügen.",
+            "“Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.",
+        ),
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer und 5 anderen zusammen. Er darf später weitere Computer hinzufügen.",
+            "“Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla ve diğer 5 bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir.",
+        ),
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It may add others later. It replaces "Studio"."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen und arbeitet mit diesem Computer zusammen. Er darf später weitere Computer hinzufügen. Er ersetzt „Studio“.",
+            "“Ada's MacBook” eklensin mi? Oturumlarınızı ve anahtarlarınızı kullanabilir, bu bilgisayarla birlikte çalışır. Bundan sonra başka bilgisayarları da ekleyebilir. “Studio” yerine geçer.",
+        ),
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later. It replaces "Studio"."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und 5 anderen zusammen und darf später weitere hinzufügen. Er ersetzt „Studio“.",
+            "“Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu ve diğer 5 bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir. “Studio” yerine geçer.",
+        ),
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It may add others later. It's on another network and waits ten minutes."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer zusammen und darf später weitere Computer hinzufügen. Anderes Netz: Er wartet 10 Minuten.",
+            "“Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir. Başka bir ağda olduğu için on dakika bekler.",
+        ),
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later. It's on another network and waits ten minutes."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer und 5 anderen und darf später weitere hinzufügen. Anderes Netz: Er wartet 10 Minuten.",
+            "“Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu ve diğer 5 bilgisayarla çalışır. Bundan sonra başka bilgisayarları da ekleyebilir. Başka ağda olduğu için 10 dk. bekler.",
+        ),
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer. It may add others later. It's on another network and waits ten minutes. It replaces "Studio"."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem Computer, darf später neue hinzufügen. Anderes Netz: Er wartet 10 Min. Er ersetzt „Studio“.",
+            "“Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu bilgisayarla çalışır, sonra başka bilgisayarları da ekleyebilir. Başka ağ: 10 dk. bekler. “Studio” yerine geçer.",
+        ),
+        (
+            r#"Add "Ada's MacBook"? It can use your sign-ins and keys, and works with this computer and 5 others. It may add others later. It's on another network and waits ten minutes. It replaces "Studio"."#,
+            "„Ada's MacBook“ hinzufügen? Er kann deine Anmeldungen und Schlüssel nutzen, arbeitet mit diesem und 5 Computern, darf später neue hinzufügen. Anderes Netz: wartet 10 Min. Ersetzt „Studio“.",
+            "“Ada's MacBook” eklensin mi? Oturum ve anahtarlarınızı kullanabilir, bu ve diğer 5 bilgisayarla çalışır, sonra bilgisayar da ekleyebilir. Başka ağ: 10 dk. bekler. “Studio” yerine geçer.",
+        ),
+    ];
+    let choices = ["same", "other"].into_iter().flat_map(|network| {
+        ["no", "yes"].into_iter().flat_map(move |replacement| {
+            ["this_only", "more"].map(|scope| (network, replacement, scope))
+        })
+    });
+    for ((filed, german, turkish), (network, replacement, scope)) in forms.into_iter().zip(choices)
+    {
+        let mut values = json!({
+            "name": "Ada's MacBook", "network": network, "replacement": replacement, "scope": scope
+        });
+        if scope == "more" {
+            values["others"] = json!(5);
+        }
+        if replacement == "yes" {
+            values["replaces"] = json!("Studio");
+        }
+        let words = json!({
+            "module": "callosum", "code": "add_computer_that_may_add", "values": values
+        });
+        let read =
+            |text: &str, language| read_from(text, &words, "callosum", &Where::Here, language);
+        assert_eq!(read(filed, Language::German).as_deref(), Some(german));
+        assert_eq!(read(filed, Language::Turkish).as_deref(), Some(turkish));
+        // Without the new sentence it's the question of an older version, and a yes to that one allows less.
+        let older = filed.replace(" It may add others later.", "");
+        assert_ne!(older, filed);
+        assert_eq!(read(&older, Language::German), None);
+    }
+}
+
 /// The service writes straight quotation marks and ours are typographic, and that's the only difference that may be there. A yes to another
 /// English would be a yes to something else, so then no translation stands beside it.
 #[test]
@@ -526,6 +602,52 @@ fn the_recorded_questions_of_service_connections_are_said_in_each_language() {
     }
 }
 
+/// The service writes the end of a sentence that macOS begins. On a phone nothing stands before it, so it's a whole question there.
+#[test]
+fn a_phone_shows_a_question_of_service_connections_as_a_whole_one() {
+    for language in Language::ALL {
+        let on = on_computer("Studio", Some("c1"), language);
+        let reader = Reader {
+            language,
+            names: &(),
+        };
+        for (code, filed, words) in recorded_questions() {
+            let ask = |text: &str| question_beside(text, &words, "plexus", &on, &reader);
+            let paragraphs = ask(&filed).unwrap();
+            let [Paragraph { lines }] = &paragraphs[..] else {
+                panic!("{code} has {} paragraphs", paragraphs.len());
+            };
+            let line = english(&lines[0], EnglishZone::without_clock());
+            assert!(line.contains(['?', '？']), "{line}");
+            // Elsewhere a question can begin with a name, and that stays as it is.
+            if language == Language::English {
+                assert!(line.starts_with(char::is_uppercase), "{line}");
+            }
+            for name in names(&words) {
+                assert!(line.contains(&name), "{line} has no {name}");
+            }
+            assert_eq!(ask(&format!("{filed}.")), None, "{code}");
+        }
+    }
+}
+
+/// A question that the service wrote as a whole one stays what [`read_beside`] gives.
+#[test]
+fn a_question_that_is_whole_already_stays_so() {
+    let words = json!({"module":"callosum","code":"choose_computer_hub","values":{"choice":"rejoin","target":"Studio"}});
+    let filed = "Keep this computer in sync with \"Studio\" from now on? Your other computers don't change.";
+    for language in Language::ALL {
+        let on = on_computer("Birch", Some("c1"), language);
+        let reader = Reader {
+            language,
+            names: &(),
+        };
+        let whole = question_beside(filed, &words, "callosum", &on, &reader);
+        assert!(whole.is_some());
+        assert_eq!(whole, read_beside(filed, &words, "callosum", &on, &reader));
+    }
+}
+
 /// A straight apostrophe or quotation mark may stand in place of a curly one. Any other change makes it another question.
 #[test]
 fn a_question_of_service_connections_with_another_letter_stays_as_it_came() {
@@ -605,12 +727,17 @@ fn every_question_about_mail_and_new_projects_is_read_in_every_language() {
             "ask_mail_lift_limit",
             r#"Let "Mira" use all mail again through Gmail and Apple Mail, on every computer that allows it?"#,
         ),
+        (
+            "ask_mail_end_all_and_lift",
+            r#"Let "Mira" read all the mail it's allowed to again? It then stops looking after "rent@example.com, … (12)"."#,
+        ),
     ];
     let all = [
         ("name", "Garden"),
         ("workspace", "Home"),
         ("fonso", "Mira"),
         ("address", "bills@example.com"),
+        ("addresses", "rent@example.com, … (12)"),
         ("computer", "studio"),
     ];
     for (code, filed) in filed {
@@ -649,7 +776,7 @@ fn every_recorded_question_from_a_phone_is_read_in_every_language() {
         "../fixtures/phone-questions-v1/questions.json"
     ))
     .unwrap();
-    assert_eq!(all.len(), 22);
+    assert_eq!(all.len(), 24);
     for one in &all {
         let filed = one["summary"].as_str().unwrap();
         let phone = on_computer("", Some("c1"), Language::English);
@@ -670,6 +797,249 @@ fn every_recorded_question_from_a_phone_is_read_in_every_language() {
         {
             let read = read_from(filed, &one["words"], "entorhinal", &Where::Here, language);
             assert!(read.is_some(), "{filed} in {language:?}");
+        }
+    }
+}
+
+/// The question before a project moves and some of its Fonsos no longer report to one who stays behind, as the computer really filed it: with one
+/// such Fonso, with two, and with four.
+fn recorded_moves() -> Vec<(String, Value)> {
+    let all: Vec<Value> = serde_json::from_str(include_str!(
+        "../fixtures/project-move-v1/project-move.json"
+    ))
+    .unwrap();
+    let asked: Vec<_> = (all.iter())
+        .filter_map(|one| one.get("question"))
+        .map(|one| {
+            (
+                one["summary"].as_str().unwrap().to_owned(),
+                one["words"].clone(),
+            )
+        })
+        .collect();
+    assert_eq!(asked.len(), 3);
+    asked
+}
+
+/// A Fonso, whom it reports to, and the workspace of that one.
+type Link<'a> = (&'a str, &'a str, Option<&'a str>);
+
+/// The same question as the service writes it with other values. What ends stands there as plain text, so that a mistake in our own English can’t
+/// be the same one here.
+fn move_question(project: &str, first: Link<'_>, rest: (Option<Link<'_>>, u32)) -> (String, Value) {
+    let (second, more) = rest;
+    let mut filed = format!(r#"Move project "{project}" into the workspace "Home" on "studio"?"#);
+    let mut values = json!({"name": project, "workspace": "Home", "computer": "studio"});
+    for (link, end) in [(Some(first), ""), (second, "_2")] {
+        let Some((fonso, supervisor, workspace)) = link else {
+            continue;
+        };
+        filed.push_str(&format!(
+            r#" "{fonso}" then reports to you, not to "{supervisor}""#
+        ));
+        values[format!("fonso{end}")] = json!(fonso);
+        values[format!("supervisor{end}")] = json!(supervisor);
+        if let Some(workspace) = workspace {
+            filed.push_str(&format!(r#" ("{workspace}")"#));
+            values[format!("report_workspace{end}")] = json!(workspace);
+        }
+        filed.push('.');
+    }
+    if more > 0 {
+        filed.push_str(&match more {
+            1 => " So does one more Fonso.".to_owned(),
+            _ => format!(" So do {more} more Fonsos."),
+        });
+        values["more"] = json!(more);
+    }
+    let words =
+        json!({"module": "entorhinal", "code": "ask_move_project_and_end_links", "values": values});
+    (filed, words)
+}
+
+/// Each form that the question can have beside the recorded ones: with one or two Fonsos, each with and without the workspace of the other one,
+/// and with none, one or several more.
+fn other_moves() -> Vec<(String, Value)> {
+    let workspaces = [None, Some("Attic")];
+    let mut all = Vec::new();
+    for more in [0, 1, 3] {
+        for first in workspaces {
+            let first = ("Mira", "Cedar", first);
+            all.push(move_question("Garden", first, (None, more)));
+            for second in workspaces {
+                let second = Some(("Juniper", "Rowan", second));
+                all.push(move_question("Garden", first, (second, more)));
+            }
+        }
+    }
+    // Cut as the service cuts a long name.
+    let cut = ("A ver…arden", "The h…brary", Some("a-rather…ple.org"));
+    all.push(move_question("A very lo…he garden", cut, (None, 0)));
+    all
+}
+
+/// The two questions after which a Fonso reports to nobody but the person, or reads all its mail again.
+fn questions_that_lift() -> Vec<(String, Value)> {
+    let phone: Vec<Value> = serde_json::from_str(include_str!(
+        "../fixtures/phone-questions-v1/questions.json"
+    ))
+    .unwrap();
+    let mail = phone
+        .into_iter()
+        .filter(|one| one["words"]["code"] == "ask_mail_end_all_and_lift")
+        .map(|one| {
+            (
+                one["summary"].as_str().unwrap().to_owned(),
+                one["words"].clone(),
+            )
+        });
+    let all: Vec<_> = (recorded_moves().into_iter())
+        .chain(other_moves())
+        .chain(mail)
+        .collect();
+    assert_eq!(all.len(), 3 + 19 + 2);
+    all
+}
+
+#[test]
+fn the_recorded_moves_that_end_reports_are_asked_about_in_german_and_turkish() {
+    let translated = [
+        (
+            "Auf „this computer“ Projekt „Juniper's project“ in Arbeitsbereich „Workshop“ verschieben? „Juniper“ berichtet dann an dich, nicht mehr an „Cedar“ („Home“).",
+            "“this computer” bilgisayarında “Juniper's project” projesi “Workshop” çalışma alanına taşınsın mı? “Juniper” artık “Cedar” (“Home”) yerine size bağlı olur.",
+        ),
+        (
+            "Auf „this computer“ Projekt „Juniper's project“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“).",
+            "“this computer” bilgisayarında “Juniper's project” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine.",
+        ),
+        (
+            "Auf „this computer“ Projekt „J…ct“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“); 2 weitere Fonsos.",
+            "“this computer” bilgisayarında “J…ct” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine; 2 Fonso daha.",
+        ),
+    ];
+    for ((filed, words), (german, turkish)) in recorded_moves().iter().zip(translated) {
+        let read = |language| read_from(filed, words, "entorhinal", &Where::Here, language);
+        assert_eq!(read(Language::German).as_deref(), Some(german));
+        assert_eq!(read(Language::Turkish).as_deref(), Some(turkish));
+    }
+}
+
+/// The forms that no recording has: no workspace beside the one who stays behind, only one more Fonso, and names that were cut.
+#[test]
+fn a_move_that_ends_reports_is_asked_about_without_what_is_missing() {
+    let forms = [
+        (
+            move_question("Garden", ("Mira", "Cedar", None), (None, 0)),
+            "Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? „Mira“ berichtet dann an dich, nicht mehr an „Cedar“.",
+            "“studio” bilgisayarında “Garden” projesi “Home” çalışma alanına taşınsın mı? “Mira” artık “Cedar” yerine size bağlı olur.",
+        ),
+        (
+            move_question(
+                "Garden",
+                ("Mira", "Cedar", None),
+                (Some(("Juniper", "Rowan", Some("Attic"))), 0),
+            ),
+            "Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“; „Juniper“ statt an „Rowan“ („Attic“).",
+            "“studio” bilgisayarında “Garden” projesi “Home” çalışma alanına taşınsın mı? Artık size bağlı olur: “Mira”, “Cedar” yerine; “Juniper”, “Rowan” (“Attic”) yerine.",
+        ),
+        (
+            move_question(
+                "Garden",
+                ("Mira", "Cedar", Some("Attic")),
+                (Some(("Juniper", "Rowan", None)), 1),
+            ),
+            "Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? Dann berichten an dich: „Mira“ statt an „Cedar“ („Attic“); „Juniper“ statt an „Rowan“; ein weiterer Fonso.",
+            "“studio” bilgisayarında “Garden” projesi “Home” çalışma alanına taşınsın mı? Artık size bağlı olur: “Mira”, “Cedar” (“Attic”) yerine; “Juniper”, “Rowan” yerine; bir Fonso daha.",
+        ),
+        (
+            other_moves().pop().unwrap(),
+            "Auf „studio“ Projekt „A very lo…he garden“ in Arbeitsbereich „Home“ verschieben? „A ver…arden“ berichtet dann an dich, nicht mehr an „The h…brary“ („a-rather…ple.org“).",
+            "“studio” bilgisayarında “A very lo…he garden” projesi “Home” çalışma alanına taşınsın mı? “A ver…arden” artık “The h…brary” (“a-rather…ple.org”) yerine size bağlı olur.",
+        ),
+    ];
+    for ((filed, words), german, turkish) in &forms {
+        let read = |language| read_from(filed, words, "entorhinal", &Where::Here, language);
+        assert_eq!(read(Language::German).as_deref(), Some(*german));
+        assert_eq!(read(Language::Turkish).as_deref(), Some(*turkish));
+    }
+}
+
+#[test]
+fn a_fonso_that_may_read_all_its_mail_again_is_asked_about_in_german_and_turkish() {
+    const FILED: &str = r#"Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org"."#;
+    let words = json!({"module": "entorhinal", "code": "ask_mail_end_all_and_lift", "values": {
+        "fonso": "Ada", "addresses": "office@example.org"
+    }});
+    let read = |language| read_from(FILED, &words, "entorhinal", &Where::Here, language);
+    assert_eq!(
+        read(Language::German).as_deref(),
+        Some(
+            "Darf „Ada“ wieder alle zum Lesen freigegebenen E-Mails lesen? Damit endet die Zuständigkeit für „office@example.org“."
+        )
+    );
+    assert_eq!(
+        read(Language::Turkish).as_deref(),
+        Some(
+            "“Ada”, izin verilen tüm e-postaları yeniden okuyabilsin mi? “office@example.org” artık bu Fonsonun sorumluluğunda olmaz."
+        )
+    );
+}
+
+/// A window of the system shows no more than 200 characters. The service cuts the names until its English fits, so a translation has to fit with
+/// the same names.
+#[test]
+fn what_was_recorded_about_moves_and_mail_fits_and_names_everybody_in_every_language() {
+    for language in Language::ALL {
+        let mut page = String::new();
+        for (filed, words) in questions_that_lift() {
+            // In English the question stands as it was filed, so there's nothing to read.
+            let read = read_from(&filed, &words, "entorhinal", &Where::Here, language);
+            assert_eq!(read.is_none(), language == Language::English, "{filed}");
+            let read = read.unwrap_or_else(|| filed.clone());
+            let phone = on_computer("", Some("c1"), language);
+            let phone = read_from(&filed, &words, "entorhinal", &phone, language);
+            assert!(phone.is_some(), "{filed} can't be compared in {language:?}");
+            for name in names(&words) {
+                assert!(read.contains(&name), "{read} has no {name}");
+            }
+            let length = read.chars().count();
+            assert!(length <= 200, "{language:?} has {length}: {read}");
+            page.push_str(&format!("{filed}\n    {read}\n"));
+        }
+        whole_cards::compare("moves-and-mail", language, &page);
+    }
+}
+
+/// Somebody says yes to the English that was checked. With one other word in it, or with other values, it's another question.
+#[test]
+fn a_question_about_moves_and_mail_is_only_translated_if_every_word_is_the_same() {
+    for (filed, words) in questions_that_lift() {
+        for language in Language::ALL {
+            let on = on_computer("", Some("c1"), language);
+            let is_read =
+                |text: &str| read_from(text, &words, "entorhinal", &on, language).is_some();
+            assert!(is_read(&filed), "{filed}");
+            let all: Vec<&str> = filed.split(' ').collect();
+            for at in 0..all.len() {
+                let mut other = all.clone();
+                other[at] = "never";
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+                other.remove(at);
+                assert!(!is_read(&other.join(" ")), "{other:?}");
+            }
+        }
+        for (name, value) in words["values"].as_object().unwrap() {
+            let is_read = |words: &Value| {
+                read_from(&filed, words, "entorhinal", &Where::Here, Language::German).is_some()
+            };
+            let mut wrong = words.clone();
+            wrong["values"][name] = match value.as_u64() {
+                Some(count) => json!(count + 1),
+                None => json!("Loft"),
+            };
+            assert!(!is_read(&wrong), "{filed}: {name}");
+            wrong["values"].as_object_mut().unwrap().remove(name);
+            assert!(!is_read(&wrong), "{filed}: without {name}");
         }
     }
 }

@@ -1,5 +1,7 @@
 [
   "agent_moved",
+  "agent_rests",
+  "agent_rests_other",
   "agent_retired",
   "approval_declined",
   "approval_expired",

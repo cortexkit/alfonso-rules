@@ -1,0 +1,244 @@
+The row before anything was read
+  Espacio de trabajo: – []
+
+The row
+  Espacio de trabajo: Home [Cambiar]
+
+The row of a project without a workspace
+  Espacio de trabajo: Sin espacio de trabajo [Cambiar]
+
+The list
+  Espacio de trabajo: Home [Cambiar]
+  Espacio de trabajo
+  En studio. Elige a qué espacio de trabajo irá Harbour walk.
+    ( ) Espacio de trabajo sin nombre | 0 proyectos
+    (~) Garden | 1 proyecto
+    (x) Home | 3 proyectos: Bakery, Harbour walk, …
+    ( ) Home | 2 proyectos: Pears, Plums
+
+The list on the app's own computer
+  Espacio de trabajo: Home [Cambiar]
+  Espacio de trabajo
+  En este equipo. Elige a qué espacio de trabajo irá este proyecto.
+    ( ) Espacio de trabajo sin nombre | 0 proyectos
+    (~) Garden | 1 proyecto
+    (x) Home | 3 proyectos: Bakery, Letters, …
+    ( ) Home | 2 proyectos: Pears, Plums
+
+The list on a computer without a name
+  Espacio de trabajo: Home [Cambiar]
+  Espacio de trabajo
+  En ese equipo. Elige a qué espacio de trabajo irá Harbour walk.
+    ( ) Espacio de trabajo sin nombre | 0 proyectos
+    (~) Garden | 1 proyecto
+    (x) Home | 3 proyectos: Bakery, Harbour walk, …
+    ( ) Home | 2 proyectos: Pears, Plums
+
+No Fonso
+  ¿Mover Harbour walk a Garden?
+    El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+  [Mover (check)]  [Cancelar]
+
+One Fonso
+  ¿Mover Harbour walk a Garden?
+    Juniper va con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+  [Mover (check)]  [Cancelar]
+
+Two Fonsos, one link
+  ¿Mover Harbour walk a Garden?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+Three Fonsos, two links
+  ¿Mover Harbour walk a Garden?
+    Juniper, Wren y Maple van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+    Wren depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Wren dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+Four Fonsos, three links
+  ¿Mover Harbour walk a Garden?
+    Juniper, Wren, Maple y 1 más van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+    Wren depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Wren dependerá de ti.
+    1 Fonso más depende de alguien que no va con el proyecto. Ese vínculo también termina. A partir de entonces, ese Fonso dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+Five Fonsos, five links
+  ¿Mover Harbour walk a Garden?
+    Juniper, Wren, Maple y 2 más van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+    Wren depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Wren dependerá de ti.
+    3 Fonsos más dependen de alguien que no va con el proyecto. Esos vínculos también terminan. A partir de entonces, esos Fonsos dependerán de ti.
+  [Mover (check)]  [Cancelar]
+
+From no workspace
+  ¿Mover Harbour walk a Garden?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+A link to nowhere
+  ¿Mover Harbour walk a Garden?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+No name can be seen
+  ¿Mover este proyecto a este espacio de trabajo?
+    2 Fonsos van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos del espacio de trabajo anterior se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos del nuevo espacio de trabajo.
+    1 Fonso depende de alguien que no va con el proyecto. Ese vínculo termina al mover el proyecto. A partir de entonces, ese Fonso dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+The old workspace has no name
+  ¿Mover Harbour walk a Garden?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos del espacio de trabajo anterior se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+The new workspace has no name
+  ¿Mover Harbour walk a este espacio de trabajo?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos del nuevo espacio de trabajo.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+One Fonso without a name, from no workspace
+  ¿Mover Harbour walk a este espacio de trabajo?
+    1 Fonso va con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos del nuevo espacio de trabajo.
+    1 Fonso depende de alguien que no va con el proyecto. Ese vínculo termina al mover el proyecto. A partir de entonces, ese Fonso dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+Names in Chinese
+  ¿Mover Harbour walk a 花园?
+    小明 y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de 花园.
+    小明 depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, 小明 dependerá de ti.
+  [Mover (check)]  [Cancelar]
+
+Two names are taken
+  ¿Mover Harbour walk a Garden?
+    En el espacio de trabajo «Garden» ya hay un Fonso llamado Juniper, en el proyecto «Beds».
+    En el espacio de trabajo «Garden» ya hay un Fonso llamado Wren, en el proyecto «Beds».
+    En el proyecto que quieres mover hay un Fonso con el mismo nombre. Cambia el nombre de uno de los dos y vuelve a mover el proyecto.
+  [Cerrar]
+
+An older rule about links
+  ¿Mover Harbour walk a Garden?
+    Juniper depende de Cedar, que se queda en el espacio de trabajo «Home».
+    Los dos tienen que estar en el mismo espacio de trabajo. Haz que Juniper dependa de otro Fonso y vuelve a mover el proyecto.
+  [Cerrar]
+
+An unknown cause with the computer's sentence
+  ¿Mover Harbour walk a Garden?
+    Harbour walk is being restored.
+  [Cerrar]
+
+An unknown cause
+  ¿Mover Harbour walk a Garden?
+    «Fonsos y proyectos» necesita un momento. No tienes que hacer nada.
+  [Cerrar]
+
+Something that is no cause
+  ¿Mover Harbour walk a Garden?
+    No se ha podido mover el proyecto.
+  [Cerrar]
+
+A preview that can't be read
+  ¿Mover Harbour walk a Garden?
+    Ahora mismo no se puede ver qué cambiaría al mover el proyecto.
+  [Reintentar]  [Cerrar]
+
+On its way
+  ¿Mover Harbour walk a Garden?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+    (working)
+  [Mover (check) (off)]  [Cerrar]
+
+Moved
+  Espacio de trabajo: Garden [Cambiar]
+
+Something has changed
+  ¿Mover Harbour walk a Garden?
+    Algo ha cambiado mientras tanto. Vuelve a mirarlo.
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+  [Mover (check)]  [Cancelar]
+
+Declined
+  ¿Mover Harbour walk a Garden?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+    (working)
+  [Mover (check) (off)]  [Cancelar]
+
+Refused: hub_unavailable
+  ¿Mover Harbour walk a Garden?
+    Tus equipos no pueden ponerse de acuerdo ahora mismo. No se ha movido nada. Vuelve a intentarlo dentro de un momento.
+  [Reintentar]  [Cerrar]
+
+Refused: not_found
+  ¿Mover Harbour walk a Garden?
+    Este proyecto ya no existe.
+  [Cerrar]
+
+Refused: unknown_workspace
+  ¿Mover Harbour walk a Garden?
+    Este espacio de trabajo ya no existe. Elige otro.
+  [Cerrar]
+
+Refused: write_not_permitted
+  ¿Mover Harbour walk a Garden?
+    Este dispositivo no tiene permiso para mover proyectos en studio.
+  [Cerrar]
+
+Refused: odd
+  ¿Mover Harbour walk a Garden?
+    The computer's own sentence.
+  [Cerrar]
+
+Refused: odd
+  ¿Mover Harbour walk a Garden?
+    No se ha podido mover el proyecto.
+  [Cerrar]
+
+Refused here: write_not_permitted
+  ¿Mover Harbour walk a Garden?
+    Este dispositivo no tiene permiso para mover proyectos en este equipo.
+  [Cerrar]
+
+Refused on a computer without a name: write_not_permitted
+  ¿Mover Harbour walk a Garden?
+    Este dispositivo no tiene permiso para mover proyectos en ese equipo.
+  [Cerrar]
+
+The answer got lost
+  ¿Mover Harbour walk a Garden?
+    Juniper y Wren van con el proyecto. El proyecto conserva sus carpetas y sus propios recuerdos.
+    Las reglas y los recuerdos compartidos de Home se quedan allí. Tras el cambio, el proyecto usará las reglas y los recuerdos compartidos de Garden.
+    Juniper depende de Cedar, que está en el espacio de trabajo Home. Ese vínculo termina al mover el proyecto. A partir de entonces, Juniper dependerá de ti.
+    (working)
+  [Mover (check) (off)]  [Cerrar]
+
+Nobody knows
+  ¿Mover Harbour walk a Garden?
+    Todavía no se sabe si el proyecto se ha movido.
+  [Reintentar (check)]  [Cerrar]
+
+Somebody has moved it since
+  Espacio de trabajo: Orchard [Cambiar]

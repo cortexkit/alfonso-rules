@@ -1,0 +1,84 @@
+{
+  "schema": "cortexkit.causes/v1",
+  "owner": "wernicke",
+  "causes": [
+    {
+      "code": "switch_on_bots",
+      "group": "settings",
+      "about": "Restored bots stay off until the person is ready to use them on this computer.",
+      "values": [{ "name": "count", "type": "count" }]
+    }
+  ],
+  "phrases": [
+    {
+      "code": "allow_to_ask",
+      "as": "system_reason",
+      "about": "Let a person on a chat service ask one Fonso. Use the handle when shown, and use the Fonso’s name when known or its ID otherwise.",
+      "values": [
+        { "name": "service", "type": "choice", "options": ["telegram", "discord", "slack"] },
+        { "name": "name", "type": "name" },
+        { "name": "handle", "type": "name", "optional": true },
+        { "name": "fonso", "type": "name", "optional": true },
+        { "name": "fonso_id", "type": "name", "optional": true }
+      ]
+    },
+    {
+      "code": "allow_to_ask_all",
+      "as": "system_reason",
+      "about": "Let a person on a chat service ask all Fonsos, not just one. Use the person’s handle when shown.",
+      "values": [
+        { "name": "service", "type": "choice", "options": ["telegram", "discord", "slack"] },
+        { "name": "name", "type": "name" },
+        { "name": "handle", "type": "name", "optional": true }
+      ]
+    },
+    {
+      "code": "connect_bot",
+      "as": "system_reason",
+      "about": "Connect a new Telegram or Discord bot to one Fonso. The bot’s name is known only on the command line. Use the Fonso’s name when known or its ID otherwise.",
+      "values": [
+        { "name": "service", "type": "choice", "options": ["telegram", "discord", "slack"] },
+        { "name": "bot", "type": "name", "optional": true },
+        { "name": "fonso", "type": "name", "optional": true },
+        { "name": "fonso_id", "type": "name", "optional": true }
+      ]
+    },
+    {
+      "code": "connect_slack_workspace",
+      "as": "system_reason",
+      "about": "Connect the person’s Slack workspace to Chat Bots, before setting up any particular bot.",
+      "values": []
+    },
+    {
+      "code": "make_chat_code",
+      "as": "system_reason",
+      "about": "Make a code that links the person’s own chat account to a bot. Use the Fonso’s name when known or its ID otherwise.",
+      "values": [
+        { "name": "service", "type": "choice", "options": ["telegram", "discord", "slack"] },
+        { "name": "bot", "type": "name" },
+        { "name": "fonso", "type": "name", "optional": true },
+        { "name": "fonso_id", "type": "name", "optional": true }
+      ]
+    },
+    {
+      "code": "set_up_slack_bot",
+      "as": "system_reason",
+      "about": "Set up a Slack bot for one Fonso in an already connected workspace. Use the Fonso’s name when known or its ID otherwise.",
+      "values": [
+        { "name": "fonso", "type": "name", "optional": true },
+        { "name": "fonso_id", "type": "name", "optional": true }
+      ]
+    },
+    {
+      "code": "switch_on_bot",
+      "as": "system_reason",
+      "about": "Start a particular restored bot. Use the Fonso’s name when known or its ID otherwise.",
+      "values": [
+        { "name": "service", "type": "choice", "options": ["telegram", "discord", "slack"] },
+        { "name": "bot", "type": "name" },
+        { "name": "fonso", "type": "name", "optional": true },
+        { "name": "fonso_id", "type": "name", "optional": true }
+      ]
+    }
+  ]
+}

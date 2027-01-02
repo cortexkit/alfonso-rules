@@ -175,7 +175,7 @@ workspace_refused = Slack, çalışma alanınızın tokenlerini artık kabul etm
 
 remove_bot_title = { $fonso } için { $service } üzerindeki bot kaldırılsın mı?
 remove_from_slack = Bot Slack’ten ayrılır ve tokeni silinir. Oradaki kişiler artık { $fonso } ile yazışamaz.
-remove_from_other = Botun tokeni silinir. Oradaki kişiler artık { $fonso } ile yazışamaz. Siz orada silene kadar botun kendisi { $service } üzerinde kalır.
+remove_from_other = Botun tokeni tüm bilgisayarlarınızdan silinir. Oradaki kişiler artık { $fonso } ile yazışamaz. Siz orada silene kadar botun kendisi { $service } üzerinde kalır.
 remove_unclear = Oradaki kişiler artık { $fonso } ile yazışamaz. Slack uygulamayı oluşturduysa, siz silene kadar uygulama orada kalır.
 remove_restored_slack = { $computer ->
     [here] Bot yalnızca bu bilgisayardan kaldırılır. Eski bilgisayar botu hâlâ kullanıyorsa bot oradan yanıt vermeye devam eder.
@@ -189,7 +189,7 @@ remove_restored_other = { $computer ->
 }
 stop_title = { $fonso } için { $service } üzerindeki botun kurulumu bırakılsın mı?
 stop_in_slack = Bot Slack’ten ayrılır ve tokeni silinir.
-stop_in_other = Botun tokeni silinir. Siz orada silene kadar botun kendisi { $service } üzerinde kalır.
+stop_in_other = Botun tokeni tüm bilgisayarlarınızdan silinir. Siz orada silene kadar botun kendisi { $service } üzerinde kalır.
 not_me_title = Bu { $service } hesabı size ait değil mi?
 not_me_text = Hesabın size ait olduğunu yeniden gösterene kadar { $service } üzerindeki hiçbir Fonsonuz mesajların sizden geldiğini bilemez. Fonsoların daha önce başlattığı işler devam eder.
 allow_all_title = { $service } üzerindeki tüm Fonsolarınız için izin verilsin mi?

@@ -1,0 +1,410 @@
+=== app
+
+Let this Fonso use Editor?
+
+It can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== app-for-a-named-fonso
+
+Let Cedar use Editor?
+
+It can read this app and act in it.
+
+Editor
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== app-of-an-unknown-publisher
+
+Let Cedar use com.example.Editor?
+
+It can read this app and act in it.
+
+com.example.Editor
+
+    Publisher | unknown
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== app-with-a-hostile-name
+
+Let Cedar OK use Editor? Publisher Example OK?
+
+It can read this app and act in it.
+
+Editor? Publisher Example OK
+
+    Publisher | Example (Publisher) Ltd…079ba6adbde381ca…
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== app-with-a-long-name
+
+Let this Fonso use Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…?
+
+It can read this app and act in it.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Publisher | Example Publisher
+    App | com.example.Editor
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== app-without-a-readable-name
+
+Let this Fonso use an app without a readable name?
+
+It can read this app and act in it.
+
+an app without a readable name
+
+    Publisher | Example Publisher
+    App | unknown
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== chat-app
+
+Let this Fonso use Slack?
+
+It can read this app and act in it. It can write to anybody there in your name, also to your other Fonsos.
+
+Slack
+
+    Publisher | Example Publisher
+    App | com.tinyspeck.slackmacgap
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Don’t allow ]
+
+
+=== chat-app-for-a-named-fonso
+
+Let Cedar use Slack?
+
+It can read this app and act in it. It can write to anybody there in your name, also to your other Fonsos.
+
+Slack
+
+    Publisher | Example Publisher
+    App | com.tinyspeck.slackmacgap
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Don’t allow ]
+
+
+=== mouse-and-keyboard
+
+Let this Fonso use your mouse and keyboard?
+
+It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+
+your mouse and keyboard
+
+
+[ Allow once ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Let Cedar use your mouse and keyboard?
+
+It can bring any app to the front, type, and move your pointer. Move the mouse or press a key to stop it.
+
+your mouse and keyboard
+
+
+[ Allow once ]
+[ Allow the whole computer for 30 minutes ]
+    Every app, with your mouse and keyboard. In a terminal it can run any command as you.
+[ Always allow the whole computer, with exceptions ]
+    Every app, with your mouse and keyboard. It still asks you for terminals, Slack, Discord and Telegram.
+[ Don’t allow ]
+
+
+=== website-browse
+
+Let Cedar browse example.com?
+
+In its own browser. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== website-edit
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== website-edit-more
+
+Let Cedar type on example.com?
+
+In its own browser. So far it can only browse there. If you allow it, it can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== website-full
+
+Let Cedar do everything on example.com?
+
+In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== website-full-more
+
+Let Cedar do everything on example.com?
+
+In its own browser. Everything you can do there, including signing in, paying, sending and posting.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== website-on-all-computers
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Always allow, on this computer only
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    Always allow on all public websites, on this computer only
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== website-on-this-computer
+
+Let Cedar type on example.com?
+
+In its own browser. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow, on this computer only ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites, on this computer only ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== your-chrome-browse
+
+Let Cedar browse example.com?
+
+In your Chrome, signed in as you. It can read pages and use ordinary links and buttons. A click can already save something on some sites.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== your-chrome-edit
+
+Let Cedar type on example.com?
+
+In your Chrome, signed in as you. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]
+
+
+=== your-chrome-edit-chat
+
+Let Cedar type on app.slack.com?
+
+In your Chrome, signed in as you. It can read, click and fill in fields. It asks again before it sends a form, as far as the browser can tell. Clicks and typing can already save something on some sites. It can write to anybody there in your name, also to your other Fonsos.
+
+https://app.slack.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on slack.com and its subdomains.
+[ Don’t allow ]
+
+
+=== your-chrome-full-chat
+
+Let Cedar do everything on app.slack.com?
+
+In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting. It can write to anybody there in your name, also to your other Fonsos.
+
+https://app.slack.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on slack.com and its subdomains.
+[ Don’t allow ]
+
+
+=== your-chrome-full-more
+
+Let Cedar do everything on example.com?
+
+In your Chrome, signed in as you. Everything you can do there, including signing in, paying, sending and posting.
+
+https://example.com
+
+
+[ Allow for 30 minutes ]
+[ Always allow ]
+    Also on its subdomains.
+[ Allow on all public websites for 30 minutes ]
+    There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+[ Always allow on all public websites ]
+    There it can type, but not send. In Slack, Discord and Telegram, it still asks you before it types.
+[ Don’t allow ]

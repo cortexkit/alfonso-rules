@@ -352,6 +352,34 @@ fn the_window(out: &mut String, seen: &[Seen<'_>], l: Language) {
             say(words::stops_after(l, &computer, others));
         }
     }
+    for computer in [named("Oak server"), named("")] {
+        say(words::rests_on(l, &computer));
+        for reason in ["removed_from_account", "a_word_of_a_later_version"] {
+            let (why, next) = words::rests_because(l, &computer, reason);
+            say(why);
+            assert_eq!(next.is_some(), reason == "removed_from_account");
+            next.into_iter().for_each(&mut say);
+        }
+    }
+    let one = |name: &str| words::RestingHere::One {
+        id: "agent_1".into(),
+        name: name.into(),
+    };
+    for who in [one("Juniper"), one(""), words::RestingHere::Several(3)] {
+        let card = words::rest_card(l, &who);
+        for line in [card.title, card.text, card.add, card.let_work, card.only_if] {
+            say(line);
+        }
+    }
+    let (state, why) = words::rests_here(l);
+    say(state);
+    say(why);
+    for name in ["Juniper", ""] {
+        let (above, open) = words::rests_here_in_chat(l, "agent_1", name);
+        say(above);
+        say(open);
+        say(words::waits_while_resting(l, "agent_1", name));
+    }
 }
 
 fn trouble(parts: &[(&str, bool)]) -> RunState {
@@ -384,7 +412,10 @@ fn the_run(out: &mut String, l: Language) {
     let two = trouble(&[("Model Runner", true), ("Automations", true)]);
     let mixed = trouble(&[("Model Runner", true), ("Automations", false)]);
     let ill = trouble(&[("Model Runner", false)]);
-    let unfinished = RunState::NotFinished { says: None };
+    let [unfinished, once_more] = [false, true].map(|once_more| RunState::NotFinished {
+        once_more,
+        says: None,
+    });
     let states = [
         RunState::Waits(named("Oak server")),
         RunState::Waits(named("")),
@@ -400,6 +431,7 @@ fn the_run(out: &mut String, l: Language) {
         ill.clone(),
         RunState::NothingChanged { says: None },
         unfinished.clone(),
+        once_more,
         RunState::AllowThere,
         RunState::OffNow,
         RunState::Busy,

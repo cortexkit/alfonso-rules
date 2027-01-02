@@ -1,0 +1,21 @@
+let @sam (Sam 'Ortiz') on Slack ask the Fonso with the ID "agent-juniper"
+    “@sam (Sam 'Ortiz')” adlı Slack kullanıcısına artık “agent-juniper” ID’li Fonsoyla yazışma izni vermek
+    Slack kullanıcısı “@sam (Sam 'Ortiz')” artık “agent-juniper” ID’li Fonsoyla yazışabilsin mi?
+let Pat Ellis on Telegram ask all Fonsos
+    “Pat Ellis” adlı Telegram kullanıcısına artık tüm Fonsolarınızla yazışma izni vermek
+    Telegram kullanıcısı “Pat Ellis” artık tüm Fonsolarınızla yazışabilsin mi?
+connect a new Telegram bot to the Fonso with the ID "agent-juniper"
+    yeni bir Telegram botunu “agent-juniper” ID’li Fonsoya bağlamak
+    Yeni bir Telegram botu “agent-juniper” ID’li Fonsoya bağlansın mı?
+connect your Slack workspace to Chat Bots
+    Slack çalışma alanınızı Sohbet Botları bölümüne bağlamak
+    Slack çalışma alanınız Sohbet Botları bölümüne bağlansın mı?
+link your account on Telegram to the bot "Juniper" for the Fonso with the ID "agent-juniper"
+    kendi Telegram hesabınızı “agent-juniper” ID’li Fonsonun “Juniper” adlı botuna bağlamak
+    Kendi Telegram hesabınız “agent-juniper” ID’li Fonsonun “Juniper” adlı botuna bağlansın mı?
+set up the Slack bot for Fonso
+    Fonso adlı Fonso için Slack botunu kurmak
+    Fonso adlı Fonso için Slack botu kurulsun mu?
+switch on the Discord bot "'Oak'" for the Fonso with the ID "agent-juniper"
+    “agent-juniper” ID’li Fonsonun “'Oak'” adlı Discord botunu açmak
+    “agent-juniper” ID’li Fonsonun “'Oak'” adlı Discord botu açılsın mı?

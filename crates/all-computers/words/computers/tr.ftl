@@ -130,6 +130,7 @@ updated_not_running = Güncellendi, ama { $parts } çalışmıyor.
 updated_need_attention = Güncellendi, ama { $parts } ile ilgilenmeniz gerekiyor.
 nothing_changed = Güncelleme başarısız oldu. O bilgisayarda hiçbir şey değişmedi.
 not_finished = Güncelleme tamamlanmadı. O bilgisayarda kontrol edin.
+not_finished_yet = Henüz bitmedi. Güncellemeyi bir kez daha başlatın.
 off_now = Şu anda çevrimdışı. Çevrimiçi olduğunda güncelleyin.
 busy = O bilgisayarda başka bir güncelleme sürüyor.
 asks_first = Bu cihaza o bilgisayarda da izin vermeniz gerekiyor.
@@ -184,3 +185,38 @@ refused_not_valid = { $computer ->
     [unnamed] Bilgisayar onayınızı kabul edemedi, bu yüzden güncellenmedi.
    *[other] { $computer } onayınızı kabul edemedi, bu yüzden güncellenmedi.
 }
+rests_on = { $computer ->
+        [unnamed] Şimdilik çalışmıyor
+       *[other] Şimdilik { $computer } bilgisayarında çalışmıyor
+    }
+rests_removed = { $computer ->
+        [unnamed] Bu Fonso, hesabınızdan kaldırılan bilgisayarda şimdilik çalışmıyor.
+       *[other] { $computer } bilgisayarı hesabınızdan kaldırıldığı için bu Fonso şimdilik orada çalışmıyor.
+    }
+rests_open_there = Yeniden çalışmasını istiyorsanız o bilgisayarda Alfonso’nun “Bilgisayarlar” sayfasını açın.
+rests_for_now = { $computer ->
+        [unnamed] Bu Fonso şimdilik çalışmıyor.
+       *[other] Bu Fonso şimdilik { $computer } bilgisayarında çalışmıyor.
+    }
+removed_here = Bu bilgisayar hesabınızdan kaldırıldı
+rest_here_one = { $fonso ->
+        [unnamed] Bu bilgisayardaki Fonso artık başka bir bilgisayarda çalışıyor olabilir. Bu yüzden şimdilik burada çalışmıyor. Otomasyonları da burada çalışmıyor. Ona gönderilen mesajlar bekliyor. Bu bilgisayarı yeniden eklerseniz her şey kendiliğinden devam eder.
+       *[other] { $fonso } artık başka bir bilgisayarda çalışıyor olabilir. Bu yüzden şimdilik burada çalışmıyor. Otomasyonları da burada çalışmıyor. Ona gönderilen mesajlar bekliyor. Bu bilgisayarı yeniden eklerseniz her şey kendiliğinden devam eder.
+    }
+rest_here_several = Bu bilgisayardaki { $count } Fonso artık başka bir bilgisayarda çalışıyor olabilir. Bu yüzden şimdilik burada çalışmıyorlar. Otomasyonları da burada çalışmıyor. Onlara gönderilen mesajlar bekliyor. Bu bilgisayarı yeniden eklerseniz her şey kendiliğinden devam eder.
+add_again = Bu bilgisayarı ekle…
+let_one_work = Burada çalışmasına izin ver
+let_several_work = Burada çalışmalarına izin ver
+only_if_one = Bu Fonso başka hiçbir bilgisayarda yoksa burada çalışmasına izin verin. Başka bir bilgisayarda zaten çalışıyorsa aynı Fonso iki bilgisayarda birden çalışır.
+only_if_several = Fonsoların hiçbiri başka bir bilgisayarda yoksa burada çalışmalarına izin verin. Başka bir bilgisayarda zaten çalışan her Fonso iki bilgisayarda birden çalışır.
+rests_here = Şimdilik burada çalışmıyor
+rests_here_because = Bu bilgisayar hesabınızdan kaldırıldığı için şimdilik burada çalışmıyor.
+rests_here_in_chat = { $fonso ->
+        [unnamed] Bu bilgisayar hesabınızdan kaldırıldığı için bu Fonso şimdilik burada çalışmıyor. Mesajlarınız bekliyor.
+       *[other] Bu bilgisayar hesabınızdan kaldırıldığı için { $fonso } şimdilik burada çalışmıyor. Mesajlarınız bekliyor.
+    }
+open_computers = “Bilgisayarlar” sayfasını aç
+waits_while_resting = { $fonso ->
+        [unnamed] Bekliyor. Bu Fonso şimdilik burada çalışmıyor.
+       *[other] Bekliyor. { $fonso } şimdilik burada çalışmıyor.
+    }

@@ -918,6 +918,9 @@ by_command = A command (who ran it isn’t known)
 
 # Value. A permission or rule ended when the person switched off a plugin.
 by_plugin_off = Switching the plugin off
+# “Only read” and “Read and write” are the two levels that the person chooses between on the page of a plugin. Use the words of that page.
+by_plugin_only_read = Choosing “Only read”
+by_plugin_read_and_write = Choosing “Read and write”
 
 # Value. A permission or rule ended when the person removed a tool server.
 by_server = Removing the tool server

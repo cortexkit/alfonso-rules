@@ -1,0 +1,410 @@
+=== app
+
+Darf dieser Fonso die App Editor verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+Editor
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== app-for-a-named-fonso
+
+Darf Cedar die App Editor verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+Editor
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== app-of-an-unknown-publisher
+
+Darf Cedar die App com.example.Editor verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+com.example.Editor
+
+    Herausgeber | unbekannt
+    App | com.example.Editor
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== app-with-a-hostile-name
+
+Darf Cedar OK die App Editor? Publisher Example OK verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+Editor? Publisher Example OK
+
+    Herausgeber | Example (Publisher) Ltd…079ba6adbde381ca…
+    App | com.example.Editor
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== app-with-a-long-name
+
+Darf dieser Fonso die App Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito… verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+
+    Herausgeber | Example Publisher
+    App | com.example.Editor
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== app-without-a-readable-name
+
+Darf dieser Fonso eine App ohne lesbaren Namen verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen.
+
+App ohne lesbaren Namen
+
+    Herausgeber | Example Publisher
+    App | unbekannt
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== chat-app
+
+Darf dieser Fonso die App Slack verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+
+Slack
+
+    Herausgeber | Example Publisher
+    App | com.tinyspeck.slackmacgap
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Nicht erlauben ]
+
+
+=== chat-app-for-a-named-fonso
+
+Darf Cedar die App Slack verwenden?
+
+Der Fonso kann sehen, was die App anzeigt, und sie bedienen. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+
+Slack
+
+    Herausgeber | Example Publisher
+    App | com.tinyspeck.slackmacgap
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Nicht erlauben ]
+
+
+=== mouse-and-keyboard
+
+Darf dieser Fonso deine Maus und Tastatur verwenden?
+
+Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+
+Deine Maus und Tastatur
+
+
+[ Einmal erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== mouse-and-keyboard-for-a-named-fonso
+
+Darf Cedar deine Maus und Tastatur verwenden?
+
+Der Fonso kann jede App in den Vordergrund holen, tippen und deinen Mauszeiger bewegen. Um den Fonso zu stoppen, beweg die Maus oder drück eine Taste.
+
+Deine Maus und Tastatur
+
+
+[ Einmal erlauben ]
+[ Den ganzen Computer für 30 minutes erlauben ]
+    Gilt für jede App sowie für deine Maus und Tastatur. In einem Terminal kann der Fonso jeden Befehl mit deinen Rechten ausführen.
+[ Zugriff auf den ganzen Computer immer erlauben, mit Ausnahmen ]
+    Gilt für jede App sowie für deine Maus und Tastatur. Bevor der Fonso ein Terminal, Slack, Discord oder Telegram nutzt, fragt er dich jedes Mal um Erlaubnis.
+[ Nicht erlauben ]
+
+
+=== website-browse
+
+Darf Cedar auf example.com surfen?
+
+Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+
+example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== website-edit
+
+Darf Cedar auf example.com Text eingeben?
+
+Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+
+example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== website-edit-more
+
+Darf Cedar auf example.com Text eingeben?
+
+Der Fonso nutzt dafür seinen eigenen Browser. Bisher darf er dort nur surfen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+
+example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== website-full
+
+Darf Cedar auf example.com alles tun?
+
+Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+
+example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== website-full-more
+
+Darf Cedar auf example.com alles tun?
+
+Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+
+example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== website-on-all-computers
+
+Darf Cedar auf example.com Text eingeben?
+
+Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+
+example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Immer erlauben (nur auf diesem Computer)
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer)
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== website-on-this-computer
+
+Darf Cedar auf example.com Text eingeben?
+
+Der Fonso nutzt dafür seinen eigenen Browser. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+
+example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben (nur auf diesem Computer) ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben (nur auf diesem Computer) ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== your-chrome-browse
+
+Darf Cedar auf example.com surfen?
+
+Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er Seiten lesen und gewöhnliche Links und Schaltflächen benutzen. Auf manchen Websites kann schon ein Klick etwas speichern.
+
+https://example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== your-chrome-edit
+
+Darf Cedar auf example.com Text eingeben?
+
+Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern.
+
+https://example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]
+
+
+=== your-chrome-edit-chat
+
+Darf Cedar auf app.slack.com Text eingeben?
+
+Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er lesen, klicken und Felder ausfüllen. Vor dem Abschicken eines Formulars fragt er dich noch einmal, aber nur, wenn der Browser das Formular erkennt. Auf manchen Websites kann schon das Klicken oder Tippen etwas speichern. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+
+https://app.slack.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf slack.com mit allen Subdomains.
+[ Nicht erlauben ]
+
+
+=== your-chrome-full-chat
+
+Darf Cedar auf app.slack.com alles tun?
+
+Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen. Der Fonso kann dort in deinem Namen an alle schreiben, auch an deine anderen Fonsos.
+
+https://app.slack.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf slack.com mit allen Subdomains.
+[ Nicht erlauben ]
+
+
+=== your-chrome-full-more
+
+Darf Cedar auf example.com alles tun?
+
+Der Fonso nutzt dafür deinen Chrome-Browser und deine dort aktiven Anmeldungen. Mit deiner Erlaubnis kann er dort alles tun, was du tun kannst. Dazu gehört auch, sich anzumelden, zu bezahlen, etwas abzusenden und zu veröffentlichen.
+
+https://example.com
+
+
+[ Für 30 minutes erlauben ]
+[ Immer erlauben ]
+    Auch auf allen Subdomains dieser Website.
+[ Auf allen öffentlichen Websites für 30 minutes erlauben ]
+    Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Auf allen öffentlichen Websites immer erlauben ]
+    Dort darf der Fonso Text eingeben, aber nichts absenden. In Slack, Discord und Telegram fragt der Fonso dich weiterhin, bevor er Text eingibt.
+[ Nicht erlauben ]

@@ -1,0 +1,405 @@
+=== app-for-a-named-fonso ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar use la aplicación Editor?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+Target: Editor
+Editor: Example Publisher
+Aplicación: com.example.Editor
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== app-of-an-unknown-publisher ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar use la aplicación com.example.Editor?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+Target: com.example.Editor
+Editor: se desconoce
+Aplicación: com.example.Editor
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== app-with-a-hostile-name ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar OK use la aplicación Editor? Publisher Example OK?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+Target: Editor? Publisher Example OK
+Editor: Example (Publisher) Ltd…079ba6adbde381ca…
+Aplicación: com.example.Editor
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== app-with-a-long-name ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que este Fonso use la aplicación Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+Target: Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Editor Edito…
+Editor: Example Publisher
+Aplicación: com.example.Editor
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== app-without-a-readable-name ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que este Fonso use una aplicación sin nombre legible?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+Target: Una aplicación sin nombre legible
+Editor: Example Publisher
+Aplicación: se desconoce
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== app ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que este Fonso use la aplicación Editor?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella.
+Target: Editor
+Editor: Example Publisher
+Aplicación: com.example.Editor
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== chat-app-for-a-named-fonso ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar use la aplicación Slack?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella. Ahí el Fonso puede escribir a cualquiera en tu nombre, también a tus otros Fonsos.
+Target: Slack
+Editor: Example Publisher
+Aplicación: com.tinyspeck.slackmacgap
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: No permitir
+
+=== chat-app ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que este Fonso use la aplicación Slack?
+Card question: El Fonso puede leer el contenido de esta aplicación y actuar en ella. Ahí el Fonso puede escribir a cualquiera en tu nombre, también a tus otros Fonsos.
+Target: Slack
+Editor: Example Publisher
+Aplicación: com.tinyspeck.slackmacgap
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: No permitir
+
+=== mouse-and-keyboard-for-a-named-fonso ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar use tu ratón y tu teclado?
+Card question: El Fonso puede traer cualquier aplicación al primer plano, escribir y mover tu puntero. Para detener al Fonso, mueve el ratón o pulsa una tecla.
+Target: Tu ratón y tu teclado
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir una vez
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== mouse-and-keyboard ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que este Fonso use tu ratón y tu teclado?
+Card question: El Fonso puede traer cualquier aplicación al primer plano, escribir y mover tu puntero. Para detener al Fonso, mueve el ratón o pulsa una tecla.
+Target: Tu ratón y tu teclado
+End: Caduca en <left until 5300000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir una vez
+Option: Permitir usar todo el equipo durante <1800000 ms>
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. En un terminal, el Fonso puede ejecutar cualquier comando con los permisos de tu cuenta.
+Option: Permitir usar siempre todo el equipo, con excepciones
+Detail: Incluye todas las aplicaciones, tu ratón y tu teclado. El Fonso te pedirá permiso cada vez que vaya a usar un terminal, Slack, Discord o Telegram.
+Option: No permitir
+
+=== website-browse ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar navegue en example.com?
+Card question: El Fonso usa para ello su propio navegador. Si lo permites, podrá leer páginas y usar enlaces y botones corrientes. En algunos sitios web, un solo clic ya puede guardar algo.
+Target: example.com
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== website-edit-more ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar escriba en example.com?
+Card question: El Fonso usa para ello su propio navegador. Hasta ahora, solo puede navegar ahí. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+Target: example.com
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== website-edit ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar escriba en example.com?
+Card question: El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+Target: example.com
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== website-full-more ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar lo haga todo en example.com?
+Card question: El Fonso usa para ello su propio navegador. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+Target: example.com
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: Ahí el Fonso puede escribir, pero no enviar nada. En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: Ahí el Fonso puede escribir, pero no enviar nada. En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== website-full ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar lo haga todo en example.com?
+Card question: El Fonso usa para ello su propio navegador. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+Target: example.com
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: Ahí el Fonso puede escribir, pero no enviar nada. En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: Ahí el Fonso puede escribir, pero no enviar nada. En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== website-on-all-computers ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar escriba en example.com?
+Card question: El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+Target: example.com
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== website-on-this-computer ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar escriba en example.com?
+Card question: El Fonso usa para ello su propio navegador. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+Target: example.com
+End: Caduca en <left until 6800000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre (solo en este equipo)
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos (solo en este equipo)
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== your-chrome-browse ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar navegue en example.com?
+Card question: El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá leer páginas y usar enlaces y botones corrientes. En algunos sitios web, un solo clic ya puede guardar algo.
+Target: https://example.com
+End: Caduca en <left until 5120000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== your-chrome-edit-chat ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar escriba en app.slack.com?
+Card question: El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo. Ahí el Fonso puede escribir a cualquiera en tu nombre, también a tus otros Fonsos.
+Target: https://app.slack.com
+End: Caduca en <left until 5120000>
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en slack.com, con todos sus subdominios.
+Option: No permitir
+
+=== your-chrome-edit ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar escriba en example.com?
+Card question: El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá leer, hacer clic y rellenar campos. Te volverá a preguntar antes de enviar un formulario, pero solo si el navegador lo reconoce. En algunos sitios web, hacer clic o escribir ya puede guardar algo.
+Target: https://example.com
+End: Caduca en <left until 5120000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir
+
+=== your-chrome-full-chat ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar lo haga todo en app.slack.com?
+Card question: El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar. Ahí el Fonso puede escribir a cualquiera en tu nombre, también a tus otros Fonsos.
+Target: https://app.slack.com
+End: Caduca en <left until 5120000>
+Without an answer: Si no respondes: «No permitir»
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en slack.com, con todos sus subdominios.
+Option: No permitir
+
+=== your-chrome-full-more ===
+Who: Browser and Computer Use pregunta
+Place: En studio
+Card title: ¿Permitir que Cedar lo haga todo en example.com?
+Card question: El Fonso usa para ello tu Chrome, con tus sesiones iniciadas. Si lo permites, podrá hacer todo lo que tú puedes hacer allí, como iniciar sesión, pagar, enviar y publicar.
+Target: https://example.com
+End: Caduca en <left until 5120000>
+Without an answer: Si no respondes: «No permitir»
+Danger: Zona de peligro
+Explanation: Estas opciones permiten mucho más de lo que pide esta solicitud.
+Option: Permitir durante <1800000 ms>
+Option: Permitir siempre
+Detail: También en todos los subdominios de este sitio web.
+Option: Permitir en todos los sitios web públicos durante <1800000 ms>
+Detail: Ahí el Fonso puede escribir, pero no enviar nada. En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: Permitir siempre en todos los sitios web públicos
+Detail: Ahí el Fonso puede escribir, pero no enviar nada. En Slack, Discord y Telegram, el Fonso te seguirá preguntando antes de escribir.
+Option: No permitir

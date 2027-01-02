@@ -21,6 +21,18 @@
       "values": []
     },
     {
+      "code": "agent_rests",
+      "group": "settings",
+      "about": "This computer was removed from the person's account, so this Fonso rests here. Its automations go on by themselves once the computer is added again or somebody lets it work here.",
+      "values": []
+    },
+    {
+      "code": "agent_rests_other",
+      "group": "settings",
+      "about": "This Fonso rests on this computer for now, for a reason that this version doesn't know.",
+      "values": []
+    },
+    {
       "code": "agent_retired",
       "group": "not_found",
       "about": "This automation needs a Fonso that has been retired.",

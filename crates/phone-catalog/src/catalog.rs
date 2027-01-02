@@ -8,6 +8,7 @@ use crate::{
     computers::{Changed, Computers},
     disk,
     events::{Event, Kept, Now, Order},
+    link::Named,
     list::Rows,
     names::PackageId,
     package::{Around, Called, package},
@@ -175,6 +176,14 @@ impl Catalog {
             rows: &self.rows,
         };
         Some(package(row, &around))
+    }
+
+    /// Which package this name stands for, for a link from the website ([`linked`](crate::linked)). Ask again after every event, as for the
+    /// page itself. The catalog has to be open, or nothing is read.
+    ///
+    /// Only the public list counts, because that's where the link comes from. In it a name stands for one package only.
+    pub fn named(&self, name: &str) -> Named {
+        self.public.named(name)
     }
 
     fn arrange(&mut self, changed: &Changed, is_other_list: bool) {

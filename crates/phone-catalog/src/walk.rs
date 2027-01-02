@@ -14,6 +14,7 @@ use crate::{
     events::{FetchId, Fetched, Kept, Order},
     json::Unexpected,
     limits,
+    link::Named,
     names::PackageId,
     public::{Listing, read_page},
     turn::{Rest, Turn},
@@ -110,6 +111,23 @@ impl Public {
             && self.trouble.is_none()
             && self.ended_at.is_some()
             && self.rows.iter().all(|row| row.is_new)
+    }
+
+    pub fn named(&self, name: &str) -> Named {
+        let ids = self.rows.iter().map(|row| &row.listing.id);
+        if let Some(id) = ids.into_iter().find(|id| &*id.name == name) {
+            return Named::Here(id.clone());
+        }
+        if self.is_whole_and_new() && !self.is_reading() {
+            return Named::Missing;
+        }
+        // Before the first walk nothing has gone wrong either.
+        let has_failed = self.trouble.is_some() || self.is_cut || self.ended_at.is_some();
+        if self.is_reading() || !has_failed {
+            Named::Reading
+        } else {
+            Named::NotKnown
+        }
     }
 
     /// The person looks at the catalog.

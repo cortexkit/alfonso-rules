@@ -110,6 +110,9 @@ pub enum RunState {
     },
     /// The update failed or was cut off, and something may be half done there.
     NotFinished {
+        /// The computer says that some parts are updated and nothing is worse than before. Then starting the update there once more finishes it,
+        /// and nobody has to look for anything.
+        once_more: bool,
         /// What the computer says about it itself.
         says: Option<Served>,
     },
@@ -955,7 +958,10 @@ fn ended(all: &[Seen<'_>], snapshot: &Snapshot, apply: &Apply) -> RunState {
             }
         }
         CameTo::NothingChanged => RunState::NothingChanged { says: says() },
-        CameTo::NotFinished => RunState::NotFinished { says: says() },
+        CameTo::NotFinished { once_more } => RunState::NotFinished {
+            once_more,
+            says: says(),
+        },
         CameTo::Succeeded => {
             let parts = troubled(all, snapshot, apply.worse.as_deref());
             if parts.is_empty() {

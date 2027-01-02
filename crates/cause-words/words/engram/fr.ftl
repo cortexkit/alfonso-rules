@@ -188,6 +188,9 @@ cloud_unavailable = Le service de sauvegarde était inaccessible ou n’a pas pu
 
 cloud_unreachable = L’ordinateur n’a pas pu joindre le service de sauvegarde.
 
+control_chain_full = Impossible d’ajouter un autre ordinateur à ce compte : sa liste de modifications est pleine. Votre sauvegarde n’est pas touchée.
+    .help = Écrivez à help@cortexkit.io depuis l’adresse e-mail de votre compte pour demander plus de place dans la liste.
+
 export_cloud_not_configured = { $computer ->
         [here] Cet ordinateur n’est pas configuré pour exporter des sauvegardes depuis le cloud.
         [unnamed] L’ordinateur concerné n’est pas configuré pour exporter des sauvegardes depuis le cloud.

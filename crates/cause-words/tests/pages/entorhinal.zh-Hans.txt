@@ -75,6 +75,18 @@ reports_across_workspaces
 
 Phrases
 
+always_approve_for_workspace (button)
+    all: 始终允许向此工作区添加项目
+
+approve_once (button)
+    all: 允许一次
+
+approve_outside_publishers_here (sentence)
+    all: 如果你允许，这台电脑也会信任此处列出的外部发布者，仅限本次安装。
+
+approve_project_folder_here (sentence)
+    all: 添加后，这台电脑上的所有 Fonso 都可以使用该项目的文件夹。
+
 ask_create_project (sentence)
     all: 要在“model.json”上创建项目“model.json”吗？
 
@@ -107,3 +119,66 @@ ask_mail_widen (sentence)
 
 ask_move_project_to_workspace (sentence)
     all: 要在“model.json”上将项目“model.json”移到工作区“model.json”吗？
+
+catalog_kind (label)
+    all: 能力
+    kind flow: 自动化
+    kind memory_profile: 记忆配置
+    kind persona: 角色设定
+    kind plugin: 插件
+    kind role: 角色
+    kind skill: 技能
+
+catalog_module_kind (label)
+    all: 能力（model.json）
+    kind flow: 自动化（model.json）
+    kind memory_profile: 记忆配置（model.json）
+    kind persona: 角色设定（model.json）
+    kind plugin: 插件（model.json）
+    kind role: 角色（model.json）
+    kind skill: 技能（model.json）
+
+create_workspace_prompt (sentence)
+    all: model.json 想创建工作区“model.json”。
+
+create_workspace_title (title)
+    all: model.json：创建工作区 model.json
+
+deny (button)
+    all: 不允许
+
+github_skill_commit (value)
+    all: 提交：model.json
+
+github_skill_hash (value)
+    all: SHA-256：model.json
+
+github_skill_label (label)
+    all: GitHub 技能（Fonso 与项目）
+
+github_skill_not_checked (sentence)
+    all: 来自 GitHub。CortexKit 不会检查它，也无法将其撤回。
+
+install_has_unapproved_publisher (sentence)
+    all: 其中包含一个外部发布者提供的软件包，你还没有批准该发布者。
+
+install_packages_prompt (sentence)
+    all: model.json 想安装 model.json。
+
+install_packages_title (title)
+    all: model.json：安装 model.json
+
+outside_publisher (label)
+    all: 外部发布者
+
+project_kind (label)
+    all: 项目类型
+
+register_project_prompt (sentence)
+    all: model.json 想添加项目“model.json”。
+
+register_project_title (title)
+    all: model.json：添加项目 model.json
+
+trust_publisher_for_install (button)
+    all: 安装并仅在本次安装中信任此发布者

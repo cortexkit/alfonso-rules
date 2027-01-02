@@ -584,6 +584,22 @@ no_program_fits
 no_program_for_messages
     all: Bir Fonso için yazılan mesajlar iletilemedi, çünkü onları alacak bir program yoktu. Mesajlar saklanıyor ve bir program hazır olur olmaz iletilecek.
 
+older_messages_cannot_move_now
+    all: Lark ile olan sohbetiniz şu anda başka bir programa geçemiyor.
+        help: Daha sonra yeniden deneyin.
+    fonso without a name: Bu Fonso ile olan sohbetiniz şu anda başka bir programa geçemiyor.
+        help: Daha sonra yeniden deneyin.
+
+older_messages_damaged
+    all: Lark ile sohbetinizdeki eski mesajların bir kısmı eksik veya bozuk. Bu yüzden sohbet başka bir programa geçemiyor. Lark şimdiki programında çalışmaya devam ediyor.
+    fonso without a name: Bu Fonso ile sohbetinizdeki eski mesajların bir kısmı eksik veya bozuk. Bu yüzden sohbet başka bir programa geçemiyor. Fonso şimdiki programında çalışmaya devam ediyor.
+
+older_messages_need_summary
+    all: Lark ile olan eski mesajlarınızın bir kısmı, sohbetin geçmişi yeniden özetlenmeden diğer programa geçemiyor.
+        help: Özet otomatik olarak oluşturulur. Daha sonra yeniden deneyin.
+    fonso without a name: Bu Fonso ile olan eski mesajlarınızın bir kısmı, sohbetin geçmişi yeniden özetlenmeden diğer programa geçemiyor.
+        help: Özet otomatik olarak oluşturulur. Daha sonra yeniden deneyin.
+
 older_messages_need_update
     all: Lark ile olan eski mesajlarınız henüz diğer programa geçemiyor.
         help: CortexKit yazılımını güncelleyip yeniden deneyin.

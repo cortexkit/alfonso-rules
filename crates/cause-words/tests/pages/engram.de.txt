@@ -260,6 +260,10 @@ cloud_unavailable
 cloud_unreachable
     here: Der Computer konnte den Sicherungsdienst nicht erreichen.
 
+control_chain_full
+    here: Diesem Konto lässt sich kein weiterer Computer hinzufügen, weil die Liste der Kontoänderungen voll ist. Deine Sicherung ist davon nicht betroffen.
+        help: Schreib von der E-Mail-Adresse deines Kontos an help@cortexkit.io und bitte um mehr Platz in der Liste.
+
 export_cloud_not_configured
     here: Dieser Computer ist nicht dafür eingerichtet, Sicherungen aus der Cloud zu exportieren.
     on studio: studio ist nicht dafür eingerichtet, Sicherungen aus der Cloud zu exportieren.

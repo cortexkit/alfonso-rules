@@ -67,3 +67,41 @@ ask_mail_move = 要在“{ $computer }”上将发往“{ $address }”的邮件
 ask_mail_move_and_limit = 要在“{ $computer }”上将发往“{ $address }”的邮件重新分配给“{ $fonso }”，并收回它在所有电脑上读取其他邮件的权限吗？
 ask_mail_widen = 要允许“{ $fonso }”在“{ $computer }”上读取发往“{ $address }”但它目前无法读取的邮件吗？
 ask_mail_lift_limit = 要让“{ $fonso }”在允许这样做的每台电脑上再次通过 Gmail 和 Apple Mail 访问所有邮件吗？
+
+always_approve_for_workspace = 始终允许向此工作区添加项目
+approve_once = 允许一次
+approve_outside_publishers_here = 如果你允许，这台电脑也会信任此处列出的外部发布者，仅限本次安装。
+approve_project_folder_here = 添加后，这台电脑上的所有 Fonso 都可以使用该项目的文件夹。
+catalog_kind = { $kind ->
+    [ability] 能力
+    [flow] 自动化
+    [memory_profile] 记忆配置
+    [persona] 角色设定
+    [plugin] 插件
+    [role] 角色
+   *[skill] 技能
+}
+catalog_module_kind = { $kind ->
+    [ability] 能力（{ $name }）
+    [flow] 自动化（{ $name }）
+    [memory_profile] 记忆配置（{ $name }）
+    [persona] 角色设定（{ $name }）
+    [plugin] 插件（{ $name }）
+    [role] 角色（{ $name }）
+   *[skill] 技能（{ $name }）
+}
+create_workspace_prompt = { $caller } 想创建工作区“{ $target }”。
+create_workspace_title = { $caller }：创建工作区 { $target }
+deny = 不允许
+github_skill_commit = 提交：{ $commit }
+github_skill_hash = SHA-256：{ $hash }
+github_skill_label = GitHub 技能（{ -fonsos-and-projects }）
+github_skill_not_checked = 来自 GitHub。CortexKit 不会检查它，也无法将其撤回。
+install_has_unapproved_publisher = 其中包含一个外部发布者提供的软件包，你还没有批准该发布者。
+install_packages_prompt = { $caller } 想安装 { $target }。
+install_packages_title = { $caller }：安装 { $target }
+outside_publisher = 外部发布者
+project_kind = 项目类型
+register_project_prompt = { $caller } 想添加项目“{ $target }”。
+register_project_title = { $caller }：添加项目 { $target }
+trust_publisher_for_install = 安装并仅在本次安装中信任此发布者

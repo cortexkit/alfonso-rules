@@ -188,6 +188,9 @@ cloud_unavailable = No se ha podido conectar con el servicio de copias de seguri
 
 cloud_unreachable = El equipo no ha podido conectar con el servicio de copias de seguridad.
 
+control_chain_full = No se puede añadir otro equipo a esta cuenta porque su lista de cambios está llena. Tu copia de seguridad no se ve afectada.
+    .help = Escribe a help@cortexkit.io desde la dirección de correo de tu cuenta y pide más espacio en la lista.
+
 export_cloud_not_configured = { $computer ->
         [here] Este equipo no está configurado para exportar copias de seguridad desde la nube.
         [unnamed] Ese equipo no está configurado para exportar copias de seguridad desde la nube.

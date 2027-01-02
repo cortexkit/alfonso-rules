@@ -401,6 +401,20 @@ no_program_fits = { $computer ->
     }
     .help = Vérifiez que « { -model-runner } » est en marche ou installez un autre programme d’agents.
 no_program_for_messages = Des messages pour un Fonso n’ont pas pu être remis, car aucun programme n’était là pour les recevoir. Ils sont conservés et partiront dès qu’un programme sera là.
+older_messages_cannot_move_now = { $fonso ->
+        [unnamed] La discussion de ce Fonso ne peut pas passer dans un autre programme pour le moment.
+       *[other] La discussion de { $fonso } ne peut pas passer dans un autre programme pour le moment.
+    }
+    .help = Réessayez plus tard.
+older_messages_damaged = { $fonso ->
+        [unnamed] Certains anciens messages de ce Fonso manquent ou sont endommagés. Sa discussion ne peut donc pas passer dans un autre programme. Le Fonso continue à travailler dans son programme actuel.
+       *[other] Certains anciens messages de { $fonso } manquent ou sont endommagés. La discussion ne peut donc pas passer dans un autre programme. { $fonso } continue à travailler dans son programme actuel.
+    }
+older_messages_need_summary = { $fonso ->
+        [unnamed] Certains anciens messages de ce Fonso ne pourront passer dans l’autre programme qu’une fois l’historique de la discussion résumé à nouveau.
+       *[other] Certains anciens messages de { $fonso } ne pourront passer dans l’autre programme qu’une fois l’historique de la discussion résumé à nouveau.
+    }
+    .help = Le résumé est généré automatiquement. Réessayez plus tard.
 older_messages_need_update = { $fonso ->
         [unnamed] Les anciens messages de ce Fonso ne peuvent pas encore passer dans l’autre programme.
        *[other] Les anciens messages de { $fonso } ne peuvent pas encore passer dans l’autre programme.

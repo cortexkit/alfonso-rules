@@ -183,6 +183,9 @@ cloud_unavailable = Yedekleme hizmetine ulaşılamadı veya hizmet yanıt vereme
 
 cloud_unreachable = Bilgisayar yedekleme hizmetine ulaşamadı.
 
+control_chain_full = Bu hesabın değişiklik listesi dolu olduğu için başka bir bilgisayar eklenemiyor. Yedeğiniz bundan etkilenmez.
+    .help = Hesabınızın e-posta adresinden help@cortexkit.io adresine yazıp listede daha fazla yer isteyin.
+
 export_cloud_not_configured = { $computer ->
         [here] Bu bilgisayar buluttaki yedekleri dışa aktaracak şekilde ayarlanmamış.
         [unnamed] O bilgisayar buluttaki yedekleri dışa aktaracak şekilde ayarlanmamış.

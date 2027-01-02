@@ -1019,6 +1019,8 @@ release_not_published = Not all of the update is available for this system yet.
     .help = Try again later.
 release_withdrawn = The new version that was waiting isn’t offered any more.
     .help = The next update brings the newest version that’s offered.
+# Below the name “{ -chat-bots }” in the list from which somebody picks what Setup installs.
+chat_bots_detail = Lets your Fonsos answer in Slack, Discord and Telegram.
 # Not a problem: it stands below the name of the part Remote Builds and says what that part does. So the first sentence begins with the verb.
 # A build makes a finished program from its source.
 remote_builds_detail = Runs builds and tests on { -cortexkit }’s build servers. Your account needs access to them.

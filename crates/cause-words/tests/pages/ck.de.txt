@@ -221,6 +221,9 @@ cannot_verify
         help: Versuch es noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
+chat_bots_detail
+    all: Damit können deine Fonsos in Slack, Discord und Telegram antworten.
+
 check_diagnostic
     all: Die Prüfung hat zu „Zugangsdaten-Tresor“ Einzelheiten notiert, die helfen können, wenn du Unterstützung brauchst.
     module without a name: Die Prüfung hat zu „newer-than-this“ Einzelheiten notiert, die helfen können, wenn du Unterstützung brauchst.

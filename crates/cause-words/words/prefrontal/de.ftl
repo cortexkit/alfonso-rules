@@ -401,6 +401,20 @@ no_program_fits = { $computer ->
     }
     .help = Prüfe, ob die „{ -model-runner }“ läuft, oder installiere ein weiteres Agentenprogramm.
 no_program_for_messages = Nachrichten an einen Fonso konnten nicht zugestellt werden, weil kein Programm da war, das sie annimmt. Sie bleiben gespeichert und werden gesendet, sobald ein Programm da ist.
+older_messages_cannot_move_now = { $fonso ->
+        [unnamed] Der Chat dieses Fonsos kann gerade nicht in ein anderes Programm wechseln.
+       *[other] Der Chat von { $fonso } kann gerade nicht in ein anderes Programm wechseln.
+    }
+    .help = Versuch es später noch einmal.
+older_messages_damaged = { $fonso ->
+        [unnamed] Einige ältere Nachrichten dieses Fonsos fehlen oder sind beschädigt, deshalb kann der Chat nicht in ein anderes Programm wechseln. Der Fonso arbeitet in seinem jetzigen Programm weiter.
+       *[other] Einige ältere Nachrichten von { $fonso } fehlen oder sind beschädigt, deshalb kann der Chat nicht in ein anderes Programm wechseln. { $fonso } arbeitet im jetzigen Programm weiter.
+    }
+older_messages_need_summary = { $fonso ->
+        [unnamed] Einige ältere Nachrichten dieses Fonsos lassen sich erst in das andere Programm mitnehmen, wenn der Chatverlauf erneut zusammengefasst wurde.
+       *[other] Einige ältere Nachrichten von { $fonso } lassen sich erst in das andere Programm mitnehmen, wenn der Chatverlauf erneut zusammengefasst wurde.
+    }
+    .help = Die Zusammenfassung wird automatisch erstellt. Versuch es später noch einmal.
 older_messages_need_update = { $fonso ->
         [unnamed] Die älteren Nachrichten dieses Fonsos lassen sich noch nicht in das andere Programm mitnehmen.
        *[other] Die älteren Nachrichten von { $fonso } lassen sich noch nicht in das andere Programm mitnehmen.

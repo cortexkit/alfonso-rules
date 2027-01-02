@@ -221,6 +221,9 @@ cannot_verify
         help: Réessayez. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
+chat_bots_detail
+    all: Permet à vos Fonsos de répondre sur Slack, Discord et Telegram.
+
 check_diagnostic
     all: La vérification a noté des détails sur « Coffre d’identifiants » qui peuvent être utiles si vous demandez de l’aide.
     module without a name: La vérification a noté des détails sur « newer-than-this » qui peuvent être utiles si vous demandez de l’aide.

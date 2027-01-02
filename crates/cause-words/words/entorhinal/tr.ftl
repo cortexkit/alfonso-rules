@@ -68,3 +68,41 @@ ask_mail_move = “{ $computer }” bilgisayarında “{ $address }” adresine 
 ask_mail_move_and_limit = “{ $computer }” bilgisayarında “{ $address }” adresine gelen e-postalar artık “{ $fonso }” adlı Fonsoya atansın ve bu Fonso için tüm bilgisayarlarda diğer e-postalara erişim kaldırılsın mı?
 ask_mail_widen = “{ $fonso }”, “{ $computer }” bilgisayarında “{ $address }” adresine gelen ve şu anda okuyamadığı e-postaları okuyabilsin mi?
 ask_mail_lift_limit = “{ $fonso }”, buna izin veren her bilgisayarda Gmail ve Apple Mail üzerinden tüm e-postalara yeniden erişebilsin mi?
+
+always_approve_for_workspace = Bu çalışma alanına proje eklemeye her zaman izin ver
+approve_once = Bir kez izin ver
+approve_outside_publishers_here = İzin verirseniz bu bilgisayar, burada adı geçen CortexKit dışındaki yayıncılara da yalnızca bu yükleme için güvenir.
+approve_project_folder_here = Bundan sonra bu bilgisayardaki tüm Fonsolar proje klasörünü kullanabilir.
+catalog_kind = { $kind ->
+    [ability] Yetenekler
+    [flow] Otomasyonlar
+    [memory_profile] Bellek profilleri
+    [persona] Personalar
+    [plugin] Eklentiler
+    [role] Roller
+   *[skill] Beceriler
+}
+catalog_module_kind = { $kind ->
+    [ability] Yetenekler ({ $name })
+    [flow] Otomasyonlar ({ $name })
+    [memory_profile] Bellek profilleri ({ $name })
+    [persona] Personalar ({ $name })
+    [plugin] Eklentiler ({ $name })
+    [role] Roller ({ $name })
+   *[skill] Beceriler ({ $name })
+}
+create_workspace_prompt = { $caller }, “{ $target }” adlı çalışma alanını oluşturmak istiyor.
+create_workspace_title = { $caller }: { $target } çalışma alanını oluşturmak
+deny = İzin verme
+github_skill_commit = Commit: { $commit }
+github_skill_hash = SHA-256: { $hash }
+github_skill_label = GitHub becerisi ({ -fonsos-and-projects })
+github_skill_not_checked = GitHub’dan geliyor. CortexKit bu beceriyi denetlemez ve sonradan geri çekemez.
+install_has_unapproved_publisher = Bu yüklemede CortexKit dışından bir yayıncının paketleri de var. Bu yayıncıyı henüz onaylamadınız.
+install_packages_prompt = { $caller }, { $target } paketini yüklemek istiyor.
+install_packages_title = { $caller }: { $target } paketini yüklemek
+outside_publisher = CortexKit dışındaki yayıncı
+project_kind = Proje türü
+register_project_prompt = { $caller }, “{ $target }” adlı projeyi eklemek istiyor.
+register_project_title = { $caller }: { $target } projesini eklemek
+trust_publisher_for_install = Yükle ve bu yayıncıya bu seferlik güven

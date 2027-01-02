@@ -260,6 +260,10 @@ cloud_unavailable
 cloud_unreachable
     here: The computer couldn’t reach the backup service.
 
+control_chain_full
+    here: No other computer can be added to this account, because its list of changes is full. Your backup isn’t affected.
+        help: Write to help@cortexkit.io from your account’s email address and ask for more room in that list.
+
 export_cloud_not_configured
     here: This computer isn’t set up to export from cloud backup.
     on studio: studio isn’t set up to export from cloud backup.

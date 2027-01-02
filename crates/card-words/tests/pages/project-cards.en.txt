@@ -1,0 +1,116 @@
+=== catalog-install-multiple-kinds
+
+Example Fonso: install @cortexkit/plugin-birch@2.0.0
+
+Example Fonso wants to install @cortexkit/plugin-birch@2.0.0.
+
+@cortexkit/plugin-birch@2.0.0
+
+    Service Connections · Plugins · Skills | Birch
+        Connects to birch.example.com
+        You sign in on the service’s own page
+        Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
+        Cedar
+        Connects to cedar.example.com
+        You sign in on the service’s own page
+        Its tools are listed after you connect. Tools that change data ask you first. If the service says that they don’t delete or overwrite anything, these don’t ask: Create draft.
+        Fir
+        Connects to fir.example.com
+        You sign in on the service’s own page
+        Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== catalog-install-picks
+
+Example Fonso: install @cortexkit/plugin-birch@2.0.0
+
+Example Fonso wants to install @cortexkit/plugin-birch@2.0.0. If you allow it, this computer also trusts the outside publishers named here, for this installation only.
+
+@cortexkit/plugin-birch@2.0.0
+
+    Outside publisher | @example · 777777777777
+        @example/skill-fern 1.2.0
+    Plugins (Service Connections) | Birch
+        Connects to birch.example.com
+        You sign in on the service’s own page
+        Its tools are listed after you connect. Each one asks you first, unless the service says that it only reads.
+
+    Which Fonsos may use Birch after this update? Access ends for anyone not picked.
+        ( ) Birch
+
+[ Install and trust this publisher once ]
+[ Don’t allow ]
+
+
+=== create-workspace
+
+Example Fonso: create workspace Example workspace
+
+Example Fonso wants to create the workspace “Example workspace”.
+
+Example workspace
+
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== register-project
+
+Example Fonso: add project Example project
+
+Example Fonso wants to add the project “Example project”.
+
+Example project
+
+    Kind of project | Software
+
+[ Allow once ]
+[ Always allow new projects in this workspace ]
+[ Don’t allow ]
+
+
+=== register-project-approve-folder
+
+Example Fonso: add project Example project
+
+Example Fonso wants to add the project “Example project”. All Fonsos on this computer may then use the project’s folder.
+
+Example project
+
+    Kind of project | Software
+
+[ Allow once ]
+[ Always allow new projects in this workspace ]
+[ Don’t allow ]
+
+
+=== register-project-check
+
+Example Fonso: add project Example project
+
+Example Fonso wants to add the project “Example project”.
+
+Example project
+
+    Kind of project | Software
+
+[ Allow once ]
+[ Don’t allow ]
+
+
+=== register-project-check-approve-folder
+
+Example Fonso: add project Example project
+
+Example Fonso wants to add the project “Example project”. All Fonsos on this computer may then use the project’s folder.
+
+Example project
+
+    Kind of project | Software
+
+[ Allow once ]
+[ Don’t allow ]

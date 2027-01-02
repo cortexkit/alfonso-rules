@@ -1,0 +1,116 @@
+=== catalog-install-multiple-kinds
+
+Example Fonso : installer @cortexkit/plugin-birch@2.0.0
+
+Example Fonso veut installer @cortexkit/plugin-birch@2.0.0.
+
+@cortexkit/plugin-birch@2.0.0
+
+    Service Connections · Extensions · Compétences | Birch
+        Se connecte à birch.example.com
+        Vous vous connectez sur la page du service
+        Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+        Cedar
+        Se connecte à cedar.example.com
+        Vous vous connectez sur la page du service
+        Ses outils sont affichés une fois la connexion établie. Ceux qui modifient des données vous demandent d’abord. Si le service indique qu’ils ne suppriment et n’écrasent rien, ceux-ci ne demandent pas : Create draft.
+        Fir
+        Se connecte à fir.example.com
+        Vous vous connectez sur la page du service
+        Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== catalog-install-picks
+
+Example Fonso : installer @cortexkit/plugin-birch@2.0.0
+
+Example Fonso veut installer @cortexkit/plugin-birch@2.0.0. Si vous l’autorisez, cet ordinateur fera aussi confiance aux éditeurs externes nommés ici, pour cette installation uniquement.
+
+@cortexkit/plugin-birch@2.0.0
+
+    Éditeur externe | @example · 777777777777
+        @example/skill-fern 1.2.0
+    Extensions (Service Connections) | Birch
+        Se connecte à birch.example.com
+        Vous vous connectez sur la page du service
+        Ses outils sont affichés une fois la connexion établie. Chacun vous demande d’abord, sauf si le service indique qu’il ne fait que lire.
+
+    Quels Fonsos peuvent utiliser Birch après cette mise à jour ? Ceux que vous ne choisissez pas perdent l’accès.
+        ( ) Birch
+
+[ Installer et faire confiance à cet éditeur cette fois seulement ]
+[ Ne pas autoriser ]
+
+
+=== create-workspace
+
+Example Fonso : créer l’espace de travail Example workspace
+
+Example Fonso veut créer l’espace de travail « Example workspace ».
+
+Example workspace
+
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== register-project
+
+Example Fonso : ajouter le projet Example project
+
+Example Fonso veut ajouter le projet « Example project ».
+
+Example project
+
+    Type de projet | Software
+
+[ Autoriser une fois ]
+[ Toujours autoriser l’ajout de projets à cet espace de travail ]
+[ Ne pas autoriser ]
+
+
+=== register-project-approve-folder
+
+Example Fonso : ajouter le projet Example project
+
+Example Fonso veut ajouter le projet « Example project ». Tous les Fonsos de cet ordinateur pourront alors utiliser le dossier du projet.
+
+Example project
+
+    Type de projet | Software
+
+[ Autoriser une fois ]
+[ Toujours autoriser l’ajout de projets à cet espace de travail ]
+[ Ne pas autoriser ]
+
+
+=== register-project-check
+
+Example Fonso : ajouter le projet Example project
+
+Example Fonso veut ajouter le projet « Example project ».
+
+Example project
+
+    Type de projet | Software
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]
+
+
+=== register-project-check-approve-folder
+
+Example Fonso : ajouter le projet Example project
+
+Example Fonso veut ajouter le projet « Example project ». Tous les Fonsos de cet ordinateur pourront alors utiliser le dossier du projet.
+
+Example project
+
+    Type de projet | Software
+
+[ Autoriser une fois ]
+[ Ne pas autoriser ]

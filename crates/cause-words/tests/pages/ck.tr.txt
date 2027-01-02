@@ -221,6 +221,9 @@ cannot_verify
         help: Yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
 
+chat_bots_detail
+    all: Fonsolarınızın Slack, Discord ve Telegram’da yanıt vermesini sağlar.
+
 check_diagnostic
     all: Denetim, Kimlik Bilgileri Kasası hakkında, destek istediğinizde işe yarayabilecek ayrıntılar kaydetti.
     module without a name: Denetim, newer-than-this hakkında, destek istediğinizde işe yarayabilecek ayrıntılar kaydetti.

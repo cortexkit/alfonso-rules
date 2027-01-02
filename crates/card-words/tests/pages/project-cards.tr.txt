@@ -1,0 +1,116 @@
+=== catalog-install-multiple-kinds
+
+Example Fonso: @cortexkit/plugin-birch@2.0.0 paketini yüklemek
+
+Example Fonso, @cortexkit/plugin-birch@2.0.0 paketini yüklemek istiyor.
+
+@cortexkit/plugin-birch@2.0.0
+
+    Service Connections · Eklentiler · Beceriler | Birch
+        Bağlandığı yer: birch.example.com
+        Hizmetin kendi sayfasında oturum açarsınız
+        Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+        Cedar
+        Bağlandığı yer: cedar.example.com
+        Hizmetin kendi sayfasında oturum açarsınız
+        Araçları, siz bağlandıktan sonra listelenir. Verileri değiştiren araçlar önce size sorar. Hizmet hiçbir şeyi silmediklerini ve hiçbir şeyin üzerine yazmadıklarını belirtiyorsa şu araçlar sormaz: Create draft.
+        Fir
+        Bağlandığı yer: fir.example.com
+        Hizmetin kendi sayfasında oturum açarsınız
+        Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== catalog-install-picks
+
+Example Fonso: @cortexkit/plugin-birch@2.0.0 paketini yüklemek
+
+Example Fonso, @cortexkit/plugin-birch@2.0.0 paketini yüklemek istiyor. İzin verirseniz bu bilgisayar, burada adı geçen CortexKit dışındaki yayıncılara da yalnızca bu yükleme için güvenir.
+
+@cortexkit/plugin-birch@2.0.0
+
+    CortexKit dışındaki yayıncı | @example · 777777777777
+        @example/skill-fern 1.2.0
+    Eklentiler (Service Connections) | Birch
+        Bağlandığı yer: birch.example.com
+        Hizmetin kendi sayfasında oturum açarsınız
+        Araçları, siz bağlandıktan sonra listelenir. Hizmet bir aracı yalnızca okuyan araç olarak işaretlemediyse o araç önce size sorar.
+
+    Bu güncellemeden sonra hangi Fonsolar Birch eklentisini kullanabilsin? Seçmediğiniz Fonsoların erişimi sona erer.
+        ( ) Birch
+
+[ Yükle ve bu yayıncıya bu seferlik güven ]
+[ İzin verme ]
+
+
+=== create-workspace
+
+Example Fonso: Example workspace çalışma alanını oluşturmak
+
+Example Fonso, “Example workspace” adlı çalışma alanını oluşturmak istiyor.
+
+Example workspace
+
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== register-project
+
+Example Fonso: Example project projesini eklemek
+
+Example Fonso, “Example project” adlı projeyi eklemek istiyor.
+
+Example project
+
+    Proje türü | Software
+
+[ Bir kez izin ver ]
+[ Bu çalışma alanına proje eklemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== register-project-approve-folder
+
+Example Fonso: Example project projesini eklemek
+
+Example Fonso, “Example project” adlı projeyi eklemek istiyor. Bundan sonra bu bilgisayardaki tüm Fonsolar proje klasörünü kullanabilir.
+
+Example project
+
+    Proje türü | Software
+
+[ Bir kez izin ver ]
+[ Bu çalışma alanına proje eklemeye her zaman izin ver ]
+[ İzin verme ]
+
+
+=== register-project-check
+
+Example Fonso: Example project projesini eklemek
+
+Example Fonso, “Example project” adlı projeyi eklemek istiyor.
+
+Example project
+
+    Proje türü | Software
+
+[ Bir kez izin ver ]
+[ İzin verme ]
+
+
+=== register-project-check-approve-folder
+
+Example Fonso: Example project projesini eklemek
+
+Example Fonso, “Example project” adlı projeyi eklemek istiyor. Bundan sonra bu bilgisayardaki tüm Fonsolar proje klasörünü kullanabilir.
+
+Example project
+
+    Proje türü | Software
+
+[ Bir kez izin ver ]
+[ İzin verme ]

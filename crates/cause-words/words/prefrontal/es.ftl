@@ -401,6 +401,20 @@ no_program_fits = { $computer ->
     }
     .help = Comprueba que «{ -model-runner }» esté en marcha o instala otro programa de agentes.
 no_program_for_messages = No se pudieron entregar los mensajes para un Fonso porque no había ningún programa que los recibiera. Se conservan y se entregarán en cuanto haya un programa.
+older_messages_cannot_move_now = { $fonso ->
+        [unnamed] El chat de este Fonso no puede pasar a otro programa en este momento.
+       *[other] El chat de { $fonso } no puede pasar a otro programa en este momento.
+    }
+    .help = Vuelve a intentarlo más tarde.
+older_messages_damaged = { $fonso ->
+        [unnamed] Algunos mensajes antiguos de este Fonso faltan o están dañados, así que el chat no puede pasar a otro programa. El Fonso sigue trabajando en su programa actual.
+       *[other] Algunos mensajes antiguos de { $fonso } faltan o están dañados, así que el chat no puede pasar a otro programa. { $fonso } sigue trabajando en su programa actual.
+    }
+older_messages_need_summary = { $fonso ->
+        [unnamed] Algunos mensajes antiguos de este Fonso no pueden pasar al otro programa hasta que se vuelva a resumir el historial del chat.
+       *[other] Algunos mensajes antiguos de { $fonso } no pueden pasar al otro programa hasta que se vuelva a resumir el historial del chat.
+    }
+    .help = El resumen se genera automáticamente. Vuelve a intentarlo más tarde.
 older_messages_need_update = { $fonso ->
         [unnamed] Los mensajes antiguos de este Fonso aún no pueden pasar al otro programa.
        *[other] Los mensajes antiguos de { $fonso } aún no pueden pasar al otro programa.

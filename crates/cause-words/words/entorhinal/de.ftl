@@ -68,3 +68,41 @@ ask_mail_move = Auf „{ $computer }“ die E-Mails an „{ $address }“ stattd
 ask_mail_move_and_limit = Auf „{ $computer }“ die E-Mails an „{ $address }“ stattdessen „{ $fonso }“ zuweisen und ihm auf allen Computern den Zugriff auf andere E-Mails entziehen?
 ask_mail_widen = „{ $fonso }“ auf „{ $computer }“ erlauben, E-Mails an „{ $address }“ zu lesen, auf die er derzeit keinen Zugriff hat?
 ask_mail_lift_limit = Darf „{ $fonso }“ wieder alle E-Mails über Gmail und Apple Mail nutzen, auf jedem Computer, der es erlaubt?
+
+always_approve_for_workspace = Neue Projekte in diesem Arbeitsbereich immer erlauben
+approve_once = Einmal erlauben
+approve_outside_publishers_here = Wenn du es erlaubst, vertraut dieser Computer auch den hier genannten externen Herausgebern, aber nur für diese Installation.
+approve_project_folder_here = Alle Fonsos auf diesem Computer dürfen dann den Projektordner verwenden.
+catalog_kind = { $kind ->
+    [ability] Fähigkeiten
+    [flow] Automatisierungen
+    [memory_profile] Gedächtnisprofile
+    [persona] Personas
+    [plugin] Plugins
+    [role] Rollen
+   *[skill] Skills
+}
+catalog_module_kind = { $kind ->
+    [ability] Fähigkeiten ({ $name })
+    [flow] Automatisierungen ({ $name })
+    [memory_profile] Gedächtnisprofile ({ $name })
+    [persona] Personas ({ $name })
+    [plugin] Plugins ({ $name })
+    [role] Rollen ({ $name })
+   *[skill] Skills ({ $name })
+}
+create_workspace_prompt = { $caller } möchte den Arbeitsbereich „{ $target }“ erstellen.
+create_workspace_title = { $caller }: Arbeitsbereich { $target } erstellen
+deny = Nicht erlauben
+github_skill_commit = Commit: { $commit }
+github_skill_hash = SHA-256: { $hash }
+github_skill_label = Skill von GitHub ({ -fonsos-and-projects })
+github_skill_not_checked = Von GitHub. CortexKit prüft den Skill nicht und kann ihn nicht zurückziehen.
+install_has_unapproved_publisher = Dazu gehören Pakete von einem externen Herausgeber, den du noch nicht genehmigt hast.
+install_packages_prompt = { $caller } möchte { $target } installieren.
+install_packages_title = { $caller }: { $target } installieren
+outside_publisher = Externer Herausgeber
+project_kind = Art des Projekts
+register_project_prompt = { $caller } möchte das Projekt „{ $target }“ hinzufügen.
+register_project_title = { $caller }: Projekt { $target } hinzufügen
+trust_publisher_for_install = Installieren und diesem Herausgeber nur diesmal vertrauen

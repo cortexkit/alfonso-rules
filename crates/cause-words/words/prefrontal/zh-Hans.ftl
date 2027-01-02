@@ -400,6 +400,20 @@ no_program_fits = { $computer ->
     }
     .help = 请检查“{ -model-runner }”是否正在运行，或安装另一个智能体程序。
 no_program_for_messages = 发给某个 Fonso 的消息未能送达，因为没有程序来接收它们。这些消息会保留，一有程序可用就会送出。
+older_messages_cannot_move_now = { $fonso ->
+        [unnamed] 这个 Fonso 的聊天目前无法换到另一个程序。
+       *[other] { $fonso } 的聊天目前无法换到另一个程序。
+    }
+    .help = 请稍后重试。
+older_messages_damaged = { $fonso ->
+        [unnamed] 这个 Fonso 的一部分旧消息缺失或损坏，因此聊天无法换到另一个程序。这个 Fonso 仍在当前程序中工作。
+       *[other] { $fonso } 的一部分旧消息缺失或损坏，因此聊天无法换到另一个程序。{ $fonso } 仍在当前程序中工作。
+    }
+older_messages_need_summary = { $fonso ->
+        [unnamed] 这个 Fonso 的一部分旧消息要等到聊天记录有了新的摘要，才能带到另一个程序。
+       *[other] { $fonso } 的一部分旧消息要等到聊天记录有了新的摘要，才能带到另一个程序。
+    }
+    .help = 系统会自动生成摘要。请稍后重试。
 older_messages_need_update = { $fonso ->
         [unnamed] 这个 Fonso 的旧消息目前还不能带到另一个程序。
        *[other] { $fonso } 的旧消息目前还不能带到另一个程序。

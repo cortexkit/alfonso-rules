@@ -154,6 +154,17 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.67.0
+
+**The Catalog says “at least” while a computer hasn't heard from the others** (`uses_behind`, from Fonsos and Projects 0.1.192 on), and never that nobody uses a package. Nothing to do.
+
+**New sentences in six languages,** with nothing to do for an app:
+
+- The cards on which a Fonso asks to create a workspace, to add a project or to install packages (Fonsos and Projects, from 0.1.192 on). A card for a package of an outside publisher names that publisher.
+- Three reasons why a chat can't move to another program: its history needs a newer summary first, older messages are missing or damaged, or it can't be done right now (Agent Coordination, from 0.1.25 on).
+- When an account has no room for another computer (Backup and Restore).
+- What Chat Bots does, in the list of parts that Setup offers (CortexKit, from 0.25.83 on).
+
 ### Moving to 0.66.0
 
 **More cases in which a run of updates asks the person** (`all-computers`):

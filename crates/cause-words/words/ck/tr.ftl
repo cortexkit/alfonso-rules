@@ -883,6 +883,7 @@ release_not_published = Bu güncellemenin bu sistem için gereken bazı dosyalar
     .help = Daha sonra yeniden deneyin.
 release_withdrawn = Yüklenmeyi bekleyen yeni sürüm artık sunulmuyor.
     .help = Bir sonraki güncelleme en güncel sürümü getirir.
+chat_bots_detail = Fonsolarınızın Slack, Discord ve Telegram’da yanıt vermesini sağlar.
 remote_builds_detail = Derlemeleri ve testleri { -cortexkit } derleme sunucularında çalıştırır. Hesabınızın bu sunuculara erişimi olması gerekir.
 report_changed = Birlikte gelecekler bu arada değişti.
     .help = Yeniden deneyin ve yeni listeye bakın.

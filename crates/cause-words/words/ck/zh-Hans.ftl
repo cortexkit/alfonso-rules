@@ -880,6 +880,7 @@ release_not_published = 适用于这个系统的更新还有一部分尚未提�
     .help = 请稍后重试。
 release_withdrawn = 等待安装的新版本已不再提供。
     .help = 下一次更新会提供届时可用的版本。
+chat_bots_detail = 让你的 Fonso 能在 Slack、Discord 和 Telegram 上回复消息。
 remote_builds_detail = 在 { -cortexkit } 的构建服务器上构建程序并运行测试。你的账户需要有这些服务器的访问权限。
 report_changed = 会一起过来的内容在此期间有了变化。
     .help = 请重试，并查看新的列表。

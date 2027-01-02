@@ -35,10 +35,14 @@ fn every_state_of_a_computer_is_read_whole() {
         for object in objects {
             let snapshot = read(object);
             assert_eq!(snapshot.left_out(), Some(0), "{name}");
-            assert_eq!(snapshot.read_at_ms(), Some(1_798_816_500_000), "{name}");
+            assert_eq!(
+                snapshot.read_at_ms(),
+                object["read_at_ms"].as_i64(),
+                "{name}"
+            );
         }
     }
-    assert_eq!(all.len(), 13);
+    assert_eq!(all.len(), 14);
 }
 
 #[test]
@@ -133,7 +137,14 @@ fn notes_are_read_whole_cut_and_refused() {
 /// run of the other device must not take it for its own.
 #[test]
 fn a_computer_says_whose_yes_its_update_has() {
-    let all = all("snapshots.json");
+    // CortexKit 0.25.82 leaves the plan of an update out when it has ended, and later versions name it. Both mean the same.
+    let older = serde_json::from_slice(&recorded("computer-read-v1.0", "snapshots.json"));
+    for all in [older.unwrap(), all("snapshots.json")] {
+        says_whose_yes_its_update_has(&all);
+    }
+}
+
+fn says_whose_yes_its_update_has(all: &BTreeMap<String, Value>) {
     let plan = "12".repeat(32);
     let stands = |name: &str, device: &str, signed_at_ms: i64| {
         let snapshot = read(&all[name]);
@@ -159,6 +170,27 @@ fn a_computer_says_whose_yes_its_update_has() {
         first("remote_run_failed").0,
         RunState::NothingChanged { says: Some(_) }
     ));
+}
+
+/// The update has ended well, and two minutes later a part that ran before doesn't any more. The next computer waits for the person.
+#[test]
+fn a_part_that_fails_after_the_end_is_trouble() {
+    let all = all("snapshots.json");
+    let plan = "12".repeat(32);
+    let confirmed = [("birch", plan.as_str()), ("oak", plan.as_str())];
+    let run = Run::new(&"ab".repeat(16), 1_798_816_200_000, &confirmed);
+    let birch = read(&all["remote_run_worse_later"]);
+    let oak = read(&all["two_approvals_before_start"]);
+    let stand = where_it_stands(
+        &[on("birch", &birch), on("oak", &oak)],
+        &run,
+        1_798_816_660_000,
+    );
+    assert!(matches!(
+        &stand.lines[0].state,
+        RunState::Trouble { parts } if parts.len() == 1
+    ));
+    assert!(matches!(stand.next, Next::AskToGoOn { .. }));
 }
 
 #[test]

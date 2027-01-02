@@ -401,6 +401,20 @@ no_program_fits = { $computer ->
     }
     .help = { -model-runner } bölümünün çalıştığını kontrol edin veya başka bir ajan programı yükleyin.
 no_program_for_messages = Bir Fonso için yazılan mesajlar iletilemedi, çünkü onları alacak bir program yoktu. Mesajlar saklanıyor ve bir program hazır olur olmaz iletilecek.
+older_messages_cannot_move_now = { $fonso ->
+        [unnamed] Bu Fonso ile olan sohbetiniz şu anda başka bir programa geçemiyor.
+       *[other] { $fonso } ile olan sohbetiniz şu anda başka bir programa geçemiyor.
+    }
+    .help = Daha sonra yeniden deneyin.
+older_messages_damaged = { $fonso ->
+        [unnamed] Bu Fonso ile sohbetinizdeki eski mesajların bir kısmı eksik veya bozuk. Bu yüzden sohbet başka bir programa geçemiyor. Fonso şimdiki programında çalışmaya devam ediyor.
+       *[other] { $fonso } ile sohbetinizdeki eski mesajların bir kısmı eksik veya bozuk. Bu yüzden sohbet başka bir programa geçemiyor. { $fonso } şimdiki programında çalışmaya devam ediyor.
+    }
+older_messages_need_summary = { $fonso ->
+        [unnamed] Bu Fonso ile olan eski mesajlarınızın bir kısmı, sohbetin geçmişi yeniden özetlenmeden diğer programa geçemiyor.
+       *[other] { $fonso } ile olan eski mesajlarınızın bir kısmı, sohbetin geçmişi yeniden özetlenmeden diğer programa geçemiyor.
+    }
+    .help = Özet otomatik olarak oluşturulur. Daha sonra yeniden deneyin.
 older_messages_need_update = { $fonso ->
         [unnamed] Bu Fonso ile olan eski mesajlarınız henüz diğer programa geçemiyor.
        *[other] { $fonso } ile olan eski mesajlarınız henüz diğer programa geçemiyor.

@@ -75,6 +75,18 @@ reports_across_workspaces
 
 Phrases
 
+always_approve_for_workspace (button)
+    all: Neue Projekte in diesem Arbeitsbereich immer erlauben
+
+approve_once (button)
+    all: Einmal erlauben
+
+approve_outside_publishers_here (sentence)
+    all: Wenn du es erlaubst, vertraut dieser Computer auch den hier genannten externen Herausgebern, aber nur für diese Installation.
+
+approve_project_folder_here (sentence)
+    all: Alle Fonsos auf diesem Computer dürfen dann den Projektordner verwenden.
+
 ask_create_project (sentence)
     all: Projekt „model.json“ auf „model.json“ erstellen?
 
@@ -107,3 +119,66 @@ ask_mail_widen (sentence)
 
 ask_move_project_to_workspace (sentence)
     all: Auf „model.json“ das Projekt „model.json“ in den Arbeitsbereich „model.json“ verschieben?
+
+catalog_kind (label)
+    all: Fähigkeiten
+    kind flow: Automatisierungen
+    kind memory_profile: Gedächtnisprofile
+    kind persona: Personas
+    kind plugin: Plugins
+    kind role: Rollen
+    kind skill: Skills
+
+catalog_module_kind (label)
+    all: Fähigkeiten (model.json)
+    kind flow: Automatisierungen (model.json)
+    kind memory_profile: Gedächtnisprofile (model.json)
+    kind persona: Personas (model.json)
+    kind plugin: Plugins (model.json)
+    kind role: Rollen (model.json)
+    kind skill: Skills (model.json)
+
+create_workspace_prompt (sentence)
+    all: model.json möchte den Arbeitsbereich „model.json“ erstellen.
+
+create_workspace_title (title)
+    all: model.json: Arbeitsbereich model.json erstellen
+
+deny (button)
+    all: Nicht erlauben
+
+github_skill_commit (value)
+    all: Commit: model.json
+
+github_skill_hash (value)
+    all: SHA-256: model.json
+
+github_skill_label (label)
+    all: Skill von GitHub (Fonsos und Projekte)
+
+github_skill_not_checked (sentence)
+    all: Von GitHub. CortexKit prüft den Skill nicht und kann ihn nicht zurückziehen.
+
+install_has_unapproved_publisher (sentence)
+    all: Dazu gehören Pakete von einem externen Herausgeber, den du noch nicht genehmigt hast.
+
+install_packages_prompt (sentence)
+    all: model.json möchte model.json installieren.
+
+install_packages_title (title)
+    all: model.json: model.json installieren
+
+outside_publisher (label)
+    all: Externer Herausgeber
+
+project_kind (label)
+    all: Art des Projekts
+
+register_project_prompt (sentence)
+    all: model.json möchte das Projekt „model.json“ hinzufügen.
+
+register_project_title (title)
+    all: model.json: Projekt model.json hinzufügen
+
+trust_publisher_for_install (button)
+    all: Installieren und diesem Herausgeber nur diesmal vertrauen

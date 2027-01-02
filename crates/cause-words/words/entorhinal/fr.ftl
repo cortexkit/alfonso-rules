@@ -69,3 +69,41 @@ ask_mail_move = Réattribuer à « { $fonso } » les e-mails adressés à «
 ask_mail_move_and_limit = Réattribuer à « { $fonso } » les e-mails adressés à « { $address } » sur « { $computer } » et lui retirer l’accès aux autres e-mails sur tous les ordinateurs ?
 ask_mail_widen = Autoriser « { $fonso } » à lire sur « { $computer } » des e-mails adressés à « { $address } » auxquels il n’a pas accès actuellement ?
 ask_mail_lift_limit = Autoriser « { $fonso } » à utiliser de nouveau tous les e-mails via Gmail et Apple Mail, sur chaque ordinateur qui le permet ?
+
+always_approve_for_workspace = Toujours autoriser l’ajout de projets à cet espace de travail
+approve_once = Autoriser une fois
+approve_outside_publishers_here = Si vous l’autorisez, cet ordinateur fera aussi confiance aux éditeurs externes nommés ici, pour cette installation uniquement.
+approve_project_folder_here = Tous les Fonsos de cet ordinateur pourront alors utiliser le dossier du projet.
+catalog_kind = { $kind ->
+    [ability] Capacités
+    [flow] Automatisations
+    [memory_profile] Profils de mémoire
+    [persona] Personas
+    [plugin] Extensions
+    [role] Rôles
+   *[skill] Compétences
+}
+catalog_module_kind = { $kind ->
+    [ability] Capacités ({ $name })
+    [flow] Automatisations ({ $name })
+    [memory_profile] Profils de mémoire ({ $name })
+    [persona] Personas ({ $name })
+    [plugin] Extensions ({ $name })
+    [role] Rôles ({ $name })
+   *[skill] Compétences ({ $name })
+}
+create_workspace_prompt = { $caller } veut créer l’espace de travail « { $target } ».
+create_workspace_title = { $caller } : créer l’espace de travail { $target }
+deny = Ne pas autoriser
+github_skill_commit = Commit : { $commit }
+github_skill_hash = SHA-256 : { $hash }
+github_skill_label = Compétence de GitHub ({ -fonsos-and-projects })
+github_skill_not_checked = Provient de GitHub. CortexKit ne la vérifie pas et ne peut pas la retirer de la circulation.
+install_has_unapproved_publisher = L’installation comprend des paquets d’un éditeur externe que vous n’avez pas encore approuvé.
+install_packages_prompt = { $caller } veut installer { $target }.
+install_packages_title = { $caller } : installer { $target }
+outside_publisher = Éditeur externe
+project_kind = Type de projet
+register_project_prompt = { $caller } veut ajouter le projet « { $target } ».
+register_project_title = { $caller } : ajouter le projet { $target }
+trust_publisher_for_install = Installer et faire confiance à cet éditeur cette fois seulement

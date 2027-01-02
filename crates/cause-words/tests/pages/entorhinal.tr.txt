@@ -75,6 +75,18 @@ reports_across_workspaces
 
 Phrases
 
+always_approve_for_workspace (button)
+    all: Bu çalışma alanına proje eklemeye her zaman izin ver
+
+approve_once (button)
+    all: Bir kez izin ver
+
+approve_outside_publishers_here (sentence)
+    all: İzin verirseniz bu bilgisayar, burada adı geçen CortexKit dışındaki yayıncılara da yalnızca bu yükleme için güvenir.
+
+approve_project_folder_here (sentence)
+    all: Bundan sonra bu bilgisayardaki tüm Fonsolar proje klasörünü kullanabilir.
+
 ask_create_project (sentence)
     all: “model.json” bilgisayarında “model.json” adlı proje oluşturulsun mu?
 
@@ -107,3 +119,66 @@ ask_mail_widen (sentence)
 
 ask_move_project_to_workspace (sentence)
     all: “model.json” bilgisayarında “model.json” adlı proje “model.json” çalışma alanına taşınsın mı?
+
+catalog_kind (label)
+    all: Yetenekler
+    kind flow: Otomasyonlar
+    kind memory_profile: Bellek profilleri
+    kind persona: Personalar
+    kind plugin: Eklentiler
+    kind role: Roller
+    kind skill: Beceriler
+
+catalog_module_kind (label)
+    all: Yetenekler (model.json)
+    kind flow: Otomasyonlar (model.json)
+    kind memory_profile: Bellek profilleri (model.json)
+    kind persona: Personalar (model.json)
+    kind plugin: Eklentiler (model.json)
+    kind role: Roller (model.json)
+    kind skill: Beceriler (model.json)
+
+create_workspace_prompt (sentence)
+    all: model.json, “model.json” adlı çalışma alanını oluşturmak istiyor.
+
+create_workspace_title (title)
+    all: model.json: model.json çalışma alanını oluşturmak
+
+deny (button)
+    all: İzin verme
+
+github_skill_commit (value)
+    all: Commit: model.json
+
+github_skill_hash (value)
+    all: SHA-256: model.json
+
+github_skill_label (label)
+    all: GitHub becerisi (Fonsolar ve Projeler)
+
+github_skill_not_checked (sentence)
+    all: GitHub’dan geliyor. CortexKit bu beceriyi denetlemez ve sonradan geri çekemez.
+
+install_has_unapproved_publisher (sentence)
+    all: Bu yüklemede CortexKit dışından bir yayıncının paketleri de var. Bu yayıncıyı henüz onaylamadınız.
+
+install_packages_prompt (sentence)
+    all: model.json, model.json paketini yüklemek istiyor.
+
+install_packages_title (title)
+    all: model.json: model.json paketini yüklemek
+
+outside_publisher (label)
+    all: CortexKit dışındaki yayıncı
+
+project_kind (label)
+    all: Proje türü
+
+register_project_prompt (sentence)
+    all: model.json, “model.json” adlı projeyi eklemek istiyor.
+
+register_project_title (title)
+    all: model.json: model.json projesini eklemek
+
+trust_publisher_for_install (button)
+    all: Yükle ve bu yayıncıya bu seferlik güven

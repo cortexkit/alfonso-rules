@@ -181,6 +181,9 @@ cloud_unavailable = Der Sicherungsdienst war nicht erreichbar oder konnte nicht 
 
 cloud_unreachable = Der Computer konnte den Sicherungsdienst nicht erreichen.
 
+control_chain_full = Diesem Konto lässt sich kein weiterer Computer hinzufügen, weil die Liste der Kontoänderungen voll ist. Deine Sicherung ist davon nicht betroffen.
+    .help = Schreib von der E-Mail-Adresse deines Kontos an help@cortexkit.io und bitte um mehr Platz in der Liste.
+
 export_cloud_not_configured = { $computer ->
         [here] Dieser Computer ist nicht dafür eingerichtet, Sicherungen aus der Cloud zu exportieren.
         [unnamed] Der betreffende Computer ist nicht dafür eingerichtet, Sicherungen aus der Cloud zu exportieren.

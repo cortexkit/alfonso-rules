@@ -75,6 +75,18 @@ reports_across_workspaces
 
 Phrases
 
+always_approve_for_workspace (button)
+    all: Always allow new projects in this workspace
+
+approve_once (button)
+    all: Allow once
+
+approve_outside_publishers_here (sentence)
+    all: If you allow it, this computer also trusts the outside publishers named here, for this installation only.
+
+approve_project_folder_here (sentence)
+    all: All Fonsos on this computer may then use the project’s folder.
+
 ask_create_project (sentence)
     all: Create project “model.json” on “model.json”?
 
@@ -107,3 +119,66 @@ ask_mail_widen (sentence)
 
 ask_move_project_to_workspace (sentence)
     all: Move project “model.json” into the workspace “model.json” on “model.json”?
+
+catalog_kind (label)
+    all: Abilities
+    kind flow: Automations
+    kind memory_profile: Memory profiles
+    kind persona: Personas
+    kind plugin: Plugins
+    kind role: Roles
+    kind skill: Skills
+
+catalog_module_kind (label)
+    all: Abilities (model.json)
+    kind flow: Automations (model.json)
+    kind memory_profile: Memory profiles (model.json)
+    kind persona: Personas (model.json)
+    kind plugin: Plugins (model.json)
+    kind role: Roles (model.json)
+    kind skill: Skills (model.json)
+
+create_workspace_prompt (sentence)
+    all: model.json wants to create the workspace “model.json”.
+
+create_workspace_title (title)
+    all: model.json: create workspace model.json
+
+deny (button)
+    all: Don’t allow
+
+github_skill_commit (value)
+    all: Commit: model.json
+
+github_skill_hash (value)
+    all: SHA-256: model.json
+
+github_skill_label (label)
+    all: GitHub skill (Fonsos and Projects)
+
+github_skill_not_checked (sentence)
+    all: From GitHub. CortexKit doesn’t check it and can’t take it back.
+
+install_has_unapproved_publisher (sentence)
+    all: It includes packages from an outside publisher that you haven’t approved yet.
+
+install_packages_prompt (sentence)
+    all: model.json wants to install model.json.
+
+install_packages_title (title)
+    all: model.json: install model.json
+
+outside_publisher (label)
+    all: Outside publisher
+
+project_kind (label)
+    all: Kind of project
+
+register_project_prompt (sentence)
+    all: model.json wants to add the project “model.json”.
+
+register_project_title (title)
+    all: model.json: add project model.json
+
+trust_publisher_for_install (button)
+    all: Install and trust this publisher once

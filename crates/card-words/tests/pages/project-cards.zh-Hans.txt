@@ -1,0 +1,116 @@
+=== catalog-install-multiple-kinds
+
+Example Fonso：安装 @cortexkit/plugin-birch@2.0.0
+
+Example Fonso 想安装 @cortexkit/plugin-birch@2.0.0。
+
+@cortexkit/plugin-birch@2.0.0
+
+    Service Connections · 插件 · 技能 | Birch
+        连接到 birch.example.com
+        你需要在服务自己的页面上登录
+        连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
+        Cedar
+        连接到 cedar.example.com
+        你需要在服务自己的页面上登录
+        连接后会列出它的工具。会更改数据的工具会先询问你。如果服务标明以下工具不会删除或覆盖任何内容，它们就不会询问：Create draft。
+        Fir
+        连接到 fir.example.com
+        你需要在服务自己的页面上登录
+        连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== catalog-install-picks
+
+Example Fonso：安装 @cortexkit/plugin-birch@2.0.0
+
+Example Fonso 想安装 @cortexkit/plugin-birch@2.0.0。如果你允许，这台电脑也会信任此处列出的外部发布者，仅限本次安装。
+
+@cortexkit/plugin-birch@2.0.0
+
+    外部发布者 | @example · 777777777777
+        @example/skill-fern 1.2.0
+    插件（Service Connections） | Birch
+        连接到 birch.example.com
+        你需要在服务自己的页面上登录
+        连接后会列出它的工具。每个工具都会先询问你，除非服务标明它只读取数据。
+
+    这次更新后，哪些 Fonso 可以使用 Birch？没有选中的 Fonso 会失去访问权限。
+        ( ) Birch
+
+[ 安装并仅在本次安装中信任此发布者 ]
+[ 不允许 ]
+
+
+=== create-workspace
+
+Example Fonso：创建工作区 Example workspace
+
+Example Fonso 想创建工作区“Example workspace”。
+
+Example workspace
+
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== register-project
+
+Example Fonso：添加项目 Example project
+
+Example Fonso 想添加项目“Example project”。
+
+Example project
+
+    项目类型 | Software
+
+[ 允许一次 ]
+[ 始终允许向此工作区添加项目 ]
+[ 不允许 ]
+
+
+=== register-project-approve-folder
+
+Example Fonso：添加项目 Example project
+
+Example Fonso 想添加项目“Example project”。添加后，这台电脑上的所有 Fonso 都可以使用该项目的文件夹。
+
+Example project
+
+    项目类型 | Software
+
+[ 允许一次 ]
+[ 始终允许向此工作区添加项目 ]
+[ 不允许 ]
+
+
+=== register-project-check
+
+Example Fonso：添加项目 Example project
+
+Example Fonso 想添加项目“Example project”。
+
+Example project
+
+    项目类型 | Software
+
+[ 允许一次 ]
+[ 不允许 ]
+
+
+=== register-project-check-approve-folder
+
+Example Fonso：添加项目 Example project
+
+Example Fonso 想添加项目“Example project”。添加后，这台电脑上的所有 Fonso 都可以使用该项目的文件夹。
+
+Example project
+
+    项目类型 | Software
+
+[ 允许一次 ]
+[ 不允许 ]

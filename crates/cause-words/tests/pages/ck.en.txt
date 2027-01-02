@@ -221,6 +221,9 @@ cannot_verify
         help: Try again. If this continues, let CortexKit check itself.
         command: ck doctor
 
+chat_bots_detail
+    all: Lets your Fonsos answer in Slack, Discord and Telegram.
+
 check_diagnostic
     all: The check has noted details about Credential Vault that can help if you ask for support.
     module without a name: The check has noted details about newer-than-this that can help if you ask for support.

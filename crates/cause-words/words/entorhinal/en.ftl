@@ -123,3 +123,84 @@ ask_mail_widen = Let “{ $fonso }” read mail of “{ $address }” on “{ $c
 
 # Before a Fonso that could read only assigned mail may use all mail again. The phones don’t offer it yet.
 ask_mail_lift_limit = Let “{ $fonso }” use all mail again through Gmail and Apple Mail, on every computer that allows it?
+
+## The cards on which a Fonso asks to create a workspace, to add a project or to install packages.
+
+# Allows this Fonso to register projects in the same workspace later without asking again.
+always_approve_for_workspace = Always allow new projects in this workspace
+
+# Approves only the request shown on this card.
+approve_once = Allow once
+
+# With a yes, this computer also trusts the outside publishers that the card names. It holds for the releases in this installation only, not for later ones.
+approve_outside_publishers_here = If you allow it, this computer also trusts the outside publishers named here, for this installation only.
+
+# Adding the project also lets every Fonso on this computer use its folder.
+approve_project_folder_here = All Fonsos on this computer may then use the project’s folder.
+
+# A kind of package, beside the name of the program that will use it: “Service Connections · Plugins · Skills”.
+catalog_kind = { $kind ->
+    [ability] Abilities
+    [flow] Automations
+    [memory_profile] Memory profiles
+    [persona] Personas
+    [plugin] Plugins
+    [role] Roles
+   *[skill] Skills
+}
+
+# The kind of package and the name of the program that will use it.
+catalog_module_kind = { $kind ->
+    [ability] Abilities ({ $name })
+    [flow] Automations ({ $name })
+    [memory_profile] Memory profiles ({ $name })
+    [persona] Personas ({ $name })
+    [plugin] Plugins ({ $name })
+    [role] Roles ({ $name })
+   *[skill] Skills ({ $name })
+}
+
+# A Fonso asks to create the named workspace.
+create_workspace_prompt = { $caller } wants to create the workspace “{ $target }”.
+
+# Shows the Fonso and workspace in a request to create a workspace.
+create_workspace_title = { $caller }: create workspace { $target }
+
+# Declines the request on this card.
+deny = Don’t allow
+
+# Git’s own word for one saved version. $commit is its short number.
+github_skill_commit = Commit: { $commit }
+
+# Shows the SHA-256 digest identifying the exact skill contents being installed.
+github_skill_hash = SHA-256: { $hash }
+
+# Labels the source and version information for a skill installed from GitHub.
+github_skill_label = GitHub skill ({ -fonsos-and-projects })
+
+# About one skill: instructions for a Fonso. “Take it back”: withdraw it later if it turns out to be harmful.
+github_skill_not_checked = From GitHub. CortexKit doesn’t check it and can’t take it back.
+
+# Stands right behind “Juniper wants to install …”. “It” is what would be installed.
+install_has_unapproved_publisher = It includes packages from an outside publisher that you haven’t approved yet.
+
+# $target is the package with its version, for example “@cortexkit/plugin-birch@2.0.0”.
+install_packages_prompt = { $caller } wants to install { $target }.
+
+# Shows the Fonso and the requested package with its exact version on an install card.
+install_packages_title = { $caller }: install { $target }
+
+# A label. Beside it stands whose package it is: “@example · 777777777777”, with its packages in the lines below. Not CortexKit itself.
+outside_publisher = Outside publisher
+
+# Labels what kind of work a new project is for, such as Software. Its Fonsos remember things in the way that fits this kind.
+project_kind = Kind of project
+
+# A Fonso asks to add the named project, so that Fonsos can work in it.
+register_project_prompt = { $caller } wants to add the project “{ $target }”.
+
+# Shows the Fonso and the project that it wants to add.
+register_project_title = { $caller }: add project { $target }
+
+# A button. Installs what the card names, and trusts its outside publisher for this installation only, not for later ones.
+trust_publisher_for_install = Install and trust this publisher once

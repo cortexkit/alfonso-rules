@@ -219,6 +219,11 @@ cloud_unavailable = The backup service couldn’t be reached or couldn’t answe
 # The computer was unable to reach the backup service. Unlike the broader service error, the known problem here is reaching it.
 cloud_unreachable = The computer couldn’t reach the backup service.
 
+# Somebody brings everything back on a new computer, and that computer can’t join the account. Each account keeps a list of its changes, such as an
+# added computer or a changed key, and it has no room for another one. The person can’t see that list. Nothing of the backup is lost.
+control_chain_full = No other computer can be added to this account, because its list of changes is full. Your backup isn’t affected.
+    .help = Write to help@cortexkit.io from your account’s email address and ask for more room in that list.
+
 # The computer is not set up to export from cloud backup. Say nothing about whether cloud backups exist for the account.
 export_cloud_not_configured = { $computer ->
         [here] This computer isn’t set up to export from cloud backup.

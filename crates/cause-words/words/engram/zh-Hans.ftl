@@ -183,6 +183,9 @@ cloud_unavailable = 无法连接备份服务，或备份服务未能响应。
 
 cloud_unreachable = 电脑无法连接备份服务。
 
+control_chain_full = 此账户的变更记录已满，无法再添加电脑。你的备份不受影响。
+    .help = 请用你的账户邮箱写信至 help@cortexkit.io，申请为变更记录增加空间。
+
 export_cloud_not_configured = { $computer ->
         [here] 这台电脑尚未设置从云端备份导出文件。
         [unnamed] 那台电脑尚未设置从云端备份导出文件。

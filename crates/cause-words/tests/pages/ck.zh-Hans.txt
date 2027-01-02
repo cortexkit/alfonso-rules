@@ -221,6 +221,9 @@ cannot_verify
         help: 请重试。如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
 
+chat_bots_detail
+    all: 让你的 Fonso 能在 Slack、Discord 和 Telegram 上回复消息。
+
 check_diagnostic
     all: 检查记录了有关“凭据保险库”的一些详细信息，在你寻求支持时可能有用。
     module without a name: 检查记录了有关“newer-than-this”的一些详细信息，在你寻求支持时可能有用。

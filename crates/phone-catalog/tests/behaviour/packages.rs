@@ -706,6 +706,31 @@ fn everybody_who_uses_it_has_a_way_to_their_page() {
     );
 }
 
+/// Otherwise the page says that nobody uses it, and somebody takes it away from a Fonso on another computer.
+#[test]
+fn a_computer_that_has_not_heard_from_the_others_never_says_all() {
+    let nobody =
+        json!({"used_by": {"agents": [], "projects": [], "computer": []}, "selected": true});
+    let whole = installed(&[row(nobody)]);
+    let behind = with(whole.clone(), json!({"uses_behind": true}));
+    let mut phone = Phone::read(&[], std::slice::from_ref(&whole));
+    let says_all = |phone: &Phone| {
+        let page = phone.package(NAME);
+        (
+            page.users.is_all,
+            page.computers[0].versions[0].users.is_all,
+        )
+    };
+    assert_eq!(says_all(&phone), (true, true));
+    // The rows are the same, and the page changes all the same.
+    phone.changes(0, 1, &behind);
+    assert_eq!(says_all(&phone), (false, false));
+    assert_eq!(phone.package(NAME).users.fonsos.len(), 0);
+    let mut phone = Phone::read(&[], &[behind]);
+    phone.changes(0, 1, &whole);
+    assert_eq!(says_all(&phone), (true, true));
+}
+
 #[test]
 fn a_package_that_nobody_has_any_more_has_no_page() {
     let mut phone = Phone::read(&[], &[installed(&[row(json!({}))])]);

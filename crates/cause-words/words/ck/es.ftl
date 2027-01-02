@@ -916,6 +916,7 @@ release_not_published = Aún no está disponible toda la actualización para est
     .help = Vuelve a intentarlo más tarde.
 release_withdrawn = La nueva versión que estaba en espera ya no se ofrece.
     .help = La próxima actualización traerá la versión más reciente que se ofrezca.
+chat_bots_detail = Permite que tus Fonsos respondan en Slack, Discord y Telegram.
 remote_builds_detail = Ejecuta compilaciones y pruebas en los servidores de compilación de { -cortexkit }. Tu cuenta necesita tener acceso a ellos.
 report_changed = Lo que se incorporará al unir los equipos ha cambiado entretanto.
     .help = Vuelve a intentarlo y mira la nueva lista.

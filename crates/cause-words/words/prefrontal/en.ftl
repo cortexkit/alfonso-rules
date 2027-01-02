@@ -605,6 +605,26 @@ no_program_fits = { $computer ->
 # Messages to a Fonso waited too long for a program that runs its chat.
 no_program_for_messages = Messages to a Fonso couldn’t be delivered, because no program was there to take them. They’re kept and go out as soon as a program is there.
 
+# Nobody knows more than that.
+older_messages_cannot_move_now = { $fonso ->
+        [unnamed] This Fonso’s chat can’t move to another program right now.
+       *[other] { $fonso }’s chat can’t move to another program right now.
+    }
+    .help = Try again later.
+
+# Nothing is lost by it that wasn’t lost before.
+older_messages_damaged = { $fonso ->
+        [unnamed] Some of this Fonso’s older messages are missing or damaged, so its chat can’t move to another program. The Fonso goes on working in its current program.
+       *[other] Some of { $fonso }’s older messages are missing or damaged, so the chat can’t move to another program. { $fonso } goes on working in its current program.
+    }
+
+# A program can’t pass on some of the older messages as they are, and can as soon as there is a newer summary of the chat. That’s made without the person.
+older_messages_need_summary = { $fonso ->
+        [unnamed] Some of this Fonso’s older messages can’t come along to the other program before the chat’s history has been summarized again.
+       *[other] Some of { $fonso }’s older messages can’t come along to the other program before the chat’s history has been summarized again.
+    }
+    .help = The summary is made automatically. Try again later.
+
 # The older messages can't come along with the installed versions.
 older_messages_need_update = { $fonso ->
         [unnamed] This Fonso’s older messages can’t come along to the other program yet.

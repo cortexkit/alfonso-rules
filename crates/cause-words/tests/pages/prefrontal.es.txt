@@ -584,6 +584,22 @@ no_program_fits
 no_program_for_messages
     all: No se pudieron entregar los mensajes para un Fonso porque no había ningún programa que los recibiera. Se conservan y se entregarán en cuanto haya un programa.
 
+older_messages_cannot_move_now
+    all: El chat de Lark no puede pasar a otro programa en este momento.
+        help: Vuelve a intentarlo más tarde.
+    fonso without a name: El chat de este Fonso no puede pasar a otro programa en este momento.
+        help: Vuelve a intentarlo más tarde.
+
+older_messages_damaged
+    all: Algunos mensajes antiguos de Lark faltan o están dañados, así que el chat no puede pasar a otro programa. Lark sigue trabajando en su programa actual.
+    fonso without a name: Algunos mensajes antiguos de este Fonso faltan o están dañados, así que el chat no puede pasar a otro programa. El Fonso sigue trabajando en su programa actual.
+
+older_messages_need_summary
+    all: Algunos mensajes antiguos de Lark no pueden pasar al otro programa hasta que se vuelva a resumir el historial del chat.
+        help: El resumen se genera automáticamente. Vuelve a intentarlo más tarde.
+    fonso without a name: Algunos mensajes antiguos de este Fonso no pueden pasar al otro programa hasta que se vuelva a resumir el historial del chat.
+        help: El resumen se genera automáticamente. Vuelve a intentarlo más tarde.
+
 older_messages_need_update
     all: Los mensajes antiguos de Lark aún no pueden pasar al otro programa.
         help: Actualiza CortexKit y vuelve a intentarlo.

@@ -42,7 +42,8 @@ pub(crate) fn package(row: &Arc<Row>, around: &Around<'_>) -> Package {
     let (public, computers) = (around.public, around.computers);
     let listed = public.rows.iter().find(|row| row.listing.id == *id);
     let uses = versions(id, computers).map(|version| &version.uses);
-    let is_said = computers.lanes.iter().all(|lane| lane.is_sure_about(id));
+    let knows_all = |lane: &Lane| lane.is_sure_about(id) && knows_who_uses_it(lane);
+    let is_said = computers.lanes.iter().all(knows_all);
     Package {
         row: row.clone(),
         outside: outside(id, listed.map(|row| &*row.listing), computers),
@@ -235,7 +236,11 @@ fn one_version(
             at: its.at,
             on: WhichComputer::of(&its.machine, around.computers),
         }),
-        users: users(std::iter::once(&version.uses), is_sure, around),
+        users: users(
+            std::iter::once(&version.uses),
+            is_sure && knows_who_uses_it(lane),
+            around,
+        ),
         memory: version.memory.clone(),
         github: match &version.source {
             Source::GitHub {
@@ -277,6 +282,12 @@ fn newer(held: &Held, version: &HeldVersion, lane: &Lane, is_sure: bool) -> Newe
         }
         Update::None | Update::Unclear => Newer::Unknown,
     }
+}
+
+/// Whether the computer has heard from all others who uses a package. If it hasn't, "nobody" would be a guess.
+fn knows_who_uses_it(lane: &Lane) -> bool {
+    lane.installed()
+        .is_some_and(|installed| !installed.uses_behind)
 }
 
 fn users<'a>(

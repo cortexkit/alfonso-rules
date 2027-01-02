@@ -47,6 +47,8 @@ struct KeptInstalled<'a> {
     blocked: Option<Cow<'a, Blocked>>,
     check: Option<Cow<'a, UpdateCheck>>,
     packages: Vec<(Cow<'a, PackageId>, Cow<'a, Held>)>,
+    #[serde(default)]
+    uses_behind: bool,
 }
 
 fn write<T: Serialize>(what: T) -> Vec<u8> {
@@ -108,6 +110,7 @@ pub(crate) fn write_installed(installed: &Installed, read_at: Millis) -> Vec<u8>
         packages: (installed.packages.iter())
             .map(|(id, held)| (Cow::Borrowed(id), Cow::Borrowed(held)))
             .collect(),
+        uses_behind: installed.uses_behind,
     })
 }
 
@@ -121,6 +124,7 @@ pub(crate) fn read_installed(bytes: &[u8]) -> Option<(Installed, Millis)> {
         setting: kept.setting.map(Cow::into_owned),
         blocked: kept.blocked.map(Cow::into_owned),
         check: kept.check.map(Cow::into_owned),
+        uses_behind: kept.uses_behind,
     };
     Some((installed, kept.read_at))
 }

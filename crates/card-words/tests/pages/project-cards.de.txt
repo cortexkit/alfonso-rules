@@ -1,0 +1,116 @@
+=== catalog-install-multiple-kinds
+
+Example Fonso: @cortexkit/plugin-birch@2.0.0 installieren
+
+Example Fonso möchte @cortexkit/plugin-birch@2.0.0 installieren.
+
+@cortexkit/plugin-birch@2.0.0
+
+    Service Connections · Plugins · Skills | Birch
+        Verbindet sich mit birch.example.com
+        Du meldest dich auf der eigenen Seite des Dienstes an
+        Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
+        Cedar
+        Verbindet sich mit cedar.example.com
+        Du meldest dich auf der eigenen Seite des Dienstes an
+        Sobald du verbunden bist, siehst du die Werkzeugliste. Die Werkzeuge fragen dich, bevor sie Daten ändern. Eine Ausnahme gilt für diese Werkzeuge, wenn der Dienst angibt, dass sie dabei nichts löschen oder überschreiben: Create draft.
+        Fir
+        Verbindet sich mit fir.example.com
+        Du meldest dich auf der eigenen Seite des Dienstes an
+        Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== catalog-install-picks
+
+Example Fonso: @cortexkit/plugin-birch@2.0.0 installieren
+
+Example Fonso möchte @cortexkit/plugin-birch@2.0.0 installieren. Wenn du es erlaubst, vertraut dieser Computer auch den hier genannten externen Herausgebern, aber nur für diese Installation.
+
+@cortexkit/plugin-birch@2.0.0
+
+    Externer Herausgeber | @example · 777777777777
+        @example/skill-fern 1.2.0
+    Plugins (Service Connections) | Birch
+        Verbindet sich mit birch.example.com
+        Du meldest dich auf der eigenen Seite des Dienstes an
+        Die Werkzeuge werden aufgelistet, sobald du verbunden bist. Jedes fragt dich zuerst, außer der Dienst gibt an, dass es nur liest.
+
+    Welche Fonsos dürfen Birch nach diesem Update verwenden? Fonsos, die du nicht auswählst, verlieren den Zugriff.
+        ( ) Birch
+
+[ Installieren und diesem Herausgeber nur diesmal vertrauen ]
+[ Nicht erlauben ]
+
+
+=== create-workspace
+
+Example Fonso: Arbeitsbereich Example workspace erstellen
+
+Example Fonso möchte den Arbeitsbereich „Example workspace“ erstellen.
+
+Example workspace
+
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== register-project
+
+Example Fonso: Projekt Example project hinzufügen
+
+Example Fonso möchte das Projekt „Example project“ hinzufügen.
+
+Example project
+
+    Art des Projekts | Software
+
+[ Einmal erlauben ]
+[ Neue Projekte in diesem Arbeitsbereich immer erlauben ]
+[ Nicht erlauben ]
+
+
+=== register-project-approve-folder
+
+Example Fonso: Projekt Example project hinzufügen
+
+Example Fonso möchte das Projekt „Example project“ hinzufügen. Alle Fonsos auf diesem Computer dürfen dann den Projektordner verwenden.
+
+Example project
+
+    Art des Projekts | Software
+
+[ Einmal erlauben ]
+[ Neue Projekte in diesem Arbeitsbereich immer erlauben ]
+[ Nicht erlauben ]
+
+
+=== register-project-check
+
+Example Fonso: Projekt Example project hinzufügen
+
+Example Fonso möchte das Projekt „Example project“ hinzufügen.
+
+Example project
+
+    Art des Projekts | Software
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]
+
+
+=== register-project-check-approve-folder
+
+Example Fonso: Projekt Example project hinzufügen
+
+Example Fonso möchte das Projekt „Example project“ hinzufügen. Alle Fonsos auf diesem Computer dürfen dann den Projektordner verwenden.
+
+Example project
+
+    Art des Projekts | Software
+
+[ Einmal erlauben ]
+[ Nicht erlauben ]

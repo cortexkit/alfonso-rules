@@ -260,6 +260,10 @@ cloud_unavailable
 cloud_unreachable
     here: Bilgisayar yedekleme hizmetine ulaşamadı.
 
+control_chain_full
+    here: Bu hesabın değişiklik listesi dolu olduğu için başka bir bilgisayar eklenemiyor. Yedeğiniz bundan etkilenmez.
+        help: Hesabınızın e-posta adresinden help@cortexkit.io adresine yazıp listede daha fazla yer isteyin.
+
 export_cloud_not_configured
     here: Bu bilgisayar buluttaki yedekleri dışa aktaracak şekilde ayarlanmamış.
     on studio: studio bilgisayarı buluttaki yedekleri dışa aktaracak şekilde ayarlanmamış.

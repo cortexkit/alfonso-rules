@@ -29,6 +29,8 @@ pub(crate) struct Installed {
     pub blocked: Option<Blocked>,
     /// The last look for updates.
     pub check: Option<UpdateCheck>,
+    /// The computer hasn't heard everything from the main computer yet, so somebody else can use a package by now.
+    pub uses_behind: bool,
 }
 
 /// One package on one computer.
@@ -268,6 +270,7 @@ pub(crate) fn read_installed(body: &[u8]) -> Result<Installed, Unexpected> {
         nameless: u32::try_from(rows.len().saturating_sub(limits::ROWS)).unwrap_or(u32::MAX),
         packages: BTreeMap::new(),
         check,
+        uses_behind: members.is_true("uses_behind"),
     };
     let is_checked = installed.check.is_some();
     let mut seen: HashSet<(PackageId, Arc<str>)> = HashSet::new();
@@ -517,9 +520,9 @@ impl Installed {
     }
 
     /// The packages about which these two say something else. `None` stands for all: whether everything could be read counts
-    /// for each.
+    /// for each, and so does whether the computer knows everybody who uses them.
     pub(crate) fn differs_in(&self, other: &Self) -> Option<Vec<PackageId>> {
-        if (self.nameless == 0) != (other.nameless == 0) {
+        if (self.nameless == 0) != (other.nameless == 0) || self.uses_behind != other.uses_behind {
             return None;
         }
         let changed = (self.packages.iter())

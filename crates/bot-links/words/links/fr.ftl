@@ -223,7 +223,7 @@ bot_then = { $fonso } ne pourra plus y lire de messages ni y répondre. Pour con
 this_bot_uses = { $bot } sur { $service } utilise cette clé.
 bot_of_uses = Le bot de { $fonso } sur { $service } utilise cette clé.
 a_bot_uses = Un bot sur { $service } utilise cette clé.
-off_bot_then = Il est désactivé depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera plus là-bas non plus à son prochain démarrage.
+off_bot_then = Le bot est désactivé sur votre nouvel ordinateur depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera pas non plus la prochaine fois qu’il sera lancé sur l’ancien ordinateur.
 
 only_paired = { $computer ->
     [unnamed] Cela ne peut être modifié que depuis un appareil associé à l’ordinateur concerné.

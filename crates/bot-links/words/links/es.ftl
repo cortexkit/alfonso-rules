@@ -223,7 +223,7 @@ bot_then = { $fonso } ya no podrá leer ni responder mensajes allí. Para volver
 this_bot_uses = { $bot } en { $service } usa esta clave.
 bot_of_uses = El bot de { $fonso } en { $service } usa esta clave.
 a_bot_uses = Un bot en { $service } usa esta clave.
-off_bot_then = Está desactivado desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot también dejará de funcionar allí la próxima vez que se inicie.
+off_bot_then = El bot está desactivado en tu equipo nuevo desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot tampoco funcionará la próxima vez que se inicie allí.
 
 only_paired = { $computer ->
     [unnamed] Esto solo se puede cambiar desde un dispositivo emparejado con ese equipo.

@@ -435,8 +435,8 @@
   Un bot sur Discord utilise peut-être cette clé. Si c’est le cas, il continuera de fonctionner, mais pas à son prochain démarrage.
   Les bots de vos Fonsos sur Slack continuent de fonctionner. Pour en connecter de nouveaux, vous devrez à nouveau enregistrer une clé.
   @clio_orders_bot sur Telegram utilise cette clé.
-  Il est désactivé depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera plus là-bas non plus à son prochain démarrage.
+  Le bot est désactivé sur votre nouvel ordinateur depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera pas non plus la prochaine fois qu’il sera lancé sur l’ancien ordinateur.
   Le bot de Clio sur Telegram utilise cette clé.
-  Il est désactivé depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera plus là-bas non plus à son prochain démarrage.
+  Le bot est désactivé sur votre nouvel ordinateur depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera pas non plus la prochaine fois qu’il sera lancé sur l’ancien ordinateur.
   Un bot sur Telegram utilise cette clé.
-  Il est désactivé depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera plus là-bas non plus à son prochain démarrage.
+  Le bot est désactivé sur votre nouvel ordinateur depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera pas non plus la prochaine fois qu’il sera lancé sur l’ancien ordinateur.

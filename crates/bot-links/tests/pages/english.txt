@@ -435,8 +435,8 @@
   A bot on Discord may be using this key. If so, it keeps working for now, but not after its next start.
   Your Fonsos’ bots on Slack keep working. New ones can’t be connected until you save a key again.
   @clio_orders_bot on Telegram uses this key.
-  It’s switched off since the restore, but your old computer may still be using it. If you delete the key, the bot stops there, too, at its next start.
+  The bot is switched off on your new computer since the restore, but your old one may still be using it. If you delete the key, the bot won’t work there either, the next time it starts.
   Clio’s bot on Telegram uses this key.
-  It’s switched off since the restore, but your old computer may still be using it. If you delete the key, the bot stops there, too, at its next start.
+  The bot is switched off on your new computer since the restore, but your old one may still be using it. If you delete the key, the bot won’t work there either, the next time it starts.
   A bot on Telegram uses this key.
-  It’s switched off since the restore, but your old computer may still be using it. If you delete the key, the bot stops there, too, at its next start.
+  The bot is switched off on your new computer since the restore, but your old one may still be using it. If you delete the key, the bot won’t work there either, the next time it starts.

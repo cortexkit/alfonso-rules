@@ -219,7 +219,7 @@ bot_then = { $fonso } kann dort dann keine Nachrichten mehr lesen oder beantwort
 this_bot_uses = { $bot } auf { $service } verwendet diesen Schlüssel.
 bot_of_uses = Der Bot von { $fonso } auf { $service } verwendet diesen Schlüssel.
 a_bot_uses = Ein Bot auf { $service } verwendet diesen Schlüssel.
-off_bot_then = Er ist seit der Wiederherstellung ausgeschaltet, aber vielleicht verwendet ihn dein alter Computer noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab dem nächsten Start nicht mehr.
+off_bot_then = Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.
 
 only_paired = { $computer ->
     [unnamed] Das lässt sich nur mit einem Gerät ändern, das mit dem betreffenden Computer gekoppelt ist.

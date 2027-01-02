@@ -214,9 +214,9 @@ bot_may_stop = { $service } üzerindeki bir bot bu anahtarı kullanıyor olabili
 no_new_bots = Fonsolarınızın Slack’teki botları çalışmaya devam eder. Yeniden bir anahtar kaydedene kadar yeni bot bağlayamazsınız.
 bot_then = { $fonso } artık oradaki mesajları okuyamaz ve yanıtlayamaz. Yeniden bot bağlamak için { $fonso } adlı Fonsonun ayrıntılarında “Bot bağlantıları” sayfasını açın.
 this_bot_uses = { $service } üzerindeki { $bot } botu bu anahtarı kullanıyor.
-bot_of_uses = { $fonso } için { $service } üzerindeki bot bu anahtarı kullanıyor.
+bot_of_uses = { $fonso } adlı Fonsoya ait { $service } botu bu anahtarı kullanıyor.
 a_bot_uses = { $service } üzerindeki bir bot bu anahtarı kullanıyor.
-off_bot_then = Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.
+off_bot_then = Bot geri yüklemeden beri yeni bilgisayarınızda kapalı, ama eski bilgisayarınız bu botu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot bir dahaki başlatmada orada da çalışmaz.
 
 only_paired = { $computer ->
     [unnamed] Bu, yalnızca o bilgisayarla eşleştirilmiş bir cihazdan değiştirilebilir.

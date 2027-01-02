@@ -435,8 +435,8 @@
   Puede que un bot en Discord use esta clave. Si es así, seguirá funcionando por ahora, pero dejará de hacerlo la próxima vez que se inicie.
   Los bots de tus Fonsos en Slack siguen funcionando. No podrás conectar otros nuevos hasta que vuelvas a guardar una clave.
   @clio_orders_bot en Telegram usa esta clave.
-  Está desactivado desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot también dejará de funcionar allí la próxima vez que se inicie.
+  El bot está desactivado en tu equipo nuevo desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot tampoco funcionará la próxima vez que se inicie allí.
   El bot de Clio en Telegram usa esta clave.
-  Está desactivado desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot también dejará de funcionar allí la próxima vez que se inicie.
+  El bot está desactivado en tu equipo nuevo desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot tampoco funcionará la próxima vez que se inicie allí.
   Un bot en Telegram usa esta clave.
-  Está desactivado desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot también dejará de funcionar allí la próxima vez que se inicie.
+  El bot está desactivado en tu equipo nuevo desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot tampoco funcionará la próxima vez que se inicie allí.

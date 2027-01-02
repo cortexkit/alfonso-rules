@@ -435,8 +435,8 @@
   Discord üzerindeki bir bot bu anahtarı kullanıyor olabilir. Kullanıyorsa şimdilik çalışmaya devam eder ama bir dahaki başlatmada çalışmaz.
   Fonsolarınızın Slack’teki botları çalışmaya devam eder. Yeniden bir anahtar kaydedene kadar yeni bot bağlayamazsınız.
   Telegram üzerindeki @clio_orders_bot botu bu anahtarı kullanıyor.
-  Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.
-  Clio için Telegram üzerindeki bot bu anahtarı kullanıyor.
-  Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.
+  Bot geri yüklemeden beri yeni bilgisayarınızda kapalı, ama eski bilgisayarınız bu botu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot bir dahaki başlatmada orada da çalışmaz.
+  Clio adlı Fonsoya ait Telegram botu bu anahtarı kullanıyor.
+  Bot geri yüklemeden beri yeni bilgisayarınızda kapalı, ama eski bilgisayarınız bu botu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot bir dahaki başlatmada orada da çalışmaz.
   Telegram üzerindeki bir bot bu anahtarı kullanıyor.
-  Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.
+  Bot geri yüklemeden beri yeni bilgisayarınızda kapalı, ama eski bilgisayarınız bu botu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot bir dahaki başlatmada orada da çalışmaz.

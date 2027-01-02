@@ -435,8 +435,8 @@
   Vielleicht verwendet ein Bot auf Discord diesen Schlüssel. Falls ja, läuft er vorerst weiter, funktioniert aber beim nächsten Start nicht mehr.
   Die Bots deiner Fonsos auf Slack funktionieren weiter. Neue Bots kannst du erst verbinden, wenn du wieder einen Schlüssel speicherst.
   @clio_orders_bot auf Telegram verwendet diesen Schlüssel.
-  Er ist seit der Wiederherstellung ausgeschaltet, aber vielleicht verwendet ihn dein alter Computer noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab dem nächsten Start nicht mehr.
+  Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.
   Der Bot von Clio auf Telegram verwendet diesen Schlüssel.
-  Er ist seit der Wiederherstellung ausgeschaltet, aber vielleicht verwendet ihn dein alter Computer noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab dem nächsten Start nicht mehr.
+  Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.
   Ein Bot auf Telegram verwendet diesen Schlüssel.
-  Er ist seit der Wiederherstellung ausgeschaltet, aber vielleicht verwendet ihn dein alter Computer noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab dem nächsten Start nicht mehr.
+  Der Bot ist seit der Wiederherstellung auf deinem neuen Computer ausgeschaltet, aber dein alter Computer verwendet ihn vielleicht noch. Wenn du den Schlüssel löschst, funktioniert der Bot auch dort ab seinem nächsten Start nicht mehr.

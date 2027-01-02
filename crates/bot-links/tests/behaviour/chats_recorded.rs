@@ -399,7 +399,7 @@ fn a_bot_that_came_back_is_switched_on_or_loses_only_its_token() {
     assert_eq!(say(&words.goes), "@juniper_bot on Telegram uses this key.");
     assert_eq!(
         say(&words.then.unwrap()),
-        "It’s switched off since the restore, but your old computer may still be using it. \
-         If you delete the key, the bot stops there, too, at its next start."
+        "The bot is switched off on your new computer since the restore, but your old one may still be using it. \
+         If you delete the key, the bot won’t work there either, the next time it starts."
     );
 }

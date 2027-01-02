@@ -214,12 +214,16 @@ bot_gone_token_left = Le bot n’est plus là. Son jeton est encore dans « Se
 token_stays = Le jeton qui n’a pas été accepté est encore dans « Sessions et clés ».
 token_may_stay = Le jeton qui n’a pas été accepté est peut-être encore dans « Sessions et clés ».
 
-this_bot_goes = Cela retire aussi { $bot } sur { $service }.
+this_bot_goes = Le bot { $bot } sur { $service } sera aussi retiré.
 bot_of_goes = Cela retire aussi le bot de { $fonso } sur { $service }.
 a_bot_goes = Cela retire aussi un bot sur { $service }.
-bot_may_stop = Un bot sur { $service } utilise peut-être cette clé. Dans ce cas, il ne fonctionnera plus à son prochain démarrage.
-no_new_bots = Les bots de vos Fonsos sur Slack continuent de fonctionner. Vous ne pourrez pas en connecter de nouveaux tant que vous n’aurez pas enregistré une nouvelle clé.
-bot_then = { $fonso } ne pourra plus y lire ni y répondre. Pour connecter à nouveau un bot, ouvrez « Liens de bots » dans les détails de { $fonso }.
+bot_may_stop = Un bot sur { $service } utilise peut-être cette clé. Si c’est le cas, il continuera de fonctionner, mais pas à son prochain démarrage.
+no_new_bots = Les bots de vos Fonsos sur Slack continuent de fonctionner. Pour en connecter de nouveaux, vous devrez à nouveau enregistrer une clé.
+bot_then = { $fonso } ne pourra plus y lire de messages ni y répondre. Pour connecter à nouveau un bot, ouvrez « Liens de bots » dans les détails de { $fonso }.
+this_bot_uses = { $bot } sur { $service } utilise cette clé.
+bot_of_uses = Le bot de { $fonso } sur { $service } utilise cette clé.
+a_bot_uses = Un bot sur { $service } utilise cette clé.
+off_bot_then = Il est désactivé depuis la restauration, mais votre ancien ordinateur l’utilise peut-être encore. Si vous supprimez la clé, le bot ne fonctionnera plus là-bas non plus à son prochain démarrage.
 
 only_paired = { $computer ->
     [unnamed] Cela ne peut être modifié que depuis un appareil associé à l’ordinateur concerné.
@@ -241,6 +245,7 @@ press_vault_silent = « { -credential-vault } » ne répond pas pour le mome
 press_unreachable = { $service } est injoignable pour le moment. Réessayez dans un instant.
 one_fonso_per_app = Sur Slack, chaque Fonso a son propre bot, donc celui-ci ne peut pas être donné à un autre.
 no_workspace = Votre espace de travail n’est pas encore connecté. Connectez-le d’abord.
+bot_is_off = Ce bot est désactivé. Activez-le d’abord.
 person_changed = Le nom a changé depuis que vous l’avez regardé. Regardez à nouveau.
 owner_is_for_all = Tous vos Fonsos sur { $service } reconnaissent ce compte comme le vôtre. Si ce n’est pas votre compte, appuyez sur « Pas mon compte… ».
 store_damaged = { $computer ->

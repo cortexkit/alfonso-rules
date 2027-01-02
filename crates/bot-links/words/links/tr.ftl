@@ -208,11 +208,15 @@ token_stays = Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfas�
 token_may_stay = Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfasında olabilir.
 
 this_bot_goes = { $service } üzerindeki { $bot } botu da kaldırılır.
-bot_of_goes = { $fonso } için { $service } üzerindeki bot da kaldırılır.
+bot_of_goes = { $fonso } adlı Fonsoya ait { $service } botu da kaldırılır.
 a_bot_goes = { $service } üzerindeki bir bot da kaldırılır.
-bot_may_stop = { $service } üzerindeki bir bot bu anahtarı kullanıyor olabilir. Kullanıyorsa bir sonraki başlatılışında durur.
+bot_may_stop = { $service } üzerindeki bir bot bu anahtarı kullanıyor olabilir. Kullanıyorsa şimdilik çalışmaya devam eder ama bir dahaki başlatmada çalışmaz.
 no_new_bots = Fonsolarınızın Slack’teki botları çalışmaya devam eder. Yeniden bir anahtar kaydedene kadar yeni bot bağlayamazsınız.
-bot_then = { $fonso } artık orada okuyamaz ve yanıt veremez. Yeniden bot bağlamak için { $fonso } ayrıntılarında “Bot bağlantıları” sayfasını açın.
+bot_then = { $fonso } artık oradaki mesajları okuyamaz ve yanıtlayamaz. Yeniden bot bağlamak için { $fonso } adlı Fonsonun ayrıntılarında “Bot bağlantıları” sayfasını açın.
+this_bot_uses = { $service } üzerindeki { $bot } botu bu anahtarı kullanıyor.
+bot_of_uses = { $fonso } için { $service } üzerindeki bot bu anahtarı kullanıyor.
+a_bot_uses = { $service } üzerindeki bir bot bu anahtarı kullanıyor.
+off_bot_then = Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.
 
 only_paired = { $computer ->
     [unnamed] Bu, yalnızca o bilgisayarla eşleştirilmiş bir cihazdan değiştirilebilir.
@@ -234,6 +238,7 @@ press_vault_silent = { -credential-vault } şu anda yanıt vermiyor. Birazdan ye
 press_unreachable = { $service } hizmetine şu anda ulaşılamıyor. Birazdan yeniden deneyin.
 one_fonso_per_app = Slack’te her Fonsonun kendi botu vardır, bu yüzden bu bot başka bir Fonsoya verilemez.
 no_workspace = Çalışma alanınız henüz bağlı değil. Önce onu bağlayın.
+bot_is_off = Bu bot kapalı. Önce botu açın.
 person_changed = Siz baktıktan sonra ad değişti. Yeniden bakın.
 owner_is_for_all = Bu hesap { $service } üzerindeki tüm Fonsolarınız için size ait sayılıyor. Hesap sizin değilse “Hesap benim değil…” düğmesine basın.
 store_damaged = { $computer ->

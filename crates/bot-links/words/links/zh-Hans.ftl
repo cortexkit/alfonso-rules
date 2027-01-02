@@ -189,12 +189,16 @@ bot_gone_token_left = 机器人已移除。它的令牌仍在“登录与密钥�
 token_stays = 未被接受的令牌仍在“登录与密钥”中。
 token_may_stay = 未被接受的令牌可能仍在“登录与密钥”中。
 
-this_bot_goes = 这也会移除 { $service } 上的 { $bot }。
+this_bot_goes = 这也会移除 { $service } 上名为 { $bot } 的机器人。
 bot_of_goes = 这也会移除 { $fonso } 在 { $service } 上的机器人。
 a_bot_goes = 这也会移除 { $service } 上的一个机器人。
-bot_may_stop = { $service } 上的某个机器人可能正在使用这个密钥。如果是这样，它下次启动时将停止工作。
-no_new_bots = 你的 Fonso 在 Slack 上的机器人会继续运行。在你重新保存密钥之前，无法连接新的机器人。
-bot_then = { $fonso } 将无法再在那里阅读和回复。要重新连接机器人，请在 { $fonso } 的详细信息中打开“机器人关联”。
+bot_may_stop = { $service } 上的某个机器人可能正在使用这个密钥。如果是这样，它会继续运行，但下次启动时就无法工作了。
+no_new_bots = 你的 Fonso 在 Slack 上已有的机器人会继续运行。你需要再次保存一个密钥，才能连接新的机器人。
+bot_then = { $fonso } 将无法再在那里查看或回复消息。要再次连接机器人，请在 { $fonso } 的详细信息中打开“机器人关联”。
+this_bot_uses = { $service } 上的 { $bot } 正在使用这个密钥。
+bot_of_uses = { $fonso } 在 { $service } 上的机器人正在使用这个密钥。
+a_bot_uses = { $service } 上的一个机器人正在使用这个密钥。
+off_bot_then = 这个机器人从备份恢复后一直关闭，但你的旧电脑可能仍在使用它。如果删除这个密钥，机器人在旧电脑上下次启动时也会停止工作。
 
 only_paired = { $computer ->
     [unnamed] 只能在已与那台电脑配对的设备上更改。
@@ -216,6 +220,7 @@ press_vault_silent = “{ -credential-vault }”现在没有回应。请稍后�
 press_unreachable = 现在无法连接到 { $service }。请稍后再试。
 one_fonso_per_app = 在 Slack 上，每个 Fonso 都有自己的机器人，因此这个机器人不能交给别的 Fonso。
 no_workspace = 你的工作区还没有连接。请先连接工作区。
+bot_is_off = 这个机器人已关闭。请先开启它。
 person_changed = 你查看之后，名字变了。请再看一次。
 owner_is_for_all = 你在 { $service } 上的所有 Fonso 都会把这个账户识别为你的账户。如果这不是你的账户，请点按“不是我的账户…”。
 store_damaged = { $computer ->

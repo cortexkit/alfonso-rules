@@ -400,6 +400,7 @@
   slack_not_connected: Çalışma alanınız henüz bağlı değil. Önce onu bağlayın.
   person_changed: Siz baktıktan sonra ad değişti. Yeniden bakın.
   owner_is_for_all: Bu hesap Telegram üzerindeki tüm Fonsolarınız için size ait sayılıyor. Hesap sizin değilse “Hesap benim değil…” düğmesine basın.
+  bot_switched_off: Bu bot kapalı. Önce botu açın.
   store_damaged: Sohbet Botları studio bilgisayarında verilerini okuyamıyor veya kaydedemiyor. Hiçbir şey değişmedi.
   a_new_code: İşlem yapılamadı. Şu anki durum bu.
   no answer: Yanıt gelmedi. Şu anki durum bu.
@@ -427,9 +428,15 @@
 
 # a token is deleted under Sign-ins & keys
   Telegram üzerindeki @clio_orders_bot botu da kaldırılır.
-  Clio artık orada okuyamaz ve yanıt veremez. Yeniden bot bağlamak için Clio ayrıntılarında “Bot bağlantıları” sayfasını açın.
-  Clio için Telegram üzerindeki bot da kaldırılır.
-  Clio artık orada okuyamaz ve yanıt veremez. Yeniden bot bağlamak için Clio ayrıntılarında “Bot bağlantıları” sayfasını açın.
+  Clio artık oradaki mesajları okuyamaz ve yanıtlayamaz. Yeniden bot bağlamak için Clio adlı Fonsonun ayrıntılarında “Bot bağlantıları” sayfasını açın.
+  Clio adlı Fonsoya ait Telegram botu da kaldırılır.
+  Clio artık oradaki mesajları okuyamaz ve yanıtlayamaz. Yeniden bot bağlamak için Clio adlı Fonsonun ayrıntılarında “Bot bağlantıları” sayfasını açın.
   Telegram üzerindeki bir bot da kaldırılır.
-  Discord üzerindeki bir bot bu anahtarı kullanıyor olabilir. Kullanıyorsa bir sonraki başlatılışında durur.
+  Discord üzerindeki bir bot bu anahtarı kullanıyor olabilir. Kullanıyorsa şimdilik çalışmaya devam eder ama bir dahaki başlatmada çalışmaz.
   Fonsolarınızın Slack’teki botları çalışmaya devam eder. Yeniden bir anahtar kaydedene kadar yeni bot bağlayamazsınız.
+  Telegram üzerindeki @clio_orders_bot botu bu anahtarı kullanıyor.
+  Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.
+  Clio için Telegram üzerindeki bot bu anahtarı kullanıyor.
+  Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.
+  Telegram üzerindeki bir bot bu anahtarı kullanıyor.
+  Bot geri yüklemeden beri kapalı, ama eski bilgisayarınız onu hâlâ kullanıyor olabilir. Anahtarı silerseniz bot orada da bir sonraki başlatılışında durur.

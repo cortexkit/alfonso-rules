@@ -137,7 +137,7 @@ const REASONS: [(&str, &str); 15] = [
     ("stopped", "switched_off"),
 ];
 
-const CODES: [&str; 16] = [
+const CODES: [&str; 17] = [
     "operator_only",
     "verify_refused",
     "bad_request",
@@ -152,6 +152,7 @@ const CODES: [&str; 16] = [
     "slack_not_connected",
     "person_changed",
     "owner_is_for_all",
+    "bot_switched_off",
     "store_damaged",
     "a_new_code",
 ];
@@ -544,13 +545,21 @@ fn deleting(out: &mut Out) {
         let bot = json!({"credential": "cred_1", "handle": handle});
         Chats::empty().with_bot("telegram", bot).read()
     };
+    let off = |handle: Value| {
+        let bot = json!({"credential": "cred_1", "handle": handle, "state": "stopped", "reason": "switched_off"});
+        Chats::empty().with_bot("telegram", bot).read()
+    };
     let (named, bare) = (bot(json!("clio_orders_bot")), bot(json!(null)));
+    let (off, off_bare) = (off(json!("clio_orders_bot")), off(json!(null)));
     for (provider, list, name) in [
         ("telegram-bot", &named, Some("Clio")),
         ("telegram-bot", &bare, Some("Clio")),
         ("telegram-bot", &bare, None),
         ("discord-bot", &bare, None),
         ("slack-bot", &bare, None),
+        ("telegram-bot", &off, Some("Clio")),
+        ("telegram-bot", &off_bare, Some("Clio")),
+        ("telegram-bot", &off_bare, None),
     ] {
         let said = Said {
             computer: &computer,

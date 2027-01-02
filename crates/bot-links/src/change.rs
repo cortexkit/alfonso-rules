@@ -157,6 +157,7 @@ pub(crate) enum Told {
     OneFonsoPerApp,
     NoWorkspace,
     PersonChanged,
+    BotIsOff,
     OwnerIsForAll,
     StoreDamaged,
     Unknown,
@@ -668,6 +669,7 @@ impl Change {
             "slack_not_connected" => Told::NoWorkspace,
             "person_changed" => Told::PersonChanged,
             "owner_is_for_all" => Told::OwnerIsForAll,
+            "bot_switched_off" => Told::BotIsOff,
             "store_damaged" => Told::StoreDamaged,
             _ => Told::Unknown,
         }

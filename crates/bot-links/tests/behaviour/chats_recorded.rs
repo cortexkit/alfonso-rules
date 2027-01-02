@@ -49,14 +49,7 @@ fn tokens_of(fonso: &bot_links::Fonso, list: &List, service: Service) -> Tokens 
 
 /// The change asks for exactly what was recorded, and its answer is understood.
 fn plays(name: &str, change: &Change) -> bot_links::After {
-    // Recorded before the service took the form of all others. The names and members are the same.
-    let mut params = sample(name)["request"].clone();
-    let method = params.as_object_mut().unwrap().remove("kind").unwrap();
-    assert_eq!(
-        body(change),
-        json!({"method": method, "params": params}),
-        "{name}"
-    );
+    assert_eq!(body(change), sample(name)["request"], "{name}");
     let after = change.answered(&reply(name), 1_000);
     assert_eq!(after.then, Then::Read, "{name}");
     assert!(after.again.is_none(), "{name}");
@@ -284,8 +277,8 @@ fn a_refusal_is_never_taken_for_an_answer() {
         codes.insert(code.to_owned());
         sentences.insert(say(&words::after(Language::English, &after)[0]));
     }
-    assert_eq!(codes.len(), 15);
-    assert_eq!(sentences.len(), 15);
+    assert_eq!(codes.len(), 16);
+    assert_eq!(sentences.len(), 16);
 }
 
 #[test]
@@ -344,8 +337,9 @@ fn a_bot_goes_together_with_its_token() {
         ("discord-bot", "apikey:juniper", "Discord"),
     ] {
         let token = in_use(provider, id, None).unwrap();
-        let maybe =
-            format!("A bot on {service} may be using this key. If so, it stops at its next start.");
+        let maybe = format!(
+            "A bot on {service} may be using this key. If so, it keeps working for now, but not after its next start."
+        );
         assert_eq!(says(&token), (maybe, None));
         assert!(token.remove().is_none() && token.fonso().is_none());
     }
@@ -353,7 +347,7 @@ fn a_bot_goes_together_with_its_token() {
     let slack = in_use("slack-bot", "apikey:oak-manager", None).unwrap();
     assert_eq!(
         says(&slack).0,
-        "Your Fonsos’ bots on Slack go on. New ones can’t be connected until you save a key again."
+        "Your Fonsos’ bots on Slack keep working. New ones can’t be connected until you save a key again."
     );
     assert!(slack.remove().is_none());
     assert_eq!(in_use("openai", "apikey:juniper", None), None);
@@ -371,4 +365,41 @@ fn a_bot_goes_together_with_its_token() {
     let broken = String::from_utf8(reply("all_states_and_roles")).unwrap();
     let broken = broken.replace("\"state\":\"stopped\"", "\"state\":7");
     assert!(!sure(&List::read(broken.as_bytes()).unwrap()));
+}
+
+#[test]
+fn a_bot_that_came_back_is_switched_on_or_loses_only_its_token() {
+    let list = list("restored_and_connected");
+    let slack = "+ Discord: Cedar answers on a server when somebody mentions it | [Connect…]";
+    assert_eq!(
+        page_of("restored_and_connected", "agent_cedar", "Cedar"),
+        [
+            "Slack: Cedar in your workspace | Show that it’s you (!)",
+            "Telegram: Switched off since the restore (!)",
+            slack,
+        ]
+    );
+    let page = behind(&cedar(), &list, "cb_000000000015");
+    // Nobody would get the code of “This is me”.
+    assert!(page.this_is_me.is_none());
+    let on = change(page.switch_on.as_ref().unwrap());
+    plays("switch_on", &on);
+    assert!(on.asks_check() && !on.stands_in(&list));
+
+    let computer = cedar().computer;
+    let said = Said {
+        computer: &computer,
+        device: Device::ItsComputer,
+        list: &list,
+    };
+    let name = |_: &str| Some("Cedar".to_owned());
+    let token = token_in_use("telegram-bot", "cortexkit:test-bot:1", [said], true, name).unwrap();
+    assert!(token.remove().is_none());
+    let words = words::deleting_token(Language::English, &token);
+    assert_eq!(say(&words.goes), "@juniper_bot on Telegram uses this key.");
+    assert_eq!(
+        say(&words.then.unwrap()),
+        "It’s switched off since the restore, but your old computer may still be using it. \
+         If you delete the key, the bot stops there, too, at its next start."
+    );
 }

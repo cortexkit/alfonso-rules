@@ -400,6 +400,7 @@
   slack_not_connected: Tu espacio de trabajo aún no está conectado. Conéctalo primero.
   person_changed: El nombre ha cambiado desde que lo miraste. Vuelve a mirarlo.
   owner_is_for_all: Todos tus Fonsos en Telegram reconocen esta cuenta como tuya. Si no te pertenece, pulsa «No es mi cuenta…».
+  bot_switched_off: Este bot está desactivado. Actívalo primero.
   store_damaged: «Bots de chat» no puede leer ni guardar sus datos en studio. No se ha cambiado nada.
   a_new_code: No ha funcionado. Así está todo ahora.
   no answer: No llegó ninguna respuesta. Así está todo ahora.
@@ -426,10 +427,16 @@
   Los bots de Clio en Slack y Telegram no se trasladan. Después del traslado, conéctalos de nuevo en el otro equipo.
 
 # a token is deleted under Sign-ins & keys
-  Esto también quita @clio_orders_bot en Telegram.
-  Clio ya no podrá leer ni responder allí. Para volver a conectar un bot, abre «Vínculos de bots» en los detalles de Clio.
+  El bot @clio_orders_bot en Telegram también se quitará.
+  Clio ya no podrá leer ni responder mensajes allí. Para volver a conectar un bot, abre «Vínculos de bots» en los detalles de Clio.
   Esto también quita el bot de Clio en Telegram.
-  Clio ya no podrá leer ni responder allí. Para volver a conectar un bot, abre «Vínculos de bots» en los detalles de Clio.
+  Clio ya no podrá leer ni responder mensajes allí. Para volver a conectar un bot, abre «Vínculos de bots» en los detalles de Clio.
   Esto también quita un bot en Telegram.
-  Puede que un bot en Discord use esta clave. En ese caso, dejará de funcionar la próxima vez que se inicie.
+  Puede que un bot en Discord use esta clave. Si es así, seguirá funcionando por ahora, pero dejará de hacerlo la próxima vez que se inicie.
   Los bots de tus Fonsos en Slack siguen funcionando. No podrás conectar otros nuevos hasta que vuelvas a guardar una clave.
+  @clio_orders_bot en Telegram usa esta clave.
+  Está desactivado desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot también dejará de funcionar allí la próxima vez que se inicie.
+  El bot de Clio en Telegram usa esta clave.
+  Está desactivado desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot también dejará de funcionar allí la próxima vez que se inicie.
+  Un bot en Telegram usa esta clave.
+  Está desactivado desde la restauración, pero puede que tu equipo anterior todavía lo use. Si eliminas la clave, el bot también dejará de funcionar allí la próxima vez que se inicie.

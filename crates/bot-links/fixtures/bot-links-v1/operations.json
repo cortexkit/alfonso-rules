@@ -36,7 +36,8 @@
         "frame": "response"
       },
       "request": {
-        "kind": "chat_bots.list"
+        "method": "chat_bots.list",
+        "params": {}
       }
     },
     {
@@ -48,10 +49,12 @@
         "frame": "response"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:juniper",
-        "kind": "chat_bots.connect",
-        "service": "telegram"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
       }
     },
     {
@@ -63,10 +66,12 @@
         "frame": "response"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:maple",
-        "kind": "chat_bots.connect",
-        "service": "discord"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:maple",
+          "service": "discord"
+        }
       }
     },
     {
@@ -81,8 +86,10 @@
         "frame": "response"
       },
       "request": {
-        "bot_id": "cb_000000000001",
-        "kind": "chat_people.link_me"
+        "method": "chat_people.link_me",
+        "params": {
+          "bot_id": "cb_000000000001"
+        }
       }
     },
     {
@@ -96,8 +103,10 @@
         "frame": "response"
       },
       "request": {
-        "bot_id": "cb_000000000002",
-        "kind": "chat_people.link_me"
+        "method": "chat_people.link_me",
+        "params": {
+          "bot_id": "cb_000000000002"
+        }
       }
     },
     {
@@ -107,9 +116,11 @@
         "frame": "response"
       },
       "request": {
-        "agent_id": "agent_clio",
-        "bot_id": "cb_000000000001",
-        "kind": "chat_bots.set_agent"
+        "method": "chat_bots.set_agent",
+        "params": {
+          "agent_id": "agent_clio",
+          "bot_id": "cb_000000000001"
+        }
       }
     },
     {
@@ -119,12 +130,14 @@
         "frame": "response"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "kind": "chat_people.allow",
-        "person_id": "cp_fixture_sam",
-        "shown": {
-          "handle": "sam",
-          "name": "Sam Ortiz"
+        "method": "chat_people.allow",
+        "params": {
+          "agent_id": "agent_cedar",
+          "person_id": "cp_fixture_sam",
+          "shown": {
+            "handle": "sam",
+            "name": "Sam Ortiz"
+          }
         }
       }
     },
@@ -135,12 +148,14 @@
         "frame": "response"
       },
       "request": {
-        "all": true,
-        "kind": "chat_people.allow",
-        "person_id": "cp_ada",
-        "shown": {
-          "handle": "ada",
-          "name": "Ada"
+        "method": "chat_people.allow",
+        "params": {
+          "all": true,
+          "person_id": "cp_ada",
+          "shown": {
+            "handle": "ada",
+            "name": "Ada"
+          }
         }
       }
     },
@@ -151,8 +166,10 @@
         "frame": "response"
       },
       "request": {
-        "kind": "chat_people.ignore",
-        "person_id": "cp_ignored"
+        "method": "chat_people.ignore",
+        "params": {
+          "person_id": "cp_ignored"
+        }
       }
     },
     {
@@ -398,7 +415,8 @@
         "frame": "response"
       },
       "request": {
-        "kind": "chat_bots.list"
+        "method": "chat_bots.list",
+        "params": {}
       }
     },
     {
@@ -408,8 +426,10 @@
         "frame": "response"
       },
       "request": {
-        "kind": "chat_people.ignore",
-        "person_id": "cp_fixture_sam"
+        "method": "chat_people.ignore",
+        "params": {
+          "person_id": "cp_fixture_sam"
+        }
       }
     },
     {
@@ -652,7 +672,8 @@
         "frame": "response"
       },
       "request": {
-        "kind": "chat_bots.list"
+        "method": "chat_bots.list",
+        "params": {}
       }
     },
     {
@@ -662,9 +683,11 @@
         "frame": "response"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "kind": "chat_people.remove",
-        "person_id": "cp_fixture_sam"
+        "method": "chat_people.remove",
+        "params": {
+          "agent_id": "agent_cedar",
+          "person_id": "cp_fixture_sam"
+        }
       }
     },
     {
@@ -674,8 +697,10 @@
         "frame": "response"
       },
       "request": {
-        "kind": "chat_people.remove",
-        "person_id": "cp_fixture_sam"
+        "method": "chat_people.remove",
+        "params": {
+          "person_id": "cp_fixture_sam"
+        }
       }
     },
     {
@@ -687,14 +712,17 @@
         "frame": "response"
       },
       "request": {
-        "bot_id": "cb_000000000001",
-        "kind": "chat_bots.remove"
+        "method": "chat_bots.remove",
+        "params": {
+          "bot_id": "cb_000000000001"
+        }
       }
     },
     {
       "name": "watch",
       "request": {
-        "kind": "chat_bots.watch"
+        "method": "chat_bots.watch",
+        "params": {}
       },
       "stream": [
         {
@@ -724,10 +752,12 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:juniper",
-        "kind": "chat_bots.connect",
-        "service": "telegram"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
       }
     },
     {
@@ -740,10 +770,12 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:juniper",
-        "kind": "chat_bots.connect",
-        "service": "telegram"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
       }
     },
     {
@@ -756,8 +788,10 @@
         "frame": "error"
       },
       "request": {
-        "kind": "chat_bots.connect",
-        "service": "teams"
+        "method": "chat_bots.connect",
+        "params": {
+          "service": "teams"
+        }
       }
     },
     {
@@ -770,8 +804,10 @@
         "frame": "error"
       },
       "request": {
-        "bot_id": "cb_000000000012",
-        "kind": "chat_bots.remove"
+        "method": "chat_bots.remove",
+        "params": {
+          "bot_id": "cb_000000000012"
+        }
       }
     },
     {
@@ -784,10 +820,12 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:juniper",
-        "kind": "chat_bots.connect",
-        "service": "telegram"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
       }
     },
     {
@@ -800,10 +838,12 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:maple",
-        "kind": "chat_bots.connect",
-        "service": "discord"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:maple",
+          "service": "discord"
+        }
       }
     },
     {
@@ -816,10 +856,12 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:juniper",
-        "kind": "chat_bots.connect",
-        "service": "telegram"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
       }
     },
     {
@@ -832,10 +874,12 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:juniper",
-        "kind": "chat_bots.connect",
-        "service": "telegram"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
       }
     },
     {
@@ -848,10 +892,12 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "credential": "apikey:juniper",
-        "kind": "chat_bots.connect",
-        "service": "telegram"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "credential": "apikey:juniper",
+          "service": "telegram"
+        }
       }
     },
     {
@@ -864,12 +910,14 @@
         "frame": "error"
       },
       "request": {
-        "all": true,
-        "kind": "chat_people.allow",
-        "person_id": "cp_ada",
-        "shown": {
-          "handle": "ada",
-          "name": "Old Ada"
+        "method": "chat_people.allow",
+        "params": {
+          "all": true,
+          "person_id": "cp_ada",
+          "shown": {
+            "handle": "ada",
+            "name": "Old Ada"
+          }
         }
       }
     },
@@ -883,9 +931,11 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "kind": "chat_people.remove",
-        "person_id": "cp_owner"
+        "method": "chat_people.remove",
+        "params": {
+          "agent_id": "agent_cedar",
+          "person_id": "cp_owner"
+        }
       }
     },
     {
@@ -898,9 +948,11 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_cedar",
-        "kind": "chat_bots.connect",
-        "service": "slack"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_cedar",
+          "service": "slack"
+        }
       }
     },
     {
@@ -913,7 +965,8 @@
         "frame": "error"
       },
       "request": {
-        "kind": "chat_bots.list"
+        "method": "chat_bots.list",
+        "params": {}
       }
     },
     {
@@ -923,9 +976,11 @@
         "frame": "response"
       },
       "request": {
-        "credential": "apikey:oak-manager",
-        "kind": "chat_bots.connect",
-        "service": "slack"
+        "method": "chat_bots.connect",
+        "params": {
+          "credential": "apikey:oak-manager",
+          "service": "slack"
+        }
       }
     },
     {
@@ -937,9 +992,11 @@
         "frame": "response"
       },
       "request": {
-        "agent_id": "agent_fixture",
-        "kind": "chat_bots.connect",
-        "service": "slack"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_fixture",
+          "service": "slack"
+        }
       }
     },
     {
@@ -992,7 +1049,8 @@
         "frame": "response"
       },
       "request": {
-        "kind": "chat_bots.list"
+        "method": "chat_bots.list",
+        "params": {}
       }
     },
     {
@@ -1005,9 +1063,11 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_fixture",
-        "kind": "chat_bots.connect",
-        "service": "slack"
+        "method": "chat_bots.connect",
+        "params": {
+          "agent_id": "agent_fixture",
+          "service": "slack"
+        }
       }
     },
     {
@@ -1020,9 +1080,11 @@
         "frame": "error"
       },
       "request": {
-        "agent_id": "agent_clio",
-        "bot_id": "cb_000000000013",
-        "kind": "chat_bots.set_agent"
+        "method": "chat_bots.set_agent",
+        "params": {
+          "agent_id": "agent_clio",
+          "bot_id": "cb_000000000013"
+        }
       }
     },
     {
@@ -1032,8 +1094,98 @@
         "frame": "response"
       },
       "request": {
-        "bot_id": "cb_000000000013",
-        "kind": "chat_bots.remove"
+        "method": "chat_bots.remove",
+        "params": {
+          "bot_id": "cb_000000000013"
+        }
+      }
+    },
+    {
+      "name": "restored_and_connected",
+      "reply": {
+        "body": {
+          "bots": [
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000014",
+              "name": "Cedar",
+              "open_url": "https://slack.com/app_redirect?app=AFIXTURE&team=TFIXTURE",
+              "service": "slack",
+              "state": "connected"
+            },
+            {
+              "agent_id": "agent_cedar",
+              "bot_id": "cb_000000000015",
+              "credential": "cortexkit:test-bot:1",
+              "handle": "@juniper_bot",
+              "name": "juniper",
+              "reason": "switched_off",
+              "service": "telegram",
+              "state": "stopped"
+            }
+          ],
+          "people": [],
+          "revision": 1,
+          "services": [
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "telegram"
+            },
+            {
+              "connect": "per_bot",
+              "owner_confirmed": false,
+              "owner_requests": true,
+              "service": "discord"
+            },
+            {
+              "connect": "workspace",
+              "create_app_url": "https://api.slack.com/apps?new_app=1&manifest_json=%7B%22display_information%22%3A%7B%22name%22%3A%22CortexKit+Slack+Manager%22%7D%2C%22features%22%3A%7B%22bot_user%22%3A%7B%22display_name%22%3A%22CortexKit+Slack+Manager%22%7D%7D%2C%22oauth_config%22%3A%7B%22scopes%22%3A%7B%22bot%22%3A%5B%22app_configurations%3Aread%22%2C%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%2C%22user%22%3A%5B%22app_configurations%3Awrite%22%2C%22managed_apps%3Ainstall%22%5D%7D%7D%2C%22settings%22%3A%7B%22event_subscriptions%22%3A%7B%22bot_events%22%3A%5B%22managed_app_deleted%22%5D%7D%2C%22socket_mode_enabled%22%3Atrue%7D%7D",
+              "owner_confirmed": false,
+              "owner_requests": false,
+              "service": "slack",
+              "workspace": {
+                "state": "not_connected"
+              }
+            }
+          ],
+          "who_can_ask": "owner"
+        },
+        "frame": "response"
+      },
+      "request": {
+        "method": "chat_bots.list",
+        "params": {}
+      }
+    },
+    {
+      "name": "bot_switched_off",
+      "reply": {
+        "body": {
+          "code": "bot_switched_off",
+          "message": "Switch on this bot before linking your account."
+        },
+        "frame": "error"
+      },
+      "request": {
+        "method": "chat_people.link_me",
+        "params": {
+          "bot_id": "cb_000000000015"
+        }
+      }
+    },
+    {
+      "name": "switch_on",
+      "reply": {
+        "body": {},
+        "frame": "response"
+      },
+      "request": {
+        "method": "chat_bots.switch_on",
+        "params": {
+          "bot_id": "cb_000000000015"
+        }
       }
     }
   ]

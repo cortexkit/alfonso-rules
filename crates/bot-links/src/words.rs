@@ -773,6 +773,7 @@ fn tell(l: Language, told: Told, after: &After) -> Sentence {
         Told::OneFonsoPerApp => w::one_fonso_per_app(l),
         Told::NoWorkspace => w::no_workspace(l),
         Told::PersonChanged => w::person_changed(l),
+        Told::BotIsOff => w::bot_is_off(l),
         Told::OwnerIsForAll => w::owner_is_for_all(l, on()),
         Told::StoreDamaged => w::store_damaged(l, computer()),
         Told::Unknown => w::did_not_work(l),
@@ -788,7 +789,7 @@ pub fn token_left(language: Language) -> Sentence {
 /// What stands above the button that deletes a bot's token from the vault.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct DeletingToken {
-    /// What goes with it. In bold.
+    /// What goes with it, or what uses it. In bold.
     pub goes: Sentence,
     /// What that means, and how a bot comes back. `None` if there's nothing more to say.
     pub then: Option<Sentence>,
@@ -807,6 +808,17 @@ pub fn deleting_token(language: Language, token: &SavedToken) -> DeletingToken {
         return DeletingToken { goes, then: None };
     };
     let fonso = || (!bot.fonso.name.trim().is_empty()).then(|| named(&bot.fonso));
+    if token.remove().is_none() {
+        let goes = match (bot.handle.as_ref().and_then(Name::handle), fonso()) {
+            (Some(bot), _) => w::this_bot_uses(l, bot, service()),
+            (None, Some(fonso)) => w::bot_of_uses(l, fonso, service()),
+            (None, None) => w::a_bot_uses(l, service()),
+        };
+        return DeletingToken {
+            goes,
+            then: Some(w::off_bot_then(l)),
+        };
+    }
     let goes = match (bot.handle.as_ref().and_then(Name::handle), fonso()) {
         (Some(bot), _) => w::this_bot_goes(l, bot, service()),
         (None, Some(fonso)) => w::bot_of_goes(l, fonso, service()),

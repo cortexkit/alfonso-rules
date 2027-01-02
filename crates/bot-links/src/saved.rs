@@ -3,7 +3,7 @@
 use crate::{
     Change, Computer, Device, Fonso, Service,
     change::tokens,
-    chats::{Bot, Kind, List},
+    chats::{Bot, Kind, List, State},
     private::Name,
 };
 
@@ -26,7 +26,8 @@ pub struct SavedToken {
 pub(crate) struct UsedBy {
     pub(crate) fonso: Fonso,
     pub(crate) handle: Option<Name>,
-    remove: Change,
+    /// `None` if it's switched off since a restore.
+    remove: Option<Change>,
 }
 
 impl SavedToken {
@@ -36,10 +37,14 @@ impl SavedToken {
         self.bot.as_ref().map(|bot| &bot.fonso)
     }
 
-    /// What to send first. `None` if nobody knows which bot it is, and for the tokens of a Slack workspace: the bots there have their own.
+    /// What to send first. `None` if there's nothing to do but to delete the token:
+    ///
+    /// - Nobody knows which bot it is.
+    /// - They're the tokens of a Slack workspace. The bots there have their own.
+    /// - The bot is switched off since a restore. Removing it is only for this computer's copy, and the old computer may still use the token.
     #[must_use]
     pub fn remove(&self) -> Option<&Change> {
-        self.bot.as_ref().map(|bot| &bot.remove)
+        self.bot.as_ref()?.remove.as_ref()
     }
 }
 
@@ -94,7 +99,7 @@ pub fn token_in_use<'a>(
             device: said.device,
         };
         UsedBy {
-            remove: Change::remove_bot(&fonso, bot),
+            remove: (bot.state != State::SwitchedOff).then(|| Change::remove_bot(&fonso, bot)),
             handle: bot.handle.clone(),
             fonso,
         }

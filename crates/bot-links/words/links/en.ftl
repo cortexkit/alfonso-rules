@@ -322,11 +322,17 @@ bot_of_goes = This also removes { $fonso }’s bot on { $service }.
 # The same when the Fonso isn’t known either.
 a_bot_goes = This also removes a bot on { $service }.
 # Nobody knows which bot it belongs to, or whether any uses it. A bot keeps its token in memory while it runs.
-bot_may_stop = A bot on { $service } may be using this key. If so, it stops at its next start.
+bot_may_stop = A bot on { $service } may be using this key. If so, it keeps working for now, but not after its next start.
 # The key is the one of the whole Slack workspace, with which Alfonso makes the bots there. Each of these has a token of its own.
-no_new_bots = Your Fonsos’ bots on Slack go on. New ones can’t be connected until you save a key again.
+no_new_bots = Your Fonsos’ bots on Slack keep working. New ones can’t be connected until you save a key again.
 # Below one of the first three, not in bold. “Bot links” is the page whose title is above; use its name.
 bot_then = { $fonso } can’t read or answer there any more. To connect a bot again, open “Bot links” in { $fonso }’s details.
+# The bot came back with a restored backup and is switched off on this computer. It isn’t removed here, and only the key is deleted. In bold.
+this_bot_uses = { $bot } on { $service } uses this key.
+bot_of_uses = { $fonso }’s bot on { $service } uses this key.
+a_bot_uses = A bot on { $service } uses this key.
+# Below one of these three, not in bold.
+off_bot_then = It’s switched off since the restore, but your old computer may still be using it. If you delete the key, the bot stops there, too, at its next start.
 
 ## Why something wasn’t done.
 
@@ -353,6 +359,7 @@ press_vault_silent = The { -credential-vault } doesn’t answer right now. Try a
 press_unreachable = { $service } can’t be reached right now. Try again in a moment.
 one_fonso_per_app = On Slack each Fonso has a bot of its own, so this one can’t be given away.
 no_workspace = Your workspace isn’t connected yet. Do that first.
+bot_is_off = This bot is switched off. Switch it on first.
 # In the row of somebody. Strangers choose their names themselves, so the person has to look at the new one.
 person_changed = The name changed since you looked. Look again.
 # Somebody tried to take the person away from only one Fonso.

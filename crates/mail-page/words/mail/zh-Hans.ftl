@@ -6,6 +6,7 @@ a_fonso_first = 另一个 Fonso
 mail = 邮件
 addresses = { $count } 个地址
 none_assigned = 未分配地址
+only_assigned = 仅限“邮件”页面上的地址
 
 told = { $fonso } 会收到这些地址的新邮件通知，也能阅读这些邮件。
 assign_address = 分配地址…

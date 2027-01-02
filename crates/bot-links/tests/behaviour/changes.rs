@@ -170,6 +170,24 @@ fn cases() -> Vec<Case> {
 }
 
 #[test]
+fn a_press_that_never_left_has_changed_nothing() {
+    for Case { name, change, .. } in cases() {
+        let after = change.not_sent();
+        assert_eq!(
+            says(&after),
+            ["That didn’t reach the computer, so nothing has changed."],
+            "{name}"
+        );
+        assert_eq!(after.again, Some(change), "{name}");
+        assert_eq!(after.then, Then::Nothing, "{name}");
+        assert!(
+            after.take_back.is_none() && after.delete.is_none(),
+            "{name}"
+        );
+    }
+}
+
+#[test]
 fn after_a_lost_reply_the_list_says_whether_it_happened() {
     let cases = cases();
     assert_eq!(cases.len(), 14);
@@ -528,6 +546,12 @@ fn a_refused_token_is_taken_back_without_a_question() {
         );
         assert!(after.again.is_none() && after.take_back.is_none());
     }
+    let unsent = take_back.not_sent();
+    assert_eq!(
+        says(&unsent),
+        ["The token that wasn’t taken is still in Sign-ins & keys."]
+    );
+    assert!(unsent.again.is_none() && unsent.then == Then::Nothing);
     let lost = take_back.lost(&Chats::empty().read());
     assert_eq!(
         says(&lost),

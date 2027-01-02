@@ -1368,6 +1368,9 @@ checks_run_again (sentence)
 choose_people_in_abilities (sentence)
     all: Si prefieres elegir personas concretas, activa «Bike Rides» en «Capacidades».
 
+chosen_mail_accounts_also_allow_writing (sentence)
+    all: Tu Fonso también puede escribir correos en tu nombre desde cada cuenta que elijas.
+
 clear_it (button)
     all: Olvidarlo
 
@@ -1492,6 +1495,9 @@ location (label)
 
 mail_adds_it_below (sentence)
     all: Mail lo añade debajo de la respuesta.
+
+mail_drafts_uses_readable_accounts (sentence)
+    all: Para escribir correos, solo puede usar las cuentas en las que tiene permiso de lectura.
 
 mail_it_may_read (label)
     all: Correo que se puede leer

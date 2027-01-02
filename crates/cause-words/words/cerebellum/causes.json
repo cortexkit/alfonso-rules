@@ -2039,6 +2039,11 @@
       ]
     },
     {
+      "code": "chosen_mail_accounts_also_allow_writing",
+      "as": "sentence",
+      "about": "Only on the card that turns on reading in Apple Mail, when writing is already on. It means the Fonso; pick means the tick boxes on this same card."
+    },
+    {
       "code": "clear_it",
       "as": "button",
       "about": "This answer clears the last browser launch record after another check that the browser has closed. It keeps the profile and sign-ins."
@@ -2279,6 +2284,11 @@
       "as": "sentence",
       "about": "Beside Original email: Apple Mail puts the email that is answered below the reply.",
       "retired": true
+    },
+    {
+      "code": "mail_drafts_uses_readable_accounts",
+      "as": "sentence",
+      "about": "On the card that turns on writing in Apple Mail. It means the Fonso; the accounts are those the person lets the Fonso read separately."
     },
     {
       "code": "mail_it_may_read",

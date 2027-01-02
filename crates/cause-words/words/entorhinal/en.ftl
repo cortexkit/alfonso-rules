@@ -164,6 +164,42 @@ shared_list_not_reached = { $computer ->
        *[other] Turn one of them on and make sure that it’s connected with { $computer }. Nothing was changed.
     }
 
+# The next seven are about themes: looks for the app Alfonso from the Catalog, with colors, a picture behind the page or a moving pattern. They're
+# shown on a computer, on the page where the person chooses, installs or updates a theme. Use the same word for “theme” in all of them.
+# The theme exists, but the Catalog has no version of it to offer, not yet or not any more. Nobody knows whether that will change, so don't promise it.
+theme_not_listed = The Catalog doesn’t offer this theme at the moment.
+    .help = Choose another theme, or try again later.
+
+# CortexKit itself took this version out of the Catalog, for example because it used a picture that belongs to somebody else.
+# Say that it was removed from the Catalog, so that nobody thinks it was removed from their computer. Another try doesn't help, only another choice.
+package_removed = CortexKit removed this version of the theme from the Catalog.
+    .help = Choose another version or another theme.
+
+# Here it was the publisher, who made the theme, and not CortexKit. Where this version is installed, it goes on working, so don't make it sound
+# dangerous. Another try doesn't help, only another choice.
+version_withdrawn = The publisher no longer offers this version of the theme.
+    .help = Choose another version or another theme.
+
+theme_service_unreachable = The Catalog can’t be reached at the moment.
+    .help = Check the internet connection, then try again.
+
+# $computer is the computer on which the theme was to be saved.
+theme_disk_full = { $computer ->
+        [here] There isn’t enough free space on this computer for the theme.
+        [unnamed] There isn’t enough free space on that computer for the theme.
+       *[other] There isn’t enough free space on { $computer } for the theme.
+    }
+    .help = Free up some space, then try again.
+
+# The downloaded files aren't the ones that the publisher signed, or they break the rules for themes. The app doesn't say which, so “damaged” could be
+# wrong.
+theme_package_broken = Something is wrong with the files of this theme, so it wasn’t used.
+    .help = Try again later, or choose another theme.
+
+# A new version arrived at the very moment when the theme was being opened. The app tries again by itself, too, but the sentence doesn't promise it.
+theme_changed = The theme was updated while it was being opened.
+    .help = Open it again.
+
 # Questions in “Verify it’s you”, asked by a paired phone’s own change. $computer is the computer on which it happens.
 # Before a new project without a folder is made. $name is the project.
 ask_create_project = Create project “{ $name }” on “{ $computer }”?

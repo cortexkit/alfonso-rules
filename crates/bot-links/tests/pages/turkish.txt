@@ -403,6 +403,7 @@
   bot_switched_off: Bu bot kapalı. Önce botu açın.
   store_damaged: Sohbet Botları studio bilgisayarında verilerini okuyamıyor veya kaydedemiyor. Hiçbir şey değişmedi.
   a_new_code: İşlem yapılamadı. Şu anki durum bu.
+  never left: İstek bilgisayara ulaşmadı. Bu yüzden hiçbir şey değişmedi.
   no answer: Yanıt gelmedi. Şu anki durum bu.
   the token stays: Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfasında.
   nobody knows: Kabul edilmeyen token hâlâ “Oturumlar ve anahtarlar” sayfasında olabilir.

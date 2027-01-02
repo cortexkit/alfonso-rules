@@ -206,6 +206,7 @@ remove_of_all_text = { $who } pourra toujours écrire à vos autres Fonsos qui o
 give_title = Donner à { $other } le bot de { $fonso } sur { $service } ?
 give_text = Les personnes autorisées uniquement pour { $fonso } ne pourront pas écrire à { $other } tant que vous ne les aurez pas autorisées à nouveau.
 
+not_sent = La demande n’est pas parvenue à l’ordinateur, donc rien n’a changé.
 no_answer = Aucune réponse n’est arrivée. Voici la situation actuelle.
 started_goes_on = Ce qu’un Fonso a déjà commencé se poursuit.
 erase_pending = Ne peut plus écrire à { $fonso }. Ce qui est enregistré sur { $who } sera supprimé dès que possible.

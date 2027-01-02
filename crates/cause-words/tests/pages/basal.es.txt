@@ -253,6 +253,11 @@ restore_undo_pending
     all: Aún no se ha terminado de deshacer la restauración.
         help: Vuelve a deshacer la misma restauración.
 
+restore_waits_for_package
+    all: Esta automatización seguirá por sí sola en cuanto su paquete esté instalado y aprobado en este equipo.
+    on studio: Esta automatización seguirá por sí sola en cuanto su paquete esté instalado y aprobado en studio.
+    on one without a name: Esta automatización seguirá por sí sola en cuanto su paquete esté instalado y aprobado en ese equipo.
+
 returned_without_data
     all: Este Fonso estaba en otro equipo y ha vuelto sin los datos más recientes. Es posible que esta automatización ya se ejecutara allí.
         help: Reanúdala si debe ejecutarse aquí.

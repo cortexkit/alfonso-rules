@@ -79,6 +79,10 @@ other_group
     all: Diese Sicherung lässt sich nicht auf einem Computer wiederherstellen, der schon mit anderen Computern synchronisiert ist.
         help: Stelle sie auf einem Computer wieder her, der mit keinem anderen synchron gehalten wird.
 
+package_removed
+    all: CortexKit hat diese Version des Themes aus dem Katalog entfernt.
+        help: Wähle eine andere Version oder ein anderes Theme.
+
 projects_need_folder
     all: Ordner für diese Projekte auswählen: a.txt, b.txt und c.txt
         help: Die Ordner waren auf dem verlorenen Computer. Wähle für jedes Projekt aus, wo seine Dateien auf diesem Computer liegen. Falls sie dort noch fehlen, hol sie zuerst von da, wo du sie aufbewahrst.
@@ -122,6 +126,34 @@ shared_list_not_reached
         help: Schalte einen davon ein und achte darauf, dass er mit studio verbunden ist. Es wurde nichts geändert.
     on one without a name: Die Daten zu Fonsos und Projekten auf dem Computer wurden von einem anderen Computer kopiert. Sie lassen sich noch nicht verwenden, weil keiner der Computer erreichbar ist, mit denen sie synchron waren.
         help: Schalte einen davon ein und achte darauf, dass er mit dem Computer mit den kopierten Daten verbunden ist. Es wurde nichts geändert.
+
+theme_changed
+    all: Das Theme wurde aktualisiert, während es geöffnet wurde.
+        help: Öffne es noch einmal.
+
+theme_disk_full
+    all: Auf diesem Computer ist für das Theme nicht genug Speicherplatz frei.
+        help: Schaff etwas Platz und versuch es dann noch einmal.
+    on studio: Auf studio ist für das Theme nicht genug Speicherplatz frei.
+        help: Schaff etwas Platz und versuch es dann noch einmal.
+    on one without a name: Auf dem Computer ist für das Theme nicht genug Speicherplatz frei.
+        help: Schaff etwas Platz und versuch es dann noch einmal.
+
+theme_not_listed
+    all: Der Katalog bietet dieses Theme im Moment nicht an.
+        help: Wähle ein anderes Theme oder versuch es später noch einmal.
+
+theme_package_broken
+    all: Mit den Dateien dieses Themes stimmt etwas nicht, deshalb wurde es nicht verwendet.
+        help: Versuch es später noch einmal oder wähle ein anderes Theme.
+
+theme_service_unreachable
+    all: Der Katalog ist im Moment nicht erreichbar.
+        help: Prüfe die Internetverbindung und versuch es dann noch einmal.
+
+version_withdrawn
+    all: Der Herausgeber bietet diese Version des Themes nicht mehr an.
+        help: Wähle eine andere Version oder ein anderes Theme.
 
 Phrases
 

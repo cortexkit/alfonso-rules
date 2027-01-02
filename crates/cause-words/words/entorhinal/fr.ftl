@@ -117,12 +117,30 @@ shared_list_not_reached = { $computer ->
         [unnamed] Allumez l’un d’eux et assurez-vous qu’il est connecté à l’ordinateur qui a les données copiées. Rien n’a été modifié.
        *[other] Allumez l’un d’eux et assurez-vous qu’il est connecté à { $computer }. Rien n’a été modifié.
     }
+theme_not_listed = Le Catalogue ne propose pas ce thème pour le moment.
+    .help = Choisissez un autre thème ou réessayez plus tard.
+package_removed = CortexKit a retiré du Catalogue cette version du thème.
+    .help = Choisissez une autre version ou un autre thème.
+version_withdrawn = L’éditeur ne propose plus cette version du thème.
+    .help = Choisissez une autre version ou un autre thème.
+theme_service_unreachable = Le Catalogue est injoignable pour le moment.
+    .help = Vérifiez la connexion internet, puis réessayez.
+theme_disk_full = { $computer ->
+        [here] Cet ordinateur n’a pas assez d’espace libre sur le disque pour le thème.
+        [unnamed] L’ordinateur n’a pas assez d’espace libre sur le disque pour le thème.
+       *[other] { $computer } n’a pas assez d’espace libre sur le disque pour le thème.
+    }
+    .help = Libérez de la place, puis réessayez.
+theme_package_broken = Le thème n’a pas été utilisé, car il y a un problème avec ses fichiers.
+    .help = Réessayez plus tard ou choisissez un autre thème.
+theme_changed = Le thème a été mis à jour pendant son ouverture.
+    .help = Ouvrez-le à nouveau.
 ask_create_project = Créer le projet « { $name } » sur « { $computer } » ?
 ask_create_project_in = Créer le projet « { $name } » dans l’espace de travail « { $workspace } » sur « { $computer } » ?
 ask_create_project_and_workspace = Créer l’espace de travail « { $workspace } » sur « { $computer } » et y créer le projet « { $name } » ?
 ask_create_workspace = Créer l’espace de travail « { $name } » sur « { $computer } » ?
 ask_move_project_to_workspace = Sur « { $computer } », déplacer le projet « { $name } » dans l’espace de travail « { $workspace } » ?
-ask_move_project_and_end_links = Déplacer sur « { $computer } » le projet « { $name } » vers l’espace « { $workspace } » ? { $fonso_2 ->
+ask_move_project_and_end_links = Déplacer le projet « { $name } » vers l’espace « { $workspace } » sur « { $computer } » ? { $fonso_2 ->
         [missing] { $report_workspace ->
                 [missing] { $more ->
                         [missing] « { $fonso } » dépendra de vous, et non plus de « { $supervisor } ».
@@ -177,7 +195,7 @@ ask_mail_move = Réattribuer à « { $fonso } » les e-mails adressés à «
 ask_mail_move_and_limit = Réattribuer à « { $fonso } » les e-mails adressés à « { $address } » sur « { $computer } » et lui retirer l’accès aux autres e-mails sur tous les ordinateurs ?
 ask_mail_widen = Autoriser « { $fonso } » à lire sur « { $computer } » des e-mails adressés à « { $address } » auxquels il n’a pas accès actuellement ?
 ask_mail_lift_limit = Autoriser « { $fonso } » à utiliser de nouveau tous les e-mails via Gmail et Apple Mail, sur chaque ordinateur qui le permet ?
-ask_mail_end_all_and_lift = Laisser « { $fonso } » lire à nouveau tous ses e-mails autorisés ? Ce Fonso ne s’occupera plus de « { $addresses } ».
+ask_mail_end_all_and_lift = Rendre à « { $fonso } » l’accès en lecture à tous les e-mails autorisés ? Ce Fonso ne gérera plus « { $addresses } ».
 
 always_approve_for_workspace = Toujours autoriser l’ajout de projets à cet espace de travail
 approve_once = Autoriser une fois

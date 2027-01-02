@@ -403,6 +403,7 @@
   bot_switched_off: Este bot está desactivado. Actívalo primero.
   store_damaged: «Bots de chat» no puede leer ni guardar sus datos en studio. No se ha cambiado nada.
   a_new_code: No ha funcionado. Así está todo ahora.
+  never left: No ha llegado al equipo, así que no ha cambiado nada.
   no answer: No llegó ninguna respuesta. Así está todo ahora.
   the token stays: El token que no se aceptó sigue en «Sesiones y claves de API».
   nobody knows: Puede que el token que no se aceptó siga en «Sesiones y claves de API».

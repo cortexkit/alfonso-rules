@@ -6,6 +6,7 @@ a_fonso_first = Başka bir Fonso
 mail = E-posta
 addresses = { $count } adres
 none_assigned = Atanmış adres yok
+only_assigned = Yalnızca “E-posta” sayfasındaki adresler
 
 told = { $fonso } bu adreslere gelen yeni e-postalardan haberdar olur ve bunları okuyabilir.
 assign_address = Adres ata…

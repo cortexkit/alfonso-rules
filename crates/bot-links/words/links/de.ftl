@@ -202,6 +202,7 @@ remove_of_all_text = { $who } kann deinen anderen Fonsos, die schon einen Bot au
 give_title = Bot von { $fonso } auf { $service } an { $other } geben?
 give_text = Wer nur für { $fonso } zugelassen ist, kann { $other } erst schreiben, wenn du die Person erneut zulässt.
 
+not_sent = Das kam nicht beim Computer an. Deshalb hat sich nichts geändert.
 no_answer = Es kam keine Antwort. So sieht es jetzt aus.
 started_goes_on = Was ein Fonso schon begonnen hat, läuft weiter.
 erase_pending = Kann { $fonso } nicht mehr schreiben. Was über { $who } gespeichert ist, wird so bald wie möglich gelöscht.

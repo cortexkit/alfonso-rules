@@ -2,8 +2,8 @@ Move project "Juniper's project" into the workspace "Workshop" on "this computer
     Auf „this computer“ Projekt „Juniper's project“ in Arbeitsbereich „Workshop“ verschieben? „Juniper“ berichtet dann an dich, nicht mehr an „Cedar“ („Home“).
 Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home").
     Auf „this computer“ Projekt „Juniper's project“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“).
-Move project "J…ct" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
-    Auf „this computer“ Projekt „J…ct“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“); 2 weitere Fonsos.
+Move project "Jun…ject" into the workspace "Workshop" on "thi…uter"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
+    Auf „thi…uter“ Projekt „Jun…ject“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“); 2 weitere Fonsos.
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar".
     Auf „studio“ Projekt „Garden“ in Arbeitsbereich „Home“ verschieben? „Mira“ berichtet dann an dich, nicht mehr an „Cedar“.
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan".
@@ -44,5 +44,5 @@ Move project "A very lo…he garden" into the workspace "Home" on "studio"? "A v
     Auf „studio“ Projekt „A very lo…he garden“ in Arbeitsbereich „Home“ verschieben? „A ver…arden“ berichtet dann an dich, nicht mehr an „The h…brary“ („a-rather…ple.org“).
 Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org".
     Darf „Ada“ wieder alle zum Lesen freigegebenen E-Mails lesen? Damit endet die Zuständigkeit für „office@example.org“.
-Let "A very long …in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-that-still-belongs-to-somebody@department.example.org".
-    Darf „A very long …in the garden“ wieder alle zum Lesen freigegebenen E-Mails lesen? Damit endet die Zuständigkeit für „a-rather-long-address-that-still-belongs-to-somebody@department.example.org“.
+Let "A very long name that so…t afternoon in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-th…dy@department.example.org".
+    Darf „A very long name that so…t afternoon in the garden“ wieder alle zum Lesen freigegebenen E-Mails lesen? Damit endet die Zuständigkeit für „a-rather-long-address-th…dy@department.example.org“.

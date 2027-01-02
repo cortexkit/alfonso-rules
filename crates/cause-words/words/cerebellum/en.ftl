@@ -1165,6 +1165,8 @@ chats_it_may_read = Chats it may read
 checked = What the check found
 checks_run_again = These checks run again.
 choose_people_in_abilities = To choose specific people instead, turn { $ability } on in Abilities.
+# Sentence that protects somebody: it stands on the card that turns on reading in Apple Mail, if the Fonso may write emails already. “It” is the Fonso. The person picks the accounts on this same card, so each account they pick is also one from which the Fonso can write emails in their name. An account counts as picked as soon as one of its mailboxes is ticked.
+chosen_mail_accounts_also_allow_writing = It can also write emails from the accounts you pick.
 clear_it = Forget it
 commands = Commands
 contact_groups_it_may_read = Contact groups it may read
@@ -1212,6 +1214,8 @@ let_fonso_use_ability = Let { $fonso } use { $ability }?
 limit = What it affects
 location = New location
 mail_adds_it_below = Mail adds it below the reply.
+# Sentence that protects somebody: it stands on the card that turns on writing in Apple Mail. “It” is the Fonso, both times. It can write emails from the accounts that the person lets it read, and from no others. They pick those on another card.
+mail_drafts_uses_readable_accounts = It writes only from accounts that it may read.
 mail_it_may_read = Mail it may read
 mailboxes_it_may_read = Mailboxes it may read
 # Sentence. An event can have its location as text and as a point on a geographical map. Take a word for the map that can’t be read as the card on which this stands.

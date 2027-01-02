@@ -746,6 +746,7 @@ fn tell(l: Language, told: Told, after: &After) -> Sentence {
     let fonso = || named(change.fonso());
     let computer = || computer_in(&change.fonso().computer);
     match told {
+        Told::NotSent => w::not_sent(l),
         Told::NoAnswer => w::no_answer(l),
         Told::StartedGoesOn => w::started_goes_on(l),
         Told::ErasePending => match change.taken_away() {

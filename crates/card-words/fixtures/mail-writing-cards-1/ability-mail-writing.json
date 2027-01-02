@@ -1,0 +1,133 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "command",
+        "key": "app_commands",
+        "kind": "ability.app_commands",
+        "label": "Writing in Apple Mail",
+        "max": 2,
+        "min": 2,
+        "options": [
+          {
+            "id": "create_draft",
+            "label": "Create draft emails in Mail"
+          },
+          {
+            "id": "send",
+            "label": "Send emails with Mail"
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@cortexkit/ability-mail-drafts\",\"sha256:22e2cf68b0a02325a2eb1c48ba98e13dad035cd706f24a3301cd102cf2a271fe\",true]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:a9df51c4e1925b674ace449cd37fa8b9903b83f8d4c12ca7fa18d41c46989ae0",
+  "prompt": "@cortexkit · version 1.0.0\nIt can read, and press, fill and type.\nIt writes only from accounts that it may read.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@cortexkit/ability-mail-drafts"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Writing in Apple Mail"
+  },
+  "title": "Let Cedar use Writing in Apple Mail?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "app_commands": {
+        "item_noun": {
+          "code": "noun_mail_command"
+        },
+        "label": {
+          "code": "writing_in_apple_mail"
+        },
+        "rows": {
+          "create_draft": {
+            "label": {
+              "code": "create_draft_in_mail"
+            }
+          },
+          "send": {
+            "label": {
+              "code": "send_email_in_mail"
+            }
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@cortexkit",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "can_read_and_act"
+        },
+        {
+          "code": "mail_drafts_uses_readable_accounts"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@cortexkit/ability-mail-drafts",
+            "name": "Writing in Apple Mail"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@cortexkit/ability-mail-drafts",
+          "name": "Writing in Apple Mail"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

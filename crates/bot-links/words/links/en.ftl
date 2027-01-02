@@ -300,6 +300,8 @@ give_text = People who are allowed only for { $fonso } can’t write to { $other
 
 ## After a press.
 
+# A press that surely never left the phone, for example because there was no connection. The page shows which computer it’s about.
+not_sent = That didn’t reach the computer, so nothing has changed.
 no_answer = No answer came. This is how it stands now.
 # After somebody was taken away. Never say that nothing runs any more.
 started_goes_on = What a Fonso has already started goes on.

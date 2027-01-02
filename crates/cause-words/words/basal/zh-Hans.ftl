@@ -122,6 +122,11 @@ restore_kind_stays_off = 恢复到另一台电脑后，这类自动化会保持�
     .help = 如果这项自动化应在这台电脑上运行，请继续运行这项自动化。
 restore_schedule_unreadable = 无法读取这项自动化已保存的定时计划，因此它仍处于关闭状态。
     .help = 请移除它，然后重新设置。
+restore_waits_for_package = { $computer ->
+        [here] 所需的软件包在这台电脑上安装并获得批准后，这个自动化会自动继续运行。
+        [unnamed] 所需的软件包在那台电脑上安装并获得批准后，这个自动化会自动继续运行。
+       *[other] 所需的软件包在 { $computer } 上安装并获得批准后，这个自动化会自动继续运行。
+    }
 restore_package_approval_required = 这个版本的软件包需要先在这台电脑上重新获得批准，你才能继续运行这个自动化。
 restore_review_not_ready = 待检查的自动化列表尚未准备好。
     .help = 请稍后再试。

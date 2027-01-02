@@ -403,6 +403,7 @@
   bot_switched_off: This bot is switched off. Switch it on first.
   store_damaged: Chat Bots can’t read or save its data on studio. Nothing changed.
   a_new_code: That didn’t work. This is how it stands now.
+  never left: That didn’t reach the computer, so nothing has changed.
   no answer: No answer came. This is how it stands now.
   the token stays: The token that wasn’t taken is still in Sign-ins & keys.
   nobody knows: The token that wasn’t taken may still be in Sign-ins & keys.

@@ -586,6 +586,10 @@ fonso_stays_behind
     without fonso: model.json kommt nicht mit.
         help: Dieser Fonso läuft auf studio.
 
+guards_pending
+    all: Deine Computer können noch nicht synchronisiert werden, weil ein Teil von CortexKit auf diesem Computer die Berechtigungen, die auf allen deinen Computern gelten, noch nicht ausgesetzt hat.
+        help: Aktualisiere CortexKit auf diesem Computer und versuch es dann noch einmal.
+
 here_unreadable
     all: CortexKit konnte nicht prüfen, was auf diesem Computer verloren gehen würde. Es wurde nichts geändert.
         short: Mögliche Verluste ungeklärt. Nichts geändert.

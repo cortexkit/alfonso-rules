@@ -1,0 +1,37 @@
+=== ability-mail-reading-with-writing
+
+Let Cedar use Mail?
+
+@cortexkit · version 1.0.0
+It can read.
+It can also write emails from the accounts you pick.
+
+Mail
+
+
+    Mail it may read
+        ( ) iCloud · all mailboxes except Junk, Spam and Trash
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ Allow ]
+[ Decline ]
+
+
+=== ability-mail-writing
+
+Let Cedar use Writing in Apple Mail?
+
+@cortexkit · version 1.0.0
+It can read, and press, fill and type.
+It writes only from accounts that it may read.
+
+Writing in Apple Mail
+
+
+    Writing in Apple Mail
+        ( ) Create draft emails in Mail
+        ( ) Send emails with Mail
+
+[ Allow ]
+[ Decline ]

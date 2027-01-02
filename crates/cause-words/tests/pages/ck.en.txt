@@ -586,6 +586,10 @@ fonso_stays_behind
     without fonso: model.json stays behind.
         help: It runs on studio.
 
+guards_pending
+    all: Your computers can’t sync yet, because a part of CortexKit on this computer hasn’t paused the permissions for all your computers.
+        help: Update CortexKit on this computer, then try again.
+
 here_unreadable
     all: CortexKit could not check what would be lost on this computer. Nothing has changed.
         short: Possible losses not checked. Nothing changed.

@@ -79,6 +79,10 @@ other_group
     all: Esta copia de seguridad no se puede restaurar en un equipo que ya está sincronizado con otros.
         help: Restáurala en un equipo que no esté sincronizado con ningún otro.
 
+package_removed
+    all: CortexKit ha quitado del Catálogo esta versión del tema.
+        help: Elige otra versión u otro tema.
+
 projects_need_folder
     all: Elige carpetas para los proyectos a.txt, b.txt y c.txt
         help: Sus carpetas estaban en el equipo perdido. Elige dónde están los archivos de cada proyecto en este equipo. Si aún no están ahí, primero recupéralos de donde los guardas.
@@ -122,6 +126,34 @@ shared_list_not_reached
         help: Enciende uno de ellos y asegúrate de que esté conectado con studio. No se ha cambiado nada.
     on one without a name: Los datos sobre Fonsos y proyectos que hay en ese equipo se copiaron de otro equipo. Aún no se pueden usar porque no se puede conectar con ninguno de los equipos con los que estaban sincronizados.
         help: Enciende uno de ellos y asegúrate de que esté conectado con el equipo que tiene los datos copiados. No se ha cambiado nada.
+
+theme_changed
+    all: El tema se actualizó mientras se abría.
+        help: Vuelve a abrirlo.
+
+theme_disk_full
+    all: En este equipo no hay suficiente espacio libre para el tema.
+        help: Libera espacio y vuelve a intentarlo.
+    on studio: En studio no hay suficiente espacio libre para el tema.
+        help: Libera espacio y vuelve a intentarlo.
+    on one without a name: En ese equipo no hay suficiente espacio libre para el tema.
+        help: Libera espacio y vuelve a intentarlo.
+
+theme_not_listed
+    all: El Catálogo no ofrece este tema en este momento.
+        help: Elige otro tema o vuelve a intentarlo más tarde.
+
+theme_package_broken
+    all: Hay algún problema con los archivos de este tema, así que no se ha usado.
+        help: Vuelve a intentarlo más tarde o elige otro tema.
+
+theme_service_unreachable
+    all: En este momento no se puede conectar con el Catálogo.
+        help: Comprueba la conexión a internet y vuelve a intentarlo.
+
+version_withdrawn
+    all: El editor ya no ofrece esta versión del tema.
+        help: Elige otra versión u otro tema.
 
 Phrases
 

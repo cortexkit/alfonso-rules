@@ -255,6 +255,11 @@ restore_undo_pending
     all: Geri alma işlemi tamamlanmadı.
         help: Aynı geri yüklemeyi bir kez daha geri alın.
 
+restore_waits_for_package
+    all: Bu otomasyonun paketi bu bilgisayara yüklenip onaylandığında otomasyon kendiliğinden devam eder.
+    on studio: Bu otomasyonun paketi studio bilgisayarına yüklenip onaylandığında otomasyon kendiliğinden devam eder.
+    on one without a name: Bu otomasyonun paketi o bilgisayara yüklenip onaylandığında otomasyon kendiliğinden devam eder.
+
 returned_without_data
     all: Bu Fonso başka bir bilgisayardaydı. Geri döndüğünde oradaki güncel verileri yanında getirmedi. Bu otomasyon orada çalışmış olabilir.
         help: Burada çalışması gerekiyorsa devam ettirin.

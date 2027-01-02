@@ -255,6 +255,11 @@ restore_undo_pending
     all: Undo isn’t finished.
         help: Undo the same restore again.
 
+restore_waits_for_package
+    all: This automation goes on by itself once its package is installed and approved on this computer.
+    on studio: This automation goes on by itself once its package is installed and approved on studio.
+    on one without a name: This automation goes on by itself once its package is installed and approved on that computer.
+
 returned_without_data
     all: This Fonso was on another computer and came back without the newer data. This automation may already have run there.
         help: Resume it if it should run here.

@@ -255,6 +255,11 @@ restore_undo_pending
     all: 撤销尚未完成。
         help: 请重试撤销这次恢复。
 
+restore_waits_for_package
+    all: 所需的软件包在这台电脑上安装并获得批准后，这个自动化会自动继续运行。
+    on studio: 所需的软件包在 studio 上安装并获得批准后，这个自动化会自动继续运行。
+    on one without a name: 所需的软件包在那台电脑上安装并获得批准后，这个自动化会自动继续运行。
+
 returned_without_data
     all: 这个 Fonso 曾在另一台电脑上运行，回来时没有带回较新的数据。这项自动化可能已经在那里运行过。
         help: 如果这项自动化应在这台电脑上运行，请继续运行这项自动化。

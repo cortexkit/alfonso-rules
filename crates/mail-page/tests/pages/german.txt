@@ -236,3 +236,6 @@ what counts
     Google stellt nicht jede E-Mail bereit.
     Diese Regeln gelten für Alfonsos eigene E-Mail-Werkzeuge, nicht für Browser, Dateien, Befehle oder von dir selbst hinzugefügte Server.
 
+below a limited plugin in another list
+    Nur die Adressen auf der Seite „E-Mail“
+

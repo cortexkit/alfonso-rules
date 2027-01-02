@@ -1,0 +1,152 @@
+{
+  "card_picks": {
+    "sections": [
+      {
+        "item_noun": "mailbox",
+        "key": "mailbox",
+        "kind": "ability.store.mailbox",
+        "label": "Mail it may read",
+        "max": 3,
+        "min": 0,
+        "options": [
+          {
+            "detail": "ada@example.com",
+            "id": "s7798cf4faf44e88ee514a702",
+            "label": "iCloud · all mailboxes except Junk, Spam and Trash",
+            "name": "iCloud"
+          },
+          {
+            "id": "s19ef9084a21b8ee114fcbb11",
+            "in": "s7798cf4faf44e88ee514a702",
+            "label": "iCloud (ada@example.com) · Inbox",
+            "name": "Inbox"
+          },
+          {
+            "id": "sfbb09793bc31c90c7a00e093",
+            "in": "s7798cf4faf44e88ee514a702",
+            "label": "iCloud (ada@example.com) · Junk",
+            "name": "Junk",
+            "stays_out": true
+          }
+        ]
+      }
+    ]
+  },
+  "dedup_key": "[\"ability_turn_on\",\"agent-cedar\",\"@cortexkit/ability-mail\",\"sha256:43d6fb28102e78f5e5ab2de044061cb928c366cd17595f6daeb2184e39696360\",false]",
+  "default": "decline",
+  "expires_in_ms": 1800000,
+  "kind": "consent",
+  "late_execution": "notify_only",
+  "material_damage": false,
+  "on_expiry": "deny",
+  "options": [
+    {
+      "effect": "grant",
+      "id": "allow",
+      "label": "Allow"
+    },
+    {
+      "effect": "decline",
+      "id": "decline",
+      "label": "Decline"
+    }
+  ],
+  "picks_digest": "sha256:d517e87ab9d336a590de3afa62d250e83457fabe5179382829f79e8bdf33771a",
+  "prompt": "@cortexkit · version 1.0.0\nIt can read.\nIt can also write emails from the accounts you pick.",
+  "require_presence": true,
+  "scope": {
+    "ability": "@cortexkit/ability-mail"
+  },
+  "target": {
+    "kind": "ability",
+    "label": "Mail"
+  },
+  "title": "Let Cedar use Mail?",
+  "urgency": "normal",
+  "words": {
+    "options": {
+      "allow": {
+        "label": {
+          "code": "allow"
+        }
+      },
+      "decline": {
+        "label": {
+          "code": "decline"
+        }
+      }
+    },
+    "picks": {
+      "mailbox": {
+        "item_noun": {
+          "code": "noun_mailbox"
+        },
+        "label": {
+          "code": "mail_it_may_read"
+        },
+        "rows": {
+          "s19ef9084a21b8ee114fcbb11": {
+            "label": "as_written",
+            "name": "as_written"
+          },
+          "s7798cf4faf44e88ee514a702": {
+            "detail": "as_written",
+            "label": {
+              "code": "account_without_junk",
+              "values": {
+                "account": "iCloud"
+              }
+            },
+            "name": "as_written"
+          },
+          "sfbb09793bc31c90c7a00e093": {
+            "label": "as_written",
+            "name": "as_written"
+          }
+        }
+      }
+    },
+    "prompt": {
+      "join": "lines",
+      "of": [
+        {
+          "code": "publisher_and_version",
+          "values": {
+            "publisher": "@cortexkit",
+            "version": "1.0.0"
+          }
+        },
+        {
+          "code": "can_read"
+        },
+        {
+          "code": "chosen_mail_accounts_also_allow_writing"
+        }
+      ]
+    },
+    "target": {
+      "label": {
+        "code": "the_ability",
+        "values": {
+          "ability": {
+            "id": "@cortexkit/ability-mail",
+            "name": "Mail"
+          }
+        }
+      }
+    },
+    "title": {
+      "code": "let_fonso_use_ability",
+      "values": {
+        "ability": {
+          "id": "@cortexkit/ability-mail",
+          "name": "Mail"
+        },
+        "fonso": {
+          "id": "agent-cedar",
+          "name": "Cedar"
+        }
+      }
+    }
+  }
+}

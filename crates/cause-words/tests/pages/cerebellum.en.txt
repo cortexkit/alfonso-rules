@@ -1368,6 +1368,9 @@ checks_run_again (sentence)
 choose_people_in_abilities (sentence)
     all: To choose specific people instead, turn Bike Rides on in Abilities.
 
+chosen_mail_accounts_also_allow_writing (sentence)
+    all: It can also write emails from the accounts you pick.
+
 clear_it (button)
     all: Forget it
 
@@ -1492,6 +1495,9 @@ location (label)
 
 mail_adds_it_below (sentence)
     all: Mail adds it below the reply.
+
+mail_drafts_uses_readable_accounts (sentence)
+    all: It writes only from accounts that it may read.
 
 mail_it_may_read (label)
     all: Mail it may read

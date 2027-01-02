@@ -2,8 +2,8 @@ Move project "Juniper's project" into the workspace "Workshop" on "this computer
     Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home").
 Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home").
     Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home").
-Move project "J…ct" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
-    Move project "J…ct" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
+Move project "Jun…ject" into the workspace "Workshop" on "thi…uter"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
+    Move project "Jun…ject" into the workspace "Workshop" on "thi…uter"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar".
     Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar".
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan".
@@ -44,5 +44,5 @@ Move project "A very lo…he garden" into the workspace "Home" on "studio"? "A v
     Move project "A very lo…he garden" into the workspace "Home" on "studio"? "A ver…arden" then reports to you, not to "The h…brary" ("a-rather…ple.org").
 Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org".
     Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org".
-Let "A very long …in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-that-still-belongs-to-somebody@department.example.org".
-    Let "A very long …in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-that-still-belongs-to-somebody@department.example.org".
+Let "A very long name that so…t afternoon in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-th…dy@department.example.org".
+    Let "A very long name that so…t afternoon in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-th…dy@department.example.org".

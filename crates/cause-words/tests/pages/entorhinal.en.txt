@@ -79,6 +79,10 @@ other_group
     all: This backup can’t be restored on a computer that’s already in sync with others.
         help: Restore it on a computer that isn’t in sync with any other.
 
+package_removed
+    all: CortexKit removed this version of the theme from the Catalog.
+        help: Choose another version or another theme.
+
 projects_need_folder
     all: Choose folders for the projects a.txt, b.txt and c.txt
         help: Their folders were on the lost computer. Choose where the files of each project are on this computer. If they aren’t there yet, first get them from where you keep them.
@@ -122,6 +126,34 @@ shared_list_not_reached
         help: Turn one of them on and make sure that it’s connected with studio. Nothing was changed.
     on one without a name: The data about Fonsos and projects on that computer was copied from another computer. It can’t be used yet, because none of the computers that it was in sync with can be reached.
         help: Turn one of them on and make sure that it’s connected with that computer. Nothing was changed.
+
+theme_changed
+    all: The theme was updated while it was being opened.
+        help: Open it again.
+
+theme_disk_full
+    all: There isn’t enough free space on this computer for the theme.
+        help: Free up some space, then try again.
+    on studio: There isn’t enough free space on studio for the theme.
+        help: Free up some space, then try again.
+    on one without a name: There isn’t enough free space on that computer for the theme.
+        help: Free up some space, then try again.
+
+theme_not_listed
+    all: The Catalog doesn’t offer this theme at the moment.
+        help: Choose another theme, or try again later.
+
+theme_package_broken
+    all: Something is wrong with the files of this theme, so it wasn’t used.
+        help: Try again later, or choose another theme.
+
+theme_service_unreachable
+    all: The Catalog can’t be reached at the moment.
+        help: Check the internet connection, then try again.
+
+version_withdrawn
+    all: The publisher no longer offers this version of the theme.
+        help: Choose another version or another theme.
 
 Phrases
 

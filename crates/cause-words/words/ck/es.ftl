@@ -377,6 +377,8 @@ hub_signed_out = { $computer ->
         [unnamed] Vuelve a iniciar sesión en ese equipo.
        *[other] Vuelve a iniciar sesión en { $computer }.
     }
+guards_pending = Tus equipos aún no se pueden sincronizar, porque una parte de { -cortexkit } en este equipo no ha puesto en pausa los permisos que se aplican en todos tus equipos.
+    .help = Actualiza { -cortexkit } en este equipo y vuelve a intentarlo.
 hub_unavailable = { $computer ->
         [missing] Tu equipo principal no respondió.
         [unnamed] Tu equipo principal no respondió.

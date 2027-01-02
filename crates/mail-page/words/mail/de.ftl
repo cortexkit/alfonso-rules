@@ -9,6 +9,7 @@ addresses = { $count ->
    *[other] { $count } Adressen
 }
 none_assigned = Keine Adressen zugewiesen
+only_assigned = Nur die Adressen auf der Seite „E-Mail“
 
 told = { $fonso } erfährt von neuen E-Mails an diese Adressen und kann sie lesen.
 assign_address = Adresse zuweisen…

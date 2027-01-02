@@ -1,0 +1,37 @@
+=== ability-mail-reading-with-writing
+
+¿Permitir que Cedar use la capacidad «Mail»?
+
+@cortexkit · versión 1.0.0
+Puede leer.
+Tu Fonso también puede escribir correos en tu nombre desde cada cuenta que elijas.
+
+Mail
+
+
+    Correo que se puede leer
+        ( ) iCloud · todos los buzones excepto Correo no deseado, Spam y Papelera
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ Permitir ]
+[ Rechazar ]
+
+
+=== ability-mail-writing
+
+¿Permitir que Cedar use la capacidad «Writing in Apple Mail»?
+
+@cortexkit · versión 1.0.0
+Puede leer, pulsar botones, rellenar campos y escribir.
+Para escribir correos, solo puede usar las cuentas en las que tiene permiso de lectura.
+
+Writing in Apple Mail
+
+
+    Escribir en Apple Mail
+        ( ) Crear borradores de correo en Mail
+        ( ) Enviar correos con Mail
+
+[ Permitir ]
+[ Rechazar ]

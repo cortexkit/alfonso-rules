@@ -140,6 +140,7 @@ pub enum Then {
 /// A sentence after a change.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub(crate) enum Told {
+    NotSent,
     NoAnswer,
     StartedGoesOn,
     ErasePending,
@@ -616,6 +617,22 @@ impl Change {
             What::RemovePerson { .. } => after.says.push(Told::StartedGoesOn),
             _ => {}
         }
+        after
+    }
+
+    /// What came of it when the call surely never left this device. Nothing has changed, and the same press can be made again at once.
+    ///
+    /// Call this only when that's certain. A call that may have arrived is [`Change::lost`].
+    ///
+    /// Nobody has pressed an [`After::take_back`], so an app can send that one again by itself as long as it never left, and hands it in here when
+    /// it gives up.
+    #[must_use]
+    pub fn not_sent(&self) -> After {
+        if matches!(self.what, What::TakeBack(_)) {
+            return self.after(Then::Nothing, vec![Told::TokenStays]);
+        }
+        let mut after = self.after(Then::Nothing, vec![Told::NotSent]);
+        after.again = Some(self.clone());
         after
     }
 

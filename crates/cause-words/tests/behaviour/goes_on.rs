@@ -24,6 +24,9 @@ const PROMISED: [&str; 4] = [
     "work_waits_for_room_more",
 ];
 
+/// Automations itself goes on with this one, as soon as the package that the sentence names is there.
+const GOES_ON_WITH_ITS_PACKAGE: (&str, &str) = ("basal", "restore_waits_for_package");
+
 /// The one form that a language has for it.
 fn goes_on(language: Language) -> &'static str {
     match language {
@@ -58,6 +61,9 @@ fn only_what_is_recorded_as_waiting_says_that_it_goes_on_by_itself() {
                     .strip_suffix(" (sentence)")
                     .is_some_and(|code| PROMISED.contains(&code))
                 {
+                    continue;
+                }
+                if (module, code) == GOES_ON_WITH_ITS_PACKAGE {
                     continue;
                 }
                 let waits = module == "llm-runner" && GOES_ON.contains(&code);

@@ -403,6 +403,7 @@
   bot_switched_off: Ce bot est désactivé. Activez-le d’abord.
   store_damaged: « Robots de discussion » ne peut pas lire ou enregistrer ses données sur studio. Rien n’a changé.
   a_new_code: Cela n’a pas fonctionné. Voici la situation actuelle.
+  never left: La demande n’est pas parvenue à l’ordinateur, donc rien n’a changé.
   no answer: Aucune réponse n’est arrivée. Voici la situation actuelle.
   the token stays: Le jeton qui n’a pas été accepté est encore dans « Sessions et clés ».
   nobody knows: Le jeton qui n’a pas été accepté est peut-être encore dans « Sessions et clés ».

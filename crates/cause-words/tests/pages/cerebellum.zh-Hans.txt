@@ -1368,6 +1368,9 @@ checks_run_again (sentence)
 choose_people_in_abilities (sentence)
     all: 如果只想选择特定的人，请改在“能力”页面开启“Bike Rides”。
 
+chosen_mail_accounts_also_allow_writing (sentence)
+    all: Fonso 还可以用你选中的每个账户，以你的名义写邮件。
+
 clear_it (button)
     all: 忘记它
 
@@ -1492,6 +1495,9 @@ location (label)
 
 mail_adds_it_below (sentence)
     all: “邮件”应用会把它加在回复下方。
+
+mail_drafts_uses_readable_accounts (sentence)
+    all: Fonso 写邮件时，只能用你允许它读取邮件的账户。
 
 mail_it_may_read (label)
     all: 可以读取的邮件

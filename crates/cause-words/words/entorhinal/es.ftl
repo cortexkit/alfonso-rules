@@ -117,6 +117,24 @@ shared_list_not_reached = { $computer ->
         [unnamed] Enciende uno de ellos y asegúrate de que esté conectado con el equipo que tiene los datos copiados. No se ha cambiado nada.
        *[other] Enciende uno de ellos y asegúrate de que esté conectado con { $computer }. No se ha cambiado nada.
     }
+theme_not_listed = El Catálogo no ofrece este tema en este momento.
+    .help = Elige otro tema o vuelve a intentarlo más tarde.
+package_removed = CortexKit ha quitado del Catálogo esta versión del tema.
+    .help = Elige otra versión u otro tema.
+version_withdrawn = El editor ya no ofrece esta versión del tema.
+    .help = Elige otra versión u otro tema.
+theme_service_unreachable = En este momento no se puede conectar con el Catálogo.
+    .help = Comprueba la conexión a internet y vuelve a intentarlo.
+theme_disk_full = { $computer ->
+        [here] En este equipo no hay suficiente espacio libre para el tema.
+        [unnamed] En ese equipo no hay suficiente espacio libre para el tema.
+       *[other] En { $computer } no hay suficiente espacio libre para el tema.
+    }
+    .help = Libera espacio y vuelve a intentarlo.
+theme_package_broken = Hay algún problema con los archivos de este tema, así que no se ha usado.
+    .help = Vuelve a intentarlo más tarde o elige otro tema.
+theme_changed = El tema se actualizó mientras se abría.
+    .help = Vuelve a abrirlo.
 ask_create_project = ¿Crear el proyecto «{ $name }» en «{ $computer }»?
 ask_create_project_in = ¿Crear el proyecto «{ $name }» en el espacio de trabajo «{ $workspace }» de «{ $computer }»?
 ask_create_project_and_workspace = ¿Crear en «{ $computer }» el espacio de trabajo «{ $workspace }» y, dentro de él, el proyecto «{ $name }»?

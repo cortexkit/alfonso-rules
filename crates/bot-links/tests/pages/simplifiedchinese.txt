@@ -403,6 +403,7 @@
   bot_switched_off: 这个机器人已关闭。请先开启它。
   store_damaged: “聊天机器人”无法在 studio 上读取或保存数据。未做任何更改。
   a_new_code: 操作没有成功。现在的情况如下。
+  never left: 请求没有传到电脑，所以没有任何变化。
   no answer: 没有收到答复。现在的情况如下。
   the token stays: 未被接受的令牌仍在“登录与密钥”中。
   nobody knows: 未被接受的令牌可能仍在“登录与密钥”中。

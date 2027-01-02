@@ -831,3 +831,6 @@ what counts
     Google doesn’t make every email available.
     These rules cover Alfonso’s own mail tools, not a browser, files, commands or servers that you added yourself.
 
+below a limited plugin in another list
+    Only the addresses on the Mail page
+

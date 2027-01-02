@@ -116,6 +116,24 @@ shared_list_not_reached = { $computer ->
         [unnamed] Schalte einen davon ein und achte darauf, dass er mit dem Computer mit den kopierten Daten verbunden ist. Es wurde nichts geändert.
        *[other] Schalte einen davon ein und achte darauf, dass er mit { $computer } verbunden ist. Es wurde nichts geändert.
     }
+theme_not_listed = Der Katalog bietet dieses Theme im Moment nicht an.
+    .help = Wähle ein anderes Theme oder versuch es später noch einmal.
+package_removed = CortexKit hat diese Version des Themes aus dem Katalog entfernt.
+    .help = Wähle eine andere Version oder ein anderes Theme.
+version_withdrawn = Der Herausgeber bietet diese Version des Themes nicht mehr an.
+    .help = Wähle eine andere Version oder ein anderes Theme.
+theme_service_unreachable = Der Katalog ist im Moment nicht erreichbar.
+    .help = Prüfe die Internetverbindung und versuch es dann noch einmal.
+theme_disk_full = { $computer ->
+        [here] Auf diesem Computer ist für das Theme nicht genug Speicherplatz frei.
+        [unnamed] Auf dem Computer ist für das Theme nicht genug Speicherplatz frei.
+       *[other] Auf { $computer } ist für das Theme nicht genug Speicherplatz frei.
+    }
+    .help = Schaff etwas Platz und versuch es dann noch einmal.
+theme_package_broken = Mit den Dateien dieses Themes stimmt etwas nicht, deshalb wurde es nicht verwendet.
+    .help = Versuch es später noch einmal oder wähle ein anderes Theme.
+theme_changed = Das Theme wurde aktualisiert, während es geöffnet wurde.
+    .help = Öffne es noch einmal.
 ask_create_project = Projekt „{ $name }“ auf „{ $computer }“ erstellen?
 ask_create_project_in = Projekt „{ $name }“ im Arbeitsbereich „{ $workspace }“ auf „{ $computer }“ erstellen?
 ask_create_project_and_workspace = Den Arbeitsbereich „{ $workspace }“ auf „{ $computer }“ anlegen und darin das Projekt „{ $name }“ erstellen?

@@ -2,7 +2,7 @@
 //! write to it.
 //!
 //! Two services are asked on the computer on which the Fonso lives: Service Connections (`github.bot`) and Chat Bots (`chat_bots.list`). Chat Bots
-//! is asked only if its row in that computer's catalog has `chat-bots.page/v1` in `provides`. This crate reads both answers, decides what stands
+//! is asked only if its row in that computer's catalog has [`CHAT_BOTS_PAGE`] in `provides`. This crate reads both answers, decides what stands
 //! there and what can be pressed, and has the sentences in the six languages of the apps.
 //!
 //! It sends nothing, draws nothing and keeps nothing between two calls. The connection, the check “Verify it's you”, the form for the tokens and
@@ -136,3 +136,6 @@ pub use page::{Offer, Page, Row, RowKey, page};
 pub use private::Private;
 pub use saved::{Said, SavedToken, token_in_use};
 pub use setup::{Setup, Standing, Step, setup};
+
+/// Stands in `provides` of Chat Bots' row in a computer's catalog, if this crate's page can be asked from there.
+pub const CHAT_BOTS_PAGE: &str = "chat-bots-page/v1";

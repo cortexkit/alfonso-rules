@@ -586,6 +586,10 @@ fonso_stays_behind
     without fonso: model.json gelmiyor, olduğu yerde kalıyor.
         help: Çalıştığı bilgisayar: studio.
 
+guards_pending
+    all: Bilgisayarlarınız henüz eşitlenemiyor, çünkü bu bilgisayardaki bir CortexKit bölümü tüm bilgisayarlarınızda geçerli izinleri askıya almadı.
+        help: Bu bilgisayarda CortexKit programını güncelleyin, ardından yeniden deneyin.
+
 here_unreadable
     all: CortexKit, bu bilgisayarda nelerin kaybolacağını kontrol edemedi. Hiçbir şey değişmedi.
         short: Kayıplar belirlenemedi. Hiçbir şey değişmedi.

@@ -155,6 +155,16 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.72.0
+
+**The name by which an app finds Chat Bots has changed** to `chat-bots-page/v1` (`bot-links`, `CHAT_BOTS_PAGE`). The service can’t start with the one that stood here before, so no computer has it. An app that looks for the old name never shows the bots in Slack, Discord and Telegram.
+
+**A plugin that is limited to a Fonso’s Mail page can say so** (`mail-page`). Service Connections marks Gmail in a Fonso’s list of plugins with `limited` when it can read only the mail of the assigned addresses. Its state is “on” all the same, so the row looks like full access. Put `words::only_assigned` below the name of such a plugin while it’s on: “Only the addresses on the Mail page”. A tap opens that page, if the computer offers it.
+
+**A press that surely never left the device has a sentence of its own** (`bot-links`). Call `Change::not_sent` only when that’s certain, for example because there was no connection: “That didn’t reach the computer, so nothing has changed.” Whatever may have arrived stays `Change::lost`.
+
+New sentences: an automation that waits for its package after a restore (Automations 0.1.10), and computers that can’t sync yet because a part of CortexKit is too old (CortexKit from 0.25.85 on); why a theme from the Catalog can’t be used (Fonsos and Projects 0.1.193); and from which accounts a Fonso writes emails with Apple Mail, on the two cards that allow it.
+
 ### Moving to 0.71.0
 
 **A Fonso can rest** (`phone-merge`). When a computer was removed from the person’s account, its Fonsos do nothing there until somebody lets them work again, from Fonsos and Projects 0.1.193 on.

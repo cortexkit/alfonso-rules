@@ -586,6 +586,10 @@ fonso_stays_behind
     without fonso: model.json se queda en el equipo donde está.
         help: Funciona en studio.
 
+guards_pending
+    all: Tus equipos aún no se pueden sincronizar, porque una parte de CortexKit en este equipo no ha puesto en pausa los permisos que se aplican en todos tus equipos.
+        help: Actualiza CortexKit en este equipo y vuelve a intentarlo.
+
 here_unreadable
     all: CortexKit no ha podido comprobar qué se perdería en este equipo. No se ha cambiado nada.
         short: No se saben las posibles pérdidas. Nada ha cambiado.

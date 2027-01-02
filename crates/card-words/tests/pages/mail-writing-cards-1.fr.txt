@@ -1,0 +1,37 @@
+=== ability-mail-reading-with-writing
+
+Autoriser Cedar à utiliser la capacité « Mail » ?
+
+@cortexkit · version 1.0.0
+Peut lire.
+Votre Fonso peut aussi écrire des e-mails en votre nom depuis chaque compte que vous choisissez.
+
+Mail
+
+
+    E-mails qui peuvent être lus
+        ( ) iCloud · toutes les boîtes mail sauf Indésirables, Spam et Corbeille
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ Autoriser ]
+[ Refuser ]
+
+
+=== ability-mail-writing
+
+Autoriser Cedar à utiliser la capacité « Writing in Apple Mail » ?
+
+@cortexkit · version 1.0.0
+Peut lire, appuyer sur des boutons, remplir des champs et saisir du texte.
+Votre Fonso ne peut écrire que depuis les comptes dont vous l’autorisez à lire les e-mails.
+
+Writing in Apple Mail
+
+
+    Écrire dans Apple Mail
+        ( ) Créer des brouillons d’e-mails dans Mail
+        ( ) Envoyer des e-mails avec Mail
+
+[ Autoriser ]
+[ Refuser ]

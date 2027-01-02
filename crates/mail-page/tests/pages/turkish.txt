@@ -236,3 +236,6 @@ what counts
     Google her e-postayı erişime açmaz.
     Bu kurallar Alfonso’nun kendi e-posta araçları için geçerlidir. Tarayıcı, dosyalar, komutlar ve kendi eklediğiniz sunucular için geçerli değildir.
 
+below a limited plugin in another list
+    Yalnızca “E-posta” sayfasındaki adresler
+

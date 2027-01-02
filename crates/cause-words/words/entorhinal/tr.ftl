@@ -116,6 +116,24 @@ shared_list_not_reached = { $computer ->
         [unnamed] Bunlardan birini açın ve kopyalanan verilerin bulunduğu bilgisayara bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
        *[other] Bunlardan birini açın ve { $computer } bilgisayarına bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
     }
+theme_not_listed = Katalog şu anda bu temayı sunmuyor.
+    .help = Başka bir tema seçin veya daha sonra yeniden deneyin.
+package_removed = CortexKit, temanın bu sürümünü Katalogdan kaldırdı.
+    .help = Başka bir sürüm veya başka bir tema seçin.
+version_withdrawn = Yayıncı, temanın bu sürümünü artık sunmuyor.
+    .help = Başka bir sürüm veya başka bir tema seçin.
+theme_service_unreachable = Kataloğa şu anda ulaşılamıyor.
+    .help = İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+theme_disk_full = { $computer ->
+        [here] Bu bilgisayarda tema için yeterli boş alan yok.
+        [unnamed] O bilgisayarda tema için yeterli boş alan yok.
+       *[other] { $computer } bilgisayarında tema için yeterli boş alan yok.
+    }
+    .help = Biraz yer açın, sonra yeniden deneyin.
+theme_package_broken = Bu temanın dosyalarında bir sorun var, bu yüzden tema kullanılmadı.
+    .help = Daha sonra yeniden deneyin veya başka bir tema seçin.
+theme_changed = Tema açılırken güncellendi.
+    .help = Temayı yeniden açın.
 ask_create_project = “{ $computer }” bilgisayarında “{ $name }” adlı proje oluşturulsun mu?
 ask_create_project_in = “{ $computer }” bilgisayarındaki “{ $workspace }” adlı çalışma alanında “{ $name }” adlı proje oluşturulsun mu?
 ask_create_project_and_workspace = “{ $computer }” bilgisayarında “{ $workspace }” adlı yeni bir çalışma alanı ve içinde “{ $name }” adlı proje oluşturulsun mu?

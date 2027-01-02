@@ -236,3 +236,6 @@ what counts
     Google no da acceso a todos los correos.
     Estas reglas se aplican a las herramientas de correo de Alfonso, no al navegador, los archivos, los comandos ni los servidores que hayas añadido tú.
 
+below a limited plugin in another list
+    Solo las direcciones de la página «Correo»
+

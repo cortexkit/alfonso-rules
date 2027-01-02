@@ -354,6 +354,12 @@
       "values": []
     },
     {
+      "code": "restore_waits_for_package",
+      "group": "wait",
+      "about": "This automation goes on by itself once its package is installed and approved on this computer.",
+      "values": []
+    },
+    {
       "code": "returned_without_data",
       "group": "settings",
       "about": "This Fonso was on another computer and came back without the newer data. This automation may already have run there. Resume it if it should run here.",

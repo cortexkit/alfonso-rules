@@ -181,6 +181,7 @@ remove_of_all_text = { $who } 仍可给你已在 { $service } 上有机器人的
 give_title = 把 { $fonso } 在 { $service } 上的机器人交给 { $other }？
 give_text = 原本只获准给 { $fonso } 发消息的人，需要你重新授权才能给 { $other } 发消息。
 
+not_sent = 请求没有传到电脑，所以没有任何变化。
 no_answer = 没有收到答复。现在的情况如下。
 started_goes_on = 已经开始的 Fonso 任务会继续进行。
 erase_pending = 无法再给 { $fonso } 发消息。已保存的有关 { $who } 的信息会尽快删除。

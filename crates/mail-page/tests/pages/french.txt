@@ -236,3 +236,6 @@ what counts
     Google ne donne pas accès à tous les e-mails.
     Ces règles concernent les outils de messagerie d’Alfonso, pas le navigateur, les fichiers, les commandes ni les serveurs que vous avez ajoutés vous-même.
 
+below a limited plugin in another list
+    Seulement les adresses de la page « E-mail »
+

@@ -1368,6 +1368,9 @@ checks_run_again (sentence)
 choose_people_in_abilities (sentence)
     all: Wenn du stattdessen bestimmte Personen auswählen willst, schalte „Bike Rides“ unter „Fähigkeiten“ ein.
 
+chosen_mail_accounts_also_allow_writing (sentence)
+    all: Dein Fonso kann dann auch von jedem Konto, das du auswählst, E-Mails in deinem Namen schreiben.
+
 clear_it (button)
     all: Vergessen
 
@@ -1492,6 +1495,9 @@ location (label)
 
 mail_adds_it_below (sentence)
     all: Mail fügt sie unter der Antwort an.
+
+mail_drafts_uses_readable_accounts (sentence)
+    all: Dein Fonso kann E-Mails nur von Konten aus schreiben, für die du das Lesen erlaubt hast.
 
 mail_it_may_read (label)
     all: E-Mails, die gelesen werden dürfen

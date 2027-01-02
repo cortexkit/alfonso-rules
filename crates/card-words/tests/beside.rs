@@ -913,8 +913,8 @@ fn the_recorded_moves_that_end_reports_are_asked_about_in_german_and_turkish() {
             "“this computer” bilgisayarında “Juniper's project” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine.",
         ),
         (
-            "Auf „this computer“ Projekt „J…ct“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“); 2 weitere Fonsos.",
-            "“this computer” bilgisayarında “J…ct” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine; 2 Fonso daha.",
+            "Auf „thi…uter“ Projekt „Jun…ject“ in Arbeitsbereich „Workshop“ verschieben? Dann berichten an dich: „Juniper“ statt an „Cedar“ („Home“); „Larch“ statt an „Cedar“ („Home“); 2 weitere Fonsos.",
+            "“thi…uter” bilgisayarında “Jun…ject” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine; 2 Fonso daha.",
         ),
     ];
     for ((filed, words), (german, turkish)) in recorded_moves().iter().zip(translated) {

@@ -2,8 +2,8 @@ Move project "Juniper's project" into the workspace "Workshop" on "this computer
     要在“this computer”上将项目“Juniper's project”移到工作区“Workshop”吗？之后“Juniper”改为向你汇报，不再向“Cedar”（“Home”）汇报。
 Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home").
     要在“this computer”上将项目“Juniper's project”移到工作区“Workshop”吗？之后“Juniper”不再向“Cedar”（“Home”）汇报，“Larch”不再向“Cedar”（“Home”）汇报，都改为向你汇报。
-Move project "J…ct" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
-    要在“this computer”上将项目“J…ct”移到工作区“Workshop”吗？之后“Juniper”不再向“Cedar”（“Home”）汇报，“Larch”不再向“Cedar”（“Home”）汇报，都改为向你汇报。另有 2 个 Fonso 也改为向你汇报。
+Move project "Jun…ject" into the workspace "Workshop" on "thi…uter"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
+    要在“thi…uter”上将项目“Jun…ject”移到工作区“Workshop”吗？之后“Juniper”不再向“Cedar”（“Home”）汇报，“Larch”不再向“Cedar”（“Home”）汇报，都改为向你汇报。另有 2 个 Fonso 也改为向你汇报。
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar".
     要在“studio”上将项目“Garden”移到工作区“Home”吗？之后“Mira”改为向你汇报，不再向“Cedar”汇报。
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan".
@@ -44,5 +44,5 @@ Move project "A very lo…he garden" into the workspace "Home" on "studio"? "A v
     要在“studio”上将项目“A very lo…he garden”移到工作区“Home”吗？之后“A ver…arden”改为向你汇报，不再向“The h…brary”（“a-rather…ple.org”）汇报。
 Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org".
     要重新允许“Ada”读取它有权访问的所有邮件吗？之后它不再负责“office@example.org”。
-Let "A very long …in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-that-still-belongs-to-somebody@department.example.org".
-    要重新允许“A very long …in the garden”读取它有权访问的所有邮件吗？之后它不再负责“a-rather-long-address-that-still-belongs-to-somebody@department.example.org”。
+Let "A very long name that so…t afternoon in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-th…dy@department.example.org".
+    要重新允许“A very long name that so…t afternoon in the garden”读取它有权访问的所有邮件吗？之后它不再负责“a-rather-long-address-th…dy@department.example.org”。

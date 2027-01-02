@@ -143,6 +143,11 @@ restore_kind_stays_off = Automatisierungen dieser Art bleiben nach einer Wiederh
     .help = Setz sie fort, wenn sie hier laufen soll.
 restore_schedule_unreadable = Der gespeicherte Zeitplan dieser Automatisierung lässt sich nicht lesen. Deshalb bleibt sie aus.
     .help = Entferne sie und richte sie neu ein.
+restore_waits_for_package = { $computer ->
+        [here] Diese Automatisierung läuft von selbst weiter, sobald ihr Paket auf diesem Computer installiert und genehmigt ist.
+        [unnamed] Diese Automatisierung läuft von selbst weiter, sobald ihr Paket auf dem Computer installiert und genehmigt ist.
+       *[other] Diese Automatisierung läuft von selbst weiter, sobald ihr Paket auf { $computer } installiert und genehmigt ist.
+    }
 restore_package_approval_required = Diese Version des Pakets braucht auf diesem Computer eine neue Genehmigung, bevor du die Automatisierung fortsetzen kannst.
 restore_review_not_ready = Die Liste der Automatisierungen zum Prüfen ist noch nicht fertig.
     .help = Versuch es gleich noch einmal.

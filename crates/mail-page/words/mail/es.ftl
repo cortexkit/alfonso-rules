@@ -10,6 +10,7 @@ addresses = { $count ->
    *[other] { $count } direcciones
 }
 none_assigned = No hay direcciones asignadas
+only_assigned = Solo las direcciones de la página «Correo»
 
 told = { $fonso } recibe avisos sobre el correo nuevo que llega a estas direcciones y puede leerlo.
 assign_address = Asignar una dirección…

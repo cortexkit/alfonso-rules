@@ -236,3 +236,6 @@ what counts
     Google 并不会提供所有邮件。
     这些规则适用于 Alfonso 自己的邮件工具，不适用于浏览器、文件、命令或你自己添加的服务器。
 
+below a limited plugin in another list
+    仅限“邮件”页面上的地址
+

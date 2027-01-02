@@ -131,7 +131,7 @@ pub struct Beside {
 pub struct Sources<'a> {
     /// The answer of `github.bot`.
     pub github: Source<'a, Bot>,
-    /// The answer of `chat_bots.list`. It's [`Source::NotOffered`] unless the catalog has `chat-bots.page/v1` for that computer.
+    /// The answer of `chat_bots.list`. It's [`Source::NotOffered`] unless the catalog has [`CHAT_BOTS_PAGE`](crate::CHAT_BOTS_PAGE) for that computer.
     pub chats: Source<'a, List>,
     /// What stands beside the bot on GitHub.
     pub beside: Beside,

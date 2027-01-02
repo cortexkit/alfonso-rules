@@ -479,6 +479,7 @@ fn afterwards(out: &mut Out) {
     for code in CODES {
         out.after(code, &connect.refused(code));
     }
+    out.after("never left", &connect.not_sent());
     out.after("no answer", &connect.lost(&Chats::empty().read()));
     let take_back = connect.refused("token_refused").take_back.unwrap();
     out.after("the token stays", &take_back.refused("not_found"));

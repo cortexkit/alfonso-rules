@@ -199,6 +199,7 @@ remove_of_all_text = { $who }, { $service } üzerinde şu anda botu olan diğer 
 give_title = { $service } üzerindeki botun Fonsosu { $fonso } yerine { $other } olsun mu?
 give_text = Yalnızca { $fonso } için izin verilmiş kişiler, siz yeniden izin verene kadar { $other } ile yazışamaz.
 
+not_sent = İstek bilgisayara ulaşmadı. Bu yüzden hiçbir şey değişmedi.
 no_answer = Yanıt gelmedi. Şu anki durum bu.
 started_goes_on = Fonsoların daha önce başlattığı işler devam eder.
 erase_pending = Artık { $fonso } ile yazışamaz. { $who } hakkında kayıtlı olanlar en kısa sürede silinecek.

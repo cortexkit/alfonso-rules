@@ -22,6 +22,8 @@ addresses = { $count ->
 }
 # The value of the row, and in the middle of the empty page.
 none_assigned = No addresses assigned
+# In another list of the same Fonso, below the name of Gmail or Apple Mail: there, the Fonso can read only what stands on the page “Mail”.
+only_assigned = Only the addresses on the Mail page
 
 ## The list of the addresses that the Fonso has.
 

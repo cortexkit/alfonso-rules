@@ -350,6 +350,8 @@ hub_signed_out = { $computer ->
         [unnamed] O bilgisayarda yeniden oturum açın.
        *[other] { $computer } bilgisayarında yeniden oturum açın.
     }
+guards_pending = Bilgisayarlarınız henüz eşitlenemiyor, çünkü bu bilgisayardaki bir { -cortexkit } bölümü tüm bilgisayarlarınızda geçerli izinleri askıya almadı.
+    .help = Bu bilgisayarda { -cortexkit } programını güncelleyin, ardından yeniden deneyin.
 hub_unavailable = { $computer ->
         [missing] Ana bilgisayarınız yanıt vermedi.
         [unnamed] Ana bilgisayarınız yanıt vermedi.

@@ -106,6 +106,24 @@ shared_list_not_reached = { $computer ->
         [unnamed] 请将其中一台开机，并确保它已与存有复制数据的那台电脑连接。没有做任何更改。
        *[other] 请将其中一台开机，并确保它已与 { $computer } 连接。没有做任何更改。
     }
+theme_not_listed = 目录中目前没有提供这个主题。
+    .help = 请选择其他主题，或稍后重试。
+package_removed = CortexKit 已将这个主题的这一版从目录中移除。
+    .help = 请选择其他版本或其他主题。
+version_withdrawn = 发布者不再提供这个主题的这一版。
+    .help = 请选择其他版本或其他主题。
+theme_service_unreachable = 目前无法连接目录。
+    .help = 请检查网络连接，然后重试。
+theme_disk_full = { $computer ->
+        [here] 这台电脑的可用空间不足，放不下这个主题。
+        [unnamed] 那台电脑的可用空间不足，放不下这个主题。
+       *[other] { $computer } 的可用空间不足，放不下这个主题。
+    }
+    .help = 请腾出一些空间，然后重试。
+theme_package_broken = 这个主题的文件有问题，因此没有使用这个主题。
+    .help = 请稍后重试，或选择其他主题。
+theme_changed = 这个主题在打开过程中更新了。
+    .help = 请重新打开。
 ask_create_project = 要在“{ $computer }”上创建项目“{ $name }”吗？
 ask_create_project_in = 要在“{ $computer }”上的工作区“{ $workspace }”中创建项目“{ $name }”吗？
 ask_create_project_and_workspace = 要在“{ $computer }”上新建工作区“{ $workspace }”，并在其中创建项目“{ $name }”吗？

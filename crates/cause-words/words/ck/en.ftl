@@ -436,6 +436,10 @@ hub_signed_out = { $computer ->
         [unnamed] Sign in again on that computer.
        *[other] Sign in again on { $computer }.
     }
+# Before the computers sync, each part that gives out permissions counting on all of them pauses these. An older version of such a part can’t do that.
+# It’s always about the computer on which the person is.
+guards_pending = Your computers can’t sync yet, because a part of { -cortexkit } on this computer hasn’t paused the permissions for all your computers.
+    .help = Update { -cortexkit } on this computer, then try again.
 hub_unavailable = { $computer ->
         [missing] Your main computer didn’t answer.
         [unnamed] Your main computer didn’t answer.

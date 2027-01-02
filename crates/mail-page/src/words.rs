@@ -287,6 +287,14 @@ pub fn row(language: Language, row: Row) -> RowWords {
     }
 }
 
+/// Below the name of Gmail or Apple Mail in an app's list of what the Fonso can use. Service Connections marks such a plugin with `limited`, and the
+/// plugin's own state says “on” all the same.
+///
+/// Show it only for a plugin that is on: one that's off reads nothing. A tap opens this page, if the computer offers it to this device.
+pub fn only_assigned(language: Language) -> Sentence {
+    w::only_assigned(language)
+}
+
 /// The page on top.
 pub fn page<Zone: TimeZone>(language: Language, page: &Page, clock: &Clock<'_, Zone>) -> PageWords {
     let say = Say { l: language, clock };

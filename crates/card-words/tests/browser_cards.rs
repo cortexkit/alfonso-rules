@@ -18,6 +18,9 @@ const CALM_CARDS: usize = 81;
 /// Those of them that are different since every writing in Slack, Discord and Telegram is asked for.
 const CHAT_RECORDING: &str = "calm-cards-2";
 const CHAT_CARDS: usize = 22;
+/// The cards about Apple Mail, since a Fonso writes emails only from accounts that it may read.
+const MAIL_RECORDING: &str = "mail-writing-cards-1";
+const MAIL_CARDS: usize = 2;
 
 /// It names more sites than a list in a sentence shows. An app would say "and 3 more" where the person has to see everything that they
 /// allow, so this card comes without words.
@@ -130,11 +133,14 @@ fn the_calm_browser_cards_match_their_filed_english() {
     let cards = recorded_with_words(CHAT_RECORDING);
     assert_eq!(cards.len(), CHAT_CARDS);
     whole_cards::prove(OWNER, &cards, zone());
+    let cards = recorded_with_words(MAIL_RECORDING);
+    assert_eq!(cards.len(), MAIL_CARDS);
+    whole_cards::prove(OWNER, &cards, zone());
 }
 
 #[test]
 fn the_calm_browser_cards_read_whole_in_every_language() {
-    for recording in [CALM_RECORDING, CHAT_RECORDING] {
+    for recording in [CALM_RECORDING, CHAT_RECORDING, MAIL_RECORDING] {
         let cards = recorded_with_words(recording);
         whole_cards::pages(recording, OWNER, &cards, zone());
     }
@@ -146,7 +152,11 @@ fn the_calm_browser_cards_read_whole_in_every_language() {
 fn nothing_on_a_calm_card_stays_english_but_names_and_addresses() {
     let mut english_ones = BTreeSet::new();
     let cards = recorded_with_words(CALM_RECORDING);
-    for (name, card) in cards.into_iter().chain(recorded_with_words(CHAT_RECORDING)) {
+    for (name, card) in cards
+        .into_iter()
+        .chain(recorded_with_words(CHAT_RECORDING))
+        .chain(recorded_with_words(MAIL_RECORDING))
+    {
         let english = explain(&card, OWNER, &reader(Language::English)).unwrap();
         for reach in REACH {
             let language = reach.language;
@@ -180,7 +190,7 @@ fn nothing_on_a_calm_card_stays_english_but_names_and_addresses() {
 }
 
 /// What others have named: programs, their publishers, a login, and the abilities of a Fonso.
-const NAMES: [&str; 22] = [
+const NAMES: [&str; 23] = [
     "Arc",
     "Calendar",
     "Chrome Canary",
@@ -202,6 +212,7 @@ const NAMES: [&str; 22] = [
     "Slack",
     "Test window",
     "Vivaldi",
+    "Writing in Apple Mail",
     "work",
 ];
 
@@ -263,6 +274,7 @@ fn each_phrase_about_browsers_and_apps_stands_on_a_card_or_permission_row() {
         .chain(recorded_with_words(CURRENT_RECORDING))
         .chain(recorded_with_words(CALM_RECORDING))
         .chain(recorded_with_words(CHAT_RECORDING))
+        .chain(recorded_with_words(MAIL_RECORDING))
         .chain(own())
     {
         walk(&card["words"], &mut codes);
@@ -281,7 +293,7 @@ fn each_phrase_about_browsers_and_apps_stands_on_a_card_or_permission_row() {
         walk(&one["card"]["words"], &mut codes);
     }
     // Eleven of them come only from versions before 0.5.0. The older recordings have them.
-    assert_eq!(listed.len(), 264);
+    assert_eq!(listed.len(), 266);
     assert_eq!(codes, listed);
 }
 

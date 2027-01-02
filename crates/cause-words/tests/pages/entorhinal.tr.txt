@@ -79,6 +79,10 @@ other_group
     all: Bu yedek, zaten başka bilgisayarlarla eşitlenen bir bilgisayara geri yüklenemez.
         help: Yedeği başka hiçbir bilgisayarla eşitlenmeyen bir bilgisayara geri yükleyin.
 
+package_removed
+    all: CortexKit, temanın bu sürümünü Katalogdan kaldırdı.
+        help: Başka bir sürüm veya başka bir tema seçin.
+
 projects_need_folder
     all: Her proje için bir klasör seçin: a.txt, b.txt ve c.txt
         help: Projelerin klasörleri kaybolan bilgisayardaydı. Her projenin dosyalarının bu bilgisayardaki yerini seçin. Dosyalar henüz orada değilse önce onları sakladığınız yerden alın.
@@ -122,6 +126,34 @@ shared_list_not_reached
         help: Bunlardan birini açın ve studio bilgisayarına bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
     on one without a name: O bilgisayardaki Fonso ve proje verileri başka bir bilgisayardan kopyalandı. Bu veriler henüz kullanılamıyor, çünkü eşitlendikleri bilgisayarların hiçbirine ulaşılamıyor.
         help: Bunlardan birini açın ve kopyalanan verilerin bulunduğu bilgisayara bağlı olduğundan emin olun. Hiçbir şey değiştirilmedi.
+
+theme_changed
+    all: Tema açılırken güncellendi.
+        help: Temayı yeniden açın.
+
+theme_disk_full
+    all: Bu bilgisayarda tema için yeterli boş alan yok.
+        help: Biraz yer açın, sonra yeniden deneyin.
+    on studio: studio bilgisayarında tema için yeterli boş alan yok.
+        help: Biraz yer açın, sonra yeniden deneyin.
+    on one without a name: O bilgisayarda tema için yeterli boş alan yok.
+        help: Biraz yer açın, sonra yeniden deneyin.
+
+theme_not_listed
+    all: Katalog şu anda bu temayı sunmuyor.
+        help: Başka bir tema seçin veya daha sonra yeniden deneyin.
+
+theme_package_broken
+    all: Bu temanın dosyalarında bir sorun var, bu yüzden tema kullanılmadı.
+        help: Daha sonra yeniden deneyin veya başka bir tema seçin.
+
+theme_service_unreachable
+    all: Kataloğa şu anda ulaşılamıyor.
+        help: İnternet bağlantısını kontrol edin, sonra yeniden deneyin.
+
+version_withdrawn
+    all: Yayıncı, temanın bu sürümünü artık sunmuyor.
+        help: Başka bir sürüm veya başka bir tema seçin.
 
 Phrases
 

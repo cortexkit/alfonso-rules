@@ -255,6 +255,11 @@ restore_undo_pending
     all: L’annulation n’est pas terminée.
         help: Annulez de nouveau la même restauration.
 
+restore_waits_for_package
+    all: Cette automatisation reprendra d’elle-même dès que son paquet sera installé et approuvé sur cet ordinateur.
+    on studio: Cette automatisation reprendra d’elle-même dès que son paquet sera installé et approuvé sur studio.
+    on one without a name: Cette automatisation reprendra d’elle-même dès que son paquet sera installé et approuvé sur l’ordinateur.
+
 returned_without_data
     all: Ce Fonso était sur un autre ordinateur et il est revenu sans les données plus récentes. Cette automatisation s’y est peut-être déjà exécutée.
         help: Reprenez-la si elle doit s’exécuter ici.

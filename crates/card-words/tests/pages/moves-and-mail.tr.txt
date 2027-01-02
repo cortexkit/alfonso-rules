@@ -2,8 +2,8 @@ Move project "Juniper's project" into the workspace "Workshop" on "this computer
     “this computer” bilgisayarında “Juniper's project” projesi “Workshop” çalışma alanına taşınsın mı? “Juniper” artık “Cedar” (“Home”) yerine size bağlı olur.
 Move project "Juniper's project" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home").
     “this computer” bilgisayarında “Juniper's project” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine.
-Move project "J…ct" into the workspace "Workshop" on "this computer"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
-    “this computer” bilgisayarında “J…ct” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine; 2 Fonso daha.
+Move project "Jun…ject" into the workspace "Workshop" on "thi…uter"? "Juniper" then reports to you, not to "Cedar" ("Home"). "Larch" then reports to you, not to "Cedar" ("Home"). So do 2 more Fonsos.
+    “thi…uter” bilgisayarında “Jun…ject” projesi “Workshop” çalışma alanına taşınsın mı? Artık size bağlı olur: “Juniper”, “Cedar” (“Home”) yerine; “Larch”, “Cedar” (“Home”) yerine; 2 Fonso daha.
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar".
     “studio” bilgisayarında “Garden” projesi “Home” çalışma alanına taşınsın mı? “Mira” artık “Cedar” yerine size bağlı olur.
 Move project "Garden" into the workspace "Home" on "studio"? "Mira" then reports to you, not to "Cedar". "Juniper" then reports to you, not to "Rowan".
@@ -44,5 +44,5 @@ Move project "A very lo…he garden" into the workspace "Home" on "studio"? "A v
     “studio” bilgisayarında “A very lo…he garden” projesi “Home” çalışma alanına taşınsın mı? “A ver…arden” artık “The h…brary” (“a-rather…ple.org”) yerine size bağlı olur.
 Let "Ada" read all the mail it's allowed to again? It then stops looking after "office@example.org".
     “Ada”, izin verilen tüm e-postaları yeniden okuyabilsin mi? “office@example.org” artık bu Fonsonun sorumluluğunda olmaz.
-Let "A very long …in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-that-still-belongs-to-somebody@department.example.org".
-    “A very long …in the garden”, izin verilen tüm e-postaları yeniden okuyabilsin mi? “a-rather-long-address-that-still-belongs-to-somebody@department.example.org” artık bu Fonsonun sorumluluğunda olmaz.
+Let "A very long name that so…t afternoon in the garden" read all the mail it's allowed to again? It then stops looking after "a-rather-long-address-th…dy@department.example.org".
+    “A very long name that so…t afternoon in the garden”, izin verilen tüm e-postaları yeniden okuyabilsin mi? “a-rather-long-address-th…dy@department.example.org” artık bu Fonsonun sorumluluğunda olmaz.

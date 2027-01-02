@@ -586,6 +586,10 @@ fonso_stays_behind
     without fonso: model.json ne fait pas partie du regroupement et reste au même endroit.
         help: Ce Fonso fonctionne sur studio.
 
+guards_pending
+    all: Vos ordinateurs ne peuvent pas encore être synchronisés, car une partie de CortexKit sur cet ordinateur n’a pas mis en pause les autorisations valables sur tous vos ordinateurs.
+        help: Mettez à jour CortexKit sur cet ordinateur, puis réessayez.
+
 here_unreadable
     all: CortexKit n’a pas pu vérifier ce qui serait perdu sur cet ordinateur. Rien n’a changé.
         short: Pertes possibles non vérifiées. Rien n’a changé.

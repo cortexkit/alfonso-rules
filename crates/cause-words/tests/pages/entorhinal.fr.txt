@@ -79,6 +79,10 @@ other_group
     all: Cette sauvegarde ne peut pas être restaurée sur un ordinateur déjà synchronisé avec d’autres.
         help: Restaurez-la sur un ordinateur qui n’est synchronisé avec aucun autre.
 
+package_removed
+    all: CortexKit a retiré du Catalogue cette version du thème.
+        help: Choisissez une autre version ou un autre thème.
+
 projects_need_folder
     all: Choisissez des dossiers pour les projets a.txt, b.txt et c.txt
         help: Leurs dossiers étaient sur l’ordinateur perdu. Choisissez où se trouvent les fichiers de chaque projet sur cet ordinateur. S’ils n’y sont pas encore, récupérez-les d’abord là où vous les conservez.
@@ -123,6 +127,34 @@ shared_list_not_reached
     on one without a name: Les données sur les Fonsos et les projets qui se trouvent sur l’ordinateur ont été copiées depuis un autre ordinateur. Elles ne sont pas encore utilisables, car aucun des ordinateurs avec lesquels elles étaient synchronisées n’est joignable.
         help: Allumez l’un d’eux et assurez-vous qu’il est connecté à l’ordinateur qui a les données copiées. Rien n’a été modifié.
 
+theme_changed
+    all: Le thème a été mis à jour pendant son ouverture.
+        help: Ouvrez-le à nouveau.
+
+theme_disk_full
+    all: Cet ordinateur n’a pas assez d’espace libre sur le disque pour le thème.
+        help: Libérez de la place, puis réessayez.
+    on studio: studio n’a pas assez d’espace libre sur le disque pour le thème.
+        help: Libérez de la place, puis réessayez.
+    on one without a name: L’ordinateur n’a pas assez d’espace libre sur le disque pour le thème.
+        help: Libérez de la place, puis réessayez.
+
+theme_not_listed
+    all: Le Catalogue ne propose pas ce thème pour le moment.
+        help: Choisissez un autre thème ou réessayez plus tard.
+
+theme_package_broken
+    all: Le thème n’a pas été utilisé, car il y a un problème avec ses fichiers.
+        help: Réessayez plus tard ou choisissez un autre thème.
+
+theme_service_unreachable
+    all: Le Catalogue est injoignable pour le moment.
+        help: Vérifiez la connexion internet, puis réessayez.
+
+version_withdrawn
+    all: L’éditeur ne propose plus cette version du thème.
+        help: Choisissez une autre version ou un autre thème.
+
 Phrases
 
 always_approve_for_workspace (button)
@@ -156,7 +188,7 @@ ask_mail_assign_and_limit (sentence)
     all: Autoriser « model.json » à lire les e-mails adressés à « model.json » sur « model.json » et lui retirer l’accès aux autres e-mails sur tous les ordinateurs ?
 
 ask_mail_end_all_and_lift (sentence)
-    all: Laisser « model.json » lire à nouveau tous ses e-mails autorisés ? Ce Fonso ne s’occupera plus de « model.json ».
+    all: Rendre à « model.json » l’accès en lecture à tous les e-mails autorisés ? Ce Fonso ne gérera plus « model.json ».
 
 ask_mail_lift_limit (sentence)
     all: Autoriser « model.json » à utiliser de nouveau tous les e-mails via Gmail et Apple Mail, sur chaque ordinateur qui le permet ?
@@ -171,14 +203,14 @@ ask_mail_widen (sentence)
     all: Autoriser « model.json » à lire sur « model.json » des e-mails adressés à « model.json » auxquels il n’a pas accès actuellement ?
 
 ask_move_project_and_end_links (sentence)
-    all: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 2 autres.
-    without report_workspace: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » ; « model.json », non de « model.json » (« model.json ») ; 2 autres.
-    without report_workspace_2: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » ; 2 autres.
-    more 0: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 0 autres.
-    more 1: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; un autre.
-    more 5: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 5 autres.
-    more 1000000: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 1000000 d’autres.
-    without more: Déplacer sur « model.json » le projet « model.json » vers l’espace « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json »).
+    all: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 2 autres.
+    without report_workspace: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » ; « model.json », non de « model.json » (« model.json ») ; 2 autres.
+    without report_workspace_2: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » ; 2 autres.
+    more 0: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 0 autres.
+    more 1: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; un autre.
+    more 5: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 5 autres.
+    more 1000000: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json ») ; 1000000 d’autres.
+    without more: Déplacer le projet « model.json » vers l’espace « model.json » sur « model.json » ? Dépendront de vous : « model.json », non de « model.json » (« model.json ») ; « model.json », non de « model.json » (« model.json »).
 
 ask_move_project_to_workspace (sentence)
     all: Sur « model.json », déplacer le projet « model.json » dans l’espace de travail « model.json » ?

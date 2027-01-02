@@ -353,6 +353,8 @@ hub_signed_out = { $computer ->
         [unnamed] 请在那台电脑上重新登录。
        *[other] 请在 { $computer } 上重新登录。
     }
+guards_pending = 你的电脑暂时还不能同步，因为这台电脑上有一个 { -cortexkit } 组件尚未暂停适用于你所有电脑的权限。
+    .help = 请更新这台电脑上的 { -cortexkit }，然后重试。
 hub_unavailable = { $computer ->
         [missing] 你的主电脑没有回应。
         [unnamed] 你的主电脑没有回应。

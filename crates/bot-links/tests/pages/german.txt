@@ -403,6 +403,7 @@
   bot_switched_off: Dieser Bot ist ausgeschaltet. Schalte ihn zuerst ein.
   store_damaged: „Chatbots“ kann auf studio keine Daten lesen oder speichern. Es hat sich nichts geändert.
   a_new_code: Das hat nicht geklappt. So sieht es jetzt aus.
+  never left: Das kam nicht beim Computer an. Deshalb hat sich nichts geändert.
   no answer: Es kam keine Antwort. So sieht es jetzt aus.
   the token stays: Das nicht angenommene Token ist noch unter „Anmeldungen und Schlüssel“.
   nobody knows: Das nicht angenommene Token ist vielleicht noch unter „Anmeldungen und Schlüssel“.

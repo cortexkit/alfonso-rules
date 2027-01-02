@@ -253,6 +253,11 @@ restore_undo_pending
     all: Die Wiederherstellung ist noch nicht vollständig rückgängig gemacht.
         help: Mach dieselbe Wiederherstellung noch einmal rückgängig.
 
+restore_waits_for_package
+    all: Diese Automatisierung läuft von selbst weiter, sobald ihr Paket auf diesem Computer installiert und genehmigt ist.
+    on studio: Diese Automatisierung läuft von selbst weiter, sobald ihr Paket auf studio installiert und genehmigt ist.
+    on one without a name: Diese Automatisierung läuft von selbst weiter, sobald ihr Paket auf dem Computer installiert und genehmigt ist.
+
 returned_without_data
     all: Dieser Fonso war auf einem anderen Computer und kam ohne die neueren Daten zurück. Diese Automatisierung ist dort vielleicht schon gelaufen.
         help: Setz sie fort, wenn sie hier laufen soll.

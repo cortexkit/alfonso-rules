@@ -1368,6 +1368,9 @@ checks_run_again (sentence)
 choose_people_in_abilities (sentence)
     all: Bunun yerine belirli kişileri seçmek için “Bike Rides” yeteneğini “Yetenekler” sayfasında açın.
 
+chosen_mail_accounts_also_allow_writing (sentence)
+    all: Seçtiğiniz her hesaptan sizin adınıza e-posta da yazabilir.
+
 clear_it (button)
     all: Unut
 
@@ -1492,6 +1495,9 @@ location (label)
 
 mail_adds_it_below (sentence)
     all: Mail bunu yanıtın altına ekler.
+
+mail_drafts_uses_readable_accounts (sentence)
+    all: E-posta yazmak için yalnızca okuma izni verdiğiniz hesapları kullanabilir.
 
 mail_it_may_read (label)
     all: Okunabilecek e-postalar

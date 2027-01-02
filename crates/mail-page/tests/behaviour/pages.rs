@@ -600,6 +600,8 @@ fn written(language: Language, pages: &[(&'static str, App)]) -> String {
         .map(|one| say(one, LOOKED))
         .collect();
     write("what counts", &help);
+    let limited = say(&words::only_assigned(language), LOOKED);
+    write("below a limited plugin in another list", &[limited]);
     out
 }
 

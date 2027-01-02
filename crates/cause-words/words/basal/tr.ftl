@@ -140,6 +140,11 @@ restore_kind_stays_off = Bu türdeki otomasyonlar, başka bir bilgisayara geri y
     .help = Burada çalışması gerekiyorsa devam ettirin.
 restore_schedule_unreadable = Bu otomasyonun kayıtlı zamanlaması okunamıyor. Bu yüzden otomasyon kapalı kalıyor.
     .help = Otomasyonu kaldırıp yeniden kurun.
+restore_waits_for_package = { $computer ->
+        [here] Bu otomasyonun paketi bu bilgisayara yüklenip onaylandığında otomasyon kendiliğinden devam eder.
+        [unnamed] Bu otomasyonun paketi o bilgisayara yüklenip onaylandığında otomasyon kendiliğinden devam eder.
+       *[other] Bu otomasyonun paketi { $computer } bilgisayarına yüklenip onaylandığında otomasyon kendiliğinden devam eder.
+    }
 restore_package_approval_required = Otomasyonu devam ettirebilmek için paketin bu sürümünü bu bilgisayarda yeniden onaylamanız gerekiyor.
 restore_review_not_ready = İncelenecek otomasyonların listesi henüz hazır değil.
     .help = Biraz sonra yeniden deneyin.

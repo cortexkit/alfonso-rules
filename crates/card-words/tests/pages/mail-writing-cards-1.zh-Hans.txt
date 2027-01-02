@@ -1,0 +1,37 @@
+=== ability-mail-reading-with-writing
+
+允许 Cedar 使用能力“Mail”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取。
+Fonso 还可以用你选中的每个账户，以你的名义写邮件。
+
+Mail
+
+
+    可以读取的邮件
+        ( ) iCloud · 除垃圾邮件（Junk、Spam）和废纸篓外的所有邮箱
+        ( ) iCloud (ada@example.com) · Inbox
+        ( ) iCloud (ada@example.com) · Junk
+
+[ 允许 ]
+[ 拒绝 ]
+
+
+=== ability-mail-writing
+
+允许 Cedar 使用能力“Writing in Apple Mail”吗？
+
+@cortexkit · 版本 1.0.0
+可以读取，也可以按按钮、填写内容和输入文字。
+Fonso 写邮件时，只能用你允许它读取邮件的账户。
+
+Writing in Apple Mail
+
+
+    在 Apple Mail 中写邮件
+        ( ) 在“邮件”应用中创建邮件草稿
+        ( ) 用“邮件”应用发送邮件
+
+[ 允许 ]
+[ 拒绝 ]

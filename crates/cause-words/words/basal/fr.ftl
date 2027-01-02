@@ -152,6 +152,11 @@ restore_kind_stays_off = Les automatisations de ce type restent désactivées ap
     .help = Reprenez-la si elle doit s’exécuter ici.
 restore_schedule_unreadable = Impossible de lire l’horaire enregistré de cette automatisation. Elle reste donc désactivée.
     .help = Supprimez-la et configurez-la à nouveau.
+restore_waits_for_package = { $computer ->
+        [here] Cette automatisation reprendra d’elle-même dès que son paquet sera installé et approuvé sur cet ordinateur.
+        [unnamed] Cette automatisation reprendra d’elle-même dès que son paquet sera installé et approuvé sur l’ordinateur.
+       *[other] Cette automatisation reprendra d’elle-même dès que son paquet sera installé et approuvé sur { $computer }.
+    }
 restore_package_approval_required = Cette version du paquet nécessite une nouvelle approbation sur cet ordinateur avant que vous puissiez reprendre l’automatisation.
 restore_review_not_ready = La liste des automatisations à vérifier n’est pas encore prête.
     .help = Réessayez dans un instant.

@@ -586,6 +586,10 @@ fonso_stays_behind
     without fonso: model.json 不会一起过来，而是留在原处。
         help: 它在 studio 上运行。
 
+guards_pending
+    all: 你的电脑暂时还不能同步，因为这台电脑上有一个 CortexKit 组件尚未暂停适用于你所有电脑的权限。
+        help: 请更新这台电脑上的 CortexKit，然后重试。
+
 here_unreadable
     all: CortexKit 无法检查这台电脑上有哪些数据会丢失。没有任何更改。
         short: 无法确认会丢失哪些数据。没有任何更改。

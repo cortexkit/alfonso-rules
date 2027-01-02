@@ -145,6 +145,9 @@ login_needed
     all: Seçilen model için kullanılabilecek bir oturum veya anahtar yok.
         help: Birini ekleyin veya oturumunuzun açık olduğu bir model seçin.
 
+login_without_provider
+    all: Oturumlarınızdan veya anahtarlarınızdan birinin hangi sağlayıcıya ait olduğu belli değil. Bu yüzden o kayıt üzerinden model sunulmuyor.
+
 logins_loading
     all: Yapay Zekâ Modeli Yönlendirme oturumları ve anahtarları hâlâ yüklüyor.
         help: Biraz sonra yeniden deneyin.

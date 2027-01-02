@@ -95,6 +95,7 @@ login_check_failed = “{ -ai-model-routing }”出现错误，因此无法读�
     .help = 请重新启动“{ -ai-model-routing }”。
 login_needed = 没有可用于所选模型的登录或密钥。
     .help = 请添加一个，或选择已有登录的模型。
+login_without_provider = 你的登录和密钥中，有一项未注明所属的提供商，因此不会通过这一项提供模型。
 logins_loading = “{ -ai-model-routing }”还在加载登录和密钥。
     .help = 请稍后重试。
 logins_missing = “{ -ai-model-routing }”没有找到可以使用的登录或密钥。

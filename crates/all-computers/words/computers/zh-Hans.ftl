@@ -121,6 +121,10 @@ nothing_changed = 更新失败。那台电脑上没有任何改动。
 not_finished = 更新未完成。请到那台电脑上查看。
 off_now = 当前离线。重新上线后可更新。
 busy = 另一项更新正在进行。
+doesnt_start = { $computer ->
+    [unnamed] 电脑还没有开始更新。
+   *[other] { $computer } 还没有开始更新。
+}
 not_started = 未开始。
 
 but_not_running = { $computer ->

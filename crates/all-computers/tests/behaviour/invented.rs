@@ -67,6 +67,10 @@ pub struct Computer {
     pub apply: Option<Apply>,
     /// Whether its part `broca` runs.
     pub is_well: bool,
+    /// Its answers leave out the plan of an update that was confirmed on this device, as the service may. They still say who confirmed it and when.
+    pub leaves_plan_out: bool,
+    /// No start ever reaches its CortexKit, and everything else does.
+    pub never_starts: bool,
 }
 
 impl Computer {
@@ -85,6 +89,8 @@ impl Computer {
             is_unpaired: false,
             apply: None,
             is_well: true,
+            leaves_plan_out: false,
+            never_starts: false,
         }
     }
 
@@ -237,6 +243,9 @@ impl Computer {
             if let Some(by) = &apply.by {
                 members.insert("by".into(), json!(by));
                 members.insert("issued_at_ms".into(), json!(apply.issued_at_ms));
+                if self.leaves_plan_out && by == ME {
+                    members.insert("plan_digest".into(), Value::Null);
+                }
             }
             if let Some(worse) = &apply.worse {
                 members.insert("worse".into(), json!(worse));
@@ -312,6 +321,8 @@ pub struct Known {
     pub since: u64,
     /// When something became known of its start last: that it goes out, or how it ended. 0 if there was none with this yes.
     pub called: u64,
+    /// When the start went out last. 0 if there was none with this yes.
+    pub sent: u64,
     /// How that start ended, if it has.
     pub end: Option<StartEnd<'static>>,
     /// When it was confirmed last.
@@ -419,7 +430,7 @@ impl World {
         &mut self.computers[at]
     }
 
-    fn known_of(&mut self, id: &str) -> &mut Known {
+    pub fn known_of(&mut self, id: &str) -> &mut Known {
         let at = self.place(id);
         &mut self.known[at]
     }
@@ -496,6 +507,9 @@ impl World {
                 (known.asked, known.read_ms) = (asked, at_ms);
                 if asked > known.called {
                     self.change(|run| run.read_anew(id));
+                    self.said.retain(|(one, state)| {
+                        *one != id || !matches!(state, RunState::Away { .. })
+                    });
                 }
             }
         }
@@ -567,6 +581,7 @@ impl World {
             let known = self.known_of(id);
             (known.earlier, known.confirmed_ms) = (earlier, Some(now_ms));
             (known.called, known.end, known.confirmed) = (0, None, confirmed);
+            known.sent = 0;
             self.said.retain(|(one, _)| one != id);
         }
     }
@@ -616,6 +631,7 @@ impl World {
         let (called, now_ms) = (self.step(), self.now_ms);
         let known = self.known_of(id);
         (known.called, known.end) = (called, None);
+        known.sent = called;
         let computer = self.at(id);
         let id = computer.id;
         self.said.retain(|(one, _)| *one != id);
@@ -625,6 +641,7 @@ impl World {
             Err(code) => StartEnd::Refused(code),
         };
         let end = match fate {
+            _ if computer.never_starts && !computer.here => StartEnd::Refused("not_ready"),
             Fate::IsLost => StartEnd::Lost,
             Fate::Refused(code) => StartEnd::Refused(code),
             _ if computer.here => {

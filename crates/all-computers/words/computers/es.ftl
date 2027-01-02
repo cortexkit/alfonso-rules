@@ -162,6 +162,10 @@ nothing_changed = Falló la actualización. No cambió nada en ese equipo.
 not_finished = La actualización no terminó. Revísala en ese equipo.
 off_now = Sin conexión. Actualízalo cuando vuelva a conectarse.
 busy = Allí hay otra actualización en curso.
+doesnt_start = { $computer ->
+    [unnamed] El equipo aún no ha iniciado su actualización.
+   *[other] { $computer } aún no ha iniciado su actualización.
+}
 not_started = No se inició.
 
 but_not_running = { $computer ->

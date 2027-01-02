@@ -145,6 +145,9 @@ login_needed
     all: Aucune session ni aucune clé n’est utilisable pour le modèle choisi.
         help: Ajoutez-en une ou choisissez un modèle pour lequel vous avez déjà une session.
 
+login_without_provider
+    all: Le fournisseur de l’une de vos sessions ou de vos clés n’est pas connu. Aucun modèle n’est donc proposé pour cette session ou cette clé.
+
 logins_loading
     all: « Routage des modèles d’IA » est encore en train de charger les sessions et les clés.
         help: Réessayez dans un instant.

@@ -31,6 +31,10 @@ struct Seldom {
     /// What was confirmed when nothing could join the run any more.
     dropped: u32,
     questions: u32,
+    /// One of the questions was about a computer that never starts.
+    never_started: u32,
+    /// Or about one that was updated and has gone since.
+    gone_since: u32,
     again: u32,
     reopened: u32,
     clock_back: u32,
@@ -58,6 +62,8 @@ fn computers(dice: &mut Dice) -> Vec<Computer> {
             here: at == here,
             main: at == main,
             clock_ms: if at == here { 0 } else { dice.one(&clocks) },
+            leaves_plan_out: dice.next(3) == 0,
+            never_starts: dice.next(8) == 0,
             ..Computer::new(id, name, 10 * (at as u64 + 1))
         })
         .collect()
@@ -89,6 +95,21 @@ fn went_wrong(known: &Known) -> Option<&Apply> {
     (is_bad && is_mine).then_some(apply)
 }
 
+/// What a line says of a computer that may be at work without showing it.
+fn is_about_nothing_known(state: &RunState) -> bool {
+    matches!(state, RunState::Away { .. } | RunState::DoesntStart)
+}
+
+/// An update that this device began since the last confirmation, and that ended well.
+fn went_well(known: &Known) -> bool {
+    let apply = known.as_read.as_ref().and_then(|one| one.apply.as_ref());
+    apply.is_some_and(|apply| {
+        let is_mine = apply.by.as_deref() == Some(ME) || apply.is_own;
+        let is_this_one = Some(apply.started_at_ms) > known.earlier;
+        is_mine && is_this_one && apply.state == "succeeded"
+    })
+}
+
 impl Life<'_> {
     fn is_in_run(&self, id: &str) -> bool {
         let run = self.world.run.as_ref();
@@ -106,6 +127,7 @@ impl Life<'_> {
         let now_ms = world.now_ms;
         let at = world.computers.iter().position(|one| one.id == id).unwrap();
         let (this, known) = (&world.computers[at], &world.known[at]);
+        let sent = known.sent;
         assert_eq!(known.reach, Some(Reach::Connected));
         assert!(known.is_current(), "on an old answer: {this:?}");
         // The same start once more, because nobody knows what became of the last one.
@@ -116,7 +138,7 @@ impl Life<'_> {
         }
         let others = world.computers.iter().zip(&world.known);
         for (other, known) in others.filter(|(other, _)| other.id != id) {
-            let went_on_without = self.said(other.id, |said| matches!(said, RunState::Away { .. }));
+            let went_on_without = self.said(other.id, is_about_nothing_known);
             // The app knows nothing any more of one that somebody has unpaired. Nothing new begins after that, and a start that was decided before
             // goes on as beside one that's away.
             let shows_work = known.shows_work(now_ms) && !other.is_unpaired;
@@ -136,6 +158,8 @@ impl Life<'_> {
             assert!(is_repeated || !other.is_unpaired, "after: {}", what());
             // Nobody else's update either, if it's known.
             assert!(!shows_work, "two at work: {}", what());
+            // Another one that was started since then can be at work, and nobody decided about the two together.
+            let is_repeated = is_repeated && known.sent < sent;
             if is_repeated {
                 // It was decided before. Only one that's there, or was just now, has to be waited for.
                 let is_unread = known.called > known.asked || known.end.is_none();
@@ -150,6 +174,15 @@ impl Life<'_> {
             assert!(
                 went_on_without || !other.works_for_me(),
                 "two at work: {}",
+                what()
+            );
+            // Its new version can have taken it away after the update had ended.
+            assert!(
+                went_on_without
+                    || known.reach == Some(Reach::Connected)
+                    || !went_well(known)
+                    || self.said(other.id, |said| matches!(said, RunState::Trouble { .. })),
+                "past one that's gone: {}",
                 what()
             );
             assert!(
@@ -188,7 +221,7 @@ impl Life<'_> {
                 });
                 let is_there = known.reach == Some(Reach::Connected);
                 assert!(
-                    !is_there || has_refused || waits.is_none(),
+                    !is_there || has_refused || waits.is_none() || went_on_without,
                     "the app's own before {}",
                     what()
                 );
@@ -205,8 +238,7 @@ impl Life<'_> {
             if !self.is_in_run(computer.id) || !computer.works_for_me() {
                 continue;
             }
-            let went_on_without =
-                self.said(computer.id, |said| matches!(said, RunState::Away { .. }));
+            let went_on_without = self.said(computer.id, is_about_nothing_known);
             assert!(
                 computer.is_unpaired || went_on_without || is_late && !known.shows_work(now_ms),
                 "over while it's at work: {computer:?}\n{known:?}"
@@ -432,10 +464,24 @@ impl Life<'_> {
                 let is_missing = run.computers().count() > stand.lines.len();
                 self.count.followed += u32::from(is_missing);
                 self.sends(id);
+                // The app goes on trying while nothing else happens.
+                while self.world.at(id).never_starts && self.dice.next(30) > 0 {
+                    self.world.after(10 * SECOND);
+                    if self.world.stand().next != stand.next {
+                        break;
+                    }
+                    self.check_start(id);
+                    self.world.send(id, Fate::Arrives);
+                }
             }
             Next::AskToGoOn { about, then } => {
                 assert_ne!(about, then);
                 self.count.questions += 1;
+                let line = stand.lines.iter().find(|line| line.id == *about).unwrap();
+                self.count.never_started += u32::from(line.state == RunState::DoesntStart);
+                let known = self.world.known_of(about);
+                let has_gone = known.reach != Some(Reach::Connected) && went_well(known);
+                self.count.gone_since += u32::from(has_gone);
                 if self.dice.next(3) == 0 {
                     self.world.goes_on(about);
                 }
@@ -511,6 +557,7 @@ impl Life<'_> {
     fn ends_well(&mut self) {
         for computer in &mut self.world.computers {
             (computer.is_connected, computer.is_unpaired) = (true, false);
+            computer.never_starts = false;
         }
         if self.world.run.is_none() {
             return;
@@ -568,12 +615,25 @@ impl Life<'_> {
     }
 }
 
-/// For many more of them: `LIVES=5000 cargo test --release -p all-computers lives`.
+/// Says which life it was when one of them fails.
+struct Seed(u64);
+
+impl Drop for Seed {
+    fn drop(&mut self) {
+        if std::thread::panicking() {
+            eprintln!("in the life {}", self.0);
+        }
+    }
+}
+
+/// For many more of them: `LIVES=5000 cargo test --release -p all-computers lives`. `FROM=4711 LIVES=4712` is a single one.
 #[test]
 fn whatever_happens_one_computer_follows_the_other() {
     let mut count = Seldom::default();
-    let lives = std::env::var("LIVES").map_or(250, |lives| lives.parse().unwrap());
-    for seed in 0..lives {
+    let lives = std::env::var("LIVES").map_or(400, |lives| lives.parse().unwrap());
+    let from = std::env::var("FROM").map_or(0, |from| from.parse().unwrap());
+    for seed in from..lives {
+        let _says_which = Seed(seed);
         let mut dice = Dice(seed);
         let world = World::new(computers(&mut dice));
         let mut life = Life {
@@ -589,5 +649,6 @@ fn whatever_happens_one_computer_follows_the_other() {
     let said = format!("{count:?}");
     let counts = said.split(|ch: char| !ch.is_ascii_digit());
     let is_often = |count: &str| count.parse::<u32>().unwrap() > 5;
-    assert!(counts.filter(|one| !one.is_empty()).all(is_often), "{said}");
+    let all_often = counts.filter(|one| !one.is_empty()).all(is_often);
+    assert!(all_often || from > 0, "{said}");
 }

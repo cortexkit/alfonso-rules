@@ -95,6 +95,7 @@ login_check_failed = Se produjo un error en «{ -ai-model-routing }», así que 
     .help = Reinicia «{ -ai-model-routing }».
 login_needed = No hay ninguna sesión ni ninguna clave de API que se pueda usar para el modelo elegido.
     .help = Añade una o elige un modelo para el que ya tengas una sesión.
+login_without_provider = No se sabe a qué proveedor pertenece una de tus sesiones o claves de API. Por eso, no se ofrecen modelos a través de esa sesión o clave.
 logins_loading = «{ -ai-model-routing }» todavía está cargando las sesiones y las claves de API.
     .help = Vuelve a intentarlo en un momento.
 logins_missing = «{ -ai-model-routing }» no encontró ninguna sesión ni ninguna clave de API que pueda usar.

@@ -41,9 +41,12 @@ pub struct Seen<'a> {
     /// computer began. Only a run of updates looks at it: an old answer lets nothing begin there, because that computer may have begun to fail
     /// since.
     ///
+    /// After 90 seconds an answer isn't current any more, also on the same connection. A computer whose CortexKit hangs sends no news either, so silence
+    /// doesn't say that all is as before. While a run goes on, ask the connected ones often enough.
+    ///
     /// Right after the app was opened, a computer of which nobody knows yet whether it can be reached is [`Reach::Connected`], with its kept answer and
-    /// `false` here. As [`Reach::Off`] its line would say for a moment that it's gone. One that is connected and hasn't answered for a few minutes is
-    /// [`Reach::Off`].
+    /// `false` here. As [`Reach::Off`] its line would say for a moment that it's gone. One that is connected and hasn't answered for three minutes is
+    /// [`Reach::Off`], counted from its last answer and not from the start of the connection.
     pub is_current: bool,
 }
 

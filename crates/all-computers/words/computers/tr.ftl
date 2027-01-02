@@ -121,6 +121,10 @@ nothing_changed = Güncelleme başarısız oldu. O bilgisayarda hiçbir şey de�
 not_finished = Güncelleme tamamlanmadı. O bilgisayarda kontrol edin.
 off_now = Şu anda çevrimdışı. Çevrimiçi olduğunda güncelleyin.
 busy = O bilgisayarda başka bir güncelleme sürüyor.
+doesnt_start = { $computer ->
+    [unnamed] Bilgisayar güncellemesini henüz başlatmadı.
+   *[other] { $computer } bilgisayarı güncellemesini henüz başlatmadı.
+}
 not_started = Başlatılmadı.
 
 but_not_running = { $computer ->

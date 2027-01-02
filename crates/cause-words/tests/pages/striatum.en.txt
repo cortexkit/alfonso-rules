@@ -145,6 +145,9 @@ login_needed
     all: There’s no sign-in or key that can be used for the chosen model.
         help: Add one, or choose a model that you have a sign-in for.
 
+login_without_provider
+    all: One of your sign-ins or keys doesn’t say which provider it belongs to, so no models are offered through it.
+
 logins_loading
     all: AI Model Routing is still loading its sign-ins and keys.
         help: Try again in a moment.

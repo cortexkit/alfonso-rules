@@ -145,6 +145,9 @@ login_needed
     all: Für das gewählte Modell gibt es keine brauchbare Anmeldung und keinen brauchbaren Schlüssel.
         help: Füge eins davon hinzu oder wähle ein Modell, für das du schon angemeldet bist.
 
+login_without_provider
+    all: Bei einer deiner Anmeldungen oder einem deiner Schlüssel ist der Anbieter nicht bekannt. Deshalb werden über diesen Eintrag keine Modelle angeboten.
+
 logins_loading
     all: „KI-Modell-Routing“ lädt noch die Anmeldungen und Schlüssel.
         help: Versuch es gleich noch einmal.

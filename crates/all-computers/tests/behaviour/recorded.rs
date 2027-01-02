@@ -3,15 +3,20 @@
 use std::{collections::BTreeMap, fs, path::Path};
 
 use all_computers::{
-    Line, Notes, Offer, Phase, Reach, Seen, Snapshot, Which, Why, offer, parts, updates,
+    Line, Next, Notes, Offer, Phase, Reach, Refusal, Run, RunState, Seen, Snapshot, Which, Why,
+    offer, parts, refused, updates, where_it_stands,
 };
 use serde_json::Value;
 
 use crate::computers::{on, read};
 
 fn body(name: &str) -> Vec<u8> {
-    let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures/computer-read-v1");
-    fs::read(folder.join(name)).unwrap()
+    recorded("computer-read-v1", name)
+}
+
+fn recorded(set: &str, name: &str) -> Vec<u8> {
+    let folder = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures");
+    fs::read(folder.join(set).join(name)).unwrap()
 }
 
 fn all(name: &str) -> BTreeMap<String, Value> {
@@ -33,7 +38,7 @@ fn every_state_of_a_computer_is_read_whole() {
             assert_eq!(snapshot.read_at_ms(), Some(1_798_816_500_000), "{name}");
         }
     }
-    assert_eq!(all.len(), 9);
+    assert_eq!(all.len(), 13);
 }
 
 #[test]
@@ -122,4 +127,56 @@ fn notes_are_read_whole_cut_and_refused() {
     let elsewhere = notes("reference_reply").unwrap();
     assert!(elsewhere.notes_in().is_none() && elsewhere.versions().is_empty());
     assert!(notes("refusal").is_err());
+}
+
+/// Two devices have confirmed the same updates of the computer at nearly the same time. One update begins there, with the yes of the first one, and the
+/// run of the other device must not take it for its own.
+#[test]
+fn a_computer_says_whose_yes_its_update_has() {
+    let all = all("snapshots.json");
+    let plan = "12".repeat(32);
+    let stands = |name: &str, device: &str, signed_at_ms: i64| {
+        let snapshot = read(&all[name]);
+        let run = Run::new(&device.repeat(16), signed_at_ms, &[("birch", &plan)]);
+        let stand = where_it_stands(&[on("birch", &snapshot)], &run, 1_798_816_500_000);
+        (stand.lines[0].state.clone(), stand.next)
+    };
+    let first = |name| stands(name, "ab", 1_798_816_200_000);
+    let second = |name| stands(name, "cd", 1_798_816_201_000);
+    let its_turn = (RunState::Starts, Next::Start("birch".into()));
+    assert_eq!(first("two_approvals_before_start"), its_turn);
+    assert_eq!(second("two_approvals_before_start"), its_turn);
+
+    // The answer doesn't name the plan any more once the update has begun, only who confirmed it and when.
+    let running = "after_two_approvals_one_run_starts";
+    assert!(matches!(first(running), (RunState::Working(_), Next::Wait)));
+    assert!(matches!(second(running).0, RunState::Busy));
+    assert!(matches!(
+        first("remote_run_finished").0,
+        RunState::Updated | RunState::Trouble { .. }
+    ));
+    assert!(matches!(
+        first("remote_run_failed").0,
+        RunState::NothingChanged { says: Some(_) }
+    ));
+}
+
+#[test]
+fn each_recorded_refusal_has_its_own_meaning() {
+    let calls: Value =
+        serde_json::from_slice(&recorded("update-consent-v1", "operations.json")).unwrap();
+    let meant = |code: &str| match code {
+        "approval_expired" => Refusal::TooLate,
+        "bad_approval" => Refusal::NotValid,
+        "clocks_differ" => Refusal::ClocksDiffer,
+        "not_accepted" => Refusal::NotKept,
+        "not_an_approver" => Refusal::DoesntCount,
+        "not_detached" => Refusal::Not(Why::StartThere),
+        "plan_stale" => Refusal::PlanChanged,
+        code => panic!("{code} is new"),
+    };
+    for (code, answer) in calls["refusals"].as_object().unwrap() {
+        assert_eq!(answer["code"], code.as_str());
+        assert_eq!(refused(code), meant(code));
+    }
 }

@@ -162,6 +162,10 @@ nothing_changed = La mise à jour a échoué. Rien n’a changé sur cet ordinat
 not_finished = Mise à jour inachevée. Vérifiez sur l’ordinateur concerné.
 off_now = Hors ligne. Mettez-le à jour quand il sera de nouveau en ligne.
 busy = Une autre mise à jour est en cours sur cet ordinateur.
+doesnt_start = { $computer ->
+    [unnamed] L’ordinateur n’a pas encore lancé sa mise à jour.
+   *[other] { $computer } n’a pas encore lancé sa mise à jour.
+}
 not_started = Mise à jour non lancée.
 
 but_not_running = { $computer ->

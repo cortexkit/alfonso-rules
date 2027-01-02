@@ -605,6 +605,123 @@ fn the_updates_of_another_device_stay_its_own() {
     assert_eq!(state(&world, "birch"), RunState::Updated);
 }
 
+/// Birch's new version takes it away a while after its update ended well. Then the next one mustn't lose its computer the same way.
+#[test]
+fn an_updated_one_that_goes_away_stops_the_next_one() {
+    let mut world = phone();
+    world.go_on();
+    world.at("birch").succeeds();
+    assert_eq!(world.go_on(), start("oak"));
+    world.at("birch").is_connected = false;
+    world.look();
+    assert_eq!(lines(&world)[0], "Birch: Restarting…");
+    world.after(MINUTE);
+    world.at("oak").succeeds();
+    world.look();
+    // It can still be a short break.
+    assert_eq!(world.stand().next, Next::Wait);
+    let mut back = world.clone();
+    back.at("birch").is_connected = true;
+    back.look();
+    assert_eq!(back.stand().next, start("willow"));
+
+    world.after(5 * MINUTE);
+    assert_eq!(world.stand().next, ask("birch", "willow"));
+    world.goes_on("birch");
+    assert_eq!(world.go_on(), start("willow"));
+    // Nothing is left that waits for it.
+    assert_eq!(state(&world, "birch"), RunState::Updated);
+    world.at("willow").succeeds();
+    world.look();
+    assert_eq!(world.stand().next, Next::Over);
+}
+
+/// The person said so about that time, and not about the next one.
+#[test]
+fn going_on_without_one_ends_when_it_comes_back() {
+    let mut world = phone();
+    world.go_on();
+    world.at("birch").is_connected = false;
+    world.look();
+    world.after(6 * MINUTE);
+    assert_eq!(world.stand().next, ask("birch", "oak"));
+    world.goes_on("birch");
+    assert_eq!(world.stand().next, start("oak"));
+    world.at("birch").is_connected = true;
+    world.look();
+    assert!(matches!(state(&world, "birch"), RunState::Working(_)));
+    assert_eq!(world.stand().next, Next::Wait);
+    world.at("birch").is_connected = false;
+    world.look();
+    world.after(6 * MINUTE);
+    assert_eq!(world.stand().next, ask("birch", "oak"));
+}
+
+#[test]
+fn one_that_never_starts_is_asked_about() {
+    let mut world = phone();
+    world.at("birch").never_starts = true;
+    for _ in 0..15 {
+        assert_eq!(world.stand().next, start("birch"));
+        assert_eq!(world.start("birch"), StartEnd::Refused("not_ready"));
+        world.after(10 * SECOND);
+    }
+    assert_eq!(world.stand().next, ask("birch", "oak"));
+    assert_eq!(
+        question(&world),
+        "Birch hasn’t started its update yet. Update Oak server all the same?"
+    );
+    assert_eq!(
+        lines(&world)[0],
+        "Birch: Birch hasn’t started its update yet."
+    );
+    world.close_and_open();
+    world.look();
+    assert_eq!(world.stand().next, ask("birch", "oak"));
+    world.goes_on("birch");
+    for id in ["oak", "willow"] {
+        assert_eq!(world.go_on(), start(id));
+        world.at(id).succeeds();
+    }
+    // One of its starts can still arrive, and nothing else begins beside it.
+    let mut late = world.clone();
+    let now_ms = late.now_ms;
+    late.at("birch").begin(1, Some((ME, now_ms)), now_ms);
+    late.look();
+    assert!(!matches!(late.stand().next, Next::Start(_)));
+    // At the end, another confirmation lets it try again.
+    world.look();
+    let Next::AskAgain { ids, .. } = world.stand().next else {
+        panic!("{:?}", world.stand())
+    };
+    assert_eq!(ids, ["birch"]);
+    world.at("birch").never_starts = false;
+    world.press(&["birch"]);
+    assert_eq!(world.go_on(), start("birch"));
+    assert!(matches!(state(&world, "birch"), RunState::Working(_)));
+}
+
+/// Otherwise the next computer would begin while this one is at work, or although it wasn't finished there.
+#[test]
+fn a_computer_that_leaves_the_plan_out_is_known_by_the_signature() {
+    let mut world = phone();
+    world.at("birch").leaves_plan_out = true;
+    assert_eq!(world.go_on(), start("birch"));
+    world.look();
+    assert!(matches!(state(&world, "birch"), RunState::Working(_)));
+    world.at("birch").fails("interrupted", None);
+    world.look();
+    let state = state(&world, "birch");
+    assert!(matches!(state, RunState::NotFinished { .. }));
+    assert_eq!(world.stand().next, ask("birch", "oak"));
+
+    // An earlier one of this device has another moment.
+    world.run = None;
+    world.after(MINUTE);
+    world.press(&["birch", "oak", "willow"]);
+    assert_eq!(world.stand().next, start("birch"));
+}
+
 #[test]
 fn an_earlier_try_of_the_same_plan_doesnt_count() {
     let mut world = phone();
@@ -978,15 +1095,18 @@ fn a_lost_start_goes_out_once_more_before_all_others() {
     assert_eq!(meanwhile.stand().next, Next::Wait);
     assert_eq!(lines(&meanwhile)[0], "Birch: Waits for Oak server");
 
-    // It's back while nobody knows how Oak server is. That start was decided already, so nobody is asked.
+    // It's back while nobody knows how Oak server is, which was started after it and can be at work.
     world.at("oak").is_connected = false;
     world.after(SECOND);
     world.after(5 * MINUTE);
     assert_eq!(world.stand().next, ask("oak", "willow"));
     world.at("birch").is_connected = true;
     world.look();
-    assert_eq!(world.stand().next, start("birch"));
+    assert_eq!(world.stand().next, ask("oak", "birch"));
+    assert_eq!(lines(&world)[0], "Birch: Waits for Oak server");
     assert_eq!(lines(&world)[2], "Willow: Waits for Oak server");
+    world.goes_on("oak");
+    assert_eq!(world.stand().next, start("birch"));
     // The person went on without Birch as it was after its first start. From the second one it has to come back as well.
     world.go_on();
     world.at("oak").is_connected = true;
@@ -996,6 +1116,59 @@ fn a_lost_start_goes_out_once_more_before_all_others() {
     assert_eq!(world.stand().next, Next::Wait);
     world.after(5 * MINUTE);
     assert_eq!(world.stand().next, ask("birch", "willow"));
+}
+
+/// The app has updated its own computer, and the person undoes that there while another computer isn't done yet.
+#[test]
+fn an_undone_update_of_the_apps_own_computer_isnt_made_again() {
+    let here = Computer {
+        here: true,
+        ..Computer::new("birch", "Birch", 1)
+    };
+    let mut world = World::new(vec![here, Computer::new("oak", "Oak server", 2)]);
+    world.press(&["birch", "oak"]);
+    world.at("oak").is_connected = false;
+    world.look();
+    assert_eq!(world.go_on(), start("birch"));
+    world.at("birch").succeeds();
+    world.after(MINUTE);
+    let now_ms = world.now_ms;
+    let birch = world.at("birch");
+    birch.begin(7, None, now_ms);
+    birch.succeeds();
+    birch.plan = Some(1);
+    world.look();
+    assert_eq!(state(&world, "birch"), RunState::NotStarted);
+    assert!(!matches!(world.stand().next, Next::Start(_)));
+}
+
+/// The start of Birch was lost, and the person went on without it. Oak server has accepted its own and doesn't show it yet when Birch comes back.
+#[test]
+fn of_two_unclear_starts_the_newer_one_goes_first() {
+    let mut world = phone();
+    end(&mut world, "birch", Fate::IsLost);
+    world.at("birch").is_connected = false;
+    world.look();
+    world.after(5 * MINUTE);
+    world.goes_on("birch");
+    assert_eq!(world.stand().next, start("oak"));
+    end(&mut world, "oak", Fate::ShowsLate);
+    world.at("birch").is_connected = true;
+    world.look();
+    assert_eq!(world.stand().next, start("oak"));
+    assert_eq!(
+        lines(&world)[..2],
+        ["Birch: Waits for Oak server", "Oak server: Starting…"]
+    );
+    world.close_and_open();
+    world.look();
+    assert_eq!(world.stand().next, start("oak"));
+    let now_ms = world.now_ms;
+    world.at("oak").shows_its_start(now_ms);
+    world.look();
+    assert_eq!(world.stand().next, Next::Wait);
+    world.at("oak").succeeds();
+    assert_eq!(world.go_on(), start("birch"));
 }
 
 #[test]
@@ -1367,10 +1540,11 @@ fn an_old_answer_lets_nothing_begin() {
     // That question needs all of them, too.
     world.close_and_open();
     assert_eq!(world.stand().next, Next::Wait);
-    // One that isn't there has no answer to wait for.
+    // One that isn't there has no answer to wait for, and then it counts as gone.
     off.at("birch").is_connected = false;
     off.look();
-    assert_eq!(off.stand().next, start("oak"));
+    off.after(5 * MINUTE);
+    assert_eq!(off.stand().next, ask("birch", "oak"));
 
     // To confirm once more, and the end.
     let mut world = phone();
@@ -1394,6 +1568,32 @@ fn an_old_answer_lets_nothing_begin() {
     assert_eq!(without.stand().next, Next::Over);
     world.now_ms += 3 * HOUR;
     assert_eq!(world.stand().next, Next::Over);
+}
+
+/// Somebody switches it off there for this phone, while the yes is still kept. The others would wait for two hours.
+#[test]
+fn a_computer_that_takes_no_start_any_more_holds_up_nobody() {
+    let world = phone();
+    for from_here in [FromHere::SwitchedOff, FromHere::TooOld] {
+        let mut seen = world.seen();
+        seen[0].updates_from_here = from_here;
+        let run = world.run.as_ref().unwrap();
+        let stand = where_it_stands(&seen, run, world.now_ms);
+        assert_eq!(stand.next, start("oak"));
+        assert_eq!(stand.lines[0].state, RunState::NotStarted);
+        // Its start was lost, and it was read since: nothing has begun, and nothing will.
+        let lost = run.starts("birch").start_ended("birch", StartEnd::Lost);
+        let read = lost.read_anew("birch");
+        assert_eq!(
+            where_it_stands(&seen, &read, world.now_ms).next,
+            start("oak")
+        );
+        // Before it was read, or without a connection, nobody knows that.
+        assert_eq!(where_it_stands(&seen, &lost, world.now_ms).next, Next::Wait);
+        seen[0].reach = Reach::Off { since_ms: None };
+        let away = where_it_stands(&seen, &read, world.now_ms).next;
+        assert!(matches!(away, Next::AskToGoOn { .. }), "{away:?}");
+    }
 }
 
 /// A phone that the computer doesn't count as an approver would be asked for its fingerprint again and again.

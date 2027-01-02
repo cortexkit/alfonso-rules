@@ -120,6 +120,8 @@ login_check_failed = Something in { -ai-model-routing } failed, so it can’t re
     .help = Restart { -ai-model-routing }.
 login_needed = There’s no sign-in or key that can be used for the chosen model.
     .help = Add one, or choose a model that you have a sign-in for.
+# Information only: everything else goes on. The vault has it without the name of a provider. Nobody knows here which one it is or how it can be repaired.
+login_without_provider = One of your sign-ins or keys doesn’t say which provider it belongs to, so no models are offered through it.
 logins_loading = { -ai-model-routing } is still loading its sign-ins and keys.
     .help = Try again in a moment.
 logins_missing = { -ai-model-routing } found no sign-in and no key that it can use.

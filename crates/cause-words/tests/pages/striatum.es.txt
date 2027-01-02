@@ -145,6 +145,9 @@ login_needed
     all: No hay ninguna sesión ni ninguna clave de API que se pueda usar para el modelo elegido.
         help: Añade una o elige un modelo para el que ya tengas una sesión.
 
+login_without_provider
+    all: No se sabe a qué proveedor pertenece una de tus sesiones o claves de API. Por eso, no se ofrecen modelos a través de esa sesión o clave.
+
 logins_loading
     all: «Enrutamiento de modelos de IA» todavía está cargando las sesiones y las claves de API.
         help: Vuelve a intentarlo en un momento.

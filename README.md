@@ -154,6 +154,22 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.66.0
+
+**More cases in which a run of updates asks the person** (`all-computers`):
+
+- A computer that was updated well and is gone afterwards counts as gone again, as long as another one can still begin: “Restarting…” for five minutes, then the question whether the next one is updated all the same. Before, its line stayed at “Updated”, and the next one began.
+- **`RunState::DoesntStart` is new,** so an app that lists the states has one more. A computer that answers and keeps the yes, and shows nothing after fifteen starts, has the line “Oak server hasn’t started its update yet.”, and the person is asked. Before, the same start went out for up to two hours, and nobody could do anything.
+- If nobody knows what became of the starts of two computers, the one that was started last goes first. A start that goes out once more never passes a computer that was started after it and is away or isn't well, unless the person says so. Before, it began at once, because it “was decided already”, and two could be at work.
+- After “Undo” on the app's own computer the same plan is offered again. A run that still goes on doesn't take it for the one that was confirmed, and the app doesn't update itself a second time.
+- “Go on all the same” about a computer that's away ends when it comes back. For that, call `Run::read_anew` with **every** answer of a computer of the run that was asked for after its last start, and not only with the first one. If the run is the same afterwards, there's nothing to store.
+
+**`Seen::is_current` is for 90 seconds at most.** Otherwise a computer that hangs after its update counts as well until the app gives it up. One that is connected and silent for three minutes is `Reach::Off`, counted from its last answer.
+
+**A run of updates knows its own update also when the computer leaves out the plan.** The service may say only who confirmed it and when. Before, such an update looked like somebody else's: its line ended at “Not started.”, and after one that wasn't finished the next computer began without a question. Nothing to do.
+
+**A run of updates passes by a computer that no longer lets this device start one,** for example because somebody has switched that off there meanwhile. Its line says “Not started.”, and the next one gets its turn. Nothing to do, as long as `updates_from_here` is always the present one.
+
 ### Moving to 0.65.0
 
 **A run of updates on several computers remembers itself.** What `all-computers` can’t learn from the computers now stands in `Run`, and your app stores that as one text. So a second computer never begins while nobody knows whether an earlier one is at work.

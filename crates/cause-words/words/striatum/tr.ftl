@@ -95,6 +95,7 @@ login_check_failed = { -ai-model-routing } bölümünde bir hata oluştu, bu yü
     .help = { -ai-model-routing } bölümünü yeniden başlatın.
 login_needed = Seçilen model için kullanılabilecek bir oturum veya anahtar yok.
     .help = Birini ekleyin veya oturumunuzun açık olduğu bir model seçin.
+login_without_provider = Oturumlarınızdan veya anahtarlarınızdan birinin hangi sağlayıcıya ait olduğu belli değil. Bu yüzden o kayıt üzerinden model sunulmuyor.
 logins_loading = { -ai-model-routing } oturumları ve anahtarları hâlâ yüklüyor.
     .help = Biraz sonra yeniden deneyin.
 logins_missing = { -ai-model-routing } kullanabileceği bir oturum veya anahtar bulamadı.

@@ -95,6 +95,7 @@ login_check_failed = Une erreur s’est produite dans « { -ai-model-routing }
     .help = Redémarrez « { -ai-model-routing } ».
 login_needed = Aucune session ni aucune clé n’est utilisable pour le modèle choisi.
     .help = Ajoutez-en une ou choisissez un modèle pour lequel vous avez déjà une session.
+login_without_provider = Le fournisseur de l’une de vos sessions ou de vos clés n’est pas connu. Aucun modèle n’est donc proposé pour cette session ou cette clé.
 logins_loading = « { -ai-model-routing } » est encore en train de charger les sessions et les clés.
     .help = Réessayez dans un instant.
 logins_missing = « { -ai-model-routing } » n’a trouvé aucune session ni aucune clé utilisable.

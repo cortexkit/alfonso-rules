@@ -23,7 +23,8 @@ const VERSION: u32 = 1;
 /// 2. Before every start: [`Run::starts`]. **Store it, and only then send the start. If it can't be stored, keep the old run and send nothing:**
 ///    after the app was closed, nobody would know that this computer may be at work.
 /// 3. When the start has ended, however it did: [`Run::start_ended`].
-/// 4. Then read that computer, and report the answer with [`Run::read_anew`].
+/// 4. Then read that computer, and report the answer with [`Run::read_anew`]. Report every later answer of a computer of the run as well. Most of them
+///    change nothing, and then nothing has to be stored.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Run {
     /// The device that signed. Only that one can start the updates.
@@ -40,6 +41,12 @@ pub(crate) struct Confirmed {
     /// The moment in what was signed, by this device's clock. Every computer passes on the same number.
     pub(crate) at_ms: Millis,
     pub(crate) start: Start,
+    /// How often its start came to nothing that the next answer showed, since it was confirmed.
+    #[serde(default)]
+    pub(crate) tries: u8,
+    /// The how manieth start of the run its last one was. 0 if none went out with this yes.
+    #[serde(default)]
+    pub(crate) turn: u32,
     /// The newest code with which it refused the yes or the start.
     pub(crate) refused: Option<String>,
     pub(crate) gone_on: Option<GoneOn>,
@@ -88,6 +95,7 @@ pub(crate) enum Ended {
 #[serde(rename_all = "snake_case")]
 pub(crate) enum GoneOn {
     Away,
+    DoesntStart,
     NotFinished,
     /// The ids of the parts that weren't well then.
     Trouble(Vec<String>),
@@ -97,6 +105,7 @@ impl GoneOn {
     fn about(state: &RunState) -> Option<Self> {
         match state {
             RunState::Away { .. } => Some(Self::Away),
+            RunState::DoesntStart => Some(Self::DoesntStart),
             RunState::NotFinished { .. } => Some(Self::NotFinished),
             RunState::Trouble { parts } => Some(Self::Trouble(
                 parts.iter().map(|part| part.id.clone()).collect(),
@@ -110,6 +119,7 @@ impl GoneOn {
     pub(crate) fn covers(&self, state: &RunState) -> bool {
         match (self, state) {
             (Self::Away, RunState::Away { .. })
+            | (Self::DoesntStart, RunState::DoesntStart)
             | (Self::NotFinished, RunState::NotFinished { .. }) => true,
             (Self::Trouble(then), RunState::Trouble { parts }) => {
                 parts.iter().all(|part| then.contains(&part.id))
@@ -179,6 +189,8 @@ impl Run {
                 digest: digest.to_owned(),
                 at_ms: issued_at_ms,
                 start: Start::NotSent,
+                tries: 0,
+                turn: 0,
                 refused: None,
                 gone_on: None,
             };
@@ -202,8 +214,10 @@ impl Run {
     /// If the person had gone on without this computer, that was about its earlier start. Should it not come back from this one, they're asked anew.
     #[must_use]
     pub fn starts(&self, id: &str) -> Self {
+        let newest = self.computers.iter().map(|one| one.turn).max();
         self.changed(id, |one| {
             one.start = Start::UnderWay;
+            one.turn = newest.unwrap_or_default().saturating_add(1);
             one.refused = None;
             one.gone_on = None;
         })
@@ -229,12 +243,20 @@ impl Run {
     /// An answer of this computer has come that the app had asked for **after** the last [`Run::starts`] or [`Run::start_ended`] of it. An answer that was
     /// asked for earlier and comes later doesn't count, because it can be from before the start.
     ///
+    /// If the person had gone on without this computer because it was away, that's over now. Should it go away once more, they're asked anew.
+    ///
     /// The same answer has to be in [`Seen::snapshot`](crate::Seen::snapshot) when the app asks the next time where the run stands.
     #[must_use]
     pub fn read_anew(&self, id: &str) -> Self {
         self.changed(id, |one| {
+            if one.gone_on == Some(GoneOn::Away) {
+                one.gone_on = None;
+            }
             one.start = match one.start {
-                Start::Unclear(Ended::MayHaveBegun) => Start::Again,
+                Start::Unclear(Ended::MayHaveBegun) => {
+                    one.tries = one.tries.saturating_add(1);
+                    Start::Again
+                }
                 // Its answer shows that other update, or its end. No start of this run has reached it.
                 Start::Unclear(Ended::OtherAtWork) => Start::NotSent,
                 Start::Unclear(Ended::Refused) => Start::Refused,
@@ -246,7 +268,8 @@ impl Run {
     /// The person says "go on all the same" about the computer `about` of [`Next::AskToGoOn`](crate::Next::AskToGoOn). `line` is its line, as it stood there
     /// when they were asked.
     ///
-    /// That counts as long as its line says the same: still away, still not finished, or trouble with no other part than then. Anything else asks anew.
+    /// That counts as long as its line says the same: still away, still not starting, still not finished, or trouble with no other part than then. Anything
+    /// else asks anew.
     #[must_use]
     pub fn goes_on(&self, line: &RunLine) -> Self {
         let Some(gone_on) = GoneOn::about(&line.state) else {

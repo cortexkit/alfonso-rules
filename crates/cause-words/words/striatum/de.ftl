@@ -95,6 +95,7 @@ login_check_failed = In „{ -ai-model-routing }“ ist ein Fehler aufgetreten, 
     .help = Starte „{ -ai-model-routing }“ neu.
 login_needed = Für das gewählte Modell gibt es keine brauchbare Anmeldung und keinen brauchbaren Schlüssel.
     .help = Füge eins davon hinzu oder wähle ein Modell, für das du schon angemeldet bist.
+login_without_provider = Bei einer deiner Anmeldungen oder einem deiner Schlüssel ist der Anbieter nicht bekannt. Deshalb werden über diesen Eintrag keine Modelle angeboten.
 logins_loading = „{ -ai-model-routing }“ lädt noch die Anmeldungen und Schlüssel.
     .help = Versuch es gleich noch einmal.
 logins_missing = „{ -ai-model-routing }“ hat keine brauchbare Anmeldung und keinen brauchbaren Schlüssel gefunden.

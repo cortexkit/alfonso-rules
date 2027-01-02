@@ -196,6 +196,11 @@
       "about": "No usable sign-in or key is available. Add one for this service."
     },
     {
+      "code": "login_without_provider",
+      "group": "sign_in",
+      "about": "A key or sign-in names no provider, so routing offers no models from it."
+    },
+    {
       "code": "logins_loading",
       "group": "wait",
       "about": "The first list of logins has not arrived yet."

@@ -452,6 +452,7 @@ pub fn run_line(language: Language, line: &RunLine) -> Sentence {
         RunState::NotFinished { .. } => w::not_finished(language),
         RunState::OffNow => w::off_now(language),
         RunState::Busy => w::busy(language),
+        RunState::DoesntStart => w::doesnt_start(language, computer_in(&line.id, &line.name)),
         RunState::NotStarted => w::not_started(language),
     }
 }
@@ -496,6 +497,7 @@ pub fn go_on(language: Language, stand: &Stand) -> Option<Sentence> {
             }
         },
         RunState::NotFinished { .. } => w::didnt_finish(language, computer()),
+        RunState::DoesntStart => w::doesnt_start(language, computer()),
         _ => w::away(language, computer()),
     };
     Some(w::all_the_same(

@@ -9,7 +9,7 @@ use crate::{
     offer::offer,
     phone::ComputerName,
     refused::{Refusal, Then, refused},
-    rules::{Condition, Reach, Seen, Which, in_order, name},
+    rules::{Condition, FromHere, Reach, Seen, Which, in_order, name},
     snapshot::{Apply, CameTo, ItsWord, Progress, Served, Snapshot, Yes},
     together::{digest, order},
 };
@@ -22,6 +22,10 @@ const RESTART: Millis = 5 * MINUTE;
 const KEPT: Millis = 2 * HOUR;
 /// By so much the clocks of two computers may differ.
 const CLOCKS: Millis = 10 * MINUTE;
+/// After so many starts that came to nothing, the person decides. With ten seconds between two of them, and the time that each one takes, that's at least
+/// three minutes.
+const TRIES: u8 = 15;
+
 /// So long after the last yes, an update that it began is over, or the computer doesn't come back by itself.
 const OVER: Millis = 3 * HOUR;
 
@@ -87,6 +91,8 @@ pub enum RunState {
     OffNow,
     /// Another update is under way there, which wasn't confirmed here.
     Busy,
+    /// It answers, keeps the yes, and shows no update after many starts. One of them can still arrive there late.
+    DoesntStart,
     /// Nothing began there, and nothing will with this yes: the computer doesn't keep it any more or has refused it, or the run is over.
     NotStarted,
 }
@@ -111,8 +117,8 @@ pub enum Next {
     /// Start this one, with its plan from the run, as [`Run`] describes it.
     ///
     /// It can be the same one again: if nobody knows whether its last start has arrived, the same start goes out once more, before any other one. That's
-    /// harmless, because the computer answers the same call with the same update. If it stays silent, that can happen over and over, so don't send the
-    /// next one sooner than ten seconds after the last one ended.
+    /// harmless, because the computer answers the same call with the same update. That can happen up to fifteen times, so don't send the next one sooner
+    /// than ten seconds after the last one ended. After that the person is asked ([`RunState::DoesntStart`]).
     ///
     /// The id of the computer that the app runs on means "the app updates itself now". No call goes out for it, and [`Run::starts`] is stored before, as for
     /// all others. Once an update with this plan shows there, however it ended, that one isn't named again.
@@ -120,7 +126,7 @@ pub enum Next {
     /// Something is under way, or a connected computer hasn't said yet how it is now. The next answer of a computer, or five minutes without one, can
     /// change that.
     Wait,
-    /// `about` is in the way, because it hasn't come back or isn't well. Only the person can say whether `then` begins all the same. If so, the
+    /// `about` is in the way, because it hasn't come back, doesn't start or isn't well. Only the person can say whether `then` begins all the same. If so, the
     /// app reports it with [`Run::goes_on`].
     AskToGoOn {
         /// The one in the way.
@@ -168,7 +174,7 @@ pub enum Because {
 #[must_use]
 pub fn where_it_stands(seen: &[Seen<'_>], run: &Run, now_ms: Millis) -> Stand {
     let ids: Vec<&str> = run.computers().map(|(id, _)| id).collect();
-    let computers: Vec<Place<'_, '_>> = order(seen, &ids)
+    let mut computers: Vec<Place<'_, '_>> = order(seen, &ids)
         .into_iter()
         .filter_map(|id| {
             let this = seen.iter().find(|seen| seen.id == id)?;
@@ -176,14 +182,26 @@ pub fn where_it_stands(seen: &[Seen<'_>], run: &Run, now_ms: Millis) -> Stand {
             Some(Place::of(seen, this, one, &run.by, now_ms))
         })
         .collect();
-    let way = Way::of(&computers, at_work_besides(seen, run));
     let is_missing = computers.len() < ids.len();
+    if !is_missing {
+        let is_any_ready = computers.iter().any(|place| place.fact == Fact::Ready);
+        let again = computers.iter().filter(|place| place.fact == Fact::Again);
+        let oldest_again = again.map(|place| place.one.turn).min();
+        for place in &mut computers {
+            if is_any_ready || oldest_again.is_some_and(|turn| turn < place.one.turn) {
+                place.has_to_be_there(now_ms);
+            }
+        }
+    }
+    let way = Way::of(&computers, at_work_besides(seen, run));
     let next = if is_late(run, now_ms) && !way.is_surely_at_work {
         Next::Over
     } else if way.at_work.is_some() {
         Next::Wait
     } else if is_missing {
-        followed_to_its_end(&computers, &way)
+        let is_gone = |one: &&Confirmed| seen.iter().all(|seen| seen.id != one.id);
+        let gone = run.computers.iter().filter(is_gone);
+        followed_to_its_end(&computers, &way, gone.map(|one| one.turn).max())
     } else if way.silent.is_some() {
         Next::Wait
     } else {
@@ -197,7 +215,11 @@ pub fn where_it_stands(seen: &[Seen<'_>], run: &Run, now_ms: Millis) -> Stand {
                 Fact::Is(state) => state.clone(),
                 Fact::Again | Fact::Ready if next.starts(place.seen) => RunState::Starts,
                 Fact::Again | Fact::Ready if next == Next::Over => RunState::NotStarted,
-                Fact::Again => waits(place, way.at_work),
+                Fact::Again => {
+                    let others = [way.at_work, way.again, way.after_again];
+                    let mut others = others.into_iter().flatten();
+                    waits(place, others.find(|other| other.id != place.seen.id))
+                }
                 Fact::Ready if is_missing => RunState::NotStarted,
                 Fact::Ready => {
                     // The nearest one before it, because that's what it really waits for. One that came back late has none before it.
@@ -235,8 +257,14 @@ fn is_late(run: &Run, now_ms: Millis) -> bool {
 
 /// The next thing while a computer of the run isn't known any more. Nothing new begins, because its update may still go on. But if the run were over
 /// while another one may be at work, the app would forget that one, and a new run would begin beside it.
-fn followed_to_its_end(computers: &[Place<'_, '_>], way: &Way<'_, '_>) -> Next {
+fn followed_to_its_end(
+    computers: &[Place<'_, '_>],
+    way: &Way<'_, '_>,
+    newest_gone: Option<u32>,
+) -> Next {
     match way.again {
+        // Another one was started after it and can be at work, and nobody can be asked about that any more.
+        Some(_) if way.after_again.is_some() || newest_gone > Some(way.again_turn) => Next::Wait,
         Some(again) if again.is_current => Next::Start(again.id.to_owned()),
         Some(_) => Next::Wait,
         None if computers.iter().any(Place::may_be_at_work) => Next::Wait,
@@ -247,9 +275,15 @@ fn followed_to_its_end(computers: &[Place<'_, '_>], way: &Way<'_, '_>) -> Next {
 /// The next thing while nothing is at work and every computer has said how it is now.
 fn what_begins(computers: &[Place<'_, '_>], way: &Way<'_, '_>, now_ms: Millis) -> Next {
     let id = |seen: &Seen<'_>| seen.id.to_owned();
-    // That one was decided already, so nobody is asked about it.
+    // That one was decided already, so nobody is asked about it, unless another one was started since then.
     if let Some(again) = way.again {
-        return Next::Start(id(again));
+        return match way.after_again {
+            None => Next::Start(id(again)),
+            Some(doubtful) => Next::AskToGoOn {
+                about: id(doubtful),
+                then: id(again),
+            },
+        };
     }
     match (way.ready, way.doubtful) {
         (Some(ready), None) => return Next::Start(id(ready)),
@@ -263,7 +297,12 @@ fn what_begins(computers: &[Place<'_, '_>], way: &Way<'_, '_>, now_ms: Millis) -
     }
     let again: Vec<(&Confirmed, String)> = computers
         .iter()
-        .filter(|place| place.fact == Fact::Is(RunState::NotStarted))
+        .filter(|place| {
+            matches!(
+                place.fact,
+                Fact::Is(RunState::NotStarted | RunState::DoesntStart)
+            )
+        })
         // Confirmed once more, it would refuse once more.
         .filter(|place| !place.refuses() && !place.refuses_this_device())
         // To ask for one that has nothing to confirm would end in the same place.
@@ -293,7 +332,12 @@ struct Way<'s, 'a> {
     at_work: Option<&'s Seen<'a>>,
     /// Whether one of those at work has said so itself. About the others nobody knows more than that.
     is_surely_at_work: bool,
+    /// Of several, the one that was started last. The person went on without the others then, and this one can be at work without showing it yet.
     again: Option<&'s Seen<'a>>,
+    /// Which start that was.
+    again_turn: u32,
+    /// Like `doubtful`, and it was started after `again`.
+    after_again: Option<&'s Seen<'a>>,
     /// The person wasn't asked about it yet.
     doubtful: Option<&'s Seen<'a>>,
     ready: Option<&'s Seen<'a>>,
@@ -309,11 +353,21 @@ impl<'s, 'a> Way<'s, 'a> {
                 .find(|place| is(place))
                 .map(|place| place.seen)
         };
+        let is_again = |place: &&Place<'_, '_>| place.fact == Fact::Again;
+        let again = computers
+            .iter()
+            .filter(is_again)
+            .max_by_key(|place| place.one.turn);
+        let is_after = |place: &Place<'_, '_>| {
+            again.is_some_and(|again| place.one.turn > again.one.turn) && place.is_doubtful()
+        };
         let is_surely = |place: &Place<'_, '_>| place.fact.is_at_work() && place.says_at_work();
         Self {
             at_work: first(&|place| place.fact.is_at_work()).or(besides),
             is_surely_at_work: besides.is_some() || computers.iter().any(is_surely),
-            again: first(&|place| place.fact == Fact::Again),
+            again: again.map(|place| place.seen),
+            again_turn: again.map_or(0, |place| place.one.turn),
+            after_again: first(&is_after),
             doubtful: first(&|place| place.is_doubtful()),
             ready: first(&|place| place.fact == Fact::Ready),
             silent: first(&|place| place.seen.reach == Reach::Connected && !place.seen.is_current),
@@ -409,6 +463,14 @@ impl<'s, 'a> Place<'s, 'a> {
         }
     }
 
+    /// As long as another computer can still begin, one that was updated and is gone counts as gone. Its new version can have begun to fail after the
+    /// update had ended, and the next one may be needed to repair it.
+    fn has_to_be_there(&mut self, now_ms: Millis) {
+        if self.fact == Fact::Is(RunState::Updated) && self.seen.reach != Reach::Connected {
+            self.fact = Fact::Is(gone(self.seen.reach, now_ms));
+        }
+    }
+
     /// Nothing else begins unless the person says so. A new version that took one computer away must not take the next one, from which
     /// the first could be repaired.
     fn is_doubtful(&self) -> bool {
@@ -417,7 +479,10 @@ impl<'s, 'a> Place<'s, 'a> {
         };
         let is_in_the_way = matches!(
             state,
-            RunState::Away { .. } | RunState::Trouble { .. } | RunState::NotFinished { .. }
+            RunState::Away { .. }
+                | RunState::DoesntStart
+                | RunState::Trouble { .. }
+                | RunState::NotFinished { .. }
         );
         let has_gone_on = |gone_on: &GoneOn| gone_on.covers(state);
         is_in_the_way && !self.one.gone_on.as_ref().is_some_and(has_gone_on)
@@ -428,10 +493,12 @@ impl<'s, 'a> Place<'s, 'a> {
         self.seen.snapshot.is_some_and(is_at_work)
     }
 
-    /// Whether it's away with an update that may have begun, and the person wasn't asked about it.
+    /// Whether it has an update that may have begun or may still begin, and the person wasn't asked about it.
     fn may_be_at_work(&self) -> bool {
-        matches!(self.fact, Fact::Is(RunState::Away { .. }))
-            && (self.says_at_work() || self.one.start.may_have_begun())
+        matches!(
+            self.fact,
+            Fact::Is(RunState::Away { .. } | RunState::DoesntStart)
+        ) && (self.says_at_work() || self.one.start.may_have_begun())
             && self.is_doubtful()
     }
 
@@ -483,8 +550,14 @@ fn has_yes(seen: &Seen<'_>, one: &Confirmed, me: &str) -> bool {
         return false;
     };
     if seen.here {
-        // It keeps no yes for itself. An update that ended already is newer than what was confirmed.
+        // It keeps no yes for itself. As on the others, each update since then has ended it. After an update was undone, the same plan is there again, and
+        // the person didn't confirm that.
+        let begun_at_ms = snapshot
+            .apply
+            .as_ref()
+            .and_then(|apply| apply.started_at_ms);
         ours(seen, snapshot, one, me).is_none()
+            && begun_at_ms.is_none_or(|at_ms| at_ms <= one.at_ms)
             && snapshot
                 .report
                 .as_ref()
@@ -525,6 +598,11 @@ fn fact(
     }
     match one.start {
         Start::UnderWay | Start::Unclear(_) => return working(Fact::Is(RunState::Starts)),
+        // By now it takes no start from this device, so the last one begins nothing any more either.
+        Start::Again if has_yes && takes_no_start(seen) => return Fact::Is(RunState::NotStarted),
+        Start::Again if has_yes && one.tries >= TRIES => {
+            return working(Fact::Is(RunState::DoesntStart));
+        }
         Start::Again if has_yes => return working(Fact::Again),
         // Some reasons only show when it's tried, and what the computer says stays the same after the refusal.
         Start::Refused if has_yes => return Fact::Is(RunState::NotStarted),
@@ -539,9 +617,21 @@ fn fact(
         Reach::Connected if !seen.here && matches!(snapshot.its_word, ItsWord::Not { .. }) => {
             Fact::Is(RunState::NotStarted)
         }
+        // The start couldn't be sent, and the next one would wait for it until the yes ends.
+        Reach::Connected if takes_no_start(seen) => Fact::Is(RunState::NotStarted),
         Reach::Connected if has_yes => Fact::Ready,
         _ => Fact::Is(RunState::NotStarted),
     }
+}
+
+/// Whether a connected computer doesn't let this device start an update, for example because somebody has switched that off there since.
+fn takes_no_start(seen: &Seen<'_>) -> bool {
+    !seen.here
+        && seen.reach == Reach::Connected
+        && matches!(
+            seen.updates_from_here,
+            FromHere::SwitchedOff | FromHere::TooOld
+        )
 }
 
 /// Whether this is the yes of that confirmation. The signed moment is its name: a computer that the last one didn't reach can still keep an earlier
@@ -560,14 +650,21 @@ fn ours<'a>(
     me: &str,
 ) -> Option<&'a Apply> {
     let apply = snapshot.apply.as_ref()?;
-    if apply.digest.as_ref() != Some(&one.digest) {
-        return None;
-    }
     let is_mine = apply.by.as_deref() == Some(me);
+    let has_begun_here = seen.here && one.start.may_have_begun();
+    match &apply.digest {
+        Some(digest) if *digest != one.digest => return None,
+        Some(_) => {}
+        // The service doesn't always know the plan. Who confirmed it and when is then enough, because one signature is for one plan of a computer. What
+        // the app has begun on its own computer has no signature.
+        None if is_mine && apply.issued_at_ms == Some(one.at_ms) => {}
+        None if has_begun_here => {}
+        None => return None,
+    }
     let is_old = match (apply.issued_at_ms, apply.started_at_ms) {
         // The app's own update has nothing signed in it, and the clock can have been set back since the person confirmed. By its time alone it would then be
         // an old one, and the app would update itself over and over. So once the app has begun, any update with this plan is this one.
-        _ if seen.here && one.start.may_have_begun() => false,
+        _ if has_begun_here && apply.digest.is_some() => false,
         (Some(at_ms), _) if is_mine => at_ms != one.at_ms,
         (_, Some(at_ms)) => {
             // This device's clock has given both moments for the computer that the app runs on.

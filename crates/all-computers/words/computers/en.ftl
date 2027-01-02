@@ -240,6 +240,11 @@ not_finished = Didn’t finish. Look at it there.
 off_now = Off now. Update it when it’s on.
 # Somebody started another update on that computer, or from another device.
 busy = Another update is under way there.
+# It’s connected and was told to start its update many times, and nothing has begun. Also the beginning of a question, see “all_the_same”.
+doesnt_start = { $computer ->
+    [unnamed] The computer hasn’t started its update yet.
+   *[other] { $computer } hasn’t started its update yet.
+}
 # It wasn’t its turn in time, or something else came in between.
 not_started = Not started.
 

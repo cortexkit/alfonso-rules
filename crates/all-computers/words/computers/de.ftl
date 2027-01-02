@@ -148,6 +148,10 @@ nothing_changed = Update fehlgeschlagen. Dort hat sich nichts geändert.
 not_finished = Update nicht abgeschlossen. Sieh auf dem Computer nach.
 off_now = Offline. Aktualisiere den Computer, wenn er wieder online ist.
 busy = Dort läuft gerade ein anderes Update.
+doesnt_start = { $computer ->
+    [unnamed] Der Computer hat das Update noch nicht gestartet.
+   *[other] { $computer } hat das Update noch nicht gestartet.
+}
 not_started = Nicht gestartet.
 
 but_not_running = { $computer ->

@@ -43,6 +43,9 @@ pub struct Apply {
     pub state: &'static str,
     pub result: Option<&'static str>,
     pub worse: Option<Vec<&'static str>>,
+    /// Why it failed. The disk is full if nothing else stands here.
+    pub code: Option<&'static str>,
+    pub finished_at_ms: Option<i64>,
 }
 
 #[derive(Clone, Debug)]
@@ -71,6 +74,8 @@ pub struct Computer {
     pub leaves_plan_out: bool,
     /// No start ever reaches its CortexKit, and everything else does.
     pub never_starts: bool,
+    /// A newer release than the computer knows itself. It finds that when an update begins, doesn't update then, and shows its new list a second later.
+    pub newer: Option<u64>,
     /// What it says to a yes of this device as long as somebody hasn't allowed the device there.
     pub refuses_me: Option<&'static str>,
 }
@@ -93,6 +98,7 @@ impl Computer {
             is_well: true,
             leaves_plan_out: false,
             never_starts: false,
+            newer: None,
             refuses_me: None,
         }
     }
@@ -196,7 +202,33 @@ impl Computer {
             state: "running",
             result: None,
             worse: None,
+            code: None,
+            finished_at_ms: None,
         });
+        if self.newer.is_some_and(|newer| newer != plan) {
+            self.fails("failed", Some("failed"));
+            let apply = self.apply.as_mut().unwrap();
+            apply.code = Some("plan_stale");
+            apply.finished_at_ms = Some(now_ms + self.clock_ms);
+        }
+    }
+
+    /// Whether an update has just ended because there's a newer release, and its list doesn't show that yet.
+    pub fn looks_for_its_list(&self) -> bool {
+        let apply = self.apply.as_ref();
+        self.newer.is_some() && apply.is_some_and(|apply| apply.code == Some("plan_stale"))
+    }
+
+    /// That takes a second.
+    fn finds_its_list(&mut self) {
+        // What it has accepted in that second begins first.
+        if self.looks_for_its_list()
+            && !self.is_slow
+            && let Some(newer) = self.newer.take()
+        {
+            self.plan = Some(newer);
+            (self.yes, self.others_yes) = (None, None);
+        }
     }
 
     /// What it has accepted shows now.
@@ -239,11 +271,13 @@ impl Computer {
         };
         let parts = [part("aft", "1.0.0"), with(part("broca", "1.0.0"), broca)];
         let apply = self.apply.as_ref().map(|apply| {
-            let error = (apply.state != "running" && apply.result != Some("updated"))
-                .then(|| json!({"code": "x", "sentence": "The disk is full."}));
+            let error = (apply.state != "running" && apply.result != Some("updated")).then(
+                || json!({"code": apply.code.unwrap_or("x"), "sentence": "The disk is full."}),
+            );
             let mut value = json!({
                 "run_id": "r", "state": apply.state, "result": apply.result, "error": error,
                 "plan_digest": digest(apply.plan), "started_at_ms": apply.started_at_ms,
+                "finished_at_ms": apply.finished_at_ms,
             });
             let members = value.as_object_mut().unwrap();
             if let Some(by) = &apply.by {
@@ -767,6 +801,9 @@ impl World {
     pub fn passes(&mut self, ms: i64) {
         self.now_ms += ms;
         let now_ms = self.now_ms;
+        if ms >= SECOND {
+            self.computers.iter_mut().for_each(Computer::finds_its_list);
+        }
         if ms >= MINUTE {
             for computer in &mut self.computers {
                 computer.shows_its_start(now_ms);

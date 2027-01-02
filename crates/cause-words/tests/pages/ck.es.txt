@@ -2260,64 +2260,59 @@ update_first
 
 update_interrupted
     all: Una actualización se detuvo en el paso 2 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     without parts: Una actualización se detuvo en el paso 2 de 2.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     step 0: Una actualización se detuvo en el paso 0 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     step 1: Una actualización se detuvo en el paso 1 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     step 5: Una actualización se detuvo en el paso 5 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     step 1000000: Una actualización se detuvo en el paso 1000000 de 2. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     without step: Una actualización se detuvo antes de terminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     total 0: Una actualización se detuvo en el paso 2 de 0. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     total 1: Una actualización se detuvo en el paso 2 de 1. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     total 5: Una actualización se detuvo en el paso 2 de 5. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     total 1000000: Una actualización se detuvo en el paso 2 de 1000000. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     without total: Una actualización se detuvo en el paso 2, antes de terminar. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     without parts or step: Una actualización se detuvo antes de terminar.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
     without parts or total: Una actualización se detuvo en el paso 2, antes de terminar.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Vuelve a iniciar la actualización para terminarla.
+        command: ck upgrade
 
 update_module_unhealthy
     all: «Bóveda de credenciales» dejó de funcionar después de una actualización. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Reinicia esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
     module without a name: «newer-than-this» dejó de funcionar después de una actualización. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Reinicia esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
     without module: Una parte de CortexKit dejó de funcionar después de una actualización. Partes incluidas en la actualización: Límites de uso y Aprobaciones.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Reinicia esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
     without parts: «Bóveda de credenciales» dejó de funcionar después de una actualización.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Reinicia esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
     without module or parts: Una parte de CortexKit dejó de funcionar después de una actualización.
-        help: Mira la actualización o deshazla.
-        command: ck upgrade --undo
+        help: Reinicia esa parte. Si sigue así, pide ayuda en cortexkit.io/support.
 
 update_not_finished
     all: La actualización no terminó. Ya actualizado: a.txt, b.txt y c.txt. Aún sin actualizar: a.txt, b.txt y c.txt.

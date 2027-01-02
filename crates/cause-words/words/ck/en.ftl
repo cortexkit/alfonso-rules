@@ -1346,8 +1346,8 @@ update_interrupted = { $parts ->
                     }
             }
     }
-    .help = Look at the update, or undo it.
-    .command = ck upgrade --undo
+    .help = Start the update again to finish it.
+    .command = ck upgrade
 update_module_unhealthy = { $parts ->
         [missing] { $module ->
                 [missing] A part of { -cortexkit } doesn’t work any more since an update.
@@ -1358,8 +1358,7 @@ update_module_unhealthy = { $parts ->
                *[other] { $module } doesn’t work any more since an update. Parts in the update: { $parts }.
             }
     }
-    .help = Look at the update, or undo it.
-    .command = ck upgrade --undo
+    .help = Restart it. If this continues, ask for help at cortexkit.io/support.
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] The update didn’t finish.

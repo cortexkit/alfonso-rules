@@ -49,3 +49,15 @@ summary_approval_changed = Harcama sınırınız kontrol edildikten sonra bu soh
     .help = Sınır, bir sonraki özet için yeniden kontrol edilir.
 summary_totals_missing = Diğer bilgisayarlarınızdaki harcamalar kontrol edilemediği için bu sohbetin özetleri bekliyor.
     .help = Birkaç dakikada bir yeniden denenir.
+database_damaged = { $computer ->
+        [here] { -context-and-memory-manager } bölümünün veritabanlarından biri bozulmuş. Bu yüzden bu bilgisayardaki sohbetler devam edemiyor.
+        [unnamed] { -context-and-memory-manager } bölümünün veritabanlarından biri bozulmuş. Bu yüzden o bilgisayardaki sohbetler devam edemiyor.
+       *[other] { -context-and-memory-manager } bölümünün veritabanlarından biri bozulmuş. Bu yüzden { $computer } bilgisayarındaki sohbetler devam edemiyor.
+    }
+    .help = Bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin. Dosyayı silmeyin. İçeriğini kurtarmak hâlâ mümkün olabilir.
+database_missing = { $computer ->
+        [here] Bellek kayıtlarınızı, notlarınızı ve özetlerinizi içeren veritabanı (mc.db) bulunamıyor. Bu yüzden bu bilgisayardaki sohbetler devam edemiyor.
+        [unnamed] Bellek kayıtlarınızı, notlarınızı ve özetlerinizi içeren veritabanı (mc.db) bulunamıyor. Bu yüzden o bilgisayardaki sohbetler devam edemiyor.
+       *[other] Bellek kayıtlarınızı, notlarınızı ve özetlerinizi içeren veritabanı (mc.db) bulunamıyor. Bu yüzden { $computer } bilgisayarındaki sohbetler devam edemiyor.
+    }
+    .help = Dosyayı taşıdıysanız eski yerine koyun. Taşımadıysanız bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin.

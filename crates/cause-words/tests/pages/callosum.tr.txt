@@ -538,6 +538,16 @@ permissions_unread
         help: Ana bilgisayarınızın açık olduğundan emin olun. Açıksa bir tanılama raporu gönderin.
         command: ck doctor --issue
 
+permissions_wait_for_main
+    all: Tüm bilgisayarlarınız için verdiğiniz izinler bu bilgisayardaki bazı CortexKit bölümlerinde şimdilik geçerli değil, çünkü ana bilgisayarınız olan studio ile bağlantı kurulamıyor.
+        help: studio bilgisayarını açın ve bağlantısını kontrol edin.
+    on studio: Tüm bilgisayarlarınız için verdiğiniz izinler studio bilgisayarındaki bazı CortexKit bölümlerinde şimdilik geçerli değil, çünkü ana bilgisayarınız olan studio ile bağlantı kurulamıyor.
+        help: studio bilgisayarını açın ve bağlantısını kontrol edin.
+    on one without a name: Tüm bilgisayarlarınız için verdiğiniz izinler o bilgisayardaki bazı CortexKit bölümlerinde şimdilik geçerli değil, çünkü ana bilgisayarınız olan studio ile bağlantı kurulamıyor.
+        help: studio bilgisayarını açın ve bağlantısını kontrol edin.
+    target without a name: Tüm bilgisayarlarınız için verdiğiniz izinler bu bilgisayardaki bazı CortexKit bölümlerinde şimdilik geçerli değil, çünkü ana bilgisayarınızla bağlantı kurulamıyor.
+        help: Ana bilgisayarınızı açın ve bağlantısını kontrol edin.
+
 phone_not_verified
     all: Telefon artık bu bilgisayarda eşleştirilmiş ve doğrulanmış sayılmıyor.
         help: Telefonu yeniden eşleştirin.
@@ -652,14 +662,17 @@ still_starting
     target without a name: CortexKit o bilgisayarda hâlâ başlatılıyor.
 
 store_damaged
-    all: Bu bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
-        help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
+    all: Bu bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor.
+        help: Verileri aşağıdaki komutla onarın. Cihazlarınız genellikle onarımdan sonra da eşleştirilmiş olarak kalır. Veriler onarılamazsa ne yapmanız gerektiğini bağlantıdaki sayfada bulabilirsiniz.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: studio bilgisayarında eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
-        help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
+    on studio: studio bilgisayarında eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor.
+        help: Verileri aşağıdaki komutla onarın. Cihazlarınız genellikle onarımdan sonra da eşleştirilmiş olarak kalır. Veriler onarılamazsa ne yapmanız gerektiğini bağlantıdaki sayfada bulabilirsiniz.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: O bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor. Her cihaza verdiğiniz izinler de artık okunamıyor.
-        help: Bu veriler yedekten geri getirilemez. Boş bir veritabanıyla başlayın, ardından cihazlarınızı yeniden eşleştirin. Sayfa bunu adım adım anlatıyor.
+    on one without a name: O bilgisayarda eşleştirilmiş cihazlarınızla ilgili veriler bozulmuş veya okunamıyor.
+        help: Verileri aşağıdaki komutla onarın. Cihazlarınız genellikle onarımdan sonra da eşleştirilmiş olarak kalır. Veriler onarılamazsa ne yapmanız gerektiğini bağlantıdaki sayfada bulabilirsiniz.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 
 store_log_large

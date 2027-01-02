@@ -49,3 +49,15 @@ summary_approval_changed = Le prix ou le compte utilisé pour résumer cette dis
     .help = La limite est vérifiée à nouveau pour le prochain résumé.
 summary_totals_missing = Les résumés de cette discussion sont en attente, car les dépenses sur vos autres ordinateurs n’ont pas pu être vérifiées.
     .help = Une nouvelle tentative a lieu régulièrement, à quelques minutes d’intervalle.
+database_damaged = { $computer ->
+        [here] Une base de données de « { -context-and-memory-manager } » est endommagée, donc les discussions sur cet ordinateur ne peuvent pas continuer.
+        [unnamed] Une base de données de « { -context-and-memory-manager } » est endommagée, donc les discussions sur l’ordinateur concerné ne peuvent pas continuer.
+       *[other] Une base de données de « { -context-and-memory-manager } » est endommagée, donc les discussions sur { $computer } ne peuvent pas continuer.
+    }
+    .help = Choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic. Ne supprimez pas le fichier, car son contenu est peut-être encore récupérable.
+database_missing = { $computer ->
+        [here] La base de données contenant vos souvenirs, notes et résumés (mc.db) n’a pas été trouvée. Les discussions ne peuvent donc pas continuer sur cet ordinateur.
+        [unnamed] La base de données contenant vos souvenirs, notes et résumés (mc.db) n’a pas été trouvée. Les discussions ne peuvent donc pas continuer sur l’ordinateur concerné.
+       *[other] La base de données contenant vos souvenirs, notes et résumés (mc.db) n’a pas été trouvée. Les discussions ne peuvent donc pas continuer sur { $computer }.
+    }
+    .help = Si vous avez déplacé le fichier, remettez-le à sa place. Sinon, choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic.

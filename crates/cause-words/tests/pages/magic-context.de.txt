@@ -25,6 +25,28 @@ chats_unreadable
         help: Versuch es gleich noch einmal. Falls das so bleibt, lass CortexKit sich selbst prüfen.
         command: ck doctor
 
+database_damaged
+    all: Eine Datenbank der „Kontext- und Gedächtnisverwaltung“ ist beschädigt. Deshalb lässt sich auf diesem Computer kein Chat fortsetzen.
+        help: Wähle eine Sicherung aus. Falls du keine hast, schick einen Diagnosebericht. Lösch die Datei nicht, denn ihr Inhalt lässt sich vielleicht noch retten.
+        command: ck restore
+    on studio: Eine Datenbank der „Kontext- und Gedächtnisverwaltung“ ist beschädigt. Deshalb lässt sich auf studio kein Chat fortsetzen.
+        help: Wähle eine Sicherung aus. Falls du keine hast, schick einen Diagnosebericht. Lösch die Datei nicht, denn ihr Inhalt lässt sich vielleicht noch retten.
+        command: ck restore
+    on one without a name: Eine Datenbank der „Kontext- und Gedächtnisverwaltung“ ist beschädigt. Deshalb lässt sich auf dem Computer kein Chat fortsetzen.
+        help: Wähle eine Sicherung aus. Falls du keine hast, schick einen Diagnosebericht. Lösch die Datei nicht, denn ihr Inhalt lässt sich vielleicht noch retten.
+        command: ck restore
+
+database_missing
+    all: Die Datenbank mit deinen Gedächtniseinträgen, Notizen und Zusammenfassungen (mc.db) wurde nicht gefunden. Deshalb lässt sich auf diesem Computer kein Chat fortsetzen.
+        help: Falls du die Datei verschoben hast, leg sie wieder am ursprünglichen Speicherort ab. Andernfalls wähle eine Sicherung aus. Falls du keine hast, schick stattdessen einen Diagnosebericht.
+        command: ck restore
+    on studio: Die Datenbank mit deinen Gedächtniseinträgen, Notizen und Zusammenfassungen (mc.db) wurde nicht gefunden. Deshalb lässt sich auf studio kein Chat fortsetzen.
+        help: Falls du die Datei verschoben hast, leg sie wieder am ursprünglichen Speicherort ab. Andernfalls wähle eine Sicherung aus. Falls du keine hast, schick stattdessen einen Diagnosebericht.
+        command: ck restore
+    on one without a name: Die Datenbank mit deinen Gedächtniseinträgen, Notizen und Zusammenfassungen (mc.db) wurde nicht gefunden. Deshalb lässt sich auf dem Computer kein Chat fortsetzen.
+        help: Falls du die Datei verschoben hast, leg sie wieder am ursprünglichen Speicherort ab. Andernfalls wähle eine Sicherung aus. Falls du keine hast, schick stattdessen einen Diagnosebericht.
+        command: ck restore
+
 fonso_not_made_here
     all: Ein Fonso, der jetzt auf diesem Computer lebt, würde durch diese Sicherung neuere Daten verlieren. Deshalb wurde nichts geändert.
         help: Stell die Sicherung auf einem anderen Computer wieder her, oder verschiebe diesen Fonso zuerst auf einen anderen Computer.

@@ -2260,64 +2260,59 @@ update_first
 
 update_interrupted
     all: Bir güncelleme 2 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     without parts: Bir güncelleme 2 adımın 2. adımında durdu.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     step 0: Bir güncelleme 2 adımın 0. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     step 1: Bir güncelleme 2 adımın 1. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     step 5: Bir güncelleme 2 adımın 5. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     step 1000000: Bir güncelleme 2 adımın 1000000. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     without step: Bir güncelleme tamamlanmadan durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     total 0: Bir güncelleme 0 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     total 1: Bir güncelleme 1 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     total 5: Bir güncelleme 5 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     total 1000000: Bir güncelleme 1000000 adımın 2. adımında durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     without total: Bir güncelleme 2. adımda, tamamlanmadan durdu. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     without parts or step: Bir güncelleme tamamlanmadan durdu.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
     without parts or total: Bir güncelleme 2. adımda, tamamlanmadan durdu.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Tamamlamak için güncellemeyi yeniden başlatın.
+        command: ck upgrade
 
 update_module_unhealthy
     all: Kimlik Bilgileri Kasası, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
     module without a name: newer-than-this, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
     without module: Bir CortexKit bölümü, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: Kullanım Sınırları ve Onaylar.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
     without parts: Kimlik Bilgileri Kasası, bir güncellemeden beri çalışmıyor.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
     without module or parts: Bir CortexKit bölümü, bir güncellemeden beri çalışmıyor.
-        help: Güncellemeye bakın veya onu geri alın.
-        command: ck upgrade --undo
+        help: Yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
 
 update_not_finished
     all: Güncelleme tamamlanmadı. Güncellenen: a.txt, b.txt ve c.txt. Henüz güncellenmeyen: a.txt, b.txt ve c.txt.

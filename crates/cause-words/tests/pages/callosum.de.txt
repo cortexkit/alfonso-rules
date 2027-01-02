@@ -538,6 +538,16 @@ permissions_unread
         help: Prüfe, ob dein Hauptcomputer eingeschaltet ist. Falls ja, schick einen Diagnosebericht.
         command: ck doctor --issue
 
+permissions_wait_for_main
+    all: Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf diesem Computer für einige Teile von CortexKit vorerst nicht, weil dein Hauptcomputer studio nicht erreichbar ist.
+        help: Schalte studio ein und prüfe die Verbindung.
+    on studio: Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf studio für einige Teile von CortexKit vorerst nicht, weil dein Hauptcomputer studio nicht erreichbar ist.
+        help: Schalte studio ein und prüfe die Verbindung.
+    on one without a name: Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf dem Computer für einige Teile von CortexKit vorerst nicht, weil dein Hauptcomputer studio nicht erreichbar ist.
+        help: Schalte studio ein und prüfe die Verbindung.
+    target without a name: Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf diesem Computer für einige Teile von CortexKit vorerst nicht, weil dein Hauptcomputer nicht erreichbar ist.
+        help: Schalte deinen Hauptcomputer ein und prüfe seine Verbindung.
+
 phone_not_verified
     all: Das Telefon gilt auf diesem Computer nicht mehr als gekoppelt und überprüft.
         help: Kopple es neu.
@@ -652,14 +662,17 @@ still_starting
     target without a name: CortexKit startet auf dem Computer noch.
 
 store_damaged
-    all: Die Daten über deine gekoppelten Geräte auf diesem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
-        help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
+    all: Auf diesem Computer sind die Daten zu deinen gekoppelten Geräten beschädigt oder nicht lesbar.
+        help: Repariere die Daten mit dem unten stehenden Befehl. Deine Geräte bleiben dabei in der Regel gekoppelt. Falls sich die Daten nicht reparieren lassen, steht auf der verlinkten Seite, was du tun kannst.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: Die Daten über deine gekoppelten Geräte auf studio sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
-        help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
+    on studio: Auf studio sind die Daten zu deinen gekoppelten Geräten beschädigt oder nicht lesbar.
+        help: Repariere die Daten mit dem unten stehenden Befehl. Deine Geräte bleiben dabei in der Regel gekoppelt. Falls sich die Daten nicht reparieren lassen, steht auf der verlinkten Seite, was du tun kannst.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: Die Daten über deine gekoppelten Geräte auf dem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
-        help: Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
+    on one without a name: Auf dem Computer sind die Daten zu deinen gekoppelten Geräten beschädigt oder nicht lesbar.
+        help: Repariere die Daten mit dem unten stehenden Befehl. Deine Geräte bleiben dabei in der Regel gekoppelt. Falls sich die Daten nicht reparieren lassen, steht auf der verlinkten Seite, was du tun kannst.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 
 store_log_large

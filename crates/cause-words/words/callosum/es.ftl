@@ -472,6 +472,24 @@ permissions_unread = { $computer ->
        *[other] Es posible que un permiso que revocaste en otro equipo aún valga en { $computer }, porque no se han podido leer los cambios de tus otros equipos. Sin leer desde: { $since }.
     }
     .help = Comprueba que tu equipo principal esté encendido. Si lo está, envía un informe de diagnóstico.
+permissions_wait_for_main = { $computer ->
+        [here] { $target ->
+                [unnamed] Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de { -cortexkit } en este equipo, porque no hay conexión con tu equipo principal.
+               *[other] Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de { -cortexkit } en este equipo, porque no hay conexión con tu equipo principal, { $target }.
+            }
+        [unnamed] { $target ->
+                [unnamed] Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de { -cortexkit } en ese equipo, porque no hay conexión con tu equipo principal.
+               *[other] Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de { -cortexkit } en ese equipo, porque no hay conexión con tu equipo principal, { $target }.
+            }
+       *[other] { $target ->
+                [unnamed] Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de { -cortexkit } en { $computer }, porque no hay conexión con tu equipo principal.
+               *[other] Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de { -cortexkit } en { $computer }, porque no hay conexión con tu equipo principal, { $target }.
+            }
+    }
+    .help = { $target ->
+        [unnamed] Enciende tu equipo principal y comprueba su conexión.
+       *[other] Enciende { $target } y comprueba su conexión.
+    }
 phone_not_verified = { $computer ->
         [here] El teléfono ya no está vinculado y verificado en este equipo.
         [unnamed] El teléfono ya no está vinculado y verificado en ese equipo.
@@ -554,11 +572,11 @@ still_starting = { $target ->
        *[other] CortexKit aún se está iniciando en { $target }.
     }
 store_damaged = { $computer ->
-        [here] Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
-        [unnamed] Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
-       *[other] Los datos sobre tus dispositivos vinculados en { $computer } están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
+        [here] En este equipo, los datos sobre tus dispositivos vinculados están dañados o no se pueden leer.
+        [unnamed] En ese equipo, los datos sobre tus dispositivos vinculados están dañados o no se pueden leer.
+       *[other] En { $computer }, los datos sobre tus dispositivos vinculados están dañados o no se pueden leer.
     }
-    .help = No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+    .help = Repara los datos con el comando de abajo. Tus dispositivos suelen seguir vinculados tras la reparación. Si los datos no se pueden reparar, consulta las instrucciones del enlace.
 store_log_large = La base de datos de «{ -connected-devices }» ocupa mucho más espacio del necesario.
     .help = Reinicia «{ -connected-devices }».
 target_left_account = { $target ->

@@ -472,6 +472,24 @@ permissions_unread = { $computer ->
        *[other] 你在另一台电脑上撤销的一项权限在 { $computer } 上可能仍然有效，因为自 { $since } 起，它一直无法读取你其他电脑上的更改。
     }
     .help = 请确认你的主电脑已开机。如果已开机，请发送诊断报告。
+permissions_wait_for_main = { $computer ->
+        [here] { $target ->
+                [unnamed] 这台电脑上的 { -cortexkit } 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑。
+               *[other] 这台电脑上的 { -cortexkit } 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑 { $target }。
+            }
+        [unnamed] { $target ->
+                [unnamed] 那台电脑上的 { -cortexkit } 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑。
+               *[other] 那台电脑上的 { -cortexkit } 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑 { $target }。
+            }
+       *[other] { $target ->
+                [unnamed] { $computer } 上的 { -cortexkit } 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑。
+               *[other] { $computer } 上的 { -cortexkit } 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑 { $target }。
+            }
+    }
+    .help = { $target ->
+        [unnamed] 请给你的主电脑开机，并检查它的网络连接。
+       *[other] 请给 { $target } 开机，并检查它的网络连接。
+    }
 phone_not_verified = { $computer ->
         [here] 该手机在这台电脑上已不再是已配对且通过验证的手机。
         [unnamed] 该手机在那台电脑上已不再是已配对且通过验证的手机。
@@ -551,11 +569,11 @@ still_starting = { $target ->
        *[other] { $target } 上的 CortexKit 仍在启动。
     }
 store_damaged = { $computer ->
-        [here] 这台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
-        [unnamed] 那台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
-       *[other] { $computer } 上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
+        [here] 这台电脑上与你的已配对设备相关的数据已损坏或无法读取。
+        [unnamed] 那台电脑上与你的已配对设备相关的数据已损坏或无法读取。
+       *[other] { $computer } 上与你的已配对设备相关的数据已损坏或无法读取。
     }
-    .help = 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
+    .help = 请用下方的命令修复这些数据。修复后，你的设备通常无需重新配对。如果数据无法修复，请打开链接查看处理方法。
 store_log_large = “{ -connected-devices }”的数据库占用的空间远远超过所需。
     .help = 请重新启动“{ -connected-devices }”。
 target_left_account = { $target ->

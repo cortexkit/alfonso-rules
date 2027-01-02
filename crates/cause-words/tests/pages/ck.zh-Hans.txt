@@ -2260,64 +2260,59 @@ update_first
 
 update_interrupted
     all: 有一次更新在第 2 步停止了，一共有 2 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     without parts: 有一次更新在第 2 步停止了，一共有 2 步。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     step 0: 有一次更新在第 0 步停止了，一共有 2 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     step 1: 有一次更新在第 1 步停止了，一共有 2 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     step 5: 有一次更新在第 5 步停止了，一共有 2 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     step 1000000: 有一次更新在第 1000000 步停止了，一共有 2 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     without step: 有一次更新还没有完成就停止了。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     total 0: 有一次更新在第 2 步停止了，一共有 0 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     total 1: 有一次更新在第 2 步停止了，一共有 1 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     total 5: 有一次更新在第 2 步停止了，一共有 5 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     total 1000000: 有一次更新在第 2 步停止了，一共有 1000000 步。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     without total: 有一次更新在第 2 步停止了，还没有完成。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     without parts or step: 有一次更新还没有完成就停止了。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
     without parts or total: 有一次更新在第 2 步停止了，还没有完成。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新开始更新，以便将它完成。
+        command: ck upgrade
 
 update_module_unhealthy
     all: 在一次更新之后，“凭据保险库”无法工作了。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新启动它。如果一直这样，请到 cortexkit.io/support 寻求帮助。
     module without a name: 在一次更新之后，“newer-than-this”无法工作了。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新启动它。如果一直这样，请到 cortexkit.io/support 寻求帮助。
     without module: 在一次更新之后，CortexKit 的一个部分无法工作了。此次更新包含的部分：用量限额和批准。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新启动它。如果一直这样，请到 cortexkit.io/support 寻求帮助。
     without parts: 在一次更新之后，“凭据保险库”无法工作了。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新启动它。如果一直这样，请到 cortexkit.io/support 寻求帮助。
     without module or parts: 在一次更新之后，CortexKit 的一个部分无法工作了。
-        help: 请查看这次更新，或撤销它。
-        command: ck upgrade --undo
+        help: 请重新启动它。如果一直这样，请到 cortexkit.io/support 寻求帮助。
 
 update_not_finished
     all: 更新没有完成。已更新：a.txt、b.txt 和 c.txt。尚未更新：a.txt、b.txt 和 c.txt。

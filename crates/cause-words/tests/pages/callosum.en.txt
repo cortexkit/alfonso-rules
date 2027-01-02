@@ -538,6 +538,16 @@ permissions_unread
         help: Make sure that your main computer is on. If it is, send a diagnostic report.
         command: ck doctor --issue
 
+permissions_wait_for_main
+    all: Some parts of CortexKit on this computer can’t use the permissions that you gave for all your computers at the moment, because your main computer, studio, can’t be reached.
+        help: Turn on studio and check its connection.
+    on studio: Some parts of CortexKit on studio can’t use the permissions that you gave for all your computers at the moment, because your main computer, studio, can’t be reached.
+        help: Turn on studio and check its connection.
+    on one without a name: Some parts of CortexKit on that computer can’t use the permissions that you gave for all your computers at the moment, because your main computer, studio, can’t be reached.
+        help: Turn on studio and check its connection.
+    target without a name: Some parts of CortexKit on this computer can’t use the permissions that you gave for all your computers at the moment, because your main computer can’t be reached.
+        help: Turn on your main computer and check its connection.
+
 phone_not_verified
     all: The phone is no longer paired and verified on this computer.
         help: Pair it again.
@@ -652,14 +662,17 @@ still_starting
     target without a name: CortexKit is still starting on that computer.
 
 store_damaged
-    all: The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
-        help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+    all: The data about your paired devices on this computer is damaged or can’t be read.
+        help: Repair the data with the command below. Your devices usually stay paired. If the data can’t be repaired, the linked page says what to do.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: The data about your paired devices on studio is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
-        help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+    on studio: The data about your paired devices on studio is damaged or can’t be read.
+        help: Repair the data with the command below. Your devices usually stay paired. If the data can’t be repaired, the linked page says what to do.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
-        help: A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+    on one without a name: The data about your paired devices on that computer is damaged or can’t be read.
+        help: Repair the data with the command below. Your devices usually stay paired. If the data can’t be repaired, the linked page says what to do.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 
 store_log_large

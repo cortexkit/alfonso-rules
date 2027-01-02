@@ -6,7 +6,7 @@ use sentences::Millis;
 
 use crate::{
     memory::{Confirmed, GoneOn, Run, Start},
-    offer::offer,
+    offer::{Offer, offer},
     phone::ComputerName,
     refused::{ALLOW_THERE, Refusal, Then, refused},
     rules::{Condition, FromHere, Reach, Seen, Which, in_order, name},
@@ -24,6 +24,9 @@ const KEPT: Millis = 2 * HOUR;
 const FRESH: Millis = 10 * MINUTE;
 /// By so much the clocks of two computers may differ.
 const CLOCKS: Millis = 10 * MINUTE;
+/// For so long after an update that didn't begin because the list had changed, the computer may still show the old list. It looks for the new one about
+/// a second after such an end.
+const NEW_LIST: Millis = MINUTE;
 /// After so many starts that came to nothing, the person decides. With ten seconds between two of them, and the time that each one takes, that's at least
 /// three minutes.
 const TRIES: u8 = 15;
@@ -140,8 +143,12 @@ pub enum Next {
         /// The one that would begin.
         then: String,
     },
-    /// Nothing is left that can begin, and these need to be confirmed once more. Their plans are in [`ticks`](crate::ticks).
-    /// One that accepts nothing that is confirmed on this device isn't among them. Its line says so ([`RunLine::refusal`]).
+    /// These need to be confirmed once more. Their plans are in [`ticks`](crate::ticks). One that accepts nothing that is confirmed on this device isn't
+    /// among them. Its line says so ([`RunLine::refusal`]).
+    ///
+    /// Mostly nothing is left then that can begin. It also comes before anything has begun, if a computer has other updates by then than the ones that the
+    /// person confirmed. Then the others that can begin are among them, too, so that one check is enough for all. What the person leaves out there
+    /// goes on with the yes that it has, without a second question.
     AskAgain {
         /// In the order in which they're updated.
         ids: Vec<String>,
@@ -291,6 +298,9 @@ fn what_begins(computers: &[Place<'_, '_>], way: &Way<'_, '_>, now_ms: Millis) -
             },
         };
     }
+    if let Some(first) = before_the_first(computers, now_ms) {
+        return first;
+    }
     match (way.ready, way.doubtful) {
         (Some(ready), None) => return Next::Start(id(ready)),
         (Some(ready), Some(doubtful)) => {
@@ -309,21 +319,50 @@ fn what_begins(computers: &[Place<'_, '_>], way: &Way<'_, '_>, now_ms: Millis) -
                 Fact::Is(RunState::NotStarted | RunState::DoesntStart)
             )
         })
-        // Confirmed once more, it would refuse once more.
-        .filter(|place| !place.refuses() && !place.refuses_this_device())
-        // To ask for one that has nothing to confirm would end in the same place.
-        .filter_map(|place| Some((place.one, digest(&offer(place.seen))?.to_owned())))
+        .filter_map(Place::to_confirm)
         .collect();
     if !again.is_empty() {
-        return Next::AskAgain {
-            because: because(&again, now_ms),
-            ids: again.iter().map(|(one, _)| one.id.clone()).collect(),
-        };
+        return ask_again(&again, now_ms);
     }
     if computers.iter().any(Place::can_still_change) {
         Next::Done
     } else {
         Next::Over
+    }
+}
+
+/// What comes before the first start of all if a computer has other updates now than the ones that the person confirmed. By then the others have probably
+/// changed as well, and the next one in turn can be the computer that the app runs on, whose update restarts the app.
+fn before_the_first(computers: &[Place<'_, '_>], now_ms: Millis) -> Option<Next> {
+    let first = computers.first()?.one.at_ms;
+    // If they weren't all confirmed at once, the person has left one out when they were asked, and isn't asked about it again before the others.
+    let is_first = computers
+        .iter()
+        .all(|place| place.one.at_ms == first && !place.has_begun());
+    if !is_first || computers.iter().all(|place| place.fact != Fact::Ready) {
+        return None;
+    }
+    let has_new_plan = |place: &Place<'_, '_>| place.has_changed() && place.new_plan().is_some();
+    if computers.iter().any(has_new_plan) {
+        let all = computers
+            .iter()
+            .filter(|place| place.fact == Fact::Ready || has_new_plan(place));
+        return Some(ask_again(
+            &all.filter_map(Place::to_confirm).collect::<Vec<_>>(),
+            now_ms,
+        ));
+    }
+    computers
+        .iter()
+        .any(Place::looks_for_its_list)
+        .then_some(Next::Wait)
+}
+
+/// Each computer has the plan with it that it has now.
+fn ask_again(computers: &[(&Confirmed, String)], now_ms: Millis) -> Next {
+    Next::AskAgain {
+        because: because(computers, now_ms),
+        ids: computers.iter().map(|(one, _)| one.id.clone()).collect(),
     }
 }
 
@@ -349,6 +388,8 @@ struct Way<'s, 'a> {
     ready: Option<&'s Seen<'a>>,
     /// It's connected and hasn't said yet how it is now. What it said last can be out of date: since then it may have begun to fail.
     silent: Option<&'s Seen<'a>>,
+    /// It has other updates now than the ones that were confirmed.
+    changed: Option<&'s Seen<'a>>,
 }
 
 impl<'s, 'a> Way<'s, 'a> {
@@ -377,6 +418,7 @@ impl<'s, 'a> Way<'s, 'a> {
             doubtful: first(&|place| place.is_doubtful()),
             ready: first(&|place| place.fact == Fact::Ready),
             silent: first(&|place| place.seen.reach == Reach::Connected && !place.seen.is_current),
+            changed: first(&|place| place.has_changed()),
         }
     }
 
@@ -388,6 +430,7 @@ impl<'s, 'a> Way<'s, 'a> {
             self.doubtful,
             self.ready,
             self.silent,
+            self.changed,
         ]
         .into_iter()
         .flatten()
@@ -449,6 +492,8 @@ struct Place<'s, 'a> {
     one: &'s Confirmed,
     /// Whether it still keeps the yes, as far as anybody knows.
     has_yes: bool,
+    /// Its update ended before it began, because the computer had found another list by then.
+    found_another_list: bool,
     fact: Fact,
 }
 
@@ -461,12 +506,66 @@ impl<'s, 'a> Place<'s, 'a> {
         now_ms: Millis,
     ) -> Self {
         let has_yes = has_yes(seen, one, me);
+        let fact = fact(all, seen, one, has_yes, me, now_ms);
+        let last = seen
+            .snapshot
+            .and_then(|snapshot| ours(seen, snapshot, one, me));
         Self {
             seen,
             one,
             has_yes,
-            fact: fact(all, seen, one, has_yes, me, now_ms),
+            found_another_list: fact == Fact::Is(RunState::NotStarted)
+                && last.is_some_and(|apply| apply.came_to == CameTo::PlanChanged),
+            fact,
         }
+    }
+
+    /// Whether nothing began there because its updates aren't the confirmed ones any more. It can say so when it gets the yes, or when it's started.
+    fn has_changed(&self) -> bool {
+        let code = self.one.refused.as_deref();
+        self.found_another_list
+            || self.fact == Fact::Is(RunState::NotStarted)
+                && !self.has_yes
+                && code.is_some_and(|code| refused(code) == Refusal::PlanChanged)
+    }
+
+    /// Whether an update of this run may have begun there.
+    fn has_begun(&self) -> bool {
+        self.one.start.may_have_begun() && !self.found_another_list
+    }
+
+    /// The plan that it offers now, if that's another one than the confirmed one.
+    fn new_plan(&self) -> Option<String> {
+        let now = digest(&offer(self.seen))?.to_owned();
+        (now != self.one.digest).then_some(now)
+    }
+
+    /// Whether its new list may come at any moment. What it still shows would be refused once more.
+    fn looks_for_its_list(&self) -> bool {
+        let apply = self.seen.live().and_then(|now| now.apply.as_ref());
+        self.may_have_another_list()
+            && self.new_plan().is_none()
+            && apply
+                .and_then(|apply| apply.over_for_ms)
+                // Also if its clock was set back since.
+                .is_some_and(|ms| ms.unsigned_abs() < NEW_LIST.unsigned_abs())
+    }
+
+    fn may_have_another_list(&self) -> bool {
+        // What is confirmed here may have stopped counting there since.
+        self.found_another_list
+            && !self.refuses_this_device()
+            && offer(self.seen) != Offer::UpToDate
+    }
+
+    /// What can be confirmed once more, with the plan that it has now.
+    fn to_confirm(&self) -> Option<(&'s Confirmed, String)> {
+        // Confirmed once more, it would refuse once more.
+        if self.refuses() || self.refuses_this_device() || self.looks_for_its_list() {
+            return None;
+        }
+        // To ask for one that has nothing to confirm would end in the same place.
+        Some((self.one, digest(&offer(self.seen))?.to_owned()))
     }
 
     /// As long as another computer can still begin, one that was updated and is gone counts as gone. Its new version can have begun to fail after the
@@ -523,6 +622,7 @@ impl<'s, 'a> Place<'s, 'a> {
     fn can_still_change(&self) -> bool {
         match self.fact {
             Fact::Is(RunState::Away { .. } | RunState::AllowThere) => true,
+            _ if self.may_have_another_list() => true,
             Fact::Is(RunState::OffNow | RunState::NotStarted) => self.has_yes && !self.refuses(),
             _ => false,
         }
@@ -530,6 +630,13 @@ impl<'s, 'a> Place<'s, 'a> {
 
     /// Why nothing began there, for its line.
     fn refusal(&self, state: &RunState) -> Option<Refusal> {
+        if self.found_another_list && *state == RunState::NotStarted && !self.refuses_this_device()
+        {
+            return Some(match offer(self.seen) {
+                Offer::UpToDate => Refusal::NothingToUpdate,
+                _ => Refusal::PlanChanged,
+            });
+        }
         let has_begun = !matches!(
             state,
             RunState::NotStarted | RunState::OffNow | RunState::AllowThere
@@ -718,6 +825,16 @@ fn ended(all: &[Seen<'_>], snapshot: &Snapshot, apply: &Apply) -> RunState {
     let says = || apply.says.clone();
     match apply.came_to {
         CameTo::GoesOn(progress) => RunState::Working(progress),
+        // It can have finished or undone an earlier update first, and that one can have left a part that isn't well.
+        CameTo::PlanChanged => {
+            let worse = apply.worse.as_deref().unwrap_or_default();
+            let parts = troubled(all, snapshot, Some(worse));
+            if parts.is_empty() {
+                RunState::NotStarted
+            } else {
+                RunState::Trouble { parts }
+            }
+        }
         CameTo::NothingChanged => RunState::NothingChanged { says: says() },
         CameTo::NotFinished => RunState::NotFinished { says: says() },
         CameTo::Succeeded => {

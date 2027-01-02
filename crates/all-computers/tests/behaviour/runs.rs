@@ -53,6 +53,13 @@ fn start(id: &str) -> Next {
     Next::Start(id.into())
 }
 
+fn again(because: Because, ids: &[&str]) -> Next {
+    Next::AskAgain {
+        ids: ids.iter().map(|id| (*id).to_owned()).collect(),
+        because,
+    }
+}
+
 fn ask(about: &str, then: &str) -> Next {
     Next::AskToGoOn {
         about: about.into(),
@@ -430,6 +437,115 @@ fn only_a_computer_that_says_so_has_changed_nothing() {
             "Birch didn’t finish its update. Update Oak server all the same?"
         );
     }
+}
+
+/// After every release a computer shows its old list for some minutes. It finds the new one when its update begins, and doesn't update then.
+#[test]
+fn a_list_that_has_changed_is_asked_about_before_anything_begins() {
+    let refusal = |world: &World, at: usize| world.stand().lines[at].refusal.clone();
+    let mut world = phone();
+    world.at("birch").newer = Some(8);
+    assert_eq!(world.go_on(), start("birch"));
+    // It still shows the old list. The next one doesn't begin in this second, and nobody is asked for what would be refused once more.
+    assert_eq!(world.stand().next, Next::Wait);
+    assert_eq!(state(&world, "birch"), RunState::NotStarted);
+    assert_eq!(refusal(&world, 0), Some(Refusal::PlanChanged));
+    world.after(SECOND);
+    let all = ["birch", "oak", "willow"];
+    assert_eq!(world.stand().next, again(Because::PlanChanged, &all));
+    assert_eq!(
+        lines(&world),
+        [
+            "Birch: Not started.",
+            "Oak server: Waits for Birch",
+            "Willow: Waits for Oak server"
+        ]
+    );
+    world.press(&all);
+    for id in all {
+        assert_eq!(world.go_on(), start(id));
+        world.at(id).succeeds();
+    }
+    assert_eq!(world.go_on(), Next::Over);
+
+    // The same for the app's own computer, which waits for the other two.
+    let mut world = three();
+    world.at("oak").newer = Some(8);
+    assert_eq!(world.go_on(), start("oak"));
+    world.after(SECOND);
+    let all = ["oak", "willow", "birch"];
+    assert_eq!(world.stand().next, again(Because::PlanChanged, &all));
+
+    // The person leaves it out, and isn't asked about it again before the others are updated.
+    let mut world = phone();
+    world.at("birch").newer = Some(8);
+    world.go_on();
+    world.after(SECOND);
+    world.press(&["oak"]);
+    for id in ["oak", "willow"] {
+        assert_eq!(world.go_on(), start(id));
+        world.at(id).succeeds();
+    }
+    world.look();
+    assert_eq!(world.stand().next, again(Because::PlanChanged, &["birch"]));
+
+    // Another one has begun already, so the rest goes on, and it's asked about at the end.
+    let mut world = phone();
+    world.at("oak").newer = Some(8);
+    assert_eq!(world.go_on(), start("birch"));
+    world.at("birch").succeeds();
+    assert_eq!(world.go_on(), start("oak"));
+    assert_eq!(world.go_on(), start("willow"));
+    world.at("willow").succeeds();
+    world.after(SECOND);
+    assert_eq!(world.stand().next, again(Because::PlanChanged, &["oak"]));
+}
+
+#[test]
+fn a_computer_that_never_shows_its_new_list_holds_up_nobody() {
+    let mut world = phone();
+    world.at("birch").newer = Some(8);
+    world.go_on();
+    assert_eq!(world.stand().next, Next::Wait);
+    // It can't get the list any more.
+    world.at("birch").newer = None;
+    world.after(59 * SECOND);
+    assert_eq!(world.stand().next, Next::Wait);
+    world.after(SECOND);
+    for id in ["oak", "willow"] {
+        assert_eq!(world.go_on(), start(id));
+        world.at(id).succeeds();
+    }
+    // It's asked for at the end all the same, because nobody can do more than that.
+    world.look();
+    assert_eq!(world.stand().next, again(Because::Other, &["birch"]));
+    world.at("birch").is_connected = false;
+    world.look();
+    assert_eq!(world.stand().next, Next::Done);
+    world.at("birch").is_connected = true;
+    world.at("birch").plan = Some(8);
+    world.look();
+    assert_eq!(world.stand().next, again(Because::PlanChanged, &["birch"]));
+    // Or somebody has updated it there.
+    world.at("birch").plan = None;
+    world.look();
+    assert_eq!(world.stand().next, Next::Over);
+    let refusal = world.stand().lines[0].refusal.clone();
+    assert_eq!(refusal, Some(Refusal::NothingToUpdate));
+}
+
+/// It can finish or undo an earlier update first that was cut off, and say the same then.
+#[test]
+fn a_changed_list_doesnt_hide_a_part_that_isnt_well() {
+    let mut world = phone();
+    world.at("birch").newer = Some(8);
+    world.go_on();
+    let birch = world.at("birch");
+    birch.apply.as_mut().unwrap().worse = Some(vec!["broca"]);
+    birch.is_well = false;
+    world.after(SECOND);
+    assert!(matches!(state(&world, "birch"), RunState::Trouble { .. }));
+    assert_eq!(world.stand().next, ask("birch", "oak"));
 }
 
 #[test]

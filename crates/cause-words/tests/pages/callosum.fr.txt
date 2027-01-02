@@ -538,6 +538,16 @@ permissions_unread
         help: Vérifiez que votre ordinateur principal est allumé. S’il l’est, envoyez un rapport de diagnostic.
         command: ck doctor --issue
 
+permissions_wait_for_main
+    all: Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de CortexKit sur cet ordinateur, car votre ordinateur principal, studio, n’est pas joignable.
+        help: Allumez studio et vérifiez sa connexion.
+    on studio: Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de CortexKit sur studio, car votre ordinateur principal, studio, n’est pas joignable.
+        help: Allumez studio et vérifiez sa connexion.
+    on one without a name: Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de CortexKit sur l’ordinateur, car votre ordinateur principal, studio, n’est pas joignable.
+        help: Allumez studio et vérifiez sa connexion.
+    target without a name: Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de CortexKit sur cet ordinateur, car votre ordinateur principal n’est pas joignable.
+        help: Allumez votre ordinateur principal et vérifiez sa connexion.
+
 phone_not_verified
     all: Le téléphone n’est plus associé et vérifié sur cet ordinateur.
         help: Associez-le à nouveau.
@@ -652,14 +662,17 @@ still_starting
     target without a name: CortexKit est encore en train de démarrer sur l’ordinateur.
 
 store_damaged
-    all: Les données sur vos appareils associés sur cet ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
-        help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
+    all: Sur cet ordinateur, les données concernant vos appareils associés sont endommagées ou illisibles.
+        help: Réparez les données avec la commande ci-dessous. En général, vos appareils restent associés après la réparation. Si les données ne peuvent pas être réparées, consultez la page d’aide.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: Les données sur vos appareils associés sur studio sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
-        help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
+    on studio: Sur studio, les données concernant vos appareils associés sont endommagées ou illisibles.
+        help: Réparez les données avec la commande ci-dessous. En général, vos appareils restent associés après la réparation. Si les données ne peuvent pas être réparées, consultez la page d’aide.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: Les données sur vos appareils associés sur l’ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
-        help: Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
+    on one without a name: Sur l’ordinateur, les données concernant vos appareils associés sont endommagées ou illisibles.
+        help: Réparez les données avec la commande ci-dessous. En général, vos appareils restent associés après la réparation. Si les données ne peuvent pas être réparées, consultez la page d’aide.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 
 store_log_large

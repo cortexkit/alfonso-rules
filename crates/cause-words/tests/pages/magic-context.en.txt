@@ -25,6 +25,28 @@ chats_unreadable
         help: Try again in a moment. If this continues, let CortexKit check itself.
         command: ck doctor
 
+database_damaged
+    all: A database of Context and Memory Manager is damaged, so chats on this computer can’t go on.
+        help: Choose a backup, or send a diagnostic report if you have none. Don’t delete the file, because its contents may still be recoverable.
+        command: ck restore
+    on studio: A database of Context and Memory Manager is damaged, so chats on studio can’t go on.
+        help: Choose a backup, or send a diagnostic report if you have none. Don’t delete the file, because its contents may still be recoverable.
+        command: ck restore
+    on one without a name: A database of Context and Memory Manager is damaged, so chats on that computer can’t go on.
+        help: Choose a backup, or send a diagnostic report if you have none. Don’t delete the file, because its contents may still be recoverable.
+        command: ck restore
+
+database_missing
+    all: The database with your memories, notes and summaries (mc.db) can’t be found, so chats on this computer can’t go on.
+        help: If you moved the file, put it back. Otherwise, choose a backup, or send a diagnostic report if you have none.
+        command: ck restore
+    on studio: The database with your memories, notes and summaries (mc.db) can’t be found, so chats on studio can’t go on.
+        help: If you moved the file, put it back. Otherwise, choose a backup, or send a diagnostic report if you have none.
+        command: ck restore
+    on one without a name: The database with your memories, notes and summaries (mc.db) can’t be found, so chats on that computer can’t go on.
+        help: If you moved the file, put it back. Otherwise, choose a backup, or send a diagnostic report if you have none.
+        command: ck restore
+
 fonso_not_made_here
     all: A Fonso that lives on this computer now would lose newer data with this backup, so nothing was changed.
         help: Bring the backup back on another computer, or move this Fonso to another computer first.

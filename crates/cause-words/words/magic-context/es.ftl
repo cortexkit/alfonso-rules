@@ -49,3 +49,15 @@ summary_approval_changed = El precio o la cuenta para el resumen de este chat ca
     .help = El límite se vuelve a comprobar para el próximo resumen.
 summary_totals_missing = Los resúmenes de este chat están en espera porque no se pudo comprobar lo que has gastado en tus otros equipos.
     .help = Se vuelve a intentar cada pocos minutos.
+database_damaged = { $computer ->
+        [here] Una base de datos de «{ -context-and-memory-manager }» está dañada, así que los chats de este equipo no pueden continuar.
+        [unnamed] Una base de datos de «{ -context-and-memory-manager }» está dañada, así que los chats de ese equipo no pueden continuar.
+       *[other] Una base de datos de «{ -context-and-memory-manager }» está dañada, así que los chats de { $computer } no pueden continuar.
+    }
+    .help = Elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico. No elimines el archivo: quizá aún se pueda recuperar su contenido.
+database_missing = { $computer ->
+        [here] No se encuentra la base de datos con tus recuerdos, notas y resúmenes (mc.db), así que los chats de este equipo no pueden continuar.
+        [unnamed] No se encuentra la base de datos con tus recuerdos, notas y resúmenes (mc.db), así que los chats de ese equipo no pueden continuar.
+       *[other] No se encuentra la base de datos con tus recuerdos, notas y resúmenes (mc.db), así que los chats de { $computer } no pueden continuar.
+    }
+    .help = Si moviste el archivo, vuelve a ponerlo en su sitio. De lo contrario, elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico.

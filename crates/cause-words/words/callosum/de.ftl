@@ -472,6 +472,24 @@ permissions_unread = { $computer ->
        *[other] Eine Berechtigung, die du auf einem anderen Computer widerrufen hast, gilt auf { $computer } vielleicht noch, weil Änderungen von deinen anderen Computern dort seit { $since } nicht mehr gelesen werden können.
     }
     .help = Prüfe, ob dein Hauptcomputer eingeschaltet ist. Falls ja, schick einen Diagnosebericht.
+permissions_wait_for_main = { $computer ->
+        [here] { $target ->
+                [unnamed] Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf diesem Computer für einige Teile von { -cortexkit } vorerst nicht, weil dein Hauptcomputer nicht erreichbar ist.
+               *[other] Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf diesem Computer für einige Teile von { -cortexkit } vorerst nicht, weil dein Hauptcomputer { $target } nicht erreichbar ist.
+            }
+        [unnamed] { $target ->
+                [unnamed] Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf dem Computer für einige Teile von { -cortexkit } vorerst nicht, weil dein Hauptcomputer nicht erreichbar ist.
+               *[other] Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf dem Computer für einige Teile von { -cortexkit } vorerst nicht, weil dein Hauptcomputer { $target } nicht erreichbar ist.
+            }
+       *[other] { $target ->
+                [unnamed] Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf { $computer } für einige Teile von { -cortexkit } vorerst nicht, weil dein Hauptcomputer nicht erreichbar ist.
+               *[other] Berechtigungen, die du für alle deine Computer erteilt hast, gelten auf { $computer } für einige Teile von { -cortexkit } vorerst nicht, weil dein Hauptcomputer { $target } nicht erreichbar ist.
+            }
+    }
+    .help = { $target ->
+        [unnamed] Schalte deinen Hauptcomputer ein und prüfe seine Verbindung.
+       *[other] Schalte { $target } ein und prüfe die Verbindung.
+    }
 phone_not_verified = { $computer ->
         [here] Das Telefon gilt auf diesem Computer nicht mehr als gekoppelt und überprüft.
         [unnamed] Das Telefon gilt auf dem Computer nicht mehr als gekoppelt und überprüft.
@@ -557,11 +575,11 @@ still_starting = { $target ->
        *[other] CortexKit startet auf { $target } noch.
     }
 store_damaged = { $computer ->
-        [here] Die Daten über deine gekoppelten Geräte auf diesem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
-        [unnamed] Die Daten über deine gekoppelten Geräte auf dem Computer sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
-       *[other] Die Daten über deine gekoppelten Geräte auf { $computer } sind beschädigt oder nicht lesbar. Auch die Berechtigungen der einzelnen Geräte lassen sich nicht mehr lesen.
+        [here] Auf diesem Computer sind die Daten zu deinen gekoppelten Geräten beschädigt oder nicht lesbar.
+        [unnamed] Auf dem Computer sind die Daten zu deinen gekoppelten Geräten beschädigt oder nicht lesbar.
+       *[other] Auf { $computer } sind die Daten zu deinen gekoppelten Geräten beschädigt oder nicht lesbar.
     }
-    .help = Eine Sicherung kann sie nicht zurückbringen. Fang mit einer leeren Datenbank an und kopple deine Geräte dann neu. Wie das geht, steht Schritt für Schritt auf der Seite.
+    .help = Repariere die Daten mit dem unten stehenden Befehl. Deine Geräte bleiben dabei in der Regel gekoppelt. Falls sich die Daten nicht reparieren lassen, steht auf der verlinkten Seite, was du tun kannst.
 store_log_large = Die Datenbank von „{ -connected-devices }“ belegt viel mehr Speicherplatz als nötig.
     .help = Starte „{ -connected-devices }“ neu.
 target_left_account = { $target ->

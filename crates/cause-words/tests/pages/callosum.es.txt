@@ -538,6 +538,16 @@ permissions_unread
         help: Comprueba que tu equipo principal esté encendido. Si lo está, envía un informe de diagnóstico.
         command: ck doctor --issue
 
+permissions_wait_for_main
+    all: Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de CortexKit en este equipo, porque no hay conexión con tu equipo principal, studio.
+        help: Enciende studio y comprueba su conexión.
+    on studio: Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de CortexKit en studio, porque no hay conexión con tu equipo principal, studio.
+        help: Enciende studio y comprueba su conexión.
+    on one without a name: Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de CortexKit en ese equipo, porque no hay conexión con tu equipo principal, studio.
+        help: Enciende studio y comprueba su conexión.
+    target without a name: Por ahora, los permisos que diste para todos tus equipos no se aplican a algunas partes de CortexKit en este equipo, porque no hay conexión con tu equipo principal.
+        help: Enciende tu equipo principal y comprueba su conexión.
+
 phone_not_verified
     all: El teléfono ya no está vinculado y verificado en este equipo.
         help: Vuelve a vincularlo.
@@ -652,14 +662,17 @@ still_starting
     target without a name: CortexKit aún se está iniciando en ese equipo.
 
 store_damaged
-    all: Los datos sobre tus dispositivos vinculados en este equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
-        help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+    all: En este equipo, los datos sobre tus dispositivos vinculados están dañados o no se pueden leer.
+        help: Repara los datos con el comando de abajo. Tus dispositivos suelen seguir vinculados tras la reparación. Si los datos no se pueden reparar, consulta las instrucciones del enlace.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: Los datos sobre tus dispositivos vinculados en studio están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
-        help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+    on studio: En studio, los datos sobre tus dispositivos vinculados están dañados o no se pueden leer.
+        help: Repara los datos con el comando de abajo. Tus dispositivos suelen seguir vinculados tras la reparación. Si los datos no se pueden reparar, consulta las instrucciones del enlace.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: Los datos sobre tus dispositivos vinculados en ese equipo están dañados o no se pueden leer. Tampoco se pueden leer ya los permisos de cada dispositivo.
-        help: No se pueden recuperar de una copia de seguridad. Empieza con una base de datos vacía y vuelve a vincular tus dispositivos. La página lo explica paso a paso.
+    on one without a name: En ese equipo, los datos sobre tus dispositivos vinculados están dañados o no se pueden leer.
+        help: Repara los datos con el comando de abajo. Tus dispositivos suelen seguir vinculados tras la reparación. Si los datos no se pueden reparar, consulta las instrucciones del enlace.
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 
 store_log_large

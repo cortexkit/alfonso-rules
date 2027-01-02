@@ -25,6 +25,28 @@ chats_unreadable
         help: Biraz sonra yeniden deneyin. Sorun sürerse CortexKit kendini denetlesin.
         command: ck doctor
 
+database_damaged
+    all: Bağlam ve Bellek Yöneticisi bölümünün veritabanlarından biri bozulmuş. Bu yüzden bu bilgisayardaki sohbetler devam edemiyor.
+        help: Bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin. Dosyayı silmeyin. İçeriğini kurtarmak hâlâ mümkün olabilir.
+        command: ck restore
+    on studio: Bağlam ve Bellek Yöneticisi bölümünün veritabanlarından biri bozulmuş. Bu yüzden studio bilgisayarındaki sohbetler devam edemiyor.
+        help: Bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin. Dosyayı silmeyin. İçeriğini kurtarmak hâlâ mümkün olabilir.
+        command: ck restore
+    on one without a name: Bağlam ve Bellek Yöneticisi bölümünün veritabanlarından biri bozulmuş. Bu yüzden o bilgisayardaki sohbetler devam edemiyor.
+        help: Bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin. Dosyayı silmeyin. İçeriğini kurtarmak hâlâ mümkün olabilir.
+        command: ck restore
+
+database_missing
+    all: Bellek kayıtlarınızı, notlarınızı ve özetlerinizi içeren veritabanı (mc.db) bulunamıyor. Bu yüzden bu bilgisayardaki sohbetler devam edemiyor.
+        help: Dosyayı taşıdıysanız eski yerine koyun. Taşımadıysanız bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin.
+        command: ck restore
+    on studio: Bellek kayıtlarınızı, notlarınızı ve özetlerinizi içeren veritabanı (mc.db) bulunamıyor. Bu yüzden studio bilgisayarındaki sohbetler devam edemiyor.
+        help: Dosyayı taşıdıysanız eski yerine koyun. Taşımadıysanız bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin.
+        command: ck restore
+    on one without a name: Bellek kayıtlarınızı, notlarınızı ve özetlerinizi içeren veritabanı (mc.db) bulunamıyor. Bu yüzden o bilgisayardaki sohbetler devam edemiyor.
+        help: Dosyayı taşıdıysanız eski yerine koyun. Taşımadıysanız bir yedek seçin. Yedeğiniz yoksa bir tanılama raporu gönderin.
+        command: ck restore
+
 fonso_not_made_here
     all: Şu anda bu bilgisayarda yaşayan bir Fonso bu yedekle daha yeni verilerini kaybederdi, bu yüzden hiçbir şey değiştirilmedi.
         help: Yedeği başka bir bilgisayara geri yükleyin veya önce bu Fonsoyu başka bir bilgisayara taşıyın.

@@ -49,3 +49,15 @@ summary_approval_changed = 检查你的支出限额之后，为这个聊天生�
     .help = 生成下一份摘要之前会重新检查限额。
 summary_totals_missing = 未能检查你其他电脑上的支出，因此这个聊天的摘要正在等待生成。
     .help = 每隔几分钟会重试一次。
+database_damaged = { $computer ->
+        [here] “{ -context-and-memory-manager }”的一个数据库已损坏，因此这台电脑上的聊天无法继续。
+        [unnamed] “{ -context-and-memory-manager }”的一个数据库已损坏，因此那台电脑上的聊天无法继续。
+       *[other] “{ -context-and-memory-manager }”的一个数据库已损坏，因此 { $computer } 上的聊天无法继续。
+    }
+    .help = 请选择一份备份。如果你没有备份，请发送一份诊断报告。请不要删除这个文件，因为里面的内容可能还能恢复。
+database_missing = { $computer ->
+        [here] 找不到保存你的记忆、笔记和摘要的数据库（mc.db），因此这台电脑上的聊天无法继续。
+        [unnamed] 找不到保存你的记忆、笔记和摘要的数据库（mc.db），因此那台电脑上的聊天无法继续。
+       *[other] 找不到保存你的记忆、笔记和摘要的数据库（mc.db），因此 { $computer } 上的聊天无法继续。
+    }
+    .help = 如果你移动过这个文件，请把它放回原处。否则，请选择一份备份。如果你没有备份，请发送一份诊断报告。

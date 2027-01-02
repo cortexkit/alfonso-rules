@@ -25,6 +25,28 @@ chats_unreadable
         help: 请稍后重试。如果一直这样，请让 CortexKit 自行检查。
         command: ck doctor
 
+database_damaged
+    all: “上下文与记忆管理”的一个数据库已损坏，因此这台电脑上的聊天无法继续。
+        help: 请选择一份备份。如果你没有备份，请发送一份诊断报告。请不要删除这个文件，因为里面的内容可能还能恢复。
+        command: ck restore
+    on studio: “上下文与记忆管理”的一个数据库已损坏，因此 studio 上的聊天无法继续。
+        help: 请选择一份备份。如果你没有备份，请发送一份诊断报告。请不要删除这个文件，因为里面的内容可能还能恢复。
+        command: ck restore
+    on one without a name: “上下文与记忆管理”的一个数据库已损坏，因此那台电脑上的聊天无法继续。
+        help: 请选择一份备份。如果你没有备份，请发送一份诊断报告。请不要删除这个文件，因为里面的内容可能还能恢复。
+        command: ck restore
+
+database_missing
+    all: 找不到保存你的记忆、笔记和摘要的数据库（mc.db），因此这台电脑上的聊天无法继续。
+        help: 如果你移动过这个文件，请把它放回原处。否则，请选择一份备份。如果你没有备份，请发送一份诊断报告。
+        command: ck restore
+    on studio: 找不到保存你的记忆、笔记和摘要的数据库（mc.db），因此 studio 上的聊天无法继续。
+        help: 如果你移动过这个文件，请把它放回原处。否则，请选择一份备份。如果你没有备份，请发送一份诊断报告。
+        command: ck restore
+    on one without a name: 找不到保存你的记忆、笔记和摘要的数据库（mc.db），因此那台电脑上的聊天无法继续。
+        help: 如果你移动过这个文件，请把它放回原处。否则，请选择一份备份。如果你没有备份，请发送一份诊断报告。
+        command: ck restore
+
 fonso_not_made_here
     all: 有一个 Fonso 现在在这台电脑上，如果恢复这个备份，它会丢失较新的数据，因此未作任何更改。
         help: 请在另一台电脑上恢复这个备份，或先把这个 Fonso 迁移到另一台电脑。

@@ -1189,7 +1189,7 @@ update_interrupted = { $parts ->
                     }
             }
     }
-    .help = Sieh dir das Update an oder mach es rückgängig.
+    .help = Starte das Update noch einmal, um es abzuschließen.
 update_module_unhealthy = { $parts ->
         [missing] { $module ->
                 [missing] Ein Teil von { -cortexkit } funktioniert seit einem Update nicht mehr.
@@ -1200,7 +1200,7 @@ update_module_unhealthy = { $parts ->
                *[other] „{ $module }“ funktioniert seit einem Update nicht mehr. Teile im Update: { $parts }.
             }
     }
-    .help = Sieh dir das Update an oder mach es rückgängig.
+    .help = Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] Das Update wurde nicht fertig.

@@ -226,6 +226,8 @@ pub(crate) struct Apply {
     pub(crate) says: Option<Served>,
     /// The parts that were well before it and weren't after it. `None` if the computer is too old to say so.
     pub(crate) worse: Option<Vec<String>>,
+    /// How long it was over when the computer said this.
+    pub(crate) over_for_ms: Option<Millis>,
 }
 
 /// What became of an update.
@@ -233,6 +235,9 @@ pub(crate) struct Apply {
 pub(crate) enum CameTo {
     GoesOn(Progress),
     Succeeded,
+    /// It didn't begin, because the computer had found another list of updates by then than the one that was confirmed. If it finished or undid an
+    /// earlier update first that was cut off, it says the same.
+    PlanChanged,
     /// Only if the computer says exactly that. Every other failure can have left something half done.
     NothingChanged,
     NotFinished,
@@ -359,7 +364,7 @@ impl Snapshot {
             parts,
             left_out,
             report: update("report").and_then(read_report),
-            apply: update("apply").and_then(read_apply),
+            apply: update("apply").and_then(|raw| read_apply(raw, read_at_ms)),
             its_word: from_here.as_ref().map(read_its_word).unwrap_or_default(),
             kept: from_here
                 .map(|from_here| read_yeses(&from_here, read_at_ms))
@@ -533,17 +538,21 @@ fn is_digest(text: &str) -> bool {
 }
 
 /// `None` if there never was an update.
-fn read_apply(raw: &RawValue) -> Option<Apply> {
+fn read_apply(raw: &RawValue, read_at_ms: Option<Millis>) -> Option<Apply> {
     let fields = Fields::of(raw);
     let state = fields.text("state")?;
     let result = fields.text("result");
+    let error = fields.one("error").map(Fields::of);
+    let code = error.as_ref().and_then(|error| error.text("code"));
     let came_to = match (state.as_str(), result.as_deref()) {
         ("running", _) => CameTo::GoesOn(read_progress(&fields)),
         ("succeeded", result) if result != Some("partly") => CameTo::Succeeded,
+        ("failed", Some("failed" | "nothing_changed")) if code.as_deref() == Some("plan_stale") => {
+            CameTo::PlanChanged
+        }
         (_, Some("nothing_changed")) => CameTo::NothingChanged,
         _ => CameTo::NotFinished,
     };
-    let error = fields.one("error").map(Fields::of);
     Some(Apply {
         digest: digest(&fields),
         came_to,
@@ -554,6 +563,9 @@ fn read_apply(raw: &RawValue) -> Option<Apply> {
             .and_then(|error| served(&error, "sentence"))
             .or_else(|| served(&fields, "sentence")),
         worse: fields.one("worse").and_then(|raw| plain(raw).ok()),
+        over_for_ms: moment(&fields, "finished_at_ms")
+            .zip(read_at_ms)
+            .map(|(end, now)| now.saturating_sub(end)),
     })
 }
 

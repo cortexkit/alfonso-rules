@@ -25,6 +25,28 @@ chats_unreadable
         help: Réessayez dans un instant. Si cela continue, laissez CortexKit se vérifier lui-même.
         command: ck doctor
 
+database_damaged
+    all: Une base de données de « Gestionnaire de contexte et de mémoire » est endommagée, donc les discussions sur cet ordinateur ne peuvent pas continuer.
+        help: Choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic. Ne supprimez pas le fichier, car son contenu est peut-être encore récupérable.
+        command: ck restore
+    on studio: Une base de données de « Gestionnaire de contexte et de mémoire » est endommagée, donc les discussions sur studio ne peuvent pas continuer.
+        help: Choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic. Ne supprimez pas le fichier, car son contenu est peut-être encore récupérable.
+        command: ck restore
+    on one without a name: Une base de données de « Gestionnaire de contexte et de mémoire » est endommagée, donc les discussions sur l’ordinateur concerné ne peuvent pas continuer.
+        help: Choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic. Ne supprimez pas le fichier, car son contenu est peut-être encore récupérable.
+        command: ck restore
+
+database_missing
+    all: La base de données contenant vos souvenirs, notes et résumés (mc.db) n’a pas été trouvée. Les discussions ne peuvent donc pas continuer sur cet ordinateur.
+        help: Si vous avez déplacé le fichier, remettez-le à sa place. Sinon, choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic.
+        command: ck restore
+    on studio: La base de données contenant vos souvenirs, notes et résumés (mc.db) n’a pas été trouvée. Les discussions ne peuvent donc pas continuer sur studio.
+        help: Si vous avez déplacé le fichier, remettez-le à sa place. Sinon, choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic.
+        command: ck restore
+    on one without a name: La base de données contenant vos souvenirs, notes et résumés (mc.db) n’a pas été trouvée. Les discussions ne peuvent donc pas continuer sur l’ordinateur concerné.
+        help: Si vous avez déplacé le fichier, remettez-le à sa place. Sinon, choisissez une sauvegarde. Si vous n’en avez pas, envoyez un rapport de diagnostic.
+        command: ck restore
+
 fonso_not_made_here
     all: Un Fonso qui vit maintenant sur cet ordinateur perdrait des données plus récentes avec cette sauvegarde, donc rien n’a été modifié.
         help: Restaurez la sauvegarde sur un autre ordinateur, ou déplacez d’abord ce Fonso vers un autre ordinateur.

@@ -49,3 +49,15 @@ summary_approval_changed = Nach der Prüfung deines Ausgabenlimits hat sich der 
     .help = Vor der nächsten Zusammenfassung wird das Limit noch einmal geprüft.
 summary_totals_missing = Die Zusammenfassungen dieses Chats warten, weil die Ausgaben auf deinen anderen Computern nicht geprüft werden konnten.
     .help = Alle paar Minuten wird es noch einmal versucht.
+database_damaged = { $computer ->
+        [here] Eine Datenbank der „{ -context-and-memory-manager }“ ist beschädigt. Deshalb lässt sich auf diesem Computer kein Chat fortsetzen.
+        [unnamed] Eine Datenbank der „{ -context-and-memory-manager }“ ist beschädigt. Deshalb lässt sich auf dem Computer kein Chat fortsetzen.
+       *[other] Eine Datenbank der „{ -context-and-memory-manager }“ ist beschädigt. Deshalb lässt sich auf { $computer } kein Chat fortsetzen.
+    }
+    .help = Wähle eine Sicherung aus. Falls du keine hast, schick einen Diagnosebericht. Lösch die Datei nicht, denn ihr Inhalt lässt sich vielleicht noch retten.
+database_missing = { $computer ->
+        [here] Die Datenbank mit deinen Gedächtniseinträgen, Notizen und Zusammenfassungen (mc.db) wurde nicht gefunden. Deshalb lässt sich auf diesem Computer kein Chat fortsetzen.
+        [unnamed] Die Datenbank mit deinen Gedächtniseinträgen, Notizen und Zusammenfassungen (mc.db) wurde nicht gefunden. Deshalb lässt sich auf dem Computer kein Chat fortsetzen.
+       *[other] Die Datenbank mit deinen Gedächtniseinträgen, Notizen und Zusammenfassungen (mc.db) wurde nicht gefunden. Deshalb lässt sich auf { $computer } kein Chat fortsetzen.
+    }
+    .help = Falls du die Datei verschoben hast, leg sie wieder am ursprünglichen Speicherort ab. Andernfalls wähle eine Sicherung aus. Falls du keine hast, schick stattdessen einen Diagnosebericht.

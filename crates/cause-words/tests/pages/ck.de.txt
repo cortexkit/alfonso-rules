@@ -2260,64 +2260,59 @@ update_first
 
 update_interrupted
     all: Ein Update ist bei Schritt 2 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     without parts: Ein Update ist bei Schritt 2 von 2 stehen geblieben.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     step 0: Ein Update ist bei Schritt 0 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     step 1: Ein Update ist bei Schritt 1 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     step 5: Ein Update ist bei Schritt 5 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     step 1000000: Ein Update ist bei Schritt 1000000 von 2 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     without step: Ein Update ist stehen geblieben, bevor es fertig war. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     total 0: Ein Update ist bei Schritt 2 von 0 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     total 1: Ein Update ist bei Schritt 2 von 1 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     total 5: Ein Update ist bei Schritt 2 von 5 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     total 1000000: Ein Update ist bei Schritt 2 von 1000000 stehen geblieben. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     without total: Ein Update ist bei Schritt 2 stehen geblieben, bevor es fertig war. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     without parts or step: Ein Update ist stehen geblieben, bevor es fertig war.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
     without parts or total: Ein Update ist bei Schritt 2 stehen geblieben, bevor es fertig war.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte das Update noch einmal, um es abzuschließen.
+        command: ck upgrade
 
 update_module_unhealthy
     all: „Zugangsdaten-Tresor“ funktioniert seit einem Update nicht mehr. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
     module without a name: „newer-than-this“ funktioniert seit einem Update nicht mehr. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
     without module: Ein Teil von CortexKit funktioniert seit einem Update nicht mehr. Teile im Update: Nutzungslimits und Genehmigungen.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
     without parts: „Zugangsdaten-Tresor“ funktioniert seit einem Update nicht mehr.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
     without module or parts: Ein Teil von CortexKit funktioniert seit einem Update nicht mehr.
-        help: Sieh dir das Update an oder mach es rückgängig.
-        command: ck upgrade --undo
+        help: Starte den Teil neu. Falls das so bleibt, hol dir Hilfe auf cortexkit.io/support.
 
 update_not_finished
     all: Das Update wurde nicht fertig. Schon aktualisiert: a.txt, b.txt und c.txt. Noch nicht aktualisiert: a.txt, b.txt und c.txt.

@@ -25,6 +25,28 @@ chats_unreadable
         help: Vuelve a intentarlo en un momento. Si sigue así, deja que CortexKit se revise a sí mismo.
         command: ck doctor
 
+database_damaged
+    all: Una base de datos de «Gestor de contexto y memoria» está dañada, así que los chats de este equipo no pueden continuar.
+        help: Elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico. No elimines el archivo: quizá aún se pueda recuperar su contenido.
+        command: ck restore
+    on studio: Una base de datos de «Gestor de contexto y memoria» está dañada, así que los chats de studio no pueden continuar.
+        help: Elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico. No elimines el archivo: quizá aún se pueda recuperar su contenido.
+        command: ck restore
+    on one without a name: Una base de datos de «Gestor de contexto y memoria» está dañada, así que los chats de ese equipo no pueden continuar.
+        help: Elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico. No elimines el archivo: quizá aún se pueda recuperar su contenido.
+        command: ck restore
+
+database_missing
+    all: No se encuentra la base de datos con tus recuerdos, notas y resúmenes (mc.db), así que los chats de este equipo no pueden continuar.
+        help: Si moviste el archivo, vuelve a ponerlo en su sitio. De lo contrario, elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico.
+        command: ck restore
+    on studio: No se encuentra la base de datos con tus recuerdos, notas y resúmenes (mc.db), así que los chats de studio no pueden continuar.
+        help: Si moviste el archivo, vuelve a ponerlo en su sitio. De lo contrario, elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico.
+        command: ck restore
+    on one without a name: No se encuentra la base de datos con tus recuerdos, notas y resúmenes (mc.db), así que los chats de ese equipo no pueden continuar.
+        help: Si moviste el archivo, vuelve a ponerlo en su sitio. De lo contrario, elige una copia de seguridad. Si no tienes ninguna, envía un informe de diagnóstico.
+        command: ck restore
+
 fonso_not_made_here
     all: Un Fonso que ahora vive en este equipo perdería datos más recientes con esta copia de seguridad, así que no se ha cambiado nada.
         help: Restaura la copia de seguridad en otro equipo, o traslada primero este Fonso a otro equipo.

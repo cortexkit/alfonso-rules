@@ -2258,64 +2258,59 @@ update_first
 
 update_interrupted
     all: Une mise à jour s’est arrêtée à l’étape 2 sur 2. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     without parts: Une mise à jour s’est arrêtée à l’étape 2 sur 2.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     step 0: Une mise à jour s’est arrêtée à l’étape 0 sur 2. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     step 1: Une mise à jour s’est arrêtée à l’étape 1 sur 2. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     step 5: Une mise à jour s’est arrêtée à l’étape 5 sur 2. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     step 1000000: Une mise à jour s’est arrêtée à l’étape 1000000 sur 2. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     without step: Une mise à jour s’est arrêtée avant la fin. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     total 0: Une mise à jour s’est arrêtée à l’étape 2 sur 0. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     total 1: Une mise à jour s’est arrêtée à l’étape 2 sur 1. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     total 5: Une mise à jour s’est arrêtée à l’étape 2 sur 5. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     total 1000000: Une mise à jour s’est arrêtée à l’étape 2 sur 1000000. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     without total: Une mise à jour s’est arrêtée à l’étape 2, avant la fin. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     without parts or step: Une mise à jour s’est arrêtée avant la fin.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
     without parts or total: Une mise à jour s’est arrêtée à l’étape 2, avant la fin.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Relancez la mise à jour pour la terminer.
+        command: ck upgrade
 
 update_module_unhealthy
     all: « Coffre d’identifiants » ne fonctionne plus depuis une mise à jour. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
     module without a name: « newer-than-this » ne fonctionne plus depuis une mise à jour. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
     without module: Une partie de CortexKit ne fonctionne plus depuis une mise à jour. Parties incluses dans la mise à jour : Limites d’utilisation et Approbations.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
     without parts: « Coffre d’identifiants » ne fonctionne plus depuis une mise à jour.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
     without module or parts: Une partie de CortexKit ne fonctionne plus depuis une mise à jour.
-        help: Regardez la mise à jour ou annulez-la.
-        command: ck upgrade --undo
+        help: Redémarrez cette partie. Si cela continue, demandez de l’aide sur cortexkit.io/support.
 
 update_not_finished
     all: La mise à jour ne s’est pas terminée. Parties déjà mises à jour : a.txt, b.txt et c.txt. Parties pas encore mises à jour : a.txt, b.txt et c.txt.

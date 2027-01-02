@@ -611,6 +611,26 @@ permissions_unread = { $computer ->
     }
     .help = Make sure that your main computer is on. If it is, send a diagnostic report.
     .command = ck doctor --issue
+# It's no fault: some parts of CortexKit here wait for permissions that the person has given for all computers at once, and only the main computer
+# can hand them out. They ask again by themselves. $target is the main computer, $computer the one that waits.
+permissions_wait_for_main = { $computer ->
+        [here] { $target ->
+                [unnamed] Some parts of { -cortexkit } on this computer can’t use the permissions that you gave for all your computers at the moment, because your main computer can’t be reached.
+               *[other] Some parts of { -cortexkit } on this computer can’t use the permissions that you gave for all your computers at the moment, because your main computer, { $target }, can’t be reached.
+            }
+        [unnamed] { $target ->
+                [unnamed] Some parts of { -cortexkit } on that computer can’t use the permissions that you gave for all your computers at the moment, because your main computer can’t be reached.
+               *[other] Some parts of { -cortexkit } on that computer can’t use the permissions that you gave for all your computers at the moment, because your main computer, { $target }, can’t be reached.
+            }
+       *[other] { $target ->
+                [unnamed] Some parts of { -cortexkit } on { $computer } can’t use the permissions that you gave for all your computers at the moment, because your main computer can’t be reached.
+               *[other] Some parts of { -cortexkit } on { $computer } can’t use the permissions that you gave for all your computers at the moment, because your main computer, { $target }, can’t be reached.
+            }
+    }
+    .help = { $target ->
+        [unnamed] Turn on your main computer and check its connection.
+       *[other] Turn on { $target } and check its connection.
+    }
 # The phone isn't a paired and verified phone here any more.
 phone_not_verified = { $computer ->
         [here] The phone is no longer paired and verified on this computer.
@@ -714,14 +734,16 @@ still_starting = { $target ->
         [unnamed] CortexKit is still starting on that computer.
        *[other] CortexKit is still starting on { $target }.
     }
-# The database of Connected Devices with the paired devices and their permissions is damaged or can't be read. A backup doesn't bring it back: the
-# person starts with an empty one and pairs the devices again. The button below the sentence opens the page that says how.
+# The database of Connected Devices with the paired devices and their permissions is damaged or can't be read. The command below repairs it, and
+# nearly always the devices stay paired. Only if the list of devices itself is damaged, the person starts with an empty one and pairs them again;
+# the button opens the page that says how.
 store_damaged = { $computer ->
-        [here] The data about your paired devices on this computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
-        [unnamed] The data about your paired devices on that computer is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
-       *[other] The data about your paired devices on { $computer } is damaged or can’t be read. What each device was allowed to do can’t be read any more, either.
+        [here] The data about your paired devices on this computer is damaged or can’t be read.
+        [unnamed] The data about your paired devices on that computer is damaged or can’t be read.
+       *[other] The data about your paired devices on { $computer } is damaged or can’t be read.
     }
-    .help = A backup can’t bring this back. Start with an empty database, then pair your devices again. The page says how, step by step.
+    .help = Repair the data with the command below. Your devices usually stay paired. If the data can’t be repaired, the linked page says what to do.
+    .command = ck doctor --fix
     .link = https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 # The log of recent changes beside the database has grown over 256 MiB. A restart of Connected Devices shrinks it.
 store_log_large = The database of { -connected-devices } takes up much more space than it needs.

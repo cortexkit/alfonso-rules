@@ -80,3 +80,22 @@ summary_approval_changed = The price or the account for this chat’s summary ch
 # Which spending limit isn't known, and it may not be reached at all, so the text must not say that it is.
 summary_totals_missing = This chat’s summaries wait because the spending on your other computers couldn’t be checked.
     .help = It’s tried again every few minutes.
+
+# Not a read: a database file of this part is damaged, and no chat can go on with it. The person chooses a backup with the command below, or sends
+# a report. Whatever they do, the damaged file has to stay, because we can perhaps still get something out of it.
+database_damaged = { $computer ->
+        [here] A database of { -context-and-memory-manager } is damaged, so chats on this computer can’t go on.
+        [unnamed] A database of { -context-and-memory-manager } is damaged, so chats on that computer can’t go on.
+       *[other] A database of { -context-and-memory-manager } is damaged, so chats on { $computer } can’t go on.
+    }
+    .help = Choose a backup, or send a diagnostic report if you have none. Don’t delete the file, because its contents may still be recoverable.
+    .command = ck restore
+# Not a read: the file mc.db is gone although there are saved chats. Somebody may have moved it, and then putting it back is all there is to do. So
+# it’s “can’t be found”, and nothing that sounds final.
+database_missing = { $computer ->
+        [here] The database with your memories, notes and summaries (mc.db) can’t be found, so chats on this computer can’t go on.
+        [unnamed] The database with your memories, notes and summaries (mc.db) can’t be found, so chats on that computer can’t go on.
+       *[other] The database with your memories, notes and summaries (mc.db) can’t be found, so chats on { $computer } can’t go on.
+    }
+    .help = If you moved the file, put it back. Otherwise, choose a backup, or send a diagnostic report if you have none.
+    .command = ck restore

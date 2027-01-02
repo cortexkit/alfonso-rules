@@ -538,6 +538,16 @@ permissions_unread
         help: 请确认你的主电脑已开机。如果已开机，请发送诊断报告。
         command: ck doctor --issue
 
+permissions_wait_for_main
+    all: 这台电脑上的 CortexKit 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑 studio。
+        help: 请给 studio 开机，并检查它的网络连接。
+    on studio: studio 上的 CortexKit 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑 studio。
+        help: 请给 studio 开机，并检查它的网络连接。
+    on one without a name: 那台电脑上的 CortexKit 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑 studio。
+        help: 请给 studio 开机，并检查它的网络连接。
+    target without a name: 这台电脑上的 CortexKit 有些部分暂时无法使用你为所有电脑授予的权限，因为连接不上你的主电脑。
+        help: 请给你的主电脑开机，并检查它的网络连接。
+
 phone_not_verified
     all: 该手机在这台电脑上已不再是已配对且通过验证的手机。
         help: 请重新配对。
@@ -652,14 +662,17 @@ still_starting
     target without a name: 那台电脑上的 CortexKit 仍在启动。
 
 store_damaged
-    all: 这台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
-        help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
+    all: 这台电脑上与你的已配对设备相关的数据已损坏或无法读取。
+        help: 请用下方的命令修复这些数据。修复后，你的设备通常无需重新配对。如果数据无法修复，请打开链接查看处理方法。
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on studio: studio 上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
-        help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
+    on studio: studio 上与你的已配对设备相关的数据已损坏或无法读取。
+        help: 请用下方的命令修复这些数据。修复后，你的设备通常无需重新配对。如果数据无法修复，请打开链接查看处理方法。
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
-    on one without a name: 那台电脑上有关已配对设备的数据已损坏或无法读取。每台设备获得的权限也无法再读取。
-        help: 这些数据无法从备份中恢复。请从空的数据库开始，然后重新配对你的设备。页面上有详细的步骤说明。
+    on one without a name: 那台电脑上与你的已配对设备相关的数据已损坏或无法读取。
+        help: 请用下方的命令修复这些数据。修复后，你的设备通常无需重新配对。如果数据无法修复，请打开链接查看处理方法。
+        command: ck doctor --fix
         link: https://docs.cortexkit.io/callosum/#repair-a-damaged-store
 
 store_log_large

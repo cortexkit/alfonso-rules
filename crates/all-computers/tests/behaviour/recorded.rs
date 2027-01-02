@@ -166,10 +166,8 @@ fn says_whose_yes_its_update_has(all: &BTreeMap<String, Value>) {
         first("remote_run_finished").0,
         RunState::Updated | RunState::Trouble { .. }
     ));
-    assert!(matches!(
-        first("remote_run_failed").0,
-        RunState::NothingChanged { says: Some(_) }
-    ));
+    // It had found another list by then, so nothing began.
+    assert_eq!(first("remote_run_failed").0, RunState::NotStarted);
 }
 
 /// The update has ended well, and two minutes later a part that ran before doesn't any more. The next computer waits for the person.

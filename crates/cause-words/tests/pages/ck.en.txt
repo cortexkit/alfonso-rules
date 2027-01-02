@@ -2260,64 +2260,59 @@ update_first
 
 update_interrupted
     all: An update stopped at step 2 of 2. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     without parts: An update stopped at step 2 of 2.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     step 0: An update stopped at step 0 of 2. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     step 1: An update stopped at step 1 of 2. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     step 5: An update stopped at step 5 of 2. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     step 1000000: An update stopped at step 1000000 of 2. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     without step: An update stopped before it was finished. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     total 0: An update stopped at step 2 of 0. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     total 1: An update stopped at step 2 of 1. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     total 5: An update stopped at step 2 of 5. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     total 1000000: An update stopped at step 2 of 1000000. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     without total: An update stopped at step 2, before it was finished. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     without parts or step: An update stopped before it was finished.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
     without parts or total: An update stopped at step 2, before it was finished.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Start the update again to finish it.
+        command: ck upgrade
 
 update_module_unhealthy
     all: Credential Vault doesn’t work any more since an update. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
     module without a name: newer-than-this doesn’t work any more since an update. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
     without module: A part of CortexKit doesn’t work any more since an update. Parts in the update: Usage Limits and Approvals.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
     without parts: Credential Vault doesn’t work any more since an update.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
     without module or parts: A part of CortexKit doesn’t work any more since an update.
-        help: Look at the update, or undo it.
-        command: ck upgrade --undo
+        help: Restart it. If this continues, ask for help at cortexkit.io/support.
 
 update_not_finished
     all: The update didn’t finish. Already updated: a.txt, b.txt and c.txt. Not updated yet: a.txt, b.txt and c.txt.

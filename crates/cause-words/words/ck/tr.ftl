@@ -1172,7 +1172,7 @@ update_interrupted = { $parts ->
                     }
             }
     }
-    .help = Güncellemeye bakın veya onu geri alın.
+    .help = Tamamlamak için güncellemeyi yeniden başlatın.
 update_module_unhealthy = { $parts ->
         [missing] { $module ->
                 [missing] Bir { -cortexkit } bölümü, bir güncellemeden beri çalışmıyor.
@@ -1183,7 +1183,7 @@ update_module_unhealthy = { $parts ->
                *[other] { $module }, bir güncellemeden beri çalışmıyor. Güncellemenin kapsadığı bölümler: { $parts }.
             }
     }
-    .help = Güncellemeye bakın veya onu geri alın.
+    .help = Yeniden başlatın. Sorun sürerse cortexkit.io/support adresinden yardım isteyin.
 update_not_finished = { $updated ->
         [missing] { $not_updated ->
                 [missing] Güncelleme tamamlanmadı.

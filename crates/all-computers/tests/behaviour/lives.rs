@@ -38,6 +38,10 @@ struct Seldom {
     /// Or about one that was updated and has gone since.
     gone_since: u32,
     again: u32,
+    /// An update that didn't begin, because the computer had found a newer release.
+    another_list: u32,
+    /// Before the first start of all.
+    asked_first: u32,
     reopened: u32,
     clock_back: u32,
     done: u32,
@@ -92,7 +96,7 @@ fn went_wrong(known: &Known) -> Option<&Apply> {
     let is_bad = match apply.state {
         "running" => false,
         "succeeded" => !computer.is_well && apply.worse.as_ref().is_none_or(|all| !all.is_empty()),
-        _ => apply.result != Some("nothing_changed"),
+        _ => apply.result != Some("nothing_changed") && apply.code != Some("plan_stale"),
     };
     let is_mine = apply.by.as_deref() == Some(ME) || apply.is_own;
     (is_bad && is_mine).then_some(apply)
@@ -258,7 +262,7 @@ impl Life<'_> {
         let (world, dice) = (&mut self.world, &mut *self.dice);
         let now_ms = world.now_ms;
         let at = dice.next(world.computers.len());
-        let what = dice.next(30);
+        let what = dice.next(32);
         let computer = &mut world.computers[at];
         match what {
             0..=4 if !computer.here => computer.is_connected = !computer.is_connected,
@@ -283,7 +287,12 @@ impl Life<'_> {
             // A new release.
             15 | 23 | 24 if !computer.is_at_work() => {
                 computer.plan = Some(computer.plan.unwrap_or(10 * (at as u64 + 1)) + 1);
+                computer.newer = None;
                 (computer.yes, computer.others_yes) = (None, None);
+            }
+            // Or one that the computer doesn't know of yet.
+            30 | 31 if !computer.is_at_work() => {
+                computer.newer = computer.plan.map(|plan| plan + 1);
             }
             // Somebody takes the confirmation back.
             16 if !computer.is_slow => computer.yes = None,
@@ -439,6 +448,9 @@ impl Life<'_> {
             }
         }
         self.world.send(id, fate);
+        let apply = self.world.at(id).apply.as_ref();
+        let has_found = apply.is_some_and(|apply| apply.code == Some("plan_stale"));
+        self.count.another_list += u32::from(has_found);
         // Somebody unpairs another one.
         let other = self.dice.next(self.world.computers.len());
         let other = &mut self.world.computers[other];
@@ -493,6 +505,10 @@ impl Life<'_> {
             }
             Next::AskAgain { ids, .. } => {
                 self.count.again += 1;
+                let waits = |line: &all_computers::RunLine| {
+                    matches!(line.state, RunState::Waits(_)) && ids.contains(&line.id)
+                };
+                self.count.asked_first += u32::from(stand.lines.iter().any(waits));
                 assert!(words::ask_again(language, &stand).is_some());
                 if self.dice.next(3) == 0 {
                     let ids: Vec<&str> = ids.iter().map(String::as_str).collect();
@@ -592,6 +608,12 @@ impl Life<'_> {
                     self.world.press(&ids);
                 }
                 Next::Done if self.world.sends_again() > 0 => {}
+                Next::Done
+                    if self
+                        .world
+                        .computers
+                        .iter()
+                        .any(Computer::looks_for_its_list) => {}
                 Next::Done => panic!("nobody is away, and nobody has to come back: {stand:?}"),
                 Next::Over => {
                     let is_late = self.world.now_ms - self.newest_ms >= 3 * HOUR;

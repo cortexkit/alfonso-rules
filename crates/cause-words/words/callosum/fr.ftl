@@ -472,6 +472,24 @@ permissions_unread = { $computer ->
        *[other] Une autorisation que vous avez révoquée sur un autre ordinateur s’applique peut-être encore sur { $computer }, car les changements de vos autres ordinateurs n’y sont plus lisibles depuis ce moment : { $since }.
     }
     .help = Vérifiez que votre ordinateur principal est allumé. S’il l’est, envoyez un rapport de diagnostic.
+permissions_wait_for_main = { $computer ->
+        [here] { $target ->
+                [unnamed] Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de { -cortexkit } sur cet ordinateur, car votre ordinateur principal n’est pas joignable.
+               *[other] Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de { -cortexkit } sur cet ordinateur, car votre ordinateur principal, { $target }, n’est pas joignable.
+            }
+        [unnamed] { $target ->
+                [unnamed] Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de { -cortexkit } sur l’ordinateur, car votre ordinateur principal n’est pas joignable.
+               *[other] Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de { -cortexkit } sur l’ordinateur, car votre ordinateur principal, { $target }, n’est pas joignable.
+            }
+       *[other] { $target ->
+                [unnamed] Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de { -cortexkit } sur { $computer }, car votre ordinateur principal n’est pas joignable.
+               *[other] Pour l’instant, les autorisations que vous avez données pour tous vos ordinateurs ne s’appliquent pas à certaines parties de { -cortexkit } sur { $computer }, car votre ordinateur principal, { $target }, n’est pas joignable.
+            }
+    }
+    .help = { $target ->
+        [unnamed] Allumez votre ordinateur principal et vérifiez sa connexion.
+       *[other] Allumez { $target } et vérifiez sa connexion.
+    }
 phone_not_verified = { $computer ->
         [here] Le téléphone n’est plus associé et vérifié sur cet ordinateur.
         [unnamed] Le téléphone n’est plus associé et vérifié sur l’ordinateur.
@@ -558,11 +576,11 @@ still_starting = { $target ->
        *[other] CortexKit est encore en train de démarrer sur { $target }.
     }
 store_damaged = { $computer ->
-        [here] Les données sur vos appareils associés sur cet ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
-        [unnamed] Les données sur vos appareils associés sur l’ordinateur sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
-       *[other] Les données sur vos appareils associés sur { $computer } sont endommagées ou illisibles. Les autorisations de chaque appareil ne sont plus lisibles, elles non plus.
+        [here] Sur cet ordinateur, les données concernant vos appareils associés sont endommagées ou illisibles.
+        [unnamed] Sur l’ordinateur, les données concernant vos appareils associés sont endommagées ou illisibles.
+       *[other] Sur { $computer }, les données concernant vos appareils associés sont endommagées ou illisibles.
     }
-    .help = Une sauvegarde ne peut pas les ramener. Commencez avec une base de données vide, puis associez à nouveau vos appareils. La page explique comment faire, étape par étape.
+    .help = Réparez les données avec la commande ci-dessous. En général, vos appareils restent associés après la réparation. Si les données ne peuvent pas être réparées, consultez la page d’aide.
 store_log_large = La base de données de « { -connected-devices } » prend beaucoup plus de place que nécessaire.
     .help = Redémarrez « { -connected-devices } ».
 target_left_account = { $target ->

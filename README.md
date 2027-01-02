@@ -154,6 +154,26 @@ stays available only if offered and its label renders. Verify both the withheld 
 activation in every host. Never log `Call::params`, `Sign::bytes`, the map from `ToSign::answer`, or incoming replies; raw values can
 contain the statement, signature, request body or envelope.
 
+### Moving to 0.69.0
+
+**A run of updates no longer says “Didn’t finish” about a computer on which nothing began** (`all-computers`). For some minutes after a release, a computer still shows its old list. It finds the new one when its update starts, and then ends with `plan_stale` before it has changed anything.
+
+- Its line is `NotStarted` with `Refusal::PlanChanged` now: “Not started.”, and below it “Birch has different updates now. Look at them and confirm once more.”
+- **`Next::AskAgain` can come before the first start now,** and then it also names the computers that could begin. So one check is enough for all, and the computer that the app runs on doesn’t restart the app before the others were updated. Show the question as before, with the ids that it names. If the person leaves one out, the others go on, and it’s asked about at the end.
+- As long as the computer still looks for its new list, for a minute at most, the run says `Wait`.
+- After “Update all computers” has sent every yes, a computer that refuses it with `plan_stale` is asked about first as well.
+
+There’s no new type. An app that shows `AskAgain` only when all lines have ended has to change that.
+
+**A damaged database of Connected Devices can be repaired,** from Connected Devices 0.1.24 on, and the devices nearly always stay paired. The sentence said that everybody has to start with an empty one; now it names the command first, and the page for the rare rest. It has a command and a link, as some others do. Nothing else to do.
+
+**After an update that stopped or broke a part, no sentence sends people back to the old version any more.** One that stopped goes on with the command `ck upgrade`. For a part that doesn’t work since an update, the advice is to restart it, and then to ask for help. An undo that somebody has begun can still be finished. Nothing to do.
+
+**New in six languages,** with nothing to do for an app:
+
+- Some parts of CortexKit wait for permissions that only the main computer can hand out (`permissions_wait_for_main`, Connected Devices, from 0.1.27 on).
+- The database with the memories is damaged or can’t be found (`database_damaged`, `database_missing`, Context and Memory Manager, from 1.0.0-beta.3 on).
+
 ### Moving to 0.68.0
 
 **A computer can ask its person first whether this device may update it** (`all-computers`, CortexKit from 0.25.84 on, with Connected Devices from 0.1.26 on). The same yes counts as soon as somebody has allowed the device there, for ten minutes.
